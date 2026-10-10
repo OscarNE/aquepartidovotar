@@ -1,0 +1,620 @@
+{
+ "candidatas": 37,
+ "descripcion": "Digital, IA, cultura, medios, deporte",
+ "nombre": "Tecnología y cultura",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "tecnologia_cultura",
+ "votaciones": [
+  {
+   "aprobada": true,
+   "fecha": "2023-12-19",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Republicano, para garantizar el derecho a la autonomía de la voluntad de los y las deportistas.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoya iniciar la tramitación de una ley para garantizar el derecho a la autonomía de la voluntad de los y las deportistas.",
+   "texto_votado": "",
+   "votacion": "leg15-s013-20231219-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las políticas que va a desarrollar el Ministro de Cultura para defender el legado cultural y civilizador de España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa instar al Gobierno a impulsar políticas culturales que resalten la aportación histórica de España a la civilización e Iberoamérica, proteger monumentos y patrimonio frente a ataques, reformar el currículo de Historia conforme a criterios de la Real Academia de la Historia, y reforzar la acción diplomática y de difusión cultural (Instituto Cervantes, Reales Academias) en defensa del legado español.",
+   "texto_votado": "1. Llevar a cabo políticas culturales que rememoren, divulguen y reconozcan la contribución de España a la civilización occidental, difundiendo y promoviendo las efemérides más significativas que nos une con Iberoamérica... 4. Elaborar un nuevo currículo educativo de la materia de Historia, como la disciplina científica que busca el conocimiento objetivo y general del pasado... 5. Llevar a cabo una firme labor diplomática de defensa del legado español, en colaboración con las Reales Academias, asociaciones de Hispanistas, el Instituto Cervantes, Acción Exterior, Universidades españolas e ibero",
+   "votacion": "leg15-s029-20240314-v033"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí implica apoyar que se exijan procedimientos de verificación de edad eficaces y fiables para el acceso a contenidos digitales, en línea con el certificado electrónico europeo eIDAS2.",
+   "texto_votado": "4. Exigir procedimientos de verificación de edad eficaces y de confianza, en la línea de los certificados electrónicos del Reglamento europeo elDAS2.",
+   "votacion": "leg15-s046-20240613-v004"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí implica apoyar que se creen sistemas accesibles para denunciar contenido inapropiado online y equipos de moderación capacitados para actuar rápido.",
+   "texto_votado": "5. Establecer sistemas de reporte accesibles y efectivos para que los usuarios puedan denunciar contenido inapropiado, así como contar con un equipo de moderación, capacitado para actuar rápidamente ante estas denuncias.",
+   "votacion": "leg15-s046-20240613-v005"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí implica apoyar el impulso de marcos regulatorios y tecnológicos que garanticen la protección de los derechos fundamentales de los menores en el entorno digital, incluida su privacidad.",
+   "texto_votado": "6. Impulsar el desarrollo de marcos regulatorios y tecnológicos, con medidas legislativas y administrativas que garanticen la protección de los derechos fundamentales de los menores en el entorno digital, incluyendo la privacidad y la seguridad de sus datos.",
+   "votacion": "leg15-s046-20240613-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí implica apoyar la colaboración con grandes empresas tecnológicas para controlar el acceso de menores a internet mediante algoritmos y autenticación fiable.",
+   "texto_votado": "7. Promover mecanismos de colaboración con las grandes empresas tecnológicas y plataformas de contenidos para posibilitar el control del acceso de los menores a Internet, utilizando algoritmos y procedimientos que permitan verificar los requisitos exigibles para la autenticación fiable y la protección de datos.",
+   "votacion": "leg15-s046-20240613-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí implica apoyar la aprobación de un nuevo Código de Conducta para todos los contenidos audiovisuales, incluidos los de plataformas en línea.",
+   "texto_votado": "11. Aprobar un nuevo Código de Conducta de todos los contenidos audiovisuales no sólo televisivos, sino de las plataformas en línea.",
+   "votacion": "leg15-s046-20240613-v011"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para regular la inteligencia artificial para proteger a los más vulnerables.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa respaldar que el Gobierno impulse en el ámbito de la UE un marco jurídico para una IA centrada en los derechos humanos y los derechos culturales y lingüísticos, refuerce la Agencia Española de Supervisión de la IA (en cooperación con las comunidades autónomas), impulse mecanismos de supervisión de algoritmos a nivel europeo e internacional, y cree un grupo de trabajo sobre el acceso de los menores a las redes sociales.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Establecer, en el ámbito de la Unión Europea, un marco jurídico sólido y fiable para una Inteligencia Artificial humanista... 2. Seguir avanzando en la puesta en marcha de los mecanismos de la Agencia Española de Supervisión de la Inteligencia Artificial, en cooperación con las comunidades autónomas... 3. Dotar a la Agencia Española de Supervisión de la Inteligencia Artificial de mecanismos para evaluar el impacto social de la IA... 4. Apoyar la creación de mecanismos de supervisión de algoritmos a nivel europeo e impulsar la creación de una",
+   "votacion": "leg15-s046-20240613-v016"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-13",
+   "iniciativa": "Proyecto de Ley de creación de la Oficina Española de Derechos de Autor y Conexos, O.A.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica rechazar en su totalidad el Proyecto de Ley de creación de la Oficina Española de Derechos de Autor y Conexos y devolverlo al Gobierno, presentada por VOX.",
+   "texto_votado": "",
+   "votacion": "leg15-s046-20240613-v022"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-18",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de protección del Patrimonio Histórico frente al vandalismo.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa apoyar iniciar la tramitación de una ley para proteger el patrimonio histórico frente al vandalismo.",
+   "texto_votado": "",
+   "votacion": "leg15-s047-20240618-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-10-29",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, para garantizar la representación internacional de las federaciones deportivas españolas en las actividades y competiciones deportivas de carácter internacional.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de iniciar la tramitación de una ley para garantizar que las federaciones deportivas españolas representen a España en competiciones internacionales.",
+   "texto_votado": "",
+   "votacion": "leg15-s071-20241029-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-10-30",
+   "iniciativa": "Real Decreto-ley 5/2024, de 22 de octubre, por el que se modifica la Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal, para adoptar medidas urgentes relativas al régimen jurídico aplicable a la Corporación RTVE.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "no",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": null,
+    "psoe": "si",
+    "sumar": "si",
+    "vox": null
+   },
+   "significado_si": "Vota a favor de convalidar el decreto-ley que modifica el régimen jurídico de la Corporación RTVE.",
+   "texto_votado": "",
+   "votacion": "leg15-s073-20241030-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el balance de las actuaciones del Gobierno que han provocado el deterioro democrático actual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica exigir al Gobierno que cumpla estrictamente el Reglamento Europeo de Libertad de los Medios de Comunicación, incluidas las salvaguardas frente a la injerencia política en la libertad editorial.",
+   "texto_votado": "Cumplir estrictamente, sin desarrollos subjetivos ni interpretaciones, con todas las disposiciones del Reglamento (UE) 2024/1083, sobre la Libertad de los Medios de comunicación en nuestro país, incluidas salvaguardias contra la injerencia política en la libertad editorial, tal y como le exigió esta Cámara el 12 de noviembre de 2024.",
+   "votacion": "leg15-s091-20250212-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el balance de las actuaciones del Gobierno que han provocado el deterioro democrático actual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que rectifique las decisiones sobre el Consejo de Administración de RTVE y la presidencia de la Agencia EFE para garantizar su independencia editorial y funcional.",
+   "texto_votado": "Rectificar las decisiones tomadas sobre la elección del Consejo de Administración de RTVE o de la presidencia de la Agencia EFE para adaptarse a lo exigido por el artículo 5 del Reglamento Europeo sobre la libertad de medios, que demanda a los Estados miembros garantizar la independencia de los prestadores del servicio público de medios de comunicación desde el punto de vista editorial y funcional.",
+   "votacion": "leg15-s091-20250212-v009"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre el marco regulatorio contra la opacidad algorítmica y el estudio para la posible creación de una red social de interés y de iniciativa pública de ámbito europeo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar el conjunto de medidas para impulsar una red social pública de ámbito europeo, reforzar la regulación contra la opacidad algorítmica y la desinformación (DSA, DMA, IA), limitar la publicidad basada en vigilancia masiva y el diseño adictivo de plataformas, y ampliar las competencias de las comunidades autónomas para controlar las plataformas digitales en su territorio.",
+   "texto_votado": "Impulsar la creación de una red social de interés e iniciativa pública de ámbito europeo... Ampliar las competencias de las Comunidades Autónomas y dotarlas de los recursos para que, a través de los organismos que estas determinen, puedan desplegar mecanismos de control sobre las plataformas digitales para proteger a sus usuarios en los respectivos territorios.",
+   "votacion": "leg15-s098-20250313-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-05-08",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, en defensa de la libertad de expresión.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar condenar la censura en redes sociales (como en Brasil o por parte de la Comisión Europea), exigir garantías plenas a la libertad de expresión, información, cátedra y creación, rechazar la 'cultura de la cancelación' y oponerse al Plan de Acción para la Democracia del Gobierno de España por considerarlo una intromisión en la libertad de prensa y de expresión.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Condenar la injerencia del foro de Sao Paulo en la libertad de los ciudadanos brasileños a la hora de usar las redes sociales. 2. Exigir a la presidenta de la Comisión Europea la condena de la censura llevada a cabo en la red social X. [...] 10. Renunciar a cualquier tipo de intromisión e intervención ilegítima en el ámbito de los medios de comunicación, como pretende el Gobierno a través del Plan de Acción para la Democracia, así como en el ámbito del ejercicio de la libertad de expresión de los ciudadanos a través de las redes sociales.",
+   "votacion": "leg15-s109-20250508-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-05-20",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, relativa a impulsar la atracción y retención del talento científico e innovador, como respuesta a la ola internacional reaccionaria y negacionista.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa apoyar que se incrementen los fondos europeos y estatales (como el programa ATRAE) para atraer y retener talento científico e innovador, especialmente en territorios con desequilibrios estructurales, y que se garanticen condiciones laborales dignas para el personal investigador, incluyendo permisos por salud, conciliación, embarazo y maternidad/paternidad.",
+   "texto_votado": "1. Impulsar, en el marco de las instituciones europeas, un incremento sustancial de los fondos destinados a la investigación, el desarrollo y la innovación... 2. Reforzar los instrumentos estatales de atracción y retención del talento, como el programa ATRAE, garantizando una dotación estable y suficiente de recursos... 3. Incluir en los programas de atracción y retención del talento y las ayudas a la investigación disposiciones que aseguren condiciones laborales dignas para el personal investigador...",
+   "votacion": "leg15-s112-20250520-v004"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-09-10",
+   "iniciativa": "Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánica para la protección de las personas menores de edad en los entornos digitales, presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Rechazar el proyecto de ley de protección de los menores en los entornos digitales y devolverlo al Gobierno.",
+   "texto_votado": "",
+   "votacion": "leg15-s130-20250910-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-07",
+   "iniciativa": "Proposición de Ley para la derogación de la Ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tramite la derogación de la ley que regula la tauromaquia como patrimonio cultural.",
+   "texto_votado": "",
+   "votacion": "leg15-s135-20251007-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de exigir la expulsión de las selecciones israelíes de competiciones deportivas o artísticas, retirar la representación española si no ocurre, y crear un registro público de empresas vinculadas a Israel para prohibir su participación en concursos públicos.",
+   "texto_votado": "Exigir la expulsión de las selecciones de Israel de toda competición deportiva o artística internacional en la que participe España y, en caso de que no ocurra, retirar de las mismas a la representación española. Establecer un registro público de empresas españolas o que operan en España que participan directa o indirectamente del sostenimiento de la economía israelí...",
+   "votacion": "leg15-s136-20251008-v106"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-27",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la digitalización y el mantenimiento de los centros de examen desplazados para las pruebas de obtención del permiso de conducir.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que garantice que los centros de examen desplazados para las pruebas de conducir sigan funcionando en los municipios que ya los tienen, para que la digitalización no excluya a zonas rurales o poco pobladas.",
+   "texto_votado": "Garantizar la continuidad y el adecuado funcionamiento de los centros de examen desplazados para las pruebas teóricas y prácticas de conducir en todos aquellos municipios que actualmente cuentan con este servicio, evitando que la digitalización de los procedimientos suponga un obstáculo para los ciudadanos de zonas rurales o con menor densidad de población.",
+   "votacion": "leg15-s151-20251127-v004"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-12-11",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, relativa a garantizar la igualdad de oportunidades y no discriminación de las personas con discapacidad ante la inteligencia artificial.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a adoptar medidas, junto a comunidades autónomas y organizaciones de discapacidad, para garantizar la igualdad de oportunidades de las personas con discapacidad en el desarrollo y uso de la inteligencia artificial, incluyendo evitar sesgos discriminatorios en algoritmos y estudiar certificaciones de uso ético de la IA.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno (...) a adoptar medidas destinadas a garantizar la igualdad de oportunidades y no discriminación de las personas con discapacidad ante la inteligencia artificial, entre las cuales se incluirán las siguientes: 1. Reconocer el derecho de las personas con discapacidad a beneficiarse de los sistemas de IA (...) 3. Proteger y promover los derechos de las personas con discapacidad, y evitar su discriminación, en el diseño de algoritmos (...) 4. Estudiar la implantación de sistemas o certificaciones sobre un uso ético de la IA (...) 5. Promover el aborda",
+   "votacion": "leg15-s154-20251211-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-12-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, para que el Ministro de la Presidencia, Justicia y Relaciones con las Cortes rinda cuentas del deterioro sin precedentes al que este Gobierno ha sometido a las instituciones del Estado, en particular, tras la sentencia condenatoria al Fiscal General del Estado.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a no dar indicaciones que comprometan la autonomía de la nueva Fiscal General, a no promover a Álvaro García Ortiz para ningún cargo público, a no promover manifestaciones o movilizaciones contra el Tribunal Supremo o el Poder Judicial, y a adaptar el funcionamiento de RTVE para garantizar su independencia editorial.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Abstenerse de dar indicaciones a la nueva Fiscal General del Estado que comprometan su autonomía e imparcialidad o que inciten a vulnerar la legalidad... 2. Abstenerse de nombrar o promover el nombramiento de Álvaro García Ortiz para cualquier alto cargo... 3. Abstenerse de promover manifestaciones, movilizaciones o protestas dirigidas contra el Tribunal Supremo o contra el conjunto del Poder Judicial... 4. Adaptar el actual funcionamiento de la Corporación de Radio y Televisión Española a lo exigido por el artículo 5 del Reglamento Europeo ",
+   "votacion": "leg15-s154-20251211-v004"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-18",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para la defensa de la libertad de información y expresión.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar el derecho a la libertad de información, expresión y opinión y el trabajo periodístico sin censura; defender los medios públicos de comunicación; reconocer la dimensión machista del acoso digital contra periodistas; revisar la publicidad institucional para que no financie medios que difundan odio; reforzar la responsabilidad de las plataformas digitales frente al acoso a periodistas (incluidos los deepfakes); e impulsar infraestructuras digitales públicas seguras y plurales.",
+   "texto_votado": "El Congreso insta al Gobierno a: 1. Apoyar el derecho a la libertad de información, de expresión y de opinión, y el desarrollo de un trabajo profesional periodístico libre y sin censura. 2. Defender los medios públicos de comunicación como pilar fundamental de la democracia. 3. Reconocer y visibilizar la dimensión específicamente machista de muchas de las campañas de acoso, hostigamiento y violencia digital dirigidas contra mujeres periodistas y comunicadoras... 4. En el marco de la reforma de la Ley de Publicidad Institucional, revisar los criterios de asignación de la misma... 5. Reforzar...",
+   "votacion": "leg15-s166-20260318-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-14",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, sobre la habilitación legal de la Comisión Nacional de los Mercados y la Competencia como coordinador de servicios digitales en España.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tome en consideración la propuesta para habilitar legalmente a la CNMC como coordinador de servicios digitales en España.",
+   "texto_votado": "",
+   "votacion": "leg15-s171-20260414-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-22",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la adopción de medidas urgentes en la lucha contra la inseguridad ciudadana causada por el incremento de uso de armas blancas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar endurecer los requisitos y controles para la compra de armas blancas, incluida su venta en plataformas online, reforzando la identificación de compradores.",
+   "texto_votado": "Actualizar y mejorar la normativa aplicable a la compra o acceso a las armas blancas, en particular endureciendo requisitos y controles para una actuación eficaz frente a los distribuidores irregulares para reforzar los mecanismos de identificación de compradores, y las reglas para la intervención en plataformas online en las que es viable su compra sin verificación de edad o trazabilidad de la adquisición.",
+   "votacion": "leg15-s174-20260422-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la política económica de este Gobierno y cómo impacta a las familias españolas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir impulsar la transformación digital de la economía mediante la integración de inteligencia artificial en las Administraciones Públicas y en las pymes, y el desarrollo de España como hub tecnológico en IA.",
+   "texto_votado": "4. Impulsar una transformación digital real de la economía, basada la integración de IA de las Administraciones Públicas, la penetración de inteligencia artificial y nuevas tecnologías en pymes y el desarrollo de España como hub industrial y tecnológico en IA.",
+   "votacion": "leg15-s177-20260430-v008"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-18",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre medidas para combatir los discursos de odio en el deporte español.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar un paquete de medidas contra los discursos de odio en el deporte (racismo, xenofobia, misoginia y discriminación lingüística o cultural), incluyendo mayor aplicación de sanciones, regulación de plataformas digitales, programas educativos, protección a víctimas y medidas de igualdad para el deporte femenino.",
+   "texto_votado": "1. Refuerzo del trabajo de la Comisión Estatal contra la Violencia, el Racismo, la Xenofobia y la Intolerancia en el Deporte, con la aplicación efectiva y homogénea de sanciones en casos de racismo, misoginia, discriminación o estigmatización por motivos lingüísticos o culturales u otros discursos de odio... 2. Regulación y responsabilidad de plataformas digitales... 3. Educación y prevención... 4. Protección de víctimas... 5. Promoción de la igualdad en el deporte femenino... 6. Intervención en estadios...",
+   "votacion": "leg15-s188-20260618-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-06-18",
+   "iniciativa": "Proyecto de Ley del Cine y de la Cultura Audiovisual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar el rechazo total del Proyecto de Ley del Cine y de la Cultura Audiovisual, devolviéndolo al Gobierno sin continuar su tramitación.",
+   "texto_votado": "",
+   "votacion": "leg15-s188-20260618-v019"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-07-14",
+   "iniciativa": "Real Decreto-ley 16/2026, de 16 de junio, de medidas para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española, S.A., S.M.E.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Convalidar el real decreto-ley que adopta medidas para garantizar la prestación del servicio público de RTVE",
+   "texto_votado": "",
+   "votacion": "leg15-s192-20260714-v051"
+  }
+ ]
+}

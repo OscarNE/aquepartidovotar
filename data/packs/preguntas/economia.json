@@ -1,0 +1,620 @@
+{
+ "candidatas": 388,
+ "descripcion": "Impuestos, gasto público, déficit, regulación de mercados, empresas",
+ "nombre": "Economía y fiscalidad",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "economia",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-04-09",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Mixto, para una correcta imposición de los beneficios caídos del cielo de la gran banca.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota a favor de tomar en consideración la proposición de ley para gravar los beneficios extraordinarios ('caídos del cielo') de la gran banca.",
+   "texto_votado": "",
+   "votacion": "leg15-s034-20240409-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-01-22",
+   "iniciativa": "Real Decreto-ley 10/2024, de 23 de diciembre, para el establecimiento de un gravamen temporal energético durante el año 2025.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí supone convalidar el establecimiento de un gravamen temporal a las energéticas durante 2025.",
+   "texto_votado": "",
+   "votacion": "leg15-s089-20250122-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-13",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el infierno fiscal al que este Gobierno está sometiendo a los españoles.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa apoyar que el Gobierno recupere la rebaja del IVA de los alimentos básicos al 2% hasta el 31 de diciembre de 2025.",
+   "texto_votado": "Recuperar la rebaja el IVA de los alimentos básicos al 2 % hasta el 31 de diciembre de 2025.",
+   "votacion": "leg15-s098-20250313-v010"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-05-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los planes del Gobierno para poder afrontar, sin Presupuestos Generales del Estado, retos y amenazas de enorme impacto socioeconómico en España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a cumplir el mandato constitucional de presentar el proyecto de Presupuestos Generales del Estado para el año 2025.",
+   "texto_votado": "Cumplir el mandato constitucional de presentar el proyecto de Presupuestos Generales del Estado para el año 2025.",
+   "votacion": "leg15-s109-20250508-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-05-14",
+   "iniciativa": "Moción consecuencia de Interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre el control público de los sectores estratégicos.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Instar al Gobierno a prohibir el reparto de dividendos a las empresas generadoras de energía hasta que hayan facilitado toda la información sobre las causas del apagón y hayan adoptado, a su coste, las medidas para garantizar la estabilidad de la red.",
+   "texto_votado": "Impulsar las reformas normativas pertinentes para prohibir el reparto de dividendos a las empresas generadoras de energía hasta el momento que hayan puesto a disposición de los poderes públicos toda la información de la que disponen sobre las causas de del apagón y hayan adoptado, a su coste, las medidas que señale la administración para garantizar la estabilidad de la red.",
+   "votacion": "leg15-s111-20250514-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-12",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para ajustar el IRPF por la inflación.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa apoyar que el Gobierno modifique la tarifa del IRPF (al menos los tres primeros tramos, mínimos personales y deducciones) para ajustarla a la inflación y compensar la pérdida de poder adquisitivo causada por la 'progresividad en frío'.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a llevar a cabo las modificaciones necesarias de la tarifa del Impuesto sobre la Renta de las Personas Físicas para ajustarla a la inflación y así compensar la pérdida de poder adquisitivo derivada de la progresividad en frío, modificando al menos los 3 primeros tramos, así como los mínimos personales y el resto de las deducciones de dicho impuesto que atiendan a circunstancias familiares y personales.",
+   "votacion": "leg15-s118-20250612-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, para que la Vicepresidenta Tercera del Gobierno y Ministra para la Transición Ecológica y el Reto Demográfico informe de las hasta la fecha no aclaradas causas del mayor apagón de la historia de España y de los compromisos que va a adquirir el Gobierno para que no vuelva a suceder.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que el Gobierno establezca un mecanismo de compensación para los ciudadanos por el sobrecoste de la luz derivado de la 'operación en modo seguro' del sistema eléctrico tras el apagón.",
+   "texto_votado": "4. Establecer un mecanismo de compensación para los ciudadanos que haga frente a los desproporcionados aumentos de los costes de la luz con motivo de los servicios de ajuste y restricciones técnicas como consecuencia de la 'operación en modo segura' del sistema eléctrico hasta la normalización de la operación.",
+   "votacion": "leg15-s118-20250612-v016"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Junts per Catalunya, sobre la política fiscal y presupuestaria.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que el Gobierno rebaje el IVA de servicios funerarios y de atención a mayores/dependencia, bonifique casi totalmente el impuesto de sucesiones entre familiares directos, deflacte el IRPF, y amplíe deducciones y protección patrimonial para autónomos, entre otras medidas fiscales.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno español a: 1. Rebajar el IVA de los servicios funerarios del 21% actual al tipo reducido del 10%. 2. Rebajar el IVA de todos los servicios de teleasistencia, ayuda a domicilio, centros de día y atención residencial al superreducido del 4%. 3. Bonificar el 99% de la cuota tributaria del impuesto de sucesiones para los contribuyentes de los grupos de parentesco I y II... 5. Modificar el Impuesto sobre la Renta de las Personas Físicas para ajustarlo a la inflación, deflactando los 3 primeros tramos estatales del IRPF y aumentar el mínimo exento... 11",
+   "votacion": "leg15-s124-20250626-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el impacto al alza de los precios de los alimentos, del coste de la vida y el deterioro del poder adquisitivo de los españoles.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar revisar a la baja los impuestos que pagan las familias y autónomos, incluyendo ajustar el IRPF a la inflación, eximir de tributación el SMI, no subir cuotas a autónomos en 2026 y traspasar la directiva del IVA franquiciado para pequeños autónomos.",
+   "texto_votado": "1. Revisar a la baja los impuestos que pagan las familias y autónomos, incluyendo entre otras: a) El ajuste a la inflación del Impuesto sobre la Renta de las Personas Físicas... b) la exención de tributación del Salario Mínimo Interprofesional en la declaración del IRPF de 2026, c) la no aplicación de la subida de cuotas de hasta el 35 % que pretende imponer el Gobierno a los autónomos en 2026, d) la trasposición inmediata de la directiva comunitaria del IVA franquiciado para los autónomos que facturen menos de 85.000 euros al año...",
+   "votacion": "leg15-s141-20251022-v005"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-27",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la digitalización y el mantenimiento de los centros de examen desplazados para las pruebas de obtención del permiso de conducir.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir que sea la Administración General del Estado (DGT), y no los ayuntamientos, quien asuma y financie las cargas económicas, técnicas y materiales derivadas de la digitalización de los exámenes de conducir.",
+   "texto_votado": "Asegurar que los ayuntamientos no asuman cargas económicas, técnicas ni materiales derivadas de las nuevas exigencias vinculadas a la digitalización, garantizando que dichas competencias sean ejercidas y financiadas por la Administración General del Estado a través de la Dirección General de Tráfico.",
+   "votacion": "leg15-s151-20251127-v005"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-11-27",
+   "iniciativa": "Acuerdo del Gobierno por el que se fijan los objetivos de estabilidad presupuestaria y de deuda pública para el conjunto de Administraciones Públicas y de cada uno de sus subsectores para el periodo 2026-2028 y el límite de gasto no financiero del presupuesto del Estado para el año 2026. Se votan los objetivos de estabilidad presupuestaria y de deuda pública propuestos por el Gobierno.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí aprueba los objetivos de estabilidad presupuestaria y de deuda pública, y el límite de gasto no financiero del Estado, propuestos por el Gobierno para 2026-2028.",
+   "texto_votado": "",
+   "votacion": "leg15-s151-20251127-v018"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-12-11",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para ayudar a las familias ante la escalada del precio de los alimentos básicos.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que rebaje temporalmente el IVA de los alimentos básicos (huevos, leche, productos frescos) del 4% al 0%, y el de carnes, pescados y conservas del 10% al 4%, para abaratar la cesta de la compra de las familias.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: Rebajar temporalmente del 4 % al 0 % el IVA de los alimentos básicos como los huevos, la leche y los productos frescos para ayudar tanto a las familias como al sector primario. Rebajar temporalmente del 10 % al 4 % el IVA de las carnes, pescados y conservas para recuperar el consumo de estos alimentos saludables que las familias han tenido que reemplazar por alimentos ultraprocesados.",
+   "votacion": "leg15-s154-20251211-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-12-11",
+   "iniciativa": "Acuerdo del Gobierno por el que se fijan los objetivos de estabilidad presupuestaria y de deuda pública para el conjunto de Administraciones Públicas y de cada uno de sus subsectores para el periodo 2026-2028 y el límite de gasto no financiero del presupuesto del Estado para el año 2026. Se votan los objetivos de estabilidad presupuestaria y de deuda pública propuestos por el Gobierno.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica aprobar los objetivos de estabilidad presupuestaria y deuda pública y el límite de gasto no financiero del Estado propuestos por el Gobierno para el periodo 2026-2028.",
+   "texto_votado": "",
+   "votacion": "leg15-s154-20251211-v029"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar bajar un 5% el tramo estatal del IRPF para rentas inferiores a 25.000 euros y subir entre un 5 y un 7% el Impuesto de Sociedades a las grandes empresas con más de 4 millones de facturación.",
+   "texto_votado": "Reformar el sistema fiscal con criterios de progresividad, aplicando una reducción del 5 % del tramo estatal del IRPF para rentas inferiores a 25 000 euros e incrementando entre un 5 y un 7 % el Impuesto de Sociedades para las grandes empresas con más de 4 millones de euros de facturación, así como ampliar los gastos deducibles reales.",
+   "votacion": "leg15-s159-20260212-v020"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vale a favor de bajar el IVA al 5% en el gas natural y la factura eléctrica para hogares y pymes, y de exigir que la rebaja se traslade íntegramente al precio final.",
+   "texto_votado": "Fijar el tipo reducido del 5 % del IVA en el suministro de gas natural... b. Fijar el tipo reducido del 5 % del IVA en la factura eléctrica, priorizando el alivio fiscal para consumidores domésticos y pequeñas empresas (PYMES)...",
+   "votacion": "leg15-s169-20260326-v008"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vale a favor de suprimir por completo el impuesto de sucesiones y donaciones en todo el ordenamiento tributario.",
+   "texto_votado": "Derogar la Ley 29/1987, de 18 de diciembre, del impuesto sobre sucesiones y donaciones, quedando suprimido el impuesto del ordenamiento tributario, así como eliminar las referencias a este impuesto en el resto de leyes que lo regulen.",
+   "votacion": "leg15-s169-20260326-v009"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vale a favor de eliminar el impuesto del 7% sobre la producción de energía eléctrica para abaratar la factura eléctrica de familias y empresas.",
+   "texto_votado": "Suprimir con carácter general el gravamen del 7 % sobre el valor de la producción de energía eléctrica para que se reduzca la factura eléctrica que pagan las familias y garantizar que cualquier reducción fiscal o decisión regulatoria tenga este impacto de forma automática...",
+   "votacion": "leg15-s169-20260326-v015"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Vasco (EAJ-PNV), para reforzar la competitividad y la resiliencia de la industria siderúrgica y electrointensiva.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vale a favor de eliminar el impuesto del 7% sobre la generación eléctrica, fijándolo en 0%, para abaratar la electricidad industrial.",
+   "texto_votado": "Modificar el impuesto a la generación eléctrica del 7 %, fijando su valor en 0 %, con el objetivo de reducir de manera directa el precio final de la electricidad para la industria.",
+   "votacion": "leg15-s169-20260326-v032"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, para dar cuenta de las medidas que está poniendo en marcha el Gobierno para paliar las consecuencias de la guerra en Irán sobre las familias y empresas españolas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar medidas para frenar la subida de precios energéticos: suprimir el impuesto a la producción eléctrica, bajar al 10 % el IVA de electricidad, gas y combustibles, y bonificar un 11 % el precio de los carburantes para transporte y sectores agrario y pesquero.",
+   "texto_votado": "Aprobar medidas para paliar la escalada de precios energéticos, incluyendo entre otras: a) La supresión permanente del lmpuesto al Valor de la Producción de Energía Eléctrica; b) Rebajar al 10 %... el tipo del IVA aplicable a las entregas... de energía eléctrica... de gas natural... de gasolina, gasóleo y gasóleo agrícola...; c) Establecer... una bonificación del 11 % del precio del litro en la adquisición de combustibles de automoción y agrarios...",
+   "votacion": "leg15-s169-20260326-v048"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, para dar cuenta de las medidas que está poniendo en marcha el Gobierno para paliar las consecuencias de la guerra en Irán sobre las familias y empresas españolas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar actualizar a la inflación los tres primeros tramos del IRPF y los mínimos personales, y duplicar los mínimos por descendientes para las familias con hijos.",
+   "texto_votado": "Devolver parte del esfuerzo fiscal realizado por las familias españolas en los últimos años mediante la actualización de los parámetros del IRPF a la inflación, incluyendo los 3 primeros tramos, los mínimos personales y duplicando los mínimos por descendientes para ayudar más a las familias con hijos.",
+   "votacion": "leg15-s169-20260326-v049"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el infierno fiscal al que ha condenado el Gobierno a todos los españoles.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que el Gobierno deflacte el IRPF para adaptarlo a la subida de precios y salarios y así compensar la pérdida de poder adquisitivo.",
+   "texto_votado": "Deflactar el Impuesto sobre la Renta de las Personas Físicas para adaptarlo al incremento de precios y salarios, con el fin de compensar la pérdida de poder adquisitivo derivada de la progresividad en frío;",
+   "votacion": "leg15-s174-20260422-v014"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la política económica de este Gobierno y cómo impacta a las familias españolas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa instar al Gobierno a presentar de inmediato el Proyecto de Presupuestos Generales del Estado para 2026.",
+   "texto_votado": "1. Presentar de manera inmediata el Proyecto de los Presupuestos Generales del Estado para el año 2026, poniendo fin a la anomalía institucional provocada por el Gobierno, para devolver la credibilidad a la política fiscal española.",
+   "votacion": "leg15-s177-20260430-v005"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el desempeño de la Ministra de Inclusión, Seguridad Social y Migraciones y las políticas desarrolladas desde su Ministerio.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que garantice la máxima transparencia y rendición de cuentas en el rescate de Plus Ultra y en todas las ayudas públicas y rescates empresariales gestionados a través de la SEPI.",
+   "texto_votado": "Garantizar la máxima transparencia y rendición de cuentas en relación con el rescate de Plus Ultra Líneas Aéreas y con todas las ayudas públicas, rescates empresariales y operaciones financiadas con cargo al Fondo de apoyo a la solvencia de empresas estratégicas, gestionado a través de SEPI.",
+   "votacion": "leg15-s185-20260611-v036"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-07-14",
+   "iniciativa": "Acuerdo del Gobierno por el que se fijan los objetivos de estabilidad presupuestaria y de deuda pública para el conjunto de Administraciones Públicas y de cada uno de sus subsectores para el periodo 2027-2029 y el límite de gasto no financiero del presupuesto del Estado para el año 2027.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar los objetivos de estabilidad presupuestaria y de deuda pública, y el límite de gasto no financiero del Estado, propuestos por el Gobierno para 2027-2029",
+   "texto_votado": "",
+   "votacion": "leg15-s192-20260714-v050"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-07-23",
+   "iniciativa": "Acuerdo del Gobierno por el que se fijan los objetivos de estabilidad presupuestaria y de deuda pública para el conjunto de Administraciones Públicas y de cada uno de sus subsectores para el periodo 2027-2029 y el límite de gasto no financiero del presupuesto del Estado para el año 2027.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica aprobar los objetivos de estabilidad presupuestaria y de deuda pública, y el límite de gasto no financiero del Estado, fijados por el Gobierno para 2027-2029.",
+   "texto_votado": "",
+   "votacion": "leg15-s193-20260723-v020"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno sobre el encarecimiento de la vida.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar que se limiten por ley los márgenes de beneficio de las grandes distribuidoras de alimentos, especialmente en productos básicos, para garantizar precios asequibles.",
+   "texto_votado": "Establecer mecanismos de para topar los márgenes de beneficio de las grandes empresas distribuidoras de alimentos, especialmente en aquellos productos considerados básicos o esenciales, con el objetivo de garantizar precios asequibles para las familias.",
+   "votacion": "leg15-s198-20260916-v006"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno sobre el encarecimiento de la vida.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar la creación de un supermercado público con empresa de distribución propia para garantizar precios asequibles e introducir competencia pública en la distribución alimentaria.",
+   "texto_votado": "Crear un supermercado público que incluya una empresa de distribución para garantizar el acceso a alimentos básicos a precios asequibles y contribuya a introducir competencia pública en el mercado de la distribución alimentaria y al control de los precios.",
+   "votacion": "leg15-s198-20260916-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a las medidas que va a adoptar el Gobierno para evitar las subidas desorbitadas de los precios de los productos energéticos y su impacto directo sobre el coste de la vida de las familias.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que establezca un impuesto permanente sobre los beneficios extraordinarios de las grandes empresas energéticas y petroleras desde la crisis de 2022.",
+   "texto_votado": "1. Establecer un impuesto permanente sobre los beneficios extraordinarios de las grandes empresas energéticas y petroleras, de forma que permita recuperar para las arcas públicas una cuantía equivalente a los beneficios extraordinarios obtenidos por estas empresas desde el inicio de la crisis energética de 2022.",
+   "votacion": "leg15-s202-20260930-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a las medidas que va a adoptar el Gobierno para evitar las subidas desorbitadas de los precios de los productos energéticos y su impacto directo sobre el coste de la vida de las familias.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que establezca mecanismos de intervención y limitación de los precios de los carburantes y de la electricidad.",
+   "texto_votado": "2. Establecer mecanismos de intervención y limitación de los precios de los carburantes y de la electricidad.",
+   "votacion": "leg15-s202-20260930-v004"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a las medidas que va a adoptar el Gobierno para evitar las subidas desorbitadas de los precios de los productos energéticos y su impacto directo sobre el coste de la vida de las familias.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que impulse la creación de una empresa pública de generación de energía que controle públicamente todo el proceso, desde la generación hasta la llegada a los consumidores.",
+   "texto_votado": "3. Impulsar las reformas normativas que sean necesarias para la constitución de una empresa pública de generación de energía, que garantice el control público sobre el sector energético en la integridad del proceso, desde la generación de la energía hasta que llegue a los consumidores.",
+   "votacion": "leg15-s202-20260930-v005"
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "candidatas": 47,
+ "descripcion": "Violencia de género, paridad, brecha salarial",
+ "nombre": "Igualdad y feminismo",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "igualdad",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-02-22",
+   "iniciativa": "Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí supone rechazar en su totalidad el Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, devolviéndolo al Gobierno sin continuar su tramitación.",
+   "texto_votado": "",
+   "votacion": "leg15-s023-20240222-v017"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la presión fiscal que está ejerciendo el Gobierno sobre los españoles.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir al Gobierno que elimine las subvenciones concedidas al amparo de la ley de igualdad y de la ley de Memoria Democratica, las que colaboren con la inmigracion ilegal y las vinculadas al colectivo LGTBI+.",
+   "texto_votado": "Revisar la politica de subvenciones de la AGE, eliminando aquellas que se conceden bajo el paraguas de la Ley Organica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, la Ley 20/2022, de 19 de octubre, de Memoria Democratica, aquellas que colaboren con la inmigracion ilegal y las que se amparen en la defensa del denominado 'colectivo LGTBI+'.",
+   "votacion": "leg15-s040-20240523-v015"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-20",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre un Acuerdo de País contra los Discursos de Odio.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías.",
+   "texto_votado": "Impulsar, con el mayor consenso posible, junto a las fuerzas políticas con representación parlamentaria, las administraciones públicas y las organizaciones de la sociedad civil, la adopción de un Acuerdo de País contra los Discursos de Odio, con el objetivo de erradicar la discriminación que sufren las minorías y colectivos vulnerables.",
+   "votacion": "leg15-s049-20240620-v008"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-27",
+   "iniciativa": "Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar el proyecto de ley orgánica de representación paritaria y presencia equilibrada de mujeres y hombres.",
+   "texto_votado": "",
+   "votacion": "leg15-s052-20240627-v043"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-27",
+   "iniciativa": "Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar en conjunto el proyecto de ley orgánica de representación paritaria y presencia equilibrada de mujeres y hombres.",
+   "texto_votado": "",
+   "votacion": "leg15-s052-20240627-v044"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-07-23",
+   "iniciativa": "Votación de conjunto del Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, por tener la misma carácter orgánico.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Aprueba definitivamente, por su carácter orgánico, la ley de representación paritaria y presencia equilibrada de mujeres y hombres.",
+   "texto_votado": "",
+   "votacion": "leg15-s056-20240723-v068"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-09-24",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Mixto, Orgánica para el impulso de la aplicación de la Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual, y la plena protección de las víctimas de violencias sexuales.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tramiten medidas para impulsar la aplicación de la ley de garantía integral de la libertad sexual y reforzar la protección de las víctimas de violencias sexuales.",
+   "texto_votado": "",
+   "votacion": "leg15-s061-20240924-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-12-12",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para el reconocimiento a las mujeres constituyentes.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica que el Congreso reconoce a las mujeres que participaron en las Cortes Constituyentes e insta al Gobierno a difundir su historia mediante seminarios, material educativo, campañas institucionales y un archivo digital con exposición itinerante.",
+   "texto_votado": "El Congreso de los Diputados manifiesta su reconocimiento hacia las mujeres que formaron parte de las Cortes Constituyentes e insta al Gobierno a: 1. Difundir la historia y el legado de las mujeres constituyentes en los ámbitos político, educativo y cultural [...] 3. Lanzar una campaña institucional en redes sociales y medios de comunicación para visibilizar el homenaje y la historia de las mujeres constituyentes. 4. Crear un archivo digital con un fondo documental [...] y organizar una exposición itinerante que recorra diferentes ciudades de España.",
+   "votacion": "leg15-s085-20241212-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-02-26",
+   "iniciativa": "Informe de la Subcomisión para la renovación y actualización del Pacto de Estado en materia de violencia de género.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar el informe de la Subcomisión para la renovación y actualización del Pacto de Estado en materia de violencia de género.",
+   "texto_votado": "",
+   "votacion": "leg15-s095-20250226-v022"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-25",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica para garantizar el funcionamiento de las secciones de los Tribunales de Instancia y de las Audiencias provinciales en materia de violencia sobre la mujer, así como la especialización de los jueces y magistrados destinados en ellas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar que se inicie la tramitación de una ley para garantizar el funcionamiento de secciones judiciales especializadas en violencia sobre la mujer y la especialización de sus jueces.",
+   "texto_votado": "",
+   "votacion": "leg15-s102-20250325-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-04-10",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre reconocimiento y apoyo al pueblo gitano.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí significa apoyar que el Congreso exprese su adhesión a la conmemoración de 2025 como Año del Pueblo Gitano y su reconocimiento a la aportación cultural, social y lingüística de este pueblo, e instar al Gobierno a desplegar medidas de inclusión social, igualdad y no discriminación, y participación y empoderamiento del pueblo gitano.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a expresar su adhesión a la conmemoración del año 2025 como Año del Pueblo Gitano en España, así como su reconocimiento hacia la profunda huella cultural, social y lingüística que el pueblo gitano ha dejado. Así mismo, insta al Gobierno, en colaboración con las comunidades autónomas... a desplegar medidas encaminadas a asegurar un futuro equitativo y justo para el pueblo gitano, con especial atención a: 1. Medidas de inclusión social... 2. Igualdad de oportunidades y no discriminación... 3. Participación y empoderamiento...",
+   "votacion": "leg15-s106-20250410-v009"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-09-24",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la defensa de la Ministra de Igualdad de las víctimas de violencia de género y las medidas que se están tomando al respecto desde su Ministerio.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar reprobar y exigir el cese de la Ministra de Igualdad por los fallos en el sistema de pulseras antimaltrato (Cometa), y pedir al Gobierno que dé transparencia sobre las excarcelaciones y reducciones de condena derivadas de la Ley del 'solo sí es sí'.",
+   "texto_votado": "1. Reprueba a la Ministra de Igualdad por su negligente gestión al frente del Ministerio. 2. Exige al Presidente del Gobierno el cese inmediato de la Ministra de Igualdad por los graves fallos en el sistema Cometa encargado de las pulseras anti-maltrato... 3. Insta al Gobierno a actualizar y dar transparencia a los datos sobre excarcelaciones y reducciones de condena derivadas de la vigencia de la Ley Orgánica 10/2022, de 6 de septiembre... 'Ley del sólo sí es sí'...",
+   "votacion": "leg15-s134-20250924-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-14",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de Conciliación y Corresponsabilidad Familiar.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se tramite una ley de conciliación y corresponsabilidad familiar.",
+   "texto_votado": "",
+   "votacion": "leg15-s137-20251014-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-22",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para instar al Gobierno a realizar una auditoría integral del sistema de control telemático de órdenes de alejamiento en casos de violencia de género y violencia sexual.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí apoya instar al Gobierno a realizar una auditoría integral del sistema de control telemático de las órdenes de alejamiento en casos de violencia de género y violencia sexual.",
+   "texto_votado": "",
+   "votacion": "leg15-s141-20251022-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está poniendo en marcha el Gobierno para solucionar los problemas del \"sistema de seguimiento por medios telemáticos de las prohibiciones de aproximación impuestas en materia de violencia de género y violencia sexual\".",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa reprobar a la ministra de Igualdad y pedir al presidente del Gobierno que la destituya por la gestión del sistema de seguimiento telemático de las órdenes de alejamiento en violencia de género y violencia sexual.",
+   "texto_votado": "El Congreso de los Diputados acuerda la reprobación de la Ministra de Igualdad, e insta al Gobierno a: 1. Destituir inmediatamente, a través de su presidente, a la ministra de Igualdad, por la negligente gestión de los sistemas de seguimiento por medios telemáticos de las prohibiciones de aproximación impuestas en materia de violencia de género y violencia sexual.",
+   "votacion": "leg15-s142-20251028-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está poniendo en marcha el Gobierno para solucionar los problemas del \"sistema de seguimiento por medios telemáticos de las prohibiciones de aproximación impuestas en materia de violencia de género y violencia sexual\".",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir la derogación de la Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género.",
+   "texto_votado": "2. Derogar la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.",
+   "votacion": "leg15-s142-20251028-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está poniendo en marcha el Gobierno para solucionar los problemas del \"sistema de seguimiento por medios telemáticos de las prohibiciones de aproximación impuestas en materia de violencia de género y violencia sexual\".",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir revertir la Ley Orgánica 10/2022 de garantía integral de la libertad sexual e introducir otros cambios normativos en su lugar.",
+   "texto_votado": "3. Revertir los efectos de la Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual, e introducir los cambios normativos precisos para garantizar la protección real de todas las mujeres, lejos de dogmatismos ideológicos.",
+   "votacion": "leg15-s142-20251028-v011"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está poniendo en marcha el Gobierno para solucionar los problemas del \"sistema de seguimiento por medios telemáticos de las prohibiciones de aproximación impuestas en materia de violencia de género y violencia sexual\".",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir la suspensión del Pacto de Estado contra la Violencia de Género.",
+   "texto_votado": "4. Suspender el Pacto de Estado contra la Violencia de Género ante el flagrante fracaso demostrado por las políticas impulsadas por este Pacto.",
+   "votacion": "leg15-s142-20251028-v012"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está poniendo en marcha el Gobierno para solucionar los problemas del \"sistema de seguimiento por medios telemáticos de las prohibiciones de aproximación impuestas en materia de violencia de género y violencia sexual\".",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir la supresión del Ministerio de Igualdad y una auditoría del gasto público en políticas contra la violencia de género desde 2005 hasta 2025.",
+   "texto_votado": "5. Suprimir el Ministerio de Igualdad y elaborar una auditoría por la que se fiscalice el gasto público de la Administración General del Estado destinado a políticas contra la violencia de 'género', desde el año 2005 hasta el año 2025, en el que se clarifique cuantos de esos fondos se han destinado a la verdadera atención de las víctimas.",
+   "votacion": "leg15-s142-20251028-v013"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está poniendo en marcha el Gobierno para solucionar los problemas del \"sistema de seguimiento por medios telemáticos de las prohibiciones de aproximación impuestas en materia de violencia de género y violencia sexual\".",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir eliminar las subvenciones concedidas al amparo de la Ley Orgánica 3/2007 de igualdad efectiva y destinar esos fondos a la atención directa de víctimas.",
+   "texto_votado": "7. Eliminar las subvenciones concedidas bajo el paraguas de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, garantizando que esos recursos económicos se destinen a la protección real de las víctimas.",
+   "votacion": "leg15-s142-20251028-v015"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-27",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para proteger a las víctimas contra los efectos del negacionismo de la violencia de género.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí supone instar al Gobierno a combatir el negacionismo de la violencia de género y los discursos machistas en cualquier manifestación o medio, reconociendo el carácter estructural y específico de la violencia ejercida contra las mujeres por el hecho de serlo, en cumplimiento del Pacto de Estado contra la Violencia de Género.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno de España a combatir el negacionismo de la violencia de género y los discursos machistas en cualquiera de sus manifestaciones y por cualquier medio que se produzcan, reconociendo el carácter estructural y específico de la violencia que se ejerce contra las mujeres por el hecho de serlo, y en cumplimiento del recientemente renovado Pacto de Estado contra la Violencia de Género.",
+   "votacion": "leg15-s151-20251127-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, para dar cuenta de la corrupción económica, política e institucional que afecta al Gobierno y del deterioro de la calidad democrática en nuestro país.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno que asuma responsabilidades políticas por los casos de acoso a mujeres en la Presidencia del Gobierno, respete la condena al Fiscal General del Estado, garantice la independencia judicial y de las fuerzas de seguridad, cumpla las recomendaciones del GRECO contra la corrupción, refuerce la protección de denunciantes y cese cualquier ataque a jueces, fiscales o medios de comunicación.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Condenar cualquier conducta de acoso, abuso o trato vejatorio contra las mujeres... 2. Respetar la sentencia condenatoria dictada contra el Fiscal General del Estado... 6. Respetar escrupulosamente la separación de poderes, cesando de inmediato cualquier actuación o manifestación dirigida a desacreditar a jueces, fiscales, fuerzas de seguridad o medios de comunicación.",
+   "votacion": "leg15-s159-20260212-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-17",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la protección de la dignidad de las mujeres y la seguridad ciudadana en el espacio público.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se tramite una ley orgánica orientada a proteger la dignidad de las mujeres y la seguridad ciudadana en el espacio público.",
+   "texto_votado": "",
+   "votacion": "leg15-s160-20260217-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-18",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para la defensa de la libertad de información y expresión.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar el derecho a la libertad de información, expresión y opinión y el trabajo periodístico sin censura; defender los medios públicos de comunicación; reconocer la dimensión machista del acoso digital contra periodistas; revisar la publicidad institucional para que no financie medios que difundan odio; reforzar la responsabilidad de las plataformas digitales frente al acoso a periodistas (incluidos los deepfakes); e impulsar infraestructuras digitales públicas seguras y plurales.",
+   "texto_votado": "El Congreso insta al Gobierno a: 1. Apoyar el derecho a la libertad de información, de expresión y de opinión, y el desarrollo de un trabajo profesional periodístico libre y sin censura. 2. Defender los medios públicos de comunicación como pilar fundamental de la democracia. 3. Reconocer y visibilizar la dimensión específicamente machista de muchas de las campañas de acoso, hostigamiento y violencia digital dirigidas contra mujeres periodistas y comunicadoras... 4. En el marco de la reforma de la Ley de Publicidad Institucional, revisar los criterios de asignación de la misma... 5. Reforzar...",
+   "votacion": "leg15-s166-20260318-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-15",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre el reconocimiento de las víctimas del Patronato de Protección a la Mujer. Se vota en los términos de la enmienda transaccional presentada por el Grupo Parlamentario Socialista, el Grupo Parlamentario Republicano y el Grupo Parlamentario Junts per Catalunya.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Reconocer oficialmente como víctimas de la represión franquista a las mujeres internadas en el Patronato de Protección a la Mujer entre 1941 y 1985, modificar la Ley de Memoria Democrática para incluirlas, estudiar una indemnización, elaborar inventarios de documentación y crear un grupo de trabajo con las comunidades autónomas para la verdad, justicia y reparación.",
+   "texto_votado": "1. Reconocer oficialmente, en el ámbito jurídico y administrativo, como víctimas de la represión ejercida durante la dictadura franquista y sus estructuras institucionales, a las mujeres que fueron internadas en centros dependientes del Patronato de Protección a la Mujer desde su creación el 6 de noviembre de 1941 hasta su disolución definitiva el 1 de agosto de 1985, reconociendo expresamente que dicho Patronato constituyó un instrumento de represión de género y una estructura propia del nacionalcatolicismo...",
+   "votacion": "leg15-s172-20260415-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-22",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica respaldar que España siga impulsando, dentro de la cooperación internacional y la estrategia de cooperación feminista, medidas contra el matrimonio forzado a nivel global: campañas de sensibilización, apoyo a víctimas, permanencia escolar de niñas y promoción de acciones en Naciones Unidas para erradicar esta práctica.",
+   "texto_votado": "1. Seguir promoviendo en la cooperación española, y especialmente en el marco de la estrategia de cooperación feminista, medidas transversales y coordinadas que aborden de forma integral esta forma de violencia... 2. Seguir impulsando medidas jurídicas y políticas integrales que aborden las causas fundamentales del matrimonio forzado... 4. Seguir promoviendo en Naciones Unidas, y en especial en el Consejo de Derechos Humanos, la adopción de medidas y acciones para prevenir y erradicar los matrimonios forzados.",
+   "votacion": "leg15-s174-20260422-v008"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-05-28",
+   "iniciativa": "Propuesta de la Comisión Constitucional, de creación de una Subcomisión al objeto de analizar la eventual adopción de medidas legislativas relativas al uso de prendas que cubran totalmente el rostro, como el velo integral femenino, en espacios y establecimientos públicos, así como sus consecuencias.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar la creación de una subcomisión en la Comisión Constitucional para estudiar posibles medidas legislativas sobre el uso de prendas que cubran totalmente el rostro, como el velo integral, en espacios y establecimientos públicos.",
+   "texto_votado": "",
+   "votacion": "leg15-s183-20260528-v015"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-06-16",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, para la modificación de la Ley 16/1983, de 24 de octubre, de creación del Instituto de la Mujer y de determinadas leyes procesales dentro de su ámbito competencial.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se inicie la tramitación parlamentaria de la reforma de la ley del Instituto de la Mujer y de determinadas leyes procesales relacionadas.",
+   "texto_votado": "",
+   "votacion": "leg15-s186-20260616-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la educación afectivo-sexual y emocional en el ámbito educativo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota sí quien apoya impulsar la educación afectivo-sexual y emocional en el ámbito educativo.",
+   "texto_votado": "",
+   "votacion": "leg15-s191-20260625-v014"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-30",
+   "iniciativa": "Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánica de medidas en materia de violencia vicaria, presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí supone rechazar el Proyecto de Ley Orgánica sobre violencia vicaria y devolverlo al Gobierno sin continuar su tramitación.",
+   "texto_votado": "",
+   "votacion": "leg15-s202-20260930-v010"
+  }
+ ]
+}

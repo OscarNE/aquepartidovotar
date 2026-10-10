@@ -163,16 +163,37 @@ Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`) y `textos`
 repetir un texto largo en cada punto. Para una votación que esté en las dos etapas,
 manda la de `puntos-iniciativas`: vio el texto.
 
-Siguientes, en este orden:
+| `preguntas` | `packs/preguntas/<tema>.json` | 2–4 preguntas candidatas por tema, con respuestas, las votaciones en que se apoyan y la división que capturan |
 
-1. **Preguntas**: a partir de temas relevantes, votaciones y (más adelante) programas,
-   proponer preguntas con sus respuestas. Se revisan y pasan a `curated/preguntas/`.
-   **Las preguntas se congelan antes de codificar efectos**, o cada pregunta nueva
-   obliga a recodificar efectos.
-2. **Packs**: por pregunta, juntar de forma determinista las votaciones y los
-   fragmentos de programa relacionados.
-3. **Efectos**: por pregunta, respuesta y partido, a partir del pack, un valor
-   propuesto con citas a las pruebas del pack. Revisión humana → `curated/efectos.csv`.
+`aqpv.significado` junta las dos primeras: para cada votación, la de
+`puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
+
+### De candidata a pregunta del test
+
+```sh
+uv run aqpv packs preguntas     # por tema, las 30 votaciones más útiles (determinista)
+uv run aqpv llm preguntas       # candidatas -> data/proposals/preguntas.jsonl
+                                # y una vista legible: data/proposals/preguntas.md
+uv run aqpv adopt <id> --orden 10   # copia una a data/curated/preguntas/<id>.toml
+```
+
+Un pack elige, entre las votaciones útiles del tema (no procedimentales, relevancia
+media o alta, con significado conocido), primero las del tema principal, luego las de
+relevancia alta, luego las que más dividen a los partidos (el bando menor entre sí y
+no) y luego las más recientes.
+
+`adopt` lo ejecuta una persona: es la decisión de meter la pregunta en el test. Copia
+la candidata con un comentario de procedencia, nunca sobrescribe, y a partir de ahí el
+fichero se edita a mano. Regenerar las candidatas no toca las adoptadas.
+
+**Las preguntas se congelan antes de codificar efectos**, o cada pregunta nueva
+obliga a recodificar.
+
+Siguiente:
+
+1. **Efectos**: por pregunta adoptada, con las votaciones en que se apoya (y más
+   adelante programas), un valor por respuesta y partido con citas. Revisión humana →
+   `curated/efectos.csv`.
 
 ## Actualizar y sacar una versión
 
@@ -184,6 +205,8 @@ uv run aqpv fetch iniciativas
 uv run aqpv clean iniciativas
 uv run aqpv llm temas-votaciones   # solo clasifica lo nuevo o lo cambiado
 uv run aqpv llm puntos-iniciativas
+uv run aqpv packs preguntas
+uv run aqpv llm preguntas
 ```
 
 Y para la web:

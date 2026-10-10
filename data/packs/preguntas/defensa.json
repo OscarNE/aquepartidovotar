@@ -1,0 +1,620 @@
+{
+ "candidatas": 37,
+ "descripcion": "Gasto militar, OTAN, Fuerzas Armadas",
+ "nombre": "Defensa",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "defensa",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España suspenda de forma inmediata el comercio de armas con Israel.",
+   "texto_votado": "2. Efectuar la suspensión inmediata del comercio de armas con Israel;",
+   "votacion": "leg15-s026-20240229-v006"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España promueva en la Unión Europea un embargo total de armas a Israel en todo el territorio comunitario.",
+   "texto_votado": "5. Promover en el seno de la Unión Europea la adopción de un embargo total de armas a Israel en todo el territorio comunitario;",
+   "votacion": "leg15-s026-20240229-v009"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que España cumpla el compromiso con la OTAN de alcanzar en 2030 una inversión en Defensa equivalente al 2% del PIB.",
+   "texto_votado": "Cumplir con el compromiso adquirido con la OTAN de invertir en Defensa hasta llegar al 2 % del PIB en 2030.",
+   "votacion": "leg15-s040-20240523-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica reiterar la condena a la invasión rusa de Ucrania y pedir al Gobierno que envíe la ayuda militar solicitada por los aliados, incluidos sistemas antimisil Patriot, munición de artillería y tanques Leopard.",
+   "texto_votado": "Reiterar la condena de la invasión rusa en Ucrania y enviar la ayuda militar solicitada de acuerdo con nuestros aliados de la Unión Europea, especialmente sistemas de defensa antimisil Patriot, munición de artillería y tanques Leopard.",
+   "votacion": "leg15-s040-20240523-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), en relación con la política general del Gobierno sobre la evolución del gasto militar.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Significa pedir al Gobierno que revoque la compra de material militar por 1.129 millones de euros, suspenda la venta y transito de material militar hacia Israel, revoque las autorizaciones vigentes con empresas israelies y promueva un embargo de armas de la UE a Israel.",
+   "texto_votado": "1. Revocar el acuerdo del Consejo de Ministros de 16 de abril por el que se destinan 1129 Millones de Euros para adquirir material militar. 2. Proceder a la suspension inmediata y efectiva de la compra, venta y transito de cualquier tipo de material militar desde Espana hacia Israel. 3. Proceder a la revocacion inmediata de todas las autorizaciones de contratos de importacion y exportacion de material militar vigentes con el gobierno y las empresas israelies, incluidas sus filiales; 4. Impulsar el establecimiento a nivel europeo de un embargo de armas a Israel.",
+   "votacion": "leg15-s040-20240523-v024"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-23",
+   "iniciativa": "Suspensión de la aplicación del Tratado sobre Fuerzas Armadas Convencionales en Europa, hecho en París el 19 de noviembre de 1990.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": null,
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí aprueba la suspensión de la aplicación del Tratado sobre Fuerzas Armadas Convencionales en Europa.",
+   "texto_votado": "",
+   "votacion": "leg15-s040-20240523-v053"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-23",
+   "iniciativa": "Tratado de cooperación en el ámbito de la defensa entre el Reino de España y la República Francesa, hecho en Barcelona el 19 de enero de 2023.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": null,
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí aprueba el tratado de cooperación en materia de defensa entre España y Francia.",
+   "texto_votado": "",
+   "votacion": "leg15-s040-20240523-v054"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-10-22",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica relativa a la reforma de la Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional, para el envío de ayuda militar al extranjero.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se inicie el trámite de la proposición para reformar la Ley de Defensa Nacional y permitir el envío de ayuda militar al extranjero.",
+   "texto_votado": "",
+   "votacion": "leg15-s069-20241022-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-11-21",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la política del Gobierno acerca de la participación de las Fuerzas Armadas en la preservación de la seguridad y el bienestar de los españoles en los supuestos de grave riesgo, catástrofes y necesidades públicas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de instar al Gobierno a declarar la catástrofe de la gota fría como situación de interés para la Seguridad Nacional, para que el Ejecutivo asuma el mando único y obligue a aportar los medios necesarios.",
+   "texto_votado": "Insta al Gobierno de España a declarar la catástrofe de la gota fría como situación de interés para la Seguridad Nacional al objeto de que el Ejecutivo asuma el mando único, obligando a las autoridades competentes a aportar los medios humanos y materiales necesarios para paliar los efectos provocados por la catástrofe y permitir a los ciudadanos afectados volver a la normalidad a la mayor brevedad posible.",
+   "votacion": "leg15-s079-20241121-v029"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la posición del Gobierno español ante los anuncios intervencionistas, belicistas, anexionistas y de apoyo a la limpieza étnica de los Estados Unidos de América.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Significa oponerse al fondo de 800.000 millones de euros propuesto por la Comisión Europea para gasto en defensa y compra de armamento.",
+   "texto_votado": "3. Oponerse a la propuesta encabezada por la Presidenta de la Comisión Europea, la Sra. Von Der Leyen de constituir un fondo de 800 000 millones de euros que se destinarán a gastos de defensa y a la compra de armamento.",
+   "votacion": "leg15-s101-20250320-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la posición del Gobierno español ante los anuncios intervencionistas, belicistas, anexionistas y de apoyo a la limpieza étnica de los Estados Unidos de América.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Significa rechazar cualquier aumento del gasto militar por considerar que reduciría los recursos disponibles para políticas sociales e inversiones públicas.",
+   "texto_votado": "4. Renunciar a cualquier aumento del gasto militar, que redundaría en una reducción de los recursos disponibles para destinarlos a políticas sociales o inversiones públicas necesarias.",
+   "votacion": "leg15-s101-20250320-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la posición del Gobierno español ante los anuncios intervencionistas, belicistas, anexionistas y de apoyo a la limpieza étnica de los Estados Unidos de América.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Significa apoyar que España abandone la OTAN y pida su disolución.",
+   "texto_votado": "6. Renunciar a la participación del Estado español en la OTAN, abandonando esta alianza militar y exigiendo su disolución.",
+   "votacion": "leg15-s101-20250320-v011"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nueva programación militar de la defensa y el nuevo concepto de seguridad y defensa del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que el Gobierno elabore y presente al Congreso para su aprobación un plan plurianual de inversiones en Defensa acorde con los compromisos de la UE y la OTAN.",
+   "texto_votado": "Elaborar y presentar al Congreso de los Diputados para su aprobación un plan plurianual de inversiones en materia de Defensa, de acuerdo con los compromisos adquiridos en la Unión Europea y la OTAN, que asegure el cumplimiento de los objetivos establecidos y los que se van a establecer en los próximos meses.",
+   "votacion": "leg15-s103-20250326-v010"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nueva programación militar de la defensa y el nuevo concepto de seguridad y defensa del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica exigir que el Gobierno obtenga el consentimiento previo del Congreso antes de activar la cláusula de escape europea para subir el gasto en Defensa hasta el 1,5% del PIB y antes de comprometerse en materia de Defensa con la UE.",
+   "texto_votado": "Recabar el consentimiento del Congreso de los Diputados con carácter previo a la solicitud de activación de la cláusula de escape nacional para incrementar el gasto en Defensa hasta un 1,5 % del PIB y antes de adquirir ningún compromiso en materia de Defensa con las instituciones europeas.",
+   "votacion": "leg15-s103-20250326-v011"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-05-20",
+   "iniciativa": "Proposición de Ley de los Grupos Parlamentarios Plurinacional SUMAR y Mixto, por la que se reforma la Ley 53/2007, de 28 de diciembre, sobre el control del comercio exterior de material de defensa y de doble uso, introduciendo la figura del embargo y su régimen jurídico.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tramite la reforma de la ley de control del comercio exterior de material de defensa para introducir la figura del embargo.",
+   "texto_votado": "",
+   "votacion": "leg15-s112-20250520-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-06-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre la necesidad de destinar los fondos del plan de rearme a fortalecer la educación pública.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a revocar el plan de rearme militar aprobado sin respaldo parlamentario, no comprometerse a nuevos aumentos del gasto militar en el marco de la OTAN, y destinar esos 10.500 millones de euros a reforzar servicios públicos y políticas sociales, repartiendo al menos la mitad entre las comunidades autónomas según sus competencias.",
+   "texto_votado": "1. Revocar el plan de rearme aprobado sin respaldo parlamentario, no comprometerse a nuevos aumentos del gasto militar en el marco de la OTAN y, en consecuencia, no realizar ulteriores incrementos del gasto militar en ese sentido. 2. Destinar los 10.500 millones de euros de la primera fase del plan de rearme a incrementar la inversión en servicios públicos y políticas sociales, destinando a las Comunidades Autónomas, mediante los diferentes mecanismos de financiación autonómica y foral, al menos la mitad de la cuantía para las inversiones en función de la realidad, necesidades específicas y co",
+   "votacion": "leg15-s118-20250612-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la rendición de cuentas del Plan Industrial y Tecnológico para la Seguridad y la Defensa.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que el Gobierno deba someter a debate y votación en el Congreso el Plan Industrial y Tecnológico para la Seguridad y la Defensa, incluyendo un plan plurianual de inversiones acorde con los compromisos asumidos con la UE y la OTAN.",
+   "texto_votado": "Someter a debate y votación en el Congreso de los Diputados el Plan Industrial y Tecnológico para la Seguridad y la Defensa, incluyendo 'un plan plurianual de inversiones en materia de Defensa, de acuerdo con los compromisos adquiridos en la Unión Europea y la OTAN, que asegure el cumplimiento de los objetivos establecidos y los que se van a establecer en los próximos meses'.",
+   "votacion": "leg15-s124-20250626-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de que el Gobierno apruebe, por real decreto, un embargo integral de armas a Israel.",
+   "texto_votado": "Aprobar en el Consejo de Ministros, vía real decreto, un embargo integral de armas a Israel.",
+   "votacion": "leg15-s136-20251008-v100"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de prohibir sin excepciones toda importación o exportación de material de defensa y de doble uso con Israel.",
+   "texto_votado": "Incluir en el embargo la prohibición de toda importación o exportación de material de defensa y de doble uso, sin permitir excepciones posibles.",
+   "votacion": "leg15-s136-20251008-v101"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de que el embargo incluya expresamente la compra de armamento a empresas españolas o europeas que sean filiales de empresas israelíes.",
+   "texto_votado": "Incluir en el embargo expresamente la compra de armamento a empresas españolas o europeas que sean filiales de empresas israelíes.",
+   "votacion": "leg15-s136-20251008-v102"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de obligar a inspeccionar todos los barcos con origen o destino en Israel, retener la carga de material militar y prohibir el transbordo de ese material en puertos españoles.",
+   "texto_votado": "Incluir en el embargo la obligación de inspección proactiva de todos los barcos que tengan como origen o destino Israel o cualquiera de los países que forman parte de sus rutas comerciales... la carga será retenida.",
+   "votacion": "leg15-s136-20251008-v103"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de incluir el tránsito por las bases de Rota y Morón en el embargo, prohibir contratos con empresas armamentísticas israelíes y romper de inmediato las relaciones diplomáticas, militares, comerciales, tecnológicas, económicas, deportivas y culturales con Israel.",
+   "texto_votado": "Incluir en el embargo cualquier tránsito de material que se haga a través de las bases norteamericanas de Rota y Morón... Realizar una inmediata ruptura de relaciones diplomáticas, militares, comerciales, teconológicas, económicas, deportivas y culturales con el Estado de Israel.",
+   "votacion": "leg15-s136-20251008-v104"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno para abandonar la guerra y el rearme criminal.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que el Congreso inste al Gobierno a convocar un referéndum sobre si España debe permanecer en la OTAN.",
+   "texto_votado": "Convocar un referéndum sobre la permanencia de España en la OTAN.",
+   "votacion": "leg15-s174-20260422-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno para abandonar la guerra y el rearme criminal.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que el Congreso inste al Gobierno a poner fin al Convenio de Cooperación para la Defensa con EE.UU., cesando toda actividad y presencia militar estadounidense en España, incluidas las bases de Rota y Morón.",
+   "texto_votado": "Finalización del Convenio entre el Reino de España y los Estados Unidos de América sobre Cooperación para la Defensa de 1 de diciembre de 1988, para el cese de toda actividad, presencia y operación militar de las fuerzas armadas de los Estados Unidos de América en las bases e instalaciones militares situadas en territorio español, incluidas expresamente la Base Naval de Rota y la Base Aérea de Morón.",
+   "votacion": "leg15-s174-20260422-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno para abandonar la guerra y el rearme criminal.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que el Congreso inste al Gobierno a revertir por completo el aumento del gasto militar realizado en el marco de los acuerdos de la OTAN.",
+   "texto_votado": "Reversión completa del mayor aumento del gasto militar de la historia de nuestro país que ha llevado a cabo el actual gobierno en el marco de los acuerdos OTAN.",
+   "votacion": "leg15-s174-20260422-v011"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno para abandonar la guerra y el rearme criminal.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que el Congreso inste al Gobierno a incorporar en la Constitución española la renuncia expresa de España a la guerra como instrumento de política internacional.",
+   "texto_votado": "Incorporar en la Constitución española la renuncia expresa de nuestro país a la guerra como instrumento de política internacional.",
+   "votacion": "leg15-s174-20260422-v012"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-15",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 5/2005, de 17 de noviembre, de la Defensa Nacional.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que se tramite la propuesta de VOX para modificar la Ley Orgánica de la Defensa Nacional.",
+   "texto_votado": "",
+   "votacion": "leg15-s197-20260915-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la gestión del Ministerio de Defensa durante la reciente crisis en la ciudad de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que cumpla los objetivos de la política de defensa en la crisis de Ceuta, dote de todos los medios necesarios a las Fuerzas Armadas allí desplegadas y que informe con claridad sobre las alertas previas a la crisis y la cadena de mando que las gestionó.",
+   "texto_votado": "1. Cumplir los objetivos de la política de defensa ante la crisis para la Seguridad Nacional declarada en Ceuta... 2. Dotar a las Fuerzas Armadas de todos los medios humanos y materiales necesarios para el cumplimiento de la misión que les ha sido asignada en Ceuta. ... 4. Informar con claridad de todas las alertas recibidas que anticipaban el asalto a la frontera de España con Marruecos, a qué autoridades se les entregó y qué decisiones se tomaron en consecuencia...",
+   "votacion": "leg15-s202-20260930-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la gestión del Ministerio de Defensa durante la reciente crisis en la ciudad de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica otorgar a los militares desplegados en Ceuta la condición de agentes de la autoridad para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección en la ciudad.",
+   "texto_votado": "3. Otorgar el carácter de agentes de la autoridad a los miembros de las Fuerzas Armadas que están interviniendo en Ceuta desde el pasado 30 de julio de 2026 en apoyo de las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección que se están desarrollando en dicha ciudad autónoma con el fin de preservar la seguridad y el bienestar de los ciudadanos.",
+   "votacion": "leg15-s202-20260930-v008"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la gestión del Ministerio de Defensa durante la reciente crisis en la ciudad de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica reconocer la labor de las Fuerzas Armadas en Ceuta y condenar en términos enérgicos los cruces ilegales masivos desde Marruecos como una forma de instrumentalización de la migración irregular y de guerra híbrida contra la integridad territorial de España.",
+   "texto_votado": "Asimismo, el Congreso de los Diputados: 1. Reconoce la extraordinaria labor que están realizando las Fuerzas Armadas en el desempeño de la misión que les ha sido asignada en Ceuta, especialmente a aquellos de sus miembros que han tenido que recibir asistencia hospitalaria. 2. Condena, en los términos más enérgicos, los cruces ilegales masivos a Ceuta desde Marruecos, por tierra y por mar, y la instrumentalización de la migración irregular como herramienta de guerra híbrida contra la integridad territorial de España.",
+   "votacion": "leg15-s202-20260930-v009"
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "candidatas": 130,
+ "descripcion": "Unión Europea, relaciones internacionales, Israel/Palestina, Ucrania, Sáhara",
+ "nombre": "UE y política exterior",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "ue_exterior",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-02-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a impulsar el Gobierno para salvaguardar los intereses del campo español y garantizar la libertad y viabilidad de nuestro sector primario frente a las imposiciones comunitarias y la competencia desleal extranjera.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir al Gobierno que exija en la UE aplicar el Principio de Preferencia Comunitaria en los acuerdos comerciales que afecten al sector primario y que emplee defensas comerciales para proteger la agricultura europea.",
+   "texto_votado": "Exigir en las instancias europeas la recuperación y aplicación del Principio de Preferencia Comunitaria como principio jurídico de alcance general y absoluto en todos los acuerdos comerciales que afecten al sector primario español, así como a emplear defensas comerciales adecuadas para proteger la agricultura europea.",
+   "votacion": "leg15-s023-20240222-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España suspenda sus relaciones diplomáticas con Israel hasta que cese la ofensiva militar sobre Gaza y Cisjordania.",
+   "texto_votado": "1. Proceder a la suspensión de las relaciones diplomáticas con Israel hasta que cese la ofensiva sobre Gaza y Cisjordania;",
+   "votacion": "leg15-s026-20240229-v005"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España suspenda de forma inmediata el comercio de armas con Israel.",
+   "texto_votado": "2. Efectuar la suspensión inmediata del comercio de armas con Israel;",
+   "votacion": "leg15-s026-20240229-v006"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España promueva en la Unión Europea sanciones económicas contra los responsables de los crímenes cometidos en Gaza y Palestina desde el 7 de octubre, incluyendo autoridades israelíes y colonos de asentamientos ilegales.",
+   "texto_votado": "4. Promover en el seno de la Unión Europea la adopción de sanciones económicas ejemplares contra los responsables de los crímenes cometidos en Gaza -y en toda Palestina- desde el 7 de octubre, incluyendo autoridades del gobierno de Israel y colonos de asentamiento ilegales;",
+   "votacion": "leg15-s026-20240229-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España promueva en la Unión Europea un embargo total de armas a Israel en todo el territorio comunitario.",
+   "texto_votado": "5. Promover en el seno de la Unión Europea la adopción de un embargo total de armas a Israel en todo el territorio comunitario;",
+   "votacion": "leg15-s026-20240229-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España promueva la suspensión del Acuerdo de Asociación Estratégica entre la Unión Europea e Israel.",
+   "texto_votado": "6. Promover la suspensión del Acuerdo de Asociación Estratégica entre la Unión Europea e Israel;",
+   "votacion": "leg15-s026-20240229-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-29",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que España respalde la investigación de la Fiscalía de la Corte Penal Internacional sobre los crímenes cometidos en Gaza y Cisjordania desde el 7 de octubre y los procesos de rendición de cuentas de sus responsables.",
+   "texto_votado": "7. Apoyar la investigación por parte de la Fiscalía de la Corte Penal Internacional de los crímenes cometidos en Gaza y Cisjordania desde el 7 de octubre, y los procesos de rendición de cuentas de sus responsables ante la Corte.",
+   "votacion": "leg15-s026-20240229-v011"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí significa apoyar revisar y paralizar en la UE los tratados de libre comercio en tramitación que generan competencia desleal a la producción agrícola española.",
+   "texto_votado": "Revisar, en el marco de la Unión Europea, todos los tratados de Libre Comercio que facilitan la competencia desleal con nuestra producción agrícola, paralizando las negociaciones de los que están en tramitación.",
+   "votacion": "leg15-s029-20240314-v044"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica reiterar la condena a la invasión rusa de Ucrania y pedir al Gobierno que envíe la ayuda militar solicitada por los aliados, incluidos sistemas antimisil Patriot, munición de artillería y tanques Leopard.",
+   "texto_votado": "Reiterar la condena de la invasión rusa en Ucrania y enviar la ayuda militar solicitada de acuerdo con nuestros aliados de la Unión Europea, especialmente sistemas de defensa antimisil Patriot, munición de artillería y tanques Leopard.",
+   "votacion": "leg15-s040-20240523-v008"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica condenar las violaciones de derechos humanos, democracia, libertad y Estado de derecho cometidas por los gobiernos de Cuba, Venezuela y Nicaragua.",
+   "texto_votado": "Condenar las violaciones cometidas en contra de los derechos humanos, la democracia, la libertad y el Estado de derecho por las dictaduras de América Latina, especialmente en Cuba, Venezuela y Nicaragua.",
+   "votacion": "leg15-s040-20240523-v009"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica exigir en los foros internacionales la celebración de elecciones libres y justas en Venezuela con observadores internacionales, condicionando a ello cualquier revisión de sanciones de la UE.",
+   "texto_votado": "Exigir, en todos los foros internacionales que integra España, la celebración de elecciones libres y justas en Venezuela, con presencia de observadores internacionales y condicionando la revisión de sanciones en el marco de la Unión Europea que se han llevado a cabo en estos términos.",
+   "votacion": "leg15-s040-20240523-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-05-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), en relación con la política general del Gobierno sobre la evolución del gasto militar.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Significa pedir al Gobierno que revoque la compra de material militar por 1.129 millones de euros, suspenda la venta y transito de material militar hacia Israel, revoque las autorizaciones vigentes con empresas israelies y promueva un embargo de armas de la UE a Israel.",
+   "texto_votado": "1. Revocar el acuerdo del Consejo de Ministros de 16 de abril por el que se destinan 1129 Millones de Euros para adquirir material militar. 2. Proceder a la suspension inmediata y efectiva de la compra, venta y transito de cualquier tipo de material militar desde Espana hacia Israel. 3. Proceder a la revocacion inmediata de todas las autorizaciones de contratos de importacion y exportacion de material militar vigentes con el gobierno y las empresas israelies, incluidas sus filiales; 4. Impulsar el establecimiento a nivel europeo de un embargo de armas a Israel.",
+   "votacion": "leg15-s040-20240523-v024"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-27",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, para el reconocimiento de la República de Kosovo como Estado soberano por parte del Estado español.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": null,
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno que reconozca a la República de Kosovo como Estado soberano.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a reconocer la República de Kosovo como Estado soberano.",
+   "votacion": "leg15-s052-20240627-v022"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-09-11",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa al reconocimiento de Edmundo González Urrutia como ganador de las elecciones presidenciales celebradas el pasado 28 de julio de 2024 en Venezuela.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": null,
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica que el Congreso reconozca a Edmundo González Urrutia como ganador de las elecciones presidenciales de Venezuela del 28 de julio de 2024.",
+   "texto_votado": "",
+   "votacion": "leg15-s058-20240911-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-12-12",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para que España respalde la investigación de la Fiscalía del Tribunal Penal Internacional y solicite una orden de arresto contra Nicolás Maduro y otros responsables de crímenes de lesa humanidad en Venezuela.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que emita un comunicado público exigiendo a Maduro el cese de la represión y la liberación de los presos políticos en Venezuela.",
+   "texto_votado": "1. Emitir un comunicado público dirigido a Nicolás Maduro, exigiendo el cese inmediato de la represión y la liberación de todos los presos políticos y personas arbitrariamente detenidas.",
+   "votacion": "leg15-s085-20241212-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-12-12",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para que España respalde la investigación de la Fiscalía del Tribunal Penal Internacional y solicite una orden de arresto contra Nicolás Maduro y otros responsables de crímenes de lesa humanidad en Venezuela.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que respalde ante el Tribunal Penal Internacional la petición de una orden de arresto contra Nicolás Maduro y otros responsables de crímenes de lesa humanidad en Venezuela.",
+   "texto_votado": "2. Adherirse a la demanda presentada en 2018 y dirigirse a la Fiscalía del Tribunal Penal Internacional y requerir avances en la Situación Venezuela 1, y solicitar a la Sala de Cuestiones Preliminares del Tribunal Penal Internacional que dicte una orden de arresto contra Nicolás Maduro Moros y otros sospechosos de la perpetración de crímenes de lesa humanidad.",
+   "votacion": "leg15-s085-20241212-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que adoptará el Gobierno para evitar que el Pacto Verde europeo arrase el campo español.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno que denuncie (abandone) el Acuerdo de París sobre el clima.",
+   "texto_votado": "Denunciar el Acuerdo de París, hecho en París el 12 de diciembre de 2015.",
+   "votacion": "leg15-s095-20250226-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a reafirmar el apoyo a Ucrania y fortalecer la relación transatlántica.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí significa reafirmar el compromiso de España con la integridad territorial y soberanía de Ucrania, respaldar que la UE y Ucrania participen en cualquier negociación de paz, defender el vínculo transatlántico con EEUU y Canadá, cumplir los compromisos de inversión en Defensa con la OTAN cuanto antes, y exigir que las decisiones sobre Ucrania, la OTAN o la relación transatlántica se aprueben por mayoría en el Congreso.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Reafirmar el compromiso de España con la integridad territorial y soberanía plena de Ucrania. 2. Defender la implicación de la Unión Europea y de Ucrania en cualquier negociación relativa a acabar con la guerra de agresión rusa. 3. Respaldar la posición de la Unión Europea y defender el vínculo transatlántico... 4. Cumplir con los compromisos adquiridos por España con la Alianza Atlántica relativos a la inversión en Defensa a la mayor brevedad posible. 5. Garantizar que cualquier decisión que afecte a la posición de España en relación con la",
+   "votacion": "leg15-s101-20250320-v005"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la posición del Gobierno español ante los anuncios intervencionistas, belicistas, anexionistas y de apoyo a la limpieza étnica de los Estados Unidos de América.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Significa condenar el anuncio de Trump de tomar el control de Gaza para convertirla en un 'resort' tras desplazar a su población palestina, calificándolo de crimen contra la humanidad.",
+   "texto_votado": "2. Condenar el anuncio de Donald Trump de tomar el control de la Franja de Gaza para convertirla en un resort, después de llevar a cabo una limpieza étnica con el desplazamiento de toda su población palestina a terceros países, lo que constituiría un crimen contra la humanidad.",
+   "votacion": "leg15-s101-20250320-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-08",
+   "iniciativa": "Real Decreto-ley 10/2025, de 23 de septiembre, por el que se adoptan medidas urgentes contra el genocidio en Gaza y de apoyo a la población palestina.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Convalidar el Real Decreto-ley que adopta medidas urgentes frente a lo que el texto califica de genocidio en Gaza y de apoyo a la población palestina.",
+   "texto_votado": "",
+   "votacion": "leg15-s136-20251008-v087"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de que el Gobierno apruebe, por real decreto, un embargo integral de armas a Israel.",
+   "texto_votado": "Aprobar en el Consejo de Ministros, vía real decreto, un embargo integral de armas a Israel.",
+   "votacion": "leg15-s136-20251008-v100"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de prohibir sin excepciones toda importación o exportación de material de defensa y de doble uso con Israel.",
+   "texto_votado": "Incluir en el embargo la prohibición de toda importación o exportación de material de defensa y de doble uso, sin permitir excepciones posibles.",
+   "votacion": "leg15-s136-20251008-v101"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de que el embargo incluya expresamente la compra de armamento a empresas españolas o europeas que sean filiales de empresas israelíes.",
+   "texto_votado": "Incluir en el embargo expresamente la compra de armamento a empresas españolas o europeas que sean filiales de empresas israelíes.",
+   "votacion": "leg15-s136-20251008-v102"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de obligar a inspeccionar todos los barcos con origen o destino en Israel, retener la carga de material militar y prohibir el transbordo de ese material en puertos españoles.",
+   "texto_votado": "Incluir en el embargo la obligación de inspección proactiva de todos los barcos que tengan como origen o destino Israel o cualquiera de los países que forman parte de sus rutas comerciales... la carga será retenida.",
+   "votacion": "leg15-s136-20251008-v103"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de incluir el tránsito por las bases de Rota y Morón en el embargo, prohibir contratos con empresas armamentísticas israelíes y romper de inmediato las relaciones diplomáticas, militares, comerciales, tecnológicas, económicas, deportivas y culturales con Israel.",
+   "texto_votado": "Incluir en el embargo cualquier tránsito de material que se haga a través de las bases norteamericanas de Rota y Morón... Realizar una inmediata ruptura de relaciones diplomáticas, militares, comerciales, teconológicas, económicas, deportivas y culturales con el Estado de Israel.",
+   "votacion": "leg15-s136-20251008-v104"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de exigir la expulsión de las selecciones israelíes de competiciones deportivas o artísticas, retirar la representación española si no ocurre, y crear un registro público de empresas vinculadas a Israel para prohibir su participación en concursos públicos.",
+   "texto_votado": "Exigir la expulsión de las selecciones de Israel de toda competición deportiva o artística internacional en la que participe España y, en caso de que no ocurra, retirar de las mismas a la representación española. Establecer un registro público de empresas españolas o que operan en España que participan directa o indirectamente del sostenimiento de la economía israelí...",
+   "votacion": "leg15-s136-20251008-v106"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la estrategia que desarrollará el Gobierno para garantizar la supervivencia del campo español.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": null,
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir al Gobierno que se oponga a dar trato arancelario preferente a los productos agrícolas procedentes del Sáhara Occidental dentro del acuerdo comercial UE-Marruecos, en cumplimiento de la sentencia del TJUE de 2024.",
+   "texto_votado": "Oponerse a la modificación del Acuerdo de Asociación UE-Marruecos para incluir los cultivos procedentes del Sáhara Occidental con trato arancelario preferente, en cumplimiento de la sentencia del Tribunal de Justicia de la Unión Europea de 4 de octubre de 2024.",
+   "votacion": "leg15-s139-20251016-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar la convalidación del Plan Integral del Gobierno de respuesta a la crisis en Oriente Medio aprobado por decreto-ley.",
+   "texto_votado": "",
+   "votacion": "leg15-s170-20260326-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-10",
+   "iniciativa": "Votación del dictamen de la Proposición de Ley sobre concesión de nacionalidad española a las y los saharauis nacidos bajo la administración española.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar conceder la nacionalidad española a las personas saharauis nacidas bajo la administración española.",
+   "texto_votado": "",
+   "votacion": "leg15-s196-20260910-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-16",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Plurinacional SUMAR, contra las medidas de coerción de Estados Unidos contra Cuba y la defensa del derecho internacional, la soberanía y la paz.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica expresar el rechazo a las medidas arancelarias de la Orden ejecutiva de EE. UU. del 29 de enero de 2026 contra Cuba, reafirmar los principios de la Carta de la ONU frente a las medidas coercitivas unilaterales de EE. UU., seguir exigiendo el levantamiento de dichas medidas contra Cuba, liderar en la UE una posición firme contra medidas contrarias al Derecho Internacional y reforzar la cooperación con Cuba en ámbitos como energía, alimentación y farmacia.",
+   "texto_votado": "El Congreso insta al Gobierno a: 1. Expresar el rechazo a las decisiones arancelarias contenidas en la Orden ejecutiva firmada el pasado 29 de enero por el presidente de los Estados Unidos... 2. Reafirmar el compromiso con los principios de la Carta de las Naciones Unidas... rechazando el uso por Estados Unidos de medidas coercitivas unilaterales... 3. Continuar exigiendo el levantamiento de las medidas coercitivas unilaterales impuestas por los Estados Unidos contra Cuba... 4. Liderar en la Unión Europea y en los organismos multilaterales una posición firme contra todas las medidas que sean c",
+   "votacion": "leg15-s198-20260916-v002"
+  }
+ ]
+}

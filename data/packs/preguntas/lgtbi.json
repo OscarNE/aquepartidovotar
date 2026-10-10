@@ -1,0 +1,180 @@
+{
+ "candidatas": 8,
+ "descripcion": "Ley trans, matrimonio, discriminación",
+ "nombre": "Derechos LGTBI",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "lgtbi",
+ "votaciones": [
+  {
+   "aprobada": true,
+   "fecha": "2024-06-20",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre un Acuerdo de País contra los Discursos de Odio.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías.",
+   "texto_votado": "Impulsar, con el mayor consenso posible, junto a las fuerzas políticas con representación parlamentaria, las administraciones públicas y las organizaciones de la sociedad civil, la adopción de un Acuerdo de País contra los Discursos de Odio, con el objetivo de erradicar la discriminación que sufren las minorías y colectivos vulnerables.",
+   "votacion": "leg15-s049-20240620-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-10-10",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno en materia de educación.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar el derecho de los padres a elegir la educación de sus hijos, evitando el adoctrinamiento ideológico, lingüístico o afectivo-sexual, garantizando el acceso a la educación diferenciada y la enseñanza en español.",
+   "texto_votado": "Garantizar el derecho de los padres a elegir la educación de sus hijos adoptando las medidas necesarias para evitar: - Imposiciones y adoctrinamientos de ningún tipo: ideológicos, lingüísticos o afectivo-sexuales. - Limitaciones en el acceso a centros de educación diferenciada o educación especial. - La exclusión del español en el sistema educativo.",
+   "votacion": "leg15-s066-20241010-v013"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-19",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, relativa a la condena de la prohibición de la marcha del orgullo LGTBI en Hungría y en defensa de los derechos humanos.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa condenar la prohibición de la marcha del Orgullo LGTBI en Hungría, exigir al Gobierno húngaro que respete los derechos de reunión y expresión de las personas LGTBI, instar a la UE a activar mecanismos de sanción por vulneración del Estado de Derecho, reforzar el apoyo a organizaciones LGTBI amenazadas y defender el liderazgo de España en la promoción de estos derechos a nivel internacional.",
+   "texto_votado": "1. Condenar firmemente la prohibición de la marcha del Orgullo LGTBI en Hungría y cualquier otra medida que limite los derechos fundamentales y libertades públicas. 2. Exigir al Gobierno de Hungría que respete los derechos de reunión, manifestación y expresión de las personas LGTBI... 3. Instar a las instituciones europeas a adoptar medidas contundentes contra el Gobierno húngaro, incluyendo la activación de mecanismos de sanción... 4. Reforzar el apoyo a las organizaciones de la sociedad civil que defienden los derechos LGTBI... 5. Promover iniciativas en el seno de la UE... 6. Continuar defe",
+   "votacion": "leg15-s121-20250619-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-24",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar que se tramite una reforma del Código Penal para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual o identidad de género.",
+   "texto_votado": "",
+   "votacion": "leg15-s122-20250624-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la educación afectivo-sexual y emocional en el ámbito educativo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota sí quien apoya impulsar la educación afectivo-sexual y emocional en el ámbito educativo.",
+   "texto_votado": "",
+   "votacion": "leg15-s191-20260625-v014"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Micó Micó), sobre el apoyo a las víctimas de las pseudoterapias de conversión contra las personas LGTBIQ+.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa respaldar una estrategia estatal integral contra las pseudoterapias de conversión dirigidas a personas LGTBIQ+, incluyendo reparación y ayudas a las víctimas, protocolos de detección en los ámbitos sanitario, educativo y social, formación de profesionales, refuerzo de la inspección sobre centros educativos y entidades que reciben financiación pública, y prohibición de la promoción y difusión de estas prácticas, también en internet.",
+   "texto_votado": "1. Garantizar a las víctimas y supervivientes el derecho a una reparación integral, incluyendo asistencia psicológica especializada, asesoramiento jurídico gratuito, acompañamiento social, medidas de apoyo a la autonomía personal y recursos específicos de protección. (...) 7. Reforzar los mecanismos de inspección, supervisión y control sobre centros educativos, entidades sociales, organizaciones religiosas, fundaciones y cualquier otra entidad que reciba financiación pública...",
+   "votacion": "leg15-s191-20260625-v015"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota sí quien apoya penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+   "texto_votado": "",
+   "votacion": "leg15-s191-20260625-v021"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota sí quien apoya, en su conjunto, penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+   "texto_votado": "",
+   "votacion": "leg15-s191-20260625-v022"
+  }
+ ]
+}

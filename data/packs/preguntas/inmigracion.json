@@ -1,0 +1,620 @@
+{
+ "candidatas": 76,
+ "descripcion": "Fronteras, regularización, asilo, menores no acompañados",
+ "nombre": "Inmigración",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "inmigracion",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-07-23",
+   "iniciativa": "Proposición de Ley de los Grupos Parlamentarios Socialista, Plurinacional SUMAR y Mixto, de modificación de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Permite iniciar la tramitación parlamentaria de la reforma de la ley de extranjería para modificar los derechos y libertades de los extranjeros en España y su integración social.",
+   "texto_votado": "",
+   "votacion": "leg15-s056-20240723-v063"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-09-10",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario VOX, por la que se modifica el artículo 274 del texto refundido de la Ley General de la Seguridad Social, aprobado por Real Decreto Legislativo 8/2015, de 30 de octubre, para eliminar el subsidio previsto para los menores que no ostenten la nacionalidad española privados de libertad por cumplimiento de medida de internamiento en centro.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica iniciar la tramitación de la propuesta de VOX para eliminar el subsidio de la Seguridad Social a los menores extranjeros internados en centros por cumplimiento de medida de internamiento.",
+   "texto_votado": "",
+   "votacion": "leg15-s057-20240910-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-18",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario VOX, de modificación de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, con el fin de modificar el padrón municipal en los casos de ocupación y de inmigración ilegal.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": null,
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoya modificar la ley de régimen local para restringir el empadronamiento en casos de ocupación de vivienda e inmigración ilegal.",
+   "texto_votado": "",
+   "votacion": "leg15-s092-20250218-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la regularización de personas migrantes.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica aprobar un procedimiento extraordinario para que las personas extranjeras en situación irregular presentes en España antes del 20 de mayo de 2025, incluidas las que han solicitado asilo, puedan obtener una autorización de residencia por circunstancias excepcionales.",
+   "texto_votado": "1. Aprobar, en el plazo de seis meses, mediante Real Decreto o Acuerdo del Consejo de Ministros, un procedimiento e instrucciones para solicitar una autorización de residencia legal por circunstancias excepcionales de carácter extraordinario [...] 2. Contemplar que abarque a todas las personas extranjeras presentes en el territorio español antes de 20/05/2025 e independientemente de su situación administrativa [...] 4. Garantizar que las personas solicitantes de protección internacional podrán acceder a dicha autorización de residencia excepcional sin la obligación de desistir de su solicitud ",
+   "votacion": "leg15-s095-20250226-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para que el Gobierno ejerza de manera efectiva y uniforme sus competencias en materia de inmigración en todo el Estado.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a impedir que se transfieran a comunidades autónomas o entidades locales competencias como los permisos de trabajo y residencia de extranjeros, el asilo o la gestión de los pasos fronterizos, manteniéndolas en manos del Estado (lo que supone oponerse a la cesión de competencias migratorias a Cataluña).",
+   "texto_votado": "Garantizar como competencias no delegables ni transferibles a las administraciones autonómicas o locales, el control sobre los permisos de trabajo y residencia de los extranjeros, así como de las solicitudes de asilo y protección internacional, también de la gestión exclusiva de los pasos fronterizos, siendo estos pilares fundamentales de la política migratoria y de Seguridad Nacional.",
+   "votacion": "leg15-s098-20250313-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las cesiones que acaba de realizar el Gobierno en materia de inmigración y fronteras.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa rechazar el acuerdo entre PSOE y Junts para delegar en Cataluña competencias estatales en materia de inmigración.",
+   "texto_votado": "Rechazar el acuerdo entre PSOE y Junts per Catalunya para delegar las competencias estatales en materia de inmigración en Cataluña en los términos expresados en la proposición de ley registrada por ambos grupos.",
+   "votacion": "leg15-s101-20250320-v014"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las cesiones que acaba de realizar el Gobierno en materia de inmigración y fronteras.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa apoyar que se despliegue de inmediato a Frontex en la ruta migratoria canaria para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado.",
+   "texto_votado": "Pedir el despliegue inmediato de efectivos de Frontex en la ruta canaria para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado en la gestión de la crisis migratoria, incluyendo la recopilación de información sobre redes de tráfico de inmigrantes y la aplicación del Plan de Acción sobre las Rutas del Mediterráneo Occidental y del Atlántico.",
+   "votacion": "leg15-s101-20250320-v016"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-04-10",
+   "iniciativa": "Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban medidas urgentes para la garantía del interés superior de la infancia y adolescencia ante situaciones de contingencias migratorias extraordinarias.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Convalidar el decreto que establece medidas urgentes para proteger el interés superior de menores y adolescentes en situaciones de contingencia migratoria extraordinaria.",
+   "texto_votado": "",
+   "votacion": "leg15-s106-20250410-v015"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-09-16",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, para restringir la regularización de inmigrantes ilegales a través del arraigo.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se tramite la propuesta para restringir la regularización de inmigrantes en situación irregular a través del arraigo.",
+   "texto_votado": "",
+   "votacion": "leg15-s131-20250916-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-09-23",
+   "iniciativa": "Proposición de Ley de los Grupos Parlamentarios Socialista y Junts per Catalunya, Orgánica de delegación en la Comunidad Autónoma de Cataluña de competencias estatales en materia de inmigración.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tramite una ley orgánica que delegue en la Comunidad Autónoma de Cataluña competencias estatales en materia de inmigración.",
+   "texto_votado": "",
+   "votacion": "leg15-s133-20250923-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Significa pedir un sistema de autorizaciones de residencia y trabajo por puntos para inmigrantes, con vías de contratación en origen y migración circular coordinada con las comunidades autónomas.",
+   "texto_votado": "1. Establecer un sistema de autorizaciones temporales de residencia y/o trabajo por puntos, transparente y objetivo, que valore la formación, la experiencia, el idioma y la integración, incorporando vías específicas para la contratación en origen en sectores de difícil cobertura y para la búsqueda de empleo en sectores tensionados, así como un programa de migración circular y contratación temporal coordinado con las comunidades autónomas.",
+   "votacion": "leg15-s142-20251028-v017"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir reformar el Código Penal y la Ley Orgánica del Poder Judicial para perseguir con más dureza el tráfico de migrantes en aguas internacionales.",
+   "texto_votado": "2. Modificar el Código Penal y la Ley Orgánica del Poder Judicial para reforzar la persecución de los delitos de tráfico de migrantes cometidos en aguas internacionales, reforzando la lucha contra las mafias mediante penas agravadas por reincidencia, explotación o pertenencia a organización criminal, y extendiendo la responsabilidad penal a quienes colaboren o faciliten medios para dichas actividades ilícitas.",
+   "votacion": "leg15-s142-20251028-v018"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Significa pedir agilizar los retornos y expulsiones de inmigrantes, incluida la expulsión como regla general ante delitos graves o reincidencia.",
+   "texto_votado": "3. Garantizar retornos y expulsiones rápidos y efectivos mediante la aplicación del futuro Reglamento de Retorno de la UE, la revisión de acuerdos con terceros países para asegurar su cumplimiento y la introducción de consecuencias diplomáticas y/o económicas para quienes lo incumplan, así como establecer la expulsión como regla general ante la comisión de delitos graves o reincidencia dolosa.",
+   "votacion": "leg15-s142-20251028-v019"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir reformar la ley de asilo para agilizar su tramitación, dotarla de más medios y reforzar los controles antifraude.",
+   "texto_votado": "5. Modificar la Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria, para establecer un sistema ágil, riguroso y eficaz, dotando de más medios y personal a las oficinas que tramitan las solicitudes, para acelerar los plazos de resolución y evitar posibles fraudes en el acceso a la protección internacional.",
+   "votacion": "leg15-s142-20251028-v021"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir determinar en un máximo de 72 horas la edad de quienes llegan declarándose menores extranjeros no acompañados y tipificar penalmente el fraude de edad.",
+   "texto_votado": "6. Garantizar la determinación de edad en un máximo de 72 horas de aquellas personas que lleguen de forma irregular declarándose menores extranjeros no acompañados, así como promover el retorno y la reunificación familiar de los menores mediante acuerdos de colaboración con los países de origen, tipificando penalmente el fraude de edad.",
+   "votacion": "leg15-s142-20251028-v022"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir endurecer los requisitos para obtener la nacionalidad española, vinculándola a un compromiso con la historia, lengua y valores de España.",
+   "texto_votado": "9. Reformar el régimen de concesión de la nacionalidad española para que deje de ser un mero trámite administrativo y se convierta en un reconocimiento al compromiso real con España, su historia, su lengua y sus valores.",
+   "votacion": "leg15-s142-20251028-v025"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-02-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en la Unión Europea.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno que garantice que se ejecuten de forma efectiva las órdenes de expulsión de extranjeros de terceros países sin derecho a permanecer en España.",
+   "texto_votado": "Garantizar la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en España.",
+   "votacion": "leg15-s164-20260226-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en la Unión Europea.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir reforzar la cooperación entre autoridades judiciales y las Fuerzas y Cuerpos de Seguridad del Estado para reducir los plazos administrativos y judiciales de los procedimientos de expulsión de extranjeros.",
+   "texto_votado": "Reforzar la cooperación judicial con las Fuerzas y Cuerpos de Seguridad del Estado y otras autoridades competentes con el objetivo de reducir los plazos administrativos y judiciales de los procedimientos de expulsión, evitando dilaciones indebidas.",
+   "votacion": "leg15-s164-20260226-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-02-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en la Unión Europea.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir revisar los acuerdos con países de origen y tránsito de inmigración irregular, introduciendo consecuencias diplomáticas o económicas para los que los incumplan.",
+   "texto_votado": "Impulsar la revisión de acuerdos con países de origen y tránsito de inmigración ilegal para asegurar su cumplimiento, introduciendo para quienes los incumplan consecuencias diplomáticas y/o económicas.",
+   "votacion": "leg15-s164-20260226-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en la Unión Europea.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir reforzar los medios humanos y tecnológicos de las Fuerzas y Cuerpos de Seguridad del Estado, en cooperación con Frontex, para prevenir la inmigración ilegal mediante la integración de sistemas marítimos, aéreos y satelitales.",
+   "texto_votado": "Reforzar los medios humanos y tecnológicos de las Fuerzas y Cuerpos de Seguridad del Estado, en cooperación operativa con Frontex como fuerza de apoyo, mediante la integración e interoperabilidad de sistemas marítimos, aéreos y satelitales, para prevenir la inmigración ilegal.",
+   "votacion": "leg15-s164-20260226-v008"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-18",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la política en materia de migración del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que el Gobierno renuncie al proyecto de regularización masiva de inmigrantes sin requisitos, ejecute de forma efectiva las órdenes de retorno, revise los acuerdos migratorios con terceros países y garantice la expulsión de extranjeros que cometan delitos graves o sean reincidentes.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Renunciar con carácter inmediato al proyecto normativo de regularización masiva que carece de requisitos, por ir en contra de los principios europeos y de los objetivos fijados en el Pacto Europeo de Migración y Asilo. 2. Ejecutar de manera efectiva las órdenes de retorno de acuerdo con la normativa vigente, revisar los acuerdos en materia migratoria con terceros países para asegurar su cumplimiento, así como garantizar la expulsión de extranjeros ante la comisión de delitos graves o reincidentes.",
+   "votacion": "leg15-s166-20260318-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al establecimiento del principio de prioridad nacional en las prestaciones públicas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que el acceso a ayudas, subvenciones, prestaciones públicas y vivienda protegida o alquiler social se rija por un principio de 'prioridad nacional', favoreciendo a quienes tengan mayor arraigo en España (empadronamiento, cotización, familiares de primer grado) frente a los extranjeros, y excluyendo de prestaciones y servicios sociales estructurales a quienes estén en situación irregular, salvo urgencia vital.",
+   "texto_votado": "1. Promover que el acceso a todas las ayudas, subvenciones y prestaciones públicas esté inspirado en el principio de prioridad nacional... c. La exclusión del acceso a prestaciones y servicios sociales estructurales a quienes se encuentren en situación irregular, limitando su acceso exclusivamente a supuestos de urgencia vital. 2. Establecer, en colaboración con las Comunidades autónomas, un sistema de acceso a vivienda protegida y alquiler social inspirado en el principio de prioridad nacional... 3. Promover la derogación o modificación de toda normativa que dificulte la consecución efectiva ",
+   "votacion": "leg15-s191-20260625-v013"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-10",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para una respuesta de Estado ante la crisis de seguridad nacional en Ceuta y para garantizar el futuro de Ceuta y Melilla.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa respaldar un plan integral del PP para Ceuta y Melilla: declarar la crisis migratoria como asunto de Seguridad Nacional, activar de inmediato retornos y expulsiones de quienes entraron ilegalmente, endurecer la relación con Marruecos, reforzar la frontera con infraestructuras, medios y reformas legales, pedir a la UE un estatus especial para Ceuta y Melilla, aprobar un plan de reactivación económica, y otorgar a las Fuerzas Armadas desplegadas en Ceuta la condición de agentes de la autoridad.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Declarar una situación de interés para la Seguridad Nacional... 2. Activar de manera inmediata los procedimientos legalmente previstos para el retorno voluntario o la expulsión de todos aquellos que accedieron ilegalmente a nuestro país... [...] 8. Otorgar, con efectos inmediatos, el carácter de agentes de la autoridad a los miembros de las Fuerzas Armadas que desde el 30 de julio intervienen en Ceuta en apoyo de las Fuerzas y Cuerpos de Seguridad del Estado en operaciones de vigilancia y protección...",
+   "votacion": "leg15-s196-20260910-v004"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-16",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al cumplimiento del Acuerdo entre el Reino de España y el Reino de Marruecos sobre la cooperación en el ámbito de la prevención de la emigración ilegal de menores no acompañados, su protección y su retorno concertado, hecho en Rabat el 6 de marzo de 2007, y al rechazo a su reparto por el territorio nacional ante la invasión inmigratoria de Marruecos sobre Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno que aplique el acuerdo España-Marruecos de 2007 para retornar a Marruecos a todos los menores extranjeros no acompañados llegados a Ceuta y que se paralice de inmediato cualquier traslado o reparto de esos menores por el resto de España mientras se resuelven las pruebas de edad y los expedientes de devolución.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a adoptar las siguientes medidas: 1. Cumplir el Acuerdo entre el Reino de España y el Reino de Marruecos... facilitando así el retorno de todos los Menores Extranjeros No Acompañados a sus países de origen... 2. Paralizar de forma inmediata cualquier reparto de menores extranjeros no acompañados por el territorio nacional, no procediendo, bajo ningún concepto, al traslado de menor alguno actualmente presente en Ceuta mientras no hayan concluido las pruebas de determinación de la edad y los correspondientes expedientes individualizados de devolució",
+   "votacion": "leg15-s198-20260916-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para revertir la situación de inseguridad ocasionada por la invasión en Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica declarar al Gobierno culpable de la crisis de Ceuta, reafirmar la soberanía española sobre Ceuta, Melilla y otros territorios del norte de África, exigir la devolución inmediata de quienes entraron de forma ilegal, reforzar las fronteras con Fuerzas Armadas y Cuerpos de Seguridad, y suspender o revisar los acuerdos y el Tratado de Amistad con Marruecos.",
+   "texto_votado": "1. Declara que el Gobierno de España es el culpable de las consecuencias directamente derivadas de su decisión de permitir su permanencia en territorio nacional... 1. Efectuar la devolución inmediata a territorio marroquí de todos los individuos que invadieron la ciudad española de Ceuta los días 30 de julio y sucesivos.",
+   "votacion": "leg15-s198-20260916-v010"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la crisis que atraviesa la Ciudad Autónoma de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno reforzar de forma inmediata y permanente la presencia policial, de la Guardia Civil y, si es necesario, de las Fuerzas Armadas en Ceuta, con más medios y dispositivos de seguridad en calles, colegios y espacios públicos.",
+   "texto_votado": "1. Reforzar de forma inmediata y permanente la presencia de la Policía Nacional, la Guardia Civil y, mientras resulte necesario, las Fuerzas Armadas en Ceuta, dotándolas de los efectivos, medios materiales, alojamientos, dietas y condiciones adecuadas para proteger la frontera, garantizar el orden público y recuperar la normalidad; así como establecer dispositivos especiales de seguridad en calles, espacios públicos, centros educativos, sus accesos y los itinerarios cotidianos de escolares, mujeres y menores.",
+   "votacion": "leg15-s198-20260916-v012"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la crisis que atraviesa la Ciudad Autónoma de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno acelerar las devoluciones y retornos de quienes entraron ilegalmente en Ceuta y priorizar, para los menores extranjeros no acompañados, su identificación y el retorno a su entorno familiar o a los servicios de protección de su país de origen.",
+   "texto_votado": "2. Adoptar cuantas medidas sean necesarias para hacer efectivo el retorno o la devolución de quienes entraron ilegalmente en Ceuta... En el caso de los menores extranjeros no acompañados, priorizar su identificación, la determinación de su edad y la localización de sus familias para proceder, atendiendo a su interés superior, a su retorno al entorno familiar o a su entrega a los servicios de protección de su país de origen.",
+   "votacion": "leg15-s198-20260916-v013"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-30",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para garantizar la correcta implementación del Pacto Europeo sobre Migración y Asilo en España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí significa instar al Gobierno a acelerar la adaptación legal del Pacto Europeo de Migración y Asilo, reforzar recursos humanos, materiales y tecnológicos para el control fronterizo, el triaje y los procedimientos de asilo y retorno, informar a las Cortes sobre su implementación, coordinarse con otras administraciones y apoyar el Reglamento europeo de Retornos.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Tramitar, con carácter urgente, todas las reformas legislativas y reglamentarias necesarias para completar la adaptación del Pacto Europeo sobre Migración y Asilo al ordenamiento jurídico español. 2. Remitir a las Cortes Generales un informe detallado sobre el grado de ejecución del Plan Nacional de Implementación... 3. Reforzar de manera inmediata los recursos humanos, materiales y tecnológicos destinados a la aplicación del Pacto... 5. Garantizar de forma inmediata que se dispone de los recursos... para la aplicación efectiva del procedimi",
+   "votacion": "leg15-s202-20260930-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas adoptadas en relación con la situación de interés para la seguridad nacional en la ciudad de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": null,
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno la expulsión inmediata de inmigrantes irregulares, cambios legales para facilitar devoluciones, el retorno de menores no acompañados a sus países y el fin de su reparto por España, una auditoría de los costes de la crisis, la suspensión del Tratado de Amistad con Marruecos, revisar las relaciones bilaterales y exigir a Marruecos que acepte las devoluciones, además de reforzar las Fuerzas Armadas y de seguridad en Ceuta y Melilla.",
+   "texto_votado": "1. Proceder a la expulsión inmediata de cualquier inmigrante que entre o se encuentre ilegalmente en territorio nacional. 2. Promover la modificación de la Ley Orgánica 4/2000... 6. Promover inmediatamente la suspensión del Tratado de Amistad, Buena Vecindad y Cooperación entre el Reino de España y el Reino de Marruecos... 9. Reforzar de forma permanente las Fuerzas Armadas y todas las FCSE en Ceuta y Melilla...",
+   "votacion": "leg15-s202-20260930-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la gestión del Ministerio de Defensa durante la reciente crisis en la ciudad de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": null,
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica reconocer la labor de las Fuerzas Armadas en Ceuta y condenar en términos enérgicos los cruces ilegales masivos desde Marruecos como una forma de instrumentalización de la migración irregular y de guerra híbrida contra la integridad territorial de España.",
+   "texto_votado": "Asimismo, el Congreso de los Diputados: 1. Reconoce la extraordinaria labor que están realizando las Fuerzas Armadas en el desempeño de la misión que les ha sido asignada en Ceuta, especialmente a aquellos de sus miembros que han tenido que recibir asistencia hospitalaria. 2. Condena, en los términos más enérgicos, los cruces ilegales masivos a Ceuta desde Marruecos, por tierra y por mar, y la instrumentalización de la migración irregular como herramienta de guerra híbrida contra la integridad territorial de España.",
+   "votacion": "leg15-s202-20260930-v009"
+  }
+ ]
+}

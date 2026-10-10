@@ -70,14 +70,28 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 
 def cmd_llm(args: argparse.Namespace) -> int:
-    from aqpv.stages import puntos_iniciativas, temas_votaciones
+    from aqpv.stages import preguntas, puntos_iniciativas, temas_votaciones
 
     stages = {
         "temas-votaciones": temas_votaciones.run,
         "puntos-iniciativas": puntos_iniciativas.run,
+        "preguntas": preguntas.run,
     }
-    default_batch = {"temas-votaciones": 20, "puntos-iniciativas": 3}[args.stage]
-    return stages[args.stage](args.model, args.limit, args.jobs, args.batch_size or default_batch)
+    batch = args.batch_size or {"temas-votaciones": 20, "puntos-iniciativas": 3}.get(args.stage, 1)
+    model = args.model or ("opus" if args.stage == "preguntas" else "sonnet")
+    return stages[args.stage](model, args.limit, args.jobs, batch)
+
+
+def cmd_adopt(args: argparse.Namespace) -> int:
+    from aqpv.stages import preguntas
+
+    return preguntas.adopt(args.id, args.orden)
+
+
+def cmd_packs(args: argparse.Namespace) -> int:
+    from aqpv import packs
+
+    return packs.run(args.kind)
 
 
 def cmd_release(args: argparse.Namespace) -> int:
@@ -99,9 +113,13 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("source", choices=["congreso", "iniciativas"])
     c.set_defaults(func=cmd_clean)
 
+    k = sub.add_parser("packs", help="contexto para el LLM -> data/packs (determinista)")
+    k.add_argument("kind", choices=["preguntas"])
+    k.set_defaults(func=cmd_packs)
+
     m = sub.add_parser("llm", help="etapas con claude -p -> data/proposals (con caché)")
-    m.add_argument("stage", choices=["temas-votaciones", "puntos-iniciativas"])
-    m.add_argument("--model", default="sonnet")
+    m.add_argument("stage", choices=["temas-votaciones", "puntos-iniciativas", "preguntas"])
+    m.add_argument("--model", help="por defecto sonnet; opus para preguntas")
     m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
     m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
     m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")
@@ -110,6 +128,11 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("release", help="data/curated -> public/data/quiz.json")
     r.add_argument("--version", help="congela una versión en data/release/<versión>/")
     r.set_defaults(func=cmd_release)
+
+    a = sub.add_parser("adopt", help="copia una pregunta candidata a data/curated/preguntas/")
+    a.add_argument("id")
+    a.add_argument("--orden", type=int, default=0, help="posición en el test")
+    a.set_defaults(func=cmd_adopt)
 
     s = sub.add_parser("status", help="qué hay en data/raw")
     s.set_defaults(func=cmd_status)
