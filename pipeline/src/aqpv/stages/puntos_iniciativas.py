@@ -63,23 +63,26 @@ def items() -> list[tuple[str, dict]]:
     return out
 
 
+def validar(temas_validos: set[str]):
+    def validate(entrada: dict, salida: dict) -> str | None:
+        enviadas = {v["votacion"] for v in entrada["votaciones"]}
+        devueltas = [v["votacion"] for v in salida["votaciones"]]
+        if set(devueltas) != enviadas or len(devueltas) != len(enviadas):
+            faltan, sobran = sorted(enviadas - set(devueltas)), sorted(set(devueltas) - enviadas)
+            return f"votaciones distintas de las enviadas (faltan {faltan}, sobran {sobran})"
+        fuera = sorted({t for v in salida["votaciones"] for t in v["temas"]} - temas_validos)
+        return f"temas fuera de la taxonomía: {fuera}" if fuera else None
+
+    return validate
+
+
 def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
     temas = load_temas()
     taxonomy = "\n".join(f"- {t['tema']}: {t['nombre']} — {t['descripcion']}" for t in temas)
     stage = llm.Stage.load("puntos_iniciativas", model, {"temas": taxonomy})
-    its = items()
-    stats = llm.run(stage, its, batch_size=batch_size, jobs=jobs, limit=limit)
-
-    valid = {t["tema"] for t in temas}
-    esperadas = {i: {v["votacion"] for v in x["votaciones"]} for i, x in its}
-    problemas = []
-    for r in llm.Proposals("puntos_iniciativas").records.values():
-        devueltas = {v["votacion"] for v in r["output"]["votaciones"]}
-        if r["id"] in esperadas and devueltas != esperadas[r["id"]]:
-            problemas.append(f"  {r['id']}: votaciones devueltas distintas de las enviadas")
-        for v in r["output"]["votaciones"]:
-            problemas += [f"  {v['votacion']}: tema fuera de la taxonomía: {t!r}"
-                          for t in v["temas"] if t not in valid]  # fmt: skip
-    print("\n".join(problemas))
+    validate = validar({t["tema"] for t in temas})
+    stats = llm.run(
+        stage, items(), batch_size=batch_size, jobs=jobs, limit=limit, validate=validate
+    )
     print(stats)
-    return 1 if stats["lotes_fallidos"] or problemas else 0
+    return 1 if stats["lotes_fallidos"] else 0

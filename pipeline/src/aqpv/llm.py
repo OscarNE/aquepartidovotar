@@ -20,7 +20,7 @@ import os
 import subprocess
 import tempfile
 import threading
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -141,11 +141,23 @@ def run(
     batch_size: int = 20,
     jobs: int = 4,
     limit: int | None = None,
+    validate: Callable[[dict, dict], str | None] | None = None,
     log=print,
 ) -> dict[str, int]:
+    """``validate(entrada, salida)`` devuelve un error o None. Una salida inválida no se
+    guarda (y una ya guardada que no valide cuenta como pendiente): se vuelve a pedir."""
     proposals = Proposals(stage.name)
     prompt_sha = stage.prompt_sha
-    pending = [(i, x, sha(x)) for i, x in items if not proposals.is_current(i, sha(x), prompt_sha)]
+
+    def valid(i, x):
+        r = proposals.records.get(i)
+        return validate is None or r is None or validate(x, r["output"]) is None
+
+    pending = [
+        (i, x, sha(x))
+        for i, x in items
+        if not (proposals.is_current(i, sha(x), prompt_sha) and valid(i, x))
+    ]
     stats = {"total": len(items), "al_dia": len(items) - len(pending), "pendientes": len(pending)}
     if limit is not None:
         pending = pending[:limit]
@@ -155,13 +167,17 @@ def run(
 
     def work(batch):
         outputs, model = call_claude(stage, [{"id": i, **x} for i, x, _ in batch])
-        by_id = {o["id"]: o for o in outputs}
+        by_id = {o["id"]: {k: v for k, v in o.items() if k != "id"} for o in outputs}
         expected = {i for i, _, _ in batch}
         if set(by_id) != expected:
             raise RuntimeError(
                 f"el lote devolvió otros ids: faltan {sorted(expected - set(by_id))}, "
                 f"sobran {sorted(set(by_id) - expected)}"
             )
+        if validate is not None:
+            errors = [f"{i}: {e}" for i, x, _ in batch if (e := validate(x, by_id[i]))]
+            if errors:
+                raise RuntimeError("salida inválida: " + "; ".join(errors))
         now = datetime.now(UTC).isoformat(timespec="seconds")
         proposals.add(
             {
@@ -170,7 +186,7 @@ def run(
                 "prompt_sha": prompt_sha,
                 "model": model,
                 "generated_at": now,
-                "output": {k: v for k, v in by_id[i].items() if k != "id"},
+                "output": by_id[i],
             }
             for i, _, s in batch
         )

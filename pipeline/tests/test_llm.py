@@ -44,3 +44,22 @@ def test_prompt_change_invalidates_everything(stage, fake_claude):
 def test_batch_schema_requires_id(stage):
     item = stage.batch_schema()["properties"]["items"]["items"]
     assert item["required"] == ["id", "x"]
+
+
+def test_invalid_output_is_not_saved_and_is_retried(stage, fake_claude):
+    def validate(entrada, salida):
+        return "mal" if salida["x"] == "MAL" else None
+
+    stats = llm.run(stage, [("a", {"v": "mal"}), ("b", {"v": "ok"})], batch_size=1,
+                    validate=validate, log=lambda *_: None)  # fmt: skip
+    assert stats["lotes_fallidos"] == 1
+    assert set(llm.Proposals("t").records) == {"b"}
+    llm.run(stage, [("a", {"v": "mal"}), ("b", {"v": "ok"})], batch_size=1,
+            validate=validate, log=lambda *_: None)  # fmt: skip
+    assert fake_claude == [["a"], ["b"], ["a"]]
+
+
+def test_saved_record_that_no_longer_validates_is_pending(stage, fake_claude):
+    llm.run(stage, [("a", {"v": "uno"})], log=lambda *_: None)
+    llm.run(stage, [("a", {"v": "uno"})], validate=lambda e, s: "ya no", log=lambda *_: None)
+    assert fake_claude == [["a"], ["a"]]

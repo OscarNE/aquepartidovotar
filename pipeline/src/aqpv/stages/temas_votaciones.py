@@ -30,17 +30,15 @@ def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
     temas = load_temas()
     taxonomy = "\n".join(f"- {t['tema']}: {t['nombre']} — {t['descripcion']}" for t in temas)
     stage = llm.Stage.load("temas_votaciones", model, {"temas": taxonomy})
-    stats = llm.run(stage, items(), batch_size=batch_size, jobs=jobs, limit=limit)
-
     # El esquema no puede listar los ids válidos sin acoplarse a la taxonomía; se valida aquí.
     valid = {t["tema"] for t in temas}
-    bad = [
-        (r["id"], t)
-        for r in llm.Proposals("temas_votaciones").records.values()
-        for t in r["output"]["temas"]
-        if t not in valid
-    ]
-    for vid, t in bad:
-        print(f"  {vid}: tema fuera de la taxonomía: {t!r}")
+
+    def validate(entrada: dict, salida: dict) -> str | None:
+        fuera = sorted(set(salida["temas"]) - valid)
+        return f"temas fuera de la taxonomía: {fuera}" if fuera else None
+
+    stats = llm.run(
+        stage, items(), batch_size=batch_size, jobs=jobs, limit=limit, validate=validate
+    )
     print(stats)
-    return 1 if stats["lotes_fallidos"] or bad else 0
+    return 1 if stats["lotes_fallidos"] else 0
