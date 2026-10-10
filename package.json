@@ -1,0 +1,20 @@
+{
+  "name": "aquepartidovotar",
+  "version": "1.0.0",
+  "description": "Political quiz",
+  "homepage": "https://github.com/OscarNE/aquepartidovotar#readme",
+  "bugs": {
+    "url": "https://github.com/OscarNE/aquepartidovotar/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OscarNE/aquepartidovotar.git"
+  },
+  "license": "ISC",
+  "author": "Oscar y Anton",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

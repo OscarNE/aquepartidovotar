@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Package manager caches
+.pnpm-store/
+.npm/
+.yarn/
+
+# Build output and generated files
+dist/
+build/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.output/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Runtime data and logs
+*.log
+logs/
+pids/
+*.pid
+*.pid.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment files (keep examples trackable)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Editor and OS metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
