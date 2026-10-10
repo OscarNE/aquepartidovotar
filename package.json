@@ -17,6 +17,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
+    "check": "pnpm build",
     "preview": "vite preview"
   },
   "dependencies": {
