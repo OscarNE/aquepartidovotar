@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "temas": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
+    "procedimental": { "type": "boolean" },
+    "relevancia": { "type": "string", "enum": ["alta", "media", "baja"] },
+    "significado_si": { "type": "string" }
+  },
+  "required": ["temas", "procedimental", "relevancia", "significado_si"],
+  "additionalProperties": false
+}

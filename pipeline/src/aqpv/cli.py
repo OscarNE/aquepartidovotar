@@ -1,0 +1,91 @@
+"""Punto de entrada: ``uv run aqpv <etapa> <fuente>``."""
+
+from __future__ import annotations
+
+import argparse
+import sys
+
+from aqpv.http import Http
+from aqpv.raw import RawStore
+
+
+def cmd_fetch(args: argparse.Namespace) -> int:
+    from aqpv.sources import congreso
+
+    if args.source != "congreso":
+        print(f"fuente desconocida: {args.source}", file=sys.stderr)
+        return 2
+    http = Http()
+    try:
+        with RawStore("congreso") as store:
+            print("Diputados:")
+            for key, new in congreso.fetch_diputados(store, http).items():
+                print(f"  {key}: {'captura nueva' if new else 'sin cambios'}")
+            print(f"Votaciones (legislatura {args.leg}):")
+            s = congreso.fetch_votaciones(store, http, leg=args.leg)
+            print(
+                f"{s['dias']} días, {s['votaciones']} votaciones; "
+                f"descargadas ahora: {s['votaciones_nuevas']} votaciones, {s['dias_nuevos']} días."
+            )
+    finally:
+        http.close()
+    return 0
+
+
+def cmd_clean(args: argparse.Namespace) -> int:
+    from aqpv.clean import congreso
+
+    if args.source != "congreso":
+        print(f"fuente desconocida: {args.source}", file=sys.stderr)
+        return 2
+    return congreso.run()
+
+
+def cmd_status(args: argparse.Namespace) -> int:
+    from aqpv.paths import RAW
+
+    for manifest in sorted(RAW.glob("*/manifest.jsonl")):
+        store = RawStore(manifest.parent.name)
+        keys = store.keys()
+        missing = [k for k in keys if not store.is_present(k)]
+        print(f"{manifest.parent.name}: {len(keys)} recursos, {len(missing)} sin fichero en disco")
+    return 0
+
+
+def cmd_llm(args: argparse.Namespace) -> int:
+    from aqpv.stages import temas_votaciones
+
+    stages = {"temas-votaciones": temas_votaciones.run}
+    return stages[args.stage](args.model, args.limit, args.jobs, args.batch_size)
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(prog="aqpv", description=__doc__)
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    f = sub.add_parser("fetch", help="descarga a data/raw (idempotente)")
+    f.add_argument("source", choices=["congreso"])
+    f.add_argument("--leg", default="XV", help="legislatura en romanos (por defecto XV)")
+    f.set_defaults(func=cmd_fetch)
+
+    c = sub.add_parser("clean", help="data/raw -> data/clean (determinista)")
+    c.add_argument("source", choices=["congreso"])
+    c.set_defaults(func=cmd_clean)
+
+    m = sub.add_parser("llm", help="etapas con claude -p -> data/proposals (con caché)")
+    m.add_argument("stage", choices=["temas-votaciones"])
+    m.add_argument("--model", default="sonnet")
+    m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
+    m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
+    m.add_argument("--batch-size", type=int, default=20)
+    m.set_defaults(func=cmd_llm)
+
+    s = sub.add_parser("status", help="qué hay en data/raw")
+    s.set_defaults(func=cmd_status)
+
+    args = p.parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
