@@ -26,7 +26,7 @@ fuentes ─fetch─▶ raw/ ─clean─▶ clean/ ─packs─▶ packs/ ─llm�
 | `data/clean/<fuente>/` | Tablas normalizadas (Parquet) | `aqpv clean`, determinista | No: se regenera |
 | `data/packs/` | Contexto exacto que recibe el LLM por pregunta | determinista | Sí |
 | `data/proposals/` | Salidas del LLM, con hashes de entrada y prompt | `aqpv llm` | Sí |
-| `data/curated/` | Decisiones humanas: partidos, temas, preguntas, posturas | a mano | Sí |
+| `data/curated/` | Decisiones humanas: partidos, temas, preguntas, efectos | a mano | Sí |
 | `data/release/` | Lo que lee la web, versionado | determinista desde curated | Sí |
 
 ### raw: capturas inmutables
@@ -79,9 +79,33 @@ memoria: lo que no esté en la entrada no existe.
 | `alias_diputados.csv` | Nombres de diputado que difieren entre las votaciones y el dataset de diputados |
 | `afiliacion.csv` | Correcciones a mano de a qué partido cuenta el voto de un diputado, por fechas y con fuente |
 | `temas.csv` | Taxonomía de temas |
+| `preguntas/<id>.toml` | Preguntas del test y sus respuestas, con ids estables (ver `preguntas/README.md`) |
+| `efectos.csv` | Cuánto encaja cada respuesta con cada partido, con confianza y pruebas |
+| `pruebas.csv` | Pruebas que no son votaciones del Congreso: programas, declaraciones |
 
-Pendiente: `preguntas` (afirmaciones del test, con id estable separado del texto) y
-`posturas` (partido × pregunta, con pruebas).
+`partidos.csv` decide también qué partidos salen en el test (`en_test`) y cómo se
+muestran (`siglas`, `color`, `descripcion`).
+
+### Efectos: qué significa cada valor
+
+La web es de opción múltiple: cada respuesta suma o resta afinidad a cada partido.
+Una fila de `efectos.csv` es (pregunta, respuesta, partido):
+
+| `valor` | Significa |
+|---|---|
+| `+2` | La respuesta coincide con la posición del partido |
+| `+1` | Coincide en parte, o es compatible con su posición |
+| `0` | Neutra para ese partido, o no consta su posición |
+| `-1` | Se aleja de su posición |
+| `-2` | Es contraria a su posición |
+
+`confianza` es `documentada` (hay pruebas, y entonces `pruebas` no puede estar vacío)
+o `estimada` (deducida sin fuente explícita: la web debe poder decirlo). `pruebas` son
+referencias separadas por `|`: `congreso:<votación>` (se resuelve sola con título,
+fecha, URL y lo que votó el partido) o un id de `pruebas.csv`.
+
+Una fila que falta cuenta como 0. Un borrador puede tener huecos; una versión
+publicada no: cada (pregunta, partido) necesita al menos una fila.
 
 ## Fuentes
 
@@ -117,13 +141,13 @@ la posición queda vacía).
 Siguientes, en este orden:
 
 1. **Preguntas**: a partir de temas relevantes, votaciones y (más adelante) programas,
-   proponer afirmaciones para el test. Se revisan y pasan a `curated/preguntas`.
-   **Las preguntas se congelan antes de asignar posturas**, o cada pregunta nueva
-   obliga a recodificarlo todo.
+   proponer preguntas con sus respuestas. Se revisan y pasan a `curated/preguntas/`.
+   **Las preguntas se congelan antes de codificar efectos**, o cada pregunta nueva
+   obliga a recodificar efectos.
 2. **Packs**: por pregunta, juntar de forma determinista las votaciones y los
    fragmentos de programa relacionados.
-3. **Posturas**: por pregunta y partido, a partir del pack, una postura propuesta con
-   citas a las pruebas del pack. Revisión humana → `curated/posturas`.
+3. **Efectos**: por pregunta, respuesta y partido, a partir del pack, un valor
+   propuesto con citas a las pruebas del pack. Revisión humana → `curated/efectos.csv`.
 
 ## Actualizar y sacar una versión
 
@@ -134,9 +158,23 @@ uv run aqpv clean congreso       # regenera las tablas
 uv run aqpv llm temas-votaciones # solo clasifica lo nuevo o lo cambiado
 ```
 
+Y para la web:
+
+```sh
+uv run aqpv release                    # borrador -> public/data/quiz.json
+uv run aqpv release --version 2026.11  # además congela data/release/2026.11/
+```
+
+`public/data/quiz.json` es **el límite entre el pipeline y la web**: la web no sabe
+nada del pipeline. Formato en `public/data/README.md`. La release añade a cada
+respuesta un campo opcional `evidence` (confianza y fuentes por partido) que el
+validador de la web comprueba. `release` se niega a sobrescribir `quiz.json` si no hay
+preguntas, para no borrar los datos de demostración.
+
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
 proposals (qué dice ahora el LLM) y, tras revisar, curated. Una release congela
-curated en `data/release/<versión>/` con la fecha y los manifiestos usados; el diff de
+`quiz.json` en `data/release/<versión>/` junto a `fuentes.json` (la huella de cada
+manifiesto de raw usado); el diff de
 curated entre dos releases son las notas de la versión.
 
 ## Licencias

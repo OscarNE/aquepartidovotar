@@ -59,6 +59,12 @@ def cmd_llm(args: argparse.Namespace) -> int:
     return stages[args.stage](args.model, args.limit, args.jobs, args.batch_size)
 
 
+def cmd_release(args: argparse.Namespace) -> int:
+    from aqpv import release
+
+    return release.run(args.version)
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="aqpv", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -79,6 +85,10 @@ def main(argv: list[str] | None = None) -> int:
     m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
     m.add_argument("--batch-size", type=int, default=20)
     m.set_defaults(func=cmd_llm)
+
+    r = sub.add_parser("release", help="data/curated -> public/data/quiz.json")
+    r.add_argument("--version", help="congela una versión en data/release/<versión>/")
+    r.set_defaults(func=cmd_release)
 
     s = sub.add_parser("status", help="qué hay en data/raw")
     s.set_defaults(func=cmd_status)

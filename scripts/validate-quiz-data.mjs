@@ -52,6 +52,33 @@ for (const question of data.questions) {
         fail(`effect ${effect} in answer "${answer.id}" is outside the configured range`)
       }
     }
+
+    if (answer.evidence !== undefined) validateEvidence(answer)
+  }
+}
+
+function validateEvidence(answer) {
+  if (!answer.evidence || typeof answer.evidence !== 'object' || Array.isArray(answer.evidence)) {
+    fail(`answer "${answer.id}" evidence must be an object`)
+  }
+  for (const [partyId, entry] of Object.entries(answer.evidence)) {
+    const where = `evidence for party "${partyId}" in answer "${answer.id}"`
+    if (!partyIds.has(partyId)) fail(`${where} references an unknown party`)
+    if (!['documented', 'estimated'].includes(entry?.confidence)) {
+      fail(`${where} must have confidence "documented" or "estimated"`)
+    }
+    if (!Array.isArray(entry.sources)) fail(`${where} must have a sources array`)
+    if (entry.confidence === 'documented' && entry.sources.length === 0) {
+      fail(`${where} is documented but has no sources`)
+    }
+    for (const source of entry.sources) {
+      if (!['vote', 'program', 'statement', 'other'].includes(source?.type)) {
+        fail(`${where} has a source with an unknown type`)
+      }
+      if (typeof source.title !== 'string' || typeof source.url !== 'string') {
+        fail(`${where} has a source without title or url`)
+      }
+    }
   }
 }
 
