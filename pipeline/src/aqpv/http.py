@@ -24,13 +24,20 @@ class Http:
         self._last = 0.0
 
     def get(self, url: str) -> bytes:
+        return self._request("GET", url)
+
+    def post(self, url: str, data: dict[str, str]) -> bytes:
+        # El fragmento (#...) solo sirve para distinguir capturas en el manifiesto.
+        return self._request("POST", url.split("#", 1)[0], data=data)
+
+    def _request(self, method: str, url: str, **kwargs) -> bytes:
         for attempt in range(self.retries + 1):
             wait = self._last + self.min_interval - time.monotonic()
             if wait > 0:
                 time.sleep(wait)
             self._last = time.monotonic()
             try:
-                r = self.client.get(url)
+                r = self.client.request(method, url, **kwargs)
                 if r.status_code < 500:
                     r.raise_for_status()
                     return r.content

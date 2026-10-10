@@ -12,9 +12,8 @@ from aqpv.raw import RawStore
 def cmd_fetch(args: argparse.Namespace) -> int:
     from aqpv.sources import congreso
 
-    if args.source != "congreso":
-        print(f"fuente desconocida: {args.source}", file=sys.stderr)
-        return 2
+    if args.source == "iniciativas":
+        return fetch_iniciativas(args)
     http = Http()
     try:
         with RawStore("congreso") as store:
@@ -32,13 +31,31 @@ def cmd_fetch(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_clean(args: argparse.Namespace) -> int:
-    from aqpv.clean import congreso
+def fetch_iniciativas(args: argparse.Namespace) -> int:
+    from aqpv.sources import congreso, iniciativas
 
-    if args.source != "congreso":
-        print(f"fuente desconocida: {args.source}", file=sys.stderr)
-        return 2
-    return congreso.run()
+    leg = congreso._ROMAN[args.leg]
+    http = Http()
+    try:
+        with RawStore("congreso") as store:
+            print(f"Listados de iniciativas (legislatura {args.leg}):")
+            xs = iniciativas.fetch_listados(store, http, leg, args.leg)
+            ids = sorted({x["id_iniciativa"] for x in xs})
+            print(f"{len(ids)} iniciativas. Fichas y boletines:")
+            s = iniciativas.fetch_fichas_y_boletines(store, http, leg, args.leg, ids)
+            print(
+                f"{s['fichas']} fichas ({s['fichas_nuevas']} nuevas), "
+                f"{s['boletines']} boletines ({s['boletines_nuevos']} nuevos)."
+            )
+    finally:
+        http.close()
+    return 0
+
+
+def cmd_clean(args: argparse.Namespace) -> int:
+    from aqpv.clean import congreso, iniciativas
+
+    return {"congreso": congreso.run, "iniciativas": iniciativas.run}[args.source]()
 
 
 def cmd_status(args: argparse.Namespace) -> int:
@@ -53,10 +70,14 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 
 def cmd_llm(args: argparse.Namespace) -> int:
-    from aqpv.stages import temas_votaciones
+    from aqpv.stages import puntos_iniciativas, temas_votaciones
 
-    stages = {"temas-votaciones": temas_votaciones.run}
-    return stages[args.stage](args.model, args.limit, args.jobs, args.batch_size)
+    stages = {
+        "temas-votaciones": temas_votaciones.run,
+        "puntos-iniciativas": puntos_iniciativas.run,
+    }
+    default_batch = {"temas-votaciones": 20, "puntos-iniciativas": 3}[args.stage]
+    return stages[args.stage](args.model, args.limit, args.jobs, args.batch_size or default_batch)
 
 
 def cmd_release(args: argparse.Namespace) -> int:
@@ -70,20 +91,20 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     f = sub.add_parser("fetch", help="descarga a data/raw (idempotente)")
-    f.add_argument("source", choices=["congreso"])
+    f.add_argument("source", choices=["congreso", "iniciativas"])
     f.add_argument("--leg", default="XV", help="legislatura en romanos (por defecto XV)")
     f.set_defaults(func=cmd_fetch)
 
     c = sub.add_parser("clean", help="data/raw -> data/clean (determinista)")
-    c.add_argument("source", choices=["congreso"])
+    c.add_argument("source", choices=["congreso", "iniciativas"])
     c.set_defaults(func=cmd_clean)
 
     m = sub.add_parser("llm", help="etapas con claude -p -> data/proposals (con caché)")
-    m.add_argument("stage", choices=["temas-votaciones"])
+    m.add_argument("stage", choices=["temas-votaciones", "puntos-iniciativas"])
     m.add_argument("--model", default="sonnet")
     m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
     m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
-    m.add_argument("--batch-size", type=int, default=20)
+    m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")
     m.set_defaults(func=cmd_llm)
 
     r = sub.add_parser("release", help="data/curated -> public/data/quiz.json")

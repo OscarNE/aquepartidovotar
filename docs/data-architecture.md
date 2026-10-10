@@ -76,6 +76,7 @@ memoria: lo que no esté en la entrada no existe.
 | Fichero | Qué decide |
 |---|---|
 | `partidos.csv` | Partidos del test, qué formaciones electorales agrupan y su grupo parlamentario natural |
+| `votacion_iniciativa.csv` | Enlaces votación → iniciativa que no salen solos |
 | `alias_diputados.csv` | Nombres de diputado que difieren entre las votaciones y el dataset de diputados |
 | `afiliacion.csv` | Correcciones a mano de a qué partido cuenta el voto de un diputado, por fechas y con fuente |
 | `temas.csv` | Taxonomía de temas |
@@ -132,11 +133,35 @@ Tablas: `diputados`, `votaciones`, `votos` (uno por diputado y votación) y
 `votos_partido` (recuento por partido, posición mayoritaria y cohesión; en un empate
 la posición queda vacía).
 
+### Iniciativas y BOCG (`aqpv fetch iniciativas`)
+
+Las votaciones por puntos de PNL y mociones solo dicen "Punto 3"; el texto está en el
+Boletín Oficial de las Cortes Generales, serie D. Los datos abiertos del Congreso no
+incluyen PNL ni mociones, así que se usa la web:
+
+1. **Listado** de PNL de Pleno (162/…) y mociones (173/…) del buscador de iniciativas
+   (mutable: se vuelve a pedir).
+2. **Ficha** de cada iniciativa, que enlaza los boletines donde se publicó (inmutable).
+3. **Texto íntegro** en HTML de cada boletín citado (inmutable): de ahí se extrae el
+   bloque de cada expediente (texto presentado, enmiendas, texto aprobado).
+
+`aqpv clean iniciativas` (después de `clean congreso`) enlaza cada votación con su
+iniciativa por tipo, grupo autor y título: exacto, por similitud (≥ 0,9, sin empate) o
+a mano en `curated/votacion_iniciativa.csv` (una votación basta para todos los puntos
+del mismo expediente y día). Lista al final lo que no pudo enlazar.
+
+Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`) y `textos`.
+
 ## Etapas LLM
 
 | Etapa | Entrada | Salida |
 |---|---|---|
 | `temas-votaciones` | `clean/congreso/votaciones` + `curated/temas.csv` | Temas, relevancia, si es procedimental y qué significa votar sí |
+| `puntos-iniciativas` | `clean/iniciativas/*` + votaciones + `curated/temas.csv` | Lo mismo para cada votación de una PNL o moción, con el texto del BOCG; más el texto votado y si es `fiable` |
+
+`puntos-iniciativas` va por iniciativa (todas sus votaciones en un elemento) para no
+repetir un texto largo en cada punto. Para una votación que esté en las dos etapas,
+manda la de `puntos-iniciativas`: vio el texto.
 
 Siguientes, en este orden:
 
@@ -155,7 +180,10 @@ Siguientes, en este orden:
 cd pipeline
 uv run aqpv fetch congreso       # solo baja lo nuevo
 uv run aqpv clean congreso       # regenera las tablas
-uv run aqpv llm temas-votaciones # solo clasifica lo nuevo o lo cambiado
+uv run aqpv fetch iniciativas
+uv run aqpv clean iniciativas
+uv run aqpv llm temas-votaciones   # solo clasifica lo nuevo o lo cambiado
+uv run aqpv llm puntos-iniciativas
 ```
 
 Y para la web:
