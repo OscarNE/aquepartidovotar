@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "title": "Cuestionario político de demostración",
+    "version": "demo-1.0",
+    "status": "dummy-data"
+  },
+  "scoring": {
+    "minEffect": -2,
+    "maxEffect": 2
+  },
+  "parties": [
+    {
+      "id": "brujula",
+      "name": "Partido Brújula",
+      "shortName": "PB",
+      "color": "#1c5f4a",
+      "description": "Perfil ficticio que prioriza el equilibrio presupuestario y reformas graduales."
+    },
+    {
+      "id": "horizonte",
+      "name": "Horizonte Común",
+      "shortName": "HC",
+      "color": "#e96d3f",
+      "description": "Perfil ficticio que prioriza la inversión pública y la protección social."
+    },
+    {
+      "id": "raiz",
+      "name": "Raíz Ciudadana",
+      "shortName": "RC",
+      "color": "#856a3d",
+      "description": "Perfil ficticio que prioriza la continuidad institucional y la proximidad local."
+    },
+    {
+      "id": "puente",
+      "name": "Proyecto Puente",
+      "shortName": "PP",
+      "color": "#4e6f9e",
+      "description": "Perfil ficticio que prioriza acuerdos amplios y soluciones mixtas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "educacion-financiacion",
+      "topic": "Educación",
+      "prompt": "¿Debería reducirse la financiación pública de los colegios concertados?",
+      "context": "Imagina que el presupuesto educativo total no puede aumentar durante los próximos dos años.",
+      "answers": [
+        {
+          "id": "reducir-gasto",
+          "label": "Sí, y usaría el ahorro para reducir el gasto público total",
+          "effects": { "brujula": 2, "horizonte": -2, "raiz": 0, "puente": -1 }
+        },
+        {
+          "id": "trasladar-publica",
+          "label": "Sí, pero trasladaría todo el ahorro a la educación pública",
+          "effects": { "brujula": -1, "horizonte": 2, "raiz": -2, "puente": 1 }
+        },
+        {
+          "id": "mantener",
+          "label": "No, mantendría aproximadamente la financiación actual",
+          "effects": { "brujula": 0, "horizonte": -1, "raiz": 2, "puente": 1 }
+        },
+        {
+          "id": "segun-zona",
+          "label": "Dependería de la oferta pública disponible en cada zona",
+          "effects": { "brujula": 0, "horizonte": 1, "raiz": 1, "puente": 2 }
+        }
+      ]
+    },
+    {
+      "id": "vivienda-prioridad",
+      "topic": "Vivienda",
+      "prompt": "Si solo pudiera aplicarse una medida de vivienda a corto plazo, ¿cuál priorizarías?",
+      "context": "Todas las opciones tendrían un coste público parecido durante la legislatura.",
+      "answers": [
+        {
+          "id": "construccion-publica",
+          "label": "Construir vivienda pública para alquiler asequible",
+          "effects": { "brujula": -1, "horizonte": 2, "raiz": 0, "puente": 1 }
+        },
+        {
+          "id": "suelo-tramites",
+          "label": "Facilitar suelo y trámites para aumentar la oferta privada",
+          "effects": { "brujula": 2, "horizonte": -1, "raiz": 1, "puente": 1 }
+        },
+        {
+          "id": "ayuda-inquilinos",
+          "label": "Dar ayudas directas a hogares con alquiler elevado",
+          "effects": { "brujula": 0, "horizonte": 1, "raiz": 2, "puente": 1 }
+        },
+        {
+          "id": "mezcla",
+          "label": "Combinar oferta pública y privada aunque el avance sea más lento",
+          "effects": { "brujula": 1, "horizonte": 1, "raiz": 0, "puente": 2 }
+        }
+      ]
+    },
+    {
+      "id": "energia-coste",
+      "topic": "Energía",
+      "prompt": "¿Aceptarías una factura energética algo más alta para acelerar la transición a energías limpias?",
+      "context": "La subida sería temporal y tendría ayudas para los hogares con menos ingresos.",
+      "answers": [
+        {
+          "id": "si-prioridad",
+          "label": "Sí, la aceleraría incluso con ese coste",
+          "effects": { "brujula": -1, "horizonte": 2, "raiz": -2, "puente": 1 }
+        },
+        {
+          "id": "solo-garantias",
+          "label": "Sí, pero solo con límites de precio y ayudas garantizadas",
+          "effects": { "brujula": 0, "horizonte": 1, "raiz": 0, "puente": 2 }
+        },
+        {
+          "id": "mantener-ritmo",
+          "label": "No, mantendría el ritmo actual para evitar la subida",
+          "effects": { "brujula": 2, "horizonte": -1, "raiz": 1, "puente": 0 }
+        },
+        {
+          "id": "frenar",
+          "label": "No, frenaría nuevas medidas hasta reducir el precio de la energía",
+          "effects": { "brujula": 1, "horizonte": -2, "raiz": 2, "puente": -1 }
+        }
+      ]
+    },
+    {
+      "id": "impuestos-servicios",
+      "topic": "Fiscalidad",
+      "prompt": "Ante un aumento permanente del gasto sanitario, ¿cómo preferirías financiarlo?",
+      "context": "El aumento de gasto no puede cubrirse únicamente con deuda.",
+      "answers": [
+        {
+          "id": "rentas-altas",
+          "label": "Aumentar principalmente los impuestos a las rentas más altas",
+          "effects": { "brujula": -2, "horizonte": 2, "raiz": -1, "puente": 1 }
+        },
+        {
+          "id": "impuestos-generales",
+          "label": "Repartir una subida moderada entre la mayoría de contribuyentes",
+          "effects": { "brujula": 0, "horizonte": 1, "raiz": 1, "puente": 2 }
+        },
+        {
+          "id": "reasignar",
+          "label": "Reducir otras partidas antes de subir impuestos",
+          "effects": { "brujula": 2, "horizonte": -1, "raiz": 1, "puente": 0 }
+        },
+        {
+          "id": "copago",
+          "label": "Introducir copagos limitados según el nivel de renta",
+          "effects": { "brujula": 1, "horizonte": -2, "raiz": 0, "puente": -1 }
+        }
+      ]
+    },
+    {
+      "id": "territorio-decision",
+      "topic": "Modelo territorial",
+      "prompt": "¿Dónde deberían tomarse la mayoría de decisiones sobre servicios públicos?",
+      "context": "Piensa en educación, sanidad y políticas sociales en conjunto.",
+      "answers": [
+        {
+          "id": "estado",
+          "label": "A nivel estatal, para garantizar normas comunes",
+          "effects": { "brujula": 2, "horizonte": 0, "raiz": 1, "puente": -1 }
+        },
+        {
+          "id": "autonomias",
+          "label": "Principalmente en las comunidades autónomas",
+          "effects": { "brujula": -1, "horizonte": 1, "raiz": 2, "puente": 1 }
+        },
+        {
+          "id": "municipios",
+          "label": "Lo más cerca posible del ámbito municipal",
+          "effects": { "brujula": 0, "horizonte": -1, "raiz": 2, "puente": 1 }
+        },
+        {
+          "id": "compartido",
+          "label": "Con responsabilidades compartidas y evaluadas por resultados",
+          "effects": { "brujula": 1, "horizonte": 1, "raiz": 0, "puente": 2 }
+        }
+      ]
+    }
+  ]
+}
