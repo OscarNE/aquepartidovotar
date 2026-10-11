@@ -1,0 +1,24 @@
+# Modelo de cada etapa LLM. El modelo forma parte de la caché de la etapa
+# (prompt_sha): CAMBIARLO AQUÍ REGENERA TODO LO DE ESA ETAPA en la próxima ejecución.
+# `--model` en la línea de órdenes lo sustituye para una ejecución.
+#
+# Criterio: el modelo más barato que hace bien la tarea, y un modelo distinto cuando
+# uno juzga lo que hizo otro (un modelo tiende a aprobar su propio estilo).
+# El porqué de cada uno: docs/data-architecture.md, "Modelos por etapa".
+
+[etapas]
+temas-votaciones = "sonnet"      # recomendado en la próxima regeneración: haiku
+puntos-iniciativas = "sonnet"
+preguntas = "opus"
+puntuar-preguntas = "sonnet"
+reformular-preguntas = "opus"
+duplicados-preguntas = "sonnet"
+efectos-a = "sonnet"
+efectos-b = "haiku"
+efectos-arbitro = "sonnet"
+
+# Esfuerzo de razonamiento (--effort: low | medium | high | xhigh | max) donde no
+# hace falta el que trae el modelo por defecto. Cambiarlo también regenera la etapa.
+# Haiku 4.5 no lo admite: no le pongas esfuerzo.
+[esfuerzo]
+efectos-a = "low"   # medido: misma codificación en 29 de 30 casillas, -40 % de coste

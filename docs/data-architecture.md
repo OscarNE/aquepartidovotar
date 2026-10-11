@@ -1,0 +1,362 @@
+# Arquitectura de datos
+
+Cómo se obtienen, limpian y procesan los datos del test. El código está en
+`pipeline/` (Python + uv); los datos, en `data/`.
+
+## Principios
+
+1. **Lo determinista y lo que hace el LLM, separados.** Descargar y limpiar dan
+   siempre el mismo resultado; el LLM no. Lo del LLM se guarda, no se recalcula.
+2. **El LLM propone, una persona decide.** Ninguna etapa automática escribe en
+   `data/curated/`. Así regenerar nunca puede borrar trabajo de revisión.
+3. **Todo es idempotente.** Relanzar cualquier etapa sin cambios no descarga, no
+   llama al LLM y no cambia ningún fichero.
+4. **Todo se puede rastrear.** Una postura apunta a sus pruebas; una prueba, a una
+   captura concreta de una fuente (URL, fecha, sha256).
+
+## Capas
+
+```
+fuentes ─fetch─▶ raw/ ─clean─▶ clean/ ─packs─▶ packs/ ─llm─▶ proposals/ ─revisión─▶ curated/ ─build─▶ release/
+```
+
+| Capa | Qué es | Cómo se produce | En git |
+|---|---|---|---|
+| `data/raw/<fuente>/` | Capturas tal cual de cada fuente | `aqpv fetch` | Solo `manifest.jsonl` |
+| `data/clean/<fuente>/` | Tablas normalizadas (Parquet) | `aqpv clean`, determinista | No: se regenera |
+| `data/packs/` | Contexto exacto que recibe el LLM por pregunta | determinista | Sí |
+| `data/proposals/` | Salidas del LLM, con hashes de entrada y prompt | `aqpv llm` | Sí |
+| `data/curated/` | Decisiones humanas: partidos, temas, preguntas, efectos | a mano | Sí |
+| `data/release/` | Lo que lee la web, versionado | determinista desde curated | Sí |
+
+### raw: capturas inmutables
+
+Cada recurso tiene una **clave** estable (`votaciones/leg15/s002/20230919/v001`). El
+manifiesto guarda, por captura, la URL, la fecha, el sha256 y la ruta del fichero
+(`<clave>/<sha256[:16]>.<ext>`).
+
+- **Inmutable** (una votación, la lista de votaciones de un día pasado): se descarga
+  una vez y no se vuelve a pedir.
+- **Mutable** (listas de diputados, webs de partidos): se vuelve a pedir en cada
+  ejecución, y solo se añade una captura si el contenido cambió. Las anteriores se
+  conservan: son el histórico de lo que decía la fuente.
+
+Los ficheros no van en git (pesan). Hay dos formas de tenerlos en un clon nuevo:
+
+- `aqpv fetch` los vuelve a descargar a partir del manifiesto. Lo inmutable sale
+  igual; lo mutable puede haber cambiado, y entonces queda como captura nueva y se ve
+  en el diff del manifiesto.
+- `aqpv raw unpack <raw.tar.xz>` los restaura del archivo de una versión, verificando
+  el sha256 de cada captura contra su manifiesto: así se reproduce una versión exacta.
+
+`aqpv release --version X` empaqueta raw en `data/release/X/raw.tar.xz` (determinista:
+mismo raw, mismo fichero; ~4 MB para la XV legislatura) y dice cómo subirlo como asset
+de la GitHub Release. Ese fichero no va en git. A mano: `aqpv raw pack <fichero>`.
+
+### clean: tablas
+
+Funciones puras de raw. No se versionan porque se regeneran en segundos.
+
+### proposals: salidas del LLM
+
+Una etapa LLM es un directorio `pipeline/prompts/<etapa>/` con `prompt.md` (el system
+prompt) y `schema.json` (la salida de un elemento). Cada registro de
+`data/proposals/<etapa>.jsonl` guarda:
+
+- `input_sha`: hash de la entrada del elemento;
+- `prompt_sha`: hash del prompt ya renderizado (con la taxonomía, etc.), del esquema y
+  del modelo pedido;
+- `model`: el modelo exacto que respondió;
+- `output`.
+
+Un elemento solo vuelve al LLM si cambia su `input_sha` o el `prompt_sha`. Por eso
+relanzar una etapa es gratis, y cambiar el prompt regenera todo lo de esa etapa (y el
+diff de git enseña el efecto del cambio de prompt).
+
+Las llamadas son `claude -p` **sin herramientas, sin MCP, sin configuración del
+usuario y desde un directorio temporal**: el modelo solo ve el prompt y los elementos,
+con salida validada contra el esquema. Ninguna etapa debe pedir al modelo datos de
+memoria: lo que no esté en la entrada no existe.
+
+### curated: decisiones humanas
+
+| Fichero | Qué decide |
+|---|---|
+| `partidos.csv` | Partidos del test, qué formaciones electorales agrupan y su grupo parlamentario natural |
+| `votacion_iniciativa.csv` | Enlaces votación → iniciativa que no salen solos |
+| `alias_diputados.csv` | Nombres de diputado que difieren entre las votaciones y el dataset de diputados |
+| `afiliacion.csv` | Correcciones a mano de a qué partido cuenta el voto de un diputado, por fechas y con fuente |
+| `temas.csv` | Taxonomía de temas |
+| `preguntas/<id>.toml` | Preguntas del test y sus respuestas, con ids estables (ver `preguntas/README.md`) |
+| `efectos.csv` | Cuánto encaja cada respuesta con cada partido, con confianza y pruebas |
+| `pruebas.csv` | Pruebas que no son votaciones del Congreso: programas, declaraciones |
+
+`partidos.csv` decide también qué partidos salen en el test (`en_test`) y cómo se
+muestran (`siglas`, `color`, `descripcion`).
+
+### Partidos y candidaturas
+
+`partidos.csv` lista **partidos parlamentarios**: aquellos cuyos votos y documentos
+son las pruebas. El test compara con **candidaturas** (lo que aparece en la papeleta),
+y no tienen por qué coincidir: para el 29-N, Sumar, IU, Más Madrid y Comuns se
+presentan como Frente Amplio y Podemos podría ir por separado. Los votos de cada
+partido se mantienen separados siempre (Podemos y Sumar han votado distinto); cómo se
+agrupan en candidaturas se decidirá cuando la Junta Electoral las proclame.
+
+### Efectos: qué significa cada valor
+
+La web es de opción múltiple: cada respuesta suma o resta afinidad a cada partido.
+Una fila de `efectos.csv` es (pregunta, respuesta, partido):
+
+| `valor` | Significa |
+|---|---|
+| `+2` | La respuesta coincide con la posición del partido |
+| `+1` | Coincide en parte, o es compatible con su posición |
+| `0` | Neutra para ese partido, o no consta su posición |
+| `-1` | Se aleja de su posición |
+| `-2` | Es contraria a su posición |
+
+`confianza` es `documentada` (hay pruebas, y entonces `pruebas` no puede estar vacío)
+o `estimada` (deducida sin fuente explícita: la web debe poder decirlo). `pruebas` son
+referencias separadas por `|`: `congreso:<votación>` (se resuelve sola con título,
+fecha, URL y lo que votó el partido) o un id de `pruebas.csv`.
+
+Una fila que falta cuenta como 0. Un borrador puede tener huecos; una versión
+publicada no: cada (pregunta, partido) necesita al menos una fila.
+
+## Fuentes
+
+### Congreso (`aqpv fetch congreso`)
+
+- Votaciones del Pleno de la XV legislatura: un JSON por votación.
+- Diputados activos y de baja: formación electoral y periodos en cada grupo.
+- Los ficheros estáticos de congreso.es devuelven 403 a clientes que no se identifican
+  como navegador, así que el cliente usa un User-Agent de navegador y va despacio
+  (0,3 s entre peticiones).
+
+**De grupo a partido.** El voto viene por grupo parlamentario. La regla
+(`pipeline/src/aqpv/clean/congreso.py`):
+
+1. La formación electoral del diputado da el partido (`partidos.csv`).
+2. Solo cuenta si vota desde el grupo natural de ese partido. Quien vota desde el
+   Mixto habiéndose presentado por otra formación (Podemos tras dejar Sumar,
+   Compromís, Ábalos) queda **sin asignar**.
+3. `afiliacion.csv` asigna esos casos a mano, con fuente.
+
+`aqpv clean congreso` lista al final los votos sin asignar: es la lista de revisión.
+
+Tablas: `diputados`, `votaciones`, `votos` (uno por diputado y votación) y
+`votos_partido` (recuento por partido, posición mayoritaria y cohesión; en un empate
+la posición queda vacía).
+
+### Iniciativas y BOCG (`aqpv fetch iniciativas`)
+
+Las votaciones por puntos de PNL y mociones solo dicen "Punto 3"; el texto está en el
+Boletín Oficial de las Cortes Generales, serie D. Los datos abiertos del Congreso no
+incluyen PNL ni mociones, así que se usa la web:
+
+1. **Listado** de PNL de Pleno (162/…) y mociones (173/…) del buscador de iniciativas
+   (mutable: se vuelve a pedir).
+2. **Ficha** de cada iniciativa, que enlaza los boletines donde se publicó (inmutable).
+3. **Texto íntegro** en HTML de cada boletín citado (inmutable): de ahí se extrae el
+   bloque de cada expediente (texto presentado, enmiendas, texto aprobado).
+
+`aqpv clean iniciativas` (después de `clean congreso`) enlaza cada votación con su
+iniciativa por tipo, grupo autor y título: exacto, por similitud (≥ 0,9, sin empate) o
+a mano en `curated/votacion_iniciativa.csv` (una votación basta para todos los puntos
+del mismo expediente y día). Lista al final lo que no pudo enlazar.
+
+Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`) y `textos`.
+
+## Etapas LLM
+
+### Caché de prompts
+
+La API cachea por **prefijo**: lo que se repite al principio de varias llamadas se cobra
+a ~0,1x (medido con `claude -p`: la segunda llamada con el mismo system prompt de 13.000
+tokens costó 12 veces menos). `claude -p` pone un punto de caché al final del system
+prompt y otro al final de la conversación; **no** pone ninguno intermedio (medido: con
+"genérico + partido A" cacheado, "genérico + partido B" no reutiliza el genérico). Así
+se reparte cada llamada (`pipeline/src/aqpv/llm.py`):
+
+| Parte | Va en | Se cachea |
+|---|---|---|
+| Instrucciones de la etapa (`prompt.md`) | principio del system prompt | sí, en todas las llamadas de la etapa |
+| Lo que comparten varios elementos (`_contexto`: el pack de un tema; mañana, el programa de un partido) | final del system prompt | sí, entre los elementos con el mismo contexto |
+| Lo propio de cada elemento | el mensaje | no |
+
+El ejecutor manda juntos los elementos con el mismo `_contexto` y lanza **primero un
+lote por contexto** (escribe la caché) y después el resto en paralelo (la lee); lanzar
+todo a la vez haría que cada llamada escribiera la suya. Al terminar informa de qué
+parte de la entrada se leyó de caché y del coste estimado.
+
+El esquema por partido ("instrucciones + programa del partido A" cacheado, y las 31
+preguntas contra él) es para los programas del 29-N: ahí el contexto por partido es
+grande y lo usan todas las preguntas. Para votaciones no compensa: las de una pregunta
+ocupan poco y partir por partido multiplicaría las llamadas por 10.
+
+### Modelos por etapa
+
+`pipeline/modelos.toml` fija el modelo (y, si hace falta, el esfuerzo) de cada etapa.
+**El modelo forma parte de la caché de la etapa: cambiarlo regenera todo lo de esa
+etapa.** Criterio: el más barato que hace bien la tarea, y un modelo distinto cuando uno
+juzga lo que hizo otro.
+
+| Etapa | Modelo | Por qué |
+|---|---|---|
+| `temas-votaciones` | Sonnet (→ **Haiku** en la próxima regeneración) | Clasificar títulos cortos en una taxonomía cerrada es lo que Haiku hace bien, y sus fallos se amortiguan: en PNL y mociones manda `puntos-iniciativas`, y los packs solo usan votaciones útiles. No se cambia ya porque regeneraría 2.175 clasificaciones hechas |
+| `puntos-iniciativas` | Sonnet | Lee boletines de hasta 40.000 caracteres con enmiendas y traducciones, y tiene que saber qué texto se votó y con qué numeración: comprensión larga y con trampas, donde Haiku fallaría más en `fiable` |
+| `preguntas` | Opus | Diseñar preguntas neutrales que dividan a los partidos es la tarea más delicada y creativa del pipeline, y son solo 20 llamadas |
+| `puntuar-preguntas` | Sonnet | Aplicar una rúbrica es más fácil que escribir, y conviene que el juez NO sea el modelo que redactó (Opus): un modelo tiende a aprobar su propio estilo |
+| `reformular-preguntas` | Opus | Reescribir con restricciones de neutralidad; pocas llamadas (solo las suspendidas) |
+| `duplicados-preguntas` | Sonnet | Una sola llamada: el coste es despreciable y agrupar mal tira preguntas buenas |
+| `efectos-a` | Sonnet, esfuerzo bajo | Traducir posiciones de voto a -2..+2 es sencillo. Medido: con esfuerzo bajo, misma codificación en 29 de 30 casillas y 40 % menos coste |
+| `efectos-b` | Haiku | El segundo codificador tiene que ser OTRO modelo para que el acuerdo signifique algo; Haiku basta para la tarea y sus errores salen como desacuerdos que ve el árbitro |
+| `efectos-arbitro` | Sonnet | Solo ve los conflictos, con las dos razones y el pack delante |
+
+## Lista de etapas
+
+| Etapa | Entrada | Salida |
+|---|---|---|
+| `temas-votaciones` | `clean/congreso/votaciones` + `curated/temas.csv` | Temas, relevancia, si es procedimental y qué significa votar sí |
+| `puntos-iniciativas` | `clean/iniciativas/*` + votaciones + `curated/temas.csv` | Lo mismo para cada votación de una PNL o moción, con el texto del BOCG; más el texto votado y si es `fiable` |
+
+`puntos-iniciativas` va por iniciativa (todas sus votaciones en un elemento) para no
+repetir un texto largo en cada punto. Para una votación que esté en las dos etapas,
+manda la de `puntos-iniciativas`: vio el texto.
+
+| `preguntas` | `packs/preguntas/<tema>.json` | 2–4 preguntas candidatas por tema, con respuestas, las votaciones en que se apoyan y la división que capturan |
+| `mejorar-preguntas` | las candidatas + sus packs | Una nota por versión de cada pregunta, reformulaciones de las suspendidas y grupos de duplicados |
+| `efectos` | preguntas adoptadas + packs | Doble codificación (A y B), arbitraje de los conflictos y la propuesta combinada en `proposals/efectos.csv` |
+
+`aqpv.significado` junta las dos primeras: para cada votación, la de
+`puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
+
+### De candidata a pregunta del test
+
+```sh
+uv run aqpv packs preguntas     # por tema, las 30 votaciones más útiles (determinista)
+uv run aqpv llm preguntas       # candidatas -> data/proposals/preguntas.jsonl
+                                # y una vista legible: data/proposals/preguntas.md
+uv run aqpv llm mejorar-preguntas     # puntuar, reformular las suspendidas, duplicados
+uv run aqpv select preguntas    # selección determinista -> data/proposals/seleccion_preguntas.md
+uv run aqpv adopt --seleccion   # adopta las elegidas (o una a una: aqpv adopt <id> --orden 10)
+```
+
+**La mejora** (`pipeline/src/aqpv/stages/mejora.py`) separa dos cosas:
+
+- **Puntuar**: cada VERSIÓN de cada pregunta (texto, contexto y respuestas) recibe una
+  sola nota (claridad, neutralidad, relevancia de 1 a 5; si las respuestas son
+  excluyentes), guardada con la clave `<id>@<hash del contenido>`. Una versión que no
+  cambia conserva su nota: relanzar no la mueve, y no puede pasar que la misma
+  pregunta apruebe en una pasada y suspenda en otra.
+- **Reformular**: una versión suspendida (claridad o neutralidad < 4, o respuestas no
+  excluyentes) se reescribe con los problemas señalados y el pack del tema. Es una
+  versión nueva, así que se vuelve a puntuar. Como mucho 2 reformulaciones; si sigue
+  suspendiendo, la selección lo dice y queda para una persona. Que no se arregle en
+  dos vueltas suele indicar que faltan datos, no redacción.
+- **Duplicados**: una llamada con todas las versiones aprobadas que solo agrupa las
+  que preguntan lo mismo; no pone notas.
+
+**La selección** (`pipeline/src/aqpv/select.py`) es un algoritmo fijo: misma entrada,
+misma selección.
+
+1. Descarta las que no están puntuadas o cuya versión actual suspende, y las que no se
+   apoyan en ninguna votación del pack.
+2. De cada grupo de duplicados se queda la de mejor puntuación.
+3. Puntuación = (división + calidad + relevancia) / 3. División: en sus votaciones,
+   el bando menor entre sí y no sobre la mitad de los partidos con datos. Calidad:
+   (claridad + neutralidad) / 10. Relevancia: la de la nota / 5.
+4. Primero la mejor de cada tema; luego, hasta 30, las mejores restantes con como
+   mucho 2 por tema.
+
+Un tema sin ninguna candidata apta se queda fuera: la selección lo dice, y lo que toca
+es mejorar sus candidatas, no bajar el listón.
+
+Un pack elige, entre las votaciones útiles del tema (no procedimentales, relevancia
+media o alta, con significado conocido), primero las del tema principal, luego las de
+relevancia alta, luego las que más dividen a los partidos (el bando menor entre sí y
+no) y luego las más recientes.
+
+`adopt` lo ejecuta una persona: es la decisión de meter la pregunta en el test. Copia
+la candidata con un comentario de procedencia, nunca sobrescribe, y a partir de ahí el
+fichero se edita a mano. Regenerar las candidatas no toca las adoptadas.
+
+Las 31 preguntas adoptadas hoy salieron de un flujo anterior (dos revisiones de todo
+el conjunto y una sola vuelta de reformulación; commit `f46c4a5`). El flujo actual lo
+sustituye para próximas versiones; lo adoptado no depende de él. La del aborto se
+reescribió a mano (ver su comentario).
+
+**Las preguntas se congelan antes de codificar efectos**, o cada pregunta nueva
+obliga a recodificar.
+
+### Efectos: doble codificación
+
+```sh
+uv run aqpv llm efectos         # A + B + árbitro -> data/proposals/efectos.csv y efectos.md
+uv run aqpv adopt --efectos     # añade a curated/efectos.csv lo que aún no esté
+uv run aqpv release             # -> public/data/quiz.json
+```
+
+1. **Dos codificadores independientes** (Sonnet y Haiku, mismo prompt, sin verse)
+   puntúan cada (partido, respuesta) con valor, confianza, pruebas (votaciones del pack
+   en que ese partido tiene posición) y una razón. La validación rechaza rejillas
+   incompletas, pruebas que no están en el pack o en las que el partido no votó, y
+   "documentada" sin pruebas.
+2. **Comparación determinista** por casilla: mismo valor → acuerdo; diferencia de 1
+   sin cambiar de signo → se queda el más cercano a 0 (el prudente); signo opuesto o
+   diferencia ≥ 2 → conflicto.
+3. **Árbitro**: decide los conflictos con el pack delante; si no lo ve claro lo marca
+   `seguro: false`.
+4. La propuesta combinada lleva en `nota` de dónde sale cada valor ("acuerdo A/B",
+   "diferencia leve (A=-1, B=0)", "árbitro…", "DUDOSO, revisar: …").
+
+`adopt --efectos` solo AÑADE filas que no estén en `curated/efectos.csv`: nunca cambia
+una que ya exista, así que una corrección a mano sobrevive a cualquier regeneración.
+Las dudosas entran con su nota "DUDOSO" para que el test funcione; se buscan con
+`rg DUDOSO data/curated/efectos.csv`.
+
+## Actualizar y sacar una versión
+
+```sh
+cd pipeline
+uv run aqpv fetch congreso       # solo baja lo nuevo
+uv run aqpv clean congreso       # regenera las tablas
+uv run aqpv fetch iniciativas
+uv run aqpv clean iniciativas
+uv run aqpv llm temas-votaciones   # solo clasifica lo nuevo o lo cambiado
+uv run aqpv llm puntos-iniciativas
+uv run aqpv packs preguntas
+uv run aqpv llm preguntas
+uv run aqpv llm mejorar-preguntas
+uv run aqpv select preguntas
+uv run aqpv adopt --seleccion     # (persona) solo las preguntas nuevas
+uv run aqpv llm efectos
+uv run aqpv adopt --efectos       # (persona) solo los efectos nuevos
+```
+
+Y para la web:
+
+```sh
+uv run aqpv release                    # borrador -> public/data/quiz.json
+uv run aqpv release --version 2026.11  # además congela data/release/2026.11/
+```
+
+`public/data/quiz.json` es **el límite entre el pipeline y la web**: la web no sabe
+nada del pipeline. Formato en `public/data/README.md`. La release añade a cada
+respuesta un campo opcional `evidence` (confianza y fuentes por partido) que el
+validador de la web comprueba. `release` se niega a sobrescribir `quiz.json` si no hay
+preguntas, para no borrar los datos de demostración.
+
+Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
+proposals (qué dice ahora el LLM) y, tras revisar, curated. Una release congela
+`quiz.json` en `data/release/<versión>/` junto a `fuentes.json` (la huella de cada
+manifiesto de raw usado) y `raw.tar.xz` (el contenido de raw, como asset de la GitHub
+Release); el diff de
+curated entre dos releases son las notas de la versión.
+
+## Licencias
+
+Datos del Congreso: datos abiertos de reutilización. Al incorporar otras fuentes,
+revisar su licencia antes (CongresoAbierto CC BY 4.0; HowTheyVote ODbL, share-alike;
+CHES y Manifesto, uso académico con cita).

@@ -1,0 +1,202 @@
+"""Punto de entrada: ``uv run aqpv <etapa> <fuente>``."""
+
+from __future__ import annotations
+
+import argparse
+import sys
+
+from aqpv.http import Http
+from aqpv.raw import RawStore
+
+
+def cmd_fetch(args: argparse.Namespace) -> int:
+    from aqpv.sources import congreso
+
+    if args.source == "iniciativas":
+        return fetch_iniciativas(args)
+    http = Http()
+    try:
+        with RawStore("congreso") as store:
+            print("Diputados:")
+            for key, new in congreso.fetch_diputados(store, http).items():
+                print(f"  {key}: {'captura nueva' if new else 'sin cambios'}")
+            print(f"Votaciones (legislatura {args.leg}):")
+            s = congreso.fetch_votaciones(store, http, leg=args.leg)
+            print(
+                f"{s['dias']} días, {s['votaciones']} votaciones; "
+                f"descargadas ahora: {s['votaciones_nuevas']} votaciones, {s['dias_nuevos']} días."
+            )
+    finally:
+        http.close()
+    return 0
+
+
+def fetch_iniciativas(args: argparse.Namespace) -> int:
+    from aqpv.sources import congreso, iniciativas
+
+    leg = congreso._ROMAN[args.leg]
+    http = Http()
+    try:
+        with RawStore("congreso") as store:
+            print(f"Listados de iniciativas (legislatura {args.leg}):")
+            xs = iniciativas.fetch_listados(store, http, leg, args.leg)
+            ids = sorted({x["id_iniciativa"] for x in xs})
+            print(f"{len(ids)} iniciativas. Fichas y boletines:")
+            s = iniciativas.fetch_fichas_y_boletines(store, http, leg, args.leg, ids)
+            print(
+                f"{s['fichas']} fichas ({s['fichas_nuevas']} nuevas), "
+                f"{s['boletines']} boletines ({s['boletines_nuevos']} nuevos)."
+            )
+    finally:
+        http.close()
+    return 0
+
+
+def cmd_clean(args: argparse.Namespace) -> int:
+    from aqpv.clean import congreso, iniciativas
+
+    return {"congreso": congreso.run, "iniciativas": iniciativas.run}[args.source]()
+
+
+def cmd_status(args: argparse.Namespace) -> int:
+    from aqpv.paths import RAW
+
+    for manifest in sorted(RAW.glob("*/manifest.jsonl")):
+        store = RawStore(manifest.parent.name)
+        keys = store.keys()
+        missing = [k for k in keys if not store.is_present(k)]
+        print(f"{manifest.parent.name}: {len(keys)} recursos, {len(missing)} sin fichero en disco")
+    return 0
+
+
+def cmd_llm(args: argparse.Namespace) -> int:
+    from aqpv.stages import efectos, mejora, preguntas, puntos_iniciativas, temas_votaciones
+
+    stages = {
+        "temas-votaciones": temas_votaciones.run,
+        "puntos-iniciativas": puntos_iniciativas.run,
+        "preguntas": preguntas.run,
+        "mejorar-preguntas": mejora.run,
+        "efectos": efectos.run,
+    }
+    batch = args.batch_size or {
+        "temas-votaciones": 20,
+        "puntos-iniciativas": 3,
+        "mejorar-preguntas": 10,
+    }.get(args.stage, 1)
+    from aqpv import llm
+
+    # Las etapas compuestas eligen el modelo de cada subetapa en modelos.toml.
+    compuestas = {"mejorar-preguntas", "efectos"}
+    model = args.model if args.stage in compuestas else llm.modelo(args.stage, args.model)
+    return stages[args.stage](model, args.limit, args.jobs, batch)
+
+
+def cmd_adopt(args: argparse.Namespace) -> int:
+    from aqpv.stages import preguntas
+
+    if args.efectos:
+        from aqpv.stages import efectos
+
+        return efectos.adopt()
+    if args.seleccion:
+        return preguntas.adopt_seleccion()
+    if not args.id:
+        print("Indica un id o --seleccion.", file=sys.stderr)
+        return 2
+    return preguntas.adopt(args.id, args.orden)
+
+
+def cmd_select(args: argparse.Namespace) -> int:
+    from aqpv import select
+
+    return select.run(args.n, args.max_por_tema)
+
+
+def cmd_packs(args: argparse.Namespace) -> int:
+    from aqpv import packs
+
+    return packs.run(args.kind)
+
+
+def cmd_raw(args: argparse.Namespace) -> int:
+    from pathlib import Path
+
+    from aqpv import archivo
+
+    if args.accion == "pack":
+        return archivo.pack(Path(args.fichero).resolve())
+    return archivo.unpack(Path(args.fichero).resolve())
+
+
+def cmd_release(args: argparse.Namespace) -> int:
+    from aqpv import release
+
+    return release.run(args.version)
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(prog="aqpv", description=__doc__)
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    f = sub.add_parser("fetch", help="descarga a data/raw (idempotente)")
+    f.add_argument("source", choices=["congreso", "iniciativas"])
+    f.add_argument("--leg", default="XV", help="legislatura en romanos (por defecto XV)")
+    f.set_defaults(func=cmd_fetch)
+
+    c = sub.add_parser("clean", help="data/raw -> data/clean (determinista)")
+    c.add_argument("source", choices=["congreso", "iniciativas"])
+    c.set_defaults(func=cmd_clean)
+
+    k = sub.add_parser("packs", help="contexto para el LLM -> data/packs (determinista)")
+    k.add_argument("kind", choices=["preguntas"])
+    k.set_defaults(func=cmd_packs)
+
+    m = sub.add_parser("llm", help="etapas con claude -p -> data/proposals (con caché)")
+    m.add_argument(
+        "stage",
+        choices=[
+            "temas-votaciones",
+            "puntos-iniciativas",
+            "preguntas",
+            "mejorar-preguntas",
+            "efectos",
+        ],
+    )
+    m.add_argument("--model", help="sustituye al de pipeline/modelos.toml en esta ejecución")
+    m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
+    m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
+    m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")
+    m.set_defaults(func=cmd_llm)
+
+    r = sub.add_parser("release", help="data/curated -> public/data/quiz.json")
+    r.add_argument("--version", help="congela una versión en data/release/<versión>/")
+    r.set_defaults(func=cmd_release)
+
+    a = sub.add_parser("adopt", help="pasa una propuesta a data/curated/ (lo ejecuta una persona)")
+    a.add_argument("id", nargs="?")
+    a.add_argument("--seleccion", action="store_true", help="adopta toda la selección propuesta")
+    a.add_argument("--efectos", action="store_true", help="añade los efectos propuestos")
+    a.add_argument("--orden", type=int, default=0, help="posición en el test")
+    a.set_defaults(func=cmd_adopt)
+
+    se = sub.add_parser("select", help="selección determinista -> data/proposals/seleccion_*")
+    se.add_argument("kind", choices=["preguntas"])
+    se.add_argument("--n", type=int, default=30)
+    se.add_argument("--max-por-tema", type=int, default=2)
+    se.set_defaults(func=cmd_select)
+
+    rw = sub.add_parser("raw", help="empaqueta o restaura el contenido de data/raw")
+    rw.add_argument("accion", choices=["pack", "unpack"])
+    rw.add_argument("fichero", help="el .tar.xz (p. ej. data/release/<versión>/raw.tar.xz)")
+    rw.set_defaults(func=cmd_raw)
+
+    s = sub.add_parser("status", help="qué hay en data/raw")
+    s.set_defaults(func=cmd_status)
+
+    args = p.parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,620 @@
+{
+ "candidatas": 191,
+ "descripcion": "Corrupción, transparencia, monarquía, ley electoral, RTVE, reglamento del Congreso",
+ "nombre": "Instituciones y democracia",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "institucional",
+ "votaciones": [
+  {
+   "aprobada": true,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, relativa a la responsabilidad del Gobierno en los hechos que derivaron en las detenciones por el presunto cobro de comisiones ilegales en la venta de mascarillas durante la pandemia de la COVID-19.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno que reconozca y esclarezca las responsabilidades políticas del 'Caso Koldo' de contratos de mascarillas, remita al Congreso los resultados de auditorías (incluida la de la AIReF), informes sobre el rescate de aerolíneas vía SEPI, y toda la documentación sobre las adjudicaciones bajo sospecha.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: Primero. Reconocer, esclarecer y depurar todas las responsabilidades políticas vinculadas con la trama corrupta de compraventa de mascarillas, investigada en el llamado 'Caso Koldo'. Segundo. Remitir al Congreso de los Diputados el resultado de la auditoría que se está realizando en el Ministerio de Transportes y Movilidad Sostenible y solicitar a la AIReF que realice auditorías independientes en todos los departamentos del Gobierno implicados. Tercero. Remitir al Congreso de los Diputados todos los informes y actas de reuniones relacionadas co",
+   "votacion": "leg15-s029-20240314-v050"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-27",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el respeto a las Cortes Generales y el ejercicio de sus funciones constitucionales.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí respalda criticar a la Vicepresidenta Tercera Teresa Ribera por faltar a sesiones de control parlamentario sin justificación institucional.",
+   "texto_votado": "Rectificar y enmendar la actitud de la Vicepresidenta Tercera y Ministra de Transición Ecológica, Teresa Ribera, de eludir sus obligaciones de control parlamentario de esta Cámara para dedicarse a actos electorales, sin contar con ningún tipo de justificación en forma de agenda institucional.",
+   "votacion": "leg15-s052-20240627-v029"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-11-21",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la política del Gobierno acerca de la participación de las Fuerzas Armadas en la preservación de la seguridad y el bienestar de los españoles en los supuestos de grave riesgo, catástrofes y necesidades públicas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de expresar el rechazo del Congreso a la gestión del Gobierno de la catástrofe de la 'gota fría' (DANA).",
+   "texto_votado": "Expresa su rechazo más absoluto a la nefasta gestión del Gobierno de la catástrofe de la gota fría.",
+   "votacion": "leg15-s079-20241121-v028"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-11-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los continuos ataques a jueces y magistrados por parte de miembros del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica exigir al Gobierno que dé explicaciones sobre las acusaciones del empresario Víctor de Aldama y sus relaciones con el Gobierno recogidas en el sumario judicial de la Audiencia Nacional.",
+   "texto_votado": "Dar las explicaciones pertinentes ante las acusaciones de hechos presuntamente delictivos efectuadas por el empresario Víctor de Aldama ante la Audiencia Nacional y ante las relaciones de este empresario con el Gobierno recogidas en los informes policiales incluidos en el sumario que está llevando a cabo dicho tribunal.",
+   "votacion": "leg15-s082-20241128-v017"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-12-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los escándalos que rodean la gestión del Ministro para la Transformación Digital y de la Función Pública.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí a exigir que se aclare la finalidad de la participación de Begoña Gómez, esposa del presidente del Gobierno, en una licitación pública de RED.es favorable a una empresa recomendada por ella.",
+   "texto_votado": "1. Aclarar la finalidad de la participación de la cónyuge del Presidente del Gobierno en un proceso de licitación pública dependiente de RED.es a través de una declaración de interés, en la que mostraba su 'intención de colaborar activamente en la difusión de la convocatoria en nuestro ámbito de actuación' del plan de la empresa licitadora INNOVA NEXT.",
+   "votacion": "leg15-s088-20241219-v080"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el balance de las actuaciones del Gobierno que han provocado el deterioro democrático actual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que rectifique las decisiones sobre el Consejo de Administración de RTVE y la presidencia de la Agencia EFE para garantizar su independencia editorial y funcional.",
+   "texto_votado": "Rectificar las decisiones tomadas sobre la elección del Consejo de Administración de RTVE o de la presidencia de la Agencia EFE para adaptarse a lo exigido por el artículo 5 del Reglamento Europeo sobre la libertad de medios, que demanda a los Estados miembros garantizar la independencia de los prestadores del servicio público de medios de comunicación desde el punto de vista editorial y funcional.",
+   "votacion": "leg15-s091-20250212-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el balance de las actuaciones del Gobierno que han provocado el deterioro democrático actual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que respete a las Cortes Generales y deje de vetar de forma generalizada, por razones económicas, las proposiciones de ley presentadas por la oposición.",
+   "texto_votado": "Respetar a las Cortes Generales en los términos expresados en la moción aprobada por este Congreso el 27 de junio de 2024 y, en particular, abandonar su práctica de veto generalizado por razones económicas a las proposiciones de ley que está excediendo la doctrina reiterada por el Tribunal Constitucional...",
+   "votacion": "leg15-s091-20250212-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el balance de las actuaciones del Gobierno que han provocado el deterioro democrático actual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica exigir al Gobierno que recupere el espíritu de rendición de cuentas en las sesiones de control, respondiendo realmente a las preguntas de la oposición sin evasivas ni ataques personales.",
+   "texto_votado": "Devolver a las sesiones de control al Gobierno su espíritu constitucional y reglamentario de rendición de cuentas del poder ejecutivo a las Cortes, absteniéndose de eludir la respuesta a las cuestiones planteadas por los grupos políticos o de centrar su réplica en ataques ad hominem al diputado o diputada que está ejerciendo su labor constitucional de control al Gobierno.",
+   "votacion": "leg15-s091-20250212-v011"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-05-13",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de modificación de la Ley 39/1995, de 19 de diciembre, de Organización del Centro de Investigaciones Sociológicas, para reforzar su independencia.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se tramite la reforma para reforzar la independencia del Centro de Investigaciones Sociológicas.",
+   "texto_votado": "",
+   "votacion": "leg15-s110-20250513-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-05-20",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, sobre la atención a los pasajeros en caso de incidencias extraordinarias.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa apoyar la reprobación del ministro Óscar Puente por no haber elaborado el plan de atención a pasajeros tras el gran apagón, y exigir al Gobierno planes de choque ferroviario, un plan de resiliencia ante incidencias, auditorías de seguridad y compensaciones rápidas a los pasajeros afectados.",
+   "texto_votado": "1. Reprobar al Ministro Óscar Puente por llevar siete meses sin atender el mandato del Congreso... 2. Elaborar de manera inmediata dicho plan de atención urgente a los pasajeros... 3. Elaborar de manera inmediata el plan de choque extraordinario... 4. Elaborar un plan nacional de resiliencia ferroviaria... 5. Auditar los sistemas de señalización y de seguridad del sistema ferroviario... 6. Tomar las medidas necesarias para garantizar que los pasajeros de tren, bus y avión afectados por el gran apagón puedan recibir de manera sencilla e inmediata la compensación...",
+   "votacion": "leg15-s112-20250520-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la implicación de la Vicepresidenta Primera del Gobierno y Ministra de Hacienda y la del Departamento que dirige en las tramas corruptas que cercan al Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a colaborar activamente con las investigaciones judiciales sobre casos de presunta corrupción en su entorno, garantizar el acceso a la información pública, asegurar la neutralidad de la Fiscalía y la Agencia Tributaria en esos casos, y reforzar los controles internos anticorrupción en la Administración.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Garantizar la colaboración activa con todas las instancias judiciales, parlamentarias y administrativas que investiguen posibles irregularidades vinculadas a su gestión. 2. Abstenerse de dificultar el derecho de acceso a la información pública... 3. Asegurar la neutralidad de la actuación de organismos estatales, como la Fiscalía General del Estado o la Agencia Tributaria... 4. Reforzar los sistemas internos de control, auditoría y prevención en el seno de la Administración General del Estado...",
+   "votacion": "leg15-s115-20250528-v005"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los ataques que está sufriendo la Guardia Civil de manos de, entre otros, miembros del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar instar al Presidente del Gobierno a dar explicaciones urgentes y asumir responsabilidad sobre las tramas de corrupción destapadas por la UCO, incluida la presunta organización que gestionaba pagos a cambio de obra pública.",
+   "texto_votado": "3. Instar al Presidente del Gobierno a que dé explicaciones urgentes y asuma su responsabilidad, en relación con las diferentes tramas de corrupción destapadas por la UCO. En especial por la relación de Presidencia del Gobierno con la presunta ''organización criminal'' que desde la Dirección del PSOE gestionaba pagos a cambio de la concesión de obra pública y preparaba ataques desde las cloacas contra jueces, periodistas y guardias civiles.",
+   "votacion": "leg15-s121-20250619-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-06-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las diferentes tramas de corrupción que investiga actualmente la Guardia Civil que implican directamente al Gobierno de España y a la dirección del Partido Socialista.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a asumir su responsabilidad política por los hechos de corrupción investigados por la Guardia Civil y a poner fin a la estrategia de ocultación y enfrentamiento institucional.",
+   "texto_votado": "Asumir su responsabilidad política ante la gravedad de los hechos investigados por la Guardia Civil, poniendo fin a la estrategia de ocultación, enfrentamiento institucional y degradación democrática a la que están sometiendo a nuestro pais.",
+   "votacion": "leg15-s124-20250626-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-09-16",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, de creación de la Oficina de prevención de la corrupción.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tramite la creación de una Oficina de prevención de la corrupción.",
+   "texto_votado": "",
+   "votacion": "leg15-s131-20250916-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-09-23",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Vasco (EAJ-PNV), Orgánica de reforma de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tramite una reforma de la Ley Orgánica del Tribunal Constitucional.",
+   "texto_votado": "",
+   "votacion": "leg15-s133-20250923-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-11-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los principios democráticos, éticos y de transparencia que rigen la actividad política del Ministro de Política Territorial y Memoria Democrática.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí implica rechazar la injerencia política sobre el personal de las administraciones públicas, exigir al Gobierno que implemente de inmediato las recomendaciones del GRECO contra la corrupción, y pedir explicaciones sobre posibles indicaciones desde el Gobierno al entorno de Leire Diez en sus presuntos intentos de sobornar o presionar a jueces, fiscales o guardias civiles que investigan al Gobierno y al PSOE.",
+   "texto_votado": "1. Rechaza toda conducta impropia de injerencia política sobre el personal al servicio de las administraciones públicas... 2. Insta al Gobierno de España a que implemente de inmediato las recomendaciones del Grupo de Estados contra la Corrupción (GRECO)... 3. Exige al Gobierno de España que dé explicaciones sobre las posibles indicaciones que desde Presidencia del Gobierno o los ministerios de Presidencia y Justicia o Interior se hayan podido proporcionar al núcleo de personas que, alrededor de... Leire Diez, se han dedicado a intentar sobornar, chantajear o extorsionar a personas del ámbito p",
+   "votacion": "leg15-s148-20251119-v005"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-11-27",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la estrategia del Gobierno para garantizar el buen funcionamiento de las Fuerzas y Cuerpos de Seguridad del Estado.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir que el Presidente del Gobierno cese al ministro del Interior por su gestión y por obstruir la investigación del Parlamento Europeo sobre el asesinato de dos guardias civiles en Barbate.",
+   "texto_votado": "Cesar, a través de su presidente, al ministro de Interior por su nefasta gestión al frente de ese Ministerio y por su obstrucción a las investigaciones llevadas a cabo por una delegación del Parlamento Europeo relativas al esclarecimiento del asesinato de dos guardias civiles en Barbate (Cádiz) perpetrado por narcotraficantes el 9 de Febrero de 2024.",
+   "votacion": "leg15-s151-20251127-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-12-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a tomar el Gobierno después de conocer la condena del Fiscal General del Estado.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que garantice la neutralidad del próximo Fiscal General, renuncie a proponer a Teresa Peramato para el cargo, retire las reformas de la Ley Orgánica del Poder Judicial y de Enjuiciamiento Criminal que afectan a la independencia judicial y al Ministerio Fiscal, y cambie el sistema de elección de los vocales judiciales del CGPJ para que sean elegidos por los propios jueces.",
+   "texto_votado": "2. Promover la reforma de las leyes reguladoras de las principales instituciones del Estado, con la finalidad de garantizar la neutralidad de quienes desempeñen en ellas los puestos de dirección. 3. Adoptar las medidas necesarias para garantizar la idoneidad, la imparcialidad, la competencia profesional y la independencia del próximo fiscal general del Estado; consecuentemente con ello, renunciar a la propuesta de nombrar a una persona del notorio perfil ideológico de Teresa Peramato para dicho cargo. 4. Retirar inmediatamente el Proyecto de Ley Orgánica... para la ampliación y fortalecimiento",
+   "votacion": "leg15-s154-20251211-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-12-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, para que el Ministro de la Presidencia, Justicia y Relaciones con las Cortes rinda cuentas del deterioro sin precedentes al que este Gobierno ha sometido a las instituciones del Estado, en particular, tras la sentencia condenatoria al Fiscal General del Estado.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a no dar indicaciones que comprometan la autonomía de la nueva Fiscal General, a no promover a Álvaro García Ortiz para ningún cargo público, a no promover manifestaciones o movilizaciones contra el Tribunal Supremo o el Poder Judicial, y a adaptar el funcionamiento de RTVE para garantizar su independencia editorial.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Abstenerse de dar indicaciones a la nueva Fiscal General del Estado que comprometan su autonomía e imparcialidad o que inciten a vulnerar la legalidad... 2. Abstenerse de nombrar o promover el nombramiento de Álvaro García Ortiz para cualquier alto cargo... 3. Abstenerse de promover manifestaciones, movilizaciones o protestas dirigidas contra el Tribunal Supremo o contra el conjunto del Poder Judicial... 4. Adaptar el actual funcionamiento de la Corporación de Radio y Televisión Española a lo exigido por el artículo 5 del Reglamento Europeo ",
+   "votacion": "leg15-s154-20251211-v004"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-02-12",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, sobre actuaciones urgentes para corregir el caos ferroviario.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa reprobar al ministro de Transportes, Óscar Puente, e instar a su dimisión por la gestión del caos ferroviario, además de exigir actualizar de inmediato los protocolos de inspección y mantenimiento ferroviario y realizar una auditoría externa sobre las vibraciones e incidencias en las vías de alta velocidad.",
+   "texto_votado": "1. Reprobar al Ministro Óscar Puente, e instar a su dimisión, por ignorar todas las incidencias, advertencias, datos, y al Parlamento... 2. Actualizar los protocolos de inspección y mantenimiento a las actuales condiciones de densidad de tráfico... 3. Realizar de manera inmediata una auditoría externa independiente para analizar de manera dinámica todas las vibraciones en las vías de alta velocidad en España...",
+   "votacion": "leg15-s159-20260212-v004"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, para dar cuenta de la corrupción económica, política e institucional que afecta al Gobierno y del deterioro de la calidad democrática en nuestro país.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno que asuma responsabilidades políticas por los casos de acoso a mujeres en la Presidencia del Gobierno, respete la condena al Fiscal General del Estado, garantice la independencia judicial y de las fuerzas de seguridad, cumpla las recomendaciones del GRECO contra la corrupción, refuerce la protección de denunciantes y cese cualquier ataque a jueces, fiscales o medios de comunicación.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Condenar cualquier conducta de acoso, abuso o trato vejatorio contra las mujeres... 2. Respetar la sentencia condenatoria dictada contra el Fiscal General del Estado... 6. Respetar escrupulosamente la separación de poderes, cesando de inmediato cualquier actuación o manifestación dirigida a desacreditar a jueces, fiscales, fuerzas de seguridad o medios de comunicación.",
+   "votacion": "leg15-s159-20260212-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-18",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuáles van a ser las medidas del Gobierno para garantizar la seguridad de las infraestructuras de transportes.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí implica reprobar al ministro de Transportes y Movilidad Sostenible y pedir su cese inmediato por la gestión del mantenimiento ferroviario, además de instar al Gobierno a adoptar una serie de medidas de refuerzo de la seguridad, inversión y protocolos de actuación en la red ferroviaria.",
+   "texto_votado": "A. Acuerda la reprobación del ministro de Transportes y Movilidad Sostenible, Óscar Puente Santiago, como responsable político de la situación actual del sistema ferroviario... B. Condena la negligente gestión del mantenimiento ferroviario por parte del Gobierno... C. Insta al Gobierno a: 1. Proceder al cese inmediato... 2. Implantar un sistema objetivo de alertas acumulativas... [y otras medidas de seguridad e inversión ferroviaria]",
+   "votacion": "leg15-s161-20260218-v004"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuáles van a ser las prioridades del Gobierno en cuanto a la conservación de las infraestructuras en lo que queda de legislatura.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa reprobar y pedir el cese del ministro de Transportes, condenar la gestión del mantenimiento ferroviario y viario del Gobierno, e instar a un plan de choque de inversión en seguridad ferroviaria y viaria, refuerzo de controles en puertos y aeropuertos, y suspensión del régimen europeo de comercio de derechos de emisión de CO2.",
+   "texto_votado": "A. Acuerda la reprobación del ministro de Transportes y Movilidad Sostenible, Óscar Puente Santiago, por su responsabilidad política en la situación actual de las infraestructuras de transporte... B. Condena la negligente gestión del mantenimiento ferroviario y de la Red de carreteras del Estado por parte del Ejecutivo... C. Insta al Gobierno a: 1. Proceder al cese inmediato, a través del presidente del Gobierno, del ministro de Transportes y Movilidad Sostenible, Óscar Puente Santiago...",
+   "votacion": "leg15-s177-20260430-v009"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el desempeño de la Ministra de Inclusión, Seguridad Social y Migraciones y las políticas desarrolladas desde su Ministerio.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que revise de forma inmediata y transparente el Acuerdo del Consejo de Ministros que autorizó el rescate público de Plus Ultra Líneas Aéreas, para esclarecer posibles irregularidades.",
+   "texto_votado": "Revisar de manera inmediata y transparente el Acuerdo del Consejo de Ministros por el que se autorizó el rescate público de la compañía Plus Ultra Líneas Aéreas, así como todas las actuaciones administrativas, informes técnicos, criterios de solvencia y mecanismos de control vinculados al mismo, con el fin de esclarecer la eventual existencia de irregularidades.",
+   "votacion": "leg15-s185-20260611-v031"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el desempeño de la Ministra de Inclusión, Seguridad Social y Migraciones y las políticas desarrolladas desde su Ministerio.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir que el Gobierno dé cuenta al Congreso de las actuaciones del Consejo de Ministros y del Ministerio de Inclusión, Seguridad Social y Migraciones relacionadas con el rescate de Plus Ultra, facilitando el acceso íntegro a los expedientes.",
+   "texto_votado": "Dar cuenta al Congreso de los Diputados de todo ello, así como de las operaciones y actuaciones que se realizaron desde diversos ámbitos del Consejo de Ministros, también desde el Ministerio de Inclusión, Seguridad Social y Migraciones, para la consecución del referido rescate, facilitando a las Cortes el acceso íntegro a los expedientes y reforzando los mecanismos de publicidad activa y control parlamentario.",
+   "votacion": "leg15-s185-20260611-v035"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-18",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la valoración que hace el Vicepresidente Primero del Gobierno y Ministro de Economía, Comercio y Empresa de la situación de extrema debilidad del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa censurar al Gobierno por no haber tramitado Presupuestos Generales del Estado ni celebrado un Debate del Estado de la Nación en toda la legislatura, constatar el bloqueo político y exigir que el Gobierno y su presidente asuman responsabilidad política por los casos de presunta corrupción vinculados al PSOE y a altos cargos del Ejecutivo.",
+   "texto_votado": "1. Censura la anomalía que implica no haber realizado en toda la legislatura ninguno de los dos procedimientos democráticos que permiten comprobar si el Gobierno conserva la confianza de la Cámara (...) 3. Constata la necesidad de que el Gobierno y su presidente asuman la responsabilidad política necesaria por los múltiples casos de presunta corrupción (...) 4. Insta al Gobierno de España a depurar responsabilidades en relación con la operación que presuntamente implica a altos cargos y ex altos cargos del Gobierno...",
+   "votacion": "leg15-s188-20260618-v013"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la insostenible situación del Gobierno de España y sus responsabilidades en la misma del Ministro de Política Territorial y Memoria Democrática.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí respalda instar al Presidente del Gobierno a considerar plantear una cuestión de confianza ante el Congreso si decide no convocar elecciones.",
+   "texto_votado": "3. En el caso de que decida no convocar elecciones, insta al Presidente del Gobierno español a considerar la oportunidad de plantear una cuestión de confianza, de conformidad con la prerrogativa que le confiere la Constitución, atendiendo al carácter político, sin vinculación jurídica, de la presente iniciativa, tal y como se solicitaba en la proposición no de ley 162/000386...",
+   "votacion": "leg15-s191-20260625-v018"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la insostenible situación del Gobierno de España y sus responsabilidades en la misma del Ministro de Política Territorial y Memoria Democrática.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí respalda considerar que la acumulación de investigaciones por corrupción que afectan a responsables políticos nombrados por el presidente Pedro Sánchez exige su dimisión.",
+   "texto_votado": "4. Considera que la acumulación de investigaciones sobre casos de corrupción que tienen como protagonistas a responsables políticos nombrados y sostenidos de forma directa por el presidente Pedro Sánchez exige que su asunción de responsabilidades se produzca en forma de dimisión.",
+   "votacion": "leg15-s191-20260625-v019"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la crisis que atraviesa la Ciudad Autónoma de Ceuta.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica reprobar al ministro del Interior por su gestión de la crisis migratoria en Ceuta y pedir al presidente del Gobierno que proceda a su cese.",
+   "texto_votado": "El Congreso de los Diputados acuerda reprobar al ministro del Interior por su gestión al frente de su Ministerio, la evidente desprotección de las fronteras españolas, el abandono de Ceuta y sus reiteradas contradicciones sobre los avisos y alertas previas, e insta al presidente del Gobierno a proceder a su cese.",
+   "votacion": "leg15-s198-20260916-v011"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-16",
+   "iniciativa": "Real Decreto-ley 21/2026, de 25 de agosto, de transparencia e integridad de las actividades de los grupos de interés.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "abstencion",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Convalidar el decreto-ley que regula la transparencia e integridad de la actividad de los grupos de interés (lobbies).",
+   "texto_votado": "",
+   "votacion": "leg15-s198-20260916-v016"
+  }
+ ]
+}

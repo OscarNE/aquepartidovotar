@@ -1,0 +1,13 @@
+partido,nombre,siglas,color,en_test,formaciones,grupo,descripcion
+pp,Partido Popular,PP,#1D84CE,si,PP,GP,Partido Popular. En el Congreso: Grupo Parlamentario Popular.
+psoe,Partido Socialista Obrero Español,PSOE,#E30613,si,PSOE|PSC-PSOE|PsdeG-PSOE|PSE-EE (PSOE)|PSN-PSOE|PSIB-PSOE,GS,Partido Socialista Obrero Español y sus federaciones. En el Congreso: Grupo Parlamentario Socialista.
+vox,Vox,Vox,#63BE21,si,VOX,GVOX,Vox. En el Congreso: Grupo Parlamentario VOX.
+sumar,Sumar,Sumar,#E51C55,si,SUMAR,GSUMAR,Sumar. En el Congreso: Grupo Parlamentario Plurinacional SUMAR.
+podemos,Podemos,Podemos,#6B2E68,si,,,"Podemos. En el Congreso: Grupo Mixto, tras dejar el grupo de Sumar en diciembre de 2023."
+erc,Esquerra Republicana,ERC,#FFB232,si,ERC,GR,Esquerra Republicana. En el Congreso: Grupo Parlamentario Republicano.
+junts,Junts per Catalunya,Junts,#00C3B2,si,JxCAT-JUNTS,GJxCAT,Junts per Catalunya. En el Congreso: Grupo Parlamentario Junts per Catalunya.
+bildu,EH Bildu,Bildu,#B5CF18,si,EH Bildu,GEH Bildu,EH Bildu. En el Congreso: Grupo Parlamentario Euskal Herria Bildu.
+pnv,EAJ-PNV,PNV,#4AAE4A,si,EAJ-PNV,GV (EAJ-PNV),EAJ-PNV. En el Congreso: Grupo Parlamentario Vasco.
+bng,Bloque Nacionalista Galego,BNG,#76B3DD,si,BNG,GMx,Bloque Nacionalista Galego. En el Congreso: Grupo Mixto.
+cc,Coalición Canaria,CC,#FFD700,no,CCa,GMx,Coalición Canaria. En el Congreso: Grupo Mixto.
+upn,Unión del Pueblo Navarro,UPN,#2A52BE,no,UPN,GMx,Unión del Pueblo Navarro. En el Congreso: Grupo Mixto.

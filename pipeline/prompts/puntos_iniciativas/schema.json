@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "votaciones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "votacion": { "type": "string" },
+          "temas": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
+          "procedimental": { "type": "boolean" },
+          "relevancia": { "type": "string", "enum": ["alta", "media", "baja"] },
+          "significado_si": { "type": "string" },
+          "texto_votado": { "type": "string" },
+          "fiable": { "type": "boolean" }
+        },
+        "required": ["votacion", "temas", "procedimental", "relevancia", "significado_si", "texto_votado", "fiable"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["votaciones"],
+  "additionalProperties": false
+}

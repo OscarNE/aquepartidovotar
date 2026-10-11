@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s169-20260326-v025
+# Por qué: Junts, ERC, PNV y Bildu votaron a favor de ajustar el salario mínimo al coste de la vida de cada comunidad, y que pueda ser más alto donde los precios sean mayores. PSOE, PP, Vox, Sumar, Podemos y BNG votaron en contra.
+
+id = "trabajo-smi-territorial"
+tema = "trabajo"
+orden = 20
+texto = "¿El salario mínimo debería ser el mismo en toda España?"
+contexto = "El coste de la vida cambia mucho de una comunidad a otra. Un salario mínimo distinto según el territorio se ajustaría a esos precios, pero los trabajadores dejarían de tener el mismo mínimo en todo el país."
+
+[[respuestas]]
+id = "igual-toda-espana"
+texto = "Sí, el mismo salario mínimo en toda España"
+
+[[respuestas]]
+id = "minimo-comun-mas-alto"
+texto = "Un mínimo común, más alto donde la vida es más cara"
+
+[[respuestas]]
+id = "distinto-por-comunidad"
+texto = "Uno distinto en cada comunidad según su coste de vida"

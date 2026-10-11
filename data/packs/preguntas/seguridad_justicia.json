@@ -1,0 +1,620 @@
+{
+ "candidatas": 185,
+ "descripcion": "Código Penal, policía, poder judicial, CGPJ, terrorismo",
+ "nombre": "Seguridad y justicia",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "seguridad_justicia",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-05-30",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre la lucha contra la corrupción, las cloacas del Estado y la guerra judicial en el Estado español.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": null,
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica reconocer que ha habido casos de 'guerra judicial' (lawfare) del Estado contra partidos de izquierdas españoles.",
+   "texto_votado": "El Congreso de los Diputados reconoce la existencia de casos en el Estado español de guerra judicial contra partidos de izquierdas españoles.",
+   "votacion": "leg15-s043-20240530-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-11",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica de modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, en materia de multirreincidencia en los delitos de hurto y estafa.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Supone apoyar que se tramite una modificación del Código Penal para endurecer el tratamiento de la multirreincidencia en los delitos de hurto y estafa.",
+   "texto_votado": "",
+   "votacion": "leg15-s044-20240611-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-09-17",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica en materia de multirreincidencia, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal y el Real Decreto de 14 de septiembre de 1882, por el que se aprueba la Ley de Enjuiciamiento Criminal.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se tramite una reforma del Código Penal y de la Ley de Enjuiciamiento Criminal para endurecer la respuesta frente a la multirreincidencia delictiva.",
+   "texto_votado": "",
+   "votacion": "leg15-s059-20240917-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-11-19",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica de modificación de la Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria, para el reconocimiento del carácter de agentes de la autoridad a los funcionarios de cuerpos penitenciarios en el ejercicio de sus funciones.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa iniciar la tramitación de la propuesta para reconocer a los funcionarios de los cuerpos penitenciarios la condición de agentes de la autoridad en el ejercicio de sus funciones.",
+   "texto_votado": "",
+   "votacion": "leg15-s077-20241119-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-12-19",
+   "iniciativa": "Proyecto de Ley Orgánica de medidas en materia de eficiencia del Servicio Público de Justicia.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica rechazar el veto del Senado y mantener el texto aprobado por el Congreso de la Ley Orgánica de medidas en materia de eficiencia del Servicio Público de Justicia.",
+   "texto_votado": "",
+   "votacion": "leg15-s088-20241219-v088"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el balance de las actuaciones del Gobierno que han provocado el deterioro democrático actual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que deje de criticar a los jueces y magistrados que resuelven con independencia sobre la aplicación de los beneficios de la ley de amnistía de 2024.",
+   "texto_votado": "Cesar en sus ataques a jueces y magistrados que deciden con independencia sobre la aplicación o no de los beneficios individuales de la ley de amnistía de 2024, en tanto la independencia de la revisión judicial de los efectos prácticos de esta ley fue considerado un punto clave en opinión de la Comisión de Venecia para que dicha ley no afectase a la separación de poderes.",
+   "votacion": "leg15-s091-20250212-v005"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el balance de las actuaciones del Gobierno que han provocado el deterioro democrático actual.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica reprobar al Fiscal General del Estado por participar en la difusión de información confidencial de personas investigadas, incumpliendo la normativa de protección de datos.",
+   "texto_votado": "Reprobar la participación del Fiscal General del Estado en acciones destinadas a difundir, por motivos de relato político, información confidencial de personas investigadas por la Fiscalía, incluyendo la transgresión de la normativa de protección de datos de dicha institución al utilizar cuentas privadas de correo electrónico...",
+   "votacion": "leg15-s091-20250212-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Catalán Higueras), sobre la criminalidad en nuestro país y las medidas que tiene previsto adoptar el Gobierno para dar respuesta al aumento de ésta en España y, particularmente, en Navarra.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa instar al Gobierno a elaborar planes de choque contra el aumento de la delincuencia, cubrir y dotar de medios a las Fuerzas y Cuerpos de Seguridad del Estado, reformar la normativa para combatir la multirreincidencia y mejorar la coordinación entre cuerpos policiales.",
+   "texto_votado": "1. Elaborar planes de choque para luchar contra el incremento de la delincuencia en aquellas comunidades y ciudades en las que se ha incrementado considerablemente... 2. Cubrir las plantillas de las Fuerzas y Cuerpos de Seguridad del Estado y dotarlas de los medios materiales y técnicos necesarios... 3. Acometer las modificaciones normativas pertinentes... en especial la multirreincidencia. 4. Profundizar en una cooperación y coordinación eficaz y eficiente entre los diferentes Cuerpos y Fuerzas de Seguridad.",
+   "votacion": "leg15-s101-20250320-v013"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-06-12",
+   "iniciativa": "Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de Ley Orgánica por la que se modifica la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, y la Ley 50/1981, de 30 de diciembre, por la que se regula el Estatuto Orgánico del Ministerio Fiscal, para la ampliación y fortalecimiento de las carreras judicial y fiscal, presentadas por los Grupos Parlamentarios VOX y Popular en el Congreso.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica devolver al Gobierno el proyecto de ley que reforma el Poder Judicial y el Estatuto del Ministerio Fiscal, rechazando que se tramite tal como está planteado.",
+   "texto_votado": "",
+   "votacion": "leg15-s118-20250612-v018"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los ataques que está sufriendo la Guardia Civil de manos de, entre otros, miembros del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que el Congreso reconozca la labor y profesionalidad de la Guardia Civil, en especial de la UCO, y garantice la independencia de sus investigaciones.",
+   "texto_votado": "1. Reconocer la labor y profesionalidad de la Guardia Civil, en especial de los agentes de la Unidad Central Operativa (UCO) y garantizar la independencia de sus investigaciones.",
+   "votacion": "leg15-s121-20250619-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los ataques que está sufriendo la Guardia Civil de manos de, entre otros, miembros del Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar instar al Gobierno a detener los ataques e insinuaciones contra la Guardia Civil por parte de altos cargos y miembros del Gobierno, exigiendo disculpas a quienes difundieron informaciones falsas sobre ella.",
+   "texto_votado": "2. Detener los ataques e insinuaciones sobre la Guardia Civil por parte de altos cargos y miembros del Gobierno y exigir la rectificación, con expresa petición de disculpas, a aquellos que difundieron informaciones falsas de contenido gravemente difamatorio contra miembros de la Guardia Civil.",
+   "votacion": "leg15-s121-20250619-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-11-27",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la estrategia del Gobierno para garantizar el buen funcionamiento de las Fuerzas y Cuerpos de Seguridad del Estado.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar el resto de medidas de la moción: endurecer penas por agresiones a agentes, reforzar campañas institucionales de respaldo a la labor policial, reconocer como profesión de riesgo a Policía y Guardia Civil, restablecer el OCON-Sur, elaborar un plan de seguridad ciudadana vinculado a la inmigración ilegal y reforzar unidades anticorrupción como la UCO y la UDEF.",
+   "texto_votado": "1. Adoptar las medidas necesarias en orden a poner fin al incremento de las agresiones... 2. Impulsar campañas institucionales orientadas a reforzar el respeto al principio de autoridad... 3. Reconocer la labor profesional de la Policía Nacional y la Guardia Civil como Profesión de Riesgo... 4. Restablecer de inmediato el Organismo de Coordinación del Narcotráfico OCON SUR... 5. Elaborar un Plan de refuerzo de la operatividad de las Fuerzas y Cuerpos de Seguridad del Estado... 6. Elaborar un plan específico de Seguridad Ciudadana orientado específicamente a garantizar esta en aquellos entornos",
+   "votacion": "leg15-s151-20251127-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-11-27",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el fracaso en todos los ámbitos de la política de seguridad e interior de este Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar el conjunto de medidas de la moción: equiparación salarial de Policía Nacional y Guardia Civil con policías autonómicas, reconocimiento de profesión de riesgo, aumento de penas por atentado y resistencia a la autoridad, restablecimiento del OCON-Sur, mantenimiento de todos los cuarteles de la Guardia Civil en el medio rural y refuerzo de plantillas en fronteras para el control de la inmigración ilegal.",
+   "texto_votado": "1. Culminar el proceso de equiparación salarial real de Policía Nacional y Guardia Civil con las Policías Autonómicas... 5. Promover la reforma de los artículos 550 y 556 del Código Penal para aumentar las penas en los delitos de atentado, resistencia o desobediencia a la autoridad... 9. Reforzar el despliegue territorial de la Guardia Civil, comprometiéndose a mantener abiertos todos los cuarteles desplegados por España... 12. Incrementar las plantillas de las Fuerzas y Cuerpos de Seguridad en los pasos fronterizos marítimos y terrestres para recuperar el control efectivo de las fronteras y p",
+   "votacion": "leg15-s151-20251127-v011"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-02-12",
+   "iniciativa": "Proposición de Ley Orgánica en materia de multirreincidencia, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal y la Ley de Enjuiciamiento Criminal, aprobada por Real Decreto de 14 de septiembre de 1882 (antes denominada Proposición de Ley Orgánica en materia de multirreincidencia, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal y el Real Decreto de 14 de septiembre de 1882, por el que se aprueba la Ley de Enjuiciamiento Criminal).",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar el dictamen que endurece el Código Penal y la Ley de Enjuiciamiento Criminal frente a la multirreincidencia delictiva.",
+   "texto_votado": "",
+   "votacion": "leg15-s159-20260212-v022"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-02-12",
+   "iniciativa": "Proposición de Ley Orgánica en materia de multirreincidencia, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal y la Ley de Enjuiciamiento Criminal, aprobada por Real Decreto de 14 de septiembre de 1882 (antes denominada Proposición de Ley Orgánica en materia de multirreincidencia, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal y el Real Decreto de 14 de septiembre de 1882, por el que se aprueba la Ley de Enjuiciamiento Criminal).",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar la aprobación final de la ley que endurece el Código Penal frente a la multirreincidencia delictiva.",
+   "texto_votado": "",
+   "votacion": "leg15-s159-20260212-v023"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-03-17",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica de modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para la ampliación de los supuestos en los que se prevé la imposición de la pena de prisión permanente revisable.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí supone admitir a trámite la ampliación de los supuestos en que se puede imponer la prisión permanente revisable.",
+   "texto_votado": "",
+   "votacion": "leg15-s165-20260317-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Votación de conjunto de la Proposición de Ley Orgánica en materia de multirreincidencia, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, la Ley de Enjuiciamiento Criminal, aprobada por Real Decreto de 14 de septiembre de 1882 y la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social (antes denominada Proposición de Ley Orgánica en materia de multirreincidencia, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal y la Ley de Enjuiciamiento Criminal, aprobada por Real Decreto de 14 de septiembre de 1882), por tener la misma carácter orgánico.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar la ley orgánica sobre multirreincidencia, que modifica el Código Penal, la Ley de Enjuiciamiento Criminal y la ley de extranjería en relación con los derechos y libertades de los extranjeros en España.",
+   "texto_votado": "",
+   "votacion": "leg15-s169-20260326-v056"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-22",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la adopción de medidas urgentes en la lucha contra la inseguridad ciudadana causada por el incremento de uso de armas blancas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar endurecer el Código Penal, aumentando la pena de prisión por tenencia de armas prohibidas (de 1-3 a 2-5 años) e introduciendo la privación del derecho a tenencia y porte de armas en lesiones del art. 148.4.",
+   "texto_votado": "Modificar el Código Penal, al menos, en los siguientes preceptos: A) Artículo 148.4 para introducir la pena de privación del derecho a la tenencia y porte de armas en la conducta tipificada en este precepto. B) Artículo 563 para incrementar la pena de prisión de la horquilla actual de uno a tres años a la de dos a cinco años por la tenencia de armas prohibidas. C) Se valorará, a su vez, que la reiteración en la comisión de infracciones graves o muy graves y el incumplimiento de las sanciones impuestas sea determinante de responsabilidad penal.",
+   "votacion": "leg15-s174-20260422-v006"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de las Fuerzas y Cuerpos de Seguridad del Estado en la lucha contra el narcotráfico.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de reprobar al ministro del Interior por su gestión de los medios y el respaldo a las Fuerzas y Cuerpos de Seguridad frente al narcotráfico, tras la muerte de dos guardias civiles en Huelva.",
+   "texto_votado": "1. Reprueba al ministro del Interior por su gestión en relación con la insuficiente dotación de medios, recursos y respaldo a los agentes de las Fuerzas y Cuerpos de Seguridad del Estado destinados a lucha contra el narcotráfico, tras los hechos que costaron la vida a dos guardias civiles en acto de servicio el pasado 8 de mayo de 2026 en Huelva.",
+   "votacion": "leg15-s183-20260528-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de las Fuerzas y Cuerpos de Seguridad del Estado en la lucha contra el narcotráfico.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de que se reconozca legalmente la profesión de riesgo a Policía Nacional y Guardia Civil para que puedan jubilarse antes por la peligrosidad de su trabajo.",
+   "texto_votado": "2. Impulsar los cambios legislativos oportunos para reconocer la profesión de riesgo a los miembros de la Policía Nacional y de la Guardia Civil, a efectos de que puedan optar al coeficiente reductor de la edad de jubilación debido a la peligrosidad de su trabajo.",
+   "votacion": "leg15-s183-20260528-v004"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de las Fuerzas y Cuerpos de Seguridad del Estado en la lucha contra el narcotráfico.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de aumentar urgentemente las plantillas de Policía Nacional y Guardia Civil en zonas afectadas por el narcotráfico, cubriendo vacantes y reforzando unidades contra el crimen organizado.",
+   "texto_votado": "4. Incrementar, de manera urgente, las plantillas de Policía Nacional y Guardia Civil en las zonas especialmente afectadas por el narcotráfico, cubriendo con carácter prioritario las vacantes existentes y reforzando las unidades dedicadas a la lucha contra las organizaciones criminales vinculadas al tráfico de drogas y al blanqueo de capitales.",
+   "votacion": "leg15-s183-20260528-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de las Fuerzas y Cuerpos de Seguridad del Estado en la lucha contra el narcotráfico.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de dotar a las Fuerzas y Cuerpos de Seguridad del Estado de más recursos materiales para combatir el narcotráfico con seguridad.",
+   "texto_votado": "5. Dotar a las Fuerzas y Cuerpos de Seguridad del Estado de recursos materiales suficientes para combatir el narcotráfico en condiciones de seguridad y de los medios necesarios para su protección y defensa frente a las redes criminales.",
+   "votacion": "leg15-s183-20260528-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de las Fuerzas y Cuerpos de Seguridad del Estado en la lucha contra el narcotráfico.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de endurecer las penas del Código Penal por atentado, resistencia o desobediencia a agentes de seguridad y crear una fiscalía especial para estos delitos.",
+   "texto_votado": "7. Promover la reforma de los artículos 550 y 556 del Código Penal para aumentar las penas en los delitos de atentado, resistencia o desobediencia a la autoridad de los agentes, así como crear una fiscalía especial para la investigación de actos delictivos que tengan como objeto el menoscabo del principio de autoridad de las Fuerzas y Cuerpos de Seguridad.",
+   "votacion": "leg15-s183-20260528-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas del Gobierno para resolver los problemas de la justicia en España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a abandonar su actitud hacia la independencia judicial, reformar la elección de los vocales judiciales del CGPJ para que sean elegidos por jueces y magistrados, retirar los proyectos de ley sobre el Poder Judicial, el Ministerio Fiscal y el Enjuiciamiento Criminal, dotar de más medios a la Administración de Justicia y restringir los MASC como requisito de procedibilidad.",
+   "texto_votado": "1. Abandonar su inaceptable actitud de hostilidad contra la independencia judicial. 2. Promover la modificación de la Ley Orgánica del Poder Judicial, con la finalidad de que los doce vocales de origen judicial del Consejo General del Poder Judicial sean elegidos mediante voto personal, igual, directo y secreto por y entre los propios jueces y magistrados. 3. Retirar inmediatamente el Proyecto de Ley Orgánica... 5. Dotar a la Administración de Justicia de todos los medios personales, materiales y tecnológicos que sean necesarios... 6. Impulsar una modificación legislativa para restringir los s",
+   "votacion": "leg15-s183-20260528-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-05-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente Grupo Parlamentario VOX, sobre cuál va a ser la prioridad del Gobierno en materia de seguridad.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que el Gobierno dote a la Guardia Civil de más armamento y equipamiento para enfrentarse al narcotráfico (incluyendo reglas de enfrentamiento con fuerza letal), refuerce la protección jurídica de los agentes, incremente sus medios humanos y materiales, equipare sus salarios con otros cuerpos policiales, impida el cierre de Casas Cuartel en zonas rurales y conceda reconocimientos y condecoraciones a los guardias civiles fallecidos o heridos en acto de servicio.",
+   "texto_votado": "1. Garantizar que todas las unidades de la Guardia Civil que lo requieran en su combate contra el narcotráfico y la criminalidad organizada dispongan del equipamiento táctico y operativo, del armamento y la munición necesarios... 4. Reforzar de forma urgente los medios humanos, así como los recursos materiales, técnicos y operativos de la Guardia Civil... 9. Impedir el cierre, abandono, enajenación o desmantelamiento de las Casas Cuartel de la Guardia Civil en la España Rural...",
+   "votacion": "leg15-s183-20260528-v011"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-11",
+   "iniciativa": "Proposición de Ley Orgánica por la que se modifica el artículo ochenta de la Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria, para reconocer, a efectos legales, el carácter de agentes de la autoridad a los funcionarios de la Administración Penitenciaria (antes denominada Proposición de Ley Orgánica por la que se modifica el artículo 80 de la Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria, para reconocer, a efectos legales, el carácter de agentes de la autoridad a los funcionarios de Instituciones Penitenciarias).",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Reconocer legalmente el carácter de agentes de la autoridad a los funcionarios de la Administración Penitenciaria.",
+   "texto_votado": "",
+   "votacion": "leg15-s185-20260611-v038"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-11",
+   "iniciativa": "Proposición de Ley Orgánica por la que se modifica el artículo ochenta de la Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria, para reconocer, a efectos legales, el carácter de agentes de la autoridad a los funcionarios de la Administración Penitenciaria (antes denominada Proposición de Ley Orgánica por la que se modifica el artículo 80 de la Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria, para reconocer, a efectos legales, el carácter de agentes de la autoridad a los funcionarios de Instituciones Penitenciarias).",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Aprobar en conjunto la ley orgánica que reconoce a los funcionarios de la Administración Penitenciaria el carácter de agentes de la autoridad.",
+   "texto_votado": "",
+   "votacion": "leg15-s185-20260611-v039"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-07-14",
+   "iniciativa": "Proposición de Ley Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal para la protección de la libertad de expresión.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Rechazar el texto original de la proposición y sustituirlo por el texto alternativo presentado por el Grupo Popular sobre la reforma del Código Penal para la protección de la libertad de expresión",
+   "texto_votado": "",
+   "votacion": "leg15-s192-20260714-v056"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-10",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica de modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, para el cambio del modelo de elección de los vocales del Consejo General del Poder Judicial.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que se tramite la propuesta del Grupo Popular para cambiar el modelo de elección de los vocales del Consejo General del Poder Judicial.",
+   "texto_votado": "",
+   "votacion": "leg15-s196-20260910-v015"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la gestión del Ministerio de Defensa durante la reciente crisis en la ciudad de Ceuta.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica otorgar a los militares desplegados en Ceuta la condición de agentes de la autoridad para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección en la ciudad.",
+   "texto_votado": "3. Otorgar el carácter de agentes de la autoridad a los miembros de las Fuerzas Armadas que están interviniendo en Ceuta desde el pasado 30 de julio de 2026 en apoyo de las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección que se están desarrollando en dicha ciudad autónoma con el fin de preservar la seguridad y el bienestar de los ciudadanos.",
+   "votacion": "leg15-s202-20260930-v008"
+  }
+ ]
+}

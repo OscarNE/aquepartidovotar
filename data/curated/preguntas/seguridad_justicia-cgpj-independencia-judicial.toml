@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83) y reformulada tras la revisión.
+# Votaciones en que se apoyó: leg15-s196-20260910-v015, leg15-s183-20260528-v010
+# Por qué: PP y Vox votaron a favor de tramitar el cambio del modelo de elección de los vocales del CGPJ y de la moción que pedía que los doce vocales de origen judicial los eligieran los propios jueces y magistrados. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron en contra en ambas ocasiones.
+
+id = "seguridad_justicia-cgpj-independencia-judicial"
+tema = "seguridad_justicia"
+orden = 200
+texto = "¿Quién debería elegir a los vocales del Consejo General del Poder Judicial?"
+contexto = "El Consejo General del Poder Judicial (CGPJ) es el órgano de gobierno de los jueces. Hoy sus vocales los eligen las Cortes Generales. En el Congreso se han votado propuestas para que los doce vocales de origen judicial los elijan, en votación directa y secreta, los propios jueces y magistrados."
+
+[[respuestas]]
+id = "jueces-eligen-vocales-judiciales"
+texto = "Los jueces deberían elegir a los doce vocales de origen judicial"
+
+[[respuestas]]
+id = "eleccion-compartida"
+texto = "Los jueces deberían elegir a una parte y las Cortes al resto"
+
+[[respuestas]]
+id = "cortes-eligen-todos"
+texto = "Las Cortes deberían seguir eligiendo a todos los vocales, como ahora"

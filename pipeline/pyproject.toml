@@ -1,0 +1,36 @@
+[project]
+name = "aqpv"
+version = "0.1.0"
+description = "Pipeline de datos de aquepartidovotar: descarga, limpieza y procesado con LLM"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28",
+    "polars>=1.30",
+]
+
+[project.scripts]
+aqpv = "aqpv.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.12",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+# Equivalente al minimumReleaseAge de pnpm 11: no resolver versiones publicadas
+# hace menos de un día (las versiones comprometidas suelen retirarse en horas).
+exclude-newer = "1 day"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

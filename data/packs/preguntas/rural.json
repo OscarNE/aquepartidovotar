@@ -1,0 +1,620 @@
+{
+ "candidatas": 127,
+ "descripcion": "Agricultura, ganadería, pesca, despoblación, caza",
+ "nombre": "Mundo rural y agricultura",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "rural",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-02-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a impulsar el Gobierno para salvaguardar los intereses del campo español y garantizar la libertad y viabilidad de nuestro sector primario frente a las imposiciones comunitarias y la competencia desleal extranjera.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir al Gobierno que promueva en la UE la prohibición de importar productos agroalimentarios tratados con fitosanitarios prohibidos en la UE.",
+   "texto_votado": "Promover en el seno de la UE la prohibición de la importación de productos agroalimentarios de terceros países que hayan sido tratados con fitosanitarios prohibidos en territorio UE.",
+   "votacion": "leg15-s023-20240222-v005"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a impulsar el Gobierno para salvaguardar los intereses del campo español y garantizar la libertad y viabilidad de nuestro sector primario frente a las imposiciones comunitarias y la competencia desleal extranjera.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir al Gobierno que aumente los controles en frontera, especialmente con Marruecos, para asegurar el cumplimiento de la reciprocidad y las normativas de importación.",
+   "texto_votado": "Garantizar la aplicación del Principio de Reciprocidad y aumentar los controles en frontera, especialmente con Marruecos, para asegurar que los productos importados cumplen con las normativas internas de la UE y las cantidades arancelarias establecidas en el acuerdo de libre comercio.",
+   "votacion": "leg15-s023-20240222-v006"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa apoyar priorizar el agua de riego a la agricultura y ganadería familiar y recortar un 80% el consumo de agua de explotaciones de regadío y ganadería hiperintensivos en manos de fondos de inversión en situaciones de emergencia hídrica.",
+   "texto_votado": "Apostar por la modernización de regadíos y priorizar las concesiones de riego a la agricultura y ganadería familiar, social y sostenible. En las CCAA y en coordinación son sus administraciones territoriales, con situaciones de emergencia, aplicar recortes en las dotaciones de agua de explotaciones agroganaderas en manos de fondos de inversión, concretamente un recorte del consumo de agua del regadío hiperintensivo y de la ganadería hiperintensiva del 80 %, generando ayudas para facilitar el paso del regadío al secano.",
+   "votacion": "leg15-s029-20240314-v034"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí significa pedir a las comunidades autónomas que hagan cumplir la Ley de Cadena Alimentaria, incluyendo la prohibición de venta a pérdidas y el respeto a los costes de producción al fijar precios a los agricultores.",
+   "texto_votado": "Instar a las CCAA a cumplir la Ley de Cadena Alimentaria aprobada la pasada legislatura, que incluye medidas como la prohibición de venta a pérdidas y tener en cuenta los costes de producción a la hora de estipular los precios a los productores, para ello deben poner en marcha los observatorios de precios publicando los índices de costes de cada una de las producciones de su comunidad.",
+   "votacion": "leg15-s029-20240314-v035"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí significa apoyar la elaboración de una ley estatal específica para proteger y priorizar el modelo de agricultura y ganadería familiar, reduciendo su carga burocrática.",
+   "texto_votado": "Elaborar una ley estatal de Agricultura y Ganadería familiar priorizando políticas para este modelo de producción de alimentos y medidas para eliminar la carga burocrática de manera que la agricultura y ganadería familiar y social no se vea asfixiada por ella.",
+   "votacion": "leg15-s029-20240314-v036"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa apoyar la creación, junto con las comunidades autónomas, de un fondo específico de ayudas para paliar los efectos de la sequía en el sector agrario.",
+   "texto_votado": "Poner en marcha un 'Fondo de ayuda ante la crisis climática' junto con las CCAA para paliar los efectos derivados de la sequía.",
+   "votacion": "leg15-s029-20240314-v039"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa apoyar un plan para fomentar la producción agrícola social y cooperativa usando terrenos agrícolas propiedad de la SAREB.",
+   "texto_votado": "Realizar un plan de Fomento de la Producción Social y Cooperativa agrícola utilizando para ello los terrenos agrícolas de los que la SAREB es titular.",
+   "votacion": "leg15-s029-20240314-v042"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa pedir a la UE que reoriente los fondos de la Política Agraria Común hacia las pequeñas explotaciones familiares frente a la gran producción.",
+   "texto_votado": "Plantear a las instancias europeas una modificación de la Política Agraria Común, donde se orienten los fondos a las pequeñas explotaciones familiares y no a la gran producción.",
+   "votacion": "leg15-s029-20240314-v043"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa apoyar una moratoria a nuevos regadíos hiperintensivos y macrogranjas en manos de fondos de inversión, extendida a cuencas en sequía, exceptuando a la ganadería familiar.",
+   "texto_votado": "Aplicar una moratoria a los regadíos hiperintensivos en manos de fondos buitre y macrogranjas. Una moratoria que debería extenderse a la apertura de nuevos regadíos ordinarios en cuencas afectadas habitualmente por la sequía, así como el control del suministro a aquellos ya existentes en cuencas que se encuentren en situación de sequía, exceptuando a la ganadería familiar y profesional.",
+   "votacion": "leg15-s029-20240314-v046"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-03-14",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "no",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí significa apoyar realizar un 'mapa agronómico' científico para redefinir los usos de la tierra según la disponibilidad de agua y proteger a pequeñas y medianas explotaciones afectadas por el cambio climático.",
+   "texto_votado": "Realizar un 'mapa agronómico' actualizado, que bajo los parámetros científicos pueda servir para una redefinición de los usos racionales de la tierra en equilibrio con la disponibilidad de recursos hídricos. El objetivo debe ser no dejar caer a ninguna pequeña o mediana explotación agrícola o ganadera, que se vean afectadas por las consecuencias de la crisis climática...",
+   "votacion": "leg15-s029-20240314-v048"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-27",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de transición ecológica desarrolladas por el Gobierno y el impacto en el sistema alimentario, la lucha contra la despoblación y la garantía de abastecimiento de recursos hídricos de nuestro país.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí respalda instar al Gobierno a dotar al sector agroalimentario de instrumentos que refuercen su carácter estratégico y garanticen la seguridad alimentaria.",
+   "texto_votado": "Dotar al sector agroalimentario de nuevos y más eficaces instrumentos que refuercen su carácter estratégico esencial, reforzar el futuro de la producción agraria y de la industria alimentaria, como forma de garantizar la seguridad alimentaria, el suministro a los mercados y el acceso de la población a una alimentación suficiente, garantizada y de calidad.",
+   "votacion": "leg15-s052-20240627-v024"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-27",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de transición ecológica desarrolladas por el Gobierno y el impacto en el sistema alimentario, la lucha contra la despoblación y la garantía de abastecimiento de recursos hídricos de nuestro país.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí respalda que el Gobierno destine recursos, incluidos fondos Next Generation EU, a infraestructuras del mundo agrario y alimentario.",
+   "texto_votado": "Disponer de recursos financieros suficientes para desarrollar las infraestructuras vinculadas con el mundo agrario y alimentario, como el uso de recursos de los fondos Next Generation EU.",
+   "votacion": "leg15-s052-20240627-v027"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-27",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de transición ecológica desarrolladas por el Gobierno y el impacto en el sistema alimentario, la lucha contra la despoblación y la garantía de abastecimiento de recursos hídricos de nuestro país.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí respalda que el Gobierno dialogue con el sector primario y aplique un mecanismo de evaluación de impacto rural antes de aprobar leyes medioambientales.",
+   "texto_votado": "Abrir el dialogo con el sector primario en el diseño de las políticas medioambientales y aplicar el denominado 'Mecanismo rural de garantía' o Rural Proofing para evaluar el impacto que puede tener en el medio rural las leyes antes de su aprobación.",
+   "votacion": "leg15-s052-20240627-v028"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-11-14",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, para defender al campo español.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar la Proposición no de Ley de VOX, en los términos de su propia enmienda, para defender al sector agrario español",
+   "texto_votado": "",
+   "votacion": "leg15-s076-20241114-v042"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que adoptará el Gobierno para evitar que el Pacto Verde europeo arrase el campo español.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir que se rechace el acuerdo comercial UE-Mercosur en todo lo que perjudique a los productores españoles, al sector primario y al mundo rural.",
+   "texto_votado": "Rechazar el acuerdo comercial UE-Mercosur, en todo aquello que perjudique los intereses de los productores españoles, y concretamente al sector primario, al mundo rural y a sus formas tradicionales de vida.",
+   "votacion": "leg15-s095-20250226-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que adoptará el Gobierno para evitar que el Pacto Verde europeo arrase el campo español.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir que se suspenda de inmediato la financiación del sector agrícola de terceros países y se destinen esos fondos a la producción agroalimentaria nacional.",
+   "texto_votado": "Suspender de inmediato la financiación del sector agrícola de terceros países y reasignar esos fondos a la producción agroalimentaria nacional.",
+   "votacion": "leg15-s095-20250226-v012"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-04-10",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, sobre el nuevo mapa concesional estatal de los servicios de transporte público regular de viajeros por carretera.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que el Gobierno retire el borrador del nuevo mapa concesional estatal de transporte público interurbano por carretera y elabore una nueva propuesta previa consulta con las Comunidades Autónomas en la Conferencia Sectorial de Transportes, acordando con ellas cualquier transferencia de tráficos y garantizando financiación estable para los servicios que el Estado deje de prestar.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Retirar el borrador del nuevo mapa concesional estatal de los servicios de transporte público interurbano regular de viajeros por carretera realizado en mayo de 2022. 2. Elaborar una nueva propuesta, y para realizarla con carácter previo y de manera urgente convocar la Conferencia Sectorial de Transportes... 3. En el caso de que quisiera transferir tráficos a las Comunidades Autónomas, acordar previamente con cada una de ellas la modificación del nuevo mapa concesional... 4. Establecer un marco estable y permanente de financiación para las C",
+   "votacion": "leg15-s106-20250410-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-06-12",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa a la defensa del olivar en el contexto de la sobreinstalación de plantas de generación renovable.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar medidas que protejan el olivar, garantizando la rentabilidad de su gestión agraria y su conservación como parte esencial del paisaje, la cultura y la economía rural.",
+   "texto_votado": "Proteger el olivar, impulsando medidas que garanticen la rentabilidad de su gestión agraria y su conservación como parte esencial del paisaje, la cultura y la economía rural.",
+   "votacion": "leg15-s118-20250612-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las actuaciones que piensa acometer el Gobierno en apoyo al medio rural y al sistema agroalimentario, en particular al sector primario y al forestal, por su contribución en la lucha contra los incendios, en un contexto de cambio climático.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vale a favor de que el Gobierno implemente en 2025 medidas fiscales, laborales, de seguridad social y líneas de financiación para paliar las pérdidas del sector agrario en las zonas afectadas por los incendios de 2025.",
+   "texto_votado": "Implementar en este año 2025, medidas fiscales, laborales y de seguridad social, así como ayudas específicas de apoyo al sector agrario, creación de líneas de financiación y avales -nacionales y europeos- que permitan paliar las pérdidas en las zonas afectadas por los incendios de 2025.",
+   "votacion": "leg15-s136-20251008-v107"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las actuaciones que piensa acometer el Gobierno en apoyo al medio rural y al sistema agroalimentario, en particular al sector primario y al forestal, por su contribución en la lucha contra los incendios, en un contexto de cambio climático.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vale a favor de que el Gobierno defienda en la UE una Política Agraria Común con presupuesto propio suficiente, no diluido en fondos generales.",
+   "texto_votado": "Defender, en la negociación del Marco Financiero Plurianual 2028-2034, una Política Agraria Común (PAC) autónoma, independiente y estratégica, con presupuesto propio suficiente, no diluido en fondos generales, ni para ayudas directas ni para desarrollo rural.",
+   "votacion": "leg15-s136-20251008-v110"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las actuaciones que piensa acometer el Gobierno en apoyo al medio rural y al sistema agroalimentario, en particular al sector primario y al forestal, por su contribución en la lucha contra los incendios, en un contexto de cambio climático.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Vale a favor de revisar la regulación social y laboral que dificulta el acceso a mano de obra en el mundo rural, incluida la contratación de inmigrantes regulares en origen.",
+   "texto_votado": "Revisar la regulación social y laboral que está impidiendo el acceso a mano de obra en las zonas rurales, entre ellas la contratación de inmigrantes regulares en origen.",
+   "votacion": "leg15-s136-20251008-v115"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-16",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la estrategia que desarrollará el Gobierno para garantizar la supervivencia del campo español.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa apoyar un conjunto de medidas proteccionistas para el campo español: rechazar el Pacto Verde Europeo y el Acuerdo de París, oponerse a integrar la PAC en un fondo presupuestario común y a los recortes en fondos pesqueros, exigir reciprocidad y más controles frente a importaciones agrícolas, limitar la implantación de renovables en suelo agrícola y en el mar, impulsar un Plan Nacional del Agua y medidas de relevo generacional en el sector primario (sin incluir el punto sobre el Sáhara Occidental, votado aparte).",
+   "texto_votado": "1. Rechazar el Pacto Verde Europeo y promover la derogación de todas aquellas políticas derivadas de dicho marco que perjudiquen la competitividad de la agricultura, la ganadería y la pesca españolas, así como la soberanía alimentaria nacional. [...] (y el resto de puntos de la moción, excepto el 5.b, incluyendo denuncia del Acuerdo de París, rechazo a la integración de la PAC, medidas frente a importaciones, moratoria eólica marina, Plan Nacional del Agua, protección del sector pesquero y plan de relevo generacional).",
+   "votacion": "leg15-s139-20251016-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al rechazo de la integración de la Política Agraria Común (PAC) en un fondo presupuestario único de la Unión Europea en defensa de su carácter estratégico, autónomo y nacionalmente gestionable.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": null,
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir que España rechace de forma explícita la propuesta de la Comisión Europea de integrar la PAC en un fondo presupuestario único y de recortar más del 20% su presupuesto, defendiendo que mantenga autonomía presupuestaria propia.",
+   "texto_votado": "Mostrar de forma explícita el rechazo de España a la propuesta de la Comisión Europea de integrar la PAC en un fondo presupuestario común, así como la reducción más del 20 % de su presupuesto en el MFP 2028-2034, y exigir el mantenimiento de su estatus como política propia, diferenciada y con autonomía presupuestaria.",
+   "votacion": "leg15-s142-20251028-v004"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al rechazo de la integración de la Política Agraria Común (PAC) en un fondo presupuestario único de la Unión Europea en defensa de su carácter estratégico, autónomo y nacionalmente gestionable.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que defienda en el Consejo Europeo y el Parlamento Europeo una PAC centrada en agricultores y ganaderos, con preferencia comunitaria, estabilidad de rentas y seguridad alimentaria.",
+   "texto_votado": "Defender en el Consejo Europeo y en el Parlamento Europeo la necesidad de una PAC al servicio de los agricultores y ganaderos europeos, basada en los principios de preferencia comunitaria, estabilidad de rentas, seguridad alimentaria y desarrollo rural.",
+   "votacion": "leg15-s142-20251028-v005"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-28",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al rechazo de la integración de la Política Agraria Común (PAC) en un fondo presupuestario único de la Unión Europea en defensa de su carácter estratégico, autónomo y nacionalmente gestionable.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica oponerse a que la PAC quede supeditada a los objetivos del Pacto Verde Europeo o la Agenda 2030, pidiendo que sus fondos se destinen exclusivamente a fines agrarios y no a estrategias climáticas.",
+   "texto_votado": "Oponerse a cualquier intento de supeditar la PAC a los objetivos ideológicos del Pacto Verde Europeo o la Agenda 2030, garantizando que sus fondos se orienten exclusivamente a fines agrarios y no a estrategias climáticas o de transición energética ajenas a la producción agrícola y ganadera.",
+   "votacion": "leg15-s142-20251028-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-19",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para defender en el Consejo de la Unión Europea una financiación adecuada para la Política Agraria Común y la Política Pesquera Común en el Marco Financiero Plurianual 2028-2034.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "abstencion"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que defienda ante la UE un presupuesto fuerte y autónomo para la Política Agraria Común y la Política Pesquera Común en 2028-2034, oponiéndose a los recortes propuestos (22% PAC, 60% PPC), rechazando su fusión en un fondo único, blindando las ayudas directas a agricultores y pescadores y protegiendo el POSEI para Canarias.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Defender los intereses de los agricultores, ganaderos y pescadores españoles en el próximo Marco Financiero Plurianual de la Unión Europea. 2. Oponerse al recorte inasumible del 22 % en la Política Agraria Común (PAC) y del 60 % a la Política Pesquera Común (PPC)... 4. Manifestar el rechazo firme a la creación de un fondo único que diluya la PAC y la PPC... 6. Defender la dotación del Programa de Opciones Específicas por la lejanía y la insularidad (POSEI)...",
+   "votacion": "leg15-s148-20251119-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-27",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la digitalización y el mantenimiento de los centros de examen desplazados para las pruebas de obtención del permiso de conducir.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica pedir al Gobierno que garantice que los centros de examen desplazados para las pruebas de conducir sigan funcionando en los municipios que ya los tienen, para que la digitalización no excluya a zonas rurales o poco pobladas.",
+   "texto_votado": "Garantizar la continuidad y el adecuado funcionamiento de los centros de examen desplazados para las pruebas teóricas y prácticas de conducir en todos aquellos municipios que actualmente cuentan con este servicio, evitando que la digitalización de los procedimientos suponga un obstáculo para los ciudadanos de zonas rurales o con menor densidad de población.",
+   "votacion": "leg15-s151-20251127-v004"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-12",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuáles van a ser las medidas del Gobierno para garantizar la protección de nuestro sector porcino.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica respaldar un amplio paquete de medidas para proteger al sector porcino frente a la Peste Porcina Africana, incluyendo ayudas económicas a ganaderos, un Plan Nacional de Control del Jabalí con caza intensiva y uso de tecnologías avanzadas, una auditoría independiente a Cataluña, refuerzo de controles fronterizos y la creación de un mando único estatal frente a la enfermedad.",
+   "texto_votado": "El Congreso de los Diputados, insta al Gobierno a impulsar las siguientes medidas: 1. Declarar de manera inmediata la Peste Porcina Africana (PPA) como amenaza sanitaria prioritaria de ámbito nacional... 4. Aprobar una línea de ayudas al sector porcino que incluya compensaciones por pérdidas de mercado... 6. Crear un Mando Único Operativo Nacional contra la PPA bajo la autoridad del Ministerio de Agricultura. 8. Aprobar con carácter urgente un Plan Nacional de Control del Jabalí, que incluya medidas de reducción intensiva... 9. Modificar con urgencia el Reglamento de Armas y la legislación cin",
+   "votacion": "leg15-s159-20260212-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-24",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la modificación de la Ley 87/1978, de 28 de diciembre, de Seguros Agrarios Combinados, para establecer seguros sobre los ingresos y las rentas, y reforzar la sostenibilidad de las producciones agrarias.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Supone apoyar que se tramite la reforma de la Ley de Seguros Agrarios Combinados para crear seguros sobre ingresos y rentas agrarias y reforzar la sostenibilidad de las producciones agrarias.",
+   "texto_votado": "",
+   "votacion": "leg15-s167-20260324-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-06-25",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la situación del sector primario español ante la nueva propuesta de Política Agraria Común y el Acuerdo de Mercosur.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": null,
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí respalda rechazar la integración de la PAC en un fondo presupuestario único de la UE, rechazar y paralizar el acuerdo UE-Mercosur sometiéndolo a referéndum, suspender el régimen de comercio de derechos de emisión de CO2 y el Mecanismo de Ajuste en Frontera por Carbono, y reforzar controles fronterizos y cláusulas espejo frente a importaciones agroalimentarias de terceros países.",
+   "texto_votado": "«El Congreso de los Diputados, insta al Gobierno a impulsar las siguientes medidas: 1. Rechazar de forma explícita la propuesta de la Comisión Europea de integrar la Política Agraria Común (PAC) en un fondo presupuestario común dentro del Marco Financiero Plurianual 2028-2034... 5. Suspender de manera inmediata el régimen de comercio de los derechos de emisión de CO2... 6. Rechazar el acuerdo comercial UE-Mercosur, en todo aquello que perjudique a los intereses nacionales... 7. Paralizar de forma inmediata la aplicación provisional del acuerdo comercial UE-Mercosur, y someter el mismo a referé",
+   "votacion": "leg15-s191-20260625-v017"
+  }
+ ]
+}

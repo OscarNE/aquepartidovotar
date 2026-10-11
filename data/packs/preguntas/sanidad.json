@@ -1,0 +1,620 @@
+{
+ "candidatas": 50,
+ "descripcion": "Sistema sanitario, sanidad pública/privada, salud mental, farmacia",
+ "nombre": "Sanidad",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "sanidad",
+ "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-02-06",
+   "iniciativa": "Del Grupo Parlamentario VOX, sobre la planificación y asistencia sanitaria que va a desarrollar la Ministra de Sanidad para asegurar el derecho a la protección de la salud de todos los españoles, y en particular la de aquellos que padecen enfermedades crónicas gravemente limitantes.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa instar al Gobierno a garantizar el acceso igualitario a los servicios sanitarios en toda España independientemente de la comunidad autónoma de residencia, a promover una ley de atención integral para enfermos de ELA y personas en gran dependencia, a facilitar el diagnóstico y tratamiento de enfermedades raras, a elaborar un Plan Nacional de Sanidad con tarjeta sanitaria única e historia clínica digital común, y a mejorar las condiciones laborales y salariales del personal sanitario en todo el país.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Promover que se garantice la suficiencia de la atención a las necesidades reales de los españoles [...]. 2. Garantizar el acceso de todos los españoles en condiciones de igualdad a los servicios sanitarios, con independencia de su lugar de residencia. 3. Promover la aprobación de una ley que asegure la atención integral a los enfermos de Esclerosis Lateral Amiotrófica ('ELA') y otras personas en situación de gran dependencia. 4. Favorecer que las personas que padecen enfermedades raras puedan beneficiarse de un diagnóstico precoz y acceder a",
+   "votacion": "leg15-s019-20240206-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-03-19",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Junts per Catalunya, para mejorar la calidad de vida de las personas con esclerosis lateral amiotrófica.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se inicie la tramitación de la Proposición de Ley para mejorar la calidad de vida de las personas con esclerosis lateral amiotrófica.",
+   "texto_votado": "",
+   "votacion": "leg15-s031-20240319-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-03-21",
+   "iniciativa": "Solicitud del Sr. López Álvarez y otros 72 Diputados, de creación de una Comisión de Investigación sobre los hechos, responsabilidades y enseñanzas en torno a los procesos de contratación para la adquisición de material sanitario por parte de las Administraciones públicas durante la crisis pandémica ocasionada por la COVID-19.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota a favor de crear una comisión de investigación sobre la contratación de material sanitario por las Administraciones públicas durante la pandemia de COVID-19.",
+   "texto_votado": "",
+   "votacion": "leg15-s033-20240321-v014"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-04-23",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, para la atención integral de las personas afectadas por enfermedades neurodegenerativas, como la Esclerosis Lateral Amiotrófica (ELA).",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se tramite una ley para la atención integral de las personas afectadas por enfermedades neurodegenerativas, como la ELA.",
+   "texto_votado": "",
+   "votacion": "leg15-s036-20240423-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-28",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su posterior trasplante.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí apoya iniciar la tramitación de la proposición de ley para mejorar la protección de las personas donantes vivos de órganos destinados a trasplante.",
+   "texto_votado": "",
+   "votacion": "leg15-s041-20240528-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-05-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las medidas que piensa adoptar el Gobierno para favorecer las condiciones de vida de los jóvenes en España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Significa pedir al Gobierno que implemente de inmediato las medidas de prevencion y atencion del suicidio y la salud mental en el ambito educativo, y que aumente los recursos destinados a la salud mental.",
+   "texto_votado": "Implementar de inmediato las iniciativas aprobadas para la prevencion, deteccion y atencion a problemas de salud mental y conducta suicida en el ambito educativo como consecuencia de la mocion de interpelacion urgente del Grupo Popular, del dia 23 de marzo de 2023, debatida en el Congreso de los Diputados. Asi como aumentar los recursos destinados a la salud mental.",
+   "votacion": "leg15-s043-20240530-v025"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-20",
+   "iniciativa": "Votación de la enmienda a la totalidad de texto alternativo a la Proposición de Ley Orgánica para la atención integral de las necesidades de las personas afectadas por la Esclerosis Lateral Amiotrófica, presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Sustituir la proposición de ley orgánica sobre atención a personas afectadas por ELA por el texto alternativo presentado por VOX.",
+   "texto_votado": "",
+   "votacion": "leg15-s049-20240620-v023"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-20",
+   "iniciativa": "Votación de la enmienda a la totalidad de texto alternativo a la Proposición de Ley para mejorar la calidad de vida de las personas con esclerosis lateral amiotrófica, presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Sustituir la proposición de ley sobre calidad de vida de las personas con ELA por el texto alternativo presentado por VOX.",
+   "texto_votado": "",
+   "votacion": "leg15-s049-20240620-v024"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-20",
+   "iniciativa": "Votación de la enmienda a la totalidad de texto alternativo a la Proposición de Ley para la atención integral de las personas afectadas por enfermedades neurodegenerativas, como la Esclerosis Lateral Amiotrófica (ELA), presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Sustituir la proposición de ley sobre atención a personas con enfermedades neurodegenerativas (como la ELA) por el texto alternativo presentado por VOX.",
+   "texto_votado": "",
+   "votacion": "leg15-s049-20240620-v025"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-27",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la consecución urgente de soluciones a la necesidad extrema de profesionales sanitarios de atención primaria en el conjunto del Sistema Nacional de Salud este verano.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir al Gobierno/Ministerio de Sanidad que, coordinándose con las Comunidades Autónomas y los profesionales, adopte con urgencia medidas para cubrir la falta de sanitarios en Atención Primaria este verano, priorizando la homologación de títulos extracomunitarios y permitiendo que los MIR de cuarto año atiendan pacientes con supervisión.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno -al Ministerio de Sanidad- a trabajar, desde el cumplimiento riguroso de la normativa y del reparto competencial vigentes, y desde el consenso real con las Comunidades Autónomas y la coordinación plena con los representantes de los profesionales sanitarios, para materializar con extrema urgencia medidas de utilidad real frente a la crítica necesidad de los citados profesionales sanitarios que existe en la Atención Primaria del conjunto del Sistema Nacional de Salud de cara a los meses del presente verano. Garantizando siempre la calidad y la segur",
+   "votacion": "leg15-s052-20240627-v023"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-10-10",
+   "iniciativa": "Votación del dictamen de la Proposición de Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible (antes denominada Proposición de Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos neurológicos de alta complejidad y curso irreversible).",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar la aprobación definitiva de la ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible.",
+   "texto_votado": "",
+   "votacion": "leg15-s066-20241010-v015"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-11-21",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las responsabilidades y actuaciones del Ministerio del Interior durante la crisis provocada por la DANA.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que se agilice el uso del fondo de 15 millones para salud mental y se cree un gabinete psicológico de apoyo a los afectados por la DANA.",
+   "texto_votado": "Asegurar la eficaz y ágil ejecución del fondo de 15 millones incluido en el Real Decreto Ley 7/2024 en materia de salud mental... creación de un gabinete psicológico de seguimiento de los afectados... facilitar espacios... apoyo psicológico y emocional necesario.",
+   "votacion": "leg15-s079-20241121-v054"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-11-26",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario VOX, para la garantía, a nivel estatal, del funcionamiento efectivo de la tarjeta sanitaria individual y de la plena interoperabilidad de las historias clínicas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de iniciar la tramitación de una ley para garantizar a nivel estatal el funcionamiento de la tarjeta sanitaria individual y la plena interoperabilidad de las historias clínicas entre comunidades autónomas.",
+   "texto_votado": "",
+   "votacion": "leg15-s080-20241126-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-12-10",
+   "iniciativa": "Proposición de Ley sobre ratios de enfermeras para garantizar la seguridad del paciente en centros sanitarios y otros ámbitos (corresponde a los números de expediente 120/000018/0000 de la XII Legislatura, 120/000005/0000 de la XIII Legislatura y 120/00004/0000 de la XIV Legislatura).",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí supone iniciar la tramitación de una ley que fija ratios mínimas de enfermeras en los centros sanitarios para garantizar la seguridad del paciente.",
+   "texto_votado": "",
+   "votacion": "leg15-s083-20241210-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-12-12",
+   "iniciativa": "Proposición de Ley para la mejora de la protección de las personas donantes en vivo de órganos o tejidos para su posterior trasplante.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Aceptar la enmienda introducida por el Senado a la ley que refuerza la protección de las personas que donan en vida órganos o tejidos.",
+   "texto_votado": "",
+   "votacion": "leg15-s085-20241212-v012"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-11",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la violencia en el ámbito sanitario.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se tramite una ley para combatir la violencia contra el personal sanitario.",
+   "texto_votado": "",
+   "votacion": "leg15-s090-20250211-v002"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-02-12",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre la menopausia.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a investigar la menopausia y sus síntomas, informar sobre la falta de eficacia de terapias no científicas, lanzar campañas de sensibilización, mejorar la coordinación asistencial entre Atención Primaria y Especializada, formar a profesionales sanitarios en menopausia y aplicar la ley de salud sexual y reproductiva en materia de educación menstrual.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Estudiar, investigar y analizar los casos de las mujeres con menopausias que tengan afectada su salud por precocidad (premenopausia), y en la menopausia y posmenopausia (climaterio) con signos y síntomas evidentes. [...] 3. Poner en marcha campañas de información, sensibilización, difusión y educación para la salud sobre la menopausia [...] 6. Fomentar la inclusión de la menopausia en la formación de matronas, enfermería obstétrico-ginecológica, enfermería general y medicina familiar y comunitaria [...]",
+   "votacion": "leg15-s091-20250212-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Votación del dictamen del Proyecto de Ley por la que se crea la Agencia Estatal de Salud Pública y se modifica la Ley 33/2011, de 4 de octubre, General de Salud Pública.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota a favor de crear la Agencia Estatal de Salud Pública y modificar la Ley General de Salud Pública para regular su funcionamiento.",
+   "texto_votado": "",
+   "votacion": "leg15-s101-20250320-v019"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-04-08",
+   "iniciativa": "Proposición de Ley del Parlamento de Andalucía, relativa a la gratuidad de los productos ópticos y de salud visual.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Apoya iniciar el trámite de una ley que establezca la gratuidad de los productos ópticos y de salud visual.",
+   "texto_votado": "",
+   "votacion": "leg15-s104-20250408-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-16",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre la aplicación del baremo de valoración de la discapacidad a las personas con cardiopatía congénita del adulto.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Apoyar que el Gobierno impulse, junto con comunidades autónomas y entidades locales, un estudio sobre cómo se aplica el baremo de discapacidad a adultos con cardiopatía congénita, para detectar problemas y proponer soluciones.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a impulsar, en colaboración con las comunidades autónomas y entidades locales, en el ámbito de sus competencias, en el marco de la Comisión Estatal de Coordinación y Seguimiento de la Valoración del Grado de Discapacidad, un estudio relativo a la aplicación del baremo de valoración de la discapacidad a las personas con cardiopatía congénita del adulto con la finalidad de detectar posibles problemas o disfunciones, así como, en su caso, proponer medidas para solucionarlos.",
+   "votacion": "leg15-s139-20251016-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-21",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de compensación económica para las personas celíacas.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí permite iniciar el trámite parlamentario de una ley para establecer una compensación económica a las personas celíacas.",
+   "texto_votado": "",
+   "votacion": "leg15-s140-20251021-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-28",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, para regular el uso de la palabra cáncer.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a promover, junto a medios de comunicación e instituciones, un lenguaje responsable y empático sobre el cáncer que evite su uso como metáfora de algo destructivo, y a elaborar recomendaciones para el tratamiento informativo de la enfermedad basadas en evidencias científicas.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. En colaboración con los medios de comunicación, instituciones educativas, culturales y sanitarias, y entidades sociales, promover en el conjunto de la acción institucional un lenguaje responsable y empático en torno al cáncer, evitando su uso como sinónimo de hecho grupal destructivo, y reconociendo la realidad creciente de quienes lo superan. 2. Elaborar y difundir recomendaciones para el tratamiento informativo sobre el cáncer por los medios de comunicación, basado en evidencias científicas, que contribuya a reducir la desinformación en es",
+   "votacion": "leg15-s142-20251028-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-13",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre el 40 aniversario de la aprobación de la Ley General de Sanidad y de reconocimiento a la figura de Ernest Lluch.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí supone apoyar el reconocimiento institucional del 40 aniversario de la Ley General de Sanidad y de la figura de Ernest Lluch como su impulsor, destacar el papel de los profesionales sanitarios desde su entrada en vigor, y reafirmar el compromiso con la sanidad pública, gratuita y universal.",
+   "texto_votado": "El Congreso insta al Gobierno a: 1. Promover el reconocimiento institucional del 40 aniversario de la aprobación de la Ley General de Sanidad... 2. Reconocer la figura de Ernest Lluch, Ministro de Sanidad impulsor de la Ley General de Sanidad... 3. Defender el papel de los profesionales sanitarios... 4. Asimismo, el Congreso reafirma su compromiso con la defensa de la sanidad pública, gratuita y universal, y con el reconocimiento de quienes, como Ernest Lluch, la hicieron posible.",
+   "votacion": "leg15-s146-20251113-v058"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-27",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista sobre programa de cribado neonatal del Sistema Nacional de Salud.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Vota sí para iniciar la tramitación de una ley que establece un programa de cribado neonatal en el Sistema Nacional de Salud.",
+   "texto_votado": "",
+   "votacion": "leg15-s151-20251127-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar la asistencia sanitaria de los españoles.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí significa pedir derogar el decreto que amplía el acceso sanitario a los extranjeros sin residencia legal, establecer la prioridad nacional en el acceso al sistema sanitario y la remigración de extranjeros que no cotizan, combatir el turismo sanitario, reforzar personal y financiación del Sistema Nacional de Salud, retirar la reforma del Estatuto Marco y crear un Estatuto Médico propio.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Derogar el Real Decreto 180/2026... 2. Establecer la prioridad nacional en el acceso al sistema sanitario con carácter general... y proceder a la remigración de todos aquellos extranjeros que, por no contribuir con su trabajo y esfuerzo a la economía nacional, erosionan el estado de bienestar de los españoles... 9. Retirar de forma inmediata la propuesta del Gobierno de reformar la Ley 55/2003... 10. Promover los cambios legislativos necesarios para la creación de un Estatuto Médico propio...",
+   "votacion": "leg15-s169-20260326-v051"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-30",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al colapso del Sistema Nacional de Salud provocado por el Gobierno de España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar derogar el Real Decreto que regula el acceso sanitario con cargo a fondos públicos de extranjeros sin residencia legal, establecer la prioridad nacional en el acceso al sistema sanitario, vincular el deterioro de la sanidad pública a la inmigración masiva y combatir el 'turismo sanitario'.",
+   "texto_votado": "1. Derogar el Real Decreto 180/2026, de 11 de marzo, por el que se regula el reconocimiento del derecho a la protección de la salud y a la atención sanitaria con cargo a fondos públicos de las personas extranjeras que encontrándose en España no tengan su residencia legal en el territorio español. 2. Establecer la prioridad nacional en el acceso al sistema sanitario con carácter general... y proceder a la remigración de todos aquellos extranjeros que, por no contribuir con su trabajo y esfuerzo a la economía nacional, erosionan el estado de bienestar de los españoles.",
+   "votacion": "leg15-s177-20260430-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-30",
+   "iniciativa": "Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de reforma del artículo 43 de la Constitución Española, presentadas por los Grupos Parlamentarios Popular en el Congreso y VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota a favor de rechazar el proyecto de reforma del artículo 43 de la Constitución, devolviéndolo y evitando su tramitación.",
+   "texto_votado": "",
+   "votacion": "leg15-s177-20260430-v012"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-05-26",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, para la promoción del consumo de alimentos y bebidas saludables.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota a favor de iniciar la tramitación de una ley para promover el consumo de alimentos y bebidas saludables.",
+   "texto_votado": "",
+   "votacion": "leg15-s181-20260526-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-05-28",
+   "iniciativa": "Real Decreto-ley 11/2026, de 12 de mayo, por el que se modifica la aportación de los usuarios y sus beneficiarios en la prestación farmacéutica ambulatoria.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar la convalidación del Real Decreto-ley que modifica la aportación (copago) de los usuarios y beneficiarios en la prestación farmacéutica ambulatoria.",
+   "texto_votado": "",
+   "votacion": "leg15-s183-20260528-v012"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-10",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, sobre el reconocimiento de la profesión de biólogo y trabajador social como profesión sanitaria.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar que se tramite el reconocimiento de las profesiones de biólogo y trabajador social como profesión sanitaria.",
+   "texto_votado": "",
+   "votacion": "leg15-s196-20260910-v016"
+  }
+ ]
+}

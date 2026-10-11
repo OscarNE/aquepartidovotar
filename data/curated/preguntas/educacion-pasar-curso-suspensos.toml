@@ -1,0 +1,25 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83) y reformulada tras la revisión.
+# Votaciones en que se apoyó: leg15-s066-20241010-v010, leg15-s066-20241010-v009, leg15-s200-20260923-v004
+# Por qué: El modelo basado en impedir pasar de curso o titular con suspensos y la derogación de la ley educativa vigente los apoyaron PP y Vox; votaron no PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG. En la moción posterior, PP se abstuvo y solo Vox votó sí.
+
+id = "educacion-pasar-curso-suspensos"
+tema = "educacion"
+orden = 90
+texto = "¿Debería poder un alumno pasar de curso u obtener el título con asignaturas suspensas?"
+contexto = "Quienes defienden exigir aprobarlo todo lo ven como una forma de reforzar la exigencia académica; quienes defienden permitir excepciones buscan evitar repeticiones y el abandono escolar."
+
+[[respuestas]]
+id = "nunca"
+texto = "No, para pasar de curso u obtener el título hay que aprobar todas las asignaturas."
+
+[[respuestas]]
+id = "excepcional"
+texto = "Solo de forma excepcional, con un límite fijo de muy pocas asignaturas suspensas."
+
+[[respuestas]]
+id = "decide-equipo-docente"
+texto = "Sí, cuando el equipo docente lo decida según la evolución global de cada alumno."
+
+[[respuestas]]
+id = "regla-general"
+texto = "Sí, como regla general, recuperando los suspensos con refuerzo y sin repetir curso."

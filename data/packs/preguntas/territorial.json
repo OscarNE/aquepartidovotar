@@ -1,0 +1,620 @@
+{
+ "candidatas": 149,
+ "descripcion": "Autonomías, financiación autonómica, Cataluña, País Vasco, amnistía, lenguas cooficiales",
+ "nombre": "Modelo territorial",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "podemos",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "tema": "territorial",
+ "votaciones": [
+  {
+   "aprobada": true,
+   "fecha": "2024-01-30",
+   "iniciativa": "Proposición de Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Implica apoyar la aprobación de la Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña.",
+   "texto_votado": "",
+   "votacion": "leg15-s018-20240130-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-02-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre cómo piensa el Gobierno hacer compatible la continuidad de su legislatura con la prevalencia de la Constitución Española y del Derecho europeo.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a renunciar a la amnistía por el 'procés', frenar las presiones sobre jueces y fiscales, exigir al Fiscal General el cumplimiento de sus obligaciones, y recuperar o endurecer mediante proyecto de ley los delitos de sedición y malversación que fueron modificados por la Ley Orgánica 14/2022.",
+   "texto_votado": "1. Que desista de su pretensión de amnistiar a quienes cometieron delitos y otras infracciones en el marco del denominado 'procés'. 2. Que cese la campaña de presiones contra jueces, magistrados y fiscales... 4. Que impulse las modificaciones legales por la vía de Proyecto de Ley para volver a tipificar conductas que quedaron despenalizadas por la derogación del delito de Sedición... 5. Que impulse las modificaciones legales... para recuperar la redacción del delito de malversación con anterioridad a la reforma operada por la Ley Orgánica 14/2022.",
+   "votacion": "leg15-s023-20240222-v016"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-03-14",
+   "iniciativa": "Proposición de Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar la aprobación de la Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña.",
+   "texto_votado": "",
+   "votacion": "leg15-s030-20240314-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-04-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la necesidad de acordar una financiación singular para Cataluña a fin de que la ciudadanía catalana disponga de servicios públicos a la altura de su esfuerzo fiscal.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar que sea la Generalitat de Cataluña quien recaude y gestione todos los impuestos pagados en Cataluña, transfiriendo después al Estado lo correspondiente a los servicios comunes y al reequilibrio territorial (un modelo de 'cupo' o financiación singular catalana).",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno español a impulsar las modificaciones legales oportunas para que Catalunya tenga un sistema de financiación en que la Generalitat de Catalunya recaude y gestione todos los impuestos que pagan los catalanes y catalanas y, posteriormente, efectúe al Estado las trasferencias oportunas por los servicios prestados en Catalunya y en concepto de reequilibrio territorial.",
+   "votacion": "leg15-s036-20240423-v024"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-05-30",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre la lucha contra la corrupción, las cloacas del Estado y la guerra judicial en el Estado español.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": null,
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica reconocer que ha habido casos de 'guerra judicial' (lawfare) del Estado contra el independentismo catalán.",
+   "texto_votado": "El Congreso de los Diputados reconoce la existencia de casos en el Estado español de guerra judicial contra el independentismo catalán.",
+   "votacion": "leg15-s043-20240530-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-05-30",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre la lucha contra la corrupción, las cloacas del Estado y la guerra judicial en el Estado español.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": null,
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica reconocer que ha habido casos de 'guerra judicial' (lawfare) del Estado contra el independentismo vasco.",
+   "texto_votado": "El Congreso de los Diputados reconoce la existencia de casos en el Estado español de guerra judicial contra el independentismo vasco.",
+   "votacion": "leg15-s043-20240530-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-10-10",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno en materia de educación.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas.",
+   "texto_votado": "Promover la devolución inmediata al Estado de las competencias asumidas por las comunidades autónomas en educación.",
+   "votacion": "leg15-s066-20241010-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-10-10",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno en materia de educación.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí implica apoyar currículos comunes para todas las regiones, contenidos unificados sobre la historia y los símbolos nacionales, garantizar la enseñanza del español en todo el territorio, una prueba única de acceso a la universidad y un sistema estatal de becas.",
+   "texto_votado": "Garantizar la igualdad de todos los españoles a través de: - El establecimiento de currículos comunes a todas las regiones. - La unificación de los contenidos sobre la historia de España, los símbolos nacionales y las manifestaciones culturales propias de nuestra Nación. - La enseñanza del español en todo el territorio nacional. - La implantación de una prueba única de acceso a la Universidad en todo el territorio nacional. - Un sistema de becas en las etapas universitaria y preuniversitaria...",
+   "votacion": "leg15-s066-20241010-v012"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-02-19",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Plurinacional SUMAR, relativa al fondo complementario que compense la merma de ingresos que va a sufrir en 2025 la Comunidad Autónoma de Aragón.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": null,
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica crear un fondo específico, transitorio y complementario para compensar a la Comunidad Autónoma de Aragón con al menos 87 millones de euros por la pérdida de ingresos que sufrirá en 2025 derivada del cálculo de la población ajustada.",
+   "texto_votado": "1) Crear un fondo específico de carácter complementario y transitorio, que compense en 2025 la merma de ingresos que va a sufrir en ese ejercicio la Comunidad Autónoma de Aragón, al menos en 87 millones de euros, a consecuencia de la disminución en las variables que sirven para calcular la población ajustada en el actual sistema.",
+   "votacion": "leg15-s093-20250219-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que pretende adoptar el Gobierno para evitar la pérdida de soberanía que sufre España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Significa apoyar un amplio paquete de medidas para 'recuperar soberanía': recuperar competencias cedidas a las comunidades autónomas en seguridad, educación, sanidad y justicia, cerrar fronteras a la inmigración irregular, derogar el Acuerdo de París y la Ley de cambio climático, mantener y potenciar la energía nuclear, rechazar el acuerdo UE-Mercosur y el acuerdo UE-Marruecos, endurecer penas por delitos contra la unidad nacional e ilegalizar partidos separatistas, y reducir el número de administraciones autonómicas.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: Defender la soberanía nacional... Defender la soberanía energética... Defender la soberanía alimentaria... Defender la soberanía judicial... Defender la soberanía fiscal y económica...",
+   "votacion": "leg15-s103-20250326-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre las causas y asunción de responsabilidades con relación a la agravación del caos ferroviario que sufrimos en Cataluña.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar que se acelere el traspaso integral de la gestión de los servicios ferroviarios en Cataluña a la Generalitat de Catalunya.",
+   "texto_votado": "Acelerar la implementación del acuerdo de traspaso integral de los servicios ferroviarios a la Generalitat de Catalunya.",
+   "votacion": "leg15-s103-20250326-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-04-10",
+   "iniciativa": "Votación de la enmienda a la totalidad de devolución al Proyecto de Ley por la que se modifica la Ley 12/2002, de 23 de mayo, por la que se aprueba el Concierto Económico con la Comunidad Autónoma del País Vasco, presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Rechazar por completo y devolver al Gobierno el proyecto de ley que modifica el Concierto Económico con el País Vasco.",
+   "texto_votado": "",
+   "votacion": "leg15-s106-20250410-v019"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-04-10",
+   "iniciativa": "Votación de conjunto del texto del Proyecto de Ley por la que se modifica la Ley 12/2002, de 23 de mayo, por la que se aprueba el Concierto Económico con la Comunidad Autónoma del País Vasco, por tramitarse en lectura única, teniendo en cuenta las observaciones técnicas distribuidas.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar, en votación de conjunto, el proyecto de ley que modifica el Concierto Económico con la Comunidad Autónoma del País Vasco.",
+   "texto_votado": "",
+   "votacion": "leg15-s106-20250410-v020"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-06-26",
+   "iniciativa": "Votación de la enmienda a la totalidad de devolución al Proyecto de Ley por la que se modifica la Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra, presentada por el Grupo Parlamentario VOX.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí quien apoya devolver al Gobierno el Proyecto de Ley que modifica el Convenio Económico entre el Estado y la Comunidad Foral de Navarra, rechazando su tramitación.",
+   "texto_votado": "",
+   "votacion": "leg15-s124-20250626-v013"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-06-26",
+   "iniciativa": "Votación de conjunto del texto del Proyecto de Ley por la que se modifica la Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra, por tramitarse en lectura única, teniendo en cuenta las observaciones técnicas distribuidas.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota sí quien apoya aprobar en su conjunto el Proyecto de Ley que modifica el Convenio Económico entre el Estado y la Comunidad Foral de Navarra.",
+   "texto_votado": "",
+   "votacion": "leg15-s124-20250626-v014"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-07-22",
+   "iniciativa": "Real Decreto-ley 6/2025, de 17 de junio, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Implica convalidar el Real Decreto-ley que adopta medidas sobre los recursos de los sistemas de financiación territorial.",
+   "texto_votado": "",
+   "votacion": "leg15-s128-20250722-v015"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-11-11",
+   "iniciativa": "Propuesta de reforma del Estatuto de Autonomía para Castilla-La Mancha.",
+   "posiciones": {
+    "bildu": null,
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": null,
+    "pnv": "si",
+    "podemos": "abstencion",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que avance la propuesta de reforma del Estatuto de Autonomía de Castilla-La Mancha.",
+   "texto_votado": "",
+   "votacion": "leg15-s144-20251111-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-12-09",
+   "iniciativa": "Proposición de Ley del Sr. Rufián Romero y otros 23 Diputados, Orgánica de garantía del plurilingüismo y de los derechos lingüísticos de la ciudadanía ante las instituciones del Estado.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí apoya tramitar una ley orgánica que garantiza el plurilingüismo y los derechos lingüísticos de la ciudadanía ante las instituciones del Estado.",
+   "texto_votado": "",
+   "votacion": "leg15-s152-20251209-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-12-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la mejora de la financiación en Galicia.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "abstencion",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica instar al Gobierno a negociar bilateralmente con la Xunta de Galicia un nuevo modelo de financiación que otorgue a Galicia plena capacidad para recaudar sus impuestos y gestionar una hacienda propia, en línea con un modelo de concierto económico.",
+   "texto_votado": "Negociar con el Gobierno gallego, de forma bilateral, las bases para el establecimiento de un nuevo modelo de financiación que permita a la Administración gallega recaudar todos sus impuestos, tener plena capacidad de decisión en materia fiscal y dotarse de una hacienda propia...",
+   "votacion": "leg15-s154-20251211-v006"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-02-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el impacto de la falta de Presupuestos Generales del Estado en la financiación de infraestructuras y servicios de las Comunidades Autónomas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "si"
+   },
+   "significado_si": "Vota sí implica pedir al Gobierno que atienda una serie de reclamaciones específicas de Castilla y León en infraestructuras eléctricas, digitalización, ejes ferroviarios estratégicos, autovías estatales y bonificación de peajes.",
+   "texto_votado": "Atender las legítimas reclamaciones del Gobierno autonómico de Castilla y León, incluyendo, entre otros, los siguientes ámbitos y propuestas: a) Infraestructuras eléctricas... b) Digitalización... c) Ejes Ferroviarios Estratégicos... d) Autovías estatales... e) Cumplir la Proposición no de Ley relativa a la urgente necesidad de reactivar los proyectos estatales estratégicos paralizados en la provincia de León... f) Establecer de manera inmediata un sistema único de bonificación al peaje de las autopistas nacionales en todo el territorio, incluyendo todas las autopistas de peaje en Castilla y L",
+   "votacion": "leg15-s164-20260226-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-02-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Micó Micó), relativa al deterioro y a la insuficiencia estructural del servicio de Rodalies en el País Valencià.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se inicie el procedimiento de transferencia a la Generalitat Valenciana de las competencias de gestión de Cercanías, con dotación económica equivalente al coste real, cesión de infraestructuras y subrogación del personal.",
+   "texto_votado": "Iniciar el procedimiento formal de transferencia a la Generalitat Valenciana de las competencias de Cercanías del País Valenciano, con la formalización de un calendario cerrado de la transferencia. Garantizar que la transferencia de competencias incluya: Dotación económica equivalente al 100 % del coste real del servicio... Cesión de infraestructuras ferroviarias vinculadas a Cercanías... Subrogación del personal adscrito al servicio...",
+   "votacion": "leg15-s164-20260226-v011"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-03-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de ceder de inmediato a la Generalitat, municipios y consejos comarcales catalanes todo el suelo y vivienda de la SAREB en Cataluña, con financiación para su rehabilitación.",
+   "texto_votado": "Proceder a la cesión inmediata a la Generalitat de Cataluña, a los municipios y a los consejos comarcales de la totalidad de los suelos residenciales, solares y viviendas situados en Cataluña titularidad de la SAREB...",
+   "votacion": "leg15-s169-20260326-v011"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-03-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de transferir íntegramente a la Generalitat de Cataluña la gestión y los recursos del ingreso mínimo vital.",
+   "texto_votado": "Culminar el traspaso efectivo y operativo de la gestión y recursos del ingreso mínimo vital a la Generalitat de Cataluña, con transferencia íntegra de recursos económicos y plena capacidad de gestión...",
+   "votacion": "leg15-s169-20260326-v019"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-03-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Vale a favor de que el Estado financie íntegramente en Cataluña el coste de sus decisiones en materia fiscal, energética, de Seguridad Social y dependencia, garantizando una aportación estatal superior al 50% del coste del sistema de dependencia.",
+   "texto_votado": "Asumir íntegramente el coste real de todas las decisiones adoptadas en ejercicio de sus competencias exclusivas en materia civil y procesal, fiscal, energética, de Seguridad Social y de dependencia con impacto en Cataluña, garantizando que cualquier ampliación de derechos sociales incorpore financiación suficiente...",
+   "votacion": "leg15-s169-20260326-v023"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-03-26",
+   "iniciativa": "Votación de conjunto de la Proposición de reforma del artículo 69.3 de la Constitución española a los efectos de que la isla de Formentera elija un senador propio, con independencia del que elija la isla de Eivissa, por tramitarse en lectura única y tratarse de una Proposición de reforma constitucional, teniendo en cuenta las correcciones técnicas distribuidas.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar la reforma del artículo 69.3 de la Constitución para que la isla de Formentera elija su propio senador, con independencia del que elija Eivissa.",
+   "texto_votado": "",
+   "votacion": "leg15-s169-20260326-v055"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-14",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica sobre la regulación del uso de velos integrales y la delegación en la Comunidad Autónoma de Cataluña de competencias estatales en materia de seguridad e identificación de personas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar que se tome en consideración la propuesta para regular la prohibición de velos integrales y delegar en Cataluña competencias estatales de seguridad e identificación de personas.",
+   "texto_votado": "",
+   "votacion": "leg15-s171-20260414-v001"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-04-28",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Republicano, para la constitución de un consorcio de inversiones entre la Administración General del Estado y la Generalitat de Cataluña.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Votar sí implica apoyar la creación de un consorcio de inversiones entre el Estado y la Generalitat de Cataluña.",
+   "texto_votado": "",
+   "votacion": "leg15-s175-20260428-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-18",
+   "iniciativa": "Real Decreto-ley 13/2026, de 2 de junio, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar la convalidación del real decreto-ley que adopta medidas sobre los recursos de los sistemas de financiación territorial.",
+   "texto_votado": "",
+   "votacion": "leg15-s188-20260618-v016"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición de Ley Orgánica de transferencia de la titularidad y competencias de la autopista del Atlántico (AP-9) a la Comunidad Autónoma de Galicia.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota sí quien apoya transferir la titularidad y las competencias de la autopista AP-9 a la Comunidad Autónoma de Galicia.",
+   "texto_votado": "",
+   "votacion": "leg15-s191-20260625-v023"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición de Ley Orgánica de transferencia de la titularidad y competencias de la autopista del Atlántico (AP-9) a la Comunidad Autónoma de Galicia.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Vota sí quien apoya, en su conjunto, transferir la titularidad y las competencias de la autopista AP-9 a la Comunidad Autónoma de Galicia.",
+   "texto_votado": "",
+   "votacion": "leg15-s191-20260625-v024"
+  }
+ ]
+}
