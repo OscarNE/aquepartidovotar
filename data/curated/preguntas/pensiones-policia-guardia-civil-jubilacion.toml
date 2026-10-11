@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s068-20241016-v004, leg15-s183-20260528-v004
+# Por qué: Jubilación anticipada voluntaria: sí de PP, Vox, Sumar y Podemos; no de ERC, Junts, Bildu y BNG; abstención de PSOE y PNV. Profesión de riesgo con coeficiente reductor: sí de PP y Vox; no de PSOE, Podemos, ERC, Junts, Bildu y BNG; abstención de Sumar y PNV.
+
+id = "pensiones-policia-guardia-civil-jubilacion"
+tema = "pensiones"
+orden = 50
+texto = "¿Deberían poder jubilarse antes los policías nacionales y los guardias civiles por el riesgo de su trabajo?"
+contexto = "Si se reconoce como profesión de riesgo, podrían jubilarse antes de la edad ordinaria, igual que otros colectivos con trabajos peligrosos. Esto tiene un coste para el sistema de pensiones."
+
+[[respuestas]]
+id = "si-profesion-riesgo"
+texto = "Sí, reconocer su profesión de riesgo y adelantar su jubilación"
+
+[[respuestas]]
+id = "estudiarlo"
+texto = "Solo si un estudio previo demuestra que está justificado"
+
+[[respuestas]]
+id = "mismas-reglas"
+texto = "No, deberían jubilarse con las mismas reglas que los demás"

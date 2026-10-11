@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s044-20240611-v002, leg15-s059-20240917-v002, leg15-s159-20260212-v023, leg15-s169-20260326-v056, leg15-s165-20260317-v002, leg15-s174-20260422-v006
+# Por qué: PSOE, PP, Vox, Junts y PNV votaron sí a tramitar y aprobar el endurecimiento por multirreincidencia; Sumar, Podemos, Bildu y BNG votaron no, y ERC votó no o se abstuvo. Vox votó no a la aprobación final, que incluía cambios en la ley de extranjería. En cambio, ampliar la prisión permanente revisable solo tuvo el sí de PP y Vox (el PSOE votó no). Endurecer las penas por armas prohibidas también tuvo el sí de PP y Vox, con el no del PSOE y la abstención de Junts y PNV. Así se separan tres bloques: contrarios, partidarios solo en reincidencia y partidarios de endurecer en general.
+
+id = "seguridad_justicia-endurecer-penas-reincidencia"
+tema = "seguridad_justicia"
+orden = 190
+texto = "¿Hasta dónde deberían endurecerse las penas del Código Penal?"
+contexto = "Se ha debatido castigar más a quien comete hurtos o estafas una y otra vez, y también ampliar los casos de prisión permanente revisable o subir las penas por llevar armas prohibidas. Unos lo ven como la forma de frenar la delincuencia y otros creen que más cárcel no la reduce y prefieren otras respuestas."
+
+[[respuestas]]
+id = "no-endurecer"
+texto = "No hace falta endurecer las penas; habría que buscar otras respuestas a la delincuencia"
+
+[[respuestas]]
+id = "solo-reincidentes"
+texto = "Endurecerlas solo para quienes cometen pequeños delitos de forma repetida"
+
+[[respuestas]]
+id = "reincidentes-y-graves"
+texto = "Endurecerlas para reincidentes y también ampliar la prisión permanente revisable y las penas por armas"

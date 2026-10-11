@@ -3,7 +3,7 @@ from aqpv import select
 
 def ev(id_, tema, punt, grupo=None, descartada=None):
     return {"id": id_, "tema": tema, "grupo": grupo or id_, "puntuacion": punt,
-            "division": punt, "calidad": punt, "relevancia": punt, "problemas": "",
+            "division": punt, "calidad": punt, "relevancia": punt, "problemas": "", "ronda": 0,
             "descartada": descartada}  # fmt: skip
 
 

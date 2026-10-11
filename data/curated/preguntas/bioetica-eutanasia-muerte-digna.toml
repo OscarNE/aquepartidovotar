@@ -1,0 +1,25 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83) y reformulada tras la revisión.
+# Votaciones en que se apoyó: leg15-s185-20260611-v042
+# Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron a favor de tramitar la proposición de ley catalana que modifica normas procesales relacionadas con la eutanasia; PP y Vox votaron en contra.
+
+id = "bioetica-eutanasia-muerte-digna"
+tema = "bioetica"
+orden = 170
+texto = "¿Cómo debería cambiar la regulación de la eutanasia en España?"
+contexto = "El Congreso votó si empezaba a tramitar una proposición de ley del Parlamento de Cataluña que modifica algunas normas procesales relacionadas con la eutanasia. Sus partidarios creen que hace falta facilitar su aplicación. Sus detractores creen que no hay que reducir los controles sobre una decisión irreversible."
+
+[[respuestas]]
+id = "agilizar"
+texto = "Simplificar los trámites para que la eutanasia sea más accesible"
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener los trámites y controles como están ahora"
+
+[[respuestas]]
+id = "mas-controles"
+texto = "Añadir más controles y requisitos antes de autorizarla"
+
+[[respuestas]]
+id = "suprimir"
+texto = "Eliminar la eutanasia como prestación legal en España"

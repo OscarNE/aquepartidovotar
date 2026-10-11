@@ -52,19 +52,6 @@ def candidatas() -> dict[str, tuple[dict, dict]]:
     return out
 
 
-def candidatas_finales() -> dict[str, tuple[dict, dict]]:
-    """Las candidatas con las reformuladas en lugar de su original. El registro devuelto
-    es siempre el de ``preguntas`` (su ``id`` es el tema); la pregunta reformulada lleva
-    ``reformulada: True`` y sus ``cambios``."""
-    from aqpv.stages.reformular_preguntas import reformuladas
-
-    pool = candidatas()
-    for qid, rec in reformuladas().items():
-        if qid in pool:
-            pool[qid] = ({**rec["output"], "id": qid, "reformulada": True}, pool[qid][1])
-    return pool
-
-
 def render_review() -> str:
     pks = packs.load("preguntas")
     adoptadas = {p.stem for p in (CURATED / "preguntas").glob("*.toml")}
@@ -74,17 +61,22 @@ def render_review() -> str:
         "Generado por `aqpv llm preguntas`; no editar. Para usar una: `aqpv adopt <id>`.",
         "",
     ]
+    from aqpv.stages.mejora import actuales, suspendida
+
     por_tema: dict[str, list] = {}
-    for q, r in candidatas_finales().values():
-        por_tema.setdefault(r["id"], []).append((q, r))
+    for e in actuales().values():
+        por_tema.setdefault(e["tema"], []).append(e)
     for tema in sorted(por_tema):
         pack = pks.get(tema, {"nombre": tema, "votaciones": [], "partidos": []})
         votos = {v["votacion"]: v for v in pack["votaciones"]}
         lines += [f"## {pack['nombre']}", ""]
-        for q, r in sorted(por_tema[tema], key=lambda x: x[0]["id"]):
+        for e in sorted(por_tema[tema], key=lambda x: x["pregunta"]["id"]):
+            q, r, nota = e["pregunta"], e["registro"], e["nota"]
             marca = " ✅ adoptada" if q["id"] in adoptadas else ""
-            if q.get("reformulada"):
-                marca += " ✏️ reformulada"
+            if e["ronda"]:
+                marca += f" ✏️ reformulada ({e['ronda']})"
+            if nota and suspendida(nota):
+                marca += " ❌ suspendida"
             lines += [f"### `{q['id']}`{marca}", "", f"**{q['texto']}**", ""]
             if q["contexto"]:
                 lines += [f"_{q['contexto']}_", ""]
@@ -92,6 +84,17 @@ def render_review() -> str:
             lines += [f"Por qué: {q['justificacion']}", ""]
             if q.get("cambios"):
                 lines += [f"Cambios tras la revisión: {q['cambios']}", ""]
+            if nota:
+                resumen = (
+                    f"Nota: claridad {nota['claridad']}, neutralidad {nota['neutralidad']}, "
+                    f"relevancia {nota['relevancia']}, "
+                    f"respuestas {'bien' if nota['respuestas_ok'] else 'mal'}"
+                )
+                if nota["problemas"]:
+                    resumen += f". {nota['problemas']}"
+                lines += [resumen, ""]
+            else:
+                lines += ["Nota: sin puntuar (`aqpv llm mejorar-preguntas`)", ""]
             partidos = pack["partidos"]
             lines += ["| Votación | Sí significa | " + " | ".join(partidos) + " |",
                       "|---|---|" + "---|" * len(partidos)]  # fmt: skip
@@ -144,18 +147,20 @@ def adopt_seleccion() -> int:
 
 def adopt(pregunta_id: str, orden: int) -> int:
     """Copia una candidata a data/curated/preguntas/<id>.toml. Nunca sobrescribe."""
-    found = candidatas_finales().get(pregunta_id)
-    if found is None:
+    from aqpv.stages.mejora import actuales
+
+    e = actuales().get(pregunta_id)
+    if e is None:
         print(f"No hay ninguna candidata {pregunta_id!r} en data/proposals/preguntas.jsonl.")
         return 1
-    q, r = found
+    q, r = e["pregunta"], e["registro"]
     path = CURATED / "preguntas" / f"{pregunta_id}.toml"
     if path.exists():
         print(f"{path.relative_to(DATA.parent)} ya existe: no lo sobrescribo.")
         return 1
     lines = [
         f"# Adoptada de data/proposals/preguntas.jsonl ({r['model']}, prompt {r['prompt_sha']})"
-        + (" y reformulada tras la revisión." if q.get("reformulada") else "."),
+        + (f" y reformulada {e['ronda']} vez/veces tras la revisión." if e["ronda"] else "."),
         f"# Votaciones en que se apoyó: {', '.join(q['votaciones'])}",
         f"# Por qué: {' '.join(q['justificacion'].split())}",
         "",

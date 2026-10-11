@@ -70,23 +70,19 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 
 def cmd_llm(args: argparse.Namespace) -> int:
-    from aqpv.stages import (
-        preguntas,
-        puntos_iniciativas,
-        reformular_preguntas,
-        revision_preguntas,
-        temas_votaciones,
-    )
+    from aqpv.stages import mejora, preguntas, puntos_iniciativas, temas_votaciones
 
     stages = {
         "temas-votaciones": temas_votaciones.run,
         "puntos-iniciativas": puntos_iniciativas.run,
         "preguntas": preguntas.run,
-        "revision-preguntas": revision_preguntas.run,
-        "reformular-preguntas": reformular_preguntas.run,
-        "revision-final": revision_preguntas.run_final,
+        "mejorar-preguntas": mejora.run,
     }
-    batch = args.batch_size or {"temas-votaciones": 20, "puntos-iniciativas": 3}.get(args.stage, 1)
+    batch = args.batch_size or {
+        "temas-votaciones": 20,
+        "puntos-iniciativas": 3,
+        "mejorar-preguntas": 10,
+    }.get(args.stage, 1)
     model = args.model or (
         "sonnet" if args.stage in ("temas-votaciones", "puntos-iniciativas") else "opus"
     )
@@ -146,9 +142,7 @@ def main(argv: list[str] | None = None) -> int:
             "temas-votaciones",
             "puntos-iniciativas",
             "preguntas",
-            "revision-preguntas",
-            "reformular-preguntas",
-            "revision-final",
+            "mejorar-preguntas",
         ],
     )
     m.add_argument("--model", help="por defecto sonnet; opus para las etapas de preguntas")

@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83) y reformulada tras la revisión.
+# Votaciones en que se apoyó: leg15-s018-20240130-v009, leg15-s030-20240314-v001, leg15-s023-20240222-v016
+# Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a la ley de amnistía en las dos votaciones, y PP y Vox votaron no. En la moción para renunciar a la amnistía, volver a castigar las conductas despenalizadas al derogarse la sedición y recuperar la redacción anterior de la malversación, solo PP y Vox votaron sí y todos los demás votaron no.
+
+id = "territorial-amnistia-proces"
+tema = "territorial"
+orden = 100
+texto = "¿Qué opinas de la amnistía a las personas encausadas por el proceso independentista catalán?"
+contexto = "La ley de amnistía, aprobada por el Congreso en 2024, anula responsabilidades penales y administrativas ligadas al 'procés'. Antes, en 2022, se había derogado el delito de sedición y se había reformado el de malversación. En 2024 una moción pidió renunciar a la amnistía, volver a castigar las conductas que dejaron de ser delito al derogarse la sedición y recuperar la redacción anterior del delito de malversación."
+
+[[respuestas]]
+id = "a-favor"
+texto = "Estoy a favor de la amnistía y mantendría el Código Penal actual"
+
+[[respuestas]]
+id = "en-contra"
+texto = "Estoy en contra de la amnistía, pero mantendría el Código Penal actual"
+
+[[respuestas]]
+id = "en-contra-endurecer"
+texto = "Estoy en contra de la amnistía y recuperaría la sedición y la anterior malversación"

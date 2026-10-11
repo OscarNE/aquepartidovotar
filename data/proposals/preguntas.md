@@ -17,6 +17,8 @@ _La ley permite a los sanitarios declararse objetores de conciencia. Se discute 
 
 Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a completar el protocolo de objeción de conciencia para garantizar el aborto en la sanidad pública y rechazar los planteamientos contrarios; el PP se abstuvo y Vox votó no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s079-20241121-v025 | Votar sí implica apoyar que el Gobierno siga desarrollando políticas de igualdad de género centradas en los derechos sexuales y reproductivos, que complete el protocolo de objeción de conciencia en la Ley del aborto para garantizar el acceso en el sistema público, y que rechace públicamente los planteamientos y asociaciones contrarias a la interrupción voluntaria del embarazo. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
@@ -36,13 +38,15 @@ _La educación sexual integral abarca anticoncepción, salud sexual, relaciones 
 
 Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron sí a garantizar la educación sexual integral en los centros; PP, Vox, Junts y PNV votaron no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s164-20260226-v001 | Significa apoyar que se garantice de forma efectiva el derecho a la educación sexual integral en los centros educativos, conforme a la ley de salud sexual y reproductiva. | no | sí | no | sí | sí | sí | no | sí | no | sí |
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `bioetica-eutanasia-muerte-digna`
+### `bioetica-eutanasia-muerte-digna` ✅ adoptada
 
 **¿Habría que facilitar los trámites para que las personas puedan ejercer el derecho a morir dignamente (eutanasia)?**
 
@@ -55,13 +59,15 @@ _Se debatió cambiar normas de procedimiento relacionadas con el derecho a morir
 
 Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a tramitar la ley sobre el derecho a morir dignamente; PP y Vox votaron no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s185-20260611-v042 | Iniciar la tramitación de la proposición de ley catalana que modifica disposiciones procesales relacionadas con el derecho a morir dignamente. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `bioetica-instrucciones-previas`
+### `bioetica-instrucciones-previas` ✅ adoptada
 
 **¿Debería regularse con una nueva ley el derecho a dejar por escrito qué atención sanitaria quieres recibir si un día no puedes decidir por ti mismo?**
 
@@ -73,6 +79,8 @@ _Son las llamadas instrucciones previas o testamento vital. Una ley estatal podr
 
 Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron sí a tramitar la ley sobre instrucciones previas; PP, Vox, Junts y PNV votaron no, y la ley no salió adelante.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s083-20241210-v002 | Votar sí supone iniciar la tramitación de una ley que regula el derecho de las personas a otorgar instrucciones previas sobre su atención sanitaria. | no | sí | no | sí | sí | sí | no | sí | no | sí |
@@ -81,7 +89,7 @@ Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron sí a tramitar la ley s
 
 ## Defensa
 
-### `defensa-armas-israel`
+### `defensa-armas-israel` ✅ adoptada
 
 **¿Qué debería hacer España con el comercio de armas con Israel?**
 
@@ -93,6 +101,8 @@ _Se ha debatido si se debe limitar o prohibir la compraventa de material militar
 - `sin-embargo`: Mantener el comercio de armas con Israel sin embargo
 
 Por qué: Suspender el comercio de armas con Israel (2024): sí PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG; no PP, Vox y Junts. Tramitar la ley que introduce el embargo: sí todos salvo PP y Vox. Embargo integral sin excepciones, revocar contratos y romper relaciones: sí solo Sumar, Podemos, ERC, Bildu y BNG; no PSOE, PNV, Junts, PP y Vox.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -118,6 +128,8 @@ _España se ha comprometido con la OTAN a llegar a un gasto en defensa del 2% de
 
 Por qué: Llegar al 2% del PIB en 2030: sí PP, PSOE, Vox y PNV; no Sumar, Podemos, ERC, Bildu y BNG; Junts se abstiene. Plan plurianual acorde con OTAN/UE: sí solo PP y Vox; no PSOE y la izquierda; Junts y PNV se abstienen. Renunciar a cualquier aumento, revocar el plan de rearme o revertir el aumento: sí Sumar (salvo en un caso), Podemos, ERC, Bildu y BNG; no PP, PSOE, Vox y PNV; Junts no o se abstiene.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s040-20240523-v007 | Votar sí implica apoyar que España cumpla el compromiso con la OTAN de alcanzar en 2030 una inversión en Defensa equivalente al 2% del PIB. | sí | sí | sí | no | no | no | abs | no | sí | no |
@@ -141,6 +153,8 @@ _Los militares pueden apoyar a la policía y a las administraciones en emergenci
 
 Por qué: Dar condición de agentes de la autoridad a los militares desplegados en Ceuta: sí PP y Vox; PNV se abstiene; no PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG. Declarar la DANA situación de interés para la Seguridad Nacional con mando único del Gobierno: sí solo Vox; PP se abstiene; no el resto.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s202-20260930-v008 | Votar sí implica otorgar a los militares desplegados en Ceuta la condición de agentes de la autoridad para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección en la ciudad. | sí | no | sí | no | no | no | no | no | abs | no |
@@ -148,7 +162,7 @@ Por qué: Dar condición de agentes de la autoridad a los militares desplegados 
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `defensa-otan-bases`
+### `defensa-otan-bases` ✅ adoptada
 
 **¿Cuál debería ser la relación de España con la OTAN y con la presencia militar de Estados Unidos en su territorio?**
 
@@ -161,6 +175,8 @@ _España es miembro de la OTAN y tiene un convenio de defensa con Estados Unidos
 
 Por qué: Abandonar la OTAN: sí Sumar, Podemos, Bildu y BNG; ERC se abstiene; no PP, PSOE, Vox, PNV y Junts. Referéndum sobre la OTAN: sí Podemos, ERC, Bildu y BNG; Sumar se abstiene; no el resto. Poner fin al convenio con EE.UU. y a sus bases: sí Sumar, Podemos, ERC, Bildu y BNG; no PP, PSOE, Vox, PNV y Junts.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s101-20250320-v011 | Significa apoyar que España abandone la OTAN y pida su disolución. | no | no | no | sí | sí | abs | no | sí | no | sí |
@@ -171,7 +187,7 @@ Por qué: Abandonar la OTAN: sí Sumar, Podemos, Bildu y BNG; ERC se abstiene; n
 
 ## Economía y fiscalidad
 
-### `economia-impuesto-beneficios-extraordinarios`
+### `economia-impuesto-beneficios-extraordinarios` ✅ adoptada
 
 **¿Deberían pagar un impuesto especial los grandes bancos y las grandes empresas energéticas cuando tienen beneficios extraordinarios?**
 
@@ -182,6 +198,8 @@ _Es un impuesto añadido sobre los beneficios que superan lo habitual en épocas
 - `no`: No, deberían pagar los mismos impuestos que el resto de empresas
 
 Por qué: Bildu, BNG, ERC, Podemos y Sumar votaron sí en las tres: gravar a la banca, el gravamen energético temporal de 2025 y un impuesto permanente a energéticas. El PSOE votó no al de la banca, sí al gravamen temporal y se abstuvo en el permanente. PP, Vox y PNV votaron no en las tres, y Junts igual, salvo que se abstuvo en el de la banca.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -203,6 +221,8 @@ _El impuesto de sucesiones y donaciones grava lo que se recibe en una herencia o
 
 Por qué: PP, Vox y Junts votaron sí a suprimir el impuesto y a bonificar un 99% las herencias entre familiares directos (esto último en una moción con más medidas fiscales). PSOE, Sumar, Podemos, Bildu, ERC y BNG votaron no en ambas, y el PNV se abstuvo.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s169-20260326-v009 | Vale a favor de suprimir por completo el impuesto de sucesiones y donaciones en todo el ordenamiento tributario. | sí | no | sí | no | no | no | sí | no | abs | no |
@@ -221,6 +241,8 @@ _Las opciones van desde crear empresas públicas que compitan con las privadas h
 - `mercado`: No intervenir los precios y dejar que los fije la competencia
 
 Por qué: Podemos, BNG y ERC votaron sí a topar márgenes de las distribuidoras, al supermercado público, a limitar precios energéticos y a una empresa pública de energía; Bildu igual, salvo abstención en la empresa pública de energía; Sumar se abstuvo en márgenes y supermercado, pero apoyó lo energético. El PSOE votó no a márgenes y supermercado, sí a limitar precios y se abstuvo en la empresa pública. PP, Vox, Junts y PNV votaron no a todo.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -242,6 +264,8 @@ _Si los tramos del IRPF no suben con la inflación, quien cobra más por las sub
 - `mantener`: Mantenerlo como está para no reducir lo que se recauda
 
 Por qué: PP, Vox y Junts votaron sí a deflactar el IRPF, y el BNG también en dos de las tres votaciones; PSOE, Sumar y Podemos votaron no, y Bildu y ERC no o abstención; el PNV se abstuvo. En cambio, la propuesta de bajar el IRPF a rentas de menos de 25.000 euros y subir el Impuesto de Sociedades a las grandes empresas tuvo el sí de Bildu, BNG, ERC, Podemos y Sumar, el no de PP, PSOE y Vox y la abstención de Junts y PNV.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -267,6 +291,8 @@ _Hoy la gestión educativa está en gran parte en manos de las comunidades autó
 
 Por qué: Devolver las competencias educativas al Estado solo lo apoyó Vox (PP votó no o se abstuvo cuando iba unido a ello). Los currículos comunes, la enseñanza del español en todo el territorio y la prueba única de acceso a la universidad los apoyaron PP y Vox, frente al no de PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s066-20241010-v008 | Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas. | no | no | sí | no | no | no | no | no | no | no |
@@ -289,6 +315,8 @@ _Se debate si debe ser un contenido garantizado para todo el alumnado o si las f
 
 Por qué: En la garantía de la educación sexual integral votaron sí PSOE, Sumar, Podemos, ERC, Bildu y BNG; no PP, Vox, Junts y PNV. En el impulso de la educación afectivo-sexual se sumó el PNV al sí, con abstención de Junts y no de PP y Vox. A la inversa, solo PP y Vox apoyaron el derecho de los padres a elegir evitando 'imposiciones' afectivo-sexuales; el resto votó no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s164-20260226-v001 | Significa apoyar que se garantice de forma efectiva el derecho a la educación sexual integral en los centros educativos, conforme a la ley de salud sexual y reproductiva. | no | sí | no | sí | sí | sí | no | sí | no | sí |
@@ -310,6 +338,8 @@ _Hacerla gratuita en todos los centros, públicos y privados, abarata el acceso 
 
 Por qué: La gratuidad de 0-3 en todos los centros cofinanciada al 50% la apoyaron PP y Vox, con abstención de Junts y Podemos y el no de PSOE, Sumar, ERC, Bildu, PNV y BNG. La propuesta de reducir ratios, mejorar condiciones del personal e impulsar la gestión pública frente a la externalización la apoyaron PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG, con abstención de Junts y no de PP y Vox.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s130-20250910-v003 | Votar sí implica pedir que el primer ciclo de Educación Infantil (0-3 años) sea gratuito en todos los centros, cofinanciado al 50% entre Estado y Comunidades Autónomas. | sí | no | sí | no | abs | no | abs | no | no | no |
@@ -318,7 +348,7 @@ Por qué: La gratuidad de 0-3 en todos los centros cofinanciada al 50% la apoyar
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `educacion-pasar-curso-suspensos`
+### `educacion-pasar-curso-suspensos` ✅ adoptada
 
 **¿Debería poder un alumno pasar de curso u obtener el título con asignaturas suspensas?**
 
@@ -330,6 +360,8 @@ _Exigir aprobarlo todo refuerza la exigencia académica; permitir excepciones bu
 - `evitar-repetir`: Debe evitarse repetir curso y apostar por el refuerzo dentro del aula.
 
 Por qué: El modelo basado en impedir pasar de curso o titular con suspensos y la derogación de la ley educativa vigente los apoyaron PP y Vox; votaron no PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG. En la moción posterior, PP se abstuvo y solo Vox votó sí.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -353,6 +385,8 @@ _La ley define el consentimiento sexual y regula la protección de las víctimas
 
 Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG apoyaron tramitar medidas para impulsar la aplicación de la ley; el PNV se abstuvo y PP y Vox votaron no. Solo Vox votó por revertirla, y el PP se abstuvo. Así quedan tres posturas: impulsarla, mantenerla con reservas y derogarla.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s061-20240924-v002 | Apoyar que se tramiten medidas para impulsar la aplicación de la ley de garantía integral de la libertad sexual y reforzar la protección de las víctimas de violencias sexuales. | no | sí | no | sí | sí | sí | sí | sí | abs | sí |
@@ -360,7 +394,7 @@ Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG apoyaron tramitar medida
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `igualdad-paridad-ley`
+### `igualdad-paridad-ley` ✅ adoptada
 
 **¿Debería la ley obligar a que haya una presencia equilibrada de mujeres y hombres en listas electorales, gobiernos y órganos de dirección?**
 
@@ -371,6 +405,8 @@ _Una norma de paridad fija porcentajes mínimos para cada sexo en ciertos órgan
 - `no-regular`: No, cada organización debería decidir libremente
 
 Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a la ley de representación paritaria; PP y Vox votaron no. En la enmienda de devolución, solo Vox votó por rechazar la ley entera: el PP votó no a devolverla aunque luego votó en contra de aprobarla. Así se distingue una postura contraria pero moderada (PP) de un rechazo total (Vox).
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -393,6 +429,8 @@ _Unos lo ven como una cuestión de dignidad de la mujer y de seguridad; otros, c
 
 Por qué: La creación de una subcomisión para estudiar medidas sobre el velo integral contó con el sí de PSOE, PP, Vox, Junts y PNV. Sumar y Podemos votaron no, y ERC, Bildu y BNG se abstuvieron. Es una división distinta del eje habitual del tema, porque separa al PSOE de sus socios a su izquierda y de varios partidos nacionalistas.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s183-20260528-v015 | Apoyar la creación de una subcomisión en la Comisión Constitucional para estudiar posibles medidas legislativas sobre el uso de prendas que cubran totalmente el rostro, como el velo integral, en espacios y establecimientos públicos. | sí | sí | sí | no | no | abs | sí | abs | sí | abs |
@@ -410,6 +448,8 @@ _España tiene una ley y un pacto de Estado que tratan esta violencia como un pr
 - `suprimir`: Derogar la ley específica y suspender el pacto de Estado
 
 Por qué: Solo Vox votó por derogar la Ley 1/2004 y suspender el Pacto de Estado, y fue el único que votó contra su renovación. El PP apoyó renovar el Pacto pero se abstuvo en la iniciativa contra el negacionismo de la violencia de género, y Junts votó no en esa misma iniciativa. PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG apoyaron ambas cosas.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -434,6 +474,8 @@ _Hoy los gestiona el Estado. Delegarlos en las comunidades autónomas que lo pid
 
 Por qué: La delegación de competencias de inmigración en Cataluña (s133) la apoyaron PSOE, Sumar, Junts, ERC, Bildu, PNV y BNG, y la rechazaron PP, Vox y Podemos. Para declarar estas competencias no transferibles (s098) y rechazar el acuerdo de delegación (s101 v014) solo votaron sí PP y Vox. El sistema por puntos coordinado con las comunidades (s142 v017) lo apoyaron PP y Junts, y Vox votó no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s133-20250923-v001 | Apoyar que se tramite una ley orgánica que delegue en la Comunidad Autónoma de Cataluña competencias estatales en materia de inmigración. | no | sí | no | sí | no | sí | sí | sí | sí | sí |
@@ -443,7 +485,7 @@ Por qué: La delegación de competencias de inmigración en Cataluña (s133) la 
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `inmigracion-expulsiones-retornos`
+### `inmigracion-expulsiones-retornos` ✅ adoptada
 
 **¿Qué peso deberían tener las expulsiones de extranjeros sin permiso para quedarse en España?**
 
@@ -455,6 +497,8 @@ _Acelerar las expulsiones exige más medios y acuerdos con los países de origen
 - `no-prioridad`: No dar prioridad a las expulsiones y centrarse en la integración
 
 Por qué: Para que se cumplan las órdenes de expulsión (s164 v002) votaron sí PP, Vox y Junts; el PNV se abstuvo y PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron no. Para agilizar retornos y expulsar por delitos graves (s142 v019) votaron sí PP y Junts y Vox se abstuvo. Para acelerar los retornos en Ceuta (s198 v013) votaron sí PP, Vox, Junts y PNV. La expulsión inmediata de cualquier persona en situación irregular (s202 v006) solo la apoyó Vox, con la abstención del PP.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -478,6 +522,8 @@ _Dar prioridad a quien tenga más arraigo o nacionalidad reserva recursos limita
 
 Por qué: Para que las prestaciones y la vivienda protegida se rijan por la 'prioridad nacional' (s191) solo votaron sí PP y Vox, y todos los demás votaron no. Se repite la misma división al restringir el empadronamiento de personas en situación irregular (s092) y al eliminar el subsidio a los menores extranjeros internados (s057): sí de PP y Vox, no del resto.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s191-20260625-v013 | Votar sí implica apoyar que el acceso a ayudas, subvenciones, prestaciones públicas y vivienda protegida o alquiler social se rija por un principio de 'prioridad nacional', favoreciendo a quienes tengan mayor arraigo en España (empadronamiento, cotización, familiares de primer grado) frente a los extranjeros, y excluyendo de prestaciones y servicios sociales estructurales a quienes estén en situación irregular, salvo urgencia vital. | sí | no | sí | no | no | no | no | no | no | no |
@@ -486,7 +532,7 @@ Por qué: Para que las prestaciones y la vivienda protegida se rijan por la 'pri
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `inmigracion-regularizacion-situacion-irregular`
+### `inmigracion-regularizacion-situacion-irregular` ✅ adoptada
 
 **¿Qué debería hacerse con las personas extranjeras que ya viven en España sin permiso de residencia?**
 
@@ -498,6 +544,8 @@ _Una regularización da papeles a quienes ya están en el país y les permite tr
 - `sin-regularizacion`: No regularizarlas y centrarse en que regresen a su país de origen
 
 Por qué: En la regularización extraordinaria (s095) votaron sí Sumar, Podemos, ERC, Bildu y BNG; el PSOE se abstuvo y PP, Vox, Junts y PNV votaron no. Para pedir que se renuncie a la regularización (s166) votaron sí PP, Vox y Junts y el resto no. Para restringir el arraigo solo votaron sí PP y Vox. En la reforma de la ley de extranjería (s056) votaron sí PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG; PP, Vox y Junts votaron no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -522,6 +570,8 @@ _Estos organismos dependen del Estado. La cuestión es cuánto debe influir el G
 
 Por qué: La reforma para reforzar la independencia del CIS tuvo el sí de PP, Vox y Junts y el no de PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG. Las peticiones de rectificar la elección del Consejo de RTVE y de la presidencia de EFE, y de adaptar RTVE a las normas europeas de independencia, solo tuvieron el sí de PP y Vox; votaron no todos los demás.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s110-20250513-v002 | Apoyar que se tramite la reforma para reforzar la independencia del Centro de Investigaciones Sociológicas. | sí | no | sí | no | no | no | sí | no | no | no |
@@ -542,6 +592,8 @@ _Hoy el Parlamento y el Gobierno intervienen en estos nombramientos. Unos creen 
 
 Por qué: Las mociones que pedían que los jueces elijan a los vocales judiciales del CGPJ, garantizar la neutralidad de la Fiscalía General y respetar la independencia judicial solo tuvieron el sí de PP y Vox. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s154-20251211-v003 | Votar sí implica pedir al Gobierno que garantice la neutralidad del próximo Fiscal General, renuncie a proponer a Teresa Peramato para el cargo, retire las reformas de la Ley Orgánica del Poder Judicial y de Enjuiciamiento Criminal que afectan a la independencia judicial y al Ministerio Fiscal, y cambie el sistema de elección de los vocales judiciales del CGPJ para que sean elegidos por los propios jueces. | sí | no | sí | no | no | no | no | no | no | no |
@@ -550,7 +602,7 @@ Por qué: Las mociones que pedían que los jueces elijan a los vocales judiciale
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `institucional-oficina-anticorrupcion-lobbies`
+### `institucional-oficina-anticorrupcion-lobbies` ✅ adoptada
 
 **¿Debería el Estado crear nuevos organismos y normas para prevenir la corrupción y controlar la actividad de los grupos de presión (lobbies)?**
 
@@ -563,6 +615,8 @@ _Se han planteado una Oficina de prevención de la corrupción y un registro con
 
 Por qué: La Oficina de prevención de la corrupción recibió el sí de PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG, y el no de PP, Vox y Junts. El decreto sobre grupos de interés tuvo el sí de PSOE, Sumar, ERC, Bildu y BNG, el no de PP, Vox y Junts y la abstención de PNV y Podemos. Así se distinguen los partidos que apoyan ambas medidas, los que se quedan a medias y los que rechazan las dos.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s131-20250916-v002 | Apoyar que se tramite la creación de una Oficina de prevención de la corrupción. | no | sí | no | sí | sí | sí | no | sí | sí | sí |
@@ -570,7 +624,7 @@ Por qué: La Oficina de prevención de la corrupción recibió el sí de PSOE, S
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `institucional-responsabilidad-corrupcion-gobierno`
+### `institucional-responsabilidad-corrupcion-gobierno` ✅ adoptada
 
 **Cuando hay investigaciones judiciales por corrupción que afectan a personas del entorno de un Gobierno, ¿qué debería hacer su presidente?**
 
@@ -582,6 +636,8 @@ _Las opciones van desde esperar a que la justicia termine hasta someterse a una 
 - `esperar-justicia`: Esperar a que la justicia termine antes de asumir responsabilidades
 
 Por qué: Pedir que el presidente dimita o plantee una cuestión de confianza tuvo el sí de PP, Vox y Junts y el no del resto. En la moción que exigía asumir responsabilidades, PNV se abstuvo. Pedir que se aclaren las responsabilidades por los contratos de mascarillas tuvo el sí de PP, Vox y BNG, la abstención de ERC y Junts y el no de PSOE, Sumar, Podemos, Bildu y PNV. Exigir colaboración con la justicia contó con PP y Vox, con ERC y Junts absteniéndose. Exigir explicaciones al presidente tuvo el sí de PP y Vox y la abstención de PNV.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -608,13 +664,15 @@ _El acuerdo incluiría campañas de sensibilización, medidas educativas, apoyo 
 
 Por qué: Votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG; el PP se abstuvo y VOX votó no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s049-20240620-v008 | Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `lgtbi-educacion-afectivo-sexual`
+### `lgtbi-educacion-afectivo-sexual` ✅ adoptada
 
 **¿Cómo debería tratarse la educación afectivo-sexual en los colegios?**
 
@@ -625,6 +683,8 @@ _Hay quien quiere reforzarla en el sistema educativo y quien prefiere que los pa
 - `eleccion-padres`: Que sean los padres quienes decidan si sus hijos la reciben
 
 Por qué: PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG apoyaron impulsar la educación afectivo-sexual, Junts se abstuvo y PP y VOX votaron en contra. En la moción sobre el derecho de los padres a evitar contenidos afectivo-sexuales impuestos, PP y VOX votaron sí y todos los demás no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -645,6 +705,8 @@ _Las opciones van desde condenarlo y pedir sanciones europeas hasta considerarlo
 
 Por qué: Condenar la prohibición del Orgullo en Hungría y pedir sanciones europeas tuvo el sí de PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG; el PP se abstuvo y VOX votó no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s121-20250619-v003 | Votar sí significa condenar la prohibición de la marcha del Orgullo LGTBI en Hungría, exigir al Gobierno húngaro que respete los derechos de reunión y expresión de las personas LGTBI, instar a la UE a activar mecanismos de sanción por vulneración del Estado de Derecho, reforzar el apoyo a organizaciones LGTBI amenazadas y defender el liderazgo de España en la promoción de estos derechos a nivel internacional. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
@@ -663,6 +725,8 @@ _Se ha debatido si incluirlas en el Código Penal y si, además, conviene crear 
 - `no-intervenir`: No convertirlas en delito ni aprobar medidas específicas sobre ellas
 
 Por qué: Al tramitarse la reforma penal votaron sí todos menos VOX (no). En la votación final, PP pasó a abstenerse y VOX mantuvo el no. En la estrategia de ayudas a víctimas e inspección de entidades, PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG votaron sí, el PNV se abstuvo y PP y VOX votaron no. Así se distinguen cuatro posturas: izquierda y Junts, PNV, PP y VOX.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -688,6 +752,8 @@ _Algunas regiones dependen del agua que llega desde otras cuencas, como el trasv
 
 Por qué: PP y Vox votaron a favor de seguir tramitando la ley para mantener el trasvase Tajo-Segura, de acelerar y financiar las obras hidráulicas pendientes en Andalucía y de negociar un Pacto Nacional del Agua. PSOE, Sumar, ERC, Junts, Bildu, PNV y BNG votaron en contra (Podemos se abstuvo en lo del trasvase y votó en contra del resto). Sobre el plan de Vox con nuevos embalses, unido a la retirada de las políticas climáticas, el PP se abstuvo.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s110-20250513-v001 | Apoyar que se siga tramitando la proposición de ley para mantener el trasvase Tajo-Segura. | sí | no | sí | no | abs | no | no | no | no | no |
@@ -711,6 +777,8 @@ _Hay un calendario para cerrar las centrales nucleares en los próximos años. A
 
 Por qué: PP y Vox votaron a favor de alargar la vida de las nucleares y de tramitar una ley que garantice su papel; ERC y Junts se abstuvieron en la primera votación y Junts en la segunda; PSOE, Sumar, Podemos, Bildu, PNV y BNG votaron en contra. Ante la propuesta de Vox de planificar centrales nuevas, el PP se abstuvo y el resto votó en contra; ante la de suspender el calendario de cierre junto con el abandono de las políticas climáticas, solo votó a favor Vox.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s091-20250212-v001 | Votar sí implica instar al Gobierno a extender la vida útil de las centrales nucleares, facilitar su sostenibilidad económica, dialogar con los territorios afectados por su cierre, pedir informes de impacto a CNMC y REE, derogar el artículo 10 de la Ley de Cambio Climático y revisar el calendario y los planes de cierre nuclear. | sí | no | sí | no | no | abs | abs | no | no | no |
@@ -720,7 +788,7 @@ Por qué: PP y Vox votaron a favor de alargar la vida de las nucleares y de tram
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `medio_ambiente-lobo-ganaderia`
+### `medio_ambiente-lobo-ganaderia` ✅ adoptada
 
 **¿Cómo se debería equilibrar la protección del lobo con la ganadería?**
 
@@ -733,13 +801,15 @@ _El lobo es una especie protegida, pero sus ataques causan pérdidas a los ganad
 
 Por qué: Para tramitar una ley que haga compatible la conservación del lobo con la ganadería extensiva y la lucha contra la despoblación, PP, Vox, Junts y PNV votaron a favor; Bildu se abstuvo; PSOE, Sumar, Podemos, ERC y BNG votaron en contra. Es una división distinta de las demás: PNV y Junts votan con PP y Vox.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s036-20240423-v002 | Apoyar que se tramite una ley sobre la conservación del lobo compatibilizándola con la ganadería extensiva y la lucha contra la despoblación. | sí | no | sí | no | no | no | sí | abs | sí | no |
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `medio_ambiente-pacto-verde-clima`
+### `medio_ambiente-pacto-verde-clima` ✅ adoptada
 
 **¿Qué debería hacer España con los compromisos europeos e internacionales contra el cambio climático?**
 
@@ -751,6 +821,8 @@ _El Pacto Verde Europeo y el Acuerdo de París fijan objetivos para reducir emis
 - `abandonar`: Rechazarlos y revertir las políticas que se han derivado de ellos
 
 Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG apoyaron respaldar el Pacto Verde y sus objetivos para 2050; PP y Vox votaron en contra. Vox fue el único que votó a favor de rechazar el Pacto Verde y revertir sus políticas; el PP se abstuvo y los demás votaron en contra. En la propuesta de Vox de denunciar el Acuerdo de París y derogar la ley de cambio climático, el PP votó en contra. PP y Vox apoyaron vetar la ley europea de restauración de la naturaleza y rechazaron la Ley de Movilidad Sostenible, que el resto apoyó (Podemos se abstuvo en la votación final).
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -777,6 +849,8 @@ _La propuesta debatida planteaba una ley orgánica dedicada a los crímenes de E
 
 Por qué: Solo PP y Vox votaron a favor de tramitar la ley orgánica sobre crímenes de ETA sin resolver. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron en contra y la propuesta no salió adelante.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s019-20240206-v002 | Implica apoyar que se tome en consideración la proposición de ley orgánica sobre crímenes de ETA sin resolver y sus víctimas, para cumplir el informe del Parlamento Europeo de 2022. | sí | no | sí | no | no | no | no | no | no | no |
@@ -795,6 +869,8 @@ _Hacerlos públicos permitiría conocer lo ocurrido; mantenerlos clasificados pr
 
 Por qué: Para desclasificar todo lo relativo al 23-F votaron a favor Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, y en contra PSOE, PP y Vox. En los sucesos de Sanfermines de 1978 y de Vitoria en 1976 (reconocimiento de las víctimas y desclasificación), el PSOE se sumó al sí y PP y Vox votaron no. Así se distingue la desclasificación total, la selectiva (PSOE) y el rechazo (PP, Vox).
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s079-20241121-v027 | Votar sí implica apoyar que el Gobierno desclasifique y haga pública toda la documentación en su poder sobre el intento de Golpe de Estado del 23 de febrero de 1981. | no | no | no | sí | sí | sí | sí | sí | sí | sí |
@@ -802,7 +878,7 @@ Por qué: Para desclasificar todo lo relativo al 23-F votaron a favor Sumar, Pod
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `memoria-ley-memoria-democratica-alcance`
+### `memoria-ley-memoria-democratica-alcance` ✅ adoptada
 
 **¿Qué debería hacer el Estado con las políticas de memoria sobre la Guerra Civil y la dictadura franquista (retirada de símbolos, reconocimiento y reparación de víctimas, devolución de bienes incautados, banco de ADN de desaparecidos)?**
 
@@ -814,6 +890,8 @@ _La Ley de Memoria Democrática de 2022 regula estas medidas. Algunas comunidade
 - `suprimir`: Suprimirlas y retirar las subvenciones públicas vinculadas a ellas
 
 Por qué: PSOE, Sumar, Podemos, ERC, Bildu, PNV, BNG y Junts votaron a favor de acelerar la aplicación de la ley, de rechazar las leyes autonómicas de 'concordia' que la derogan y de reconocer como víctimas a las mujeres del Patronato de Protección a la Mujer; PP y Vox votaron en contra. En la ampliación por decreto a personas fallecidas o lesionadas en defensa de la democracia, Junts se abstuvo y PP y Vox votaron no. Solo Vox votó a favor de eliminar las subvenciones vinculadas a la Ley de Memoria Democrática; el PP votó en contra, lo que distingue la opción de reducir de la de suprimir.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -837,6 +915,8 @@ _Prohibirlo busca impedir que se elogien públicamente estas ideologías; quiene
 
 Por qué: Votaron a favor de impulsar reformas legales para prohibir el enaltecimiento del fascismo y el nazismo PP, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG. El PSOE se abstuvo y Vox votó en contra.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s043-20240530-v013 | Votar sí implica apoyar reformas legislativas para prohibir el enaltecimiento del fascismo y el nazismo. | sí | abs | no | sí | sí | sí | sí | sí | sí | sí |
@@ -845,7 +925,7 @@ Por qué: Votaron a favor de impulsar reformas legales para prohibir el enalteci
 
 ## Pensiones y Seguridad Social
 
-### `pensiones-compatibilidad-trabajo`
+### `pensiones-compatibilidad-trabajo` ✅ adoptada
 
 **¿Se debería facilitar que una persona jubilada cobre su pensión y siga trabajando a la vez?**
 
@@ -856,6 +936,8 @@ _Permitirlo ayuda a quien quiere seguir trabajando y aporta cotizaciones al sist
 - `no-compatibilizar`: No, la pensión debería ser para quien ya ha dejado de trabajar
 
 Por qué: Convalidación del decreto que facilita combinar pensión y trabajo: sí de PSOE, PP, Sumar, ERC y PNV; no de Vox, Podemos, Junts, Bildu y BNG.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -876,6 +958,8 @@ _Ahora, quien se jubila antes de la edad ordinaria cobra una pensión más baja.
 
 Por qué: Quitar el recorte con 40 años cotizados: sí de PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG; abstención de PP y Vox. Proposición de jubilación sin penalización: el mismo bloque a favor, PP se abstiene y Vox vota no. Volver a los 65 años: sí de PSOE, Sumar, Podemos, ERC, Bildu y BNG; no de PP y Vox; abstención del PNV. Por sectores: transportistas a los 60 (sí de ERC, Bildu, PNV, Podemos y BNG; abstención del resto) y trabajadores de la piedra (sí de PP, Sumar, Podemos, ERC, Junts, Bildu y BNG; abstención de PSOE, PNV y Vox).
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s146-20251113-v060 | Votar sí significa pedir al Gobierno que elimine los coeficientes reductores de la pensión para quienes se jubilen tras haber cotizado 40 años, tanto en jubilaciones ya concedidas como futuras. | abs | sí | abs | sí | sí | sí | sí | sí | sí | sí |
@@ -886,7 +970,7 @@ Por qué: Quitar el recorte con 40 años cotizados: sí de PSOE, Sumar, Podemos,
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `pensiones-policia-guardia-civil-jubilacion`
+### `pensiones-policia-guardia-civil-jubilacion` ✅ adoptada
 
 **¿Deberían poder jubilarse antes los policías nacionales y los guardias civiles por el riesgo de su trabajo?**
 
@@ -897,6 +981,8 @@ _Si se reconoce como profesión de riesgo, podrían jubilarse antes de la edad o
 - `mismas-reglas`: No, deberían jubilarse con las mismas reglas que los demás
 
 Por qué: Jubilación anticipada voluntaria: sí de PP, Vox, Sumar y Podemos; no de ERC, Junts, Bildu y BNG; abstención de PSOE y PNV. Profesión de riesgo con coeficiente reductor: sí de PP y Vox; no de PSOE, Podemos, ERC, Junts, Bildu y BNG; abstención de Sumar y PNV.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -916,6 +1002,8 @@ _Una subida única trata igual a todos los pensionistas del país. Ajustarla por
 - `segun-territorio`: Según el coste de la vida de cada comunidad autónoma
 
 Por qué: Subida de las pensiones según el coste de la vida de cada territorio: sí de Junts, ERC, Bildu y PNV; no de PSOE, PP, Vox, Sumar, Podemos y BNG (aunque el BNG sí apoyó ajustar la fiscalidad y los copagos al coste de la vida de cada comunidad). Mantener la caja única y quitar a las comunidades forales la gestión del ingreso mínimo vital: solo PP y Vox votaron sí, y todos los demás no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -941,6 +1029,8 @@ _El regadío intensivo y las grandes granjas producen mucho y crean empleo, pero
 
 Por qué: Recortar un 80% el agua del regadío y la ganadería hiperintensivos (v034) lo apoyaron Sumar, Podemos, ERC y Bildu; votaron en contra PSOE, PP, Vox, Junts y PNV, y el BNG se abstuvo. La moratoria a nuevos regadíos intensivos y macrogranjas (v046) la apoyaron Sumar, Podemos y Bildu; ERC, PNV y BNG se abstuvieron, y PSOE, PP, Vox y Junts votaron no. El mapa agronómico para ajustar los usos de la tierra al agua disponible (v048) reprodujo el bloque Sumar-Podemos-ERC-Bildu a favor frente a PSOE, PP, Vox y BNG.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s029-20240314-v034 | Votar sí significa apoyar priorizar el agua de riego a la agricultura y ganadería familiar y recortar un 80% el consumo de agua de explotaciones de regadío y ganadería hiperintensivos en manos de fondos de inversión en situaciones de emergencia hídrica. | no | no | no | sí | sí | sí | no | sí | no | abs |
@@ -961,6 +1051,8 @@ _Los acuerdos comerciales, como el de la UE con Mercosur, abaratan productos y a
 - `ampliar-comercio`: Abrir más el comercio agrícola con otros países y apostar por la competencia
 
 Por qué: Prohibir importar productos tratados con fitosanitarios vetados en la UE (v005) lo apoyaron Vox y PP; el resto votó no. Más controles en frontera, especialmente con Marruecos (v006), rechazar el acuerdo con Mercosur (v010), suspender la financiación agrícola a terceros países (v012) y paralizar Mercosur y someterlo a referéndum (v017) solo los apoyó Vox; el PP se abstuvo y PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -985,6 +1077,8 @@ _La UE debate recortar la PAC y meterla en un fondo común con otras políticas.
 
 Por qué: Orientar la PAC a las pequeñas explotaciones (v043) lo apoyaron Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG; el PSOE se abstuvo y PP y Vox votaron no. Pedir una PAC autónoma con presupuesto suficiente (v110) lo apoyaron PP, Vox, Junts, PNV y BNG; PSOE y Sumar se abstuvieron, y Podemos, ERC y Bildu votaron no. Rechazar de forma explícita el fondo único y el recorte (v004) solo lo apoyaron PP y Vox. Separar la PAC de los objetivos climáticos (v007) solo lo apoyó Vox, con el PP abstenido. En la PNL del PP contra los recortes (s148-v002) votaron sí PP y BNG, Podemos votó no y el resto se abstuvo.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s029-20240314-v043 | Votar sí significa pedir a la UE que reoriente los fondos de la Política Agraria Común hacia las pequeñas explotaciones familiares frente a la gran producción. | no | abs | no | sí | sí | sí | sí | sí | sí | sí |
@@ -1007,6 +1101,8 @@ _Ampliar los seguros agrarios para cubrir caídas de ingresos, y dar rebajas fis
 
 Por qué: Tramitar la reforma de los seguros agrarios para cubrir ingresos y rentas (s167-v002) lo apoyaron PP, Vox, Junts, PNV, ERC y BNG, y votaron en contra PSOE, Sumar, Podemos y Bildu. Las medidas fiscales, laborales y las ayudas por los incendios de 2025 (v107) las apoyaron PP, Vox y Junts; ERC, PNV, Bildu y BNG se abstuvieron, y PSOE, Sumar y Podemos votaron no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s167-20260324-v002 | Supone apoyar que se tramite la reforma de la Ley de Seguros Agrarios Combinados para crear seguros sobre ingresos y rentas agrarias y reforzar la sostenibilidad de las producciones agrarias. | sí | no | sí | no | no | sí | sí | no | sí | sí |
@@ -1016,7 +1112,7 @@ Por qué: Tramitar la reforma de los seguros agrarios para cubrir ingresos y ren
 
 ## Sanidad
 
-### `sanidad-extranjeros-sin-residencia-acceso`
+### `sanidad-extranjeros-sin-residencia-acceso` ✅ adoptada
 
 **¿Cómo debería ser el acceso a la sanidad pública de las personas extranjeras que están en España sin residencia legal?**
 
@@ -1028,6 +1124,8 @@ _Hoy una norma reconoce a estas personas atención sanitaria pagada con fondos p
 - `sin-acceso-publico`: No deberían recibir atención pagada con fondos públicos, salvo que la paguen ellos.
 
 Por qué: En la moción que pedía derogar el decreto de acceso sanitario de extranjeros sin residencia legal y establecer prioridad nacional, VOX votó sí, el PP se abstuvo y PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no. En la proposición no de ley con el mismo contenido, VOX votó sí y todos los demás, PP incluido, votaron no. La pregunta separa a VOX, al PP (a medio camino) y al resto.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1049,6 +1147,8 @@ _Estas medidas ayudarían a cubrir antes las plazas vacantes. A cambio, hay quie
 
 Por qué: La proposición no de ley que pedía medidas urgentes para Atención Primaria, con prioridad a homologar títulos extracomunitarios y permitir que los MIR de cuarto año atiendan pacientes con supervisión, tuvo el sí de PP, VOX y PNV, el no de PSOE, Sumar, Bildu y Junts, y la abstención de ERC, Podemos y BNG.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s052-20240627-v023 | Votar sí significa pedir al Gobierno/Ministerio de Sanidad que, coordinándose con las Comunidades Autónomas y los profesionales, adopte con urgencia medidas para cubrir la falta de sanitarios en Atención Primaria este verano, priorizando la homologación de títulos extracomunitarios y permitiendo que los MIR de cuarto año atiendan pacientes con supervisión. | sí | no | sí | no | abs | abs | no | no | sí | abs |
@@ -1068,6 +1168,8 @@ _Un organismo estatal podría coordinar la respuesta ante problemas de salud col
 
 Por qué: En la creación de la Agencia Estatal de Salud Pública votaron sí PSOE, Sumar, Podemos, ERC, Bildu y PNV, votaron no PP, VOX y Junts, y el BNG se abstuvo. En la ley para promover alimentos y bebidas saludables votaron sí PSOE, Sumar, Podemos, ERC, Bildu y BNG, votaron no PP, VOX y Junts, y el PNV se abstuvo. Hay un bloque a favor de ampliar el papel del Estado y otro en contra, y PNV y BNG cambian de postura según la medida.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s101-20250320-v019 | Vota a favor de crear la Agencia Estatal de Salud Pública y modificar la Ley General de Salud Pública para regular su funcionamiento. | no | sí | no | sí | sí | sí | no | sí | sí | abs |
@@ -1086,6 +1188,8 @@ _Una ley propia daría a médicos, enfermeras y demás personal sanitario una pr
 - `medidas-centros`: No, es mejor actuar con medidas de prevención en cada centro sanitario.
 
 Por qué: PP y VOX votaron sí a tramitar la ley sobre violencia en el ámbito sanitario. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no, así que la proposición fue rechazada.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1107,6 +1211,8 @@ _Ser agente de la autoridad da más protección jurídica: agredirles o desobede
 
 Por qué: La ley que da esta condición a los funcionarios de prisiones se aprobó con el sí de PP, PSOE, Vox, Sumar, Junts y PNV, y el no de Podemos, ERC, Bildu y BNG. Al tramitarla, Sumar votó no y Junts y Podemos se abstuvieron. Extenderla a los militares desplegados en Ceuta solo tuvo el sí de PP y Vox: el PSOE, Sumar, Junts y el resto votaron no y el PNV se abstuvo.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s077-20241119-v002 | Votar sí significa iniciar la tramitación de la propuesta para reconocer a los funcionarios de los cuerpos penitenciarios la condición de agentes de la autoridad en el ejercicio de sus funciones. | sí | sí | sí | no | abs | no | abs | no | sí | no |
@@ -1116,7 +1222,7 @@ Por qué: La ley que da esta condición a los funcionarios de prisiones se aprob
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `seguridad_justicia-cgpj-independencia-judicial`
+### `seguridad_justicia-cgpj-independencia-judicial` ✅ adoptada
 
 **¿Qué cambio te parece más necesario en la justicia?**
 
@@ -1128,6 +1234,8 @@ _Hoy los vocales del Consejo General del Poder Judicial, que gobierna a los juec
 
 Por qué: Solo PP y Vox apoyaron que los vocales judiciales del CGPJ los elijan los jueces y pidieron devolver la reforma que amplía las carreras judicial y fiscal; el resto votó no. Por otro lado, la propuesta de reconocer casos de guerra judicial contra partidos de izquierdas tuvo el sí de Sumar, Podemos, ERC, Junts, Bildu y BNG, y el no de PSOE, PP y Vox. Así el PSOE queda separado tanto de PP y Vox como de sus socios.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s196-20260910-v015 | Votar sí implica apoyar que se tramite la propuesta del Grupo Popular para cambiar el modelo de elección de los vocales del Consejo General del Poder Judicial. | sí | no | sí | no | no | no | no | no | no | no |
@@ -1137,7 +1245,7 @@ Por qué: Solo PP y Vox apoyaron que los vocales judiciales del CGPJ los elijan 
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `seguridad_justicia-endurecer-penas-reincidencia`
+### `seguridad_justicia-endurecer-penas-reincidencia` ✅ adoptada
 
 **¿Hasta dónde deberían endurecerse las penas del Código Penal?**
 
@@ -1148,6 +1256,8 @@ _Se ha debatido castigar más a quien comete hurtos o estafas una y otra vez, y 
 - `reincidentes-y-graves`: Endurecerlas para reincidentes y también ampliar la prisión permanente revisable y las penas por armas
 
 Por qué: PSOE, PP, Vox, Junts y PNV votaron sí a tramitar y aprobar el endurecimiento por multirreincidencia; Sumar, Podemos, Bildu y BNG votaron no, y ERC votó no o se abstuvo. Vox votó no a la aprobación final, que incluía cambios en la ley de extranjería. En cambio, ampliar la prisión permanente revisable solo tuvo el sí de PP y Vox (el PSOE votó no). Endurecer las penas por armas prohibidas también tuvo el sí de PP y Vox, con el no del PSOE y la abstención de Junts y PNV. Así se separan tres bloques: contrarios, partidarios solo en reincidencia y partidarios de endurecer en general.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1171,6 +1281,8 @@ _Se ha propuesto reconocer su trabajo como profesión de riesgo para que puedan 
 - `plantillas-y-riesgo`: Aumentar sus plantillas y medios y reconocerlo como profesión de riesgo con jubilación anticipada
 
 Por qué: PP y Vox votaron sí a la profesión de riesgo, a más plantillas y a más medios. Sumar votó sí a más plantillas en zonas de narcotráfico, pero se abstuvo en la profesión de riesgo y en los medios materiales. El PSOE, Podemos, ERC, Junts, Bildu y BNG votaron no, y el PNV se abstuvo en las tres. Los planes contra la delincuencia y los paquetes con equiparación salarial solo tuvieron el sí de PP y Vox.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1196,13 +1308,15 @@ _Hoy existe una prestación para los cuidados que se dan dentro de la familia. S
 
 Por qué: La propuesta de aprobar la Ley de Familias y de pagar a las cuidadoras familiares el 100 %, 70 % o 40 % del salario mínimo según el grado de dependencia la apoyaron Podemos, ERC, Bildu y BNG; PSOE y Sumar se abstuvieron, y PP, Junts y Vox votaron no.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s200-20260923-v002 | Votar sí significa instar al Gobierno a aprobar de forma inmediata el Proyecto de Ley de Familias, reconocer económicamente a las cuidadoras principales de personas dependientes con una prestación vinculada al SMI, y modificar la Ley de Dependencia para fijar prestaciones del 100%, 70% y 40% del SMI según el grado de dependencia. | no | abs | no | abs | sí | sí | no | sí | · | sí |
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `social-gestion-autonomica-ingreso-minimo`
+### `social-gestion-autonomica-ingreso-minimo` ✅ adoptada
 
 **¿Quién debería gestionar ayudas sociales como el ingreso mínimo vital?**
 
@@ -1214,6 +1328,8 @@ _Si las gestionan las comunidades autónomas, pueden adaptarlas a su territorio,
 
 Por qué: Traspasar por completo la gestión y los recursos del ingreso mínimo vital a Cataluña lo apoyaron Junts, ERC, Bildu, PNV y BNG, mientras PSOE, PP, Vox, Sumar y Podemos votaron no. Que el Estado pague todo el coste en Cataluña de sus decisiones en dependencia y Seguridad Social reparte los votos casi igual, con la diferencia de que el PP se abstuvo.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s169-20260326-v019 | Vale a favor de transferir íntegramente a la Generalitat de Cataluña la gestión y los recursos del ingreso mínimo vital. | no | no | no | no | no | sí | sí | sí | sí | sí |
@@ -1221,7 +1337,7 @@ Por qué: Traspasar por completo la gestión y los recursos del ingreso mínimo 
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `social-ingreso-minimo-busqueda-empleo`
+### `social-ingreso-minimo-busqueda-empleo` ✅ adoptada
 
 **¿Debería exigirse a quien cobra el ingreso mínimo vital que busque empleo activamente para seguir cobrándolo?**
 
@@ -1232,6 +1348,8 @@ _El ingreso mínimo vital es una ayuda para hogares con ingresos muy bajos. Pone
 - `no-condicion`: No, debería cobrarse por estar en necesidad, sin condiciones de empleo.
 
 Por qué: Vincular el ingreso mínimo vital a la búsqueda activa de empleo lo apoyaron PP y Junts; el PNV se abstuvo, y PSOE, Sumar, Podemos, ERC, Bildu, BNG y también Vox votaron no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1250,6 +1368,8 @@ _Se trata de decidir si, ante recursos limitados, la nacionalidad debe dar venta
 - `no-solo-necesidad`: No, el acceso debería depender solo de la necesidad, sin importar la nacionalidad.
 
 Por qué: La moción que pedía dar preferencia a los ciudadanos españoles en ayudas sociales y vivienda solo tuvo el sí de Vox; el PP se abstuvo y PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1272,6 +1392,8 @@ _Una opción es obligar a verificar la edad y pedir a las grandes tecnológicas 
 
 Por qué: PP, VOX y Podemos apoyaron exigir verificación de edad y colaborar con las grandes tecnológicas para controlar el acceso con algoritmos. ERC y BNG apoyaron la verificación de edad, pero no colaborar con las plataformas: ERC votó no y BNG se abstuvo. Junts y Bildu votaron no a esa colaboración. PSOE, Sumar y PNV se abstuvieron en estos puntos, pero sí rechazaron devolver el proyecto de ley orgánica del Gobierno sobre menores en entornos digitales. VOX votó a favor de devolverlo y el PP se abstuvo.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s046-20240613-v004 | Vota sí implica apoyar que se exijan procedimientos de verificación de edad eficaces y fiables para el acceso a contenidos digitales, en línea con el certificado electrónico europeo eIDAS2. | sí | abs | sí | abs | sí | sí | abs | abs | abs | sí |
@@ -1281,7 +1403,7 @@ Por qué: PP, VOX y Podemos apoyaron exigir verificación de edad y colaborar co
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `tecnologia_cultura-plataformas-algoritmos-regulacion`
+### `tecnologia_cultura-plataformas-algoritmos-regulacion` ✅ adoptada
 
 **¿Cuánto deberían regularse las redes sociales, los algoritmos y la inteligencia artificial?**
 
@@ -1293,6 +1415,8 @@ _Algunas propuestas piden más supervisión pública de los algoritmos, límites
 - `sin-opinion`: No tengo una opinión clara sobre este tema
 
 Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG apoyaron la iniciativa contra la opacidad de los algoritmos y a favor de una red social pública europea. PP y VOX votaron no. En la regulación de la IA y en las medidas contra el odio en el deporte, que incluyen regular las plataformas, el PP se abstuvo y VOX votó no. VOX fue el único que apoyó su iniciativa contra la censura en redes, con el PP abstenido. Para nombrar a la CNMC coordinador de servicios digitales, Junts votó con PP y VOX en contra, y ERC se abstuvo.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1317,6 +1441,8 @@ _El Gobierno ha cambiado por decreto las normas de RTVE y la forma de elegir a s
 
 Por qué: PSOE, Sumar, Podemos, ERC, Bildu y PNV convalidaron los decretos sobre RTVE de 2024 y 2026. También apoyaron una iniciativa para defender los medios públicos. PP y VOX votaron por cambiar las decisiones sobre el Consejo de RTVE y la Agencia EFE para garantizar su independencia, y votaron en contra del decreto de 2026. Junts apoyó el decreto de 2024, pero votó en contra del de 2026. BNG votó en contra del de 2024 y a favor del de 2026. La opción de reducir RTVE no sale de ninguna votación del pack; se añade como respuesta de contraste y no debería sumar ni restar a ningún partido.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s073-20241030-v001 | Vota a favor de convalidar el decreto-ley que modifica el régimen jurídico de la Corporación RTVE. | · | sí | · | sí | sí | sí | sí | sí | sí | no |
@@ -1340,6 +1466,8 @@ _Hoy una ley estatal regula la tauromaquia como patrimonio cultural. Si se derog
 
 Por qué: En la toma en consideración de la derogación de la ley de tauromaquia como patrimonio cultural, PP y VOX votaron no. El PSOE se abstuvo. Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí. Es la única votación del pack en la que el PSOE se separa del resto de sus socios habituales sin pasarse al bloque contrario.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s135-20251007-v001 | Apoyar que se tramite la derogación de la ley que regula la tauromaquia como patrimonio cultural. | no | abs | no | sí | sí | sí | sí | sí | sí | sí |
@@ -1348,7 +1476,7 @@ Por qué: En la toma en consideración de la derogación de la ley de tauromaqui
 
 ## Modelo territorial
 
-### `territorial-amnistia-proces`
+### `territorial-amnistia-proces` ✅ adoptada
 
 **¿Qué opinas de la amnistía a las personas encausadas por el proceso independentista catalán?**
 
@@ -1359,6 +1487,8 @@ _La ley de amnistía anula responsabilidades penales y administrativas ligadas a
 - `en-contra-endurecer`: Estoy en contra de la amnistía y recuperaría los delitos de sedición y malversación anteriores
 
 Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a la ley de amnistía en las dos votaciones. PP y Vox votaron no. En la moción para renunciar a la amnistía y recuperar los delitos de sedición y malversación, solo PP y Vox votaron sí y todos los demás votaron no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1380,6 +1510,8 @@ _Hoy las comunidades autónomas tienen competencias en educación dentro de un m
 
 Por qué: Solo Vox votó sí a devolver al Estado las competencias de educación, y todos los demás, incluido el PP, votaron no. En el paquete para recuperar competencias autonómicas, Vox votó sí, el PP se abstuvo y el resto votó no. En los temarios comunes, la historia unificada y la prueba única de acceso votaron sí PP y Vox, y no PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s066-20241010-v008 | Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas. | no | no | sí | no | no | no | no | no | no | no |
@@ -1388,7 +1520,7 @@ Por qué: Solo Vox votó sí a devolver al Estado las competencias de educación
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `territorial-financiacion-hacienda-propia`
+### `territorial-financiacion-hacienda-propia` ✅ adoptada
 
 **¿Cómo deberían financiarse las comunidades autónomas?**
 
@@ -1399,6 +1531,8 @@ _El País Vasco y Navarra recaudan sus propios impuestos y pagan al Estado por l
 - `sistema-unico`: Habría que ir a un sistema igual para todas las comunidades, sin regímenes propios
 
 Por qué: ERC, Junts, Bildu, BNG y Podemos votaron sí a que Cataluña recaude todos sus impuestos. PNV y Sumar se abstuvieron, y PP, PSOE y Vox votaron no. Para Galicia votaron sí Bildu, BNG, ERC y PNV, se abstuvieron Junts, Podemos y Sumar, y votaron no PP, PSOE y Vox. PP y PSOE sí apoyaron actualizar el Concierto vasco y el Convenio navarro, mientras que Vox votó no a ambos. Así se distinguen tres posturas: ampliar la hacienda propia, mantener solo los regímenes forales actuales o rechazarlos.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1421,6 +1555,8 @@ _Se ha propuesto traspasar a varias comunidades los trenes de cercanías, la aut
 - `gestion-estatal`: No, estos servicios debería seguir gestionándolos el Estado
 
 Por qué: Traspasar el ingreso mínimo vital a Cataluña solo lo apoyaron ERC, Junts, Bildu, PNV y BNG. Votaron no PSOE, Sumar, Podemos, PP y Vox. Los trenes de cercanías valencianos los apoyaron Sumar, Podemos, ERC, Junts, Bildu y BNG, mientras que PSOE, PP y Vox votaron no. En la AP-9, el PSOE se sumó al sí y PP y Vox votaron no. En los trenes catalanes, PSOE y Junts se abstuvieron y PP y Vox votaron no. PP y Vox rechazaron todos los traspasos.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1445,6 +1581,8 @@ _Si paga menos, el autónomo tiene un alivio inmediato, pero puede perder derech
 
 Por qué: Vox fue el único que apoyó dejar sin cuota a los autónomos que no llegan al salario mínimo, y también el único que votó contra el sistema de cotización por ingresos reales. PP se abstuvo en la exención. Sumar, Podemos, ERC, Bildu, BNG, Junts y PNV apoyaron una cuota reducida completada con dinero de los Presupuestos, y PSOE y Vox votaron en contra (PP se abstuvo).
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s049-20240620-v011 | Votar sí significa apoyar eximir de cuota a los autónomos cuyos ingresos netos no alcancen el Salario Mínimo Interprofesional y bonificar totalmente la cuota de los autónomos de baja médica. | abs | no | sí | no | no | no | no | no | no | no |
@@ -1467,6 +1605,8 @@ _Una opción es que despedir sin causa justificada salga más caro a la empresa.
 
 Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron a favor de una indemnización por despido más disuasoria. PNV se abstuvo una vez y votó a favor la otra, y Junts se abstuvo las dos veces. PP y Vox votaron en contra. En cambio, solo PP y Vox apoyaron los incentivos fiscales y las rebajas de cotización por contratar, y el resto votó en contra.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s088-20241219-v056 | Votar sí implica pedir al Gobierno que aumente la indemnización por despido improcedente hasta recuperar el nivel previo a la reforma laboral de 2012, para que sea más disuasoria para las empresas. | no | sí | no | sí | sí | sí | abs | sí | abs | sí |
@@ -1476,7 +1616,7 @@ Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron a favor de una indemniz
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `trabajo-reduccion-jornada`
+### `trabajo-reduccion-jornada` ✅ adoptada
 
 **¿Debería reducirse por ley la jornada laboral máxima?**
 
@@ -1488,6 +1628,8 @@ _Ahora la jornada ordinaria máxima es de 40 horas semanales. Reducirla daría m
 
 Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG apoyaron reducir la jornada en todas las votaciones, también la ley de las 35 horas. PNV apoyó reducirla en general y votó contra devolver el proyecto, pero se abstuvo en las 35 horas. Junts se abstuvo en la primera propuesta y votó en contra de las 35 horas y a favor de devolver el proyecto. PP se abstuvo al principio y luego votó en contra. Vox votó en contra siempre.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s023-20240222-v002 | Votar sí supone apoyar la reducción de la jornada máxima legal de trabajo ordinario. | abs | sí | no | sí | sí | sí | abs | sí | sí | sí |
@@ -1496,7 +1638,7 @@ Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG apoyaron reducir la jornada en 
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `trabajo-smi-territorial`
+### `trabajo-smi-territorial` ✅ adoptada
 
 **¿El salario mínimo debería ser el mismo en toda España?**
 
@@ -1507,6 +1649,8 @@ _El coste de la vida cambia mucho de una comunidad a otra. Un salario mínimo di
 - `distinto-por-comunidad`: Uno distinto en cada comunidad según su coste de vida
 
 Por qué: Junts, ERC, PNV y Bildu votaron a favor de ajustar el salario mínimo al coste de la vida de cada comunidad, y que pueda ser más alto donde los precios sean mayores. PSOE, PP, Vox, Sumar, Podemos y BNG votaron en contra.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1527,6 +1671,8 @@ _Los acuerdos de libre comercio abaratan las importaciones y abren mercados a la
 - `mantener-acuerdos`: No, mantener y seguir negociando los acuerdos, corrigiendo los problemas concretos que haya
 
 Por qué: Aplicar la preferencia comunitaria y defensas comerciales (s023) solo lo apoyaron PP y Vox. Revisar los tratados de libre comercio y paralizar los que se negocian (s029) lo apoyaron Sumar, Podemos, ERC y Bildu, con el no de PP y PSOE y la abstención de Vox, Junts, PNV y BNG. Oponerse al trato arancelario preferente a productos del Sáhara Occidental en el acuerdo UE-Marruecos (s139) lo apoyaron PP, Vox y Sumar, frente al no de PSOE, Podemos, ERC, Junts, Bildu y PNV. El PSOE es el único que votó no a las tres.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1549,6 +1695,8 @@ _Las medidas van desde gestos diplomáticos hasta cortar el comercio de armas o 
 
 Por qué: Suspender relaciones diplomáticas y romper todo vínculo con Israel (v005, v104) solo lo apoyaron Sumar, Podemos, Bildu y BNG (en v104 también ERC). Suspender el comercio de armas y promover sanciones de la UE (v006) sumó además a PSOE, ERC y PNV, pero PSOE y PNV votaron en contra del embargo integral por decreto (v100), y PSOE se abstuvo sobre suspender el acuerdo UE-Israel (v010). Junts votó no a las medidas de la PNL, pero sí convalidó el decreto de medidas sobre Gaza (v087). PP y Vox votaron no a todas.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s026-20240229-v005 | Apoyar que España suspenda sus relaciones diplomáticas con Israel hasta que cese la ofensiva militar sobre Gaza y Cisjordania. | no | no | no | sí | sí | no | no | sí | no | sí |
@@ -1560,7 +1708,7 @@ Por qué: Suspender relaciones diplomáticas y romper todo vínculo con Israel (
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `ue_exterior-ucrania-gasto-militar`
+### `ue_exterior-ucrania-gasto-militar` ✅ adoptada
 
 **¿Cuál debería ser la postura de España sobre la ayuda militar a Ucrania y el gasto en defensa?**
 
@@ -1572,6 +1720,8 @@ _Enviar armamento y subir el gasto militar refuerza los compromisos con los alia
 - `reducir-gasto`: No enviar armamento y además reducir o paralizar las compras de material militar
 
 Por qué: PP, PSOE, Vox y PNV apoyaron enviar a Ucrania la ayuda militar pedida por los aliados (v008); Sumar, Podemos, ERC, Bildu y BNG votaron en contra, y Junts se abstuvo. Esos mismos cinco grupos pidieron revocar la compra de material militar por 1.129 millones (v024), frente al no de PP, PSOE, Vox y PNV. Cumplir cuanto antes los compromisos de inversión con la OTAN (v005 de 2025) solo lo votó a favor el PP: PSOE y la izquierda votaron no, y Vox, Junts y PNV se abstuvieron.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1593,6 +1743,8 @@ _Hay quien prefiere la presión y el aislamiento por la situación de los derech
 
 Por qué: PP, Vox y PNV apoyaron reconocer a González Urrutia como ganador (v001) y condenar a los gobiernos de Cuba, Venezuela y Nicaragua (v009); PP y Vox también apoyaron pedir el arresto de Maduro ante el TPI (v003), con abstención de PNV y Junts. El PSOE apoyó exigir elecciones libres en Venezuela (v010), pero votó no al reconocimiento y a la petición de arresto, y sí a rechazar las medidas de EE. UU. contra Cuba (s198). Sumar, Podemos, ERC, Bildu y BNG votaron no a todas las iniciativas sobre Venezuela y sí a la de Cuba; PP y Vox votaron no a esta última.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s040-20240523-v009 | Votar sí implica condenar las violaciones de derechos humanos, democracia, libertad y Estado de derecho cometidas por los gobiernos de Cuba, Venezuela y Nicaragua. | sí | no | sí | no | no | no | abs | no | sí | no |
@@ -1605,7 +1757,7 @@ Por qué: PP, Vox y PNV apoyaron reconocer a González Urrutia como ganador (v00
 
 ## Vivienda
 
-### `vivienda-desalojo-ocupacion-ilegal`
+### `vivienda-desalojo-ocupacion-ilegal` ✅ adoptada
 
 **Cuando alguien ocupa una vivienda sin permiso del propietario, ¿cómo de rápido debería poder desalojarse?**
 
@@ -1617,6 +1769,8 @@ _Acelerar el desalojo protege antes al propietario, pero reduce el tiempo para c
 - `alternativa-antes`: Solo después de asegurar una alternativa habitacional a quien esté en situación vulnerable.
 
 Por qué: En el desalojo en 24-48 horas (s093-v016) votaron sí PP, Vox, Junts y PNV, y no PSOE, Sumar, Podemos, ERC y Bildu. En la toma en consideración de la ley urgente contra la ocupación ilegal (s099-v001), el PSOE se sumó al sí, frente al no de Sumar, Podemos, ERC, Bildu y BNG. En s169-v047 se repite el bloque PP, Vox, Junts y PNV frente a todos los demás (PSOE incluido). Así se separa a quienes quieren un desalojo exprés, al PSOE en una posición intermedia y a los partidos que se oponen.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1638,6 +1792,8 @@ _Las medidas contra la acumulación de viviendas buscan liberar pisos o encarece
 - `no-penalizar`: No penalizarlas fiscalmente y centrarse en aumentar la oferta de vivienda.
 
 Por qué: Expropiar el uso de las viviendas de grandes propietarios (s198-v005) tuvo el sí de Podemos, ERC, Bildu y BNG, la abstención de PSOE y Sumar, y el no de PP, Vox, Junts y PNV. Prohibir comprar vivienda que no sea para residencia propia (s093-v006) contó con el sí de Sumar, Podemos, ERC y Bildu, y el no del resto. El impuesto a partir del tercer inmueble (s136-v090) tuvo el sí de Sumar, Podemos, ERC, Bildu y BNG, y el no de PSOE, PP, Vox, Junts y PNV. Los recargos municipales del IBI (s136-v092) sumaron además a Junts y PNV, frente al no de PSOE, PP y Vox. La pregunta separa estos grados de intervención.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1661,6 +1817,8 @@ _Ahora se paga un 10% de IVA. Bajarlo abarata la compra, pero el Estado recaudar
 
 Por qué: En febrero de 2026, la rebaja del IVA del 10% al 4% (s161-v010) tuvo el sí de PP, Vox y Junts, la abstención de PNV y BNG, y el no de PSOE, ERC, Sumar, Podemos y Bildu. En septiembre de 2026 (s196-v010) votaron sí PP, Vox, PNV, ERC y BNG, se abstuvieron Junts y PSOE, y votaron no Sumar, Podemos y Bildu. La rebaja con avales para jóvenes (s180-v010) tuvo el sí de PP, Vox, Junts y PNV, la abstención del BNG y el no de los demás. Esta división no coincide con la de las otras preguntas: ERC y BNG cambian de posición entre votaciones, y Sumar, Podemos y Bildu siempre se oponen.
 
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s161-20260218-v010 | Vota sí implica bajar el IVA de la compra de primera vivienda nueva del 10% al 4% y permitir fraccionar el pago de IVA e ITP al ritmo de la hipoteca. | sí | no | sí | no | no | no | sí | no | abs | abs |
@@ -1669,7 +1827,7 @@ Por qué: En febrero de 2026, la rebaja del IVA del 10% al 4% (s161-v010) tuvo e
 
 <sub>claude-opus-5-5 · prompt d95701ff07b1de83</sub>
 
-### `vivienda-regulacion-alquiler`
+### `vivienda-regulacion-alquiler` ✅ adoptada
 
 **¿Hasta dónde debería intervenir la ley en los precios y las condiciones de los alquileres?**
 
@@ -1681,6 +1839,8 @@ _Más regulación protege más al inquilino frente a subidas y a contratos corto
 - `menos-regulacion`: Reducir la regulación y dejar que propietario e inquilino pacten libremente.
 
 Por qué: Aplicar a los alquileres de temporada y por habitaciones las mismas reglas que a la vivienda habitual (s034-v004 y v005) tuvo el sí de Sumar, Podemos, ERC, Bildu y BNG, y el no de PSOE, PP, Vox, Junts y PNV. En los contratos indefinidos (s093-v008) se repitió esa división, sin datos del BNG. La rebaja por ley del 40% de todos los alquileres (s198-v003) tuvo el sí de Podemos, ERC, Bildu y BNG, la abstención de PSOE y Sumar, y el no de PP, Vox, Junts y PNV. Así se distingue una izquierda más intervencionista, a Sumar algo más moderado, al PSOE partidario de no ampliar y a la derecha y los partidos nacionalistas de centro-derecha, que se oponen.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|

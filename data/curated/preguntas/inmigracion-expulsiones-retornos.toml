@@ -1,0 +1,25 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s164-20260226-v002, leg15-s164-20260226-v007, leg15-s142-20251028-v019, leg15-s198-20260916-v013, leg15-s202-20260930-v006
+# Por qué: Para que se cumplan las órdenes de expulsión (s164 v002) votaron sí PP, Vox y Junts; el PNV se abstuvo y PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron no. Para agilizar retornos y expulsar por delitos graves (s142 v019) votaron sí PP y Junts y Vox se abstuvo. Para acelerar los retornos en Ceuta (s198 v013) votaron sí PP, Vox, Junts y PNV. La expulsión inmediata de cualquier persona en situación irregular (s202 v006) solo la apoyó Vox, con la abstención del PP.
+
+id = "inmigracion-expulsiones-retornos"
+tema = "inmigracion"
+orden = 130
+texto = "¿Qué peso deberían tener las expulsiones de extranjeros sin permiso para quedarse en España?"
+contexto = "Acelerar las expulsiones exige más medios y acuerdos con los países de origen, a los que se podría presionar con medidas diplomáticas o económicas. Darles menos prioridad pone el foco en otras vías, como la integración."
+
+[[respuestas]]
+id = "expulsion-general"
+texto = "Expulsar de inmediato a toda persona que esté en España sin permiso"
+
+[[respuestas]]
+id = "acelerar-ordenes"
+texto = "Cumplir rápido las órdenes de expulsión y presionar a los países que no colaboren"
+
+[[respuestas]]
+id = "solo-delitos-graves"
+texto = "Hacer de la expulsión la norma solo para quien cometa delitos graves o reincida"
+
+[[respuestas]]
+id = "no-prioridad"
+texto = "No dar prioridad a las expulsiones y centrarse en la integración"

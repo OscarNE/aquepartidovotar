@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "properties": {
+    "grupos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": { "id": { "type": "string" }, "grupo": { "type": "string" } },
+        "required": ["id", "grupo"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["grupos"],
+  "additionalProperties": false
+}

@@ -49,18 +49,46 @@ def test_adopt_writes_valid_toml_and_never_overwrites(tmp_path, monkeypatch):
 
 
 def test_reformulada_must_use_pack_votes():
-    from aqpv.stages import reformular_preguntas as R
+    from aqpv.stages import mejora as M
 
     entrada = {**PACK, "pregunta": q()}
     sin_id = {k: v for k, v in q().items() if k != "id"}  # llm.run quita el id
-    assert R.validate(entrada, sin_id) is None
-    assert "pack" in R.validate(entrada, {**sin_id, "votaciones": ["v9"]})
+    assert M.validar_reformulada(entrada, sin_id) is None
+    assert "pack" in M.validar_reformulada(entrada, {**sin_id, "votaciones": ["v9"]})
 
 
 def test_suspendida():
-    from aqpv.stages import reformular_preguntas as R
+    from aqpv.stages import mejora as M
 
     ok = {"claridad": 4, "neutralidad": 5, "respuestas_ok": True}
-    assert not R.suspendida(ok)
-    assert R.suspendida({**ok, "neutralidad": 3})
-    assert R.suspendida({**ok, "respuestas_ok": False})
+    assert not M.suspendida(ok)
+    assert M.suspendida({**ok, "neutralidad": 3})
+    assert M.suspendida({**ok, "respuestas_ok": False})
+
+
+def test_version_chain_stops_at_pass_or_limit():
+    from aqpv.stages import mejora as M
+
+    qid = "vivienda-alquiler"
+    mal = {"claridad": 2, "neutralidad": 5, "respuestas_ok": True}
+    bien = {"claridad": 5, "neutralidad": 5, "respuestas_ok": True}
+    v0, v1, v2, v3 = (q(texto=f"v{i}") for i in range(4))
+    k = [M.clave(qid, v) for v in (v0, v1, v2, v3)]
+
+    # v0 suspende, v1 aprueba: se queda en v1 aunque haya más reformulaciones
+    cadena = M.versiones(qid, v0, {k[0]: mal, k[1]: bien}, {k[0]: v1, k[1]: v2})
+    assert [v["texto"] for v in cadena] == ["v0", "v1"]
+
+    # todas suspenden: como mucho MAX_REFORMULACIONES reformulaciones
+    cadena = M.versiones(qid, v0, {x: mal for x in k}, {k[0]: v1, k[1]: v2, k[2]: v3})
+    assert len(cadena) == M.MAX_REFORMULACIONES + 1
+
+    # una versión sin nota no avanza
+    assert len(M.versiones(qid, v0, {}, {k[0]: v1})) == 1
+
+
+def test_same_content_same_key():
+    from aqpv.stages import mejora as M
+
+    assert M.clave("a", q()) == M.clave("a", q(justificacion="otra"))  # no cuenta para la nota
+    assert M.clave("a", q()) != M.clave("a", q(texto="otro"))

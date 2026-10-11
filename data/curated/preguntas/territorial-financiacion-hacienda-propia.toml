@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s036-20240423-v024, leg15-s154-20251211-v006, leg15-s106-20250410-v020, leg15-s124-20250626-v014
+# Por qué: ERC, Junts, Bildu, BNG y Podemos votaron sí a que Cataluña recaude todos sus impuestos. PNV y Sumar se abstuvieron, y PP, PSOE y Vox votaron no. Para Galicia votaron sí Bildu, BNG, ERC y PNV, se abstuvieron Junts, Podemos y Sumar, y votaron no PP, PSOE y Vox. PP y PSOE sí apoyaron actualizar el Concierto vasco y el Convenio navarro, mientras que Vox votó no a ambos. Así se distinguen tres posturas: ampliar la hacienda propia, mantener solo los regímenes forales actuales o rechazarlos.
+
+id = "territorial-financiacion-hacienda-propia"
+tema = "territorial"
+orden = 110
+texto = "¿Cómo deberían financiarse las comunidades autónomas?"
+contexto = "El País Vasco y Navarra recaudan sus propios impuestos y pagan al Estado por los servicios comunes. Otras comunidades, como Cataluña o Galicia, han pedido un sistema parecido. Los críticos temen que eso reduzca lo que se reparte entre las comunidades con menos recursos."
+
+[[respuestas]]
+id = "hacienda-propia"
+texto = "Toda comunidad que lo pida debería poder recaudar sus impuestos y pagar al Estado por los servicios comunes"
+
+[[respuestas]]
+id = "foral-solo-actual"
+texto = "Hay que mantener los sistemas vasco y navarro, y el resto debería seguir en un sistema común"
+
+[[respuestas]]
+id = "sistema-unico"
+texto = "Habría que ir a un sistema igual para todas las comunidades, sin regímenes propios"

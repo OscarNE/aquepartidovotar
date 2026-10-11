@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83) y reformulada tras la revisión.
+# Votaciones en que se apoyó: leg15-s101-20250320-v011, leg15-s174-20260422-v010
+# Por qué: Abandonar la OTAN: sí Sumar, Podemos, Bildu y BNG; ERC se abstiene; no PP, PSOE, Vox, PNV y Junts. Poner fin al convenio con EE.UU. y a la presencia militar estadounidense en Rota y Morón: sí Sumar, Podemos, ERC, Bildu y BNG; no PP, PSOE, Vox, PNV y Junts. La primera opción recoge el voto de PP, PSOE, Vox, PNV y Junts; la segunda, la combinación de ERC (abstención sobre salir de la OTAN y sí a poner fin al convenio); la tercera, la de Sumar, Podemos, Bildu y BNG.
+
+id = "defensa-otan-bases"
+tema = "defensa"
+orden = 240
+texto = "¿Cuál debería ser la relación de España con la OTAN y con la presencia militar de Estados Unidos en su territorio?"
+contexto = "España es miembro de la OTAN y tiene un convenio de defensa con Estados Unidos que permite su presencia militar en las bases de Rota y Morón."
+
+[[respuestas]]
+id = "otan-y-convenio"
+texto = "Seguir en la OTAN y mantener el convenio de defensa con Estados Unidos"
+
+[[respuestas]]
+id = "otan-sin-convenio"
+texto = "Seguir en la OTAN y poner fin al convenio de defensa con Estados Unidos"
+
+[[respuestas]]
+id = "salir-otan-y-convenio"
+texto = "Salir de la OTAN y poner fin al convenio de defensa con Estados Unidos"

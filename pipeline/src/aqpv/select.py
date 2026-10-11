@@ -4,11 +4,11 @@ Misma entrada (candidatas, revisión, packs, parámetros), misma selección. Esc
 PROPUESTA (data/proposals/seleccion_preguntas.{json,md}); entrar en el test sigue
 siendo ``aqpv adopt --seleccion``, que ejecuta una persona.
 
-Usa el conjunto final de candidatas (con las reformuladas) y ``revision-final``.
+Usa la versión actual de cada candidata y su nota (``aqpv llm mejorar-preguntas``).
 
-1. Filtro: claridad y neutralidad >= MIN_CALIDAD, respuestas excluyentes, y al menos
-   una votación en el pack.
-2. Duplicados: de cada ``grupo`` de la revisión se queda la de mejor puntuación.
+1. Filtro: la versión actual está puntuada y aprobada (claridad y neutralidad >= 4,
+   respuestas excluyentes), y se apoya en al menos una votación del pack.
+2. Duplicados: de cada grupo de ``duplicados_preguntas`` se queda la de mejor puntuación.
 3. Puntuación = (división + calidad + relevancia) / 3, las tres en [0, 1]:
    - división: en sus votaciones, media del bando menor entre sí y no, sobre la
      mitad de los partidos con datos (1 = la votación parte a los partidos en dos);
@@ -25,13 +25,12 @@ import os
 
 from aqpv import packs
 from aqpv.paths import DATA
-from aqpv.stages.preguntas import candidatas_finales
-from aqpv.stages.revision_preguntas import revisiones
+from aqpv.stages import mejora
 
 OUT = DATA / "proposals" / "seleccion_preguntas"
 N = 30
 MAX_POR_TEMA = 2
-MIN_CALIDAD = 4
+MIN_CALIDAD = mejora.MIN_CALIDAD
 
 
 def division(votacion: dict) -> float:
@@ -40,17 +39,20 @@ def division(votacion: dict) -> float:
     return min(vals.count("si"), vals.count("no")) / mitad if mitad else 0.0
 
 
-def evaluar(q: dict, tema: str, rev: dict | None, pack: dict) -> dict:
+def evaluar(q: dict, tema: str, rev: dict | None, pack: dict, grupo: str, ronda: int) -> dict:
     votos = {v["votacion"]: v for v in pack.get("votaciones", [])}
     ligadas = [votos[v] for v in q["votaciones"] if v in votos]
     div = sum(division(v) for v in ligadas) / len(ligadas) if ligadas else 0.0
     motivo = None
+    tras = f" tras {ronda} reformulación(es)" if ronda else ""
     if rev is None:
-        motivo = "sin revisión"
+        motivo = "sin puntuar"
     elif rev["claridad"] < MIN_CALIDAD or rev["neutralidad"] < MIN_CALIDAD:
-        motivo = f"calidad baja (claridad {rev['claridad']}, neutralidad {rev['neutralidad']})"
+        motivo = (
+            f"calidad baja (claridad {rev['claridad']}, neutralidad {rev['neutralidad']}){tras}"
+        )
     elif not rev["respuestas_ok"]:
-        motivo = "respuestas no excluyentes o incompletas"
+        motivo = f"respuestas no excluyentes o incompletas{tras}"
     elif not ligadas:
         motivo = "sin votaciones en el pack"
     calidad = (rev["claridad"] + rev["neutralidad"]) / 10 if rev else 0.0
@@ -58,12 +60,12 @@ def evaluar(q: dict, tema: str, rev: dict | None, pack: dict) -> dict:
     return {
         "id": q["id"],
         "tema": tema,
-        "grupo": rev["grupo"] if rev else q["id"],
+        "grupo": grupo,
         "division": round(div, 3),
         "calidad": round(calidad, 3),
         "relevancia": round(relevancia, 3),
         "puntuacion": round((div + calidad + relevancia) / 3, 3),
-        "reformulada": bool(q.get("reformulada")),
+        "ronda": ronda,
         "problemas": rev["problemas"] if rev else "",
         "descartada": motivo,
     }
@@ -99,15 +101,23 @@ def seleccionar(evals: list[dict], temas: list[str], n: int, max_por_tema: int) 
 
 
 def run(n: int = N, max_por_tema: int = MAX_POR_TEMA) -> int:
-    cands = candidatas_finales()
-    revs = revisiones("revision_final")
-    if not revs:
-        print("Falta la revisión final: ejecuta `aqpv llm revision-final`.")
+    estados = mejora.actuales()
+    if not any(e["nota"] for e in estados.values()):
+        print("No hay notas: ejecuta `aqpv llm mejorar-preguntas`.")
         return 1
+    grupos = mejora.grupos()
     pks = packs.load("preguntas")
     temas = [t["tema"] for t in packs.temas()]  # orden de temas.csv
     evals = [
-        evaluar(q, r["id"], revs.get(q["id"]), pks.get(r["id"], {})) for q, r in cands.values()
+        evaluar(
+            e["pregunta"],
+            e["tema"],
+            e["nota"],
+            pks.get(e["tema"], {}),
+            grupos.get(qid, qid),
+            e["ronda"],
+        )  # fmt: skip
+        for qid, e in sorted(estados.items())
     ]
     elegidas = seleccionar(evals, temas, n, max_por_tema)
     result = {
@@ -119,14 +129,14 @@ def run(n: int = N, max_por_tema: int = MAX_POR_TEMA) -> int:
     tmp = OUT.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
     os.replace(tmp, OUT.with_suffix(".json"))
-    OUT.with_suffix(".md").write_text(render(result, cands))
+    OUT.with_suffix(".md").write_text(render(result, estados))
     n_temas = len({e["tema"] for e in elegidas})
     md = OUT.with_suffix(".md").relative_to(DATA.parent)
     print(f"{len(elegidas)} preguntas de {len(evals)} candidatas en {n_temas} temas -> {md}")
     return 0
 
 
-def render(result: dict, cands: dict) -> str:
+def render(result: dict, estados: dict) -> str:
     by_id = {e["id"]: e for e in result["evaluaciones"]}
     p = result["parametros"]
     lines = [
@@ -141,8 +151,8 @@ def render(result: dict, cands: dict) -> str:
     ]
     for i, qid in enumerate(result["seleccion"], 1):
         e = by_id[qid]
-        texto = cands[qid][0]["texto"].replace("|", "/")
-        marca = " ✏️" if e["reformulada"] else ""
+        texto = estados[qid]["pregunta"]["texto"].replace("|", "/")
+        marca = " ✏️" if e["ronda"] else ""
         lines.append(f"| {i} | `{qid}`{marca}<br>{texto} | {e['tema']} | {e['division']} | "
                      f"{e['calidad']} | {e['relevancia']} | {e['puntuacion']} |")  # fmt: skip
     lines += ["", "## Descartadas", "", "| Pregunta | Motivo | Problemas según la revisión |",

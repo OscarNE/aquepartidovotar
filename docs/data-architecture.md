@@ -173,14 +173,7 @@ repetir un texto largo en cada punto. Para una votación que esté en las dos et
 manda la de `puntos-iniciativas`: vio el texto.
 
 | `preguntas` | `packs/preguntas/<tema>.json` | 2–4 preguntas candidatas por tema, con respuestas, las votaciones en que se apoyan y la división que capturan |
-| `revision-preguntas` | todas las candidatas originales a la vez | Claridad, neutralidad y relevancia (1–5), si las respuestas son excluyentes, grupo de duplicados y problemas |
-| `reformular-preguntas` | cada candidata suspendida + su revisión + el pack | La misma pregunta corregida, con los `cambios` |
-| `revision-final` | el conjunto final (con las reformuladas) | Lo mismo que `revision-preguntas`; es la que usa la selección |
-
-Hay dos revisiones con el mismo prompt para que no haya ciclos: la reformulación
-depende de la revisión de las ORIGINALES, y la selección de la revisión del conjunto
-final. Una candidata se suspende con claridad o neutralidad < 4 o respuestas no
-excluyentes.
+| `mejorar-preguntas` | las candidatas + sus packs | Una nota por versión de cada pregunta, reformulaciones de las suspendidas y grupos de duplicados |
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
@@ -191,22 +184,35 @@ excluyentes.
 uv run aqpv packs preguntas     # por tema, las 30 votaciones más útiles (determinista)
 uv run aqpv llm preguntas       # candidatas -> data/proposals/preguntas.jsonl
                                 # y una vista legible: data/proposals/preguntas.md
-uv run aqpv llm revision-preguntas    # revisión de las candidatas originales
-uv run aqpv llm reformular-preguntas  # corrige las suspendidas con lo que dijo la revisión
-uv run aqpv llm revision-final        # revisión del conjunto final
+uv run aqpv llm mejorar-preguntas     # puntuar, reformular las suspendidas, duplicados
 uv run aqpv select preguntas    # selección determinista -> data/proposals/seleccion_preguntas.md
 uv run aqpv adopt --seleccion   # adopta las elegidas (o una a una: aqpv adopt <id> --orden 10)
 ```
 
+**La mejora** (`pipeline/src/aqpv/stages/mejora.py`) separa dos cosas:
+
+- **Puntuar**: cada VERSIÓN de cada pregunta (texto, contexto y respuestas) recibe una
+  sola nota (claridad, neutralidad, relevancia de 1 a 5; si las respuestas son
+  excluyentes), guardada con la clave `<id>@<hash del contenido>`. Una versión que no
+  cambia conserva su nota: relanzar no la mueve, y no puede pasar que la misma
+  pregunta apruebe en una pasada y suspenda en otra.
+- **Reformular**: una versión suspendida (claridad o neutralidad < 4, o respuestas no
+  excluyentes) se reescribe con los problemas señalados y el pack del tema. Es una
+  versión nueva, así que se vuelve a puntuar. Como mucho 2 reformulaciones; si sigue
+  suspendiendo, la selección lo dice y queda para una persona. Que no se arregle en
+  dos vueltas suele indicar que faltan datos, no redacción.
+- **Duplicados**: una llamada con todas las versiones aprobadas que solo agrupa las
+  que preguntan lo mismo; no pone notas.
+
 **La selección** (`pipeline/src/aqpv/select.py`) es un algoritmo fijo: misma entrada,
 misma selección.
 
-1. Descarta las de claridad o neutralidad < 4, las de respuestas no excluyentes y las
-   que no se apoyan en ninguna votación del pack.
+1. Descarta las que no están puntuadas o cuya versión actual suspende, y las que no se
+   apoyan en ninguna votación del pack.
 2. De cada grupo de duplicados se queda la de mejor puntuación.
 3. Puntuación = (división + calidad + relevancia) / 3. División: en sus votaciones,
    el bando menor entre sí y no sobre la mitad de los partidos con datos. Calidad:
-   (claridad + neutralidad) / 10. Relevancia: la de la revisión / 5.
+   (claridad + neutralidad) / 10. Relevancia: la de la nota / 5.
 4. Primero la mejor de cada tema; luego, hasta 30, las mejores restantes con como
    mucho 2 por tema.
 
@@ -221,6 +227,11 @@ no) y luego las más recientes.
 `adopt` lo ejecuta una persona: es la decisión de meter la pregunta en el test. Copia
 la candidata con un comentario de procedencia, nunca sobrescribe, y a partir de ahí el
 fichero se edita a mano. Regenerar las candidatas no toca las adoptadas.
+
+Las 31 preguntas adoptadas hoy salieron de un flujo anterior (dos revisiones de todo
+el conjunto y una sola vuelta de reformulación; commit `f46c4a5`). El flujo actual lo
+sustituye para próximas versiones; lo adoptado no depende de él. La del aborto se
+reescribió a mano (ver su comentario).
 
 **Las preguntas se congelan antes de codificar efectos**, o cada pregunta nueva
 obliga a recodificar.
@@ -243,9 +254,7 @@ uv run aqpv llm temas-votaciones   # solo clasifica lo nuevo o lo cambiado
 uv run aqpv llm puntos-iniciativas
 uv run aqpv packs preguntas
 uv run aqpv llm preguntas
-uv run aqpv llm revision-preguntas
-uv run aqpv llm reformular-preguntas
-uv run aqpv llm revision-final
+uv run aqpv llm mejorar-preguntas
 uv run aqpv select preguntas
 ```
 
