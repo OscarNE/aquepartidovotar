@@ -26,7 +26,7 @@ def _partidos_test() -> list[str]:
         return [r["partido"] for r in csv.DictReader(f) if r["en_test"] == "si"]
 
 
-def _temas() -> list[dict]:
+def temas() -> list[dict]:
     with open(CURATED / "temas.csv", newline="") as f:
         return list(csv.DictReader(f))
 
@@ -47,7 +47,7 @@ def build_preguntas() -> dict[str, dict]:
         pos.setdefault(r["votacion"], {})[r["partido"]] = r["posicion"]
 
     packs = {}
-    for tema in _temas():
+    for tema in temas():
         t = tema["tema"]
         cands = []
         for vid, s in sig.items():

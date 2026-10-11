@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "revisiones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "claridad": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "neutralidad": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "respuestas_ok": { "type": "boolean" },
+          "grupo": { "type": "string" },
+          "problemas": { "type": "string" }
+        },
+        "required": ["id", "claridad", "neutralidad", "respuestas_ok", "grupo", "problemas"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["revisiones"],
+  "additionalProperties": false
+}

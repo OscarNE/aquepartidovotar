@@ -1,0 +1,841 @@
+{
+ "parametros": {
+  "n": 30,
+  "max_por_tema": 2,
+  "min_calidad": 4
+ },
+ "seleccion": [
+  "economia-impuesto-beneficios-extraordinarios",
+  "economia-impuesto-sucesiones",
+  "trabajo-smi-territorial",
+  "trabajo-reduccion-jornada",
+  "pensiones-compatibilidad-trabajo",
+  "pensiones-policia-guardia-civil-jubilacion",
+  "vivienda-desalojo-ocupacion-ilegal",
+  "vivienda-regulacion-alquiler",
+  "sanidad-salud-publica-papel-estado",
+  "territorial-traspasos-servicios",
+  "territorial-financiacion-hacienda-propia",
+  "inmigracion-regularizacion-situacion-irregular",
+  "inmigracion-expulsiones-retornos",
+  "igualdad-paridad-ley",
+  "bioetica-educacion-sexual-colegios",
+  "bioetica-instrucciones-previas",
+  "memoria-desclasificar-documentos-transicion",
+  "memoria-prohibir-enaltecimiento-fascismo",
+  "seguridad_justicia-agentes-autoridad-prisiones-militares",
+  "seguridad_justicia-endurecer-penas-reincidencia",
+  "medio_ambiente-lobo-ganaderia",
+  "medio_ambiente-pacto-verde-clima",
+  "rural-seguros-ayudas-renta",
+  "ue_exterior-israel-gaza-medidas",
+  "defensa-gasto-militar",
+  "institucional-oficina-anticorrupcion-lobbies",
+  "institucional-justicia-fiscalia-independencia",
+  "social-gestion-autonomica-ingreso-minimo",
+  "social-cuidadoras-familiares-salario-minimo",
+  "tecnologia_cultura-tauromaquia-patrimonio"
+ ],
+ "evaluaciones": [
+  {
+   "id": "bioetica-aborto-sanidad-publica-objecion",
+   "tema": "bioetica",
+   "grupo": "bioetica-aborto-sanidad-publica-objecion",
+   "division": 0.2,
+   "calidad": 0.7,
+   "puntuacion": 0.45,
+   "problemas": "La pregunta da por hecho que hay que garantizar el acceso, la respuesta 4 se va a otro eje (los supuestos del aborto) y la 2 es vaga.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "bioetica-educacion-sexual-colegios",
+   "tema": "bioetica",
+   "grupo": "educacion-sexual-colegios",
+   "division": 0.8,
+   "calidad": 0.8,
+   "puntuacion": 0.8,
+   "problemas": "Repite el asunto de otras dos candidatas; las respuestas 3 y 4 apenas se distinguen.",
+   "descartada": null
+  },
+  {
+   "id": "bioetica-eutanasia-muerte-digna",
+   "tema": "bioetica",
+   "grupo": "bioetica-eutanasia-muerte-digna",
+   "division": 0.4,
+   "calidad": 0.6,
+   "puntuacion": 0.5,
+   "problemas": "«Morir dignamente» es vocabulario de un bando y el contexto no dice qué trámites se quieren cambiar.",
+   "descartada": "calidad baja (claridad 3, neutralidad 3)"
+  },
+  {
+   "id": "bioetica-instrucciones-previas",
+   "tema": "bioetica",
+   "grupo": "bioetica-instrucciones-previas",
+   "division": 0.8,
+   "calidad": 0.8,
+   "puntuacion": 0.8,
+   "problemas": "Es un tema técnico con poca división política; poco útil para medir afinidad.",
+   "descartada": null
+  },
+  {
+   "id": "defensa-armas-israel",
+   "tema": "defensa",
+   "grupo": "israel-gaza-medidas",
+   "division": 0.8,
+   "calidad": 0.6,
+   "puntuacion": 0.7,
+   "problemas": "Tres de las cuatro opciones son restrictivas, la 3 no se distingue bien de la 2, falta una opción de restricción parcial y no menciona el embargo que ya está en vigor.",
+   "descartada": "calidad baja (claridad 3, neutralidad 3)"
+  },
+  {
+   "id": "defensa-gasto-militar",
+   "tema": "defensa",
+   "grupo": "gasto-defensa",
+   "division": 0.8,
+   "calidad": 0.8,
+   "puntuacion": 0.8,
+   "problemas": "«Todos los objetivos de la OTAN y la UE» es vago: habría que decir la cifra (por ejemplo, el 5%).",
+   "descartada": null
+  },
+  {
+   "id": "defensa-militares-crisis-internas",
+   "tema": "defensa",
+   "grupo": "defensa-militares-crisis-internas",
+   "division": 0.3,
+   "calidad": 0.7,
+   "puntuacion": 0.5,
+   "problemas": "«Agente de la autoridad» y «mando único» son términos técnicos; las respuestas 3 y 4 se parecen; se solapa en parte con seguridad_justicia-agentes-autoridad-prisiones-militares.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "defensa-otan-bases",
+   "tema": "defensa",
+   "grupo": "defensa-otan-bases",
+   "division": 0.867,
+   "calidad": 0.9,
+   "puntuacion": 0.883,
+   "problemas": "La opción del referéndum es un procedimiento, no una postura, y es compatible con las demás.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "economia-impuesto-beneficios-extraordinarios",
+   "tema": "economia",
+   "grupo": "economia-impuesto-beneficios-extraordinarios",
+   "division": 0.8,
+   "calidad": 0.9,
+   "puntuacion": 0.85,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "economia-impuesto-sucesiones",
+   "tema": "economia",
+   "grupo": "economia-impuesto-sucesiones",
+   "division": 0.6,
+   "calidad": 0.9,
+   "puntuacion": 0.75,
+   "problemas": "El contexto da más argumentos en contra de suprimirlo que a favor.",
+   "descartada": null
+  },
+  {
+   "id": "economia-intervencion-precios-empresa-publica",
+   "tema": "economia",
+   "grupo": "economia-intervencion-precios-empresa-publica",
+   "division": 0.8,
+   "calidad": 0.8,
+   "puntuacion": 0.8,
+   "problemas": "La respuesta 1 junta varias medidas y faltan opciones intermedias, como rebajas de IVA o ayudas directas.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "economia-irpf-inflacion-progresividad",
+   "tema": "economia",
+   "grupo": "economia-irpf-inflacion-progresividad",
+   "division": 0.65,
+   "calidad": 0.6,
+   "puntuacion": 0.625,
+   "problemas": "Mezcla deflactar el impuesto con su progresividad, la respuesta 2 junta dos medidas y faltan opciones como bajarlo a todos o subirlo a las rentas altas.",
+   "descartada": "calidad baja (claridad 3, neutralidad 3)"
+  },
+  {
+   "id": "educacion-competencias-curriculo-comun",
+   "tema": "educacion",
+   "grupo": "competencias-educacion",
+   "division": 0.25,
+   "calidad": 0.8,
+   "puntuacion": 0.525,
+   "problemas": "Duplica territorial-educacion-comun; la respuesta 2 mete en el mismo saco la lengua de enseñanza, que es un asunto distinto.",
+   "descartada": "duplicada (grupo competencias-educacion)"
+  },
+  {
+   "id": "educacion-educacion-afectivo-sexual",
+   "tema": "educacion",
+   "grupo": "educacion-sexual-colegios",
+   "division": 0.533,
+   "calidad": 0.8,
+   "puntuacion": 0.667,
+   "problemas": "Duplica a otras dos candidatas; las respuestas 3 y 4 son muy parecidas.",
+   "descartada": "duplicada (grupo educacion-sexual-colegios)"
+  },
+  {
+   "id": "educacion-escuelas-infantiles-0-3",
+   "tema": "educacion",
+   "grupo": "educacion-escuelas-infantiles-0-3",
+   "division": 0.4,
+   "calidad": 0.8,
+   "puntuacion": 0.6,
+   "problemas": "La respuesta 4 cambia de eje (quién decide) y falta una opción que no amplíe el gasto público.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "educacion-pasar-curso-suspensos",
+   "tema": "educacion",
+   "grupo": "educacion-pasar-curso-suspensos",
+   "division": 0.333,
+   "calidad": 0.8,
+   "puntuacion": 0.567,
+   "problemas": "La respuesta 4 no contesta la pregunta y se solapa con la 3.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "igualdad-libertad-sexual",
+   "tema": "igualdad",
+   "grupo": "igualdad-libertad-sexual",
+   "division": 0.3,
+   "calidad": 0.7,
+   "puntuacion": 0.5,
+   "problemas": "No menciona que la ley ya se reformó en 2023 y «revertir sus efectos» es ambiguo.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "igualdad-paridad-ley",
+   "tema": "igualdad",
+   "grupo": "igualdad-paridad-ley",
+   "division": 0.35,
+   "calidad": 1.0,
+   "puntuacion": 0.675,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "igualdad-velo-integral",
+   "tema": "igualdad",
+   "grupo": "igualdad-velo-integral",
+   "division": 0.4,
+   "calidad": 0.9,
+   "puntuacion": 0.65,
+   "problemas": "«Estudiarlo con calma» es una evasiva; falta una opción intermedia real, como limitarlo solo en edificios públicos o para identificarse.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "igualdad-violencia-genero-ley-especifica",
+   "tema": "igualdad",
+   "grupo": "igualdad-violencia-genero-ley-especifica",
+   "division": 0.25,
+   "calidad": 0.7,
+   "puntuacion": 0.475,
+   "problemas": "«Actuar contra quienes niegan» es una expresión cargada y falta la opción de sustituir la ley por una de violencia intrafamiliar.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "inmigracion-competencias-comunidades",
+   "tema": "inmigracion",
+   "grupo": "inmigracion-competencias-comunidades",
+   "division": 0.45,
+   "calidad": 0.9,
+   "puntuacion": 0.675,
+   "problemas": "",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "inmigracion-expulsiones-retornos",
+   "tema": "inmigracion",
+   "grupo": "inmigracion-expulsiones-retornos",
+   "division": 0.48,
+   "calidad": 0.9,
+   "puntuacion": 0.69,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "inmigracion-prestaciones-prioridad-nacional",
+   "tema": "inmigracion",
+   "grupo": "prioridad-nacional-ayudas",
+   "division": 0.415,
+   "calidad": 0.7,
+   "puntuacion": 0.557,
+   "problemas": "Junta padrón, ayudas y vivienda, la respuesta 2 se contradice («mismos requisitos, pero limitando») y duplica social-nacionalidad-prioridad-ayudas.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "inmigracion-regularizacion-situacion-irregular",
+   "tema": "inmigracion",
+   "grupo": "inmigracion-regularizacion-situacion-irregular",
+   "division": 0.6,
+   "calidad": 1.0,
+   "puntuacion": 0.8,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "institucional-independencia-cis-rtve",
+   "tema": "institucional",
+   "grupo": "independencia-rtve-organismos",
+   "division": 0.467,
+   "calidad": 0.7,
+   "puntuacion": 0.583,
+   "problemas": "«De turno» es peyorativo, la respuesta 1 no dice quién elige y es compatible con la 2; duplica tecnologia_cultura-rtve-medios-publicos.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "institucional-justicia-fiscalia-independencia",
+   "tema": "institucional",
+   "grupo": "eleccion-cgpj",
+   "division": 0.4,
+   "calidad": 0.8,
+   "puntuacion": 0.6,
+   "problemas": "Mezcla CGPJ y Fiscalía, que se eligen de forma distinta; duplica seguridad_justicia-cgpj-independencia-judicial.",
+   "descartada": null
+  },
+  {
+   "id": "institucional-oficina-anticorrupcion-lobbies",
+   "tema": "institucional",
+   "grupo": "institucional-oficina-anticorrupcion-lobbies",
+   "division": 0.6,
+   "calidad": 0.8,
+   "puntuacion": 0.7,
+   "problemas": "«Otras medidas distintas» es una respuesta vacía.",
+   "descartada": null
+  },
+  {
+   "id": "institucional-responsabilidad-corrupcion-gobierno",
+   "tema": "institucional",
+   "grupo": "institucional-responsabilidad-corrupcion-gobierno",
+   "division": 0.533,
+   "calidad": 0.9,
+   "puntuacion": 0.717,
+   "problemas": "Las respuestas 3 y 4 se solapan: las dos son no dimitir y esperar a la justicia.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "lgtbi-discursos-odio",
+   "tema": "lgtbi",
+   "grupo": "lgtbi-discursos-odio",
+   "division": 0.2,
+   "calidad": 0.7,
+   "puntuacion": 0.45,
+   "problemas": "El «sí» está más detallado que las demás opciones, «sin opinión» no es una postura y falta una opción intermedia.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "lgtbi-educacion-afectivo-sexual",
+   "tema": "lgtbi",
+   "grupo": "educacion-sexual-colegios",
+   "division": 0.4,
+   "calidad": 0.8,
+   "puntuacion": 0.6,
+   "problemas": "Duplica bioetica-educacion-sexual-colegios y educacion-educacion-afectivo-sexual.",
+   "descartada": "duplicada (grupo educacion-sexual-colegios)"
+  },
+  {
+   "id": "lgtbi-hungria-presion-internacional",
+   "tema": "lgtbi",
+   "grupo": "lgtbi-hungria-presion-internacional",
+   "division": 0.2,
+   "calidad": 0.9,
+   "puntuacion": 0.55,
+   "problemas": "Las respuestas 2 y 3 apenas se distinguen y falta la opción de condenarlo sin pedir sanciones.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "lgtbi-terapias-conversion-penalizar",
+   "tema": "lgtbi",
+   "grupo": "lgtbi-terapias-conversion-penalizar",
+   "division": 0.25,
+   "calidad": 0.7,
+   "puntuacion": 0.475,
+   "problemas": "Matiza más las posturas a favor de penalizar (respuestas 1 y 2) que las contrarias; conviene comprobar que no estén ya tipificadas como delito.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "medio_ambiente-agua-trasvases-embalses",
+   "tema": "medio_ambiente",
+   "grupo": "medio_ambiente-agua-trasvases-embalses",
+   "division": 0.361,
+   "calidad": 0.8,
+   "puntuacion": 0.581,
+   "problemas": "«Pactar un plan nacional» es un procedimiento compatible con las demás opciones y faltan desalación y reutilización como alternativa.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "medio_ambiente-centrales-nucleares",
+   "tema": "medio_ambiente",
+   "grupo": "medio_ambiente-centrales-nucleares",
+   "division": 0.3,
+   "calidad": 0.9,
+   "puntuacion": 0.6,
+   "problemas": "«Revisar caso a caso» se solapa con alargar la vida útil.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "medio_ambiente-lobo-ganaderia",
+   "tema": "medio_ambiente",
+   "grupo": "medio_ambiente-lobo-ganaderia",
+   "division": 0.8,
+   "calidad": 1.0,
+   "puntuacion": 0.9,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "medio_ambiente-pacto-verde-clima",
+   "tema": "medio_ambiente",
+   "grupo": "medio_ambiente-pacto-verde-clima",
+   "division": 0.333,
+   "calidad": 0.9,
+   "puntuacion": 0.617,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "memoria-crimenes-eta-sin-resolver",
+   "tema": "memoria",
+   "grupo": "memoria-crimenes-eta-sin-resolver",
+   "division": 0.4,
+   "calidad": 0.7,
+   "puntuacion": 0.55,
+   "problemas": "«En cumplimiento de un informe» lo presenta como una obligación; no da el argumento contrario.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "memoria-desclasificar-documentos-transicion",
+   "tema": "memoria",
+   "grupo": "memoria-desclasificar-documentos-transicion",
+   "division": 0.5,
+   "calidad": 0.8,
+   "puntuacion": 0.65,
+   "problemas": "Algunos sucesos (Sanfermines 1978) son poco conocidos; conviene comprobar si ya se ha desclasificado algo (el 23-F).",
+   "descartada": null
+  },
+  {
+   "id": "memoria-ley-memoria-democratica-alcance",
+   "tema": "memoria",
+   "grupo": "memoria-ley-memoria-democratica-alcance",
+   "division": 0.36,
+   "calidad": 0.7,
+   "puntuacion": 0.53,
+   "problemas": "El enunciado es muy largo y la respuesta 3 junta reducir las políticas con cederlas a las comunidades.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "memoria-prohibir-enaltecimiento-fascismo",
+   "tema": "memoria",
+   "grupo": "memoria-prohibir-enaltecimiento-fascismo",
+   "division": 0.2,
+   "calidad": 0.9,
+   "puntuacion": 0.55,
+   "problemas": "Solo pregunta por unas ideologías; podría verse como asimétrico.",
+   "descartada": null
+  },
+  {
+   "id": "pensiones-compatibilidad-trabajo",
+   "tema": "pensiones",
+   "grupo": "pensiones-compatibilidad-trabajo",
+   "division": 1.0,
+   "calidad": 1.0,
+   "puntuacion": 1.0,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "pensiones-jubilacion-anticipada-sin-penalizacion",
+   "tema": "pensiones",
+   "grupo": "pensiones-jubilacion-anticipada-sin-penalizacion",
+   "division": 0.129,
+   "calidad": 0.7,
+   "puntuacion": 0.414,
+   "problemas": "El enunciado está mal construido y la respuesta 1 cambia de eje (la edad general de jubilación).",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "pensiones-policia-guardia-civil-jubilacion",
+   "tema": "pensiones",
+   "grupo": "policia-profesion-riesgo",
+   "division": 0.6,
+   "calidad": 1.0,
+   "puntuacion": 0.8,
+   "problemas": "Se solapa con seguridad_justicia-policia-medios-profesion-riesgo.",
+   "descartada": null
+  },
+  {
+   "id": "pensiones-subida-gestion-territorial",
+   "tema": "pensiones",
+   "grupo": "pensiones-subida-gestion-territorial",
+   "division": 0.7,
+   "calidad": 0.7,
+   "puntuacion": 0.7,
+   "problemas": "Mezcla la subida de las pensiones con la gestión de la caja única; la respuesta 3 no aclara la gestión.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "rural-agua-regadio-intensivo",
+   "tema": "rural",
+   "grupo": "rural-agua-regadio-intensivo",
+   "division": 0.733,
+   "calidad": 0.6,
+   "puntuacion": 0.667,
+   "problemas": "«Fondos de inversión» es una expresión cargada y las respuestas 2 y 4 no hablan del reparto en sequía, que es lo que se pregunta.",
+   "descartada": "calidad baja (claridad 3, neutralidad 3)"
+  },
+  {
+   "id": "rural-importaciones-controles-mercosur",
+   "tema": "rural",
+   "grupo": "comercio-agricola-mercosur",
+   "division": 0.244,
+   "calidad": 0.8,
+   "puntuacion": 0.522,
+   "problemas": "La respuesta 1 junta dos medidas; duplica ue_exterior-comercio-agricultura.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "rural-pac-reparto-presupuesto",
+   "tema": "rural",
+   "grupo": "rural-pac-reparto-presupuesto",
+   "division": 0.369,
+   "calidad": 0.7,
+   "puntuacion": 0.534,
+   "problemas": "Mezcla tres ejes (reparto, presupuesto, clima) y las respuestas 1 y 2 no se excluyen.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "rural-seguros-ayudas-renta",
+   "tema": "rural",
+   "grupo": "rural-seguros-ayudas-renta",
+   "division": 0.7,
+   "calidad": 0.8,
+   "puntuacion": 0.75,
+   "problemas": "Falta una opción de menos intervención pública.",
+   "descartada": null
+  },
+  {
+   "id": "sanidad-extranjeros-sin-residencia-acceso",
+   "tema": "sanidad",
+   "grupo": "sanidad-extranjeros-sin-residencia-acceso",
+   "division": 0.2,
+   "calidad": 0.8,
+   "puntuacion": 0.5,
+   "problemas": "El orden de las respuestas no sigue una gradación y «prioridad» es vago.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "sanidad-falta-medicos-atencion-primaria",
+   "tema": "sanidad",
+   "grupo": "sanidad-falta-medicos-atencion-primaria",
+   "division": 0.6,
+   "calidad": 0.7,
+   "puntuacion": 0.65,
+   "problemas": "Pregunta por dos medidas a la vez, usa términos técnicos (MIR, homologación) y «estarías a favor» empuja hacia el sí.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "sanidad-salud-publica-papel-estado",
+   "tema": "sanidad",
+   "grupo": "sanidad-salud-publica-papel-estado",
+   "division": 0.6,
+   "calidad": 0.8,
+   "puntuacion": 0.7,
+   "problemas": "Pregunta por dos medidas a la vez; conviene comprobar si el organismo estatal ya existe.",
+   "descartada": null
+  },
+  {
+   "id": "sanidad-violencia-personal-sanitario",
+   "tema": "sanidad",
+   "grupo": "sanidad-violencia-personal-sanitario",
+   "division": 0.4,
+   "calidad": 0.9,
+   "puntuacion": 0.65,
+   "problemas": "Las dos respuestas «No» no se excluyen entre sí.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "seguridad_justicia-agentes-autoridad-prisiones-militares",
+   "tema": "seguridad_justicia",
+   "grupo": "seguridad_justicia-agentes-autoridad-prisiones-militares",
+   "division": 0.7,
+   "calidad": 0.8,
+   "puntuacion": 0.75,
+   "problemas": "Se solapa en parte con defensa-militares-crisis-internas.",
+   "descartada": null
+  },
+  {
+   "id": "seguridad_justicia-cgpj-independencia-judicial",
+   "tema": "seguridad_justicia",
+   "grupo": "eleccion-cgpj",
+   "division": 0.467,
+   "calidad": 0.5,
+   "puntuacion": 0.483,
+   "problemas": "Las respuestas están en ejes distintos, la 3 adopta el marco del «lawfare» de un bando y falta la opción de que elija el Parlamento; duplica institucional-justicia-fiscalia-independencia.",
+   "descartada": "calidad baja (claridad 3, neutralidad 2)"
+  },
+  {
+   "id": "seguridad_justicia-endurecer-penas-reincidencia",
+   "tema": "seguridad_justicia",
+   "grupo": "seguridad_justicia-endurecer-penas-reincidencia",
+   "division": 0.7,
+   "calidad": 0.8,
+   "puntuacion": 0.75,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "seguridad_justicia-policia-medios-profesion-riesgo",
+   "tema": "seguridad_justicia",
+   "grupo": "policia-profesion-riesgo",
+   "division": 0.44,
+   "calidad": 0.8,
+   "puntuacion": 0.62,
+   "problemas": "La respuesta 3 junta varias medidas; se solapa con pensiones-policia-guardia-civil-jubilacion.",
+   "descartada": "duplicada (grupo policia-profesion-riesgo)"
+  },
+  {
+   "id": "social-cuidadoras-familiares-salario-minimo",
+   "tema": "social",
+   "grupo": "social-cuidadoras-familiares-salario-minimo",
+   "division": 0.667,
+   "calidad": 0.9,
+   "puntuacion": 0.783,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "social-gestion-autonomica-ingreso-minimo",
+   "tema": "social",
+   "grupo": "social-gestion-autonomica-ingreso-minimo",
+   "division": 0.9,
+   "calidad": 1.0,
+   "puntuacion": 0.95,
+   "problemas": "Se solapa en parte con territorial-traspasos-servicios.",
+   "descartada": null
+  },
+  {
+   "id": "social-ingreso-minimo-busqueda-empleo",
+   "tema": "social",
+   "grupo": "social-ingreso-minimo-busqueda-empleo",
+   "division": 0.4,
+   "calidad": 1.0,
+   "puntuacion": 0.7,
+   "problemas": "",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "social-nacionalidad-prioridad-ayudas",
+   "tema": "social",
+   "grupo": "prioridad-nacional-ayudas",
+   "division": 0.2,
+   "calidad": 0.9,
+   "puntuacion": 0.55,
+   "problemas": "Duplica inmigracion-prestaciones-prioridad-nacional.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "tecnologia_cultura-menores-internet-control",
+   "tema": "tecnologia_cultura",
+   "grupo": "tecnologia_cultura-menores-internet-control",
+   "division": 0.2,
+   "calidad": 0.7,
+   "puntuacion": 0.45,
+   "problemas": "La respuesta 3 es vaga y «filtrar con algoritmos» es técnico.",
+   "descartada": "calidad baja (claridad 3, neutralidad 4)"
+  },
+  {
+   "id": "tecnologia_cultura-plataformas-algoritmos-regulacion",
+   "tema": "tecnologia_cultura",
+   "grupo": "tecnologia_cultura-plataformas-algoritmos-regulacion",
+   "division": 0.32,
+   "calidad": 0.7,
+   "puntuacion": 0.51,
+   "problemas": "Solo la respuesta 3 lleva justificación y sobra la opción «sin opinión».",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "tecnologia_cultura-rtve-medios-publicos",
+   "tema": "tecnologia_cultura",
+   "grupo": "independencia-rtve-organismos",
+   "division": 0.41,
+   "calidad": 0.7,
+   "puntuacion": 0.555,
+   "problemas": "Las respuestas 1 y 2 no se excluyen, el contexto toma partido en el relato del decreto y duplica institucional-independencia-cis-rtve.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "tecnologia_cultura-tauromaquia-patrimonio",
+   "tema": "tecnologia_cultura",
+   "grupo": "tecnologia_cultura-tauromaquia-patrimonio",
+   "division": 0.4,
+   "calidad": 1.0,
+   "puntuacion": 0.7,
+   "problemas": "Sobra la opción «sin opinión».",
+   "descartada": null
+  },
+  {
+   "id": "territorial-amnistia-proces",
+   "tema": "territorial",
+   "grupo": "territorial-amnistia-proces",
+   "division": 0.4,
+   "calidad": 0.7,
+   "puntuacion": 0.55,
+   "problemas": "Solo la respuesta favorable lleva justificación y «volver a endurecer» es impreciso, porque la sedición se derogó.",
+   "descartada": "calidad baja (claridad 4, neutralidad 3)"
+  },
+  {
+   "id": "territorial-educacion-comun",
+   "tema": "territorial",
+   "grupo": "competencias-educacion",
+   "division": 0.267,
+   "calidad": 0.8,
+   "puntuacion": 0.533,
+   "problemas": "Duplica educacion-competencias-curriculo-comun; falta la opción de dar más competencias a las comunidades.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "territorial-financiacion-hacienda-propia",
+   "tema": "territorial",
+   "grupo": "territorial-financiacion-hacienda-propia",
+   "division": 0.4,
+   "calidad": 0.8,
+   "puntuacion": 0.6,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "territorial-traspasos-servicios",
+   "tema": "territorial",
+   "grupo": "territorial-traspasos-servicios",
+   "division": 0.6,
+   "calidad": 0.8,
+   "puntuacion": 0.7,
+   "problemas": "Errata en la respuesta 4 («debería» por «deberían»); se solapa en parte con social-gestion-autonomica-ingreso-minimo.",
+   "descartada": null
+  },
+  {
+   "id": "trabajo-cuota-autonomos-bajos-ingresos",
+   "tema": "trabajo",
+   "grupo": "trabajo-cuota-autonomos-bajos-ingresos",
+   "division": 0.25,
+   "calidad": 0.8,
+   "puntuacion": 0.525,
+   "problemas": "",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "trabajo-despido-contratacion-indefinida",
+   "tema": "trabajo",
+   "grupo": "trabajo-despido-contratacion-indefinida",
+   "division": 0.4,
+   "calidad": 0.8,
+   "puntuacion": 0.6,
+   "problemas": "Falta la opción liberalizadora: abaratar o flexibilizar el despido.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "trabajo-reduccion-jornada",
+   "tema": "trabajo",
+   "grupo": "trabajo-reduccion-jornada",
+   "division": 0.467,
+   "calidad": 1.0,
+   "puntuacion": 0.733,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "trabajo-smi-territorial",
+   "tema": "trabajo",
+   "grupo": "trabajo-smi-territorial",
+   "division": 0.8,
+   "calidad": 1.0,
+   "puntuacion": 0.9,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "ue_exterior-comercio-agricultura",
+   "tema": "ue_exterior",
+   "grupo": "comercio-agricola-mercosur",
+   "division": 0.489,
+   "calidad": 0.8,
+   "puntuacion": 0.644,
+   "problemas": "Las dos respuestas «Sí» no se excluyen y falta una opción de más apertura; duplica rural-importaciones-controles-mercosur.",
+   "descartada": "respuestas no excluyentes o incompletas"
+  },
+  {
+   "id": "ue_exterior-israel-gaza-medidas",
+   "tema": "ue_exterior",
+   "grupo": "israel-gaza-medidas",
+   "division": 0.767,
+   "calidad": 0.8,
+   "puntuacion": 0.783,
+   "problemas": "Duplica defensa-armas-israel.",
+   "descartada": null
+  },
+  {
+   "id": "ue_exterior-ucrania-gasto-militar",
+   "tema": "ue_exterior",
+   "grupo": "gasto-defensa",
+   "division": 0.6,
+   "calidad": 0.8,
+   "puntuacion": 0.7,
+   "problemas": "Mezcla la ayuda a Ucrania con el gasto en defensa y se solapa con defensa-gasto-militar.",
+   "descartada": "duplicada (grupo gasto-defensa)"
+  },
+  {
+   "id": "ue_exterior-venezuela-cuba",
+   "tema": "ue_exterior",
+   "grupo": "ue_exterior-venezuela-cuba",
+   "division": 0.573,
+   "calidad": 0.6,
+   "puntuacion": 0.587,
+   "problemas": "La respuesta 1 solo habla de Venezuela, es muy específica y probablemente esté desfasada (petición de arresto de Maduro); además mezcla dos países distintos.",
+   "descartada": "calidad baja (claridad 3, neutralidad 3)"
+  },
+  {
+   "id": "vivienda-desalojo-ocupacion-ilegal",
+   "tema": "vivienda",
+   "grupo": "vivienda-desalojo-ocupacion-ilegal",
+   "division": 0.896,
+   "calidad": 0.9,
+   "puntuacion": 0.898,
+   "problemas": "",
+   "descartada": null
+  },
+  {
+   "id": "vivienda-grandes-propietarios",
+   "tema": "vivienda",
+   "grupo": "vivienda-grandes-propietarios",
+   "division": 0.822,
+   "calidad": 0.8,
+   "puntuacion": 0.811,
+   "problemas": "La respuesta 1 junta expropiación y limitación de compra.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "vivienda-iva-compra-primera-vivienda",
+   "tema": "vivienda",
+   "grupo": "vivienda-iva-compra-primera-vivienda",
+   "division": 0.667,
+   "calidad": 0.9,
+   "puntuacion": 0.783,
+   "problemas": "",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "vivienda-regulacion-alquiler",
+   "tema": "vivienda",
+   "grupo": "vivienda-regulacion-alquiler",
+   "division": 0.922,
+   "calidad": 0.8,
+   "puntuacion": 0.861,
+   "problemas": "La respuesta 1 junta dos medidas extremas en una sola.",
+   "descartada": null
+  }
+ ]
+}

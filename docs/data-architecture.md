@@ -87,6 +87,15 @@ memoria: lo que no esté en la entrada no existe.
 `partidos.csv` decide también qué partidos salen en el test (`en_test`) y cómo se
 muestran (`siglas`, `color`, `descripcion`).
 
+### Partidos y candidaturas
+
+`partidos.csv` lista **partidos parlamentarios**: aquellos cuyos votos y documentos
+son las pruebas. El test compara con **candidaturas** (lo que aparece en la papeleta),
+y no tienen por qué coincidir: para el 29-N, Sumar, IU, Más Madrid y Comuns se
+presentan como Frente Amplio y Podemos podría ir por separado. Los votos de cada
+partido se mantienen separados siempre (Podemos y Sumar han votado distinto); cómo se
+agrupan en candidaturas se decidirá cuando la Junta Electoral las proclame.
+
 ### Efectos: qué significa cada valor
 
 La web es de opción múltiple: cada respuesta suma o resta afinidad a cada partido.
@@ -164,6 +173,7 @@ repetir un texto largo en cada punto. Para una votación que esté en las dos et
 manda la de `puntos-iniciativas`: vio el texto.
 
 | `preguntas` | `packs/preguntas/<tema>.json` | 2–4 preguntas candidatas por tema, con respuestas, las votaciones en que se apoyan y la división que capturan |
+| `revision-preguntas` | todas las candidatas a la vez | Claridad y neutralidad (1–5), si las respuestas son excluyentes, grupo de duplicados y problemas |
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
@@ -174,8 +184,25 @@ manda la de `puntos-iniciativas`: vio el texto.
 uv run aqpv packs preguntas     # por tema, las 30 votaciones más útiles (determinista)
 uv run aqpv llm preguntas       # candidatas -> data/proposals/preguntas.jsonl
                                 # y una vista legible: data/proposals/preguntas.md
-uv run aqpv adopt <id> --orden 10   # copia una a data/curated/preguntas/<id>.toml
+uv run aqpv llm revision-preguntas  # revisión de todas las candidatas
+uv run aqpv select preguntas    # selección determinista -> data/proposals/seleccion_preguntas.md
+uv run aqpv adopt --seleccion   # adopta las elegidas (o una a una: aqpv adopt <id> --orden 10)
 ```
+
+**La selección** (`pipeline/src/aqpv/select.py`) es un algoritmo fijo: misma entrada,
+misma selección.
+
+1. Descarta las de claridad o neutralidad < 4, las de respuestas no excluyentes y las
+   que no se apoyan en ninguna votación del pack.
+2. De cada grupo de duplicados se queda la de mejor puntuación.
+3. Puntuación = (división + calidad) / 2. División: en sus votaciones, el bando menor
+   entre sí y no sobre la mitad de los partidos con datos. Calidad: (claridad +
+   neutralidad) / 10.
+4. Primero la mejor de cada tema; luego, hasta 30, las mejores restantes con como
+   mucho 2 por tema.
+
+Un tema sin ninguna candidata apta se queda fuera: la selección lo dice, y lo que toca
+es mejorar sus candidatas, no bajar el listón.
 
 Un pack elige, entre las votaciones útiles del tema (no procedimentales, relevancia
 media o alta, con significado conocido), primero las del tema principal, luego las de
@@ -207,6 +234,8 @@ uv run aqpv llm temas-votaciones   # solo clasifica lo nuevo o lo cambiado
 uv run aqpv llm puntos-iniciativas
 uv run aqpv packs preguntas
 uv run aqpv llm preguntas
+uv run aqpv llm revision-preguntas
+uv run aqpv select preguntas
 ```
 
 Y para la web:

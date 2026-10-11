@@ -70,22 +70,36 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 
 def cmd_llm(args: argparse.Namespace) -> int:
-    from aqpv.stages import preguntas, puntos_iniciativas, temas_votaciones
+    from aqpv.stages import preguntas, puntos_iniciativas, revision_preguntas, temas_votaciones
 
     stages = {
         "temas-votaciones": temas_votaciones.run,
         "puntos-iniciativas": puntos_iniciativas.run,
         "preguntas": preguntas.run,
+        "revision-preguntas": revision_preguntas.run,
     }
     batch = args.batch_size or {"temas-votaciones": 20, "puntos-iniciativas": 3}.get(args.stage, 1)
-    model = args.model or ("opus" if args.stage == "preguntas" else "sonnet")
+    model = args.model or (
+        "opus" if args.stage in ("preguntas", "revision-preguntas") else "sonnet"
+    )
     return stages[args.stage](model, args.limit, args.jobs, batch)
 
 
 def cmd_adopt(args: argparse.Namespace) -> int:
     from aqpv.stages import preguntas
 
+    if args.seleccion:
+        return preguntas.adopt_seleccion()
+    if not args.id:
+        print("Indica un id o --seleccion.", file=sys.stderr)
+        return 2
     return preguntas.adopt(args.id, args.orden)
+
+
+def cmd_select(args: argparse.Namespace) -> int:
+    from aqpv import select
+
+    return select.run(args.n, args.max_por_tema)
 
 
 def cmd_packs(args: argparse.Namespace) -> int:
@@ -118,7 +132,10 @@ def main(argv: list[str] | None = None) -> int:
     k.set_defaults(func=cmd_packs)
 
     m = sub.add_parser("llm", help="etapas con claude -p -> data/proposals (con caché)")
-    m.add_argument("stage", choices=["temas-votaciones", "puntos-iniciativas", "preguntas"])
+    m.add_argument(
+        "stage",
+        choices=["temas-votaciones", "puntos-iniciativas", "preguntas", "revision-preguntas"],
+    )
     m.add_argument("--model", help="por defecto sonnet; opus para preguntas")
     m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
     m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
@@ -130,9 +147,16 @@ def main(argv: list[str] | None = None) -> int:
     r.set_defaults(func=cmd_release)
 
     a = sub.add_parser("adopt", help="copia una pregunta candidata a data/curated/preguntas/")
-    a.add_argument("id")
+    a.add_argument("id", nargs="?")
+    a.add_argument("--seleccion", action="store_true", help="adopta toda la selección propuesta")
     a.add_argument("--orden", type=int, default=0, help="posición en el test")
     a.set_defaults(func=cmd_adopt)
+
+    se = sub.add_parser("select", help="selección determinista -> data/proposals/seleccion_*")
+    se.add_argument("kind", choices=["preguntas"])
+    se.add_argument("--n", type=int, default=30)
+    se.add_argument("--max-por-tema", type=int, default=2)
+    se.set_defaults(func=cmd_select)
 
     s = sub.add_parser("status", help="qué hay en data/raw")
     s.set_defaults(func=cmd_status)

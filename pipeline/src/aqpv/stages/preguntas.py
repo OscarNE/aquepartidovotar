@@ -105,6 +105,26 @@ def _toml_str(s: str) -> str:
     return json.dumps(s, ensure_ascii=False)  # una cadena JSON es una cadena básica TOML
 
 
+def adopt_seleccion() -> int:
+    """Adopta todas las preguntas de data/proposals/seleccion_preguntas.json, con orden
+    10, 20, 30… según la selección. Las que ya existan se dejan como están."""
+    path = DATA / "proposals" / "seleccion_preguntas.json"
+    if not path.exists():
+        print("No hay selección: ejecuta `aqpv select preguntas`.")
+        return 1
+    seleccion = json.loads(path.read_text())["seleccion"]
+    nuevas = 0
+    for i, qid in enumerate(seleccion, 1):
+        if (CURATED / "preguntas" / f"{qid}.toml").exists():
+            print(f"  {qid}: ya adoptada, la dejo como está")
+            continue
+        if adopt(qid, i * 10) != 0:
+            return 1
+        nuevas += 1
+    print(f"{nuevas} preguntas adoptadas de {len(seleccion)}.")
+    return 0
+
+
 def adopt(pregunta_id: str, orden: int) -> int:
     """Copia una candidata a data/curated/preguntas/<id>.toml. Nunca sobrescribe."""
     found = candidatas().get(pregunta_id)
