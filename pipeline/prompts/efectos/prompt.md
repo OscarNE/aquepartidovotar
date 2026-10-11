@@ -23,7 +23,7 @@ Para CADA partido y CADA respuesta de la pregunta, devuelve una entrada con:
   que solo tratan el asunto de lado.
 - `pruebas`: los ids de las votaciones del pack en que te basas para ESE partido. Solo
   votaciones en las que ese partido tiene posición (no null). Vacío si no hay ninguna.
-- `razon`: una frase: qué votó el partido y por qué eso da ese valor.
+- `razon`: como mucho 15 palabras: qué votó el partido y por qué da ese valor.
 
 Reglas:
 

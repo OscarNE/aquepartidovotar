@@ -119,6 +119,16 @@ def cmd_packs(args: argparse.Namespace) -> int:
     return packs.run(args.kind)
 
 
+def cmd_raw(args: argparse.Namespace) -> int:
+    from pathlib import Path
+
+    from aqpv import archivo
+
+    if args.accion == "pack":
+        return archivo.pack(Path(args.fichero).resolve())
+    return archivo.unpack(Path(args.fichero).resolve())
+
+
 def cmd_release(args: argparse.Namespace) -> int:
     from aqpv import release
 
@@ -175,6 +185,11 @@ def main(argv: list[str] | None = None) -> int:
     se.add_argument("--n", type=int, default=30)
     se.add_argument("--max-por-tema", type=int, default=2)
     se.set_defaults(func=cmd_select)
+
+    rw = sub.add_parser("raw", help="empaqueta o restaura el contenido de data/raw")
+    rw.add_argument("accion", choices=["pack", "unpack"])
+    rw.add_argument("fichero", help="el .tar.xz (p. ej. data/release/<versión>/raw.tar.xz)")
+    rw.set_defaults(func=cmd_raw)
 
     s = sub.add_parser("status", help="qué hay en data/raw")
     s.set_defaults(func=cmd_status)

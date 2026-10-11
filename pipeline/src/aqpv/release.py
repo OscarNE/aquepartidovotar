@@ -256,7 +256,15 @@ def run(version: str | None) -> int:
         out.mkdir(parents=True)
         (out / "quiz.json").write_text(dumps(b.quiz))
         (out / "fuentes.json").write_text(json.dumps(fuentes(), indent=2) + "\n")
-        print(f"Versión congelada en {out.relative_to(REPO)}/")
+        from aqpv import archivo
+
+        if archivo.pack(out / "raw.tar.xz") != 0:
+            return 1
+        print(f"Versión congelada en {out.relative_to(REPO)}/. raw.tar.xz no va en git: súbelo")
+        print(
+            f"como asset de la release: gh release create {version} "
+            f"{(out / 'raw.tar.xz').relative_to(REPO)}"
+        )
     QUIZ.write_text(dumps(b.quiz))
     n = len(b.quiz["questions"])
     print(f"{QUIZ.relative_to(REPO)}: {n} preguntas, {len(b.quiz['parties'])} partidos")

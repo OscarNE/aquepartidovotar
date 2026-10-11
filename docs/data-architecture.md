@@ -41,10 +41,17 @@ manifiesto guarda, por captura, la URL, la fecha, el sha256 y la ruta del ficher
   ejecución, y solo se añade una captura si el contenido cambió. Las anteriores se
   conservan: son el histórico de lo que decía la fuente.
 
-Los ficheros no van en git (pesan). En un clon nuevo, `aqpv fetch` los restaura a
-partir del manifiesto; si una fuente inmutable devolviera otra cosa, queda como captura
-nueva y se ve en el diff del manifiesto. Para versiones publicadas, el contenido de raw
-se archivará como asset de la GitHub Release correspondiente.
+Los ficheros no van en git (pesan). Hay dos formas de tenerlos en un clon nuevo:
+
+- `aqpv fetch` los vuelve a descargar a partir del manifiesto. Lo inmutable sale
+  igual; lo mutable puede haber cambiado, y entonces queda como captura nueva y se ve
+  en el diff del manifiesto.
+- `aqpv raw unpack <raw.tar.xz>` los restaura del archivo de una versión, verificando
+  el sha256 de cada captura contra su manifiesto: así se reproduce una versión exacta.
+
+`aqpv release --version X` empaqueta raw en `data/release/X/raw.tar.xz` (determinista:
+mismo raw, mismo fichero; ~4 MB para la XV legislatura) y dice cómo subirlo como asset
+de la GitHub Release. Ese fichero no va en git. A mano: `aqpv raw pack <fichero>`.
 
 ### clean: tablas
 
@@ -344,7 +351,8 @@ preguntas, para no borrar los datos de demostración.
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
 proposals (qué dice ahora el LLM) y, tras revisar, curated. Una release congela
 `quiz.json` en `data/release/<versión>/` junto a `fuentes.json` (la huella de cada
-manifiesto de raw usado); el diff de
+manifiesto de raw usado) y `raw.tar.xz` (el contenido de raw, como asset de la GitHub
+Release); el diff de
 curated entre dos releases son las notas de la versión.
 
 ## Licencias

@@ -15,7 +15,8 @@ estas instrucciones va el pack del tema con las votaciones y las `posiciones` de
 partido.
 
 Para CADA desacuerdo devuelve una decisión con su `partido` y `respuesta`, el `valor`,
-la `confianza`, las `pruebas` y la `razon` que correspondan según el pack, y `seguro`:
+la `confianza`, las `pruebas` y la `razon` (como mucho 25 palabras) que correspondan
+según el pack, y `seguro`:
 true si el pack permite decidir con claridad; false si las votaciones son ambiguas o
 contradictorias y debería decidirlo una persona.
 
