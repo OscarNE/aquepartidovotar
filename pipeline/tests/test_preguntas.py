@@ -46,3 +46,21 @@ def test_adopt_writes_valid_toml_and_never_overwrites(tmp_path, monkeypatch):
     assert [r["id"] for r in data["respuestas"]] == ["si", "no", "depende"]
     assert P.adopt("vivienda-alquiler", 3) == 1
     assert P.adopt("no-existe", 1) == 1
+
+
+def test_reformulada_must_use_pack_votes():
+    from aqpv.stages import reformular_preguntas as R
+
+    entrada = {**PACK, "pregunta": q()}
+    sin_id = {k: v for k, v in q().items() if k != "id"}  # llm.run quita el id
+    assert R.validate(entrada, sin_id) is None
+    assert "pack" in R.validate(entrada, {**sin_id, "votaciones": ["v9"]})
+
+
+def test_suspendida():
+    from aqpv.stages import reformular_preguntas as R
+
+    ok = {"claridad": 4, "neutralidad": 5, "respuestas_ok": True}
+    assert not R.suspendida(ok)
+    assert R.suspendida({**ok, "neutralidad": 3})
+    assert R.suspendida({**ok, "respuestas_ok": False})

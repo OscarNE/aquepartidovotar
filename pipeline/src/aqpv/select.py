@@ -4,13 +4,16 @@ Misma entrada (candidatas, revisión, packs, parámetros), misma selección. Esc
 PROPUESTA (data/proposals/seleccion_preguntas.{json,md}); entrar en el test sigue
 siendo ``aqpv adopt --seleccion``, que ejecuta una persona.
 
+Usa el conjunto final de candidatas (con las reformuladas) y ``revision-final``.
+
 1. Filtro: claridad y neutralidad >= MIN_CALIDAD, respuestas excluyentes, y al menos
    una votación en el pack.
 2. Duplicados: de cada ``grupo`` de la revisión se queda la de mejor puntuación.
-3. Puntuación = (división + calidad) / 2, ambas en [0, 1]:
+3. Puntuación = (división + calidad + relevancia) / 3, las tres en [0, 1]:
    - división: en sus votaciones, media del bando menor entre sí y no, sobre la
      mitad de los partidos con datos (1 = la votación parte a los partidos en dos);
-   - calidad: (claridad + neutralidad) / 10.
+   - calidad: (claridad + neutralidad) / 10;
+   - relevancia: la de la revisión / 5 (cuánto le importa a un votante corriente).
 4. Cupos: primero la mejor de cada tema; luego, hasta N, las mejores restantes con
    como mucho MAX_POR_TEMA por tema. Empates: por id.
 """
@@ -22,7 +25,7 @@ import os
 
 from aqpv import packs
 from aqpv.paths import DATA
-from aqpv.stages.preguntas import candidatas
+from aqpv.stages.preguntas import candidatas_finales
 from aqpv.stages.revision_preguntas import revisiones
 
 OUT = DATA / "proposals" / "seleccion_preguntas"
@@ -51,13 +54,16 @@ def evaluar(q: dict, tema: str, rev: dict | None, pack: dict) -> dict:
     elif not ligadas:
         motivo = "sin votaciones en el pack"
     calidad = (rev["claridad"] + rev["neutralidad"]) / 10 if rev else 0.0
+    relevancia = rev["relevancia"] / 5 if rev else 0.0
     return {
         "id": q["id"],
         "tema": tema,
         "grupo": rev["grupo"] if rev else q["id"],
         "division": round(div, 3),
         "calidad": round(calidad, 3),
-        "puntuacion": round((div + calidad) / 2, 3),
+        "relevancia": round(relevancia, 3),
+        "puntuacion": round((div + calidad + relevancia) / 3, 3),
+        "reformulada": bool(q.get("reformulada")),
         "problemas": rev["problemas"] if rev else "",
         "descartada": motivo,
     }
@@ -93,10 +99,10 @@ def seleccionar(evals: list[dict], temas: list[str], n: int, max_por_tema: int) 
 
 
 def run(n: int = N, max_por_tema: int = MAX_POR_TEMA) -> int:
-    cands = candidatas()
-    revs = revisiones()
+    cands = candidatas_finales()
+    revs = revisiones("revision_final")
     if not revs:
-        print("Falta la revisión: ejecuta `aqpv llm revision-preguntas`.")
+        print("Falta la revisión final: ejecuta `aqpv llm revision-final`.")
         return 1
     pks = packs.load("preguntas")
     temas = [t["tema"] for t in packs.temas()]  # orden de temas.csv
@@ -127,16 +133,18 @@ def render(result: dict, cands: dict) -> str:
         "# Selección propuesta de preguntas",
         "",
         f"Generado por `aqpv select preguntas` (N={p['n']}, máx. {p['max_por_tema']} por tema, "
-        f"calidad mínima {p['min_calidad']}); no editar. Para adoptarla: `aqpv adopt --seleccion`.",
+        f"calidad mínima {p['min_calidad']}); no editar. ✏️ = reformulada tras la revisión. "
+        "Para adoptarla: `aqpv adopt --seleccion`.",
         "",
-        "| # | Pregunta | Tema | División | Calidad | Puntuación |",
-        "|---|---|---|---|---|---|",
+        "| # | Pregunta | Tema | División | Calidad | Relevancia | Puntuación |",
+        "|---|---|---|---|---|---|---|",
     ]
     for i, qid in enumerate(result["seleccion"], 1):
         e = by_id[qid]
         texto = cands[qid][0]["texto"].replace("|", "/")
-        lines.append(f"| {i} | `{qid}`<br>{texto} | {e['tema']} | {e['division']} | "
-                     f"{e['calidad']} | {e['puntuacion']} |")  # fmt: skip
+        marca = " ✏️" if e["reformulada"] else ""
+        lines.append(f"| {i} | `{qid}`{marca}<br>{texto} | {e['tema']} | {e['division']} | "
+                     f"{e['calidad']} | {e['relevancia']} | {e['puntuacion']} |")  # fmt: skip
     lines += ["", "## Descartadas", "", "| Pregunta | Motivo | Problemas según la revisión |",
               "|---|---|---|"]  # fmt: skip
     for e in result["evaluaciones"]:

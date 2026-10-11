@@ -1,19 +1,24 @@
-"""Etapa LLM: revisar todas las preguntas candidatas a la vez (claridad, neutralidad,
-respuestas y duplicados entre temas). Un solo elemento: los duplicados solo se ven
-con el conjunto delante.
+"""Etapas LLM de revisión de preguntas candidatas: claridad, neutralidad, relevancia,
+respuestas y duplicados entre temas. Un solo elemento con todo el conjunto: los
+duplicados solo se ven con todas delante.
 
-Entrada: data/proposals/preguntas.jsonl. Salida: data/proposals/revision_preguntas.jsonl.
+Dos etapas con el mismo prompt, para que no haya ciclos:
+
+- ``revision-preguntas`` revisa las candidatas ORIGINALES. Sus problemas alimentan
+  ``reformular-preguntas``.
+- ``revision-final`` revisa el conjunto final (originales con las reformuladas en su
+  lugar). Es la que usa la selección.
 """
 
 from __future__ import annotations
 
 from aqpv import llm
-from aqpv.stages.preguntas import candidatas
 
 ITEM = "candidatas"
+PROMPT = "revision_preguntas"
 
 
-def items() -> list[tuple[str, dict]]:
+def items(pool: dict[str, tuple[dict, dict]]) -> list[tuple[str, dict]]:
     cands = [
         {
             "id": q["id"],
@@ -22,7 +27,7 @@ def items() -> list[tuple[str, dict]]:
             "contexto": q["contexto"],
             "respuestas": [a["texto"] for a in q["respuestas"]],
         }  # fmt: skip
-        for q, r in sorted(candidatas().values(), key=lambda x: x[0]["id"])
+        for q, r in sorted(pool.values(), key=lambda x: x[0]["id"])
     ]
     return [(ITEM, {"candidatas": cands})]
 
@@ -36,13 +41,25 @@ def validate(entrada: dict, salida: dict) -> str | None:
     return None
 
 
-def revisiones() -> dict[str, dict]:
-    r = llm.Proposals("revision_preguntas").records.get(ITEM)
+def revisiones(stage: str = "revision_preguntas") -> dict[str, dict]:
+    r = llm.Proposals(stage).records.get(ITEM)
     return {x["id"]: x for x in r["output"]["revisiones"]} if r else {}
 
 
-def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
-    stage = llm.Stage.load("revision_preguntas", model)
-    stats = llm.run(stage, items(), batch_size=1, jobs=1, limit=limit, validate=validate)
+def _run(stage_name: str, pool, model: str, limit: int | None) -> int:
+    stage = llm.Stage.load(stage_name, model, prompt=PROMPT)
+    stats = llm.run(stage, items(pool), batch_size=1, jobs=1, limit=limit, validate=validate)
     print(stats)
     return 1 if stats["lotes_fallidos"] else 0
+
+
+def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
+    from aqpv.stages.preguntas import candidatas
+
+    return _run("revision_preguntas", candidatas(), model, limit)
+
+
+def run_final(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
+    from aqpv.stages.preguntas import candidatas_finales
+
+    return _run("revision_final", candidatas_finales(), model, limit)

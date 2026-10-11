@@ -70,17 +70,25 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 
 def cmd_llm(args: argparse.Namespace) -> int:
-    from aqpv.stages import preguntas, puntos_iniciativas, revision_preguntas, temas_votaciones
+    from aqpv.stages import (
+        preguntas,
+        puntos_iniciativas,
+        reformular_preguntas,
+        revision_preguntas,
+        temas_votaciones,
+    )
 
     stages = {
         "temas-votaciones": temas_votaciones.run,
         "puntos-iniciativas": puntos_iniciativas.run,
         "preguntas": preguntas.run,
         "revision-preguntas": revision_preguntas.run,
+        "reformular-preguntas": reformular_preguntas.run,
+        "revision-final": revision_preguntas.run_final,
     }
     batch = args.batch_size or {"temas-votaciones": 20, "puntos-iniciativas": 3}.get(args.stage, 1)
     model = args.model or (
-        "opus" if args.stage in ("preguntas", "revision-preguntas") else "sonnet"
+        "sonnet" if args.stage in ("temas-votaciones", "puntos-iniciativas") else "opus"
     )
     return stages[args.stage](model, args.limit, args.jobs, batch)
 
@@ -134,9 +142,16 @@ def main(argv: list[str] | None = None) -> int:
     m = sub.add_parser("llm", help="etapas con claude -p -> data/proposals (con caché)")
     m.add_argument(
         "stage",
-        choices=["temas-votaciones", "puntos-iniciativas", "preguntas", "revision-preguntas"],
+        choices=[
+            "temas-votaciones",
+            "puntos-iniciativas",
+            "preguntas",
+            "revision-preguntas",
+            "reformular-preguntas",
+            "revision-final",
+        ],
     )
-    m.add_argument("--model", help="por defecto sonnet; opus para preguntas")
+    m.add_argument("--model", help="por defecto sonnet; opus para las etapas de preguntas")
     m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
     m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
     m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")

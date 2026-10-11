@@ -63,3 +63,9 @@ def test_saved_record_that_no_longer_validates_is_pending(stage, fake_claude):
     llm.run(stage, [("a", {"v": "uno"})], log=lambda *_: None)
     llm.run(stage, [("a", {"v": "uno"})], validate=lambda e, s: "ya no", log=lambda *_: None)
     assert fake_claude == [["a"], ["a"]]
+
+
+def test_batch_schema_does_not_duplicate_existing_id():
+    schema = {"type": "object", "properties": {"id": {"type": "string"}}, "required": ["id"]}
+    item = llm.Stage("t", "s", schema, "m").batch_schema()["properties"]["items"]["items"]
+    assert item["required"] == ["id"]

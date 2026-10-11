@@ -47,8 +47,12 @@ class Stage:
     model: str
 
     @classmethod
-    def load(cls, name: str, model: str, context: dict[str, str] | None = None) -> Stage:
-        d = PROMPTS / name
+    def load(
+        cls, name: str, model: str, context: dict[str, str] | None = None, prompt: str | None = None
+    ) -> Stage:
+        """``prompt``: directorio de prompts si no es el de la etapa (dos etapas con el
+        mismo prompt sobre entradas distintas guardan sus resultados por separado)."""
+        d = PROMPTS / (prompt or name)
         system = (d / "prompt.md").read_text()
         for k, v in (context or {}).items():
             system = system.replace("{{" + k + "}}", v)
@@ -64,7 +68,7 @@ class Stage:
         item = dict(self.item_schema)
         props = {"id": {"type": "string"}, **item.get("properties", {})}
         item["properties"] = props
-        item["required"] = ["id", *item.get("required", [])]
+        item["required"] = ["id", *(r for r in item.get("required", []) if r != "id")]
         return {
             "type": "object",
             "properties": {"items": {"type": "array", "items": item}},

@@ -173,7 +173,14 @@ repetir un texto largo en cada punto. Para una votación que esté en las dos et
 manda la de `puntos-iniciativas`: vio el texto.
 
 | `preguntas` | `packs/preguntas/<tema>.json` | 2–4 preguntas candidatas por tema, con respuestas, las votaciones en que se apoyan y la división que capturan |
-| `revision-preguntas` | todas las candidatas a la vez | Claridad y neutralidad (1–5), si las respuestas son excluyentes, grupo de duplicados y problemas |
+| `revision-preguntas` | todas las candidatas originales a la vez | Claridad, neutralidad y relevancia (1–5), si las respuestas son excluyentes, grupo de duplicados y problemas |
+| `reformular-preguntas` | cada candidata suspendida + su revisión + el pack | La misma pregunta corregida, con los `cambios` |
+| `revision-final` | el conjunto final (con las reformuladas) | Lo mismo que `revision-preguntas`; es la que usa la selección |
+
+Hay dos revisiones con el mismo prompt para que no haya ciclos: la reformulación
+depende de la revisión de las ORIGINALES, y la selección de la revisión del conjunto
+final. Una candidata se suspende con claridad o neutralidad < 4 o respuestas no
+excluyentes.
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
@@ -184,7 +191,9 @@ manda la de `puntos-iniciativas`: vio el texto.
 uv run aqpv packs preguntas     # por tema, las 30 votaciones más útiles (determinista)
 uv run aqpv llm preguntas       # candidatas -> data/proposals/preguntas.jsonl
                                 # y una vista legible: data/proposals/preguntas.md
-uv run aqpv llm revision-preguntas  # revisión de todas las candidatas
+uv run aqpv llm revision-preguntas    # revisión de las candidatas originales
+uv run aqpv llm reformular-preguntas  # corrige las suspendidas con lo que dijo la revisión
+uv run aqpv llm revision-final        # revisión del conjunto final
 uv run aqpv select preguntas    # selección determinista -> data/proposals/seleccion_preguntas.md
 uv run aqpv adopt --seleccion   # adopta las elegidas (o una a una: aqpv adopt <id> --orden 10)
 ```
@@ -195,9 +204,9 @@ misma selección.
 1. Descarta las de claridad o neutralidad < 4, las de respuestas no excluyentes y las
    que no se apoyan en ninguna votación del pack.
 2. De cada grupo de duplicados se queda la de mejor puntuación.
-3. Puntuación = (división + calidad) / 2. División: en sus votaciones, el bando menor
-   entre sí y no sobre la mitad de los partidos con datos. Calidad: (claridad +
-   neutralidad) / 10.
+3. Puntuación = (división + calidad + relevancia) / 3. División: en sus votaciones,
+   el bando menor entre sí y no sobre la mitad de los partidos con datos. Calidad:
+   (claridad + neutralidad) / 10. Relevancia: la de la revisión / 5.
 4. Primero la mejor de cada tema; luego, hasta 30, las mejores restantes con como
    mucho 2 por tema.
 
@@ -235,6 +244,8 @@ uv run aqpv llm puntos-iniciativas
 uv run aqpv packs preguntas
 uv run aqpv llm preguntas
 uv run aqpv llm revision-preguntas
+uv run aqpv llm reformular-preguntas
+uv run aqpv llm revision-final
 uv run aqpv select preguntas
 ```
 

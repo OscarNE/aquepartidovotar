@@ -13,6 +13,10 @@ Para CADA candidata devuelve, con su mismo `id`:
   inclinan hacia una opción (vocabulario de un bando, respuestas más largas o más
   matizadas para una postura, premisas discutibles presentadas como hechos); 1 si es
   claramente sesgada.
+- `relevancia` (1–5): cuánto le importa el asunto a un votante corriente en España y
+  cuánto lo reconoce como tema político. 5: aparece a menudo en el debate público y en
+  la decisión de voto (vivienda, impuestos, inmigración, aborto…); 1: asunto técnico o
+  de nicho que la mayoría no sabría situar.
 - `respuestas_ok`: true si las respuestas son mutuamente excluyentes y cubren el
   abanico razonable de posturas sin huecos evidentes.
 - `grupo`: una etiqueta corta (minúsculas, guiones) para el asunto de fondo. Dos

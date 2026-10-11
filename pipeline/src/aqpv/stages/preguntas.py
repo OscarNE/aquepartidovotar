@@ -52,6 +52,19 @@ def candidatas() -> dict[str, tuple[dict, dict]]:
     return out
 
 
+def candidatas_finales() -> dict[str, tuple[dict, dict]]:
+    """Las candidatas con las reformuladas en lugar de su original. El registro devuelto
+    es siempre el de ``preguntas`` (su ``id`` es el tema); la pregunta reformulada lleva
+    ``reformulada: True`` y sus ``cambios``."""
+    from aqpv.stages.reformular_preguntas import reformuladas
+
+    pool = candidatas()
+    for qid, rec in reformuladas().items():
+        if qid in pool:
+            pool[qid] = ({**rec["output"], "id": qid, "reformulada": True}, pool[qid][1])
+    return pool
+
+
 def render_review() -> str:
     pks = packs.load("preguntas")
     adoptadas = {p.stem for p in (CURATED / "preguntas").glob("*.toml")}
@@ -62,7 +75,7 @@ def render_review() -> str:
         "",
     ]
     por_tema: dict[str, list] = {}
-    for q, r in candidatas().values():
+    for q, r in candidatas_finales().values():
         por_tema.setdefault(r["id"], []).append((q, r))
     for tema in sorted(por_tema):
         pack = pks.get(tema, {"nombre": tema, "votaciones": [], "partidos": []})
@@ -70,11 +83,15 @@ def render_review() -> str:
         lines += [f"## {pack['nombre']}", ""]
         for q, r in sorted(por_tema[tema], key=lambda x: x[0]["id"]):
             marca = " ✅ adoptada" if q["id"] in adoptadas else ""
+            if q.get("reformulada"):
+                marca += " ✏️ reformulada"
             lines += [f"### `{q['id']}`{marca}", "", f"**{q['texto']}**", ""]
             if q["contexto"]:
                 lines += [f"_{q['contexto']}_", ""]
             lines += [f"- `{a['id']}`: {a['texto']}" for a in q["respuestas"]] + [""]
             lines += [f"Por qué: {q['justificacion']}", ""]
+            if q.get("cambios"):
+                lines += [f"Cambios tras la revisión: {q['cambios']}", ""]
             partidos = pack["partidos"]
             lines += ["| Votación | Sí significa | " + " | ".join(partidos) + " |",
                       "|---|---|" + "---|" * len(partidos)]  # fmt: skip
@@ -127,7 +144,7 @@ def adopt_seleccion() -> int:
 
 def adopt(pregunta_id: str, orden: int) -> int:
     """Copia una candidata a data/curated/preguntas/<id>.toml. Nunca sobrescribe."""
-    found = candidatas().get(pregunta_id)
+    found = candidatas_finales().get(pregunta_id)
     if found is None:
         print(f"No hay ninguna candidata {pregunta_id!r} en data/proposals/preguntas.jsonl.")
         return 1
@@ -137,7 +154,8 @@ def adopt(pregunta_id: str, orden: int) -> int:
         print(f"{path.relative_to(DATA.parent)} ya existe: no lo sobrescribo.")
         return 1
     lines = [
-        f"# Adoptada de data/proposals/preguntas.jsonl ({r['model']}, prompt {r['prompt_sha']}).",
+        f"# Adoptada de data/proposals/preguntas.jsonl ({r['model']}, prompt {r['prompt_sha']})"
+        + (" y reformulada tras la revisión." if q.get("reformulada") else "."),
         f"# Votaciones en que se apoyó: {', '.join(q['votaciones'])}",
         f"# Por qué: {' '.join(q['justificacion'].split())}",
         "",
