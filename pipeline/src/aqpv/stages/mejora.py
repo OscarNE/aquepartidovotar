@@ -18,6 +18,8 @@ duplicados_preguntas.jsonl (grupos entre las versiones aprobadas).
 
 from __future__ import annotations
 
+import json
+
 from aqpv import llm, packs
 from aqpv.stages import preguntas
 
@@ -86,15 +88,21 @@ def _items_reformular(estados: dict[str, dict]) -> list[tuple[str, dict]]:
             continue
         nota = {k: e["nota"][k] for k in ("claridad", "neutralidad", "respuestas_ok", "problemas")}
         pregunta = {k: v for k, v in e["pregunta"].items() if k not in ("cambios",)}
+        # El pack del tema va como contexto compartido: las preguntas del mismo tema
+        # comparten caché. Va como JSON ordenado para que el prefijo sea estable.
+        contexto = "Pack del tema (votaciones):\n" + json.dumps(
+            pks[e["tema"]]["votaciones"], ensure_ascii=False, sort_keys=True
+        )
         out.append((e["clave"], {"tema": e["tema"], "pregunta": pregunta, "revision": nota,
-                                 "votaciones": pks[e["tema"]]["votaciones"]}))  # fmt: skip
+                                 llm.CONTEXTO: contexto}))  # fmt: skip
     return out
 
 
 def validar_reformulada(entrada: dict, salida: dict) -> str | None:
     # llm.run ya comprobó la clave y quita el id de la salida.
     q = {**salida, "id": entrada["pregunta"]["id"]}
-    return preguntas.validate(entrada, {"preguntas": [q]})
+    pack = json.loads(entrada[llm.CONTEXTO].split("\n", 1)[1])
+    return preguntas.validate({"tema": entrada["tema"], "votaciones": pack}, {"preguntas": [q]})
 
 
 def _items_duplicados(estados: dict[str, dict]) -> list[tuple[str, dict]]:
@@ -124,9 +132,10 @@ def grupos() -> dict[str, str]:
     return {g["id"]: g["grupo"] for g in r["output"]["grupos"]} if r else {}
 
 
-def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
-    puntuar = llm.Stage.load("puntuar_preguntas", model)
-    reformular = llm.Stage.load("reformular_preguntas", model)
+def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
+    """``model`` sustituye a los de modelos.toml para las tres subetapas."""
+    puntuar = llm.Stage.load("puntuar_preguntas", llm.modelo("puntuar-preguntas", model))
+    reformular = llm.Stage.load("reformular_preguntas", llm.modelo("reformular-preguntas", model))
     fallidos = 0
     for ronda in range(MAX_REFORMULACIONES + 1):
         print(f"Ronda {ronda}:")
@@ -139,7 +148,7 @@ def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
         s = llm.run(reformular, pendientes, batch_size=1, jobs=jobs, limit=limit,
                     validate=validar_reformulada)  # fmt: skip
         fallidos += s["lotes_fallidos"]
-    dup = llm.Stage.load("duplicados_preguntas", model)
+    dup = llm.Stage.load("duplicados_preguntas", llm.modelo("duplicados-preguntas", model))
     s = llm.run(dup, _items_duplicados(actuales()), batch_size=1, jobs=1, limit=limit,
                 validate=validar_duplicados)  # fmt: skip
     fallidos += s["lotes_fallidos"]

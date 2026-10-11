@@ -49,9 +49,13 @@ def test_adopt_writes_valid_toml_and_never_overwrites(tmp_path, monkeypatch):
 
 
 def test_reformulada_must_use_pack_votes():
+    import json
+
+    from aqpv import llm
     from aqpv.stages import mejora as M
 
-    entrada = {**PACK, "pregunta": q()}
+    contexto = "Pack del tema (votaciones):\n" + json.dumps(PACK["votaciones"])
+    entrada = {"tema": "vivienda", "pregunta": q(), llm.CONTEXTO: contexto}
     sin_id = {k: v for k, v in q().items() if k != "id"}  # llm.run quita el id
     assert M.validar_reformulada(entrada, sin_id) is None
     assert "pack" in M.validar_reformulada(entrada, {**sin_id, "votaciones": ["v9"]})

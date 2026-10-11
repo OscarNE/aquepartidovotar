@@ -163,6 +163,52 @@ Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`) y `textos`
 
 ## Etapas LLM
 
+### Caché de prompts
+
+La API cachea por **prefijo**: lo que se repite al principio de varias llamadas se cobra
+a ~0,1x (medido con `claude -p`: la segunda llamada con el mismo system prompt de 13.000
+tokens costó 12 veces menos). `claude -p` pone un punto de caché al final del system
+prompt y otro al final de la conversación; **no** pone ninguno intermedio (medido: con
+"genérico + partido A" cacheado, "genérico + partido B" no reutiliza el genérico). Así
+se reparte cada llamada (`pipeline/src/aqpv/llm.py`):
+
+| Parte | Va en | Se cachea |
+|---|---|---|
+| Instrucciones de la etapa (`prompt.md`) | principio del system prompt | sí, en todas las llamadas de la etapa |
+| Lo que comparten varios elementos (`_contexto`: el pack de un tema; mañana, el programa de un partido) | final del system prompt | sí, entre los elementos con el mismo contexto |
+| Lo propio de cada elemento | el mensaje | no |
+
+El ejecutor manda juntos los elementos con el mismo `_contexto` y lanza **primero un
+lote por contexto** (escribe la caché) y después el resto en paralelo (la lee); lanzar
+todo a la vez haría que cada llamada escribiera la suya. Al terminar informa de qué
+parte de la entrada se leyó de caché y del coste estimado.
+
+El esquema por partido ("instrucciones + programa del partido A" cacheado, y las 31
+preguntas contra él) es para los programas del 29-N: ahí el contexto por partido es
+grande y lo usan todas las preguntas. Para votaciones no compensa: las de una pregunta
+ocupan poco y partir por partido multiplicaría las llamadas por 10.
+
+### Modelos por etapa
+
+`pipeline/modelos.toml` fija el modelo (y, si hace falta, el esfuerzo) de cada etapa.
+**El modelo forma parte de la caché de la etapa: cambiarlo regenera todo lo de esa
+etapa.** Criterio: el más barato que hace bien la tarea, y un modelo distinto cuando uno
+juzga lo que hizo otro.
+
+| Etapa | Modelo | Por qué |
+|---|---|---|
+| `temas-votaciones` | Sonnet (→ **Haiku** en la próxima regeneración) | Clasificar títulos cortos en una taxonomía cerrada es lo que Haiku hace bien, y sus fallos se amortiguan: en PNL y mociones manda `puntos-iniciativas`, y los packs solo usan votaciones útiles. No se cambia ya porque regeneraría 2.175 clasificaciones hechas |
+| `puntos-iniciativas` | Sonnet | Lee boletines de hasta 40.000 caracteres con enmiendas y traducciones, y tiene que saber qué texto se votó y con qué numeración: comprensión larga y con trampas, donde Haiku fallaría más en `fiable` |
+| `preguntas` | Opus | Diseñar preguntas neutrales que dividan a los partidos es la tarea más delicada y creativa del pipeline, y son solo 20 llamadas |
+| `puntuar-preguntas` | Sonnet | Aplicar una rúbrica es más fácil que escribir, y conviene que el juez NO sea el modelo que redactó (Opus): un modelo tiende a aprobar su propio estilo |
+| `reformular-preguntas` | Opus | Reescribir con restricciones de neutralidad; pocas llamadas (solo las suspendidas) |
+| `duplicados-preguntas` | Sonnet | Una sola llamada: el coste es despreciable y agrupar mal tira preguntas buenas |
+| `efectos-a` | Sonnet, esfuerzo bajo | Traducir posiciones de voto a -2..+2 es sencillo. Medido: con esfuerzo bajo, misma codificación en 29 de 30 casillas y 40 % menos coste |
+| `efectos-b` | Haiku | El segundo codificador tiene que ser OTRO modelo para que el acuerdo signifique algo; Haiku basta para la tarea y sus errores salen como desacuerdos que ve el árbitro |
+| `efectos-arbitro` | Sonnet | Solo ve los conflictos, con las dos razones y el pack delante |
+
+## Lista de etapas
+
 | Etapa | Entrada | Salida |
 |---|---|---|
 | `temas-votaciones` | `clean/congreso/votaciones` + `curated/temas.csv` | Temas, relevancia, si es procedimental y qué significa votar sí |
@@ -174,6 +220,7 @@ manda la de `puntos-iniciativas`: vio el texto.
 
 | `preguntas` | `packs/preguntas/<tema>.json` | 2–4 preguntas candidatas por tema, con respuestas, las votaciones en que se apoyan y la división que capturan |
 | `mejorar-preguntas` | las candidatas + sus packs | Una nota por versión de cada pregunta, reformulaciones de las suspendidas y grupos de duplicados |
+| `efectos` | preguntas adoptadas + packs | Doble codificación (A y B), arbitraje de los conflictos y la propuesta combinada en `proposals/efectos.csv` |
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
@@ -236,11 +283,31 @@ reescribió a mano (ver su comentario).
 **Las preguntas se congelan antes de codificar efectos**, o cada pregunta nueva
 obliga a recodificar.
 
-Siguiente:
+### Efectos: doble codificación
 
-1. **Efectos**: por pregunta adoptada, con las votaciones en que se apoya (y más
-   adelante programas), un valor por respuesta y partido con citas. Revisión humana →
-   `curated/efectos.csv`.
+```sh
+uv run aqpv llm efectos         # A + B + árbitro -> data/proposals/efectos.csv y efectos.md
+uv run aqpv adopt --efectos     # añade a curated/efectos.csv lo que aún no esté
+uv run aqpv release             # -> public/data/quiz.json
+```
+
+1. **Dos codificadores independientes** (Sonnet y Haiku, mismo prompt, sin verse)
+   puntúan cada (partido, respuesta) con valor, confianza, pruebas (votaciones del pack
+   en que ese partido tiene posición) y una razón. La validación rechaza rejillas
+   incompletas, pruebas que no están en el pack o en las que el partido no votó, y
+   "documentada" sin pruebas.
+2. **Comparación determinista** por casilla: mismo valor → acuerdo; diferencia de 1
+   sin cambiar de signo → se queda el más cercano a 0 (el prudente); signo opuesto o
+   diferencia ≥ 2 → conflicto.
+3. **Árbitro**: decide los conflictos con el pack delante; si no lo ve claro lo marca
+   `seguro: false`.
+4. La propuesta combinada lleva en `nota` de dónde sale cada valor ("acuerdo A/B",
+   "diferencia leve (A=-1, B=0)", "árbitro…", "DUDOSO, revisar: …").
+
+`adopt --efectos` solo AÑADE filas que no estén en `curated/efectos.csv`: nunca cambia
+una que ya exista, así que una corrección a mano sobrevive a cualquier regeneración.
+Las dudosas entran con su nota "DUDOSO" para que el test funcione; se buscan con
+`rg DUDOSO data/curated/efectos.csv`.
 
 ## Actualizar y sacar una versión
 
@@ -256,6 +323,9 @@ uv run aqpv packs preguntas
 uv run aqpv llm preguntas
 uv run aqpv llm mejorar-preguntas
 uv run aqpv select preguntas
+uv run aqpv adopt --seleccion     # (persona) solo las preguntas nuevas
+uv run aqpv llm efectos
+uv run aqpv adopt --efectos       # (persona) solo los efectos nuevos
 ```
 
 Y para la web:

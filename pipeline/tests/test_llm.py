@@ -13,11 +13,19 @@ def stage():
 def fake_claude(monkeypatch, tmp_path):
     monkeypatch.setattr(llm, "PROPOSALS", tmp_path)
     monkeypatch.setattr(llm.Proposals.__init__, "__defaults__", (tmp_path,))
-    calls = []
 
-    def call(stage, items):
+    class Calls(list):
+        contextos: list[str]
+
+    calls = Calls()
+    calls.contextos = []
+
+    def call(stage, items, contexto=""):
         calls.append([i["id"] for i in items])
-        return [{"id": i["id"], "x": i["v"].upper()} for i in items], "modelo-exacto"
+        calls.contextos.append(contexto)
+        assert all(llm.CONTEXTO not in i for i in items)  # el contexto no va en el mensaje
+        usage = {"entrada": 1, "cache_escrita": 0, "cache_leida": 0, "salida": 1, "coste_usd": 0.0}
+        return [{"id": i["id"], "x": i["v"].upper()} for i in items], "modelo-exacto", usage
 
     monkeypatch.setattr(llm, "call_claude", call)
     return calls
@@ -69,3 +77,23 @@ def test_batch_schema_does_not_duplicate_existing_id():
     schema = {"type": "object", "properties": {"id": {"type": "string"}}, "required": ["id"]}
     item = llm.Stage("t", "s", schema, "m").batch_schema()["properties"]["items"]["items"]
     assert item["required"] == ["id"]
+
+
+def test_items_sharing_context_go_together_and_warm_first(stage, fake_claude):
+    items = [
+        ("a1", {"v": "1", llm.CONTEXTO: "pack A"}),
+        ("b1", {"v": "2", llm.CONTEXTO: "pack B"}),
+        ("a2", {"v": "3", llm.CONTEXTO: "pack A"}),
+        ("a3", {"v": "4", llm.CONTEXTO: "pack A"}),
+    ]
+    llm.run(stage, items, batch_size=1, jobs=1, log=lambda *_: None)
+    # primero un lote por contexto (calienta la caché), luego el resto
+    assert fake_claude[:2] == [["a1"], ["b1"]]
+    assert sorted(map(tuple, fake_claude[2:])) == [("a2",), ("a3",)]
+    assert fake_claude.contextos[:2] == ["pack A", "pack B"]
+
+
+def test_context_is_part_of_the_input(stage, fake_claude):
+    llm.run(stage, [("a", {"v": "1", llm.CONTEXTO: "v1"})], log=lambda *_: None)
+    llm.run(stage, [("a", {"v": "1", llm.CONTEXTO: "v2"})], log=lambda *_: None)
+    assert fake_claude == [["a"], ["a"]]

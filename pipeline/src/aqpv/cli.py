@@ -70,28 +70,35 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 
 def cmd_llm(args: argparse.Namespace) -> int:
-    from aqpv.stages import mejora, preguntas, puntos_iniciativas, temas_votaciones
+    from aqpv.stages import efectos, mejora, preguntas, puntos_iniciativas, temas_votaciones
 
     stages = {
         "temas-votaciones": temas_votaciones.run,
         "puntos-iniciativas": puntos_iniciativas.run,
         "preguntas": preguntas.run,
         "mejorar-preguntas": mejora.run,
+        "efectos": efectos.run,
     }
     batch = args.batch_size or {
         "temas-votaciones": 20,
         "puntos-iniciativas": 3,
         "mejorar-preguntas": 10,
     }.get(args.stage, 1)
-    model = args.model or (
-        "sonnet" if args.stage in ("temas-votaciones", "puntos-iniciativas") else "opus"
-    )
+    from aqpv import llm
+
+    # Las etapas compuestas eligen el modelo de cada subetapa en modelos.toml.
+    compuestas = {"mejorar-preguntas", "efectos"}
+    model = args.model if args.stage in compuestas else llm.modelo(args.stage, args.model)
     return stages[args.stage](model, args.limit, args.jobs, batch)
 
 
 def cmd_adopt(args: argparse.Namespace) -> int:
     from aqpv.stages import preguntas
 
+    if args.efectos:
+        from aqpv.stages import efectos
+
+        return efectos.adopt()
     if args.seleccion:
         return preguntas.adopt_seleccion()
     if not args.id:
@@ -143,9 +150,10 @@ def main(argv: list[str] | None = None) -> int:
             "puntos-iniciativas",
             "preguntas",
             "mejorar-preguntas",
+            "efectos",
         ],
     )
-    m.add_argument("--model", help="por defecto sonnet; opus para las etapas de preguntas")
+    m.add_argument("--model", help="sustituye al de pipeline/modelos.toml en esta ejecución")
     m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
     m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
     m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")
@@ -155,9 +163,10 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--version", help="congela una versión en data/release/<versión>/")
     r.set_defaults(func=cmd_release)
 
-    a = sub.add_parser("adopt", help="copia una pregunta candidata a data/curated/preguntas/")
+    a = sub.add_parser("adopt", help="pasa una propuesta a data/curated/ (lo ejecuta una persona)")
     a.add_argument("id", nargs="?")
     a.add_argument("--seleccion", action="store_true", help="adopta toda la selección propuesta")
+    a.add_argument("--efectos", action="store_true", help="añade los efectos propuestos")
     a.add_argument("--orden", type=int, default=0, help="posición en el test")
     a.set_defaults(func=cmd_adopt)
 

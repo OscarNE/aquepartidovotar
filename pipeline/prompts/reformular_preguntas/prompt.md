@@ -5,8 +5,10 @@ señalado como mejorables. Recibes un JSON con `items`; cada uno trae:
   `votaciones`, `justificacion`);
 - `revision`: sus puntuaciones (claridad, neutralidad, de 1 a 5; si las respuestas
   son excluyentes) y los `problemas` que encontró la revisión;
-- `votaciones`: el pack del tema, votaciones reales del Pleno del Congreso con
-  `significado_si` y `posiciones` (qué votó la mayoría de cada partido).
+- `tema`: el tema de la pregunta.
+
+Al final de estas instrucciones va el pack del tema: votaciones reales del Pleno del
+Congreso con `significado_si` y `posiciones` (qué votó la mayoría de cada partido).
 
 Devuelve la pregunta corregida, con el MISMO `id` y los mismos campos, más `cambios`:
 en una frase, qué has cambiado y por qué.
