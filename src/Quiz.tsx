@@ -83,6 +83,7 @@ export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () =>
   const [answers, setAnswers] = useState<AnswerMap>({})
   const [finished, setFinished] = useState(false)
   const [showAllResults, setShowAllResults] = useState(false)
+  const [debugEnabled, setDebugEnabled] = useState(false)
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/quiz.json`)
@@ -197,6 +198,17 @@ export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () =>
         {question.context && <p>{question.context}</p>}
       </div>
 
+      {import.meta.env.DEV && (
+        <label className="quiz-debug-toggle">
+          <input
+            type="checkbox"
+            checked={debugEnabled}
+            onChange={(event) => setDebugEnabled(event.target.checked)}
+          />
+          Depuración: mostrar puntuaciones por partido
+        </label>
+      )}
+
       <div className="answer-list" role="radiogroup" aria-label="Elige una respuesta">
         {question.answers.map((answer, index) => (
           <button
@@ -208,7 +220,21 @@ export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () =>
             onClick={() => setAnswers((current) => ({ ...current, [question.id]: answer.id }))}
           >
             <span className="answer-key" aria-hidden="true">{String.fromCharCode(65 + index)}</span>
-            <span>{answer.label}</span>
+            <span className="answer-content">
+              <span>{answer.label}</span>
+              {import.meta.env.DEV && debugEnabled && (
+                <span className="answer-scores">
+                  {data.parties.map((party) => {
+                    const score = answer.effects[party.id] ?? 0
+                    return (
+                      <span className="answer-score" key={party.id} title={party.name}>
+                        {party.shortName}: {score > 0 ? `+${score}` : score}
+                      </span>
+                    )
+                  })}
+                </span>
+              )}
+            </span>
             <i aria-hidden="true" />
           </button>
         ))}
