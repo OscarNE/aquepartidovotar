@@ -33,3 +33,9 @@ uv run aqpv llm temas-votaciones  # -> data/proposals (solo lo nuevo)
 ```
 
 Detalle en [docs/data-architecture.md](docs/data-architecture.md).
+
+## Infraestructura
+
+La arquitectura propuesta, la recogida opcional de respuestas y las prioridades de
+privacidad y metodología se resumen en
+[Investigación de infraestructura](docs/infrastructure-research.md).
