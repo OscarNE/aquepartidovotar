@@ -16,6 +16,7 @@ agrupar-preguntas = "sonnet"
 efectos-a = "sonnet"
 efectos-b = "haiku"
 efectos-arbitro = "sonnet"
+posiciones-programas = "sonnet"
 
 # Esfuerzo de razonamiento (--effort: low | medium | high | xhigh | max) donde no
 # hace falta el que trae el modelo por defecto. Cambiarlo también regenera la etapa.

@@ -1,0 +1,567 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Fronteras, regularización, asilo, menores no acompañados",
+ "eleccion": "generales-2023",
+ "nombre": "Inmigración",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "AGILIZAREMOS EL CUMPLIMIENTO DE LAS ÓRDENES DE RETORNO de inmigrantes irregulares o expulsión de los que hayan cometido un delito",
+   "eleccion": "generales-2023",
+   "id": "pp-inmigracion-1",
+   "pagina": 81,
+   "partido": "pp",
+   "resumen": "Agilizar retornos y expulsiones de inmigrantes irregulares mediante acuerdos con países de origen o tránsito"
+  },
+  {
+   "cita": "POTENCIAREMOS LA INSPECCIÓN FRONTERIZA, incrementando el número y formación del personal, impulsando la implantación del nuevo Sistema Europeo de Registro de Entradas y Salidas",
+   "eleccion": "generales-2023",
+   "id": "pp-inmigracion-2",
+   "pagina": 81,
+   "partido": "pp",
+   "resumen": "Potenciar la inspección fronteriza, aplicar los sistemas europeos EES y ETIAS y coordinarse con Frontex"
+  },
+  {
+   "cita": "ESTABLECEREMOS UNA RED DE EQUIPOS CONJUNTOS DE INVESTIGACIÓN EN MA TERIA MIGRA TORIA con países africanos.",
+   "eleccion": "generales-2023",
+   "id": "pp-inmigracion-3",
+   "pagina": 81,
+   "partido": "pp",
+   "resumen": "Red de equipos conjuntos de investigación en materia migratoria con países africanos"
+  },
+  {
+   "cita": "Impulsaremos la consecución del Pacto Europeo de Migración y Asilo para garantizar una política europea de migración eficaz, humanitaria y segura",
+   "eleccion": "generales-2023",
+   "id": "pp-inmigracion-4",
+   "pagina": 99,
+   "partido": "pp",
+   "resumen": "Apoyar el Pacto Europeo de Migración y Asilo y una política común en el Mediterráneo"
+  },
+  {
+   "cita": "ADOPTAREMOS UNA ESTRATEGIA NACIONAL PARA UNA PROTECCIÓN INTEGRAL E INCLUSIÓN SOCIAL DE NIÑOS Y NIÑAS MIGRANTES NO ACOMPAÑADOS",
+   "eleccion": "generales-2023",
+   "id": "pp-inmigracion-5",
+   "pagina": 55,
+   "partido": "pp",
+   "resumen": "Estrategia nacional de protección e inclusión de menores migrantes no acompañados y reforma de la determinación de edad"
+  },
+  {
+   "cita": "Implementaremos un nuevo programa que valorará la formación académica, las competencias lingüísticas y la capacidad innovadora .",
+   "eleccion": "generales-2023",
+   "id": "pp-inmigracion-6",
+   "pagina": 16,
+   "partido": "pp",
+   "resumen": "Programa de atracción de talento extranjero basado en formación, idiomas y capacidad innovadora"
+  },
+  {
+   "cita": "ELABORAREMOS UN PLAN PARA ACELERAR LOS TIEMPOS NECESARIOS para el reconocimiento de títulos profesionales habilitantes",
+   "eleccion": "generales-2023",
+   "id": "pp-inmigracion-7",
+   "pagina": 16,
+   "partido": "pp",
+   "resumen": "Agilizar el reconocimiento de títulos profesionales extranjeros"
+  },
+  {
+   "cita": "Aplicaremos una política migratoria que reduzca llegadas irregulares y que salve vidas.",
+   "eleccion": "generales-2023",
+   "id": "psoe-inmigracion-1",
+   "pagina": 239,
+   "partido": "psoe",
+   "resumen": "Política migratoria que reduzca llegadas irregulares"
+  },
+  {
+   "cita": "Habilitaremos mejores vías para la migración regular y ordenada",
+   "eleccion": "generales-2023",
+   "id": "psoe-inmigracion-2",
+   "pagina": 256,
+   "partido": "psoe",
+   "resumen": "Habilitar vías de migración regular y ordenada"
+  },
+  {
+   "cita": "Incrementaremos las capacidades del sistema de acogida y reforzaremos la gestión pública y estable de las mismas",
+   "eleccion": "generales-2023",
+   "id": "psoe-inmigracion-3",
+   "pagina": 255,
+   "partido": "psoe",
+   "resumen": "Aumentar capacidades del sistema de acogida y reforzar su gestión pública"
+  },
+  {
+   "cita": "la adopción de un nuevo Pacto de Migración y Asilo, que esté en línea con los valores de dignidad humana y solidaridad",
+   "eleccion": "generales-2023",
+   "id": "psoe-inmigracion-4",
+   "pagina": 260,
+   "partido": "psoe",
+   "resumen": "Pacto Europeo de Migración y Asilo acorde a la dignidad y solidaridad"
+  },
+  {
+   "cita": "Mejoraremos el sistema de gestión de la política migratoria",
+   "eleccion": "generales-2023",
+   "id": "psoe-inmigracion-5",
+   "pagina": 256,
+   "partido": "psoe",
+   "resumen": "Mejorar el sistema de gestión de la política migratoria"
+  },
+  {
+   "cita": "Reforzaremos los programas de acogida educativa para paliar las carencias y necesidades del alumnado extranjero",
+   "eleccion": "generales-2023",
+   "id": "psoe-inmigracion-6",
+   "pagina": 257,
+   "partido": "psoe",
+   "resumen": "Programas de acogida educativa para alumnado extranjero"
+  },
+  {
+   "cita": "consultaremos a los españoles so - bre las políticas migratorias y la expulsión de inmigrantes ilegales.",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-1",
+   "pagina": 100,
+   "partido": "vox",
+   "resumen": "Consultar al pueblo español (art. 92 CE) sobre política migratoria y expulsión de ilegales"
+  },
+  {
+   "cita": "Inmediata expulsión de todos los inmigrantes que acce - dan ilegalmente a nuestro país.",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-2",
+   "pagina": 100,
+   "partido": "vox",
+   "resumen": "Expulsión inmediata de quienes accedan ilegalmente"
+  },
+  {
+   "cita": "Supresión de la institución del arraigo como forma de regu - lar la inmigración ilegal y revocación de las pasarelas rápidas para adquirir la nacionalidad española.",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-3",
+   "pagina": 103,
+   "partido": "vox",
+   "resumen": "Suprimir el arraigo y las pasarelas rápidas de nacionalidad"
+  },
+  {
+   "cita": "Exigiremos que las ayudas sociales estén vinculadas a la residencia legal y no al mero empadronamiento.",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-4",
+   "pagina": 100,
+   "partido": "vox",
+   "resumen": "Ayudas sociales vinculadas a la residencia legal"
+  },
+  {
+   "cita": "Impulsaremos un bloqueo naval que proteja nuestras cos - tas de la llegada masiva de inmigrantes ilegales",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-5",
+   "pagina": 102,
+   "partido": "vox",
+   "resumen": "Bloqueo naval contra la llegada masiva"
+  },
+  {
+   "cita": "Todos los menores extranjeros no acompañados deben ser repatriados con sus padres a sus países de origen de forma inmediata.",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-6",
+   "pagina": 101,
+   "partido": "vox",
+   "resumen": "Repatriar a los menores extranjeros no acompañados y cerrar los centros de MENA"
+  },
+  {
+   "cita": "Despliegue militar en las fronteras de Ceuta, Melilla y Canarias",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-7",
+   "pagina": 91,
+   "partido": "vox",
+   "resumen": "Despliegue militar en Ceuta, Melilla y Canarias"
+  },
+  {
+   "cita": "Endureceremos las penas contra las mafias de la inmi - gración ilegal , así como para quienes colaboren con ellas",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-8",
+   "pagina": 101,
+   "partido": "vox",
+   "resumen": "Endurecer penas contra mafias y colaboradores"
+  },
+  {
+   "cita": "creación de plataformas seguras de desembarco en territorios no europeos gestio - nados por la propia Unión para evaluar las solicitudes de asilo",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-9",
+   "pagina": 102,
+   "partido": "vox",
+   "resumen": "Plataformas de desembarco fuera de Europa para evaluar el asilo"
+  },
+  {
+   "cita": "Revisaremos el derecho a la nacionalidad vinculada úni - camente al hecho de haber nacido en territorio nacional .",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-10",
+   "pagina": 103,
+   "partido": "vox",
+   "resumen": "Revisar el derecho a la nacionalidad por nacimiento"
+  },
+  {
+   "cita": "Los inmigrantes ilegales no podrán empadronarse ni adqui - rir con ello los beneficios y las ayudas correspondientes.",
+   "eleccion": "generales-2023",
+   "id": "vox-inmigracion-11",
+   "pagina": 102,
+   "partido": "vox",
+   "resumen": "Impedir el empadronamiento de inmigrantes ilegales"
+  },
+  {
+   "cita": "Reforma de la Ley Orgánica sobre Derechos y Libertades de los Extranjeros en España y su Integración Social (LOEX) que prime los criterios de reconocimiento de derechos y que introduzca un procedimiento de regularización permanente.",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-1",
+   "pagina": 104,
+   "partido": "sumar",
+   "resumen": "Reformar la LOEX para introducir un procedimiento de regularización permanente"
+  },
+  {
+   "cita": "Cierre de los Centros de Internamiento para Extranjeros (CIEs) en todo el territorio nacional.",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-2",
+   "pagina": 105,
+   "partido": "sumar",
+   "resumen": "Cerrar los Centros de Internamiento de Extranjeros"
+  },
+  {
+   "cita": "Tipificaremos el delito de devolución sumaria en frontera y eliminaremos la disposición adicional de la Ley de Extranjería que legitima esta práctica",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-3",
+   "pagina": 149,
+   "partido": "sumar",
+   "resumen": "Tipificar la devolución sumaria en frontera y eliminar la disposición de la Ley de Extranjería que la legitima"
+  },
+  {
+   "cita": "Estableceremos un procedimiento para atender los casos de asilo que se presenten fuera del territorio nacional para proteger la vida de todas las personas, con independencia de su estatus jurídico.",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-4",
+   "pagina": 150,
+   "partido": "sumar",
+   "resumen": "Permitir solicitar asilo en consulados y embajadas fuera del territorio nacional"
+  },
+  {
+   "cita": "Promoveremos un pacto de Estado para la acogida y la atención de niños, niñas y adolescentes migrantes no acompañados, que impulse el acceso al permiso de residencia y de trabajo",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-5",
+   "pagina": 96,
+   "partido": "sumar",
+   "resumen": "Pacto de Estado para menores migrantes no acompañados, con acceso a residencia y trabajo al alcanzar la mayoría de edad, y revisión de las pruebas de determinación de edad"
+  },
+  {
+   "cita": "Limitaremos el uso de las paradas de identificación policial y las prohibiremos a efectos de aplicar la Ley de Extranjería.",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-6",
+   "pagina": 132,
+   "partido": "sumar",
+   "resumen": "Prohibir los perfiles raciales y las paradas de identificación con fines de extranjería"
+  },
+  {
+   "cita": "Garantizar el acceso universal al Sistema Nacional de Salud eliminando las barreras administrativas y legales que impiden la cobertura sanitaria universal",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-7",
+   "pagina": 105,
+   "partido": "sumar",
+   "resumen": "Acceso universal a la sanidad para migrantes en situación irregular y solicitantes de asilo"
+  },
+  {
+   "cita": "Impulsaremos una ley integral contra el racismo, cuyo objetivo sea prevenir y, en su caso, denunciar, sancionar y reparar la discriminación racial",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-8",
+   "pagina": 104,
+   "partido": "sumar",
+   "resumen": "Ley integral contra el racismo"
+  },
+  {
+   "cita": "concrete un mecanismo de reasentamiento vinculante y permanente, más generoso que el actual",
+   "eleccion": "generales-2023",
+   "id": "sumar-inmigracion-9",
+   "pagina": 149,
+   "partido": "sumar",
+   "resumen": "Nuevo pacto europeo de migración y asilo con corredores humanitarios y reasentamiento vinculante"
+  },
+  {
+   "cita": "Derogar la llei d’estrangeria i promoure la llei de mobilitat humana que garanteixi el tracte digne per a totes les persones",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-1",
+   "pagina": 37,
+   "partido": "erc",
+   "resumen": "Derogar la ley de extranjería y aprobar una ley de movilidad humana con nacionalidad por residencia en máximo cinco años"
+  },
+  {
+   "cita": "Regularitzar a les persones en situació administrativa irregular, incloses les persones inexpulsables, en base a la Iniciativa Legislativa Popular portada a terme pel moviment Regularització Ja!",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-2",
+   "pagina": 41,
+   "partido": "erc",
+   "resumen": "Regularización extraordinaria de personas en situación irregular según la ILP Regularització Ja"
+  },
+  {
+   "cita": "Tancament dels Centres d’Internament d’Estrangers (CIE).",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-3",
+   "pagina": 40,
+   "partido": "erc",
+   "resumen": "Cerrar los Centros de Internamiento de Extranjeros (CIE)"
+  },
+  {
+   "cita": "Posar fi a la pràctica il·legal de les devolucions en calent. Cal eliminar el mecanisme específic de devolucions i expulsions a Ceuta i Melilla",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-4",
+   "pagina": 38,
+   "partido": "erc",
+   "resumen": "Acabar con las devoluciones en caliente y las expulsiones colectivas en Ceuta y Melilla"
+  },
+  {
+   "cita": "Posar fi als acords d'externalització de fronteres (Marroc, Mauritània, Mali, Senegal)",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-5",
+   "pagina": 38,
+   "partido": "erc",
+   "resumen": "Poner fin a los acuerdos de externalización de fronteras"
+  },
+  {
+   "cita": "Augmentar considerablement els visats humanitaris i de reassentament que permetin arribar a les persones refugiades de manera segura.",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-6",
+   "pagina": 38,
+   "partido": "erc",
+   "resumen": "Aumentar visados humanitarios y de reasentamiento"
+  },
+  {
+   "cita": "Reconèixer el dret a vot actiu i passiu a tota la ciutadania, i que sigui inherent a la persona i, en tot cas, vinculat a la residència reconeguda mitjançant l’empadronament",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-7",
+   "pagina": 42,
+   "partido": "erc",
+   "resumen": "Reconocer el derecho a voto activo y pasivo a toda la ciudadanía vinculado al empadronamiento"
+  },
+  {
+   "cita": "Garantir el principi de la presumpció de minoria quan existeixin dubtes fundats",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-8",
+   "pagina": 38,
+   "partido": "erc",
+   "resumen": "Presumir minoría de edad ante dudas fundadas en la determinación de edad de menores migrantes"
+  },
+  {
+   "cita": "sense que se'ls derivi per aquesta causa la incoació d'un procediment d'expulsió del territori nacional",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-9",
+   "pagina": 43,
+   "partido": "erc",
+   "resumen": "Garantizar denuncia segura sin expulsión para víctimas en situación irregular"
+  },
+  {
+   "cita": "Establir un organisme independent de supervisió de les actuacions policials, amb facultat per a rebre queixes i tramitar-les.",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-10",
+   "pagina": 41,
+   "partido": "erc",
+   "resumen": "Crear organismo independiente de supervisión de las actuaciones policiales"
+  },
+  {
+   "cita": "Garantir el dret d’asil a les persones refugiades descentralitzant el sistema d’acollida i creant un fons d’acollida per finançar-ho.",
+   "eleccion": "generales-2023",
+   "id": "erc-inmigracion-11",
+   "pagina": 39,
+   "partido": "erc",
+   "resumen": "Descentralizar el sistema de acogida de refugiados y crear un fondo de acogida"
+  },
+  {
+   "cita": "Treballar per articular vies legals i segures de migració regular i mobilitat.",
+   "eleccion": "generales-2023",
+   "id": "junts-inmigracion-1",
+   "pagina": 107,
+   "partido": "junts",
+   "resumen": "Vías legales y seguras de migración regular"
+  },
+  {
+   "cita": "L’eliminació de les devolucions en calent derogant la Disposició Addicional 10a de la Llei Orgànica 4/2000",
+   "eleccion": "generales-2023",
+   "id": "junts-inmigracion-2",
+   "pagina": 107,
+   "partido": "junts",
+   "resumen": "Eliminar las devoluciones en caliente"
+  },
+  {
+   "cita": "Garantir el ple respecte als drets humans de les persones demandants de protecció internacional d’acord amb la Convenció de Ginebra del 1951.",
+   "eleccion": "generales-2023",
+   "id": "junts-inmigracion-3",
+   "pagina": 108,
+   "partido": "junts",
+   "resumen": "Respeto a los derechos de solicitantes de protección internacional"
+  },
+  {
+   "cita": "Reclamar la interlocució directa entre el govern de Catalunya i la Comissió Europea per tal de poder complir amb els objectius europeus d’acollida de refugiats",
+   "eleccion": "generales-2023",
+   "id": "junts-inmigracion-4",
+   "pagina": 108,
+   "partido": "junts",
+   "resumen": "Interlocución directa con la Comisión Europea para la acogida de refugiados"
+  },
+  {
+   "cita": "El compliment del dret del mar que obliga a auxiliar embarcacions i a desembarcar en el port segur més proper.",
+   "eleccion": "generales-2023",
+   "id": "junts-inmigracion-5",
+   "pagina": 108,
+   "partido": "junts",
+   "resumen": "Cumplir el derecho del mar en los rescates"
+  },
+  {
+   "cita": "Exigiremos la derogación de la Ley de Extranjería, sustituyéndola por una nueva legislación que respete y garantice todos los derechos humanos y civiles",
+   "eleccion": "generales-2023",
+   "id": "bildu-inmigracion-1",
+   "pagina": 11,
+   "partido": "bildu",
+   "resumen": "Derogar la Ley de Extranjería y sustituirla por una que garantice derechos y acceso a servicios públicos"
+  },
+  {
+   "cita": "Trabajaremos por el establecimiento de corredores y vías seguras para todas las personas migrantes, comenzando por la reapertura de los pasos entre Irun y Hendaia",
+   "eleccion": "generales-2023",
+   "id": "bildu-inmigracion-2",
+   "pagina": 11,
+   "partido": "bildu",
+   "resumen": "Corredores y vías seguras, reapertura de los pasos Irun-Hendaia y garantías de asilo"
+  },
+  {
+   "cita": "Exigiremos el fin de las devoluciones en caliente ya sean por vía terrestre o marítima.",
+   "eleccion": "generales-2023",
+   "id": "bildu-inmigracion-3",
+   "pagina": 11,
+   "partido": "bildu",
+   "resumen": "Poner fin a las devoluciones en caliente"
+  },
+  {
+   "cita": "Propondremos una Ley Integral contra el Racismo y todas las formas de discriminación.",
+   "eleccion": "generales-2023",
+   "id": "bildu-inmigracion-4",
+   "pagina": 11,
+   "partido": "bildu",
+   "resumen": "Aprobar una Ley Integral contra el Racismo"
+  },
+  {
+   "cita": "» Cercanías » Migración » Marco Vasco y Navarro de Relaciones Laborales",
+   "eleccion": "generales-2023",
+   "id": "bildu-inmigracion-5",
+   "pagina": 16,
+   "partido": "bildu",
+   "resumen": "Transferir la competencia en migración a las instituciones vascas y navarras"
+  },
+  {
+   "cita": "reclama, por su naturaleza, dimensión y globalización, un tratamiento comunitario tanto en los países de origen como en los de tránsito y destino",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-1",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Política europea común de inmigración y asilo basada en solidaridad y reparto equitativo"
+  },
+  {
+   "cita": "impulsaremos una adecuada y equilibrada política de distribución en el conjunto del Estado.",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-2",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Distribución equitativa en el Estado de menores migrantes no acompañados y solicitantes de asilo"
+  },
+  {
+   "cita": "se volverá a plantear la reforma de la legislación de extranjería a fi n de establecer procedimientos que permitan la trazabilidad del cumplimiento de esos tratados internacionales",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-3",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Reformar la legislación de extranjería para dar trazabilidad al cumplimiento de tratados en el rechazo en frontera"
+  },
+  {
+   "cita": "velaremos por la aplicación de alternativas a la privación de libertad en los Centros de Internamiento de Extranjeros (CIE), por la reforma del Reglamento de los CIE",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-4",
+   "pagina": 11,
+   "partido": "pnv",
+   "resumen": "Alternativas a la privación de libertad en los CIE y reforma de su reglamento"
+  },
+  {
+   "cita": "Transferencia a la CAV de las políticas migratorias y defensa del modelo vasco de acogida.",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-5",
+   "pagina": 11,
+   "partido": "pnv",
+   "resumen": "Transferir a la CAV las políticas migratorias y defender el modelo vasco de acogida"
+  },
+  {
+   "cita": "proponemos que aquellas personas migrantes que cuenten con contrato de trabajo no necesiten pasar por el proceso de arraigo actualmente vigente.",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-6",
+   "pagina": 34,
+   "partido": "pnv",
+   "resumen": "Migración legal, segura y ordenada; sin arraigo para quienes tengan contrato de trabajo"
+  },
+  {
+   "cita": "Mejorar la capacidad de las políticas migratorias para responder a las demandas del mercado laboral de manera efectiva",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-7",
+   "pagina": 30,
+   "partido": "pnv",
+   "resumen": "Políticas migratorias que respondan al mercado laboral: reconocimiento de cualificaciones y contratación en origen"
+  },
+  {
+   "cita": "Ley integral contra la trata de personas y para su protección.",
+   "eleccion": "generales-2023",
+   "id": "pnv-inmigracion-8",
+   "pagina": 11,
+   "partido": "pnv",
+   "resumen": "Ley integral contra la trata de personas"
+  },
+  {
+   "cita": "Impulsar as reformas lexislativas necesarias para garantir os dereitos da poboación migrante (vivenda, traballo, atención sanitaria, educación...)",
+   "eleccion": "generales-2023",
+   "id": "bng-inmigracion-1",
+   "pagina": 19,
+   "partido": "bng",
+   "resumen": "Reformas legales para garantizar derechos de la población migrante y facilitar la regularización"
+  },
+  {
+   "cita": "Peche dos Centros de Internamento para Estranxeiros (CIEs) no Estado español e fin das deportacións",
+   "eleccion": "generales-2023",
+   "id": "bng-inmigracion-2",
+   "pagina": 20,
+   "partido": "bng",
+   "resumen": "Cerrar los CIE y acabar con las deportaciones"
+  },
+  {
+   "cita": "Garantía de cumprimento do dereito internacional en materia de protección da poboación migrante, refuxiada e/ou solicitante de asilo.",
+   "eleccion": "generales-2023",
+   "id": "bng-inmigracion-3",
+   "pagina": 20,
+   "partido": "bng",
+   "resumen": "Cumplir el derecho internacional de protección de refugiados y solicitantes de asilo; dotar las oficinas de extranjería"
+  },
+  {
+   "cita": "debe tamén prohibirse o uso de pelotas de goma, as devolucións en quente",
+   "eleccion": "generales-2023",
+   "id": "bng-inmigracion-4",
+   "pagina": 27,
+   "partido": "bng",
+   "resumen": "Prohibir las devoluciones en caliente"
+  },
+  {
+   "cita": "Renegociar os acordos Schengen en favor dunha acción decidida en prol de políticas novas de migracións internacionais",
+   "eleccion": "generales-2023",
+   "id": "bng-inmigracion-5",
+   "pagina": 68,
+   "partido": "bng",
+   "resumen": "Renegociar Schengen y defender en la UE una política migratoria respetuosa con el asilo"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "inmigracion"
+}

@@ -230,6 +230,35 @@ del mismo expediente y día). Lista al final lo que no pudo enlazar.
 
 Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`) y `textos`.
 
+### Programas electorales (`aqpv fetch programas`)
+
+`curated/programas.csv` decide qué documento cuenta como programa de cada partido en
+cada elección (con su URL y una nota si es una copia o no es un programa completo).
+Una fila sin URL es un partido sin programa propio (Podemos en 2023, que fue dentro de
+Sumar); `tests/programas/test.toml` lo deja fuera de ese test (`partidos_fuera`).
+
+- `aqpv fetch programas`: un PDF por partido y elección, inmutable, con clave
+  `<eleccion>/<partido>` en `raw/programas/`. Un programa nuevo (los del 29-N) es otra
+  elección y otra clave: los de 2023 se conservan.
+- `aqpv clean programas`: el texto de cada página (`clean/programas/paginas.parquet`),
+  normalizado (NFKC, palabras partidas a final de línea unidas, espacios colapsados)
+  para poder buscar citas literales.
+
+Hoy: los programas de las generales de 2023. ERC, Junts y BNG publicaron el suyo en su
+lengua; las citas van en la lengua original y los resúmenes, en castellano. El de EH
+Bildu es un documento de 16 páginas ("Compromiso"), no un programa extenso: tendrá
+menos posturas. PSOE y Junts son copias (ara.cat, RTVE) porque el original no se puede
+descargar o ya no está.
+
+**Posiciones** (`aqpv llm posiciones-programas`): para cada partido y tema, las
+propuestas concretas de su programa (como mucho 12), cada una con un resumen neutral en
+castellano, una **cita literal** y su página. El programa entero va como contexto
+compartido, así que se cachea una vez por partido. La herramienta de entrega comprueba
+cada cita contra el texto de esa página (o de la siguiente): si no está literal, el
+modelo la corrige o la quita. `aqpv packs programas` las reparte en un pack por tema
+(`packs/programas/<tema>.json`), con un id estable por propuesta
+(`<partido>-<tema>-<n>`).
+
 ## Etapas LLM
 
 ### Caché de prompts
@@ -276,6 +305,7 @@ aprobar su propio estilo); un juez de otro modelo queda para más adelante.
 | `efectos-a` | Sonnet, esfuerzo bajo | Traducir posiciones de voto a -2..+2 es sencillo. Medido: con esfuerzo bajo, misma codificación en 29 de 30 casillas y 40 % menos coste |
 | `efectos-b` | Haiku | El segundo codificador tiene que ser OTRO modelo para que el acuerdo signifique algo; Haiku basta para la tarea y sus errores salen como desacuerdos que ve el árbitro |
 | `efectos-arbitro` | Sonnet | Solo ve los conflictos, con las dos razones y el pack delante |
+| `posiciones-programas` | Sonnet | Leer un programa entero (hasta ~175.000 tokens) y elegir lo concreto; las citas las verifica la entrega |
 
 ## Lista de etapas
 
@@ -294,6 +324,21 @@ manda la de `puntos-iniciativas`: vio el texto.
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
+
+### Un banco de preguntas por test
+
+Generar, mejorar, agrupar, seleccionar, adoptar y codificar efectos funcionan igual en
+los dos tests; lo que cambia es el **banco** (`pipeline/src/aqpv/banco.py`), que se
+elige con `--test`:
+
+| | `votaciones` | `programas` |
+|---|---|---|
+| Pack de cada tema | `packs/preguntas`: votaciones del Congreso | `packs/programas`: propuestas de cada partido con su cita |
+| Una pregunta se apoya en | `votaciones` | `propuestas` |
+| Un efecto cita | `congreso:<votación>` | `programa:<propuesta>` (en la web: el programa, la página y la cita) |
+| "División" en la selección | el bando menor en sus votaciones | cobertura: qué parte de los partidos con programa se pronuncian en lo que cita |
+| Etapas y proposals | los nombres de siempre (`preguntas`, `efectos_a`…) | con sufijo `_programas` |
+| Prompts | los comunes | `prompts/<etapa>_programas/` si existe (generar, reformular, efectos y árbitro); puntuar y agrupar son comunes |
 
 ### De candidata a pregunta del test
 
@@ -440,6 +485,21 @@ uv run aqpv llm efectos
 uv run aqpv adopt --efectos       # decisión: solo añade los efectos nuevos
 ```
 
+Para el test de programas (y cuando salgan los del 29-N: nueva fila en
+`curated/programas.csv` y `ELECCION` en `stages/posiciones.py`):
+
+```sh
+uv run aqpv fetch programas
+uv run aqpv clean programas
+uv run aqpv llm posiciones-programas
+uv run aqpv packs programas
+uv run aqpv llm preguntas --test programas
+uv run aqpv select preguntas --test programas
+uv run aqpv adopt --seleccion --test programas
+uv run aqpv llm efectos --test programas
+uv run aqpv adopt --efectos --test programas
+```
+
 Y para la web:
 
 ```sh
@@ -453,8 +513,8 @@ límite entre el pipeline y la web**: la web no sabe nada del pipeline. Formato 
 `public/data/README.md`. Las preguntas van en el orden de `seleccion.csv`; la release
 añade a cada una su `level` y a cada respuesta un campo opcional `evidence` (confianza
 y fuentes por partido). También avisa de las respuestas que puntúan casi igual a todos
-los partidos (para el resultado da lo mismo cuál se elija): son para reformular. Un test sin preguntas
-no genera fichero. `public/data/quiz.json` es el formato anterior (un solo test); se
+los partidos (para el resultado da lo mismo cuál se elija): son para reformular. Un
+test sin preguntas no genera fichero. `public/data/quiz.json` es el formato anterior (un solo test); se
 queda mientras la web no lea los nuevos.
 
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
@@ -470,3 +530,8 @@ mucho 50 preguntas; `--test` deja fuera el que no esté listo.
 Datos del Congreso: datos abiertos de reutilización. Al incorporar otras fuentes,
 revisar su licencia antes (CongresoAbierto CC BY 4.0; HowTheyVote ODbL, share-alike;
 CHES y Manifesto, uso académico con cita).
+
+Programas electorales: documentos públicos de cada partido. La web solo muestra citas
+breves con enlace a la página del original (derecho de cita); los PDF no se
+redistribuyen (`raw/` no va en git, y `raw.tar.xz` de una release los lleva solo para
+reproducir el pipeline).

@@ -30,7 +30,7 @@ from __future__ import annotations
 
 import json
 
-from aqpv import llm, packs
+from aqpv import banco, llm, packs
 from aqpv.stages import preguntas
 
 MIN_MEJORA = 4
@@ -60,8 +60,15 @@ def valor(p: dict) -> int:
     return p["claridad"] + p["neutralidad"] + p["distinguibles"] + 5 * p["respuestas_ok"]
 
 
-def _outputs(stage: str) -> dict[str, dict]:
-    return {k: r["output"] for k, r in llm.Proposals(stage).records.items()}
+def _outputs(base: str) -> dict[str, dict]:
+    """Las salidas de una etapa del banco activo (``base`` sin sufijo)."""
+    etapa = banco.actual().etapa(base)
+    return {k: r["output"] for k, r in llm.Proposals(etapa).records.items()}
+
+
+def _stage(base: str, clave_modelo: str, model: str | None) -> llm.Stage:
+    b = banco.actual()
+    return llm.Stage.load(b.etapa(base), llm.modelo(clave_modelo, model), prompt=b.prompt(base))
 
 
 def versiones(qid: str, q0: dict, notas: dict, reformas: dict) -> list[dict]:
@@ -103,7 +110,8 @@ def todas() -> dict[str, dict]:
     notas = _outputs("puntuar_preguntas")
     out = actuales()
     for q in preguntas.adoptadas():
-        q = {**q, "contexto": q.get("contexto", ""), "votaciones": q.get("votaciones", [])}
+        ev = banco.actual().evidencias
+        q = {**q, "contexto": q.get("contexto", ""), ev: q.get(ev, [])}
         v = _version(q["id"], q, 0, notas)
         out[q["id"]] = {**v, "ultima": v, "original": q, "tema": q["tema"], "registro": None,
                         "adoptada": True}  # fmt: skip
@@ -127,7 +135,8 @@ def _items_puntuar(estados: dict[str, dict]) -> list[tuple[str, dict]]:
 
 
 def _items_reformular(estados: dict[str, dict]) -> list[tuple[str, dict]]:
-    pks = packs.load("preguntas")
+    b = banco.actual()
+    pks = packs.load(b.pack)
     out = []
     for _, e in sorted(estados.items()):
         u = e["ultima"]
@@ -140,8 +149,8 @@ def _items_reformular(estados: dict[str, dict]) -> list[tuple[str, dict]]:
         pregunta = {k: v for k, v in u["pregunta"].items() if k not in ("cambios",)}
         # El pack del tema va como contexto compartido: las preguntas del mismo tema
         # comparten caché. Va como JSON ordenado para que el prefijo sea estable.
-        contexto = "Pack del tema (votaciones):\n" + json.dumps(
-            pks[e["tema"]]["votaciones"], ensure_ascii=False, sort_keys=True
+        contexto = f"Pack del tema ({b.nombre_pack}):\n" + json.dumps(
+            pks[e["tema"]][b.evidencias], ensure_ascii=False, sort_keys=True
         )
         out.append((u["clave"], {"tema": e["tema"], "pregunta": pregunta, "revision": nota,
                                  llm.CONTEXTO: contexto}))  # fmt: skip
@@ -152,7 +161,8 @@ def validar_reformulada(entrada: dict, salida: dict) -> str | None:
     # llm.run ya comprobó la clave y quita el id de la salida.
     q = {**salida, "id": entrada["pregunta"]["id"]}
     pack = json.loads(entrada[llm.CONTEXTO].split("\n", 1)[1])
-    return preguntas.validate({"tema": entrada["tema"], "votaciones": pack}, {"preguntas": [q]})
+    ev = banco.actual().evidencias
+    return preguntas.validate({"tema": entrada["tema"], ev: pack}, {"preguntas": [q]})
 
 
 FINAL = "aprobadas"  # el agrupamiento de todo el banco, el que usa la selección
@@ -195,7 +205,7 @@ def validar_agrupar(entrada: dict, salida: dict) -> str | None:
 
 
 def _agrupamiento(clave_item: str = FINAL) -> list[dict]:
-    r = llm.Proposals("agrupar_preguntas").records.get(clave_item)
+    r = llm.Proposals(banco.actual().etapa("agrupar_preguntas")).records.get(clave_item)
     return r["output"]["grupos"] if r else []
 
 
@@ -220,8 +230,8 @@ def saturados(hasta_ronda: int) -> list[str]:
 def mejorar(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
     """Puntúa todo y reformula las candidatas suspendidas, por vueltas. Devuelve los
     lotes fallidos."""
-    puntuar = llm.Stage.load("puntuar_preguntas", llm.modelo("puntuar-preguntas", model))
-    reformular = llm.Stage.load("reformular_preguntas", llm.modelo("reformular-preguntas", model))
+    puntuar = _stage("puntuar_preguntas", "puntuar-preguntas", model)
+    reformular = _stage("reformular_preguntas", "reformular-preguntas", model)
     fallidos = 0
     for vuelta in range(MAX_REFORMULACIONES + 1):
         s = llm.run(puntuar, _items_puntuar(todas()), batch_size=batch_size, jobs=jobs,
@@ -239,7 +249,7 @@ def mejorar(model: str | None, limit: int | None, jobs: int, batch_size: int) ->
 def agrupar(model: str | None, limit: int | None, hasta_ronda: int | None = None) -> int:
     """Grupos de duplicados y asuntos de las aptas (una llamada; ver ``_items_agrupar``).
     Devuelve los lotes fallidos."""
-    st = llm.Stage.load("agrupar_preguntas", llm.modelo("agrupar-preguntas", model))
+    st = _stage("agrupar_preguntas", "agrupar-preguntas", model)
     s = llm.run(st, _items_agrupar(todas(), hasta_ronda), batch_size=1, jobs=1, limit=limit,
                 validate=validar_agrupar)  # fmt: skip
     return s["lotes_fallidos"]
@@ -253,5 +263,5 @@ def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int
     aprobadas = sum(aprobada(e) for e in estados.values())
     sin_nota = sum(e["nota"] is None for e in estados.values())
     print(f"{aprobadas} aptas de {len(estados)} (adoptadas incluidas); {sin_nota} sin puntuar")
-    preguntas.REVIEW.write_text(preguntas.render_review())
+    preguntas.review().write_text(preguntas.render_review())
     return 1 if fallidos else 0

@@ -1,0 +1,679 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Agricultura, ganadería, pesca, despoblación, caza",
+ "eleccion": "generales-2023",
+ "nombre": "Mundo rural y agricultura",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "RESTABLECEREMOS LA SITUACIÓN DE PROTECCIÓN DEL LOBO , previa a 2021, para extraer las poblaciones al norte del Duero del Listado de Especies Silvestres",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-1",
+   "pagina": 31,
+   "partido": "pp",
+   "resumen": "Restablecer la protección del lobo previa a 2021 y permitir su control al norte del Duero"
+  },
+  {
+   "cita": "APOYAREMOS LA ACTIVIDAD CINEGÉTICA SOSTENIBLE , con la participación y representación del sector",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-2",
+   "pagina": 31,
+   "partido": "pp",
+   "resumen": "Apoyar la actividad cinegética sostenible"
+  },
+  {
+   "cita": "Trabajaremos para racionalizar los objetivos y flexibilizar el calendario de aplicación del Pacto Verde Europeo y de la estrategia europea “De la Granja a la Mesa”",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-3",
+   "pagina": 27,
+   "partido": "pp",
+   "resumen": "Revisar el Plan Estratégico de la PAC y flexibilizar el Pacto Verde y De la Granja a la Mesa"
+  },
+  {
+   "cita": "Pondremos en marcha un Plan de apoyo a la España despoblada que permita acceder a los mismos servicios públicos con independencia del lugar en el que vivas.",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-4",
+   "pagina": 32,
+   "partido": "pp",
+   "resumen": "Ley de Desarrollo Rural y plan de apoyo a la España despoblada"
+  },
+  {
+   "cita": "REDUCIREMOS LOS COSTES LABORALES PARA LA CONTRATACIÓN en las provincias autorizadas por la Unión Europea por su escasa población –Soria, Cuenca y Teruel.",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-5",
+   "pagina": 32,
+   "partido": "pp",
+   "resumen": "Reducir costes laborales de contratación en Soria, Cuenca y Teruel"
+  },
+  {
+   "cita": "Bonificaremos el Impuesto de Transmisiones y de Actos Jurídicos Documentados o el IBI por compra de una vivienda en el rural",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-6",
+   "pagina": 32,
+   "partido": "pp",
+   "resumen": "Bonificar ITP/AJD o IBI por comprar vivienda en el rural"
+  },
+  {
+   "cita": "Incorporaremos a los Planes de Seguros Agrarios el riesgo de pérdida de ingresos de las explotaciones agrarias",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-7",
+   "pagina": 29,
+   "partido": "pp",
+   "resumen": "Reforzar los seguros agrarios incluyendo pérdida de ingresos y sequía"
+  },
+  {
+   "cita": "Favoreceremos la incorporación de jóvenes, simplificando trámites, anticipando ayudas, apoyando el posicionamiento en los mercados",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-8",
+   "pagina": 29,
+   "partido": "pp",
+   "resumen": "Relevo generacional: simplificar trámites, anticipar ayudas y reducir fiscalidad a jóvenes agricultores"
+  },
+  {
+   "cita": "reforzando la posición de los productores en la negociación y el acceso a los mercados y mejorando la transparencia en la formación de precios",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-9",
+   "pagina": 28,
+   "partido": "pp",
+   "resumen": "Mejorar la cadena alimentaria reforzando la posición de los productores"
+  },
+  {
+   "cita": "apoyaremos los avances biotecnológicos, como las técnicas genómicas, que nos permitirán producir de manera más eficiente",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-10",
+   "pagina": 29,
+   "partido": "pp",
+   "resumen": "Regadío moderno y apoyo a técnicas genómicas"
+  },
+  {
+   "cita": "Defenderemos los intereses del sector pesquero en las instituciones europeas, en la negociación de acuerdos de pesca",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-11",
+   "pagina": 30,
+   "partido": "pp",
+   "resumen": "Apoyar al sector pesquero y defender sus intereses en la UE"
+  },
+  {
+   "cita": "FOMENTAREMOS LA CONCILIACIÓN DE LAS FAMILIAS QUE ELIJAN VIVIR EN EL RURAL, facilitando el cuidado de niños y mayores con la apertura de “casas nido”",
+   "eleccion": "generales-2023",
+   "id": "pp-rural-12",
+   "pagina": 32,
+   "partido": "pp",
+   "resumen": "Casas nido y de mayores en municipios pequeños"
+  },
+  {
+   "cita": "Impulsaremos una Ley de Agri cultura Familiar que favorezca y priorice este tipo de agricultura",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-1",
+   "pagina": 69,
+   "partido": "psoe",
+   "resumen": "Aprobar una Ley de Agricultura Familiar"
+  },
+  {
+   "cita": "Aprobaremos la cartera de servicios básicos de calidad a menos de 30 minutos del lugar de residencia.",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-2",
+   "pagina": 94,
+   "partido": "psoe",
+   "resumen": "Aprobar una cartera de servicios básicos a menos de 30 minutos en el medio rural"
+  },
+  {
+   "cita": "Impulsaremos una ganadería diversa, equilibrada y sostenible, apoyando especialmente la ganadería extensiva por sus beneficios sociales y ambientales.",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-3",
+   "pagina": 67,
+   "partido": "psoe",
+   "resumen": "Apoyar la ganadería extensiva"
+  },
+  {
+   "cita": "Defensa ante la UE de un mayor control de las importaciones para que los productos importados cumplan los mismos estándares ambientales, sociales y laborales",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-4",
+   "pagina": 67,
+   "partido": "psoe",
+   "resumen": "Exigir en la UE que las importaciones cumplan los mismos estándares que los productos europeos"
+  },
+  {
+   "cita": "Apoyaremos la descarbonización de la flota y la transición energ ética del sector pesquero y acuícola.",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-5",
+   "pagina": 69,
+   "partido": "psoe",
+   "resumen": "Descarbonización de la flota pesquera"
+  },
+  {
+   "cita": "Desarrollaremos el rural proofing, una “mirada rural” obligatoria en todas las leyes, los presupuestos y planes.",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-6",
+   "pagina": 96,
+   "partido": "psoe",
+   "resumen": "Aplicar el rural proofing en leyes, presupuestos y planes"
+  },
+  {
+   "cita": "Pondremos en marcha un sistema de monitorización de mercados de los principales productos publicado en la web del Ministerio de Agricultura",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-7",
+   "pagina": 67,
+   "partido": "psoe",
+   "resumen": "Sistema de monitorización de mercados de productos agrarios"
+  },
+  {
+   "cita": "Avanzaremos hacia un a actividad cinegética más sostenible, en el marco de la Estrategia Nacional de Gestión Cinegética",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-8",
+   "pagina": 70,
+   "partido": "psoe",
+   "resumen": "Avanzar hacia una caza más sostenible con la Estrategia Nacional de Gestión Cinegética"
+  },
+  {
+   "cita": "Retomaremos la Ley contra el Desperdicio Alimentario, tal y como se encontraba en las Cortes Generales.",
+   "eleccion": "generales-2023",
+   "id": "psoe-rural-9",
+   "pagina": 68,
+   "partido": "psoe",
+   "resumen": "Retomar la Ley contra el Desperdicio Alimentario"
+  },
+  {
+   "cita": "Aprobación de un Plan Nacional del Agua que garantice que sea un recurso accesible a todos los españoles",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-1",
+   "pagina": 148,
+   "partido": "vox",
+   "resumen": "Plan Nacional del Agua con interconexión de cuencas"
+  },
+  {
+   "cita": "Exigiremos la imposición de aranceles a los productos agrícolas provenientes de Marruecos",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-2",
+   "pagina": 49,
+   "partido": "vox",
+   "resumen": "Aranceles a productos agrícolas de Marruecos"
+  },
+  {
+   "cita": "Exclusión del lobo del Listado de Especies",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-3",
+   "pagina": 150,
+   "partido": "vox",
+   "resumen": "Sacar al lobo del listado de protección especial"
+  },
+  {
+   "cita": "Se implantará una licencia única de caza en todo el territorio nacional.",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-4",
+   "pagina": 150,
+   "partido": "vox",
+   "resumen": "Licencia única de caza nacional"
+  },
+  {
+   "cita": "Garantizaremos una correcta aplicación de la Ley de cadena alimentaria",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-5",
+   "pagina": 149,
+   "partido": "vox",
+   "resumen": "Aplicar la Ley de cadena alimentaria"
+  },
+  {
+   "cita": "Suprimiremos la Dirección General de Derechos de los Animales",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-6",
+   "pagina": 150,
+   "partido": "vox",
+   "resumen": "Suprimir la Dirección General de Derechos de los Animales"
+  },
+  {
+   "cita": "Apoyaremos con medidas fiscales y crediticias la",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-7",
+   "pagina": 151,
+   "partido": "vox",
+   "resumen": "Apoyo fiscal a la tauromaquia"
+  },
+  {
+   "cita": "Revisaremos el Catastro para acabar con las enormes",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-8",
+   "pagina": 151,
+   "partido": "vox",
+   "resumen": "Revisar el Catastro rural"
+  },
+  {
+   "cita": "Dejaremos sin acceso a cualquier tipo de ayuda y",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-9",
+   "pagina": 50,
+   "partido": "vox",
+   "resumen": "Retirar ayudas a ecologistas radicales que ataquen al sector primario"
+  },
+  {
+   "cita": "Fomento del aumento de la superficie de riego.",
+   "eleccion": "generales-2023",
+   "id": "vox-rural-10",
+   "pagina": 149,
+   "partido": "vox",
+   "resumen": "Fomentar regadíos"
+  },
+  {
+   "cita": "que culmine con la aprobación de una ley de futuro de la agricultura, la ganadería y la alimentación",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-1",
+   "pagina": 59,
+   "partido": "sumar",
+   "resumen": "Ley de futuro de la agricultura, la ganadería y la alimentación para una transición agroecológica"
+  },
+  {
+   "cita": "Aplicar la gratuidad al transporte público de viajeros rurales de lunes a viernes",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-2",
+   "pagina": 58,
+   "partido": "sumar",
+   "resumen": "Transporte público rural gratuito de lunes a viernes"
+  },
+  {
+   "cita": "Estableceremos medidas restrictivas contra la adquisición de tierras agrarias por inversores no comunitarios",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-3",
+   "pagina": 60,
+   "partido": "sumar",
+   "resumen": "Restringir la compra de tierras agrarias por inversores no comunitarios"
+  },
+  {
+   "cita": "Salir de la dependencia al glifosato a cinco años vista, acompañando a los agricultores en esta transición",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-4",
+   "pagina": 60,
+   "partido": "sumar",
+   "resumen": "Salir del glifosato en cinco años"
+  },
+  {
+   "cita": "Moratoria del regadío intensivo y reducción progresiva del regadío superintensivo",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-5",
+   "pagina": 49,
+   "partido": "sumar",
+   "resumen": "Moratoria del regadío intensivo y reducción del superintensivo"
+  },
+  {
+   "cita": "Protección especial de la ganadería extensiva.",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-6",
+   "pagina": 60,
+   "partido": "sumar",
+   "resumen": "Protección especial de la ganadería extensiva"
+  },
+  {
+   "cita": "La creación de la figura de la defensoría de la cadena alimentaria",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-7",
+   "pagina": 61,
+   "partido": "sumar",
+   "resumen": "Crear la defensoría de la cadena alimentaria"
+  },
+  {
+   "cita": "se establecerá la eliminación gradual del uso de sistemas de jaulas en la producción ganadera.",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-8",
+   "pagina": 61,
+   "partido": "sumar",
+   "resumen": "Eliminar gradualmente las jaulas en la producción ganadera"
+  },
+  {
+   "cita": "limitando la pesca destructiva (como la pesca de arrastre) en la red Natura 2000",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-9",
+   "pagina": 66,
+   "partido": "sumar",
+   "resumen": "Limitar la pesca de arrastre en la Red Natura 2000"
+  },
+  {
+   "cita": "Derogación de la Ley 18/2013 de protección cultural y patrimonial de la tauromaquia.",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-10",
+   "pagina": 56,
+   "partido": "sumar",
+   "resumen": "Derogar la ley de protección de la tauromaquia"
+  },
+  {
+   "cita": "Revisión del Catálogo Español de Especies Amenazadas con la inclusión del lobo ibérico o la tórtola europea",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-11",
+   "pagina": 52,
+   "partido": "sumar",
+   "resumen": "Incluir al lobo ibérico en el Catálogo de Especies Amenazadas"
+  },
+  {
+   "cita": "un pacto de Estado por un mundo rural vivo similar al Pacto de Toledo",
+   "eleccion": "generales-2023",
+   "id": "sumar-rural-12",
+   "pagina": 59,
+   "partido": "sumar",
+   "resumen": "Pacto de Estado por un mundo rural vivo"
+  },
+  {
+   "cita": "Modificar la llei de la cadena alimentària en la línia de la millora dels preus pels productors, l'equilibri i la transparència de la cadena.",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-1",
+   "pagina": 74,
+   "partido": "erc",
+   "resumen": "Modificar la ley de la cadena alimentaria para mejorar los precios a los productores y la transparencia"
+  },
+  {
+   "cita": "Treballar per un model descentralitzat d’aplicació de la PAC",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-2",
+   "pagina": 74,
+   "partido": "erc",
+   "resumen": "Aplicación descentralizada de la PAC y reequilibrio de los fondos europeos de desarrollo rural"
+  },
+  {
+   "cita": "Exigir a l’Estat el traspàs o delegació de competències integrals en gestió pesquera en totes les aigües territorials de l’Estat contigües a Catalunya, el País Valencià i Illes Balears.",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-3",
+   "pagina": 75,
+   "partido": "erc",
+   "resumen": "Traspasar competencias de gestión pesquera en aguas contiguas y ordenación del espacio marítimo"
+  },
+  {
+   "cita": "Modificar el sistema d’assegurances agràries per adaptar -lo a les noves necessitats i requeriments de les empreses agràries",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-4",
+   "pagina": 75,
+   "partido": "erc",
+   "resumen": "Reformar el sistema de seguros agrarios y simplificar trámites administrativos"
+  },
+  {
+   "cita": "Reclamar a l Govern de l’Estat, en la seva responsabilitat envers el sector primari, la participació pressupostària en la modernització les infraestructures de regadiu del país",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-5",
+   "pagina": 75,
+   "partido": "erc",
+   "resumen": "Participación presupuestaria del Estado en la modernización de regadíos"
+  },
+  {
+   "cita": "Promoure una regulació del cànem amb finalitats industrials i el cànnabis no psi coactiu que protegeixi les persones que són conreadores, comercialitzadores i usuàries.",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-6",
+   "pagina": 75,
+   "partido": "erc",
+   "resumen": "Regular el cáñamo industrial y el cannabis no psicoactivo"
+  },
+  {
+   "cita": "Aplicar un impost a la carn industrial, no sostenible i contrària al benestar animal i a la lluita contra l’emergència climàtica",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-7",
+   "pagina": 106,
+   "partido": "erc",
+   "resumen": "Impuesto a la carne industrial no sostenible y fin de granjas peleteras y de foie gras"
+  },
+  {
+   "cita": "Insistirem en l’abolició de les curses de braus i de tota altra pràctica encara legal, com el tir al colomí, que causi patim ent i mort als animals.",
+   "eleccion": "generales-2023",
+   "id": "erc-rural-8",
+   "pagina": 106,
+   "partido": "erc",
+   "resumen": "Abolir las corridas de toros y derogar la ley de tauromaquia como patrimonio cultural"
+  },
+  {
+   "cita": "Treballar per una regionalització efectiva dels fons de la Política Agrària Comuna (PAC 2021-2027), per aconseguir que els plans estratègics s’estableixin a nivell territorial",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-1",
+   "pagina": 74,
+   "partido": "junts",
+   "resumen": "Regionalizar los fondos de la PAC para definir desde Cataluña las políticas agrarias"
+  },
+  {
+   "cita": "Exigir la rectificació del Real Decret que ha aprovat el Pla Hidrològic del Ebre a la seva desembocadura per garantir el cabal suficient per a la conservació física del Delta de l’Ebre",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-2",
+   "pagina": 74,
+   "partido": "junts",
+   "resumen": "Rectificar el Plan Hidrológico del Ebro para garantizar caudal del Delta"
+  },
+  {
+   "cita": "Establir un sistema de devolució trimestral de l'IVA en les explotacions agrícoles, per reduir la càrrega fiscal i millorar la liquiditat dels productors.",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-3",
+   "pagina": 76,
+   "partido": "junts",
+   "resumen": "Devolución trimestral del IVA en explotaciones agrícolas"
+  },
+  {
+   "cita": "Transferir a Catalunya la inspecció sanitària en origen, o en ports i aeroports, ja que ha de ser l'Administració catalana l’encarregada de garantir la seguretat alimentària",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-4",
+   "pagina": 75,
+   "partido": "junts",
+   "resumen": "Transferir a Cataluña la inspección sanitaria en origen, puertos y aeropuertos"
+  },
+  {
+   "cita": "Defensar que el pagès genuí, de cara a rebre els ajuts UE, sigui aquell que té com a mínim un 25%d’ingressos agraris respecte els total de l’activitat agrària",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-5",
+   "pagina": 75,
+   "partido": "junts",
+   "resumen": "Definir al agricultor genuino con al menos un 25 % de ingresos agrarios"
+  },
+  {
+   "cita": "Revisar i potenciar la llei de la cadena alimentària, per garantir un repartiment equitatiu del valor afegit entre els diferents agents del sector",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-6",
+   "pagina": 76,
+   "partido": "junts",
+   "resumen": "Revisar la ley de la cadena alimentaria para un reparto equitativo del valor"
+  },
+  {
+   "cita": "defensar una nova redistribució dels fons pesquers perquè hi hagi un major equilibri amb la qual cosa la flota mediterrània de proximitat pugui obtenir més ajudes",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-7",
+   "pagina": 76,
+   "partido": "junts",
+   "resumen": "Redistribuir fondos pesqueros a favor de la flota mediterránea de proximidad"
+  },
+  {
+   "cita": "Posposar gradualment l’obligació d’haver de presentar el Quadern Integrat d’Explotació (QIE), amb la finalitat de poder acompanyar adequadament el sector en la seva adaptació digital",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-8",
+   "pagina": 77,
+   "partido": "junts",
+   "resumen": "Posponer el Cuaderno Integrado de Explotación por la sequía"
+  },
+  {
+   "cita": "Potenciar la biomassa i el treball als boscos com a font d'energia renovable i de prevenció d'incendis forestals",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-9",
+   "pagina": 76,
+   "partido": "junts",
+   "resumen": "Impulsar la biomasa y el trabajo en los bosques para prevenir incendios y crear empleo rural"
+  },
+  {
+   "cita": "Potenciar els projectes de modernització de regadius, per optimitzar l'ús de l'aigua i augmentar la productivitat i la competitivitat de les explotacions agrícoles.",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-10",
+   "pagina": 76,
+   "partido": "junts",
+   "resumen": "Modernizar regadíos"
+  },
+  {
+   "cita": "Prohibició del transport marítim internacional d'animals vius destinats al consum o a la ramaderia",
+   "eleccion": "generales-2023",
+   "id": "junts-rural-11",
+   "pagina": 146,
+   "partido": "junts",
+   "resumen": "Prohibir el transporte marítimo internacional de animales vivos"
+  },
+  {
+   "cita": "impulsando mediante inversiones suficientes la innovación y las necesarias transformaciones necesarias en los sectores agrícolas más afectados",
+   "eleccion": "generales-2023",
+   "id": "bildu-rural-1",
+   "pagina": 9,
+   "partido": "bildu",
+   "resumen": "Impulsar innovación y transformación en los sectores agrícolas más afectados por la sequía, asegurando el suministro al ámbito agrícola"
+  },
+  {
+   "cita": "asegurar precios justos y suficientes para los productores y evitar el aumento injustificado de precios generado por intermediarios y grandes distribuidoras",
+   "eleccion": "generales-2023",
+   "id": "bildu-rural-2",
+   "pagina": 5,
+   "partido": "bildu",
+   "resumen": "Más control de la cadena alimentaria para asegurar precios justos a los productores"
+  },
+  {
+   "cita": "Apoyo al relevo generacional. Ello requiere una estrategia de sensibilización que prestigie los sectores agrario y forestal",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-1",
+   "pagina": 42,
+   "partido": "pnv",
+   "resumen": "Apoyar el relevo generacional agrario"
+  },
+  {
+   "cita": "Mejora de la Ley de Cadena Alimentaria en aras de afi anzar la garantía jurídica en los mercados alimentarios",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-2",
+   "pagina": 42,
+   "partido": "pnv",
+   "resumen": "Mejorar la Ley de Cadena Alimentaria"
+  },
+  {
+   "cita": "Revisión del Plan Estratégico de la PAC a fi n de garantizar la viabilidad de nuestras explotaciones y reducir la burocracia.",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-3",
+   "pagina": 42,
+   "partido": "pnv",
+   "resumen": "Revisar el Plan Estratégico de la PAC para reducir burocracia"
+  },
+  {
+   "cita": "gestión subsidiaria de la PEPAC entre Euskadi y el Estado, eliminar normativa de carácter básico en materia de nuestra competencia",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-4",
+   "pagina": 43,
+   "partido": "pnv",
+   "resumen": "Bilateralidad con el Estado en materia agraria"
+  },
+  {
+   "cita": "Desde Euskadi siempre se ha defendido la regionalización del FEMPA",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-5",
+   "pagina": 44,
+   "partido": "pnv",
+   "resumen": "Regionalizar el FEMPA"
+  },
+  {
+   "cita": "la nueva normativa de inspección y control del Estado debe recoger la transferencia de inspección a Euskadi",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-6",
+   "pagina": 44,
+   "partido": "pnv",
+   "resumen": "Transferir la inspección pesquera a Euskadi"
+  },
+  {
+   "cita": "Creación de un fondo pesquero específi co para la renovación de la fl ota en su camino a la descarbonización.",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-7",
+   "pagina": 43,
+   "partido": "pnv",
+   "resumen": "Fondo pesquero para renovar la flota hacia la descarbonización"
+  },
+  {
+   "cita": "Apoyo decidido a las empresas que faenan en caladeros lejanos, requiriendo a la UE la renovación o la fi rma de nuevos acuerdos de pesca",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-8",
+   "pagina": 44,
+   "partido": "pnv",
+   "resumen": "Apoyar a la flota en aguas de terceros países"
+  },
+  {
+   "cita": "Reorganización de las explotaciones ganaderas, evolucionando los modelos existentes hacia su sostenibilidad",
+   "eleccion": "generales-2023",
+   "id": "pnv-rural-9",
+   "pagina": 42,
+   "partido": "pnv",
+   "resumen": "Reorganizar la ganadería hacia la sostenibilidad"
+  },
+  {
+   "cita": "Exixir unha reforma da Lei da Cadea Alimentaria para impedir a venda por baixo dos custos de produción",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-1",
+   "pagina": 43,
+   "partido": "bng",
+   "resumen": "Reformar la Ley de la Cadena Alimentaria para impedir la venta por debajo de costes de producción"
+  },
+  {
+   "cita": "Derrogación, adaptación ou suspensión para o territorio galego do RD 1051/2022 de Nutrición Sustentable dos Solos.",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-2",
+   "pagina": 43,
+   "partido": "bng",
+   "resumen": "Derogar, adaptar o suspender en Galicia el RD 1051/2022 de nutrición sostenible de suelos"
+  },
+  {
+   "cita": "Precisamos que sexa a Galiza a que negocie directamente os tratados pesqueiros con terceiros países.",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-3",
+   "pagina": 43,
+   "partido": "bng",
+   "resumen": "Que Galicia negocie directamente los tratados pesqueros y se revise la estabilidad relativa"
+  },
+  {
+   "cita": "A exixencia de que a pesca artesanal fique exenta de TAC e cotas.",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-4",
+   "pagina": 44,
+   "partido": "bng",
+   "resumen": "Eximir la pesca artesanal de TAC y cuotas y reducir el IVA de productos pesqueros"
+  },
+  {
+   "cita": "concentrando esa función no corpo de Gardacostas de Galiza.",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-5",
+   "pagina": 44,
+   "partido": "bng",
+   "resumen": "Concentrar la inspección pesquera en el cuerpo de Guardacostas de Galicia"
+  },
+  {
+   "cita": "Fixar coeficientes redutores da idade de xubilación para as traballadoras e traballadores de profesións cuxo grao de penosidade aínda non foi recoñecido",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-6",
+   "pagina": 18,
+   "partido": "bng",
+   "resumen": "Catálogo de enfermedades profesionales del mar y coeficientes reductores de jubilación para pesca y marisqueo"
+  },
+  {
+   "cita": "Fomentar axudas directas para a incorporación da mocidade no sector primario e medidas complementarias para as que continúan a súa actividade",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-7",
+   "pagina": 63,
+   "partido": "bng",
+   "resumen": "Ayudas directas para la incorporación de jóvenes al sector primario y relevo generacional"
+  },
+  {
+   "cita": "Recoñecemento xurídico da propiedade comunal do monte e aprobación de medidas fiscais que incentiven o uso e aproveitamento multifuncional.",
+   "eleccion": "generales-2023",
+   "id": "bng-rural-8",
+   "pagina": 58,
+   "partido": "bng",
+   "resumen": "Reconocer jurídicamente la propiedad comunal del monte con incentivos fiscales"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "rural"
+}

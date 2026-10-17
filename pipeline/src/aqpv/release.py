@@ -122,6 +122,8 @@ class Pruebas:
         self._clean = clean
         self._votaciones: dict | None = None
         self._posiciones: dict | None = None
+        self._propuestas: dict | None = None
+        self._programas: dict = {}
 
     def _load_congreso(self) -> None:
         d = self._clean / "congreso"
@@ -136,7 +138,28 @@ class Pruebas:
             for r in pl.read_parquet(d / "votos_partido.parquet").iter_rows(named=True)
         }
 
+    def _programa(self, ref: str) -> dict:
+        if self._propuestas is None:
+            from aqpv import packs
+            from aqpv.sources import programas
+
+            self._propuestas = packs.propuestas()
+            self._programas = {(p["eleccion"], p["partido"]): p for p in programas.programas()}
+        pid = ref.removeprefix("programa:")
+        x = self._propuestas.get(pid)
+        if x is None:
+            raise ReleaseError(f"propuesta desconocida: {ref} (no está en data/packs/programas)")
+        prog = self._programas[(x["eleccion"], x["partido"])]
+        return {
+            "type": "program",
+            "title": f"{prog['titulo']}, p. {x['pagina']}",
+            "url": f"{prog['url']}#page={x['pagina']}",
+            "quote": x["cita"],
+        }
+
     def resolve(self, ref: str, partido: str) -> dict:
+        if ref.startswith("programa:"):
+            return self._programa(ref)
         if ref.startswith("congreso:"):
             if self._votaciones is None:
                 self._load_congreso()
@@ -181,7 +204,12 @@ def build(
     dir = curated / "tests" / test
     meta = tomllib.loads((dir / "test.toml").read_text())
     temas = {t["tema"]: t["nombre"] for t in _csv(curated / "temas.csv")}
-    partidos = [p for p in _csv(curated / "partidos.csv") if p["en_test"] == "si"]
+    fuera = set(meta.get("partidos_fuera", []))
+    partidos = [
+        p
+        for p in _csv(curated / "partidos.csv")
+        if p["en_test"] == "si" and p["partido"] not in fuera
+    ]
     party_ids = {p["partido"] for p in partidos}
     todas = load_preguntas(dir, list(temas))
     preguntas = load_seleccion(dir, todas)

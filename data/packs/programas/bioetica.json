@@ -1,0 +1,225 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Aborto, eutanasia, gestación subrogada",
+ "eleccion": "generales-2023",
+ "nombre": "Bioética",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "INTRODUCIREMOS EN LA LEGISLACIÓN EN MATERIA DE INTERRUPCIÓN VOLUNTARIA DEL EMBARAZO EL CONSENTIMIENTO de los titulares de la patria potestad previo a la realización del aborto en las jóvenes menores de edad.",
+   "eleccion": "generales-2023",
+   "id": "pp-bioetica-1",
+   "pagina": 47,
+   "partido": "pp",
+   "resumen": "Exigir consentimiento de quienes ostentan la patria potestad para el aborto de menores de edad"
+  },
+  {
+   "cita": "GARANTIZAREMOS EL EJERCICIO DEL DERECHO A LA OBJECIÓN DE CONCIENCIA de los profesionales sanitarios.",
+   "eleccion": "generales-2023",
+   "id": "pp-bioetica-2",
+   "pagina": 47,
+   "partido": "pp",
+   "resumen": "Garantizar el derecho a la objeción de conciencia de los profesionales sanitarios"
+  },
+  {
+   "cita": "revisaremos la Ley de Eutanasia tomando en consideración la opinión del Comité de Bioética.",
+   "eleccion": "generales-2023",
+   "id": "pp-bioetica-3",
+   "pagina": 48,
+   "partido": "pp",
+   "resumen": "Impulsar los cuidados paliativos con normativa específica y revisar la Ley de Eutanasia oyendo al Comité de Bioética"
+  },
+  {
+   "cita": "Impulsaremos que se habiliten “Zonas de seguridad” alrededor de las clínicas para reforzar la seguridad de las mujeres",
+   "eleccion": "generales-2023",
+   "id": "psoe-bioetica-1",
+   "pagina": 160,
+   "partido": "psoe",
+   "resumen": "Garantizar la IVE en igualdad en todas las comunidades y zonas de seguridad alrededor de las clínicas"
+  },
+  {
+   "cita": "Blindaremos el matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo, el derecho a la muerte digna",
+   "eleccion": "generales-2023",
+   "id": "psoe-bioetica-2",
+   "pagina": 235,
+   "partido": "psoe",
+   "resumen": "Blindar el aborto y la muerte digna como derechos fundamentales"
+  },
+  {
+   "cita": "Ante una derecha que quiere derogar esta ley, su defensa está garantizada por nosotras y nosotros",
+   "eleccion": "generales-2023",
+   "id": "psoe-bioetica-3",
+   "pagina": 197,
+   "partido": "psoe",
+   "resumen": "Defender la ley de eutanasia frente a quienes quieren derogarla"
+  },
+  {
+   "cita": "Actuaremos contra las agencias que promocionan y hacen negocio con la gestación subrogada, promoviendo las medidas legislativas necesarias.",
+   "eleccion": "generales-2023",
+   "id": "psoe-bioetica-4",
+   "pagina": 159,
+   "partido": "psoe",
+   "resumen": "Oponerse a la gestación subrogada y actuar contra las agencias que la promocionan"
+  },
+  {
+   "cita": "Seguiremos apoyando a nivel europeo no solo la consideración como delito de la gestación subrogada",
+   "eleccion": "generales-2023",
+   "id": "psoe-bioetica-5",
+   "pagina": 159,
+   "partido": "psoe",
+   "resumen": "Apoyar a nivel europeo considerar delito la gestación subrogada y fomentar la adopción"
+  },
+  {
+   "cita": "comenzaremos por la derogación de la Ley de la Eutanasia y la Ley del aborto libre.",
+   "eleccion": "generales-2023",
+   "id": "vox-bioetica-1",
+   "pagina": 170,
+   "partido": "vox",
+   "resumen": "Derogar las leyes de eutanasia y aborto"
+  },
+  {
+   "cita": "la posibilidad de escuchar el latido fetal y la realización de una ecografía 4D.",
+   "eleccion": "generales-2023",
+   "id": "vox-bioetica-2",
+   "pagina": 170,
+   "partido": "vox",
+   "resumen": "Ofrecer a la embarazada información, atención psicosocial, latido fetal y ecografía 4D"
+  },
+  {
+   "cita": "promoveremos la adopción nacional y el acogimiento familiar como alternativa al aborto.",
+   "eleccion": "generales-2023",
+   "id": "vox-bioetica-3",
+   "pagina": 170,
+   "partido": "vox",
+   "resumen": "Promover la adopción y el acogimiento como alternativa al aborto"
+  },
+  {
+   "cita": "una Ley de Cuidados Paliativos que asegure el cuidado de las personas en las fases críticas y terminales de la vida",
+   "eleccion": "generales-2023",
+   "id": "vox-bioetica-4",
+   "pagina": 58,
+   "partido": "vox",
+   "resumen": "Aprobar una Ley de Cuidados Paliativos"
+  },
+  {
+   "cita": "Garantizaremos el ejercicio del derecho a la objeción de conciencia por el personal médico o administrativo",
+   "eleccion": "generales-2023",
+   "id": "vox-bioetica-5",
+   "pagina": 171,
+   "partido": "vox",
+   "resumen": "Garantizar la objeción de conciencia del personal sanitario"
+  },
+  {
+   "cita": "Rechazaremos prácticas como los vientres de alquiler y toda actividad que cosifique",
+   "eleccion": "generales-2023",
+   "id": "vox-bioetica-6",
+   "pagina": 174,
+   "partido": "vox",
+   "resumen": "Rechazar los vientres de alquiler"
+  },
+  {
+   "cita": "Es prioritario poner en marcha en las comunidades autónomas los registros de objetores de conciencia que recoge la ley",
+   "eleccion": "generales-2023",
+   "id": "sumar-bioetica-1",
+   "pagina": 111,
+   "partido": "sumar",
+   "resumen": "Garantizar el acceso al aborto en la sanidad pública y poner en marcha los registros de objetores en las comunidades autónomas"
+  },
+  {
+   "cita": "Legalizaremos el uso del cannabis con fines medicinales.",
+   "eleccion": "generales-2023",
+   "id": "sumar-bioetica-2",
+   "pagina": 92,
+   "partido": "sumar",
+   "resumen": "Legalizar el cannabis medicinal y regular el cannabis, despenalizando producción y consumo propio sin ánimo de lucro (asociaciones cannábicas)"
+  },
+  {
+   "cita": "reconociendo la necesidad de tener una muerte digna, en coherencia con lo establecido en la Ley de Regulación de la Eutanasia",
+   "eleccion": "generales-2023",
+   "id": "sumar-bioetica-3",
+   "pagina": 99,
+   "partido": "sumar",
+   "resumen": "Garantizar cuidados paliativos en domicilio y muerte digna en coherencia con la Ley de Regulación de la Eutanasia"
+  },
+  {
+   "cita": "se promoverá el acceso a técnicas de reproducción asistida financiadas por el sector público para mujeres hasta los 45 años de edad",
+   "eleccion": "generales-2023",
+   "id": "sumar-bioetica-4",
+   "pagina": 109,
+   "partido": "sumar",
+   "resumen": "Financiar la reproducción asistida pública hasta los 45 años, sin discriminar a mujeres lesbianas o sin pareja"
+  },
+  {
+   "cita": "Garantir l'aplicació efectiva i generalitzada de la legislació sobre l'avortament (Llei orgànica 1/2023) a través d'un augment dels serveis a nivell local",
+   "eleccion": "generales-2023",
+   "id": "erc-bioetica-1",
+   "pagina": 44,
+   "partido": "erc",
+   "resumen": "Garantizar la aplicación efectiva de la ley del aborto y el acceso universal, con atención a mujeres migrantes irregulares"
+  },
+  {
+   "cita": "el dret a l’accés a la interrupció voluntària de l’embaràs amb equitat territorial o l’anticoncepció gratuïta de llarga durada",
+   "eleccion": "generales-2023",
+   "id": "erc-bioetica-2",
+   "pagina": 47,
+   "partido": "erc",
+   "resumen": "Garantizar el acceso a la interrupción voluntaria del embarazo con equidad territorial"
+  },
+  {
+   "cita": "Avançar en el debat sobre la possibilitat de regulació de la maternitat subrogada.",
+   "eleccion": "generales-2023",
+   "id": "junts-bioetica-1",
+   "pagina": 93,
+   "partido": "junts",
+   "resumen": "Avanzar en el debate sobre regular la gestación subrogada y clarificar la situación jurídica de los menores nacidos así en el extranjero"
+  },
+  {
+   "cita": "Tras liderar esta pasada legislatura la reivindicación para regular el uso terapéutico del cannabis, insistiremos en que se cumpla el mandato de la Cámara",
+   "eleccion": "generales-2023",
+   "id": "pnv-bioetica-1",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Regular el uso medicinal del cannabis cumpliendo el mandato de la Cámara"
+  },
+  {
+   "cita": "EAJ-PNV rechaza la denominada prisión permanente revisable, que supone la instauración de hecho de la cadena perpetua.",
+   "eleccion": "generales-2023",
+   "id": "pnv-bioetica-2",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Rechazar la prisión permanente revisable por ser cadena perpetua de hecho"
+  },
+  {
+   "cita": "Impulsar as mudanzas legais necesarias para impedir esta práctica a través de terceiros países.",
+   "eleccion": "generales-2023",
+   "id": "bng-bioetica-1",
+   "pagina": 23,
+   "partido": "bng",
+   "resumen": "Oposición a legalizar la gestación subrogada y medidas para impedirla a través de terceros países"
+  }
+ ],
+ "sin_postura": [
+  "bildu"
+ ],
+ "tema": "bioetica"
+}

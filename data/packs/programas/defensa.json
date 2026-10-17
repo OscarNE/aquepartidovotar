@@ -1,0 +1,409 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Gasto militar, OTAN, Fuerzas Armadas",
+ "eleccion": "generales-2023",
+ "nombre": "Defensa",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "España necesita definir una Estrategia Nacional de Seguridad y Defensa que identifique el interés nacional, fije los fines y objetivos estratégicos",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-1",
+   "pagina": 103,
+   "partido": "pp",
+   "resumen": "Definir una Estrategia Nacional de Seguridad y Defensa y reforzar las Fuerzas Armadas"
+  },
+  {
+   "cita": "Cumpliremos el compromiso adquirido por los aliados de destinar un 2% del PIB nacional en seguridad y defensa.",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-2",
+   "pagina": 103,
+   "partido": "pp",
+   "resumen": "Cumplir el compromiso OTAN de destinar el 2 % del PIB a seguridad y defensa y tener un papel activo en la Alianza"
+  },
+  {
+   "cita": "ELEVAREMOS EL NÚMERO DE EFECTIVOS DE LAS FUERZAS ARMADAS durante dos legislaturas hasta alcanzar los 140.000 previstos por la ley",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-3",
+   "pagina": 103,
+   "partido": "pp",
+   "resumen": "Elevar los efectivos de las Fuerzas Armadas hasta 140.000 en dos legislaturas y mejorar sus condiciones sociolaborales"
+  },
+  {
+   "cita": "DESARROLLAREMOS UN NUEVO MODELO DE RESERVA MILITAR VOLUNTARIA que mejore las capacidades operativas",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-4",
+   "pagina": 103,
+   "partido": "pp",
+   "resumen": "Crear un nuevo modelo de reserva militar voluntaria"
+  },
+  {
+   "cita": "Priorizaremos la inversión en España, promoviendo que el suministro de material de defensa se realice por nuestras empresas o con aliados.",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-5",
+   "pagina": 103,
+   "partido": "pp",
+   "resumen": "Incentivar la industria de defensa nacional con compromisos de inversión plurianuales y priorizando suministro nacional o de aliados"
+  },
+  {
+   "cita": "Prestaremos apoyo militar, económico y humanitario al pueblo ucraniano mientras sea necesario.",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-6",
+   "pagina": 101,
+   "partido": "pp",
+   "resumen": "Apoyar a Ucrania militar, económica y humanitariamente y mantener las sanciones a Rusia"
+  },
+  {
+   "cita": "IMPULSAREMOS UNA AUTONOMÍA ESTRATÉGICA ABIERTA que desarrolle una Europa de la seguridad y la defensa",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-7",
+   "pagina": 99,
+   "partido": "pp",
+   "resumen": "Impulsar la autonomía estratégica abierta y una Europa de la defensa complementaria de la Alianza Atlántica"
+  },
+  {
+   "cita": "PROMOVEREMOS UNA ESTRATEGIA INDUSTRIAL Y TECNOLÓGICA PARA LOS SECTORES AEROESPACIAL Y DEFENSA",
+   "eleccion": "generales-2023",
+   "id": "pp-defensa-8",
+   "pagina": 26,
+   "partido": "pp",
+   "resumen": "Estrategia industrial y tecnológica para los sectores aeroespacial y de defensa"
+  },
+  {
+   "cita": "Reforzaremos el presupuesto específico de Defensa que permita desarrollar los proyectos de planeamiento",
+   "eleccion": "generales-2023",
+   "id": "psoe-defensa-1",
+   "pagina": 270,
+   "partido": "psoe",
+   "resumen": "Reforzar el presupuesto de Defensa y cumplir el incremento de inversiones acordado en compromisos internacionales"
+  },
+  {
+   "cita": "Lideraremos una política industrial de defensa que asegure nuestra autonomía estratégica mediante el fomento de la competitividad, el desarrollo tecnológico y el empleo.",
+   "eleccion": "generales-2023",
+   "id": "psoe-defensa-2",
+   "pagina": 270,
+   "partido": "psoe",
+   "resumen": "Liderar una política industrial de defensa que asegure la autonomía estratégica, con programas como fragatas F-110, submarinos S-80 y FCAS"
+  },
+  {
+   "cita": "Contribuiremos al reforzamiento de las capacidades propias de la Unión Europea en materia de defensa y reforzaremos la participación española en los proyectos PESCO.",
+   "eleccion": "generales-2023",
+   "id": "psoe-defensa-3",
+   "pagina": 269,
+   "partido": "psoe",
+   "resumen": "Reforzar la defensa europea y los proyectos PESCO"
+  },
+  {
+   "cita": "Mantendremos el apoyo solidario de España a los aliados afectados por el conflicto en Ucrania",
+   "eleccion": "generales-2023",
+   "id": "psoe-defensa-4",
+   "pagina": 269,
+   "partido": "psoe",
+   "resumen": "Mantener el apoyo a Ucrania y las misiones internacionales de las Fuerzas Armadas"
+  },
+  {
+   "cita": "Impulsaremos el Centro Tecnológico de Desarrollo y Experimentación (CETEDEX) en Jaén, invirtiendo 220 M€ y creando 2.500 empleos",
+   "eleccion": "generales-2023",
+   "id": "psoe-defensa-5",
+   "pagina": 270,
+   "partido": "psoe",
+   "resumen": "Crear el centro CETEDEX en Jaén (220 M€)"
+  },
+  {
+   "cita": "Continuaremos con la ejecución de las medidas aprobadas por la Subcomisión para el estudio del régimen profesional de los militares de tropa y marinería",
+   "eleccion": "generales-2023",
+   "id": "psoe-defensa-6",
+   "pagina": 271,
+   "partido": "psoe",
+   "resumen": "Mejorar el régimen profesional de la tropa y marinería"
+  },
+  {
+   "cita": "Aumentaremos la inversión en Defensa y aseguraremos sueldos dignos y ayudas a la movilidad geográfica",
+   "eleccion": "generales-2023",
+   "id": "vox-defensa-1",
+   "pagina": 93,
+   "partido": "vox",
+   "resumen": "Aumentar la inversión en Defensa, con sueldos dignos y ayudas a movilidad y vivienda para militares"
+  },
+  {
+   "cita": "Despliegue militar en las fronteras de Ceuta, Melilla y Canarias para garantizar la protección de esos territorios",
+   "eleccion": "generales-2023",
+   "id": "vox-defensa-2",
+   "pagina": 91,
+   "partido": "vox",
+   "resumen": "Desplegar militares en las fronteras de Ceuta, Melilla y Canarias"
+  },
+  {
+   "cita": "desarrollaremos el Servicio Militar de reserva voluntaria",
+   "eleccion": "generales-2023",
+   "id": "vox-defensa-3",
+   "pagina": 92,
+   "partido": "vox",
+   "resumen": "Mantener un ejército profesional y crear un Servicio Militar de reserva voluntaria"
+  },
+  {
+   "cita": "Una nueva Estrategia de Seguridad Nacional integrará De - fensa, Interior e Inteligencia",
+   "eleccion": "generales-2023",
+   "id": "vox-defensa-4",
+   "pagina": 90,
+   "partido": "vox",
+   "resumen": "Nueva Estrategia de Seguridad Nacional que integre Defensa, Interior e Inteligencia"
+  },
+  {
+   "cita": "revisaremos la contribución e incluso la per - tenencia de España a organismos internacionales si ac - túan contra los intereses nacionales.",
+   "eleccion": "generales-2023",
+   "id": "vox-defensa-5",
+   "pagina": 92,
+   "partido": "vox",
+   "resumen": "Revisar la contribución e incluso la pertenencia a organismos internacionales que actúen contra los intereses nacionales"
+  },
+  {
+   "cita": "Adoptaremos, en el ámbito específico de la política de defensa, una Estrategia Nacio - nal de Seguridad Humana que fortalezca el compromiso con el derecho internacional humanitario.",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-1",
+   "pagina": 138,
+   "partido": "sumar",
+   "resumen": "Adoptar una Estrategia Nacional de Seguridad Humana en la política de defensa, reforzando el compromiso con el derecho internacional humanitario"
+  },
+  {
+   "cita": "Promoveremos la revisión y auditoría de los Programas Especiales de Armamento y otros gastos asociados a planes de defensa con el fin de dotarlos de mayor transpa - rencia.",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-2",
+   "pagina": 139,
+   "partido": "sumar",
+   "resumen": "Revisar y auditar los Programas Especiales de Armamento y otros gastos de defensa para dotarlos de transparencia"
+  },
+  {
+   "cita": "Revisaremos en profundidad la política de exportación de armamento, tanto a nivel estatal como europeo, para prohibir la venta de armas a países que vulneren los dere - chos humanos",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-3",
+   "pagina": 139,
+   "partido": "sumar",
+   "resumen": "Revisar la política de exportación de armas y prohibir la venta a países que vulneren los derechos humanos"
+  },
+  {
+   "cita": "Lideraremos los esfuerzos internacionales destinados a abolir las armas nucleares, impulsando la ratificación del Tratado sobre la Prohibición de Armas Nucleares",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-4",
+   "pagina": 138,
+   "partido": "sumar",
+   "resumen": "Liderar la abolición de armas nucleares impulsando la ratificación del Tratado de Prohibición de Armas Nucleares"
+  },
+  {
+   "cita": "Promoveremos el desplazamiento progresivo de las garantías de seguridad de la OTAN hacia una autonomía estratégica integral al servicio de la ciudadanía europea y no de la industria armamentística",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-5",
+   "pagina": 139,
+   "partido": "sumar",
+   "resumen": "Desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea con control democrático"
+  },
+  {
+   "cita": "Desmilitarización de la Guardia Civil, como reivindican muchos profesionales del cuerpo y respalda el Código Europeo de Ética Policial.",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-6",
+   "pagina": 131,
+   "partido": "sumar",
+   "resumen": "Desmilitarizar la Guardia Civil"
+  },
+  {
+   "cita": "Proponemos la supresión de la Justicia Militar. Todas las cuestiones de las que conocen los tribunales militares son susceptibles de ser conocidas por las jurisdicciones ordinarias",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-7",
+   "pagina": 129,
+   "partido": "sumar",
+   "resumen": "Suprimir la justicia militar e integrarla en la jurisdicción ordinaria, derogando el código penal militar"
+  },
+  {
+   "cita": "Extenderemos el derecho de libertad sindical a los miembros de la Guardia Civil.",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-8",
+   "pagina": 33,
+   "partido": "sumar",
+   "resumen": "Reconocer el derecho de libertad sindical a los miembros de la Guardia Civil"
+  },
+  {
+   "cita": "Debe tratarse de unos presupuestos en los que no figuren gastos ajenos a la investigación o la innovación (como los de construcción de armamento)",
+   "eleccion": "generales-2023",
+   "id": "sumar-defensa-9",
+   "pagina": 166,
+   "partido": "sumar",
+   "resumen": "Excluir gastos de armamento de los presupuestos de I+D+I"
+  },
+  {
+   "cita": "Reduir un 50% el pressupost anual del Ministeri de Defensa destinat a partides i programes armamentístics",
+   "eleccion": "generales-2023",
+   "id": "erc-defensa-1",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Reducir un 50% el presupuesto anual de Defensa destinado a partidas y programas armamentísticos"
+  },
+  {
+   "cita": "i material de defensa de qualsevol índole i ocupabilitat a qualsevol Estat tercer, independentment de la seva pertinença a la Unió Europea",
+   "eleccion": "generales-2023",
+   "id": "erc-defensa-2",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Suspender inmediatamente las licencias de exportación de armamento a cualquier Estado tercero"
+  },
+  {
+   "cita": "Reduir la despesa militar espanyola, tant en efectius com en capacitat",
+   "eleccion": "generales-2023",
+   "id": "erc-defensa-3",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Reducir el gasto militar español en efectivos y capacidad armamentística"
+  },
+  {
+   "cita": "Detenir les transaccions comercials armamentístiques a països",
+   "eleccion": "generales-2023",
+   "id": "erc-defensa-4",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Detener las transacciones de armamento con países que vulneran los derechos humanos"
+  },
+  {
+   "cita": "Desmilitaritzar les polítiques públiques i la vida social, impedint les",
+   "eleccion": "generales-2023",
+   "id": "erc-defensa-5",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Desmilitarizar las políticas públicas, sin subvenciones a empresas armamentísticas ni desfiles militares"
+  },
+  {
+   "cita": "que es comptabilitzi l’R+D+I militar com a despesa militar",
+   "eleccion": "generales-2023",
+   "id": "erc-defensa-6",
+   "pagina": 83,
+   "partido": "erc",
+   "resumen": "Contabilizar la I+D militar como gasto militar y priorizar la I+D civil"
+  },
+  {
+   "cita": "Reformar de la Llei 9/1968, de 5 d'abril, sobre secrets oficials. Aquesta llei franquista es manté pràcticament intacte des de 1968",
+   "eleccion": "generales-2023",
+   "id": "erc-defensa-7",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Reformar la ley franquista de secretos oficiales, que oculta decisiones sobre comercio de armas"
+  },
+  {
+   "cita": "l’impuls d’una més alta interrelació amb els exèrcits dels països membres de la UE amb l'objectiu enfortir la política comú de seguretat i defensa i d’avançar cap a la consolidació d’un exèrcit europeu.",
+   "eleccion": "generales-2023",
+   "id": "junts-defensa-1",
+   "pagina": 132,
+   "partido": "junts",
+   "resumen": "Avanzar hacia un ejército europeo y reforzar la política común de seguridad y defensa de la UE"
+  },
+  {
+   "cita": "No és admissible que a Espanya, el Ministeri de defensa acordi i decideixi els seus programes armamentistes amb opacitat, a banda de la legislació vigent",
+   "eleccion": "generales-2023",
+   "id": "junts-defensa-2",
+   "pagina": 132,
+   "partido": "junts",
+   "resumen": "Revisar el modelo de Defensa y sus programas especiales de armamento, con cumplimiento de la ley presupuestaria y fin de la opacidad"
+  },
+  {
+   "cita": "El compromís de no exportació de material de defensa, altre material o productes i tecnologies de doble ús a països on es violen els Drets Humans",
+   "eleccion": "generales-2023",
+   "id": "junts-defensa-3",
+   "pagina": 132,
+   "partido": "junts",
+   "resumen": "No exportar material de defensa ni tecnologías de doble uso a países que violan los derechos humanos"
+  },
+  {
+   "cita": "Declarem el nostre suport per Ucraïna enfront la invasió il·legal russa i, congruentment, exigim que l’Estat espanyol compleixi els seus",
+   "eleccion": "generales-2023",
+   "id": "junts-defensa-4",
+   "pagina": 30,
+   "partido": "junts",
+   "resumen": "Exigir que España cumpla como miembro de la OTAN ayudando a Ucrania frente a la invasión rusa"
+  },
+  {
+   "cita": "El traspàs urgent dels equipaments de la caserna del Bruc a l’Ajuntament de Barcelona i a la Generalitat de Catalunya",
+   "eleccion": "generales-2023",
+   "id": "junts-defensa-5",
+   "pagina": 132,
+   "partido": "junts",
+   "resumen": "Traspasar la caserna del Bruc a Ayuntamiento de Barcelona y Generalitat para usos cívicos, vivienda social o universidad"
+  },
+  {
+   "cita": "apoyaremos cuantas medidas sirvan para avanzar de manera decidida en la Autonomía Estratégica abierta de la UE",
+   "eleccion": "generales-2023",
+   "id": "pnv-defensa-1",
+   "pagina": 35,
+   "partido": "pnv",
+   "resumen": "Apoyar la autonomía estratégica de la UE y avanzar en la Política Exterior y de Seguridad Común, adaptando la Brújula Estratégica a la nueva realidad geopolítica."
+  },
+  {
+   "cita": "defender a saída da OTAN e a disolución desta alianza militar do imperialismo.",
+   "eleccion": "generales-2023",
+   "id": "bng-defensa-1",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Defender la salida de la OTAN y la disolución de esta alianza militar"
+  },
+  {
+   "cita": "Anular o compromiso do goberno español de aumentar o gasto militar até chegar a 2 % do PIB estatal, de maneira que se destinen ditos fondos ao incremento de diferentes",
+   "eleccion": "generales-2023",
+   "id": "bng-defensa-2",
+   "pagina": 66,
+   "partido": "bng",
+   "resumen": "Anular el compromiso de elevar el gasto militar al 2 % del PIB y destinar esos fondos a gasto social"
+  },
+  {
+   "cita": "Cesar decontado o envío de armamento a Ucraína (que non pode máis que axudar a prolongar este conflito) e reforzar o envío de material humanitario.",
+   "eleccion": "generales-2023",
+   "id": "bng-defensa-3",
+   "pagina": 66,
+   "partido": "bng",
+   "resumen": "Cesar el envío de armamento a Ucrania y reforzar el material humanitario, con neutralidad activa y salida negociada"
+  },
+  {
+   "cita": "Eliminar a política de venda de armamento a réximes ditatoriais e autoritarios, así como a países con intereses neocoloniais",
+   "eleccion": "generales-2023",
+   "id": "bng-defensa-4",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Eliminar la venta de armas a regímenes dictatoriales y reforzar el control parlamentario de las exportaciones de defensa"
+  },
+  {
+   "cita": "Retirar as tropas do Estado español en misións exteriores que comporten a ocupación ou a agresión militar.",
+   "eleccion": "generales-2023",
+   "id": "bng-defensa-5",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Retirar las tropas españolas de misiones exteriores que supongan ocupación o agresión militar"
+  },
+  {
+   "cita": "desafección do uso militar de espazos costeiros, castelos e da illa de tambo, e transferencia da súa titularidade á Galiza.",
+   "eleccion": "generales-2023",
+   "id": "bng-defensa-6",
+   "pagina": 58,
+   "partido": "bng",
+   "resumen": "Desafectar el uso militar de espacios costeros, castillos y la isla de Tambo y transferir su titularidad a Galicia"
+  }
+ ],
+ "sin_postura": [
+  "bildu"
+ ],
+ "tema": "defensa"
+}

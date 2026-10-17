@@ -1,0 +1,751 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Unión Europea, relaciones internacionales, Israel/Palestina, Ucrania, Sáhara",
+ "eleccion": "generales-2023",
+ "nombre": "UE y política exterior",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "MANTENDREMOS EL APOYO A LAS SANCIONES A RUSIA por su invasión de Ucrania. Prestaremos apoyo militar, económico y humanitario al pueblo ucraniano mientras sea necesario.",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-1",
+   "pagina": 101,
+   "partido": "pp",
+   "resumen": "Mantener sanciones a Rusia y apoyo militar, económico y humanitario a Ucrania, y su adhesión a UE y OTAN"
+  },
+  {
+   "cita": "Debemos trabajar para la resolución de conflictos, especialmente el israelo-palestino, por medio de la solución de dos Estados.",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-2",
+   "pagina": 102,
+   "partido": "pp",
+   "resumen": "Solución de dos Estados en el conflicto israelo-palestino y relaciones con Israel y el Golfo"
+  },
+  {
+   "cita": "Apoyaremos los esfuerzos de Naciones Unidas en el Sáhara Occidental para alcanzar una solución política justa, duradera y aceptable para las partes.",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-3",
+   "pagina": 101,
+   "partido": "pp",
+   "resumen": "Apoyar una solución política en el Sáhara Occidental bajo Naciones Unidas y relación equilibrada con el Magreb"
+  },
+  {
+   "cita": "LIDERAREMOS LOS ESFUERZOS EUROPEOS PARA LA FIRMA DEL ACUERDO UE-MERCOSUR y la modernización de los acuerdos con México y Chile.",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-4",
+   "pagina": 100,
+   "partido": "pp",
+   "resumen": "Liderar la firma del acuerdo UE-Mercosur"
+  },
+  {
+   "cita": "daremos un firme apoyo a las fuerzas democráticas, especialmente, en estos momentos, en Venezuela, Cuba y Nicaragua.",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-5",
+   "pagina": 100,
+   "partido": "pp",
+   "resumen": "Apoyar a las fuerzas democráticas en Venezuela, Cuba y Nicaragua"
+  },
+  {
+   "cita": "IMPULSAREMOS UNA AUTONOMÍA ESTRATÉGICA ABIERTA que desarrolle una Europa de la seguridad y la defensa",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-6",
+   "pagina": 99,
+   "partido": "pp",
+   "resumen": "Autonomía estratégica abierta y Europa de la defensa complementaria de la OTAN"
+  },
+  {
+   "cita": "Impulsaremos la consecución del Pacto Europeo de Migración y Asilo para garantizar una política europea de migración eficaz, humanitaria y segura",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-7",
+   "pagina": 99,
+   "partido": "pp",
+   "resumen": "Impulsar el Pacto Europeo de Migración y Asilo"
+  },
+  {
+   "cita": "Cumpliremos el compromiso adquirido por los aliados de destinar un 2% del PIB nacional en seguridad y defensa.",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-8",
+   "pagina": 103,
+   "partido": "pp",
+   "resumen": "Cumplir el 2% del PIB en defensa y elevar efectivos de las Fuerzas Armadas a 140.000"
+  },
+  {
+   "cita": "REANUDAREMOS UN DIÁLOGO RESPONSABLE CON EL GOBIERNO B RITÁNICO para abordar el proceso de descolonización de Gibraltar y la recuperación de la soberanía",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-9",
+   "pagina": 102,
+   "partido": "pp",
+   "resumen": "Diálogo con el Reino Unido sobre Gibraltar para la recuperación de la soberanía"
+  },
+  {
+   "cita": "TRABAJAREMOS EN EL SENO DE LA UE y de la mano de nuestros aliados para establecer una nueva política de relaciones globales con China.",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-10",
+   "pagina": 102,
+   "partido": "pp",
+   "resumen": "Nueva política de la UE hacia China y Indo-Pacífico abierto"
+  },
+  {
+   "cita": "REFORZAREMOS LAS RELACIONES BILATERALES CON ESTADOS UNIDOS como aliado esencial en todos los ámbitos",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-11",
+   "pagina": 101,
+   "partido": "pp",
+   "resumen": "Reforzar relación con Estados Unidos como aliado esencial"
+  },
+  {
+   "cita": "LLEVAREMOS A CABO DE FORMA INMEDIATA UN PLAN DE REFUERZO CONSULAR. Ampliaremos plantilla y mejoraremos los medios de la red",
+   "eleccion": "generales-2023",
+   "id": "pp-ue_exterior-12",
+   "pagina": 105,
+   "partido": "pp",
+   "resumen": "Plan de refuerzo consular inmediato"
+  },
+  {
+   "cita": "Seguiremos apoyando a Ucrania en su defensa de la paz, la libertad, su soberanía e integridad territorial y trabajaremos para lograr la paz.",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-1",
+   "pagina": 259,
+   "partido": "psoe",
+   "resumen": "Seguir apoyando a Ucrania y trabajar por la paz y su integración europea"
+  },
+  {
+   "cita": "necesarias para avanzar en la solución de los dos Estados, que permita a israelíes y palestinos vivir en paz y seguridad, libertad y democracia.",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-2",
+   "pagina": 265,
+   "partido": "psoe",
+   "resumen": "Apoyar la solución de dos Estados entre Israel y Palestina"
+  },
+  {
+   "cita": "En relación con el Sáhara Occidental, seguiremos apoyando al Enviado Personal del Secretario General de Naciones Unidas para alcanzar una solución mutuamente aceptable",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-3",
+   "pagina": 265,
+   "partido": "psoe",
+   "resumen": "Apoyar solución en el Sáhara Occidental en el marco de la ONU y mantener la ayuda humanitaria"
+  },
+  {
+   "cita": "Impulsaremos la toma de decisiones en política exterior y de seguridad común por mayoría cualificada.",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-4",
+   "pagina": 260,
+   "partido": "psoe",
+   "resumen": "Política exterior y de seguridad común por mayoría cualificada"
+  },
+  {
+   "cita": "Impulsaremos una reforma de las reglas fiscales europeas que permita conjugar la estabilidad presupuestaria a lo largo del ciclo",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-5",
+   "pagina": 34,
+   "partido": "psoe",
+   "resumen": "Reformar las reglas fiscales europeas"
+  },
+  {
+   "cita": "Avanzaremos hacia la ratificación de los acuerdos de la Unión Europea con Chile, con México y con Mercosur.",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-6",
+   "pagina": 264,
+   "partido": "psoe",
+   "resumen": "Ratificar acuerdos UE con Chile, México y Mercosur"
+  },
+  {
+   "cita": "caminando hacia el objetivo del 0,7% en 2030 recogido en la nueva Ley de Cooperación.",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-7",
+   "pagina": 261,
+   "partido": "psoe",
+   "resumen": "Alcanzar el 0,7% de la RNB en ayuda al desarrollo en 2030"
+  },
+  {
+   "cita": "Seguiremos abogando por alcanzar un acuerdo en relación a Gibraltar que cree una zona de prosperidad compartida",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-8",
+   "pagina": 260,
+   "partido": "psoe",
+   "resumen": "Acuerdo sobre Gibraltar de prosperidad compartida respetando la posición jurídica de España"
+  },
+  {
+   "cita": "Continuaremos trabajando en el seno de la OTAN por la defensa de la paz y la seguridad, del orden internacional y de los valores democráticos.",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-9",
+   "pagina": 264,
+   "partido": "psoe",
+   "resumen": "Mantener la alianza con EEUU y el compromiso en la OTAN"
+  },
+  {
+   "cita": "Trabajaremos para conseguir a nivel europeo la adopción de un nuevo Pacto de Migración y Asilo",
+   "eleccion": "generales-2023",
+   "id": "psoe-ue_exterior-10",
+   "pagina": 260,
+   "partido": "psoe",
+   "resumen": "Pacto de Migración y Asilo europeo"
+  },
+  {
+   "cita": "Impulsaremos un nuevo tratado europeo que devuelva a los",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-1",
+   "pagina": 134,
+   "partido": "vox",
+   "resumen": "Nuevo tratado europeo que devuelva protagonismo a los Estados"
+  },
+  {
+   "cita": "Defenderemos la primacía de la Constitución sobre el",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-2",
+   "pagina": 134,
+   "partido": "vox",
+   "resumen": "Primacía de la Constitución sobre el Derecho europeo"
+  },
+  {
+   "cita": "Impulsaremos desde el Consejo de la Unión Europea la suspensión inmediata y revisión",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-3",
+   "pagina": 137,
+   "partido": "vox",
+   "resumen": "Suspender el Pacto Verde Europeo"
+  },
+  {
+   "cita": "impulsaremos la reforma de la euroorden para eliminar la posibilidad de que individuos con causas",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-4",
+   "pagina": 134,
+   "partido": "vox",
+   "resumen": "Reformar la euroorden"
+  },
+  {
+   "cita": "Exigiremos que la adopción de acuerdos en el Consejo",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-5",
+   "pagina": 137,
+   "partido": "vox",
+   "resumen": "Exigir unanimidad en decisiones del Consejo"
+  },
+  {
+   "cita": "Rechazaremos cualquier acuerdo Unión Europea-Reino Unido o España-Reino Unido",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-6",
+   "pagina": 136,
+   "partido": "vox",
+   "resumen": "Rechazar acuerdos sobre Gibraltar que no respeten la soberanía"
+  },
+  {
+   "cita": "Aplicación estricta del principio de preferencia",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-7",
+   "pagina": 48,
+   "partido": "vox",
+   "resumen": "Preferencia comunitaria"
+  },
+  {
+   "cita": "Exigencia ante la Unión Europea de creación de plataformas seguras de desembarco en territorios no europeos",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-8",
+   "pagina": 102,
+   "partido": "vox",
+   "resumen": "Plataformas de desembarco fuera de Europa"
+  },
+  {
+   "cita": "Exigiremos la liberación de todos los presos políticos en",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-9",
+   "pagina": 142,
+   "partido": "vox",
+   "resumen": "Exigir liberar presos políticos en Iberoamérica"
+  },
+  {
+   "cita": "Exigiremos la modificación del Tratado del Atlántico Norte",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-10",
+   "pagina": 92,
+   "partido": "vox",
+   "resumen": "Incluir Ceuta y Melilla en la OTAN"
+  },
+  {
+   "cita": "Impulsaremos la reforma en profundidad de la OMS para que sea realmente un mecanismo de coordinación y",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-11",
+   "pagina": 59,
+   "partido": "vox",
+   "resumen": "Reformar la OMS"
+  },
+  {
+   "cita": "La ayuda internacional de España a países en vías de desarrollo estará vinculada a la",
+   "eleccion": "generales-2023",
+   "id": "vox-ue_exterior-12",
+   "pagina": 92,
+   "partido": "vox",
+   "resumen": "Ayuda exterior condicionada a cooperación migratoria"
+  },
+  {
+   "cita": "Daremos marcha atrás con celeridad al cambio de posición adoptado en 2022 con respecto al Sáhara Occidental",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-1",
+   "pagina": 141,
+   "partido": "sumar",
+   "resumen": "Revertir el cambio de posición de 2022 sobre el Sáhara y apoyar la autodeterminación saharaui"
+  },
+  {
+   "cita": "Abogaremos por políticas efectivas para avanzar hacia el reconocimiento del Estado palestino",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-2",
+   "pagina": 141,
+   "partido": "sumar",
+   "resumen": "Avanzar hacia el reconocimiento del Estado palestino"
+  },
+  {
+   "cita": "Reforzaremos la ayuda humanitaria a Ucrania y apostaremos por un plan de",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-3",
+   "pagina": 141,
+   "partido": "sumar",
+   "resumen": "Reforzar la ayuda humanitaria a Ucrania y financiar su reconstrucción con ayudas, no préstamos"
+  },
+  {
+   "cita": "Promoveremos el desplazamiento progresivo de las garantías de seguridad de la OTAN hacia una autonomía estratégica integral",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-4",
+   "pagina": 139,
+   "partido": "sumar",
+   "resumen": "Desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea"
+  },
+  {
+   "cita": "Igualmente, la política fiscal y la inversión pública no pueden estar condicionadas por el mantenimiento de los límites arbitrarios del 3% de déficit y el 60% de deuda pública",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-5",
+   "pagina": 19,
+   "partido": "sumar",
+   "resumen": "Reformar las reglas fiscales europeas y superar los límites del 3% y 60%"
+  },
+  {
+   "cita": "se propone establecer de forma permanente una Agencia Europea de Inversión para financiar estas actividades, emitiendo para ello deuda pública europea.",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-6",
+   "pagina": 19,
+   "partido": "sumar",
+   "resumen": "Agencia Europea de Inversión permanente financiada con deuda europea"
+  },
+  {
+   "cita": "Apostaremos por abandonar el requisito de la unanimidad en materia de política",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-7",
+   "pagina": 140,
+   "partido": "sumar",
+   "resumen": "Abandonar la unanimidad en política exterior y de seguridad común"
+  },
+  {
+   "cita": "renegociaremos el Acuerdo UE-Mercosur",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-8",
+   "pagina": 140,
+   "partido": "sumar",
+   "resumen": "Renegociar el acuerdo UE-Mercosur"
+  },
+  {
+   "cita": "para prohibir la venta de armas a países que vulneren los dere - chos humanos",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-9",
+   "pagina": 139,
+   "partido": "sumar",
+   "resumen": "Prohibir la venta de armas a países que vulneren derechos humanos"
+  },
+  {
+   "cita": "alcanzándose, al menos, el 0,55% del PNB al final de la próxima legislatura para llegar al objetivo final de 0,7% en 2030.",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-10",
+   "pagina": 148,
+   "partido": "sumar",
+   "resumen": "Alcanzar el 0,7% de AOD en 2030"
+  },
+  {
+   "cita": "Cierre de los Centros de Internamiento para Extranjeros (CIEs) en todo el territorio nacional.",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-11",
+   "pagina": 105,
+   "partido": "sumar",
+   "resumen": "Cierre de los CIE"
+  },
+  {
+   "cita": "Reformaremos en profundidad la organización y el funcionamiento de las agencias europeas independientes",
+   "eleccion": "generales-2023",
+   "id": "sumar-ue_exterior-12",
+   "pagina": 146,
+   "partido": "sumar",
+   "resumen": "Reformar Frontex y Europol"
+  },
+  {
+   "cita": "Apostar per una Europa federal que superi l’actual model de club d’estats",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-1",
+   "pagina": 13,
+   "partido": "erc",
+   "resumen": "Apostar por una Europa federal que supere el modelo de club de estados"
+  },
+  {
+   "cita": "Instar a la designació del català i l’occità com a llengües oficials de la UE i de treball al Parlament Europeu.",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-2",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Instar a que catalán y occitano sean lenguas oficiales de la UE"
+  },
+  {
+   "cita": "Revertir la posició del govern espanyol de reconeixement de la sobirania marroquina al Sàhara occidental contrària al dret internacional.",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-3",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Revertir el reconocimiento español de la soberanía marroquí sobre el Sáhara y defender su autodeterminación"
+  },
+  {
+   "cita": "Seguir mostrant suport i solidaritat amb el poble d’Ucraïna davant de la invasió il·legal perpretada per la Federació russa.",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-4",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Mantener la solidaridad con Ucrania frente a la invasión rusa"
+  },
+  {
+   "cita": "Detenir les transaccions comercials armamentístiques a països qu e vulneren els Drets Humans (Aràbia Saudita, Egipte, Unió dels Emirats Àrabs, Israel, l'Iraq, Turquia).",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-5",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Suspender las licencias de exportación de armas y cortar el comercio armamentístico con países que vulneran derechos humanos (incl. Israel)"
+  },
+  {
+   "cita": "Defensar el reconeixement de Kosovo per part de l’Estat espanyol i facilitar la seva integració com a membre de la Unió Europea",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-6",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Reconocer Kosovo y defender el derecho de autodeterminación de los pueblos (p. ej. kurdo)"
+  },
+  {
+   "cita": "Reduir un 50% el pressupost anual del Ministeri de Defensa destinat a partides i programes armamentístics",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-7",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Alcanzar el 0,7% en cooperación al desarrollo y reducir un 50% el presupuesto militar en armamento"
+  },
+  {
+   "cita": "Vetllar perquè la presidència espanyola del Consell de la UE avanci en el nou Pacte Europeu de Migració i Asil, posant el focus en els drets humans",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-8",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Defender los derechos humanos y el derecho de asilo en el Pacto Europeo de Migración y Asilo"
+  },
+  {
+   "cita": "Promoure la ratificació del Tractat de Prohibició de les Armes Nuclears",
+   "eleccion": "generales-2023",
+   "id": "erc-ue_exterior-9",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Promover la ratificación del Tratado de Prohibición de las Armas Nucleares y reconocer el genocidio armenio"
+  },
+  {
+   "cita": "han d’arribar a reconèixer el dret d’autodeterminació de Catalunya i la seva voluntat d’esdevenir un estat",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-1",
+   "pagina": 27,
+   "partido": "junts",
+   "resumen": "Que la UE y los aliados reconozcan el derecho de autodeterminación de Cataluña"
+  },
+  {
+   "cita": "La llengua catalana ha de tenir la consideració de llengua oficial a la UE i l’estat espanyol ha de complir amb les disposicions que l’obliguen a treballar-hi",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-2",
+   "pagina": 28,
+   "partido": "junts",
+   "resumen": "Oficialidad del catalán en la UE"
+  },
+  {
+   "cita": "Defensem un model d’Europa dels pobles i dels ciutadans, que avanci en el model federal",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-3",
+   "pagina": 28,
+   "partido": "junts",
+   "resumen": "Europa federal de los pueblos y ciudadanos"
+  },
+  {
+   "cita": "Exigirem de nou una comissió d’investigació sobre el CatalanGate, així com mesures legals contra els actes d’espionatge",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-4",
+   "pagina": 28,
+   "partido": "junts",
+   "resumen": "Exigir comisión de investigación sobre el CatalanGate"
+  },
+  {
+   "cita": "Denunciar l’anomenat “doble estàndard”, que consisteix en no aplicar al regne d’Espanya les mateixes mesures sancionadores que s’apliquen a Polònia i Hongria",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-5",
+   "pagina": 22,
+   "partido": "junts",
+   "resumen": "Denunciar el doble rasero de la UE con España frente a Polonia y Hungría"
+  },
+  {
+   "cita": "Exigirem el compliment de les resolucions de Nacions Unides i les sentències del TJUE en relació al Sàhara que estableixen el respecte del seu dret d’autodeterminació",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-6",
+   "pagina": 29,
+   "partido": "junts",
+   "resumen": "Exigir cumplimiento de resoluciones de la ONU y sentencias del TJUE sobre el Sáhara"
+  },
+  {
+   "cita": "Declarem el nostre suport per Ucraïna enfront la invasió il·legal russa i, congruentment, exigim que l’Estat espanyol compleixi els seus",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-7",
+   "pagina": 30,
+   "partido": "junts",
+   "resumen": "Apoyo a Ucrania ante la invasión rusa"
+  },
+  {
+   "cita": "Defensarem el reconeixement de Kosovo com a Estat sobirà membre de ple dret de la comunitat internacional i defensem la seva candidatura a formar part de la Unió Europea.",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-8",
+   "pagina": 31,
+   "partido": "junts",
+   "resumen": "Reconocer a Kosovo y apoyar su candidatura a la UE"
+  },
+  {
+   "cita": "que sigui el conseller responsable qui participi a les reunions del Consell de Ministres de la UE i del COREPER",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-9",
+   "pagina": 32,
+   "partido": "junts",
+   "resumen": "Que el consejero responsable participe en el Consejo de Ministros de la UE"
+  },
+  {
+   "cita": "Insistirem en el reconeixement dels diferents genocidis, per exemple l’armeni, el uigur, el roghinya i l’holodomor.",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-10",
+   "pagina": 30,
+   "partido": "junts",
+   "resumen": "Reconocimiento de genocidios (armenio, uigur, rohinyá, holodomor)"
+  },
+  {
+   "cita": "Proposarem la reducció a la meitat del pressupost del cos diplomàtic espanyol pel que fa referència a la despesa en immobles i despesa per a l’ús privat dels seus membres.",
+   "eleccion": "generales-2023",
+   "id": "junts-ue_exterior-11",
+   "pagina": 30,
+   "partido": "junts",
+   "resumen": "Reducir a la mitad el presupuesto del cuerpo diplomático en inmuebles y gastos privados"
+  },
+  {
+   "cita": "Adoptar frente al Banco Central Europeo (BCE) y las instituciones comunitarias una posición contraria y de exigencia de reversión del aumento de los tipos de interés",
+   "eleccion": "generales-2023",
+   "id": "bildu-ue_exterior-1",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Exigir al BCE y a la UE revertir la subida de tipos de interés"
+  },
+  {
+   "cita": "Rechazar la recuperación de las reglas fiscales para la contención de la inversión pública, impidiendo cualquier tipo de política de austeridad",
+   "eleccion": "generales-2023",
+   "id": "bildu-ue_exterior-2",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Rechazar la vuelta de las reglas fiscales europeas y la austeridad"
+  },
+  {
+   "cita": "Derogar la modificación del artículo 135 de la Constitución española ejecutada por el PP y el PSOE",
+   "eleccion": "generales-2023",
+   "id": "bildu-ue_exterior-3",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Derogar la reforma del artículo 135 de la Constitución"
+  },
+  {
+   "cita": "Impulsar el PERTE de economía social y cooperativa, poniendo la financiación europea a disposición de nuestro tejido cooperativo y social.",
+   "eleccion": "generales-2023",
+   "id": "bildu-ue_exterior-4",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Impulsar el PERTE de economía social y cooperativa con financiación europea"
+  },
+  {
+   "cita": "Trabajaremos por el establecimiento de corredores y vías seguras para todas las personas migrantes, comenzando por la reapertura de los pasos entre Irun y Hendaia",
+   "eleccion": "generales-2023",
+   "id": "bildu-ue_exterior-5",
+   "pagina": 11,
+   "partido": "bildu",
+   "resumen": "Corredores seguros para migrantes y reapertura de pasos Irun-Hendaia; fin de devoluciones en caliente"
+  },
+  {
+   "cita": "EAJ-PNV denuncia y rechaza el giro unilateral, histórico y contrario al Derecho Internacional del Gobierno español hacia el reconocimiento de la soberanía marroquí",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-1",
+   "pagina": 11,
+   "partido": "pnv",
+   "resumen": "Defender la autodeterminación del pueblo saharaui y rechazar el giro del Gobierno hacia Marruecos"
+  },
+  {
+   "cita": "profundizar y completar la participación efectiva y plena de Euskadi en las distintas formaciones del Consejo de la UE",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-2",
+   "pagina": 36,
+   "partido": "pnv",
+   "resumen": "Participación de Euskadi en las formaciones del Consejo de la UE"
+  },
+  {
+   "cita": "Impulsar que el Consejo Europeo mandate a la Comisión Europea la creación de una Macrorregión Atlántica Europea",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-3",
+   "pagina": 36,
+   "partido": "pnv",
+   "resumen": "Impulsar una Macrorregión Atlántica Europea"
+  },
+  {
+   "cita": "Resulta imprescindible que la UE siga adoptando, asegurando y preservando la unidad de acción, las medidas y las actuaciones necesarias para proteger y ayudar al pueblo ucraniano.",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-4",
+   "pagina": 35,
+   "partido": "pnv",
+   "resumen": "Apoyo a Ucrania y unidad de acción de la UE"
+  },
+  {
+   "cita": "Completar la Unión Bancaria (Tercer pilar), sistema de garantía de depósitos común o Fondo Europeo de garantía de depósitos",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-5",
+   "pagina": 36,
+   "partido": "pnv",
+   "resumen": "Completar la Unión Bancaria con garantía de depósitos común"
+  },
+  {
+   "cita": "impulsaremos la presencia y utilización del euskera, catalán y gallego en las instituciones comunitarias.",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-6",
+   "pagina": 36,
+   "partido": "pnv",
+   "resumen": "Impulsar el euskera, catalán y gallego en las instituciones europeas"
+  },
+  {
+   "cita": "reclama, por su naturaleza, dimensión y globalización, un tratamiento comunitario tanto en los países de origen como en los de tránsito y destino",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-7",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Política europea común de inmigración y asilo"
+  },
+  {
+   "cita": "Exigir el cumplimiento de los plazos en la consecución de la red básica de las redes Transeuropeas del Transporte (TEN-T).",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-8",
+   "pagina": 36,
+   "partido": "pnv",
+   "resumen": "Exigir el cumplimiento de plazos de la red TEN-T"
+  },
+  {
+   "cita": "EAJ-PNV defenderá en Europa que el ajuste fi scal a aplicar a partir de 2024 sea compatible con las necesidades de inversión para la transición ecológica y digital",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-9",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Excluir inversiones de transición ecológica y digital del ajuste fiscal europeo"
+  },
+  {
+   "cita": "impulsando un modelo de desarrollo global que garantice la justicia, la igualdad de oportunidades, la defensa de la infancia",
+   "eleccion": "generales-2023",
+   "id": "pnv-ue_exterior-10",
+   "pagina": 11,
+   "partido": "pnv",
+   "resumen": "Cooperación internacional con modelo de desarrollo global basado en derechos"
+  },
+  {
+   "cita": "defender a saída da OtAN e a disolución desta alianza militar do imperialismo.",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-1",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Salir de la OTAN y disolverla"
+  },
+  {
+   "cita": "Cesar decontado o envío de armamento a Ucraína (que non pode máis que axudar a prolongar este conflito) e reforzar o envío de material humanitario.",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-2",
+   "pagina": 66,
+   "partido": "bng",
+   "resumen": "Neutralidad activa en Ucrania, cesar el envío de armas y apoyar una salida negociada"
+  },
+  {
+   "cita": "Anular o compromiso do goberno español de aumentar o gasto militar até chegar a 2 % do PIB estatal",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-3",
+   "pagina": 66,
+   "partido": "bng",
+   "resumen": "Anular el compromiso de gasto militar del 2 % del PIB y destinarlo a gasto social"
+  },
+  {
+   "cita": "Anular o cambio de posición do goberno español a respecto do dereito á autodeterminación do pobo saharauí",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-4",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Revertir el giro sobre el Sáhara, condenar la ocupación marroquí y promover un referéndum"
+  },
+  {
+   "cita": "Condenar enerxicamente o Estado de Israel pola ocupación e colonialismo nos territorios ocupados da Palestina. Recoñecemento do Estado palestino.",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-5",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Condenar a Israel y reconocer el Estado palestino"
+  },
+  {
+   "cita": "Retirar as tropas do Estado español en misións exteriores que comporten a ocupación ou a agresión militar.",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-6",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Retirar tropas de misiones exteriores y cortar la venta de armas a regímenes autoritarios"
+  },
+  {
+   "cita": "Renegociar os acordos Schengen en favor dunha acción decidida en prol de políticas novas de migracións internacionais e de desenvolvemento.",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-7",
+   "pagina": 68,
+   "partido": "bng",
+   "resumen": "Renegociar Schengen y una política migratoria europea respetuosa con el asilo"
+  },
+  {
+   "cita": "Oporse a calquera tipo de tratado comercial internacional que vulnere a soberanía dos pobos e os dereitos sociais, laborais, ambientais",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-8",
+   "pagina": 67,
+   "partido": "bng",
+   "resumen": "Oponerse a tratados comerciales que vulneren soberanía y derechos"
+  },
+  {
+   "cita": "demandamos do Goberno do Estado a participación da Xunta de Galiza no sistema de cogobernanza dos Proxectos Estratéxicos para a Recuperación e a Transformación Económica PERTE",
+   "eleccion": "generales-2023",
+   "id": "bng-ue_exterior-9",
+   "pagina": 47,
+   "partido": "bng",
+   "resumen": "Participación de la Xunta en la gestión de los fondos europeos Next Generation (PERTE)"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "ue_exterior"
+}

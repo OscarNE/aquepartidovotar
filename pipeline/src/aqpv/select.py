@@ -14,7 +14,9 @@ primeras de la selección. Una sola regla para las tres longitudes:
    puntuación (en empate, la adoptada).
 3. Puntuación = (división + calidad + relevancia) / 3, las tres en [0, 1]:
    - división: en sus votaciones, media del bando menor entre sí y no, sobre la
-     mitad de los partidos con datos (1 = la votación parte a los partidos en dos);
+     mitad de los partidos con datos (1 = la votación parte a los partidos en dos). En
+     el banco de programas, cobertura: qué parte de los partidos con programa tienen
+     alguna propuesta citada en la pregunta;
    - calidad: (claridad + neutralidad + distinguibles + 5 si las respuestas son
      excluyentes y completas) / 20: lo que no descarta, resta;
    - relevancia: la de la nota / 5 (cuánto le importa a un votante corriente).
@@ -32,12 +34,16 @@ import json
 import os
 from collections import Counter
 
-from aqpv import packs
+from aqpv import banco, packs
 from aqpv.paths import DATA
 from aqpv.release import NIVELES, nivel
 from aqpv.stages import mejora
 
-OUT = DATA / "proposals" / "seleccion_preguntas"
+
+def out(ext: str):
+    return banco.actual().proposal("seleccion_preguntas", ext)
+
+
 PENALIZACION = (
     0.1  # por pregunta ya elegida que comparte un asunto (las puntuaciones van de ~0,5 a ~0,9)
 )
@@ -53,9 +59,14 @@ def division(votacion: dict) -> float:
 
 def evaluar(estado: dict, pack: dict, grupo: str, asuntos: list[str] | None = None) -> dict:
     q, rev, ronda = estado["pregunta"], estado["nota"], estado["ronda"]
-    votos = {v["votacion"]: v for v in pack.get("votaciones", [])}
-    ligadas = [votos[v] for v in q.get("votaciones", []) if v in votos]
-    div = sum(division(v) for v in ligadas) / len(ligadas) if ligadas else 0.0
+    b = banco.actual()
+    evs = {v[b.id_evidencia]: v for v in pack.get(b.evidencias, [])}
+    ligadas = [evs[v] for v in q.get(b.evidencias, []) if v in evs]
+    if b.evidencias == "votaciones":
+        div = sum(division(v) for v in ligadas) / len(ligadas) if ligadas else 0.0
+    else:  # programas: cuántos partidos con programa se pronuncian en lo que cita
+        con_programa = pack.get("con_programa") or []
+        div = len({v["partido"] for v in ligadas}) / len(con_programa) if con_programa else 0.0
     motivo = None
     tras = f" tras {ronda} reformulación(es)" if ronda else ""
     if rev is None:
@@ -64,7 +75,7 @@ def evaluar(estado: dict, pack: dict, grupo: str, asuntos: list[str] | None = No
         notas = ", ".join(f"{k} {rev[k]}" for k in ("claridad", "neutralidad", "distinguibles"))
         motivo = f"no apta ({notas}){tras}"
     elif not ligadas:
-        motivo = "sin votaciones en el pack"
+        motivo = f"sin {b.evidencias} del pack"
     if motivo and estado["adoptada"]:
         motivo = f"adoptada, pero {motivo}: edítala o déjala fuera"
     calidad = mejora.valor(rev) / 20 if rev else 0.0
@@ -130,7 +141,7 @@ def run() -> int:
         print("No hay notas: ejecuta `aqpv llm preguntas` (o `aqpv llm mejorar-preguntas`).")
         return 1
     grupos, asuntos = mejora.grupos(), mejora.asuntos()
-    pks = packs.load("preguntas")
+    pks = packs.load(banco.actual().pack)
     temas = [t["tema"] for t in packs.temas()]
     evals = [
         evaluar(e, pks.get(e["tema"], {}), grupos.get(qid, qid), asuntos.get(qid))
@@ -147,13 +158,13 @@ def run() -> int:
         "seleccion": [e["id"] for e in elegidas],
         "evaluaciones": sorted(evals, key=lambda e: e["id"]),
     }
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    tmp = OUT.with_suffix(".json.tmp")
+    out(".json").parent.mkdir(parents=True, exist_ok=True)
+    tmp = out(".json.tmp")
     tmp.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
-    os.replace(tmp, OUT.with_suffix(".json"))
-    OUT.with_suffix(".md").write_text(render(result, estados))
+    os.replace(tmp, out(".json"))
+    out(".md").write_text(render(result, estados))
     n_temas = len({e["tema"] for e in elegidas})
-    md = OUT.with_suffix(".md").relative_to(DATA.parent)
+    md = out(".md").relative_to(DATA.parent)
     nuevas = sum(not e["adoptada"] for e in elegidas)
     print(f"{len(elegidas)} preguntas en {n_temas} temas ({nuevas} sin adoptar) -> {md}")
     for e in evals:

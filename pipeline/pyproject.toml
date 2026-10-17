@@ -8,6 +8,7 @@ dependencies = [
     "httpx>=0.28",
     "jsonschema>=4.26.0",
     "polars>=1.30",
+    "pypdf>=6.21.0",
 ]
 
 [project.scripts]

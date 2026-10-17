@@ -15,6 +15,8 @@ def cmd_fetch(args: argparse.Namespace) -> int:
 
     if args.source == "iniciativas":
         return fetch_iniciativas(args)
+    if args.source == "programas":
+        return fetch_programas()
     http = Http()
     try:
         with RawStore("congreso") as store:
@@ -27,6 +29,19 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                 f"{s['dias']} días, {s['votaciones']} votaciones; "
                 f"descargadas ahora: {s['votaciones_nuevas']} votaciones, {s['dias_nuevos']} días."
             )
+    finally:
+        http.close()
+    return 0
+
+
+def fetch_programas() -> int:
+    from aqpv.sources import programas
+
+    http = Http(min_interval=1.0)
+    try:
+        with RawStore("programas") as store:
+            for k, estado in programas.fetch(store, http).items():
+                print(f"  {k}: {estado}")
     finally:
         http.close()
     return 0
@@ -54,9 +69,10 @@ def fetch_iniciativas(args: argparse.Namespace) -> int:
 
 
 def cmd_clean(args: argparse.Namespace) -> int:
-    from aqpv.clean import congreso, iniciativas
+    from aqpv.clean import congreso, iniciativas, programas
 
-    return {"congreso": congreso.run, "iniciativas": iniciativas.run}[args.source]()
+    runs = {"congreso": congreso.run, "iniciativas": iniciativas.run, "programas": programas.run}
+    return runs[args.source]()
 
 
 def cmd_status(args: argparse.Namespace) -> int:
@@ -71,7 +87,14 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 
 def cmd_llm(args: argparse.Namespace) -> int:
-    from aqpv.stages import efectos, mejora, preguntas, puntos_iniciativas, temas_votaciones
+    from aqpv.stages import (
+        efectos,
+        mejora,
+        posiciones,
+        preguntas,
+        puntos_iniciativas,
+        temas_votaciones,
+    )
 
     stages = {
         "temas-votaciones": temas_votaciones.run,
@@ -79,11 +102,13 @@ def cmd_llm(args: argparse.Namespace) -> int:
         "preguntas": preguntas.run,
         "mejorar-preguntas": mejora.run,
         "efectos": efectos.run,
+        "posiciones-programas": posiciones.run,
     }
     batch = args.batch_size or {
         "temas-votaciones": 20,
         "puntos-iniciativas": 3,
         "mejorar-preguntas": 10,
+        "posiciones-programas": posiciones.TEMAS_POR_LLAMADA,
     }.get(args.stage, 1)
     from aqpv import llm
 
@@ -162,16 +187,16 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     f = sub.add_parser("fetch", help="descarga a data/raw (idempotente)")
-    f.add_argument("source", choices=["congreso", "iniciativas"])
+    f.add_argument("source", choices=["congreso", "iniciativas", "programas"])
     f.add_argument("--leg", default="XV", help="legislatura en romanos (por defecto XV)")
     f.set_defaults(func=cmd_fetch)
 
     c = sub.add_parser("clean", help="data/raw -> data/clean (determinista)")
-    c.add_argument("source", choices=["congreso", "iniciativas"])
+    c.add_argument("source", choices=["congreso", "iniciativas", "programas"])
     c.set_defaults(func=cmd_clean)
 
     k = sub.add_parser("packs", help="contexto para el LLM -> data/packs (determinista)")
-    k.add_argument("kind", choices=["preguntas"])
+    k.add_argument("kind", choices=["preguntas", "programas"])
     k.set_defaults(func=cmd_packs)
 
     m = sub.add_parser("llm", help="etapas con claude -p -> data/proposals (con caché)")
@@ -183,9 +208,12 @@ def main(argv: list[str] | None = None) -> int:
             "preguntas",
             "mejorar-preguntas",
             "efectos",
+            "posiciones-programas",
         ],
     )
     m.add_argument("--model", help="sustituye al de pipeline/modelos.toml en esta ejecución")
+    m.add_argument("--test", choices=TESTS, default="votaciones",
+                   help="banco de preguntas (preguntas, mejorar-preguntas, efectos)")  # fmt: skip
     m.add_argument("--limit", type=int, help="como mucho N elementos (para probar)")
     m.add_argument("--jobs", type=int, default=4, help="llamadas en paralelo")
     m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")
@@ -199,6 +227,7 @@ def main(argv: list[str] | None = None) -> int:
 
     a = sub.add_parser("adopt", help="pasa una propuesta a data/curated/ (lo ejecuta una persona)")
     a.add_argument("id", nargs="?")
+    a.add_argument("--test", choices=TESTS, default="votaciones")
     a.add_argument("--seleccion", action="store_true",
                    help="adopta las nuevas de la selección y fija el orden del test")  # fmt: skip
     a.add_argument("--efectos", action="store_true", help="añade los efectos propuestos")
@@ -206,6 +235,7 @@ def main(argv: list[str] | None = None) -> int:
 
     se = sub.add_parser("select", help="selección determinista -> data/proposals/seleccion_*")
     se.add_argument("kind", choices=["preguntas"])
+    se.add_argument("--test", choices=TESTS, default="votaciones")
     se.set_defaults(func=cmd_select)
 
     rw = sub.add_parser("raw", help="empaqueta o restaura el contenido de data/raw")
@@ -221,6 +251,10 @@ def main(argv: list[str] | None = None) -> int:
     s.set_defaults(func=cmd_status)
 
     args = p.parse_args(argv)
+    if isinstance(getattr(args, "test", None), str):  # release usa --test como lista
+        from aqpv import banco
+
+        banco.usar(args.test)
     return args.func(args)
 
 

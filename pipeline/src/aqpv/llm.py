@@ -217,8 +217,11 @@ def call_claude(
     )
 
     async def correr(cwd: str) -> ResultMessage | None:
+        # Por fichero: un programa electoral entero no cabe en un argumento (128 KB).
+        fichero = Path(cwd) / "system.md"
+        fichero.write_text(system)
         options = ClaudeAgentOptions(
-            system_prompt=system,
+            system_prompt={"type": "file", "path": str(fichero)},
             tools=[],  # ninguna herramienta integrada
             mcp_servers={"aqpv": create_sdk_mcp_server("aqpv", "1.0.0", [entregar])},
             allowed_tools=[ENTREGAR],

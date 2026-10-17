@@ -3,3 +3,6 @@
 # 2023: cuando salgan los nuevos, cambia la descripción.
 titulo = "Según sus programas"
 descripcion = "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023."
+# Partidos que no salen en este test: sin programa propio en esta elección
+# (ver curated/programas.csv).
+partidos_fuera = ["podemos"]

@@ -157,3 +157,33 @@ def test_warns_about_answers_that_score_alike(curated):
     assert "vivienda: a y b puntúan casi igual" in build(curated).warnings
     efectos(curated, ["vivienda,a,x,2,estimada,,", "vivienda,a,y,-1,estimada,,"])
     assert not [w for w in build(curated).warnings if "casi igual" in w]
+
+
+def test_program_evidence_resolves_to_page_and_quote(curated, monkeypatch):
+    from aqpv import packs
+    from aqpv.sources import programas
+
+    monkeypatch.setattr(packs, "propuestas", lambda: {"x-vivienda-1": {
+        "id": "x-vivienda-1", "partido": "x", "eleccion": "generales-2023",
+        "resumen": "r", "cita": "Construiremos vivienda pública", "pagina": 7}})  # fmt: skip
+    monkeypatch.setattr(programas, "programas", lambda: [{
+        "partido": "x", "eleccion": "generales-2023", "url": "https://x/p.pdf",
+        "titulo": "Programa X", "nota": ""}])  # fmt: skip
+    efectos(
+        curated, ["vivienda,a,x,2,documentada,programa:x-vivienda-1,", "vivienda,a,y,0,estimada,,"]
+    )
+    (src,) = build(curated).quiz["questions"][0]["answers"][0]["evidence"]["x"]["sources"]
+    assert src == {
+        "type": "program",
+        "title": "Programa X, p. 7",
+        "url": "https://x/p.pdf#page=7",
+        "quote": "Construiremos vivienda pública",
+    }
+
+
+def test_parties_left_out_of_a_test(curated):
+    t = curated / "tests" / "votaciones" / "test.toml"
+    t.write_text(t.read_text() + 'partidos_fuera = ["y"]\n')
+    efectos(curated, ["vivienda,a,x,2,documentada,prog-x,"])
+    b = build(curated)
+    assert [p["id"] for p in b.quiz["parties"]] == ["x"] and b.problems == []

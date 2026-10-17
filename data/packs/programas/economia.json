@@ -1,0 +1,695 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Impuestos, gasto público, déficit, regulación de mercados, empresas",
+ "eleccion": "generales-2023",
+ "nombre": "Economía y fiscalidad",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "Corregiremos los efectos de la inflación en la tarifa del IRPF que supone una subida real de impuestos sobre la clase media. Reduciremos el IVA a la carne, pescados y conservas con carácter temporal.",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-1",
+   "pagina": 23,
+   "partido": "pp",
+   "resumen": "Aprobar un alivio fiscal inmediato: corregir el efecto de la inflación en la tarifa del IRPF y reducir temporalmente el IVA de carne, pescados y conservas"
+  },
+  {
+   "cita": "Eliminaremos el impuesto a las grandes fortunas, y simplificaremos el IRPF y el Impuesto sobre Sociedades para las pymes",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-2",
+   "pagina": 23,
+   "partido": "pp",
+   "resumen": "Eliminar el impuesto a las grandes fortunas y simplificar el IRPF y el Impuesto sobre Sociedades para las pymes"
+  },
+  {
+   "cita": "Incorporaremos el “ derecho al error ” en el ordenamiento tributario español, para minimizar las consecuencias de los errores que se puedan producir en las declaraciones de contribuyentes",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-3",
+   "pagina": 23,
+   "partido": "pp",
+   "resumen": "Establecer un Estatuto del Contribuyente con \"derecho al error\" y reformar los Tribunales Económico-Administrativos"
+  },
+  {
+   "cita": "Nos comprometemos a implementar el principio de “una nueva norma, tres eliminadas”, asegurando que cada nueva ley o norma reemplace a varias existentes.",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-4",
+   "pagina": 15,
+   "partido": "pp",
+   "resumen": "Aplicar el principio \"una nueva norma, tres eliminadas\" y exigir memoria de impacto económico en cada ley"
+  },
+  {
+   "cita": "El sistema general de autorización de las actividades económicas ligadas a las pymes será el de declaración responsable o comunicación previa",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-5",
+   "pagina": 15,
+   "partido": "pp",
+   "resumen": "Sustituir licencias por declaración responsable y ampliar el silencio positivo en trámites de actividad económica"
+  },
+  {
+   "cita": "HAREMOS AL INICIO DE LA LEGISLATURA UNA PROFUNDA REVISIÓN CON LA IGAE DE LA SITUACIÓN REAL DE LAS CUENTAS PÚBLICAS",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-6",
+   "pagina": 23,
+   "partido": "pp",
+   "resumen": "Revisar con la IGAE el estado real de las cuentas públicas al inicio de la legislatura"
+  },
+  {
+   "cita": "mejoraremos el régimen fiscal para nuevos residentes, ofreciendo incentivos fiscales atractivos y competitivos a nivel global.",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-7",
+   "pagina": 23,
+   "partido": "pp",
+   "resumen": "Mejorar el régimen fiscal para nuevos residentes con incentivos competitivos"
+  },
+  {
+   "cita": "INTENSIFICAREMOS EL PROCESO DE CONTRATACIÓN CENTRALIZADA EN LA ADMINISTRACIÓN COMO HERRAMIENTA DE AHORRO DE COSTES.",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-8",
+   "pagina": 24,
+   "partido": "pp",
+   "resumen": "Aumentar la contratación pública centralizada como ahorro, con lotes accesibles a pymes"
+  },
+  {
+   "cita": "con el objetivo de incrementar hasta el 20% del PIB el peso de la industria española.",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-9",
+   "pagina": 26,
+   "partido": "pp",
+   "resumen": "Elevar al 20 % del PIB el peso de la industria mediante una Estrategia Nacional de Reindustrialización"
+  },
+  {
+   "cita": "Haremos que las obligaciones fiscales y laborales, que desincentivan el crecimiento al superar ciertos umbrales, se implementen de manera diferida o a través de moratorias.",
+   "eleccion": "generales-2023",
+   "id": "pp-economia-10",
+   "pagina": 15,
+   "partido": "pp",
+   "resumen": "Suavizar los umbrales fiscales y laborales que frenan el crecimiento de las empresas"
+  },
+  {
+   "cita": "Promover un Pacto de Estado contra el Fraude Fiscal. Consensuaremos con todas las fuerzas políticas, agentes sociales y profesionales del ámbito fiscal un plan de acción contra el fraude, la evasión y la elusión fiscal.",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-1",
+   "pagina": 38,
+   "partido": "psoe",
+   "resumen": "Promover un Pacto de Estado contra el Fraude Fiscal y reforzar la Agencia Tributaria"
+  },
+  {
+   "cita": "Seguiremos en la senda de consolidación fiscal y sostenibilidad de las cuentas públicas, reduciendo el déficit estructural y luchando contra el fraude y la economía sumergida para incrementar los ingresos sin aumentar, con carácter general, los impuestos",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-2",
+   "pagina": 24,
+   "partido": "psoe",
+   "resumen": "Consolidación fiscal reduciendo el déficit estructural y luchando contra el fraude, sin subir impuestos con carácter general"
+  },
+  {
+   "cita": "Evaluaremos la prórroga y ajustes de los gravámenes temporales sobre la banca y energéticas, para que ambos sectores sigan contribuyendo a la justicia fiscal y al sostenimiento del Estado de bienestar.",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-3",
+   "pagina": 39,
+   "partido": "psoe",
+   "resumen": "Evaluar la prórroga de los gravámenes temporales a banca y energéticas y del impuesto a las grandes fortunas"
+  },
+  {
+   "cita": "Continuaremos impulsando a nivel internacional y en la Unión Europea el establecimiento de una tributación mínima suficiente en el Impuesto sobre Sociedades",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-4",
+   "pagina": 39,
+   "partido": "psoe",
+   "resumen": "Impulsar una tributación mínima en Sociedades a nivel internacional y de la UE"
+  },
+  {
+   "cita": "Una fiscalidad verde bajo la premisa de “quien contamina paga”, que irá acompañada de medidas compensatorias",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-5",
+   "pagina": 39,
+   "partido": "psoe",
+   "resumen": "Avanzar en fiscalidad verde bajo el principio 'quien contamina paga' con medidas compensatorias"
+  },
+  {
+   "cita": "Desarrollar una reforma fiscal orientada a las familias coordinada con la política de gasto social. Para ello mejoraremos los incentivos por hijo y por dependencia y cuidados tanto en el IRPF",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-6",
+   "pagina": 38,
+   "partido": "psoe",
+   "resumen": "Mejorar incentivos por hijo y dependencia en el IRPF y la fiscalidad de autónomos y pymes"
+  },
+  {
+   "cita": "Crearemos el Consejo Nacional por la Productividad para profundizar en el análisis y estimación del impacto sobre la productividad",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-7",
+   "pagina": 27,
+   "partido": "psoe",
+   "resumen": "Crear el Consejo Nacional por la Productividad"
+  },
+  {
+   "cita": "Pondremos en marcha la Autoridad de Defensa del Cliente Financiero para proteger a l a ciudadanía, en cuanto clientes financie ros",
+   "eleccion": "generales-2023",
+   "id": "psoe-economia-8",
+   "pagina": 33,
+   "partido": "psoe",
+   "resumen": "Crear una Autoridad de Defensa del Cliente Financiero y eliminar comisiones por retirar efectivo en ventanilla"
+  },
+  {
+   "cita": "a un tipo único reducido del 15% a aplicar sobre bases imponibles inferiores a 70.000 euros",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-1",
+   "pagina": 75,
+   "partido": "vox",
+   "resumen": "Fijar el IRPF en un tipo único del 15% hasta 70.000 euros y del 25% por encima, con exención de 22.000 euros de rentas del trabajo"
+  },
+  {
+   "cita": "simplificación del Impuesto sobre Sociedades para favorecer el crecimiento de nuestras empresas",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-2",
+   "pagina": 77,
+   "partido": "vox",
+   "resumen": "Reducir el Impuesto de Sociedades progresivamente hasta el 15%"
+  },
+  {
+   "cita": "Suprimiremos el Impuesto sobre el Patrimonio, el Im",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-3",
+   "pagina": 77,
+   "partido": "vox",
+   "resumen": "Suprimir los impuestos de Patrimonio, Sucesiones y Donaciones y plusvalías municipales"
+  },
+  {
+   "cita": "Revertiremos la subida de IVA realizada en 2012 , la mayor subida del IVA del mundo que fue perpetrada por el PP , pasando de nuevo el tipo reducido al 8% y el tipo general al 18%.",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-4",
+   "pagina": 76,
+   "partido": "vox",
+   "resumen": "Revertir la subida del IVA de 2012: reducido al 8% y general al 18%"
+  },
+  {
+   "cita": "elaboraremos presupuestos de base 0, marcando como objetivo la eliminación progresiva del déficit y de la deuda pública",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-5",
+   "pagina": 74,
+   "partido": "vox",
+   "resumen": "Elaborar presupuestos de base cero con eliminación progresiva del déficit y la deuda"
+  },
+  {
+   "cita": "Eliminaremos todo tipo de coste público (tasas e impuestos) y minimizaremos los trámites para la constitución y puesta en marcha de una empresa",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-6",
+   "pagina": 74,
+   "partido": "vox",
+   "resumen": "Eliminar tasas e impuestos y minimizar trámites para constituir una empresa"
+  },
+  {
+   "cita": "Acabaremos con las subvenciones a los sindicatos, partidos políticos y patronal.",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-7",
+   "pagina": 83,
+   "partido": "vox",
+   "resumen": "Eliminar subvenciones a sindicatos, partidos y patronal"
+  },
+  {
+   "cita": "la gestión y recaudación de todos los tributos estatales, cedidos o no, se realizará por la AEAT, poniendo fin a la proliferación de Agencias tributarias regionales",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-8",
+   "pagina": 78,
+   "partido": "vox",
+   "resumen": "Gestionar todos los tributos por la AEAT, acabando con las agencias tributarias regionales"
+  },
+  {
+   "cita": "Acometeremos una revisión sistemática y minuciosa de las Administraciones Públicas, dirigida a racionalizar su estruc",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-9",
+   "pagina": 82,
+   "partido": "vox",
+   "resumen": "Racionalizar la Administración y eliminar organismos innecesarios y gasto de Agenda 2030"
+  },
+  {
+   "cita": "oponiéndonos a la eliminación del dinero en efectivo. Además, no obligaremos a las pequeñas empresas a aceptar pagos electrónicos.",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-10",
+   "pagina": 85,
+   "partido": "vox",
+   "resumen": "Oponerse a la eliminación del dinero en efectivo"
+  },
+  {
+   "cita": "Reduciremos el exceso de legislación de las actividades económicas que actúan como barreras de entrada",
+   "eleccion": "generales-2023",
+   "id": "vox-economia-11",
+   "pagina": 85,
+   "partido": "vox",
+   "resumen": "Reducir el exceso de legislación económica que frena a nuevos empresarios y autónomos"
+  },
+  {
+   "cita": "Implementaremos un impuesto a las grandes fortunas de forma permanente, reforzando además su progresividad, hasta llegar a tipos impositivos de al menos el 4% para los patrimonios más elevados.",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-1",
+   "pagina": 16,
+   "partido": "sumar",
+   "resumen": "Impuesto permanente a las grandes fortunas con tipos de al menos el 4% para los patrimonios más elevados, y mínimo estatal en sucesiones y donaciones."
+  },
+  {
+   "cita": "Como medida inmediata se debe hacer efectivo el tipo del 15% sobre los beneficios de la empresa",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-2",
+   "pagina": 16,
+   "partido": "sumar",
+   "resumen": "Reformar el impuesto de sociedades para que ninguna empresa tribute por debajo del 15% y limitar deducciones y exenciones."
+  },
+  {
+   "cita": "del 45% marginal actual se subirá por tramos hasta llegar al 52% para rentas a partir de 300.000€.",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-3",
+   "pagina": 17,
+   "partido": "sumar",
+   "resumen": "Subir el IRPF a rentas altas hasta el 52% desde 300.000 € y acercar la tributación del ahorro a la del trabajo (hasta al menos el 30%)."
+  },
+  {
+   "cita": "Eliminaremos los privilegios de las sociedades de inversión de capital variable (SICAV, que disfrutan de gravamen del 1%)",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-4",
+   "pagina": 16,
+   "partido": "sumar",
+   "resumen": "Eliminar los privilegios fiscales de SICAV y SOCIMI."
+  },
+  {
+   "cita": "Mantendremos los impuestos extraordinarios sobre las empresas energéticas y financieras mientras se aprueba e implementa completamente la reforma integral del impuesto de sociedades.",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-5",
+   "pagina": 16,
+   "partido": "sumar",
+   "resumen": "Mantener los impuestos extraordinarios a empresas energéticas y financieras hasta completar la reforma del impuesto de sociedades."
+  },
+  {
+   "cita": "Es necesario reformar la ley en vigor, diseñada para institucionalizar la austeridad en España.",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-6",
+   "pagina": 19,
+   "partido": "sumar",
+   "resumen": "Reformar la Ley de Estabilidad Presupuestaria, que consideran diseñada para institucionalizar la austeridad, para permitir inversión pública."
+  },
+  {
+   "cita": "Crearemos el Banco de Inversión para la Nueva Economía (BINE), un ente público de inversión",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-7",
+   "pagina": 11,
+   "partido": "sumar",
+   "resumen": "Crear el Banco de Inversión para la Nueva Economía (BINE) y convertir la SEPI en una Agencia Industrial Pública."
+  },
+  {
+   "cita": "Se creará una empresa pública de energía que incluya la gestión de las centrales hidroeléctricas, propiedad del Estado",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-8",
+   "pagina": 13,
+   "partido": "sumar",
+   "resumen": "Reformar el mercado eléctrico mayorista, separar distribución de generación y comercialización y crear una empresa pública de energía."
+  },
+  {
+   "cita": "se establecerá un mecanismo para vincular los intereses de los depósitos a los intereses de los préstamos.",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-9",
+   "pagina": 13,
+   "partido": "sumar",
+   "resumen": "Regular rendimientos de depósitos y limitar comisiones bancarias; recuperar servicios financieros en Correos como banca pública."
+  },
+  {
+   "cita": "implantación de un impuesto a las bebidas azucaradas y a los alimentos ultraprocesados no saludables",
+   "eleccion": "generales-2023",
+   "id": "sumar-economia-10",
+   "pagina": 17,
+   "partido": "sumar",
+   "resumen": "Impuesto a bebidas azucaradas y ultraprocesados dentro de un plan de fiscalidad saludable."
+  },
+  {
+   "cita": "Esquerra aposta per convertir els impostos extraordinaris a la banca i les empreses energètiques en figures permanents i que, conseqüentment, un 50% del recaptat es transfereix directament a les comunitats autònomes",
+   "eleccion": "generales-2023",
+   "id": "erc-economia-1",
+   "pagina": 70,
+   "partido": "erc",
+   "resumen": "Convertir en permanentes los impuestos extraordinarios a banca y energéticas, transfiriendo el 50% a las comunidades autónomas"
+  },
+  {
+   "cita": "Revisar el funcionament de l’impost de societats per a garantir un tipus mínim sobre beneficis del 15% per a grans empreses.",
+   "eleccion": "generales-2023",
+   "id": "erc-economia-2",
+   "pagina": 71,
+   "partido": "erc",
+   "resumen": "Garantizar un tipo mínimo del 15% en el impuesto de sociedades para grandes empresas"
+  },
+  {
+   "cita": "es proposa incrementar els tipus aplicats a les rendes del capital així com crear nous trams addicionals per a les rendes més altes.",
+   "eleccion": "generales-2023",
+   "id": "erc-economia-3",
+   "pagina": 70,
+   "partido": "erc",
+   "resumen": "Subir los tipos a las rentas del capital y crear nuevos tramos para las rentas más altas"
+  },
+  {
+   "cita": "Exigir un fons específic de compensació de les infraestructures pressupostades i no executades a Catalunya, que inclogui l’import pressupostat i no executat de 2014 fins a 2022.",
+   "eleccion": "generales-2023",
+   "id": "erc-economia-4",
+   "pagina": 65,
+   "partido": "erc",
+   "resumen": "Exigir un fondo de compensación por infraestructuras presupuestadas y no ejecutadas"
+  },
+  {
+   "cita": "Impulsar una nova distribució del marge de dèficit que tingui en compte la participació en la despesa associada a l’Estat del Benestar.",
+   "eleccion": "generales-2023",
+   "id": "erc-economia-5",
+   "pagina": 69,
+   "partido": "erc",
+   "resumen": "Nueva distribución del margen de déficit a favor del gasto de bienestar"
+  },
+  {
+   "cita": "Revisar el tipus d’IVA dels béns de luxe, especialment aquells més contaminats com iots i jets privats",
+   "eleccion": "generales-2023",
+   "id": "erc-economia-6",
+   "pagina": 71,
+   "partido": "erc",
+   "resumen": "Revisar el IVA de bienes de lujo como yates y jets privados"
+  },
+  {
+   "cita": "Derogarem la Llei d’Unitat de mercat.",
+   "eleccion": "generales-2023",
+   "id": "erc-economia-7",
+   "pagina": 72,
+   "partido": "erc",
+   "resumen": "Derogar la Ley de Unidad de Mercado"
+  },
+  {
+   "cita": "Proposem la condonació del FLA.",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-1",
+   "pagina": 36,
+   "partido": "junts",
+   "resumen": "Condonar el deuda de Catalunya con el FLA, por considerarla una mínima parte del deuda histórica del Estado con Catalunya."
+  },
+  {
+   "cita": "Pel que fa al tipus nominal de l’impost sobre societats per a les pimes ha de baixar del 25 % al 20 %",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-2",
+   "pagina": 58,
+   "partido": "junts",
+   "resumen": "Bajar el tipo nominal del impuesto de sociedades para las pymes del 25 % al 20 %."
+  },
+  {
+   "cita": "La Generalitat ha de tenir la titularitat de tots els impostos suportats a Catalunya",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-3",
+   "pagina": 57,
+   "partido": "junts",
+   "resumen": "Que la Generalitat tenga la titularidad de todos los impuestos soportados en Catalunya y que la Agencia Tributaria de Catalunya los recaude, gestione e inspeccione."
+  },
+  {
+   "cita": "Incorporar la variable “cost de la vida” en el càlcul de les necessitats de recursos de cada territori.",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-4",
+   "pagina": 35,
+   "partido": "junts",
+   "resumen": "Reformar el sistema de financiación aplicando el principio de ordinalidad, compensando la insuficiencia desde 2014 e incorporando el coste de la vida."
+  },
+  {
+   "cita": "L’Estat ha d’invertir a Catalunya en funció del pes del PIB català respecte del PIB estatal (al voltant del 19%)",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-5",
+   "pagina": 38,
+   "partido": "junts",
+   "resumen": "Que la inversión del Estado en Catalunya se sitúe entre el peso de la población (16 %) y el del PIB (19 %), con compensaciones si no se ejecuta lo presupuestado."
+  },
+  {
+   "cita": "som partidaris de l’articulació de l’anomenada “taxa Google” o taxa digital",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-6",
+   "pagina": 59,
+   "partido": "junts",
+   "resumen": "Aplicar la normativa BEPS de la OCDE y crear una tasa digital sobre grandes tecnológicas, preferentemente a escala UE."
+  },
+  {
+   "cita": "Derogar la llei d’unitat de mercat.",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-7",
+   "pagina": 54,
+   "partido": "junts",
+   "resumen": "Derogar la ley de unidad de mercado."
+  },
+  {
+   "cita": "Incrementar la inversió pública en R+D en un 10% anual amb un primer objectiu: destinar-hi, com a mínim, el 3% del PIB al final de la legislatura",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-8",
+   "pagina": 54,
+   "partido": "junts",
+   "resumen": "Incrementar la inversión pública en I+D un 10 % anual hasta alcanzar el 3 % del PIB."
+  },
+  {
+   "cita": "Reduir l'IVA del 10% al 4% en tots els productes alimentaris per rebaixar la tensió inflacionària",
+   "eleccion": "generales-2023",
+   "id": "junts-economia-9",
+   "pagina": 78,
+   "partido": "junts",
+   "resumen": "Reducir el IVA de los alimentos del 10 % al 4 % y bajar el de servicios funerarios, peluquería y deporte."
+  },
+  {
+   "cita": "Aumentar la carga impositiva y convertir en permanentes los impuestos a la banca, energéticas y grandes fortunas, respetando la competencia y capacidad de nuestras haciendas forales",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-1",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Aumentar la carga impositiva y hacer permanentes los impuestos a la banca, energéticas y grandes fortunas, respetando la gestión de las haciendas forales"
+  },
+  {
+   "cita": "Aprobar un impuesto especial sobre los beneficios de grandes cadenas distribuidoras alimentarias.",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-2",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Crear un impuesto especial sobre los beneficios de las grandes cadenas distribuidoras alimentarias"
+  },
+  {
+   "cita": "Rechazar la recuperación de las reglas fiscales para la contención de la inversión pública, impidiendo cualquier tipo de política de austeridad que conlleve recortes sociales o de servicios públicos.",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-3",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Rechazar la vuelta de las reglas fiscales y cualquier austeridad que recorte servicios públicos"
+  },
+  {
+   "cita": "Derogar la modificación del artículo 135 de la Constitución española ejecutada por el PP y el PSOE, que prioriza el pago de la deuda sobre la inversión pública y social.",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-4",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Derogar la reforma del artículo 135 de la Constitución que prioriza el pago de la deuda"
+  },
+  {
+   "cita": "Adoptar frente al Banco Central Europeo (BCE) y las instituciones comunitarias una posición contraria y de exigencia de reversión del aumento de los tipos de interés adoptada desde julio de 2022.",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-5",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Exigir al BCE la reversión de la subida de tipos de interés desde julio de 2022"
+  },
+  {
+   "cita": "se incluirán y establecerán por ley las medidas de obligatoriedad de devolución de las ayudas públicas obtenidas por las empresas que deslocalicen la producción",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-6",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Nueva Ley de Industria centrada en pymes e I+D+i, con devolución obligatoria de ayudas públicas si se deslocaliza"
+  },
+  {
+   "cita": "Impulsar el PERTE de economía social y cooperativa, poniendo la financiación europea a disposición de nuestro tejido cooperativo y social.",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-7",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Impulsar el PERTE de economía social y cooperativa"
+  },
+  {
+   "cita": "Impulsar y facilitar mediante los cambios legislativos correspondientes la creación de empresas públicas de comercialización de electricidad en todas las escalas institucionales.",
+   "eleccion": "generales-2023",
+   "id": "bildu-economia-8",
+   "pagina": 9,
+   "partido": "bildu",
+   "resumen": "Crear empresas públicas de comercialización eléctrica en todas las escalas institucionales"
+  },
+  {
+   "cita": "es imprescindible que los Territorios Históricos del País Vasco y Navarra sean capaces de modular la mayor parte de las/uni00A0fi guras que integran sus sistemas tributarios.",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-1",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Respetar el Concierto Económico: que los Territorios Históricos puedan modular la mayor parte de las figuras de un futuro sistema tributario progresivo e incorporar las nuevas figuras estatales."
+  },
+  {
+   "cita": "deberían incluirse en una reforma tributaria y tramitarse como impuestos, y no como la fi gura de prestaciones patri-",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-2",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Tramitar como impuestos, y no como prestaciones patrimoniales no tributarias, los gravámenes extraordinarios a energéticas y banca, para poder concertarlos."
+  },
+  {
+   "cita": "propondremos una revisión del listado de bienes y servicios como de los tipos general, reducido y superreducido, para abordar esta problemática y evitar inequidades.",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-3",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Revisar el listado de bienes y servicios y los tipos general, reducido y superreducido del IVA para reducir inequidades, y reclamar capacidad de regulación para las instituciones vascas."
+  },
+  {
+   "cita": "EAJ-PNV defenderá en Europa que el ajuste fi scal a aplicar a partir de 2024 sea compatible con las necesidades de inversión para la transición ecológica y digital",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-4",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Defender en Europa que el ajuste fiscal desde 2024 sea compatible con la inversión en transición ecológica y digital, excluyéndola del cómputo del gasto o dándole flexibilidad."
+  },
+  {
+   "cita": "EAJ-PNV defenderá modifi car la Ley de Estabilidad Presupuestaria y Sostenibilidad Financiera para aplicarla, atendiendo a la situación de partida de las fi nanzas públicas de las CC.AA. y ayuntamientos",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-5",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Modificar la Ley de Estabilidad Presupuestaria para fijar sendas de déficit diferenciadas por administración, negociadas bilateralmente."
+  },
+  {
+   "cita": "Lucha contra el fraude y la evasión fi scal para lograr una mayor equidad y justicia social en el reparto de cargas, facilitando elementos de cooperación de las distintas Haciendas del Estado.",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-6",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Luchar contra el fraude y la evasión fiscal y combatir la economía sumergida."
+  },
+  {
+   "cita": "Fomentar un mecanismo jurídico efi caz y estable para la revisión de los precios en los contratos públicos",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-7",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Crear un mecanismo estable de revisión de precios en los contratos públicos, incluidas situaciones sobrevenidas como la guerra de Ucrania."
+  },
+  {
+   "cita": "Impulsar la regulación del derecho al olvido oncológico para garantizar a las personas que han superado un cáncer que las entidades fi nancieras y aseguradoras no tengan su historial médico",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-8",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Regular el derecho al olvido oncológico en préstamos y seguros."
+  },
+  {
+   "cita": "Retomar la creación de la Autoridad Administrativa Independiente de Defensa del Cliente Financiero para facilitar a la ciudadanía y a las pymes un medio alternativo de procedimiento judicial ágil",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-9",
+   "pagina": 18,
+   "partido": "pnv",
+   "resumen": "Recrear la Autoridad Administrativa Independiente de Defensa del Cliente Financiero."
+  },
+  {
+   "cita": "mientras persista el contexto de alza de tipos y de alta infl ación, mediante transferencias de renta a las familias más vulnerables.",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-10",
+   "pagina": 18,
+   "partido": "pnv",
+   "resumen": "Mantener ayudas focalizadas y transferencias de renta a las familias más vulnerables mientras persistan la inflación y los tipos altos."
+  },
+  {
+   "cita": "Impulsar la puesta en marcha de nuevas fórmulas de ejecución de fondos, como los PERTE Regionales o los proyectos tractores de carácter territorial",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-11",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Agilizar los fondos Next Generation: menos burocracia, PERTE regionales y cogestión con las comunidades autónomas."
+  },
+  {
+   "cita": "Regulación de los lobbies, estableciendo medidas/uni00A0efectivas para la máxima transparencia de su actividad",
+   "eleccion": "generales-2023",
+   "id": "pnv-economia-12",
+   "pagina": 13,
+   "partido": "pnv",
+   "resumen": "Regular los lobbies con máxima transparencia y no operar con paraísos fiscales."
+  },
+  {
+   "cita": "Un novo modelo de financiamento baseado no concerto económico e na bilateralidade co Estado. trátase de que a Galiza recade todos os impostos e teña capacidade para decidir como os inviste",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-1",
+   "pagina": 11,
+   "partido": "bng",
+   "resumen": "Nuevo modelo de financiación basado en el concierto económico y la bilateralidad, con Hacienda Galega que recaude todos los impuestos"
+  },
+  {
+   "cita": "Estabelecer distintos tipos de gravame en función da natureza dos rendementos, minorando a tributación polos ingresos do traballo e aumentando a correspondente aos derivados do capital.",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-2",
+   "pagina": 39,
+   "partido": "bng",
+   "resumen": "Mayor progresividad del IRPF, gravando menos el trabajo y más el capital"
+  },
+  {
+   "cita": "As empresas que exercen a súa actividade de explotación na Galiza e sitúan o seu domicilio social",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-3",
+   "pagina": 39,
+   "partido": "bng",
+   "resumen": "Que las empresas que operan en Galicia con domicilio fuera tributen aquí por Sociedades"
+  },
+  {
+   "cita": "Estabelecer a rebaixa permanente do IVE de produtos de alimentación básica, produtos do mar, elementos de hixiene persoal e feminina, transporte público de pasaxeiros",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-4",
+   "pagina": 40,
+   "partido": "bng",
+   "resumen": "Rebaja permanente del IVA en alimentación básica, productos del mar, transporte público y otros bienes esenciales"
+  },
+  {
+   "cita": "Estabelecer a permanencia dos impostos específicos",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-5",
+   "pagina": 40,
+   "partido": "bng",
+   "resumen": "Mantener los impuestos a banca, grandes energéticas y grandes fortunas, aumentando su progresividad y traspasando su gestión"
+  },
+  {
+   "cita": "Prohibir a contratación e a recepción de axudas públicas ás empresas que posúen, directa ou indirectamente, sociedades domiciliadas en paraísos fiscais sen actividade económica real xustificativa.",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-6",
+   "pagina": 41,
+   "partido": "bng",
+   "resumen": "Prohibir contratos y ayudas públicas a empresas con sociedades en paraísos fiscales sin actividad real"
+  },
+  {
+   "cita": "A oposición á deslocalización e ao fechamento da actividade indus trial, o estabelecemento da obriga de devolver as axudas públicas, as subvencións ou as bonificacións por aquelas empresas que deslocalizaron a súa produción.",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-7",
+   "pagina": 42,
+   "partido": "bng",
+   "resumen": "Obligar a devolver ayudas a empresas que deslocalicen y planificar la reindustrialización"
+  },
+  {
+   "cita": "Anular o compromiso do goberno español de aumentar o gasto militar até chegar a 2 % do PIB estatal, de maneira que se destinen ditos fondos ao incremento de diferentes",
+   "eleccion": "generales-2023",
+   "id": "bng-economia-8",
+   "pagina": 66,
+   "partido": "bng",
+   "resumen": "Reducir el gasto militar y destinarlo a gasto social"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "economia"
+}

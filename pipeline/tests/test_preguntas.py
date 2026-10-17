@@ -1,5 +1,6 @@
 import tomllib
 
+from aqpv import banco
 from aqpv.stages import preguntas as P
 
 PACK = {"tema": "vivienda", "votaciones": [{"votacion": "v1"}, {"votacion": "v2"}]}
@@ -32,9 +33,9 @@ def test_validate_ok_and_errors():
 
 def test_adopt_writes_valid_toml_and_never_overwrites(tmp_path, monkeypatch):
     (tmp_path / "preguntas").mkdir()
-    monkeypatch.setattr(P, "TEST", tmp_path)
+    monkeypatch.setattr(banco, "_actual", banco.en(tmp_path))
     monkeypatch.setattr(P, "DATA", tmp_path)
-    monkeypatch.setattr(P, "REVIEW", tmp_path / "review.md")
+    monkeypatch.setattr(P, "review", lambda: tmp_path / "review.md")
     monkeypatch.setattr(P, "render_review", lambda: "")
     rec = {"id": "vivienda", "model": "m", "prompt_sha": "abc"}
     monkeypatch.setattr(P, "candidatas", lambda: {"vivienda-alquiler": (q(), rec)})

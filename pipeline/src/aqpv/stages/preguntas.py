@@ -31,12 +31,10 @@ import re
 import tomllib
 from pathlib import Path
 
-from aqpv import llm, packs
-from aqpv.paths import DATA, test_dir
+from aqpv import banco, llm, packs
+from aqpv.paths import DATA
 
-TEST = test_dir("votaciones")
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-REVIEW = DATA / "proposals" / "preguntas.md"
 N = 50  # preguntas del test más largo (release.NIVELES[-1])
 MAX_RONDAS = 4  # rondas por tema, contando la primera
 MAX_POR_RONDA = 4  # = maxItems del esquema
@@ -51,14 +49,20 @@ def ronda_de(item_id: str) -> int:
     return int(item_id.split(RONDA)[1]) if RONDA in item_id else 0
 
 
+def review() -> Path:
+    return banco.actual().proposal("preguntas", ".md")
+
+
 def adoptadas() -> list[dict]:
-    """Las preguntas de curated/tests/votaciones/preguntas/."""
-    return [tomllib.loads(p.read_text()) for p in sorted((TEST / "preguntas").glob("*.toml"))]
+    """Las preguntas de curated/tests/<test>/preguntas/."""
+    d = banco.actual().dir / "preguntas"
+    return [tomllib.loads(p.read_text()) for p in sorted(d.glob("*.toml"))]
 
 
 def validate(entrada: dict, salida: dict) -> str | None:
     errores = []
-    ids_pack = {v["votacion"] for v in entrada["votaciones"]}
+    b = banco.actual()
+    ids_pack = {v[b.id_evidencia] for v in entrada[b.evidencias]}
     vistos = set()
     for q in salida["preguntas"]:
         qid = q["id"]
@@ -71,8 +75,8 @@ def validate(entrada: dict, salida: dict) -> str | None:
         rids = [r["id"] for r in q["respuestas"]]
         if len(set(rids)) != len(rids) or not all(SLUG.match(r) for r in rids):
             errores.append(f"{qid}: ids de respuesta repetidos o no slug: {rids}")
-        if fuera := sorted(set(q["votaciones"]) - ids_pack):
-            errores.append(f"{qid}: votaciones que no están en el pack: {fuera}")
+        if fuera := sorted(set(q[b.evidencias]) - ids_pack):
+            errores.append(f"{qid}: {b.evidencias} que no están en el pack: {fuera}")
     return "; ".join(errores) or None
 
 
@@ -129,7 +133,7 @@ def plan(ronda: int, estados: dict[str, dict], temas: list[str]) -> dict[str, in
 def items(
     ronda: int, cuantas: dict[str, int], saturados: list[str] | None = None
 ) -> list[tuple[str, dict]]:
-    pks = packs.load("preguntas")
+    pks = packs.load(banco.actual().pack)
     originales = list(candidatas().values())
     out = []
     for t, k in sorted(cuantas.items()):
@@ -168,15 +172,16 @@ def items(
 def candidatas() -> dict[str, tuple[dict, dict]]:
     """id de pregunta -> (pregunta, registro de proposals)."""
     out = {}
-    for r in llm.Proposals("preguntas").records.values():
+    for r in llm.Proposals(banco.actual().etapa("preguntas")).records.values():
         for q in r["output"]["preguntas"]:
             out[q["id"]] = (q, r)
     return out
 
 
 def render_review() -> str:
-    pks = packs.load("preguntas")
-    adoptadas = {p.stem for p in (TEST / "preguntas").glob("*.toml")}
+    b = banco.actual()
+    pks = packs.load(b.pack)
+    adoptadas = {p.stem for p in (b.dir / "preguntas").glob("*.toml")}
     lines = [
         "# Preguntas candidatas",
         "",
@@ -189,8 +194,8 @@ def render_review() -> str:
     for e in actuales().values():
         por_tema.setdefault(e["tema"], []).append(e)
     for tema in sorted(por_tema):
-        pack = pks.get(tema, {"nombre": tema, "votaciones": [], "partidos": []})
-        votos = {v["votacion"]: v for v in pack["votaciones"]}
+        pack = pks.get(tema, {"nombre": tema, b.evidencias: [], "partidos": []})
+        evidencias = {v[b.id_evidencia]: v for v in pack[b.evidencias]}
         lines += [f"## {pack['nombre']}", ""]
         for e in sorted(por_tema[tema], key=lambda x: x["pregunta"]["id"]):
             q, r, nota = e["pregunta"], e["registro"], e["nota"]
@@ -217,19 +222,27 @@ def render_review() -> str:
                 lines += [resumen, ""]
             else:
                 lines += ["Nota: sin puntuar (`aqpv llm mejorar-preguntas`)", ""]
-            partidos = pack["partidos"]
-            lines += ["| Votación | Sí significa | " + " | ".join(partidos) + " |",
-                      "|---|---|" + "---|" * len(partidos)]  # fmt: skip
-            for vid in q["votaciones"]:
-                v = votos.get(vid)
-                if v is None:
-                    continue
-                cells = [{"si": "sí", "no": "no", "abstencion": "abs"}.get(v["posiciones"][p], "·")
-                         for p in partidos]  # fmt: skip
-                sig = v["significado_si"].replace("|", "/")
-                lines.append(f"| {vid} | {sig} | " + " | ".join(cells) + " |")
+            lines += _tabla_evidencias(b, pack, evidencias, q[b.evidencias])
             lines += ["", f"<sub>{r['model']} · prompt {r['prompt_sha']}</sub>", ""]
     return "\n".join(lines) + "\n"
+
+
+def _tabla_evidencias(b: banco.Banco, pack: dict, evidencias: dict, ids: list[str]) -> list[str]:
+    if b.evidencias != "votaciones":
+        return [f"- `{i}` ({evidencias[i]['partido']}): {evidencias[i]['resumen']}"
+                for i in ids if i in evidencias]  # fmt: skip
+    partidos = pack["partidos"]
+    lines = ["| Votación | Sí significa | " + " | ".join(partidos) + " |",
+             "|---|---|" + "---|" * len(partidos)]  # fmt: skip
+    for vid in ids:
+        v = evidencias.get(vid)
+        if v is None:
+            continue
+        cells = [{"si": "sí", "no": "no", "abstencion": "abs"}.get(v["posiciones"][p], "·")
+                 for p in partidos]  # fmt: skip
+        sig = v["significado_si"].replace("|", "/")
+        lines.append(f"| {vid} | {sig} | " + " | ".join(cells) + " |")
+    return lines
 
 
 def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
@@ -237,8 +250,9 @@ def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
     final el agrupamiento (duplicados y asuntos)."""
     from aqpv.stages import mejora
 
-    stage = llm.Stage.load("preguntas", model)
-    temas = [t for t, p in packs.load("preguntas").items() if p["votaciones"]]
+    b = banco.actual()
+    stage = llm.Stage.load(b.etapa("preguntas"), model, prompt=b.prompt("preguntas"))
+    temas = [t for t, p in packs.load(b.pack).items() if p[b.evidencias]]
     fallidos = 0
     for ronda in range(MAX_RONDAS):
         fallidos += mejora.mejorar(None, limit, jobs, batch_size)
@@ -257,10 +271,10 @@ def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
         fallidos += s["lotes_fallidos"]
     fallidos += mejora.mejorar(None, limit, jobs, batch_size)
     fallidos += mejora.agrupar(None, limit)
-    REVIEW.write_text(render_review())
+    review().write_text(render_review())
     estados = mejora.todas()
     aptas = sum(mejora.aprobada(e) for e in estados.values())
-    md = REVIEW.relative_to(DATA.parent)
+    md = review().relative_to(DATA.parent)
     print(f"{aptas} aptas de {len(estados)} (adoptadas incluidas) -> {md}")
     return 1 if fallidos else 0
 
@@ -269,11 +283,13 @@ def _toml_str(s: str) -> str:
     return json.dumps(s, ensure_ascii=False)  # una cadena JSON es una cadena básica TOML
 
 
-SELECCION = TEST / "seleccion.csv"
+def seleccion_csv() -> Path:
+    return banco.actual().dir / "seleccion.csv"
 
 
-def leer_seleccion(path: Path = SELECCION) -> list[str]:
+def leer_seleccion(path: Path | None = None) -> list[str]:
     """Los ids del test, en orden (las N primeras son el test de N)."""
+    path = path or seleccion_csv()
     if not path.exists():
         return []
     with open(path, newline="") as f:
@@ -286,7 +302,7 @@ def adopt_seleccion() -> int:
     curated/tests/votaciones/seleccion.csv, que sí se sustituye entero: la composición
     del test es una decisión que se adopta en bloque. Las preguntas ya adoptadas no se
     tocan; las que salen del test se quedan en curated."""
-    path = DATA / "proposals" / "seleccion_preguntas.json"
+    path = banco.actual().proposal("seleccion_preguntas", ".json")
     if not path.exists():
         print("No hay selección: ejecuta `aqpv select preguntas`.")
         return 1
@@ -294,37 +310,39 @@ def adopt_seleccion() -> int:
     antes = set(leer_seleccion())
     nuevas = 0
     for qid in seleccion:
-        if not (TEST / "preguntas" / f"{qid}.toml").exists():
+        if not (banco.actual().dir / "preguntas" / f"{qid}.toml").exists():
             if adopt(qid) != 0:
                 return 1
             nuevas += 1
-    SELECCION.write_text(
+    seleccion_csv().write_text(
         "posicion,pregunta\n" + "".join(f"{i},{q}\n" for i, q in enumerate(seleccion, 1))
     )
     entran, salen = set(seleccion) - antes, antes - set(seleccion)
     print(f"{nuevas} preguntas adoptadas; el test tiene {len(seleccion)} "
-          f"({len(entran)} entran, {len(salen)} salen) -> {SELECCION.name}")  # fmt: skip
+          f"({len(entran)} entran, {len(salen)} salen) -> {seleccion_csv().name}")  # fmt: skip
     for q in sorted(salen):
         print(f"  sale: {q}")
     return 0
 
 
 def adopt(pregunta_id: str) -> int:
-    """Copia una candidata a curated/tests/votaciones/preguntas/<id>.toml. Nunca
+    """Copia una candidata a curated/tests/<test>/preguntas/<id>.toml. Nunca
     sobrescribe. No la mete en el test: eso lo hace ``seleccion.csv``."""
     from aqpv.stages.mejora import actuales
 
     e = actuales().get(pregunta_id)
     if e is None:
-        print(f"No hay ninguna candidata {pregunta_id!r} en data/proposals/preguntas.jsonl.")
+        print(f"No hay ninguna candidata {pregunta_id!r}.")
         return 1
+    b = banco.actual()
     q, r = e["pregunta"], e["registro"]
-    path = TEST / "preguntas" / f"{pregunta_id}.toml"
+    path = b.dir / "preguntas" / f"{pregunta_id}.toml"
     if path.exists():
         print(f"{path.relative_to(DATA.parent)} ya existe: no lo sobrescribo.")
         return 1
     lines = [
-        f"# Adoptada de data/proposals/preguntas.jsonl ({r['model']}, prompt {r['prompt_sha']})"
+        f"# Adoptada de data/proposals/{b.etapa('preguntas')}.jsonl ({r['model']}, "
+        f"prompt {r['prompt_sha']})"
         + (f" y reformulada {e['ronda']} vez/veces tras la revisión." if e["ronda"] else "."),
         f"# Por qué: {' '.join(q['justificacion'].split())}",
         "",
@@ -334,7 +352,7 @@ def adopt(pregunta_id: str) -> int:
     ]
     if q["contexto"]:
         lines.append(f"contexto = {_toml_str(q['contexto'])}")
-    lines.append(f"votaciones = [{', '.join(_toml_str(v) for v in q['votaciones'])}]")
+    lines.append(f"{b.evidencias} = [{', '.join(_toml_str(v) for v in q[b.evidencias])}]")
     for a in q["respuestas"]:
         lines += [
             "",
@@ -343,6 +361,6 @@ def adopt(pregunta_id: str) -> int:
             f"texto = {_toml_str(a['texto'])}",
         ]
     path.write_text("\n".join(lines) + "\n")
-    REVIEW.write_text(render_review())
+    review().write_text(render_review())
     print(f"Adoptada: {path.relative_to(DATA.parent)}.")
     return 0

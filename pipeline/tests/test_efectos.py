@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from aqpv import llm
+from aqpv import banco, llm
 from aqpv.stages import efectos as E
 
 PACK = [
@@ -76,12 +76,12 @@ def test_prueba_must_have_party_position():
     g = {"efectos": [ef(p, r, 0, "estimada", []) for p in ("x", "z") for r in ("a", "b")]}
     assert E.validar_codificacion(entrada, g) is None
     g["efectos"][-1] = ef("z", "b", 1, pruebas=["v1"])
-    assert "no consta la posición" in E.validar_codificacion(entrada, g)
+    assert "no dice nada de la postura" in E.validar_codificacion(entrada, g)
 
 
 def test_adopt_only_adds_missing_rows(tmp_path, monkeypatch):
-    monkeypatch.setattr(E, "TEST", tmp_path)
-    monkeypatch.setattr(E, "PROPUESTA", tmp_path / "propuesta.csv")
+    monkeypatch.setattr(banco, "_actual", banco.en(tmp_path))
+    monkeypatch.setattr(E, "propuesta", lambda: tmp_path / "propuesta.csv")
     cab = ",".join(E.COLUMNAS) + "\n"
     (tmp_path / "efectos.csv").write_text(cab + "q,a,x,-2,documentada,congreso:v1,a mano\n")
     (tmp_path / "propuesta.csv").write_text(
