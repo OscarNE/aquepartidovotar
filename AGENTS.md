@@ -24,8 +24,11 @@ Léelo antes de tocar `pipeline/` o `data/`.
 - Instala con `uv sync --frozen` (dentro de `pipeline/`). `exclude-newer = "1 day"`
   en `pyproject.toml` es el equivalente al `minimumReleaseAge` de pnpm: no lo quites.
 - Comprobaciones: `uv run ruff check . && uv run ruff format --check . && uv run pytest`.
-- **Nunca escribas en `data/curated/` desde código.** Es lo que decide una persona; el
-  LLM escribe en `data/proposals/`.
+- **Ninguna etapa escribe en `data/curated/` por su cuenta.** Las etapas escriben en
+  `data/proposals/`; a `curated/` solo se llega con `aqpv adopt` (solo añade, nunca
+  cambia lo que hay) o editando a mano. No adoptes ni edites `curated/` sin que te lo
+  pida una persona, y si lo haces, actualiza la tabla de procedencia de
+  `docs/data-architecture.md`.
 - No edites a mano `data/raw/**/manifest.jsonl` ni `data/proposals/*.jsonl`: los
   generan `aqpv fetch` y `aqpv llm`.
 - Una etapa LLM no puede pedir al modelo datos de memoria: solo lo que va en su entrada.

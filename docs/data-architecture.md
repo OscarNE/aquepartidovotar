@@ -7,8 +7,11 @@ Cómo se obtienen, limpian y procesan los datos del test. El código está en
 
 1. **Lo determinista y lo que hace el LLM, separados.** Descargar y limpiar dan
    siempre el mismo resultado; el LLM no. Lo del LLM se guarda, no se recalcula.
-2. **El LLM propone, una persona decide.** Ninguna etapa automática escribe en
-   `data/curated/`. Así regenerar nunca puede borrar trabajo de revisión.
+2. **Adoptar es un paso explícito.** Ninguna etapa escribe en `data/curated/` por su
+   cuenta: algo entra ahí solo con `aqpv adopt` o editando el fichero. `adopt` solo
+   añade y nunca cambia lo que ya está, así que regenerar no puede pisar una
+   corrección. Ojo: "adoptado" no significa "revisado a mano valor a valor"; ver
+   [Procedencia](#procedencia-de-lo-adoptado).
 3. **Todo es idempotente.** Relanzar cualquier etapa sin cambios no descarga, no
    llama al LLM y no cambia ningún fichero.
 4. **Todo se puede rastrear.** Una postura apunta a sus pruebas; una prueba, a una
@@ -17,7 +20,7 @@ Cómo se obtienen, limpian y procesan los datos del test. El código está en
 ## Capas
 
 ```
-fuentes ─fetch─▶ raw/ ─clean─▶ clean/ ─packs─▶ packs/ ─llm─▶ proposals/ ─revisión─▶ curated/ ─build─▶ release/
+fuentes ─fetch─▶ raw/ ─clean─▶ clean/ ─packs─▶ packs/ ─llm─▶ proposals/ ─adopt─▶ curated/ ─build─▶ release/
 ```
 
 | Capa | Qué es | Cómo se produce | En git |
@@ -26,7 +29,7 @@ fuentes ─fetch─▶ raw/ ─clean─▶ clean/ ─packs─▶ packs/ ─llm�
 | `data/clean/<fuente>/` | Tablas normalizadas (Parquet) | `aqpv clean`, determinista | No: se regenera |
 | `data/packs/` | Contexto exacto que recibe el LLM por pregunta | determinista | Sí |
 | `data/proposals/` | Salidas del LLM, con hashes de entrada y prompt | `aqpv llm` | Sí |
-| `data/curated/` | Decisiones humanas: partidos, temas, preguntas, efectos | a mano | Sí |
+| `data/curated/` | Lo adoptado para el test: partidos, temas, preguntas, efectos. No se regenera | `aqpv adopt` o a mano | Sí |
 | `data/release/` | Lo que lee la web, versionado | determinista desde curated | Sí |
 
 ### raw: capturas inmutables
@@ -78,7 +81,10 @@ usuario y desde un directorio temporal**: el modelo solo ve el prompt y los elem
 con salida validada contra el esquema. Ninguna etapa debe pedir al modelo datos de
 memoria: lo que no esté en la entrada no existe.
 
-### curated: decisiones humanas
+### curated: lo adoptado
+
+Lo que está aquí es lo que entra en el test, y es la única capa que no se regenera:
+`aqpv adopt` copia de `proposals/` y solo añade; a partir de ahí se edita a mano.
 
 | Fichero | Qué decide |
 |---|---|
@@ -93,6 +99,29 @@ memoria: lo que no esté en la entrada no existe.
 
 `partidos.csv` decide también qué partidos salen en el test (`en_test`) y cómo se
 muestran (`siglas`, `color`, `descripcion`).
+
+#### Procedencia de lo adoptado
+
+La idea original era que `curated/` recogiera decisiones humanas. En la práctica, para
+la primera versión casi todo lo ha producido el pipeline (LLM y algoritmos) o el agente
+que lo construyó, y una persona ha dado el visto bueno a criterios y listas, no a cada
+valor. Estado a 2026-10-17:
+
+| Fichero | Quién lo produjo | Qué revisó una persona |
+|---|---|---|
+| `temas.csv` | El agente propuso la taxonomía | Aprobada tal cual |
+| `partidos.csv` | El agente: formaciones y grupos sacados del dataset del Congreso; siglas, colores y descripciones propuestos por él | El criterio de `en_test` (CC y UPN fuera); los colores y descripciones no |
+| `afiliacion.csv` | El agente: fechas del dataset de diputados, fuente de prensa buscada por él | El criterio (los votos de Podemos, aparte de los de Sumar) |
+| `alias_diputados.csv` | El agente (un caso evidente en los datos) | No |
+| `preguntas/*.toml` | 30 generadas, revisadas y reformuladas por LLM y elegidas por `aqpv select`; la del aborto, reescrita a mano por el agente | La lista de 30, en bloque; ninguna editada aún |
+| `efectos.csv` | 1.070 por doble codificación LLM y árbitro (`aqpv llm efectos`) | Adoptados en bloque; las 25 marcadas `DUDOSO` sin revisar |
+| `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
+
+**Pendiente de revisión humana**, por orden de impacto: las 25 casillas `DUDOSO` de
+`efectos.csv`; el contexto de `bioetica-aborto-regulacion` (escrito sin fuente del
+pipeline); las descripciones de `partidos.csv`, que salen en la pantalla de resultados.
+Cuando alguien revise algo, que lo diga en la `nota` (efectos) o en un comentario
+(preguntas), y que actualice esta tabla: el historial de git dice quién cambió qué.
 
 ### Partidos y candidaturas
 
@@ -278,9 +307,9 @@ media o alta, con significado conocido), primero las del tema principal, luego l
 relevancia alta, luego las que más dividen a los partidos (el bando menor entre sí y
 no) y luego las más recientes.
 
-`adopt` lo ejecuta una persona: es la decisión de meter la pregunta en el test. Copia
-la candidata con un comentario de procedencia, nunca sobrescribe, y a partir de ahí el
-fichero se edita a mano. Regenerar las candidatas no toca las adoptadas.
+`adopt` es la decisión de meter la pregunta en el test, y la toma (o la autoriza) una
+persona. Copia la candidata con un comentario de procedencia, nunca sobrescribe, y a
+partir de ahí el fichero se edita a mano. Regenerar las candidatas no toca las adoptadas.
 
 Las 31 preguntas adoptadas hoy salieron de un flujo anterior (dos revisiones de todo
 el conjunto y una sola vuelta de reformulación; commit `f46c4a5`). El flujo actual lo
@@ -330,9 +359,9 @@ uv run aqpv packs preguntas
 uv run aqpv llm preguntas
 uv run aqpv llm mejorar-preguntas
 uv run aqpv select preguntas
-uv run aqpv adopt --seleccion     # (persona) solo las preguntas nuevas
+uv run aqpv adopt --seleccion     # decisión: solo añade las preguntas nuevas
 uv run aqpv llm efectos
-uv run aqpv adopt --efectos       # (persona) solo los efectos nuevos
+uv run aqpv adopt --efectos       # decisión: solo añade los efectos nuevos
 ```
 
 Y para la web:
@@ -349,7 +378,7 @@ validador de la web comprueba. `release` se niega a sobrescribir `quiz.json` si 
 preguntas, para no borrar los datos de demostración.
 
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
-proposals (qué dice ahora el LLM) y, tras revisar, curated. Una release congela
+proposals (qué dice ahora el LLM) y, tras adoptar, curated. Una release congela
 `quiz.json` en `data/release/<versión>/` junto a `fuentes.json` (la huella de cada
 manifiesto de raw usado) y `raw.tar.xz` (el contenido de raw, como asset de la GitHub
 Release); el diff de
