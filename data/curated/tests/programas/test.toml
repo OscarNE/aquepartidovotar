@@ -1,0 +1,5 @@
+# Cómo se presenta este test en la web (metadata.test de quiz-programas.json).
+# Mientras no haya programas del 29-N, el pipeline trabaja con los de las generales de
+# 2023: cuando salgan los nuevos, cambia la descripción.
+titulo = "Según sus programas"
+descripcion = "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023."

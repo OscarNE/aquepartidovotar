@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s169-20260326-v019, leg15-s169-20260326-v023
+# Por qué: Traspasar por completo la gestión y los recursos del ingreso mínimo vital a Cataluña lo apoyaron Junts, ERC, Bildu, PNV y BNG, mientras PSOE, PP, Vox, Sumar y Podemos votaron no. Que el Estado pague todo el coste en Cataluña de sus decisiones en dependencia y Seguridad Social reparte los votos casi igual, con la diferencia de que el PP se abstuvo.
+
+id = "social-gestion-autonomica-ingreso-minimo"
+tema = "social"
+texto = "¿Quién debería gestionar ayudas sociales como el ingreso mínimo vital?"
+contexto = "Si las gestionan las comunidades autónomas, pueden adaptarlas a su territorio, pero las condiciones pueden variar de un sitio a otro. Si las gestiona el Estado, se aplican igual en todas partes."
+votaciones = ["leg15-s169-20260326-v019", "leg15-s169-20260326-v023"]
+
+[[respuestas]]
+id = "comunidades-integro"
+texto = "Las comunidades autónomas que lo pidan, con todos los recursos y la gestión traspasados."
+
+[[respuestas]]
+id = "compartida"
+texto = "El Estado, colaborando con las comunidades autónomas en algunos trámites."
+
+[[respuestas]]
+id = "solo-estado"
+texto = "Solo el Estado, con la misma gestión en todo el país."

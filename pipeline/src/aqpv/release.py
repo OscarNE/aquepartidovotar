@@ -1,10 +1,12 @@
-"""data/curated -> public/data/quiz.json, el formato que lee la web.
+"""data/curated -> public/data/quiz-<test>.json, el formato que lee la web.
 
-``quiz.json`` es el límite entre el pipeline y la web: la web no sabe nada del
-pipeline, y este solo escribe ese fichero. Determinista: mismas decisiones en
-curated, mismo JSON byte a byte.
+Un fichero por test (``votaciones``, ``programas``: ``curated/tests/<test>/``), cada uno
+con la forma de ``quiz.json`` (public/data/README.md). Entran las preguntas de
+``seleccion.csv``, en su orden: el test de N son las N primeras. Esos ficheros son el límite entre
+el pipeline y la web: la web no sabe nada del pipeline, y este solo los escribe.
+Determinista: mismas decisiones en curated, mismo JSON byte a byte.
 
-- Sin ``--version``: borrador (``status: "draft"``), solo ``public/data/quiz.json``.
+- Sin ``--version``: borrador (``status: "draft"``), solo ``public/data/``.
 - Con ``--version``: además congela una copia en ``data/release/<versión>/`` junto a
   las huellas de los manifiestos de raw usados. Una versión congelada no se reescribe.
 """
@@ -20,15 +22,25 @@ from pathlib import Path
 
 import polars as pl
 
-from aqpv.paths import CLEAN, CURATED, DATA, RAW, REPO
+from aqpv.paths import CLEAN, CURATED, DATA, RAW, REPO, TESTS
 
-QUIZ = REPO / "public" / "data" / "quiz.json"
+PUBLIC = REPO / "public" / "data"
 RELEASES = DATA / "release"
 
 MIN_EFFECT, MAX_EFFECT = -2, 2
 CONFIANZA = {"documentada": "documented", "estimada": "estimated"}
 TIPOS = {"votacion": "vote", "programa": "program", "declaracion": "statement", "otro": "other"}
 VOTO = {"si": "yes", "no": "no", "abstencion": "abstain"}
+# Longitudes del test que puede elegir el usuario: el de N son las N primeras preguntas
+# de la selección. El ``level`` de una pregunta es el test más corto en que sale.
+NIVELES = (10, 30, 50)
+# Dos respuestas cuyos efectos difieren en total en esto o menos, sumando todos los
+# partidos, puntúan casi igual: para el resultado da lo mismo cuál se elija.
+CASI_IGUALES = 1
+
+
+def quiz_path(test: str) -> Path:
+    return PUBLIC / f"quiz-{test}.json"
 
 
 class ReleaseError(Exception):
@@ -47,9 +59,10 @@ def _csv(path: Path) -> list[dict]:
         return list(csv.DictReader(f))
 
 
-def load_preguntas(curated: Path, temas: set[str]) -> list[dict]:
+def load_preguntas(dir: Path, temas: list[str]) -> dict[str, dict]:
+    """Todas las preguntas adoptadas de un test, por id (estén o no en la selección)."""
     preguntas, errors = [], []
-    for path in sorted((curated / "preguntas").glob("*.toml")):
+    for path in sorted((dir / "preguntas").glob("*.toml")):
         q = tomllib.loads(path.read_text())
         where = f"preguntas/{path.name}"
         if q.get("id") != path.stem:
@@ -67,7 +80,38 @@ def load_preguntas(curated: Path, temas: set[str]) -> list[dict]:
         preguntas.append(q)
     if errors:
         raise ReleaseError("\n".join(errors))
-    return sorted(preguntas, key=lambda q: (q.get("orden", 0), q["id"]))
+    return {q["id"]: q for q in preguntas}
+
+
+def load_seleccion(dir: Path, preguntas: dict[str, dict]) -> list[dict]:
+    """Las preguntas del test en su orden (``seleccion.csv``)."""
+    path = dir / "seleccion.csv"
+    if not path.exists():
+        raise ReleaseError(f"falta {path.name}: ejecuta `aqpv select` y `aqpv adopt --seleccion`")
+    ids = [r["pregunta"] for r in _csv(path)]
+    errors = [f"{path.name}: {q} no está en preguntas/" for q in ids if q not in preguntas]
+    if len(set(ids)) != len(ids):
+        errors.append(f"{path.name}: hay preguntas repetidas")
+    if errors:
+        raise ReleaseError("\n".join(errors))
+    return [preguntas[q] for q in ids]
+
+
+def nivel(posicion: int) -> int:
+    """El test más corto en que sale la pregunta de esa posición (1 = la primera)."""
+    return next((n for n in NIVELES if posicion <= n), NIVELES[-1])
+
+
+def casi_iguales(question: dict) -> list[str]:
+    """Pares de respuestas que puntúan casi igual a todos los partidos."""
+    out = []
+    answers = question["answers"]
+    for i, a in enumerate(answers):
+        for b in answers[i + 1 :]:
+            d = sum(abs(a["effects"][p] - b["effects"][p]) for p in a["effects"])
+            if d <= CASI_IGUALES:
+                out.append(f"{question['id']}: {a['id']} y {b['id']} puntúan casi igual")
+    return out
 
 
 class Pruebas:
@@ -128,19 +172,27 @@ class Pruebas:
 
 
 def build(
-    curated: Path = CURATED, clean: Path = CLEAN, version: str = "draft", status: str = "draft"
+    test: str,
+    curated: Path = CURATED,
+    clean: Path = CLEAN,
+    version: str = "draft",
+    status: str = "draft",
 ) -> Build:
+    dir = curated / "tests" / test
+    meta = tomllib.loads((dir / "test.toml").read_text())
     temas = {t["tema"]: t["nombre"] for t in _csv(curated / "temas.csv")}
     partidos = [p for p in _csv(curated / "partidos.csv") if p["en_test"] == "si"]
     party_ids = {p["partido"] for p in partidos}
-    preguntas = load_preguntas(curated, set(temas))
-    respuestas = {(q["id"], r["id"]) for q in preguntas for r in q["respuestas"]}
+    todas = load_preguntas(dir, list(temas))
+    preguntas = load_seleccion(dir, todas)
+    # efectos.csv puede tener filas de preguntas adoptadas que ya no están en el test.
+    respuestas = {(q["id"], r["id"]) for q in todas.values() for r in q["respuestas"]}
     pruebas = Pruebas(curated, clean)
 
     errors: list[str] = []
     efectos: dict[tuple[str, str, str], dict] = {}
-    for n, row in enumerate(_csv(curated / "efectos.csv"), start=2):
-        where = f"efectos.csv:{n}"
+    for n, row in enumerate(_csv(dir / "efectos.csv"), start=2):
+        where = f"tests/{test}/efectos.csv:{n}"
         key = (row["pregunta"], row["respuesta"], row["partido"])
         if (key[0], key[1]) not in respuestas:
             errors.append(f"{where}: respuesta desconocida {key[0]}/{key[1]}")
@@ -174,8 +226,12 @@ def build(
         raise ReleaseError("\n".join(errors))
 
     result = Build(quiz={})
+    if len(preguntas) > NIVELES[-1]:
+        result.problems.append(f"{len(preguntas)} preguntas: el test más largo es de {NIVELES[-1]}")
+    elif len(preguntas) < NIVELES[-1]:
+        result.warnings.append(f"{len(preguntas)} preguntas, no {NIVELES[-1]}")
     questions = []
-    for q in preguntas:
+    for posicion, q in enumerate(preguntas, 1):
         codificados = {p for (qid, _, p) in efectos if qid == q["id"]}
         if faltan := sorted(party_ids - codificados):
             result.problems.append(f"{q['id']}: sin efectos para {', '.join(faltan)}")
@@ -194,14 +250,30 @@ def build(
             if evidence:
                 answer["evidence"] = evidence
             answers.append(answer)
-        question = {"id": q["id"], "topic": temas[q["tema"]], "prompt": q["texto"]}
+        question = {
+            "id": q["id"],
+            "topic": temas[q["tema"]],
+            "level": nivel(posicion),
+            "prompt": q["texto"],
+        }
         if q.get("contexto"):
             question["context"] = q["contexto"]
         question["answers"] = answers
         questions.append(question)
+        result.warnings += casi_iguales(question)
 
     result.quiz = {
-        "metadata": {"title": "¿A qué partido votar?", "version": version, "status": status},
+        "metadata": {
+            "title": "¿A qué partido votar?",
+            "version": version,
+            "status": status,
+            "test": {
+                "id": test,
+                "title": meta["titulo"],
+                "description": meta["descripcion"],
+                "levels": list(NIVELES),
+            },
+        },
         "scoring": {"minEffect": MIN_EFFECT, "maxEffect": MAX_EFFECT},
         "parties": [
             {
@@ -234,27 +306,35 @@ def fuentes(raw: Path = RAW) -> dict:
     return out
 
 
-def run(version: str | None) -> int:
-    try:
-        b = build(version=version or "draft", status="published" if version else "draft")
-    except ReleaseError as e:
-        print(f"No se puede generar quiz.json:\n{e}")
+def run(version: str | None, tests: list[str] | None = None) -> int:
+    """Genera los tests pedidos (por defecto, todos los que tengan preguntas)."""
+    builds: dict[str, Build] = {}
+    for test in tests or TESTS:
+        if not any((CURATED / "tests" / test / "preguntas").glob("*.toml")):
+            print(f"{test}: sin preguntas en curated/tests/{test}/, no genero su fichero.")
+            continue
+        try:
+            b = build(test, version=version or "draft", status="published" if version else "draft")
+        except ReleaseError as e:
+            print(f"No se puede generar el test {test}:\n{e}")
+            return 1
+        builds[test] = b
+        for line in b.problems + b.warnings:
+            print(f"  {test}: {line}")
+    if not builds:
+        print("No hay ningún test con preguntas.")
         return 1
-    if not b.quiz["questions"]:
-        print("No hay preguntas en data/curated/preguntas/: no sobrescribo quiz.json.")
-        return 1
-    for line in b.problems:
-        print(f"  {line}")
     if version:
-        if b.problems:
-            print("Una versión publicada necesita todos los efectos codificados.")
+        if any(b.problems for b in builds.values()):
+            print("Una versión publicada necesita todos los efectos y los niveles completos.")
             return 1
         out = RELEASES / version
         if out.exists():
             print(f"{out.relative_to(REPO)} ya existe: una versión congelada no se reescribe.")
             return 1
         out.mkdir(parents=True)
-        (out / "quiz.json").write_text(dumps(b.quiz))
+        for test, b in builds.items():
+            (out / quiz_path(test).name).write_text(dumps(b.quiz))
         (out / "fuentes.json").write_text(json.dumps(fuentes(), indent=2) + "\n")
         from aqpv import archivo
 
@@ -265,7 +345,11 @@ def run(version: str | None) -> int:
             f"como asset de la release: gh release create {version} "
             f"{(out / 'raw.tar.xz').relative_to(REPO)}"
         )
-    QUIZ.write_text(dumps(b.quiz))
-    n = len(b.quiz["questions"])
-    print(f"{QUIZ.relative_to(REPO)}: {n} preguntas, {len(b.quiz['parties'])} partidos")
+    for test, b in builds.items():
+        path = quiz_path(test)
+        path.write_text(dumps(b.quiz))
+        qs = b.quiz["questions"]
+        por_nivel = ", ".join(f"{sum(q['level'] <= n for q in qs)} en el de {n}" for n in NIVELES)
+        print(f"{path.relative_to(REPO)}: {len(qs)} preguntas ({por_nivel}), "
+              f"{len(b.quiz['parties'])} partidos")  # fmt: skip
     return 0

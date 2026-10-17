@@ -80,7 +80,7 @@ def test_prueba_must_have_party_position():
 
 
 def test_adopt_only_adds_missing_rows(tmp_path, monkeypatch):
-    monkeypatch.setattr(E, "CURATED", tmp_path)
+    monkeypatch.setattr(E, "TEST", tmp_path)
     monkeypatch.setattr(E, "PROPUESTA", tmp_path / "propuesta.csv")
     cab = ",".join(E.COLUMNAS) + "\n"
     (tmp_path / "efectos.csv").write_text(cab + "q,a,x,-2,documentada,congreso:v1,a mano\n")

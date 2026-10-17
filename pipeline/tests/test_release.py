@@ -9,7 +9,6 @@ from aqpv import release
 PREGUNTA = """
 id = "vivienda"
 tema = "vivienda"
-orden = 1
 texto = "¿Qué harías?"
 
 [[respuestas]]
@@ -25,7 +24,9 @@ texto = "Opción B"
 @pytest.fixture
 def curated(tmp_path):
     c = tmp_path / "curated"
-    (c / "preguntas").mkdir(parents=True)
+    t = c / "tests" / "votaciones"
+    (t / "preguntas").mkdir(parents=True)
+    (t / "test.toml").write_text('titulo = "Votos"\ndescripcion = "Lo que votaron"\n')
     (c / "temas.csv").write_text("tema,nombre,descripcion\nvivienda,Vivienda,x\n")
     (c / "partidos.csv").write_text(
         "partido,nombre,siglas,color,en_test,formaciones,grupo,descripcion\n"
@@ -33,7 +34,8 @@ def curated(tmp_path):
         "y,Partido Y,Y,#fff,si,Y,GY,Desc Y\n"
         "z,Partido Z,Z,#999,no,Z,GZ,Desc Z\n"
     )
-    (c / "preguntas" / "vivienda.toml").write_text(PREGUNTA)
+    (t / "preguntas" / "vivienda.toml").write_text(PREGUNTA)
+    (t / "seleccion.csv").write_text("posicion,pregunta\n1,vivienda\n")
     (c / "pruebas.csv").write_text(
         "prueba,tipo,titulo,url,fecha,cita\nprog-x,programa,Programa X,https://x/p.pdf,2023-07-01,\n"
     )
@@ -55,8 +57,12 @@ def curated(tmp_path):
     return c
 
 
+def build(c):
+    return release.build("votaciones", c, c.parent / "clean")
+
+
 def efectos(c, rows):
-    (c / "efectos.csv").write_text(
+    (c / "tests" / "votaciones" / "efectos.csv").write_text(
         "pregunta,respuesta,partido,valor,confianza,pruebas,nota\n"
         + "".join(r + "\n" for r in rows)
     )
@@ -66,7 +72,7 @@ def test_builds_web_format_with_evidence(curated):
     efectos(
         curated, ["vivienda,a,x,2,documentada,congreso:v1|prog-x,", "vivienda,b,y,1,estimada,,"]
     )
-    b = release.build(curated, curated.parent / "clean")
+    b = build(curated)
     q = b.quiz
     assert [p["id"] for p in q["parties"]] == ["x", "y"]  # z no está en el test
     a, bb = q["questions"][0]["answers"]
@@ -83,20 +89,25 @@ def test_builds_web_format_with_evidence(curated):
     assert prog["type"] == "program"
     assert "evidence" in bb and bb["evidence"]["y"] == {"confidence": "estimated", "sources": []}
     assert b.problems == []
+    assert q["questions"][0]["level"] == 10
+    assert q["metadata"]["test"] == {
+        "id": "votaciones",
+        "title": "Votos",
+        "description": "Lo que votaron",
+        "levels": [10, 30, 50],
+    }
 
 
 def test_is_deterministic(curated):
     efectos(curated, ["vivienda,a,x,2,documentada,prog-x,"])
-    one = release.dumps(release.build(curated, curated.parent / "clean").quiz)
-    two = release.dumps(release.build(curated, curated.parent / "clean").quiz)
+    one = release.dumps(build(curated).quiz)
+    two = release.dumps(build(curated).quiz)
     assert one == two and json.loads(one)
 
 
 def test_reports_uncoded_parties(curated):
     efectos(curated, ["vivienda,a,x,2,documentada,prog-x,"])
-    assert release.build(curated, curated.parent / "clean").problems == [
-        "vivienda: sin efectos para y"
-    ]
+    assert build(curated).problems == ["vivienda: sin efectos para y"]
 
 
 @pytest.mark.parametrize(
@@ -113,4 +124,36 @@ def test_reports_uncoded_parties(curated):
 def test_rejects_bad_efectos(curated, row, msg):
     efectos(curated, [row])
     with pytest.raises(release.ReleaseError, match=msg):
-        release.build(curated, curated.parent / "clean")
+        build(curated)
+
+
+def test_test_is_the_selection_in_order_with_levels_by_position(curated):
+    d = curated / "tests" / "votaciones"
+    for n in range(2, 13):
+        (d / "preguntas" / f"q{n}.toml").write_text(
+            PREGUNTA.replace('id = "vivienda"', f'id = "q{n}"')
+        )
+    (d / "preguntas" / "fuera.toml").write_text(PREGUNTA.replace('id = "vivienda"', 'id = "fuera"'))
+    ids = ["vivienda"] + [f"q{n}" for n in range(2, 13)]
+    (d / "seleccion.csv").write_text(
+        "posicion,pregunta\n" + "".join(f"{i},{q}\n" for i, q in enumerate(ids, 1))
+    )
+    efectos(curated, ["fuera,a,x,1,estimada,,"])  # efectos de una que no está: se ignoran
+    b = build(curated)
+    assert [q["id"] for q in b.quiz["questions"]] == ids
+    assert [q["level"] for q in b.quiz["questions"]] == [10] * 10 + [30] * 2
+    assert "12 preguntas, no 50" in b.warnings
+
+
+def test_rejects_selection_of_unknown_question(curated):
+    (curated / "tests" / "votaciones" / "seleccion.csv").write_text("posicion,pregunta\n1,nada\n")
+    efectos(curated, [])
+    with pytest.raises(release.ReleaseError, match="nada no está"):
+        build(curated)
+
+
+def test_warns_about_answers_that_score_alike(curated):
+    efectos(curated, ["vivienda,a,x,1,estimada,,", "vivienda,a,y,0,estimada,,"])
+    assert "vivienda: a y b puntúan casi igual" in build(curated).warnings
+    efectos(curated, ["vivienda,a,x,2,estimada,,", "vivienda,a,y,-1,estimada,,"])
+    assert not [w for w in build(curated).warnings if "casi igual" in w]

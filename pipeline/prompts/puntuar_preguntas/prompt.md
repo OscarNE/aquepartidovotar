@@ -18,6 +18,10 @@ Recibes un JSON con `items`; cada uno es UNA pregunta con su `tema`, `texto`,
 - `respuestas_ok`: true si las respuestas son mutuamente excluyentes, tratan el mismo
   asunto que la pregunta y cubren el abanico razonable de posturas sin huecos
   evidentes.
+- `distinguibles` (1–5): 5 si un votante ve a la primera qué separa cada respuesta de
+  las demás y sabe cuál elegir; 1 si dos o más respuestas le parecerían la misma
+  postura dicha con otras palabras (p. ej. "reducirla de forma moderada" frente a
+  "reducirla gradualmente"). Si alguna se confunde con otra, nómbralas en `problemas`.
 - `problemas`: en una frase, lo que habría que corregir. Vacío si nada.
 
 Aplica la misma vara a todas las preguntas y a todas las posturas.

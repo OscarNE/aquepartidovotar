@@ -1,0 +1,25 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s093-20250219-v016, leg15-s099-20250318-v001, leg15-s169-20260326-v047
+# Por qué: En el desalojo en 24-48 horas (s093-v016) votaron sí PP, Vox, Junts y PNV, y no PSOE, Sumar, Podemos, ERC y Bildu. En la toma en consideración de la ley urgente contra la ocupación ilegal (s099-v001), el PSOE se sumó al sí, frente al no de Sumar, Podemos, ERC, Bildu y BNG. En s169-v047 se repite el bloque PP, Vox, Junts y PNV frente a todos los demás (PSOE incluido). Así se separa a quienes quieren un desalojo exprés, al PSOE en una posición intermedia y a los partidos que se oponen.
+
+id = "vivienda-desalojo-ocupacion-ilegal"
+tema = "vivienda"
+texto = "Cuando alguien ocupa una vivienda sin permiso del propietario, ¿cómo de rápido debería poder desalojarse?"
+contexto = "Acelerar el desalojo protege antes al propietario, pero reduce el tiempo para comprobar cada caso y buscar alternativa a los ocupantes que estén en situación vulnerable."
+votaciones = ["leg15-s093-20250219-v016", "leg15-s099-20250318-v001", "leg15-s169-20260326-v047"]
+
+[[respuestas]]
+id = "desalojo-24-48h"
+texto = "En un plazo muy corto, de 24 a 48 horas, mediante una ley específica."
+
+[[respuestas]]
+id = "mas-agil-con-garantias"
+texto = "Más rápido que ahora, pero con un procedimiento judicial que revise cada caso."
+
+[[respuestas]]
+id = "mantener-actual"
+texto = "Con los plazos y procedimientos que existen actualmente, sin cambios."
+
+[[respuestas]]
+id = "alternativa-antes"
+texto = "Solo después de asegurar una alternativa habitacional a quien esté en situación vulnerable."

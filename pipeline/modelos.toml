@@ -2,16 +2,16 @@
 # (prompt_sha): CAMBIARLO AQUÍ REGENERA TODO LO DE ESA ETAPA en la próxima ejecución.
 # `--model` en la línea de órdenes lo sustituye para una ejecución.
 #
-# Criterio: el modelo más barato que hace bien la tarea, y un modelo distinto cuando
-# uno juzga lo que hizo otro (un modelo tiende a aprobar su propio estilo).
+# Criterio: el modelo más barato que hace bien la tarea. Por ahora Sonnet también
+# puntúa lo que redacta Sonnet; un juez de otro modelo queda para más adelante.
 # El porqué de cada uno: docs/data-architecture.md, "Modelos por etapa".
 
 [etapas]
 temas-votaciones = "sonnet"      # recomendado en la próxima regeneración: haiku
 puntos-iniciativas = "sonnet"
-preguntas = "opus"
+preguntas = "sonnet"
 puntuar-preguntas = "sonnet"
-reformular-preguntas = "opus"
+reformular-preguntas = "sonnet"
 duplicados-preguntas = "sonnet"
 efectos-a = "sonnet"
 efectos-b = "haiku"

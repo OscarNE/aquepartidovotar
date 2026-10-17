@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s034-20240409-v002, leg15-s089-20250122-v002, leg15-s202-20260930-v003
+# Por qué: Bildu, BNG, ERC, Podemos y Sumar votaron sí en las tres: gravar a la banca, el gravamen energético temporal de 2025 y un impuesto permanente a energéticas. El PSOE votó no al de la banca, sí al gravamen temporal y se abstuvo en el permanente. PP, Vox y PNV votaron no en las tres, y Junts igual, salvo que se abstuvo en el de la banca.
+
+id = "economia-impuesto-beneficios-extraordinarios"
+tema = "economia"
+texto = "¿Deberían pagar un impuesto especial los grandes bancos y las grandes empresas energéticas cuando tienen beneficios extraordinarios?"
+contexto = "Es un impuesto añadido sobre los beneficios que superan lo habitual en épocas de precios o tipos de interés altos. Sirve para recaudar más, pero las empresas alertan de que puede reducir su inversión o repercutirse en los clientes."
+votaciones = ["leg15-s034-20240409-v002", "leg15-s089-20250122-v002", "leg15-s202-20260930-v003"]
+
+[[respuestas]]
+id = "permanente"
+texto = "Sí, un impuesto permanente a bancos y energéticas sobre esos beneficios"
+
+[[respuestas]]
+id = "temporal-crisis"
+texto = "Solo un impuesto temporal mientras dure una crisis de precios"
+
+[[respuestas]]
+id = "no"
+texto = "No, deberían pagar los mismos impuestos que el resto de empresas"

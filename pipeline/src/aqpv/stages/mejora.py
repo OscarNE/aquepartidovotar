@@ -11,6 +11,10 @@ Como mucho MAX_REFORMULACIONES por pregunta; si la última versión sigue suspen
 se queda fuera y la selección lo dice. Termina siempre: cada vuelta es una versión
 nueva y el número de vueltas es fijo.
 
+Las adoptadas (curated) también se puntúan, sobre su texto actual: así compiten en la
+selección con las candidatas, y una edición a mano se vuelve a puntuar sola. No se
+reformulan: lo adoptado solo se edita a mano.
+
 Salidas (data/proposals/): puntuar_preguntas.jsonl (una nota por versión),
 reformular_preguntas.jsonl (una reformulación por versión suspendida),
 duplicados_preguntas.jsonl (grupos entre las versiones aprobadas).
@@ -33,7 +37,10 @@ def clave(qid: str, q: dict) -> str:
 
 
 def suspendida(p: dict) -> bool:
-    return p["claridad"] < MIN_CALIDAD or p["neutralidad"] < MIN_CALIDAD or not p["respuestas_ok"]
+    return (
+        min(p["claridad"], p["neutralidad"], p["distinguibles"]) < MIN_CALIDAD
+        or not p["respuestas_ok"]
+    )
 
 
 def _outputs(stage: str) -> dict[str, dict]:
@@ -52,17 +59,30 @@ def versiones(qid: str, q0: dict, notas: dict, reformas: dict) -> list[dict]:
 
 
 def actuales() -> dict[str, dict]:
-    """id -> estado actual de la pregunta: ``pregunta`` (última versión), ``tema``,
-    ``registro`` (el de ``preguntas``), ``ronda`` (0 = original), ``clave`` y ``nota``
-    (None si esa versión aún no se ha puntuado)."""
+    """id -> estado actual de cada candidata: ``pregunta`` (última versión),
+    ``original``, ``tema``, ``registro`` (el de ``preguntas``), ``ronda`` (0 = original),
+    ``clave`` y ``nota`` (None si esa versión aún no se ha puntuado)."""
     notas, reformas = _outputs("puntuar_preguntas"), _outputs("reformular_preguntas")
     out = {}
     for qid, (q0, rec) in preguntas.candidatas().items():
         cadena = versiones(qid, q0, notas, reformas)
         q = cadena[-1]
         k = clave(qid, q)
-        out[qid] = {"pregunta": q, "tema": rec["id"], "registro": rec,
-                    "ronda": len(cadena) - 1, "clave": k, "nota": notas.get(k)}  # fmt: skip
+        out[qid] = {"pregunta": q, "original": q0, "tema": preguntas.tema_de(rec["id"]),
+                    "registro": rec, "ronda": len(cadena) - 1, "clave": k,
+                    "nota": notas.get(k), "adoptada": False}  # fmt: skip
+    return out
+
+
+def todas() -> dict[str, dict]:
+    """Las candidatas y las adoptadas; una adoptada sustituye a la candidata de su id."""
+    notas = _outputs("puntuar_preguntas")
+    out = actuales()
+    for q in preguntas.adoptadas():
+        q = {**q, "contexto": q.get("contexto", ""), "votaciones": q.get("votaciones", [])}
+        k = clave(q["id"], q)
+        out[q["id"]] = {"pregunta": q, "original": q, "tema": q["tema"], "registro": None,
+                        "ronda": 0, "clave": k, "nota": notas.get(k), "adoptada": True}  # fmt: skip
     return out
 
 
@@ -84,9 +104,12 @@ def _items_reformular(estados: dict[str, dict]) -> list[tuple[str, dict]]:
     pks = packs.load("preguntas")
     out = []
     for _, e in sorted(estados.items()):
-        if e["nota"] is None or not suspendida(e["nota"]) or e["ronda"] >= MAX_REFORMULACIONES:
+        if e["adoptada"] or e["nota"] is None or not suspendida(e["nota"]):
             continue
-        nota = {k: e["nota"][k] for k in ("claridad", "neutralidad", "respuestas_ok", "problemas")}
+        if e["ronda"] >= MAX_REFORMULACIONES:
+            continue
+        campos = ("claridad", "neutralidad", "distinguibles", "respuestas_ok", "problemas")
+        nota = {k: e["nota"][k] for k in campos}
         pregunta = {k: v for k, v in e["pregunta"].items() if k not in ("cambios",)}
         # El pack del tema va como contexto compartido: las preguntas del mismo tema
         # comparten caché. Va como JSON ordenado para que el prefijo sea estable.
@@ -132,30 +155,41 @@ def grupos() -> dict[str, str]:
     return {g["id"]: g["grupo"] for g in r["output"]["grupos"]} if r else {}
 
 
-def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
-    """``model`` sustituye a los de modelos.toml para las tres subetapas."""
+def mejorar(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
+    """Puntúa todo y reformula las candidatas suspendidas, por vueltas. Devuelve los
+    lotes fallidos."""
     puntuar = llm.Stage.load("puntuar_preguntas", llm.modelo("puntuar-preguntas", model))
     reformular = llm.Stage.load("reformular_preguntas", llm.modelo("reformular-preguntas", model))
     fallidos = 0
-    for ronda in range(MAX_REFORMULACIONES + 1):
-        print(f"Ronda {ronda}:")
-        s = llm.run(puntuar, _items_puntuar(actuales()), batch_size=batch_size, jobs=jobs,
+    for vuelta in range(MAX_REFORMULACIONES + 1):
+        s = llm.run(puntuar, _items_puntuar(todas()), batch_size=batch_size, jobs=jobs,
                     limit=limit)  # fmt: skip
         fallidos += s["lotes_fallidos"]
-        pendientes = _items_reformular(actuales())
-        if not pendientes or ronda == MAX_REFORMULACIONES:
+        pendientes = _items_reformular(todas())
+        if not pendientes or vuelta == MAX_REFORMULACIONES:
             break
         s = llm.run(reformular, pendientes, batch_size=1, jobs=jobs, limit=limit,
                     validate=validar_reformulada)  # fmt: skip
         fallidos += s["lotes_fallidos"]
-    dup = llm.Stage.load("duplicados_preguntas", llm.modelo("duplicados-preguntas", model))
-    s = llm.run(dup, _items_duplicados(actuales()), batch_size=1, jobs=1, limit=limit,
-                validate=validar_duplicados)  # fmt: skip
-    fallidos += s["lotes_fallidos"]
+    return fallidos
 
-    estados = actuales()
+
+def duplicados(model: str | None, limit: int | None) -> int:
+    """Agrupa las aprobadas que preguntan lo mismo (una llamada). Devuelve los lotes
+    fallidos. Va al final: cualquier pregunta nueva cambia su entrada."""
+    dup = llm.Stage.load("duplicados_preguntas", llm.modelo("duplicados-preguntas", model))
+    s = llm.run(dup, _items_duplicados(todas()), batch_size=1, jobs=1, limit=limit,
+                validate=validar_duplicados)  # fmt: skip
+    return s["lotes_fallidos"]
+
+
+def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
+    """``aqpv llm mejorar-preguntas``: mejorar y duplicados, sin generar (p. ej. tras
+    editar una adoptada). ``model`` sustituye a los de modelos.toml."""
+    fallidos = mejorar(model, limit, jobs, batch_size) + duplicados(model, limit)
+    estados = todas()
     aprobadas = sum(aprobada(e) for e in estados.values())
     sin_nota = sum(e["nota"] is None for e in estados.values())
-    print(f"{aprobadas} aprobadas de {len(estados)}; {sin_nota} sin puntuar")
+    print(f"{aprobadas} aprobadas de {len(estados)} (adoptadas incluidas); {sin_nota} sin puntuar")
     preguntas.REVIEW.write_text(preguntas.render_review())
     return 1 if fallidos else 0

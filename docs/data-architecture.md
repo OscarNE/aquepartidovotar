@@ -29,7 +29,7 @@ fuentes ─fetch─▶ raw/ ─clean─▶ clean/ ─packs─▶ packs/ ─llm�
 | `data/clean/<fuente>/` | Tablas normalizadas (Parquet) | `aqpv clean`, determinista | No: se regenera |
 | `data/packs/` | Contexto exacto que recibe el LLM por pregunta | determinista | Sí |
 | `data/proposals/` | Salidas del LLM, con hashes de entrada y prompt | `aqpv llm` | Sí |
-| `data/curated/` | Lo adoptado para el test: partidos, temas, preguntas, efectos. No se regenera | `aqpv adopt` o a mano | Sí |
+| `data/curated/` | Lo adoptado para los tests: partidos, temas, preguntas, efectos. No se regenera | `aqpv adopt` o a mano | Sí |
 | `data/release/` | Lo que lee la web, versionado | determinista desde curated | Sí |
 
 ### raw: capturas inmutables
@@ -83,8 +83,21 @@ memoria: lo que no esté en la entrada no existe.
 
 ### curated: lo adoptado
 
-Lo que está aquí es lo que entra en el test, y es la única capa que no se regenera:
+Lo que está aquí es lo que entra en los tests, y es la única capa que no se regenera:
 `aqpv adopt` copia de `proposals/` y solo añade; a partir de ahí se edita a mano.
+
+La web ofrece **dos tests** con preguntas propias, cada uno en `tests/<test>/`
+(`test.toml`, `preguntas/`, `efectos.csv`; ver `tests/README.md`):
+
+- **`votaciones`**: las pruebas son lo que votó cada partido en el Congreso. Es estable:
+  la legislatura ya está votada.
+- **`programas`**: las pruebas son los programas electorales. Mientras no se publiquen
+  los del 29-N se trabaja con los de las generales de 2023; al salir los nuevos se
+  capturan como versión nueva y se recodifican los efectos. Las preguntas se mantienen.
+
+En cada test el usuario elige 10, 30 o 50 preguntas: son las N primeras de
+`seleccion.csv`, que ordena las preguntas repartiendo los temas por igual (ver
+[la selección](#de-candidata-a-pregunta-del-test)).
 
 | Fichero | Qué decide |
 |---|---|
@@ -93,8 +106,10 @@ Lo que está aquí es lo que entra en el test, y es la única capa que no se reg
 | `alias_diputados.csv` | Nombres de diputado que difieren entre las votaciones y el dataset de diputados |
 | `afiliacion.csv` | Correcciones a mano de a qué partido cuenta el voto de un diputado, por fechas y con fuente |
 | `temas.csv` | Taxonomía de temas |
-| `preguntas/<id>.toml` | Preguntas del test y sus respuestas, con ids estables (ver `preguntas/README.md`) |
-| `efectos.csv` | Cuánto encaja cada respuesta con cada partido, con confianza y pruebas |
+| `tests/<test>/preguntas/<id>.toml` | Preguntas adoptadas de cada test y sus respuestas, con ids estables (ver `tests/README.md`) |
+| `tests/<test>/seleccion.csv` | Qué preguntas entran en el test y en qué orden |
+| `tests/<test>/efectos.csv` | Cuánto encaja cada respuesta con cada partido, con confianza y pruebas |
+| `tests/<test>/test.toml` | Título y descripción del test en la web |
 | `pruebas.csv` | Pruebas que no son votaciones del Congreso: programas, declaraciones |
 
 `partidos.csv` decide también qué partidos salen en el test (`en_test`) y cómo se
@@ -113,13 +128,17 @@ valor. Estado a 2026-10-17:
 | `partidos.csv` | El agente: formaciones y grupos sacados del dataset del Congreso; siglas, colores y descripciones propuestos por él | El criterio de `en_test` (CC y UPN fuera); los colores y descripciones no |
 | `afiliacion.csv` | El agente: fechas del dataset de diputados, fuente de prensa buscada por él | El criterio (los votos de Podemos, aparte de los de Sumar) |
 | `alias_diputados.csv` | El agente (un caso evidente en los datos) | No |
-| `preguntas/*.toml` | 30 generadas, revisadas y reformuladas por LLM y elegidas por `aqpv select`; la del aborto, reescrita a mano por el agente | La lista de 30, en bloque; ninguna editada aún |
-| `efectos.csv` | 1.070 por doble codificación LLM y árbitro (`aqpv llm efectos`) | Adoptados en bloque; las 25 marcadas `DUDOSO` sin revisar |
+| `tests/votaciones/preguntas/*.toml` | 30 generadas, revisadas y reformuladas por LLM y elegidas por `aqpv select`; la del aborto, reescrita a mano por el agente | La lista de 30, en bloque; ninguna editada aún |
+| `tests/votaciones/seleccion.csv` | El agente, con la regla de `select` sobre las notas del flujo anterior; el aborto, sin nota, al final | No |
+| `tests/votaciones/efectos.csv` | 1.070 por doble codificación LLM y árbitro (`aqpv llm efectos`) | Adoptados en bloque; las 25 marcadas `DUDOSO` sin revisar |
+| `tests/*/test.toml` | Títulos y descripciones, propuestos por el agente | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
 
 **Pendiente de revisión humana**, por orden de impacto: las 25 casillas `DUDOSO` de
-`efectos.csv`; el contexto de `bioetica-aborto-regulacion` (escrito sin fuente del
-pipeline); las descripciones de `partidos.csv`, que salen en la pantalla de resultados.
+`tests/votaciones/efectos.csv`; las 3 preguntas con respuestas que puntúan casi igual
+(las lista `aqpv release`); el contexto de `bioetica-aborto-regulacion` (escrito sin
+fuente del pipeline); las descripciones de `partidos.csv`, que salen en la pantalla
+de resultados.
 Cuando alguien revise algo, que lo diga en la `nota` (efectos) o en un comentario
 (preguntas), y que actualice esta tabla: el historial de git dice quién cambió qué.
 
@@ -228,16 +247,17 @@ ocupan poco y partir por partido multiplicaría las llamadas por 10.
 
 `pipeline/modelos.toml` fija el modelo (y, si hace falta, el esfuerzo) de cada etapa.
 **El modelo forma parte de la caché de la etapa: cambiarlo regenera todo lo de esa
-etapa.** Criterio: el más barato que hace bien la tarea, y un modelo distinto cuando uno
-juzga lo que hizo otro.
+etapa.** Criterio: el más barato que hace bien la tarea. Opus no se usa: Sonnet basta
+para redactar. Por ahora Sonnet también puntúa lo que redacta Sonnet (un modelo tiende a
+aprobar su propio estilo); un juez de otro modelo queda para más adelante.
 
 | Etapa | Modelo | Por qué |
 |---|---|---|
 | `temas-votaciones` | Sonnet (→ **Haiku** en la próxima regeneración) | Clasificar títulos cortos en una taxonomía cerrada es lo que Haiku hace bien, y sus fallos se amortiguan: en PNL y mociones manda `puntos-iniciativas`, y los packs solo usan votaciones útiles. No se cambia ya porque regeneraría 2.175 clasificaciones hechas |
 | `puntos-iniciativas` | Sonnet | Lee boletines de hasta 40.000 caracteres con enmiendas y traducciones, y tiene que saber qué texto se votó y con qué numeración: comprensión larga y con trampas, donde Haiku fallaría más en `fiable` |
-| `preguntas` | Opus | Diseñar preguntas neutrales que dividan a los partidos es la tarea más delicada y creativa del pipeline, y son solo 20 llamadas |
-| `puntuar-preguntas` | Sonnet | Aplicar una rúbrica es más fácil que escribir, y conviene que el juez NO sea el modelo que redactó (Opus): un modelo tiende a aprobar su propio estilo |
-| `reformular-preguntas` | Opus | Reescribir con restricciones de neutralidad; pocas llamadas (solo las suspendidas) |
+| `preguntas` | Sonnet | Redactar preguntas neutrales que dividan a los partidos, a partir del pack; las malas las filtra la puntuación |
+| `puntuar-preguntas` | Sonnet | Aplicar una rúbrica |
+| `reformular-preguntas` | Sonnet | Reescribir con restricciones de neutralidad; pocas llamadas (solo las suspendidas) |
 | `duplicados-preguntas` | Sonnet | Una sola llamada: el coste es despreciable y agrupar mal tira preguntas buenas |
 | `efectos-a` | Sonnet, esfuerzo bajo | Traducir posiciones de voto a -2..+2 es sencillo. Medido: con esfuerzo bajo, misma codificación en 29 de 30 casillas y 40 % menos coste |
 | `efectos-b` | Haiku | El segundo codificador tiene que ser OTRO modelo para que el acuerdo signifique algo; Haiku basta para la tarea y sus errores salen como desacuerdos que ve el árbitro |
@@ -254,9 +274,9 @@ juzga lo que hizo otro.
 repetir un texto largo en cada punto. Para una votación que esté en las dos etapas,
 manda la de `puntos-iniciativas`: vio el texto.
 
-| `preguntas` | `packs/preguntas/<tema>.json` | 2–4 preguntas candidatas por tema, con respuestas, las votaciones en que se apoyan y la división que capturan |
-| `mejorar-preguntas` | las candidatas + sus packs | Una nota por versión de cada pregunta, reformulaciones de las suspendidas y grupos de duplicados |
-| `efectos` | preguntas adoptadas + packs | Doble codificación (A y B), arbitraje de los conflictos y la propuesta combinada en `proposals/efectos.csv` |
+| `preguntas` | `packs/preguntas/<tema>.json` + lo que ya hay del tema | Candidatas por tema, por rondas hasta tener 50 aptas repartidas (con respuestas, las votaciones en que se apoyan y la división que capturan); en cada ronda, la mejora |
+| `mejorar-preguntas` | candidatas, adoptadas y packs | Una nota por versión de cada pregunta, reformulaciones de las candidatas suspendidas y grupos de duplicados |
+| `efectos` | preguntas del test (`seleccion.csv`) + packs | Doble codificación (A y B), arbitraje de los conflictos y la propuesta combinada en `proposals/efectos.csv` |
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
@@ -265,66 +285,94 @@ manda la de `puntos-iniciativas`: vio el texto.
 
 ```sh
 uv run aqpv packs preguntas     # por tema, las 30 votaciones más útiles (determinista)
-uv run aqpv llm preguntas       # candidatas -> data/proposals/preguntas.jsonl
-                                # y una vista legible: data/proposals/preguntas.md
-uv run aqpv llm mejorar-preguntas     # puntuar, reformular las suspendidas, duplicados
-uv run aqpv select preguntas    # selección determinista -> data/proposals/seleccion_preguntas.md
-uv run aqpv adopt --seleccion   # adopta las elegidas (o una a una: aqpv adopt <id> --orden 10)
+uv run aqpv llm preguntas       # rondas de generar + mejorar hasta 50 aptas repartidas
+                                # -> data/proposals/preguntas.jsonl y preguntas.md
+uv run aqpv select preguntas    # orden del test -> data/proposals/seleccion_preguntas.md
+uv run aqpv adopt --seleccion   # copia las nuevas a curated y escribe seleccion.csv
 ```
 
-**La mejora** (`pipeline/src/aqpv/stages/mejora.py`) separa dos cosas:
+`aqpv llm mejorar-preguntas` hace solo la mejora (sin generar): sirve tras editar a
+mano una adoptada.
+
+**La generación** (`pipeline/src/aqpv/stages/preguntas.py`) va por rondas, con una
+sola idea: cubrir todos los temas por igual mientras tengan contenido.
+
+1. Antes de cada ronda se mejora todo lo que hay (abajo) y se cuentan las aptas de
+   cada tema, adoptadas incluidas.
+2. Cuota: la menor `c` tal que, si cada tema no agotado llegara a `c` aptas, habría 50
+   en total. Con 20 temas y nada agotado, 3.
+3. Los temas por debajo de la cuota reciben una ronda más: se le piden las que le
+   faltan (+1 de margen, como mucho 4) y se le pasan las que ya tiene para que proponga
+   asuntos distintos.
+4. Un tema se agota cuando una ronda no le da ninguna apta nueva, o tras 4 rondas.
+   Entonces la cuota de los demás sube y compensan.
+
+Un tema no tiene por qué tener preguntas: si su contenido no da para ninguna apta, se
+agota y ya está. El elemento de la ronda r de un tema es `<tema>#<r>`; para decidir la
+ronda r solo cuenta lo de rondas anteriores, así que relanzar da el mismo plan y sale
+todo de la caché.
+
+**La mejora** (`pipeline/src/aqpv/stages/mejora.py`):
 
 - **Puntuar**: cada VERSIÓN de cada pregunta (texto, contexto y respuestas) recibe una
-  sola nota (claridad, neutralidad, relevancia de 1 a 5; si las respuestas son
-  excluyentes), guardada con la clave `<id>@<hash del contenido>`. Una versión que no
-  cambia conserva su nota: relanzar no la mueve, y no puede pasar que la misma
-  pregunta apruebe en una pasada y suspenda en otra.
-- **Reformular**: una versión suspendida (claridad o neutralidad < 4, o respuestas no
-  excluyentes) se reescribe con los problemas señalados y el pack del tema. Es una
-  versión nueva, así que se vuelve a puntuar. Como mucho 2 reformulaciones; si sigue
-  suspendiendo, la selección lo dice y queda para una persona. Que no se arregle en
-  dos vueltas suele indicar que faltan datos, no redacción.
-- **Duplicados**: una llamada con todas las versiones aprobadas que solo agrupa las
+  sola nota (claridad, neutralidad, **distinguibles**, relevancia de 1 a 5; si las
+  respuestas son excluyentes), guardada con la clave `<id>@<hash del contenido>`.
+  `distinguibles` mide si un votante ve a la primera qué separa cada respuesta de las
+  demás; es un campo más de la misma llamada, que ve la pregunta con todas sus
+  respuestas. Una versión que no cambia conserva su nota: relanzar no la mueve. Las
+  adoptadas también se puntúan, sobre su texto actual: compiten con las candidatas, y
+  una edición a mano se vuelve a puntuar sola.
+- **Reformular**: una candidata suspendida (claridad, neutralidad o distinguibles < 4,
+  o respuestas no excluyentes) se reescribe con los problemas señalados y el pack del
+  tema. Es una versión nueva, así que se vuelve a puntuar. Como mucho 2
+  reformulaciones. Las adoptadas no se reformulan: se editan a mano.
+- **Duplicados**: al final, una llamada con todas las aprobadas que solo agrupa las
   que preguntan lo mismo; no pone notas.
 
 **La selección** (`pipeline/src/aqpv/select.py`) es un algoritmo fijo: misma entrada,
-misma selección.
+misma selección. Da el ORDEN del test, y el test de N son las N primeras: una sola
+regla para 10, 30 y 50.
 
 1. Descarta las que no están puntuadas o cuya versión actual suspende, y las que no se
-   apoyan en ninguna votación del pack.
-2. De cada grupo de duplicados se queda la de mejor puntuación.
+   apoyan en ninguna votación del pack. Las adoptadas, igual.
+2. De cada grupo de duplicados se queda la de mejor puntuación (en empate, la adoptada).
 3. Puntuación = (división + calidad + relevancia) / 3. División: en sus votaciones,
    el bando menor entre sí y no sobre la mitad de los partidos con datos. Calidad:
-   (claridad + neutralidad) / 10. Relevancia: la de la nota / 5.
-4. Primero la mejor de cada tema; luego, hasta 30, las mejores restantes con como
-   mucho 2 por tema.
+   (claridad + neutralidad + distinguibles) / 15. Relevancia: la de la nota / 5.
+4. Round robin por temas: en cada vuelta, la mejor que le quede a cada tema, y las de
+   la vuelta ordenadas por puntuación; hasta 50. Sin cupo fijo por tema: el que se
+   queda sin aptas deja de aportar.
 
-Un tema sin ninguna candidata apta se queda fuera: la selección lo dice, y lo que toca
-es mejorar sus candidatas, no bajar el listón.
+El `level` que ve la web sale de la posición (1–10: 10; 11–30: 30; 31–50: 50); no se
+guarda en ningún sitio.
 
 Un pack elige, entre las votaciones útiles del tema (no procedimentales, relevancia
 media o alta, con significado conocido), primero las del tema principal, luego las de
 relevancia alta, luego las que más dividen a los partidos (el bando menor entre sí y
 no) y luego las más recientes.
 
-`adopt` es la decisión de meter la pregunta en el test, y la toma (o la autoriza) una
-persona. Copia la candidata con un comentario de procedencia, nunca sobrescribe, y a
-partir de ahí el fichero se edita a mano. Regenerar las candidatas no toca las adoptadas.
+`adopt --seleccion` es la decisión de dar por buena la selección, y la toma (o la
+autoriza) una persona. Copia a curated las preguntas nuevas (con un comentario de
+procedencia; nunca sobrescribe una que ya esté) y escribe el orden en
+`curated/tests/votaciones/seleccion.csv`, que se sustituye entero: la composición del
+test se adopta en bloque. Una adoptada que la nueva selección deja fuera sale del test
+pero se queda en curated (y sus efectos también).
 
 Las 31 preguntas adoptadas hoy salieron de un flujo anterior (dos revisiones de todo
-el conjunto y una sola vuelta de reformulación; commit `f46c4a5`). El flujo actual lo
-sustituye para próximas versiones; lo adoptado no depende de él. La del aborto se
-reescribió a mano (ver su comentario).
+el conjunto y una sola vuelta de reformulación; commit `f46c4a5`). Su `seleccion.csv`
+se sacó con la regla de arriba sobre las notas de aquel flujo, con la del aborto
+(reescrita a mano, sin nota) al final; la próxima `aqpv llm preguntas` las puntúa con
+el flujo actual.
 
-**Las preguntas se congelan antes de codificar efectos**, o cada pregunta nueva
-obliga a recodificar.
+**Las preguntas se congelan antes de codificar efectos**: `aqpv llm efectos` codifica
+las de `seleccion.csv`, y una pregunta nueva solo cuesta codificar esa.
 
 ### Efectos: doble codificación
 
 ```sh
 uv run aqpv llm efectos         # A + B + árbitro -> data/proposals/efectos.csv y efectos.md
-uv run aqpv adopt --efectos     # añade a curated/efectos.csv lo que aún no esté
-uv run aqpv release             # -> public/data/quiz.json
+uv run aqpv adopt --efectos     # añade a curated/tests/votaciones/efectos.csv lo que falte
+uv run aqpv release             # -> public/data/quiz-<test>.json
 ```
 
 1. **Dos codificadores independientes** (Sonnet y Haiku, mismo prompt, sin verse)
@@ -340,10 +388,10 @@ uv run aqpv release             # -> public/data/quiz.json
 4. La propuesta combinada lleva en `nota` de dónde sale cada valor ("acuerdo A/B",
    "diferencia leve (A=-1, B=0)", "árbitro…", "DUDOSO, revisar: …").
 
-`adopt --efectos` solo AÑADE filas que no estén en `curated/efectos.csv`: nunca cambia
+`adopt --efectos` solo AÑADE filas que no estén en el `efectos.csv` del test: nunca cambia
 una que ya exista, así que una corrección a mano sobrevive a cualquier regeneración.
 Las dudosas entran con su nota "DUDOSO" para que el test funcione; se buscan con
-`rg DUDOSO data/curated/efectos.csv`.
+`rg DUDOSO data/curated/tests`.
 
 ## Actualizar y sacar una versión
 
@@ -357,9 +405,8 @@ uv run aqpv llm temas-votaciones   # solo clasifica lo nuevo o lo cambiado
 uv run aqpv llm puntos-iniciativas
 uv run aqpv packs preguntas
 uv run aqpv llm preguntas
-uv run aqpv llm mejorar-preguntas
 uv run aqpv select preguntas
-uv run aqpv adopt --seleccion     # decisión: solo añade las preguntas nuevas
+uv run aqpv adopt --seleccion     # decisión: añade las nuevas y fija el orden del test
 uv run aqpv llm efectos
 uv run aqpv adopt --efectos       # decisión: solo añade los efectos nuevos
 ```
@@ -367,22 +414,27 @@ uv run aqpv adopt --efectos       # decisión: solo añade los efectos nuevos
 Y para la web:
 
 ```sh
-uv run aqpv release                    # borrador -> public/data/quiz.json
+uv run aqpv release                    # borrador -> public/data/quiz-<test>.json
+uv run aqpv release --test votaciones  # solo ese test
 uv run aqpv release --version 2026.11  # además congela data/release/2026.11/
 ```
 
-`public/data/quiz.json` es **el límite entre el pipeline y la web**: la web no sabe
-nada del pipeline. Formato en `public/data/README.md`. La release añade a cada
-respuesta un campo opcional `evidence` (confianza y fuentes por partido) que el
-validador de la web comprueba. `release` se niega a sobrescribir `quiz.json` si no hay
-preguntas, para no borrar los datos de demostración.
+`public/data/quiz-<test>.json` (uno por test, con la forma de `quiz.json`) es **el
+límite entre el pipeline y la web**: la web no sabe nada del pipeline. Formato en
+`public/data/README.md`. Las preguntas van en el orden de `seleccion.csv`; la release
+añade a cada una su `level` y a cada respuesta un campo opcional `evidence` (confianza
+y fuentes por partido). También avisa de las respuestas que puntúan casi igual a todos
+los partidos (para el resultado da lo mismo cuál se elija): son para reformular. Un test sin preguntas
+no genera fichero. `public/data/quiz.json` es el formato anterior (un solo test); se
+queda mientras la web no lea los nuevos.
 
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
-proposals (qué dice ahora el LLM) y, tras adoptar, curated. Una release congela
-`quiz.json` en `data/release/<versión>/` junto a `fuentes.json` (la huella de cada
-manifiesto de raw usado) y `raw.tar.xz` (el contenido de raw, como asset de la GitHub
-Release); el diff de
-curated entre dos releases son las notas de la versión.
+proposals (qué dice ahora el LLM) y, tras adoptar, curated. Una release congela los
+`quiz-<test>.json` en `data/release/<versión>/` junto a `fuentes.json` (la huella de
+cada manifiesto de raw usado) y `raw.tar.xz` (el contenido de raw, como asset de la
+GitHub Release); el diff de curated entre dos releases son las notas de la versión.
+Una versión publicada necesita, en cada test que incluya, todos los efectos y como
+mucho 50 preguntas; `--test` deja fuera el que no esté listo.
 
 ## Licencias
 

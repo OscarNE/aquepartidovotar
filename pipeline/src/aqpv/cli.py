@@ -6,6 +6,7 @@ import argparse
 import sys
 
 from aqpv.http import Http
+from aqpv.paths import TESTS
 from aqpv.raw import RawStore
 
 
@@ -89,6 +90,7 @@ def cmd_llm(args: argparse.Namespace) -> int:
     # Las etapas compuestas eligen el modelo de cada subetapa en modelos.toml.
     compuestas = {"mejorar-preguntas", "efectos"}
     model = args.model if args.stage in compuestas else llm.modelo(args.stage, args.model)
+    # preguntas genera con su modelo y mejora con los de modelos.toml.
     return stages[args.stage](model, args.limit, args.jobs, batch)
 
 
@@ -104,13 +106,13 @@ def cmd_adopt(args: argparse.Namespace) -> int:
     if not args.id:
         print("Indica un id o --seleccion.", file=sys.stderr)
         return 2
-    return preguntas.adopt(args.id, args.orden)
+    return preguntas.adopt(args.id)
 
 
 def cmd_select(args: argparse.Namespace) -> int:
     from aqpv import select
 
-    return select.run(args.n, args.max_por_tema)
+    return select.run()
 
 
 def cmd_packs(args: argparse.Namespace) -> int:
@@ -132,7 +134,7 @@ def cmd_raw(args: argparse.Namespace) -> int:
 def cmd_release(args: argparse.Namespace) -> int:
     from aqpv import release
 
-    return release.run(args.version)
+    return release.run(args.version, args.test)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -169,21 +171,21 @@ def main(argv: list[str] | None = None) -> int:
     m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")
     m.set_defaults(func=cmd_llm)
 
-    r = sub.add_parser("release", help="data/curated -> public/data/quiz.json")
+    r = sub.add_parser("release", help="data/curated -> public/data/quiz-<test>.json")
     r.add_argument("--version", help="congela una versión en data/release/<versión>/")
+    r.add_argument("--test", action="append", choices=TESTS,
+                   help="solo este test (repetible); por defecto, todos con preguntas")  # fmt: skip
     r.set_defaults(func=cmd_release)
 
     a = sub.add_parser("adopt", help="pasa una propuesta a data/curated/ (lo ejecuta una persona)")
     a.add_argument("id", nargs="?")
-    a.add_argument("--seleccion", action="store_true", help="adopta toda la selección propuesta")
+    a.add_argument("--seleccion", action="store_true",
+                   help="adopta las nuevas de la selección y fija el orden del test")  # fmt: skip
     a.add_argument("--efectos", action="store_true", help="añade los efectos propuestos")
-    a.add_argument("--orden", type=int, default=0, help="posición en el test")
     a.set_defaults(func=cmd_adopt)
 
     se = sub.add_parser("select", help="selección determinista -> data/proposals/seleccion_*")
     se.add_argument("kind", choices=["preguntas"])
-    se.add_argument("--n", type=int, default=30)
-    se.add_argument("--max-por-tema", type=int, default=2)
     se.set_defaults(func=cmd_select)
 
     rw = sub.add_parser("raw", help="empaqueta o restaura el contenido de data/raw")

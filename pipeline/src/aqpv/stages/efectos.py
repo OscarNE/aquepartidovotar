@@ -1,6 +1,6 @@
 """Efectos con doble codificación: cuánto encaja cada respuesta con cada partido.
 
-Para cada pregunta adoptada (data/curated/preguntas/):
+Para cada pregunta del test de votaciones (las de curated/tests/votaciones/seleccion.csv):
 
 1. **Dos codificadores independientes** (``efectos_a``, ``efectos_b``; modelos distintos
    en modelos.toml, mismo prompt) puntúan cada (partido, respuesta) de -2 a +2 con
@@ -17,7 +17,7 @@ El pack del tema va como contexto compartido (``llm.CONTEXTO``): las preguntas d
 mismo tema comparten caché.
 
 Salidas: data/proposals/efectos_{a,b,arbitro}.jsonl, y la propuesta combinada en
-data/proposals/efectos.csv (mismas columnas que curated/efectos.csv) con su vista
+data/proposals/efectos.csv (mismas columnas que su efectos.csv en curated) con su vista
 data/proposals/efectos.md. ``aqpv adopt --efectos`` la pasa a curated.
 """
 
@@ -29,16 +29,22 @@ import json
 import tomllib
 
 from aqpv import llm, packs
-from aqpv.paths import CURATED, DATA
+from aqpv.paths import DATA, test_dir
+from aqpv.stages.preguntas import leer_seleccion
 
+TEST = test_dir("votaciones")
 PROPUESTA = DATA / "proposals" / "efectos.csv"
 REVIEW = DATA / "proposals" / "efectos.md"
 COLUMNAS = ["pregunta", "respuesta", "partido", "valor", "confianza", "pruebas", "nota"]
 
 
 def preguntas_adoptadas() -> list[dict]:
-    qs = [tomllib.loads(p.read_text()) for p in sorted((CURATED / "preguntas").glob("*.toml"))]
-    return sorted(qs, key=lambda q: (q.get("orden", 0), q["id"]))
+    """Las preguntas del test, en su orden. Las adoptadas que no están en la selección
+    no se codifican."""
+    d = TEST / "preguntas"
+    return [
+        tomllib.loads((d / f"{q}.toml").read_text()) for q in leer_seleccion(TEST / "seleccion.csv")
+    ]
 
 
 def _contexto(pack: dict) -> str:
@@ -169,7 +175,7 @@ def validar_arbitraje(entrada: dict, salida: dict) -> str | None:
 
 
 def combinar(cods: list[tuple[str, dict]]) -> tuple[list[dict], dict[str, dict]]:
-    """Filas para curated/efectos.csv y un resumen por pregunta."""
+    """Filas para el efectos.csv del test y un resumen por pregunta."""
     ra, rb = llm.Proposals("efectos_a").records, llm.Proposals("efectos_b").records
     rarb = llm.Proposals("efectos_arbitro").records
     filas, resumen = [], {}
@@ -325,12 +331,12 @@ def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int
 
 
 def adopt() -> int:
-    """Añade a curated/efectos.csv las filas propuestas que aún no estén. Nunca cambia
+    """Añade al efectos.csv del test las filas propuestas que aún no estén. Nunca cambia
     una fila que ya exista: lo de curated lo ha decidido una persona."""
     if not PROPUESTA.exists():
         print("No hay propuesta: ejecuta `aqpv llm efectos`.")
         return 1
-    destino = CURATED / "efectos.csv"
+    destino = TEST / "efectos.csv"
     with open(destino, newline="") as f:
         actuales = list(csv.DictReader(f))
     hay = {(r["pregunta"], r["respuesta"], r["partido"]) for r in actuales}
@@ -341,7 +347,7 @@ def adopt() -> int:
     destino.write_text(_csv(actuales + nuevas))
     dudosas = sum(r["nota"].startswith("DUDOSO") for r in nuevas)
     print(
-        f"{len(nuevas)} efectos añadidos a curated/efectos.csv ({len(actuales)} ya estaban, "
-        f"sin tocar). {dudosas} marcados DUDOSO en la nota: revísalos."
+        f"{len(nuevas)} efectos añadidos a curated/tests/votaciones/efectos.csv "
+        f"({len(actuales)} ya estaban, sin tocar). {dudosas} marcados DUDOSO en la nota: revísalos."
     )
     return 0
