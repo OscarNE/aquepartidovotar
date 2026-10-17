@@ -13,10 +13,12 @@ que propongan asuntos distintos. Un tema se agota cuando una ronda no le da ning
 apta nueva, o tras MAX_RONDAS. Así se cubre todo lo que se pueda de forma uniforme y,
 cuando un tema se queda sin contenido, los demás compensan.
 
-Cuentan también las adoptadas (curated), así que no se generan preguntas para un tema
-que ya tiene las suyas. El elemento de la ronda r de un tema es ``<tema>#<r>`` (la 0,
-``<tema>``); para decidir la ronda r solo cuenta lo de rondas anteriores, así que
-relanzar da el mismo plan y todo sale de la caché.
+Para la cuota cuentan también las adoptadas (curated), así que no se generan preguntas
+para un tema que ya tiene las suyas; pero la ENTRADA de una ronda solo depende de las
+candidatas de rondas anteriores, nunca de curated: adoptar no regenera nada. El
+elemento de la ronda r de un tema es ``<tema>#<r>`` (la 0, ``<tema>``); para decidir
+la ronda r solo cuenta lo de rondas anteriores, así que relanzar da el mismo plan y todo
+sale de la caché.
 
 Las candidatas no entran solas en el test: ``aqpv select`` y ``aqpv adopt``.
 """
@@ -124,19 +126,20 @@ def plan(ronda: int, estados: dict[str, dict], temas: list[str]) -> dict[str, in
     }
 
 
-def items(ronda: int, cuantas: dict[str, int], estados: dict[str, dict]) -> list[tuple[str, dict]]:
+def items(ronda: int, cuantas: dict[str, int]) -> list[tuple[str, dict]]:
     pks = packs.load("preguntas")
+    originales = list(candidatas().values())
     out = []
     for t, k in sorted(cuantas.items()):
-        # Lo que ya hay sobre el tema: las adoptadas y las originales de rondas previas
-        # (no sus reformulaciones, para que la entrada no cambie al mejorarlas).
+        # Lo que ya hay sobre el tema: las candidatas originales de rondas previas. Ni sus
+        # reformulaciones ni las adoptadas: así la entrada no cambia al mejorar o adoptar
+        # (si cambiara, se regeneraría la ronda entera).
         previas = [
-            e for e in estados.values()
-            if e["tema"] == t and (e["adoptada"] or ronda_de(e["registro"]["id"]) < ronda)
+            q for q, r in originales
+            if tema_de(r["id"]) == t and ronda_de(r["id"]) < ronda
         ]  # fmt: skip
         existentes = []
-        for e in sorted(previas, key=lambda e: e["pregunta"]["id"]):
-            q = e["original"]
+        for q in sorted(previas, key=lambda q: q["id"]):
             existentes.append(
                 {
                     "id": q["id"],
@@ -243,7 +246,7 @@ def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
         print(
             f"Generación, ronda {ronda}: {sum(cuantas.values())} preguntas en {len(cuantas)} temas"
         )
-        s = llm.run(stage, items(ronda, cuantas, estados), batch_size=1, jobs=jobs, limit=limit,
+        s = llm.run(stage, items(ronda, cuantas), batch_size=1, jobs=jobs, limit=limit,
                     validate=validate)  # fmt: skip
         fallidos += s["lotes_fallidos"]
     fallidos += mejora.mejorar(None, limit, jobs, batch_size)

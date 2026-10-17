@@ -76,10 +76,23 @@ Un elemento solo vuelve al LLM si cambia su `input_sha` o el `prompt_sha`. Por e
 relanzar una etapa es gratis, y cambiar el prompt regenera todo lo de esa etapa (y el
 diff de git enseña el efecto del cambio de prompt).
 
-Las llamadas son `claude -p` **sin herramientas, sin MCP, sin configuración del
-usuario y desde un directorio temporal**: el modelo solo ve el prompt y los elementos,
-con salida validada contra el esquema. Ninguna etapa debe pedir al modelo datos de
-memoria: lo que no esté en la entrada no existe.
+Las llamadas van por el Claude Agent SDK (`pipeline/src/aqpv/llm.py`), con la sesión
+de Claude Code del usuario, **sin herramientas integradas, sin otros MCP, sin
+configuración del usuario y desde un directorio temporal**: el modelo solo ve el prompt
+y los elementos. Ninguna etapa debe pedir al modelo datos de memoria: lo que no esté en
+la entrada no existe.
+
+**Entrega validada.** El modelo no contesta con texto: entrega el resultado llamando a
+una herramienta `entregar`, que lo valida en el momento (el esquema JSON, que estén
+todos los ids y el validador de la etapa: votaciones del pack, slugs, rejillas
+completas…) y le devuelve los errores para que los corrija en la misma conversación.
+Topes por llamada: 4 entregas, 8 vueltas y 3 $; si se agotan, el lote falla y se
+reintenta en la siguiente ejecución. Dentro de un lote el modelo ve ids cortos (`e1`,
+`e2`…), que se traducen al volver: los largos (`<id>@<hash>`) los recortaba.
+
+**Registro.** Cada ejecución de una etapa que llama al modelo deja una línea en
+`data/runs/llm.jsonl` (fuera de git): elementos, lotes fallidos y por qué, entregas,
+tokens, coste y duración. `aqpv runs` lo resume.
 
 ### curated: lo adoptado
 
@@ -222,9 +235,9 @@ Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`) y `textos`
 ### Caché de prompts
 
 La API cachea por **prefijo**: lo que se repite al principio de varias llamadas se cobra
-a ~0,1x (medido con `claude -p`: la segunda llamada con el mismo system prompt de 13.000
-tokens costó 12 veces menos). `claude -p` pone un punto de caché al final del system
-prompt y otro al final de la conversación; **no** pone ninguno intermedio (medido: con
+a ~0,1x (medido con `claude -p`, que es lo que ejecuta el SDK por debajo: la segunda
+llamada con el mismo system prompt de 13.000 tokens costó 12 veces menos). Pone un
+punto de caché al final del system prompt y otro al final de la conversación; **no** pone ninguno intermedio (medido: con
 "genérico + partido A" cacheado, "genérico + partido B" no reutiliza el genérico). Así
 se reparte cada llamada (`pipeline/src/aqpv/llm.py`):
 

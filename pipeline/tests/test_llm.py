@@ -12,6 +12,7 @@ def stage():
 @pytest.fixture
 def fake_claude(monkeypatch, tmp_path):
     monkeypatch.setattr(llm, "PROPOSALS", tmp_path)
+    monkeypatch.setattr(llm, "RUNS", tmp_path / "runs.jsonl")
     monkeypatch.setattr(llm.Proposals.__init__, "__defaults__", (tmp_path,))
 
     class Calls(list):
@@ -22,7 +23,7 @@ def fake_claude(monkeypatch, tmp_path):
     calls.contextos = []
     calls.ids = []
 
-    def call(stage, items, contexto=""):
+    def call(stage, items, contexto="", revisar=None):
         calls.append([i["v"] for i in items])  # el id que ve el modelo es un alias
         calls.ids.append([i["id"] for i in items])
         calls.contextos.append(contexto)
@@ -104,10 +105,35 @@ def test_context_is_part_of_the_input(stage, fake_claude):
 
 
 def test_single_item_batch_accepts_any_returned_id(stage, monkeypatch, fake_claude):
-    def call(stage, items, contexto=""):
+    def call(stage, items, contexto="", revisar=None):
         usage = {"entrada": 1, "cache_escrita": 0, "cache_leida": 0, "salida": 1, "coste_usd": 0.0}
         return [{"id": "otro-id", "x": "X"}], "m", usage
 
     monkeypatch.setattr(llm, "call_claude", call)
     assert llm.run(stage, [("a@123", {"v": "x"})], log=lambda *_: None)["lotes_fallidos"] == 0
     assert llm.Proposals("t").records["a@123"]["output"] == {"x": "X"}
+
+
+def test_runs_are_logged(stage, fake_claude, tmp_path):
+    llm.run(stage, [("a", {"v": "uno"})], log=lambda *_: None)
+    llm.run(stage, [("a", {"v": "uno"})], log=lambda *_: None)  # al día: no se registra
+    (r,) = llm.ejecuciones(tmp_path / "runs.jsonl")
+    assert r["etapa"] == "t" and r["hechos"] == 1 and r["lotes_fallidos"] == 0
+
+
+def test_revisar_reports_errors_with_the_ids_the_model_sees(stage, monkeypatch, fake_claude):
+    vistos = []
+
+    def call(stage, items, contexto="", revisar=None):
+        vistos.append(revisar([{"id": "e1", "x": "ok"}]))
+        vistos.append(revisar([{"id": "e1", "x": "MAL"}, {"id": "e2", "x": "ok"}]))
+        usage = {"entrada": 1, "cache_escrita": 0, "cache_leida": 0, "salida": 1, "coste_usd": 0.0}
+        return [{"id": "e1", "x": "ok"}, {"id": "e2", "x": "ok"}], "m", usage
+
+    monkeypatch.setattr(llm, "call_claude", call)
+    validate = lambda e, s: "mal" if s["x"] == "MAL" else None  # noqa: E731
+    stats = llm.run(stage, [("a", {"v": "1"}), ("b", {"v": "2"})], validate=validate,
+                    log=lambda *_: None)  # fmt: skip
+    assert stats["lotes_fallidos"] == 0
+    assert vistos[0] == ["tienen que estar todos los ids: faltan ['e2'], sobran []"]
+    assert vistos[1] == ["e1: mal"]  # el error lleva el id que ve el modelo

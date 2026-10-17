@@ -131,6 +131,26 @@ def cmd_raw(args: argparse.Namespace) -> int:
     return archivo.unpack(Path(args.fichero).resolve())
 
 
+def cmd_runs(args: argparse.Namespace) -> int:
+    from aqpv import llm
+
+    rs = llm.ejecuciones()[-args.n :]
+    if not rs:
+        print("Aún no hay ejecuciones registradas (data/runs/llm.jsonl).")
+        return 0
+    print(f"{'inicio':19}  {'etapa':22} {'modelo':7} {'hechos':>9} {'fallos':>6} "
+          f"{'entregas':>8} {'min':>5} {'coste':>7}")  # fmt: skip
+    for r in rs:
+        hechos = f"{r['hechos']}/{r['pendientes']}"
+        print(f"{r['inicio'][:19]}  {r['etapa'][:22]:22} {r['modelo'][:7]:7} {hechos:>9} "
+              f"{r['lotes_fallidos']:>6} {r['uso'].get('entregas', 0):>8} "
+              f"{r['segundos'] / 60:>5.1f} {r['coste_usd']:>7.2f}")  # fmt: skip
+        for e in r["errores"][:2]:
+            print(f"    ! {e[:150]}")
+    print(f"Total: ${sum(r['coste_usd'] for r in rs):.2f} en {len(rs)} ejecuciones")
+    return 0
+
+
 def cmd_release(args: argparse.Namespace) -> int:
     from aqpv import release
 
@@ -192,6 +212,10 @@ def main(argv: list[str] | None = None) -> int:
     rw.add_argument("accion", choices=["pack", "unpack"])
     rw.add_argument("fichero", help="el .tar.xz (p. ej. data/release/<versión>/raw.tar.xz)")
     rw.set_defaults(func=cmd_raw)
+
+    ru = sub.add_parser("runs", help="últimas ejecuciones de etapas LLM: resultado y coste")
+    ru.add_argument("-n", type=int, default=30, help="cuántas (por defecto 30)")
+    ru.set_defaults(func=cmd_runs)
 
     s = sub.add_parser("status", help="qué hay en data/raw")
     s.set_defaults(func=cmd_status)

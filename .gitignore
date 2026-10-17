@@ -56,3 +56,6 @@ __pycache__/
 .ruff_cache/
 # El contenido de raw de cada versión va como asset de la GitHub Release, no en git
 data/release/*/raw.tar.xz
+
+# Registro de ejecuciones de etapas LLM (aqpv runs)
+data/runs/

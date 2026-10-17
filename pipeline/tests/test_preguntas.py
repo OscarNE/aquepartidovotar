@@ -130,3 +130,15 @@ def test_same_content_same_key():
 
     assert M.clave("a", q()) == M.clave("a", q(justificacion="otra"))  # no cuenta para la nota
     assert M.clave("a", q()) != M.clave("a", q(texto="otro"))
+
+
+def test_round_input_depends_only_on_earlier_candidates(monkeypatch):
+    rec = lambda i: {"id": i}  # noqa: E731
+    cands = {"vivienda-a": (q(id="vivienda-a"), rec("vivienda")),
+             "vivienda-b": (q(id="vivienda-b"), rec("vivienda#1"))}  # fmt: skip
+    monkeypatch.setattr(P, "candidatas", lambda: cands)
+    monkeypatch.setattr(P.packs, "load", lambda kind: {"vivienda": PACK})
+    ((_, r0),) = P.items(0, {"vivienda": 4})
+    ((_, r1),) = P.items(1, {"vivienda": 2})
+    assert r0["existentes"] == [] and r0["cuantas"] == 4
+    assert [x["id"] for x in r1["existentes"]] == ["vivienda-a"]  # solo rondas anteriores

@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Pipeline de datos de aquepartidovotar: descarga, limpieza y procesado con LLM"
 requires-python = ">=3.13"
 dependencies = [
+    "claude-agent-sdk>=0.2.168",
     "httpx>=0.28",
+    "jsonschema>=4.26.0",
     "polars>=1.30",
 ]
 
