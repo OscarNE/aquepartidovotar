@@ -7,9 +7,15 @@ conserva siempre la misma nota, y relanzar no la mueve.
 
     v0 (de ``preguntas``) ──puntuar──▶ ¿suspende? ──sí──▶ reformular ──▶ v1 ──puntuar──▶ …
 
-Como mucho MAX_REFORMULACIONES por pregunta; si la última versión sigue suspendiendo,
-se queda fuera y la selección lo dice. Termina siempre: cada vuelta es una versión
-nueva y el número de vueltas es fijo.
+Dos listones distintos:
+
+- **mejorable** (alguna nota < MIN_MEJORA o respuestas incompletas): se reformula, como
+  mucho MAX_REFORMULACIONES veces. Termina siempre: cada vuelta es una versión nueva y
+  el número de vueltas es fijo.
+- **apta** (ninguna nota < MIN_APTA): puede entrar en el test. Lo demás (respuestas
+  incompletas, notas de 3) no descarta: resta en la puntuación de la selección.
+
+De cada pregunta cuenta su MEJOR versión puntuada, no necesariamente la última.
 
 Las adoptadas (curated) también se puntúan, sobre su texto actual: así compiten en la
 selección con las candidatas, y una edición a mano se vuelve a puntuar sola. No se
@@ -27,7 +33,8 @@ import json
 from aqpv import llm, packs
 from aqpv.stages import preguntas
 
-MIN_CALIDAD = 4
+MIN_MEJORA = 4
+MIN_APTA = 3
 MAX_REFORMULACIONES = 2
 CONTENIDO = ("texto", "contexto", "respuestas")
 
@@ -36,11 +43,21 @@ def clave(qid: str, q: dict) -> str:
     return f"{qid}@{llm.sha({k: q[k] for k in CONTENIDO})}"
 
 
-def suspendida(p: dict) -> bool:
-    return (
-        min(p["claridad"], p["neutralidad"], p["distinguibles"]) < MIN_CALIDAD
-        or not p["respuestas_ok"]
-    )
+def _min(p: dict) -> int:
+    return min(p["claridad"], p["neutralidad"], p["distinguibles"])
+
+
+def mejorable(p: dict) -> bool:
+    return _min(p) < MIN_MEJORA or not p["respuestas_ok"]
+
+
+def apta(p: dict) -> bool:
+    return _min(p) >= MIN_APTA
+
+
+def valor(p: dict) -> int:
+    """Para elegir la mejor versión de una pregunta."""
+    return p["claridad"] + p["neutralidad"] + p["distinguibles"] + 5 * p["respuestas_ok"]
 
 
 def _outputs(stage: str) -> dict[str, dict]:
@@ -52,25 +69,32 @@ def versiones(qid: str, q0: dict, notas: dict, reformas: dict) -> list[dict]:
     cadena = [q0]
     while len(cadena) <= MAX_REFORMULACIONES:
         k = clave(qid, cadena[-1])
-        if k not in notas or not suspendida(notas[k]) or k not in reformas:
+        if k not in notas or not mejorable(notas[k]) or k not in reformas:
             break
         cadena.append({**reformas[k], "id": qid})
     return cadena
 
 
+def _version(qid: str, q: dict, ronda: int, notas: dict) -> dict:
+    k = clave(qid, q)
+    return {"pregunta": q, "ronda": ronda, "clave": k, "nota": notas.get(k)}
+
+
 def actuales() -> dict[str, dict]:
-    """id -> estado actual de cada candidata: ``pregunta`` (última versión),
-    ``original``, ``tema``, ``registro`` (el de ``preguntas``), ``ronda`` (0 = original),
-    ``clave`` y ``nota`` (None si esa versión aún no se ha puntuado)."""
+    """id -> estado de cada candidata: su mejor versión puntuada (``pregunta``, ``ronda``
+    (0 = original), ``clave``, ``nota``; si ninguna tiene nota, la última), la
+    ``ultima`` (la que se puntúa o reformula a continuación), ``original``, ``tema`` y
+    ``registro`` (el de ``preguntas``)."""
     notas, reformas = _outputs("puntuar_preguntas"), _outputs("reformular_preguntas")
     out = {}
     for qid, (q0, rec) in preguntas.candidatas().items():
-        cadena = versiones(qid, q0, notas, reformas)
-        q = cadena[-1]
-        k = clave(qid, q)
-        out[qid] = {"pregunta": q, "original": q0, "tema": preguntas.tema_de(rec["id"]),
-                    "registro": rec, "ronda": len(cadena) - 1, "clave": k,
-                    "nota": notas.get(k), "adoptada": False}  # fmt: skip
+        vs = [_version(qid, q, i, notas) for i, q in enumerate(versiones(qid, q0, notas, reformas))]
+        puntuadas = [v for v in vs if v["nota"]]
+        mejor = (
+            max(puntuadas, key=lambda v: (valor(v["nota"]), v["ronda"])) if puntuadas else vs[-1]
+        )
+        out[qid] = {**mejor, "ultima": vs[-1], "original": q0, "adoptada": False,
+                    "tema": preguntas.tema_de(rec["id"]), "registro": rec}  # fmt: skip
     return out
 
 
@@ -80,14 +104,15 @@ def todas() -> dict[str, dict]:
     out = actuales()
     for q in preguntas.adoptadas():
         q = {**q, "contexto": q.get("contexto", ""), "votaciones": q.get("votaciones", [])}
-        k = clave(q["id"], q)
-        out[q["id"]] = {"pregunta": q, "original": q, "tema": q["tema"], "registro": None,
-                        "ronda": 0, "clave": k, "nota": notas.get(k), "adoptada": True}  # fmt: skip
+        v = _version(q["id"], q, 0, notas)
+        out[q["id"]] = {**v, "ultima": v, "original": q, "tema": q["tema"], "registro": None,
+                        "adoptada": True}  # fmt: skip
     return out
 
 
 def aprobada(estado: dict) -> bool:
-    return estado["nota"] is not None and not suspendida(estado["nota"])
+    """Apta para el test (su mejor versión)."""
+    return estado["nota"] is not None and apta(estado["nota"])
 
 
 # --- etapas ---------------------------------------------------------------------------
@@ -95,8 +120,9 @@ def aprobada(estado: dict) -> bool:
 
 def _items_puntuar(estados: dict[str, dict]) -> list[tuple[str, dict]]:
     return [
-        (e["clave"], {"tema": e["tema"], **{k: e["pregunta"][k] for k in CONTENIDO}})
+        (u["clave"], {"tema": e["tema"], **{k: u["pregunta"][k] for k in CONTENIDO}})
         for _, e in sorted(estados.items())
+        for u in [e["ultima"]]
     ]
 
 
@@ -104,19 +130,20 @@ def _items_reformular(estados: dict[str, dict]) -> list[tuple[str, dict]]:
     pks = packs.load("preguntas")
     out = []
     for _, e in sorted(estados.items()):
-        if e["adoptada"] or e["nota"] is None or not suspendida(e["nota"]):
+        u = e["ultima"]
+        if e["adoptada"] or u["nota"] is None or not mejorable(u["nota"]):
             continue
-        if e["ronda"] >= MAX_REFORMULACIONES:
+        if u["ronda"] >= MAX_REFORMULACIONES:
             continue
         campos = ("claridad", "neutralidad", "distinguibles", "respuestas_ok", "problemas")
-        nota = {k: e["nota"][k] for k in campos}
-        pregunta = {k: v for k, v in e["pregunta"].items() if k not in ("cambios",)}
+        nota = {k: u["nota"][k] for k in campos}
+        pregunta = {k: v for k, v in u["pregunta"].items() if k not in ("cambios",)}
         # El pack del tema va como contexto compartido: las preguntas del mismo tema
         # comparten caché. Va como JSON ordenado para que el prefijo sea estable.
         contexto = "Pack del tema (votaciones):\n" + json.dumps(
             pks[e["tema"]]["votaciones"], ensure_ascii=False, sort_keys=True
         )
-        out.append((e["clave"], {"tema": e["tema"], "pregunta": pregunta, "revision": nota,
+        out.append((u["clave"], {"tema": e["tema"], "pregunta": pregunta, "revision": nota,
                                  llm.CONTEXTO: contexto}))  # fmt: skip
     return out
 
@@ -190,6 +217,6 @@ def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int
     estados = todas()
     aprobadas = sum(aprobada(e) for e in estados.values())
     sin_nota = sum(e["nota"] is None for e in estados.values())
-    print(f"{aprobadas} aprobadas de {len(estados)} (adoptadas incluidas); {sin_nota} sin puntuar")
+    print(f"{aprobadas} aptas de {len(estados)} (adoptadas incluidas); {sin_nota} sin puntuar")
     preguntas.REVIEW.write_text(preguntas.render_review())
     return 1 if fallidos else 0

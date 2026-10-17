@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: La proposición de ley del PP para garantizar secciones judiciales especializadas en violencia sobre la mujer y la especialización de sus jueces recibió el sí de PP, Junts y PNV. PSOE, Sumar, Podemos, ERC, Bildu, BNG y Vox votaron no, por lo que la votación no aclara qué alternativa prefiere cada partido.
+
+id = "igualdad-justicia-especializada-violencia"
+tema = "igualdad"
+texto = "¿Cómo debería organizarse la atención judicial de los casos de violencia sobre la mujer?"
+contexto = "El Congreso rechazó una proposición de ley del PP para garantizar el funcionamiento de secciones judiciales dedicadas en exclusiva a la violencia sobre la mujer y la especialización de los jueces que las integran. La pregunta es qué modelo debería seguirse para estos casos."
+votaciones = ["leg15-s102-20250325-v002"]
+
+[[respuestas]]
+id = "ley-especializacion"
+texto = "Aprobar una ley que garantice secciones judiciales específicas y jueces especializados."
+
+[[respuestas]]
+id = "reforzar-sin-ley"
+texto = "Reforzar con más medios y formación las secciones actuales, sin aprobar una ley."
+
+[[respuestas]]
+id = "mantener-actual"
+texto = "Mantener la organización actual de estos casos, sin cambios ni nuevos recursos."
+
+[[respuestas]]
+id = "juzgados-ordinarios"
+texto = "Que estos casos los traten los juzgados ordinarios, sin secciones específicas."

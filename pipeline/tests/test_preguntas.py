@@ -71,9 +71,8 @@ def estado(qid, tema, item=None, ok=True):
 def test_plan_pide_a_los_temas_por_debajo_de_la_cuota(monkeypatch):
     monkeypatch.setattr(P, "N", 6)
     estados = {"a1": estado("a1", "a"), "a2": estado("a2", "a"), "a3": estado("a3", "a")}
-    # ronda 0: a ya tiene 3 adoptadas; b y c necesitan llegar a 2 (+1 de margen)
-    assert P.plan(0, estados, ["a", "b", "c"]) == {"b": 3, "c": 3}
-    # ronda 1: b sacó 2 aptas; c ninguna -> c agotado, b tiene que compensar
+    assert P.plan(0, estados, ["a", "b"]) == {"a": 4, "b": 4}  # la primera, fija
+    # ronda 1: a tiene 3 adoptadas, b sacó 2 aptas, c ninguna -> c agotado, b compensa
     estados |= {"b1": estado("b1", "b", "b"), "b2": estado("b2", "b", "b"),
                 "c1": estado("c1", "c", "c", ok=False)}  # fmt: skip
     assert P.plan(1, estados, ["a", "b", "c"]) == {"b": 2}
@@ -95,14 +94,14 @@ def test_reformulada_must_use_pack_votes():
     assert "pack" in M.validar_reformulada(entrada, {**sin_id, "votaciones": ["v9"]})
 
 
-def test_suspendida():
+def test_mejorable_y_apta():
     from aqpv.stages import mejora as M
 
     ok = {"claridad": 4, "neutralidad": 5, "distinguibles": 4, "respuestas_ok": True}
-    assert not M.suspendida(ok)
-    assert M.suspendida({**ok, "neutralidad": 3})
-    assert M.suspendida({**ok, "distinguibles": 3})
-    assert M.suspendida({**ok, "respuestas_ok": False})
+    assert not M.mejorable(ok) and M.apta(ok)
+    assert M.mejorable({**ok, "neutralidad": 3}) and M.apta({**ok, "neutralidad": 3})
+    assert M.mejorable({**ok, "respuestas_ok": False}) and M.apta({**ok, "respuestas_ok": False})
+    assert not M.apta({**ok, "distinguibles": 2})
 
 
 def test_version_chain_stops_at_pass_or_limit():

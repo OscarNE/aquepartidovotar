@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación para admitir a trámite la ampliación de los supuestos de prisión permanente revisable, PP y Vox votaron sí; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
+
+id = "seguridad_justicia-prision-permanente-revisable"
+tema = "seguridad_justicia"
+texto = "¿Qué postura defiendes sobre la prisión permanente revisable y su posible aplicación a más delitos?"
+contexto = "La prisión permanente revisable es una pena de cárcel sin una duración máxima fijada de antemano, cuya continuidad se revisa tras un período mínimo de cumplimiento. El Congreso votó si admitir a trámite una propuesta para aplicarla en más supuestos de los actuales."
+votaciones = ["leg15-s165-20260317-v002"]
+
+[[respuestas]]
+id = "ampliar"
+texto = "Mantenerla y ampliarla a más delitos de los actuales."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla solo en los delitos actuales, sin ampliarla."
+
+[[respuestas]]
+id = "suprimir"
+texto = "Suprimirla y sustituirla por penas de duración fija."

@@ -128,13 +128,14 @@ valor. Estado a 2026-10-17:
 | `partidos.csv` | El agente: formaciones y grupos sacados del dataset del Congreso; siglas, colores y descripciones propuestos por él | El criterio de `en_test` (CC y UPN fuera); los colores y descripciones no |
 | `afiliacion.csv` | El agente: fechas del dataset de diputados, fuente de prensa buscada por él | El criterio (los votos de Podemos, aparte de los de Sumar) |
 | `alias_diputados.csv` | El agente (un caso evidente en los datos) | No |
-| `tests/votaciones/preguntas/*.toml` | 30 generadas, revisadas y reformuladas por LLM y elegidas por `aqpv select`; la del aborto, reescrita a mano por el agente | La lista de 30, en bloque; ninguna editada aún |
-| `tests/votaciones/seleccion.csv` | El agente, con la regla de `select` sobre las notas del flujo anterior; el aborto, sin nota, al final | No |
-| `tests/votaciones/efectos.csv` | 1.070 por doble codificación LLM y árbitro (`aqpv llm efectos`) | Adoptados en bloque; las 25 marcadas `DUDOSO` sin revisar |
+| `tests/votaciones/preguntas/*.toml` | 65: 30 del flujo anterior (Opus) y 34 del actual (Sonnet, `aqpv llm preguntas`), generadas, puntuadas y reformuladas por LLM; la del aborto, reescrita a mano por el agente | Las 30 primeras, en bloque; ninguna editada aún. Las 34 nuevas, no |
+| `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-17): 50 en 20 temas, 16 de las anteriores | El criterio (round robin, listones); la lista, no |
+| `tests/votaciones/efectos.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos`): 1.070 de las 31 primeras y los de las 34 nuevas | Adoptados en bloque; las marcadas `DUDOSO` sin revisar |
 | `tests/*/test.toml` | Títulos y descripciones, propuestos por el agente | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
 
-**Pendiente de revisión humana**, por orden de impacto: las 25 casillas `DUDOSO` de
+**Pendiente de revisión humana**, por orden de impacto: las 10 primeras de
+`seleccion.csv` (el test que hará más gente); las casillas `DUDOSO` de
 `tests/votaciones/efectos.csv`; las 3 preguntas con respuestas que puntúan casi igual
 (las lista `aqpv release`); el contexto de `bioetica-aborto-regulacion` (escrito sin
 fuente del pipeline); las descripciones de `partidos.csv`, que salen en la pantalla
@@ -297,8 +298,9 @@ mano una adoptada.
 **La generación** (`pipeline/src/aqpv/stages/preguntas.py`) va por rondas, con una
 sola idea: cubrir todos los temas por igual mientras tengan contenido.
 
-1. Antes de cada ronda se mejora todo lo que hay (abajo) y se cuentan las aptas de
-   cada tema, adoptadas incluidas.
+1. La primera ronda pide 4 a cada tema, siempre igual (así no se regenera si cambia
+   un listón). Antes de cada ronda siguiente se mejora todo lo que hay (abajo) y se
+   cuentan las aptas de cada tema, adoptadas incluidas.
 2. Cuota: la menor `c` tal que, si cada tema no agotado llegara a `c` aptas, habría 50
    en total. Con 20 temas y nada agotado, 3.
 3. Los temas por debajo de la cuota reciben una ronda más: se le piden las que le
@@ -322,10 +324,16 @@ todo de la caché.
   respuestas. Una versión que no cambia conserva su nota: relanzar no la mueve. Las
   adoptadas también se puntúan, sobre su texto actual: compiten con las candidatas, y
   una edición a mano se vuelve a puntuar sola.
-- **Reformular**: una candidata suspendida (claridad, neutralidad o distinguibles < 4,
-  o respuestas no excluyentes) se reescribe con los problemas señalados y el pack del
-  tema. Es una versión nueva, así que se vuelve a puntuar. Como mucho 2
-  reformulaciones. Las adoptadas no se reformulan: se editan a mano.
+- **Dos listones.** *Mejorable* (claridad, neutralidad o distinguibles < 4, o
+  respuestas incompletas): se reformula. *Apta* (ninguna de las tres < 3): puede entrar
+  en el test; lo demás no descarta, resta en la puntuación. Con un solo listón de 4, el
+  juez (Sonnet, exigente: casi todo contexto con argumentos a favor y en contra le
+  parece un 3 de neutralidad) dejaba 41 aptas de 219 y suspendía 29 de las 31
+  adoptadas; con estos, 211.
+- **Reformular**: una candidata mejorable se reescribe con los problemas señalados y
+  el pack del tema. Es una versión nueva, así que se vuelve a puntuar. Como mucho 2
+  reformulaciones, y de cada pregunta cuenta su MEJOR versión puntuada, no la última.
+  Las adoptadas no se reformulan: se editan a mano.
 - **Duplicados**: al final, una llamada con todas las aprobadas que solo agrupa las
   que preguntan lo mismo; no pone notas.
 
@@ -333,12 +341,13 @@ todo de la caché.
 misma selección. Da el ORDEN del test, y el test de N son las N primeras: una sola
 regla para 10, 30 y 50.
 
-1. Descarta las que no están puntuadas o cuya versión actual suspende, y las que no se
-   apoyan en ninguna votación del pack. Las adoptadas, igual.
+1. Descarta las que no están puntuadas o no son aptas, y las que no se apoyan en
+   ninguna votación del pack. Las adoptadas, igual.
 2. De cada grupo de duplicados se queda la de mejor puntuación (en empate, la adoptada).
 3. Puntuación = (división + calidad + relevancia) / 3. División: en sus votaciones,
    el bando menor entre sí y no sobre la mitad de los partidos con datos. Calidad:
-   (claridad + neutralidad + distinguibles) / 15. Relevancia: la de la nota / 5.
+   (claridad + neutralidad + distinguibles + 5 si las respuestas son excluyentes y
+   completas) / 20. Relevancia: la de la nota / 5.
 4. Round robin por temas: en cada vuelta, la mejor que le quede a cada tema, y las de
    la vuelta ordenadas por puntuación; hasta 50. Sin cupo fijo por tema: el que se
    queda sin aptas deja de aportar.
@@ -358,11 +367,9 @@ procedencia; nunca sobrescribe una que ya esté) y escribe el orden en
 test se adopta en bloque. Una adoptada que la nueva selección deja fuera sale del test
 pero se queda en curated (y sus efectos también).
 
-Las 31 preguntas adoptadas hoy salieron de un flujo anterior (dos revisiones de todo
-el conjunto y una sola vuelta de reformulación; commit `f46c4a5`). Su `seleccion.csv`
-se sacó con la regla de arriba sobre las notas de aquel flujo, con la del aborto
-(reescrita a mano, sin nota) al final; la próxima `aqpv llm preguntas` las puntúa con
-el flujo actual.
+Las 31 primeras preguntas adoptadas salieron de un flujo anterior (dos revisiones de
+todo el conjunto y una sola vuelta de reformulación; commit `f46c4a5`); hoy compiten
+con las demás con las notas del flujo actual.
 
 **Las preguntas se congelan antes de codificar efectos**: `aqpv llm efectos` codifica
 las de `seleccion.csv`, y una pregunta nueva solo cuesta codificar esa.

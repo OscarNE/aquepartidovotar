@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756).
+# Por qué: El impuesto a partir del tercer inmueble lo apoyan Bildu, BNG, ERC, Podemos y Sumar, y lo rechazan PP, PSOE, Vox, Junts y PNV. Los recargos del IBI a grandes tenedores y la eliminación de privilegios de las SOCIMIs suman también a Junts y PNV, con PP, Vox y PSOE en contra. Prohibir comprar para fines distintos de residir lo apoyan Bildu, ERC, Podemos y Sumar, y lo rechazan PP, PSOE, Vox, Junts y PNV.
+
+id = "vivienda-impuestos-acumulacion-grandes-tenedores"
+tema = "vivienda"
+texto = "¿Qué papel deberían tener los impuestos para frenar la compra de viviendas por parte de grandes propietarios e inversores?"
+contexto = "Se han planteado recargos o impuestos a quien acumula muchas viviendas, y el fin de ventajas fiscales a ciertas sociedades inmobiliarias. Sus defensores buscan frenar la especulación; sus críticos temen que desincentive la inversión y la oferta."
+votaciones = ["leg15-s136-20251008-v090", "leg15-s136-20251008-v092", "leg15-s136-20251008-v093", "leg15-s093-20250219-v006", "leg15-s118-20250612-v012"]
+
+[[respuestas]]
+id = "impuesto-acumulacion"
+texto = "Crear un impuesto a partir del tercer inmueble y eliminar las ventajas fiscales de las sociedades inmobiliarias."
+
+[[respuestas]]
+id = "recargos-municipales"
+texto = "Permitir a los ayuntamientos aplicar recargos a grandes propietarios y a viviendas turísticas, sin un impuesto estatal nuevo."
+
+[[respuestas]]
+id = "prohibir-compra-inversion"
+texto = "Prohibir comprar vivienda salvo para residir en ella uno mismo o su familia directa."
+
+[[respuestas]]
+id = "sin-nuevos-impuestos"
+texto = "No crear nuevos impuestos ni recargos y mantener la fiscalidad actual de los propietarios."

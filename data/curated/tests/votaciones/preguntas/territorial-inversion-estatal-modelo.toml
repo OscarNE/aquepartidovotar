@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sobre un consorcio de inversiones entre el Estado y la Generalitat votaron a favor ERC, PSOE, Sumar, Podemos, Bildu y BNG, y en contra PP, Vox, Junts y PNV. Sobre atender las reclamaciones de inversión de Castilla y León votaron a favor PP y Vox, se abstuvieron PSOE y Sumar y votaron en contra los demás.
+
+id = "territorial-inversion-estatal-modelo"
+tema = "territorial"
+texto = "¿Cómo debería decidir el Estado sus inversiones en infraestructuras en cada comunidad autónoma, por ejemplo en ferrocarril o carreteras?"
+contexto = "Las inversiones estatales en infraestructuras pueden repartirse con un mismo criterio para todo el territorio o decidirse con acuerdos específicos con cada gobierno autonómico. En el Congreso se han votado, por ejemplo, la creación de un consorcio de inversiones entre el Estado y la Generalitat de Cataluña y una moción para atender las reclamaciones de infraestructuras del Gobierno de Castilla y León."
+votaciones = ["leg15-s175-20260428-v001", "leg15-s164-20260226-v010"]
+
+[[respuestas]]
+id = "criterio-unico"
+texto = "Con un único criterio general para todas las comunidades, sin acuerdos específicos con ninguna"
+
+[[respuestas]]
+id = "general-con-excepciones"
+texto = "Con un criterio general para todas y acuerdos específicos solo en casos excepcionales"
+
+[[respuestas]]
+id = "acuerdos-bilaterales"
+texto = "Con acuerdos específicos entre el Estado y cada comunidad como vía principal de decisión"

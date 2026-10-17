@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756).
+# Por qué: En la PNL que pedía prestaciones del 100%, 70% y 40% del SMI para cuidadoras principales (v002) votaron sí Podemos, Bildu, BNG y ERC; PSOE y Sumar se abstuvieron; PP, Junts y Vox votaron no. En v023, sobre una aportación estatal superior al 50% del coste de dependencia, votaron sí ERC, Bildu, BNG, Junts y PNV, y no PSOE, Sumar, Podemos y Vox, con abstención del PP.
+
+id = "social-cuidadoras-familiares-prestacion"
+tema = "social"
+texto = "Si una persona cuida en casa a un familiar dependiente, ¿debería cobrar una prestación equivalente a una parte del salario mínimo?"
+contexto = "Hoy esas prestaciones para cuidados en el entorno familiar son limitadas. Subirlas hasta un porcentaje del salario mínimo según el grado de dependencia supondría un gasto público considerable."
+votaciones = ["leg15-s200-20260923-v002", "leg15-s169-20260326-v023"]
+
+[[respuestas]]
+id = "si-smi-grado"
+texto = "Sí, una prestación ligada al salario mínimo según el grado de dependencia."
+
+[[respuestas]]
+id = "si-ayuda-menor"
+texto = "Sí, pero una ayuda más moderada que no se ligue al salario mínimo."
+
+[[respuestas]]
+id = "servicios-publicos"
+texto = "No, priorizar servicios públicos de cuidado como residencias y ayuda a domicilio."
+
+[[respuestas]]
+id = "no-cambiar"
+texto = "No ampliar el gasto: mantener las prestaciones tal como están."

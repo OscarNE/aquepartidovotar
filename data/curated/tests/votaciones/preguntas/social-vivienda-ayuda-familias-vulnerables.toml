@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la moción sobre vivienda (v012), que pide que el Estado asuma el apoyo a las familias sin cargar la responsabilidad a los propietarios, votaron sí PP, Vox, Junts y PNV, no Podemos, Sumar y Bildu, y se abstuvieron PSOE, ERC y BNG. En el decreto que prorroga medidas de vulnerabilidad social (v001) votaron sí PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG, y no PP, Vox y Junts. Recoge así la división entre quienes quieren que el coste recaiga en el Estado y quienes aceptan medidas de protección más amplias.
+
+id = "social-vivienda-ayuda-familias-vulnerables"
+tema = "social"
+texto = "Cuando una familia con pocos recursos tiene problemas para pagar su vivienda, ¿quién debería asumir principalmente el apoyo y de qué forma?"
+contexto = "Las administraciones pueden actuar con ayudas económicas financiadas con presupuestos públicos, con normas que afectan a los propietarios (por ejemplo, prórrogas de contratos o suspensión de desahucios), o con una combinación de ambas."
+votaciones = ["leg15-s161-20260218-v012", "leg15-s156-20260127-v001"]
+
+[[respuestas]]
+id = "solo-ayudas-publicas"
+texto = "El Estado, mediante ayudas públicas, sin imponer nuevas obligaciones a los propietarios."
+
+[[respuestas]]
+id = "ayudas-y-obligaciones"
+texto = "El Estado mediante ayudas públicas y, además, los propietarios mediante obligaciones temporales."
+
+[[respuestas]]
+id = "solo-obligaciones"
+texto = "Los propietarios, mediante obligaciones legales como prórrogas o límites a los desahucios, sin ayudas públicas adicionales."

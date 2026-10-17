@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox votaron a favor de mantener estas competencias en el Estado y en contra de la delegación en Cataluña. PSOE, Sumar, ERC, Bildu, BNG, PNV y Junts apoyaron tramitar la delegación y rechazaron las iniciativas de PP y Vox. Podemos votó en contra de ambas.
+
+id = "inmigracion-competencias-autonomicas"
+tema = "inmigracion"
+texto = "¿Qué nivel de administración debería gestionar las competencias de inmigración, como los permisos de trabajo y residencia, el asilo y los pasos fronterizos?"
+contexto = "En 2025 el Congreso votó una ley para delegar en Cataluña competencias estatales en materia de inmigración y también una iniciativa para que permisos de trabajo y residencia, asilo y pasos fronterizos sigan siendo exclusivamente del Estado."
+votaciones = ["leg15-s098-20250313-v007", "leg15-s101-20250320-v014", "leg15-s133-20250923-v001"]
+
+[[respuestas]]
+id = "solo-estado"
+texto = "Todas deben seguir en manos del Estado, sin delegar ninguna en las comunidades autónomas."
+
+[[respuestas]]
+id = "delegar-parcial"
+texto = "El Estado puede delegar algunas, como los permisos, en una comunidad que lo pida, y conservar el asilo y las fronteras."
+
+[[respuestas]]
+id = "delegar-amplia"
+texto = "El Estado puede delegar en una comunidad que lo pida cualquiera de ellas, incluidos el asilo y las fronteras."

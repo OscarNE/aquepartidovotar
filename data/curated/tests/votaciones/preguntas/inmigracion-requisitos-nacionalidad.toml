@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación sobre reformar la concesión de la nacionalidad para vincularla al compromiso con la historia, la lengua y los valores de España, solo PP y Vox votan sí; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votan no. La votación no distingue entre quienes prefieren mantener los requisitos y quienes prefieren relajarlos, solo separa a quienes apoyan endurecerlos del resto.
+
+id = "inmigracion-requisitos-nacionalidad"
+tema = "inmigracion"
+texto = "¿Deberían cambiar los requisitos para obtener la nacionalidad española y, en tal caso, en qué sentido?"
+contexto = "La nacionalidad española se concede a las personas extranjeras que cumplen los plazos y requisitos que fija la ley. Esos requisitos determinan cuántas personas pueden acceder a ella y con qué rapidez."
+votaciones = ["leg15-s142-20251028-v025"]
+
+[[respuestas]]
+id = "mas-exigentes"
+texto = "Hacerlos más exigentes que los actuales."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerlos tal como están ahora."
+
+[[respuestas]]
+id = "menos-exigentes"
+texto = "Hacerlos menos exigentes que los actuales."

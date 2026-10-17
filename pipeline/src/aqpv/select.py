@@ -7,15 +7,16 @@ PROPUESTA (data/proposals/seleccion_preguntas.{json,md}); pasa al test con
 El usuario elige 10, 30 o 50 preguntas (``release.NIVELES``): el test de N son las N
 primeras de la selección. Una sola regla para las tres longitudes:
 
-1. Filtro: la versión actual está puntuada y aprobada (claridad, neutralidad y
-   distinguibles >= 4, respuestas excluyentes) y se apoya en al menos una votación del
-   pack. Las adoptadas pasan el mismo filtro, con su texto actual.
+1. Filtro: la mejor versión está puntuada y es apta (claridad, neutralidad y
+   distinguibles >= 3) y se apoya en al menos una votación del pack. Las adoptadas
+   pasan el mismo filtro, con su texto actual.
 2. Duplicados: de cada grupo de ``duplicados_preguntas`` se queda la de mejor
    puntuación (en empate, la adoptada).
 3. Puntuación = (división + calidad + relevancia) / 3, las tres en [0, 1]:
    - división: en sus votaciones, media del bando menor entre sí y no, sobre la
      mitad de los partidos con datos (1 = la votación parte a los partidos en dos);
-   - calidad: (claridad + neutralidad + distinguibles) / 15;
+   - calidad: (claridad + neutralidad + distinguibles + 5 si las respuestas son
+     excluyentes y completas) / 20: lo que no descarta, resta;
    - relevancia: la de la nota / 5 (cuánto le importa a un votante corriente).
 4. Round robin por temas: en cada vuelta, la mejor que le quede a cada tema, y las de
    la vuelta ordenadas por puntuación; hasta N. Un tema sin aptas deja de aportar y
@@ -34,7 +35,7 @@ from aqpv.stages import mejora
 
 OUT = DATA / "proposals" / "seleccion_preguntas"
 N = NIVELES[-1]
-MIN_CALIDAD = mejora.MIN_CALIDAD
+MIN_CALIDAD = mejora.MIN_APTA
 
 
 def division(votacion: dict) -> float:
@@ -52,15 +53,14 @@ def evaluar(estado: dict, pack: dict, grupo: str) -> dict:
     tras = f" tras {ronda} reformulación(es)" if ronda else ""
     if rev is None:
         motivo = "sin puntuar"
-    elif mejora.suspendida(rev):
+    elif not mejora.apta(rev):
         notas = ", ".join(f"{k} {rev[k]}" for k in ("claridad", "neutralidad", "distinguibles"))
-        ok = "" if rev["respuestas_ok"] else ", respuestas no excluyentes"
-        motivo = f"suspende ({notas}{ok}){tras}"
+        motivo = f"no apta ({notas}){tras}"
     elif not ligadas:
         motivo = "sin votaciones en el pack"
     if motivo and estado["adoptada"]:
         motivo = f"adoptada, pero {motivo}: edítala o déjala fuera"
-    calidad = (rev["claridad"] + rev["neutralidad"] + rev["distinguibles"]) / 15 if rev else 0.0
+    calidad = mejora.valor(rev) / 20 if rev else 0.0
     relevancia = rev["relevancia"] / 5 if rev else 0.0
     return {
         "id": q["id"],

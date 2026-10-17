@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox votaron sí en las tres votaciones; Junts votó sí en las dos sobre el rescate de Plus Ultra y se abstuvo en la de mascarillas; BNG votó sí en mascarillas y en el acceso a expedientes y se abstuvo en la revisión del rescate; ERC se abstuvo en mascarillas y votó no en las otras dos; PSOE, Sumar, Podemos, Bildu y PNV votaron no en las tres.
+
+id = "institucional-control-ayudas-contratos-publicos"
+tema = "institucional"
+texto = "Cuando hay sospechas sobre contratos o ayudas públicas concedidas por el Gobierno, ¿quién debería investigarlas?"
+contexto = "En el Congreso se han votado iniciativas sobre contratos de mascarillas y el rescate de una aerolínea que pedían auditorías externas, revisar acuerdos del Gobierno y dar acceso a los expedientes. Quienes las apoyan buscan más control y transparencia; quienes las rechazan señalan que ya existen tribunales y controles administrativos y que no corresponde al Congreso sustituirlos."
+votaciones = ["leg15-s029-20240314-v050", "leg15-s185-20260611-v031", "leg15-s185-20260611-v035"]
+
+[[respuestas]]
+id = "auditoria-externa"
+texto = "Un organismo independiente ajeno al Gobierno, mediante auditoría con informe público"
+
+[[respuestas]]
+id = "revision-gobierno"
+texto = "El propio Gobierno, revisando sus decisiones y rindiendo cuentas ante el Congreso"
+
+[[respuestas]]
+id = "control-parlamentario"
+texto = "El Congreso, con acceso directo a los expedientes completos"
+
+[[respuestas]]
+id = "tribunales-controles"
+texto = "Los tribunales y los controles administrativos ordinarios ya existentes"

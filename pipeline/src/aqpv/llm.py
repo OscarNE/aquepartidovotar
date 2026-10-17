@@ -242,12 +242,24 @@ def run(
 
     def work(batch):
         contexto = batch[0][1].get(CONTEXTO, "")
-        enviar = [{"id": i, **{k: v for k, v in x.items() if k != CONTEXTO}} for i, x, _ in batch]
+        # El modelo ve ids cortos (e1, e2…): los largos (``<id>@<hash>``) los recorta a
+        # veces, y entonces el lote entero se descarta.
+        alias = {f"e{n}": i for n, (i, _, _) in enumerate(batch, 1)}
+        enviar = [
+            {"id": a, **{k: v for k, v in x.items() if k != CONTEXTO}}
+            for a, (_, x, _) in zip(alias, batch, strict=True)
+        ]
         outputs, model, u = call_claude(stage, enviar, contexto)
         with lock:
             for k in uso:
                 uso[k] += u[k]
-        by_id = {o["id"]: {k: v for k, v in o.items() if k != "id"} for o in outputs}
+        if len(batch) == len(outputs) == 1:
+            # Un solo elemento: no hay confusión posible. Pasa en etapas cuya salida ya
+            # tiene su propio ``id`` (p. ej. el de la pregunta) y el modelo pone ese.
+            outputs = [{**outputs[0], "id": "e1"}]
+        by_id = {
+            alias.get(o["id"], o["id"]): {k: v for k, v in o.items() if k != "id"} for o in outputs
+        }
         expected = {i for i, _, _ in batch}
         if set(by_id) != expected:
             raise RuntimeError(

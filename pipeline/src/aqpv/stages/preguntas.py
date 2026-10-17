@@ -3,8 +3,10 @@
 Entrada: data/packs/preguntas/<tema>.json (``aqpv packs preguntas``).
 Salida: data/proposals/preguntas.jsonl, y para leerlo, data/proposals/preguntas.md.
 
-**Por rondas, hasta tener N aptas repartidas por igual entre los temas.** Antes de cada
-ronda se puntúa lo que hay (``mejora``) y se calcula la cuota ``c``: la menor tal que,
+**Por rondas, hasta tener N aptas repartidas por igual entre los temas.** La primera
+pide MAX_POR_RONDA a cada tema, siempre igual: así su entrada no depende de las notas
+y no se regenera si cambia un listón. Antes de cada ronda siguiente se puntúa lo que
+hay (``mejora``) y se calcula la cuota ``c``: la menor tal que,
 si cada tema no agotado llegara a ``c`` aptas, habría N en total. Los temas por debajo
 de ``c`` reciben una ronda más, con las preguntas que ya tienen (``existentes``) para
 que propongan asuntos distintos. Un tema se agota cuando una ronda no le da ninguna
@@ -91,6 +93,8 @@ def cuota(aptas: dict[str, int], agotados: set[str], n: int | None = None) -> in
 def plan(ronda: int, estados: dict[str, dict], temas: list[str]) -> dict[str, int]:
     """tema -> cuántas preguntas pedirle en esta ronda. Solo cuenta lo de rondas
     anteriores (y las adoptadas): el plan de una ronda no cambia al relanzar."""
+    if ronda == 0:
+        return {t: MAX_POR_RONDA for t in temas}
     previas = {
         q: e for q, e in estados.items() if e["adoptada"] or ronda_de(e["registro"]["id"]) < ronda
     }
@@ -173,7 +177,7 @@ def render_review() -> str:
         "Generado por `aqpv llm preguntas`; no editar. Para usar una: `aqpv adopt <id>`.",
         "",
     ]
-    from aqpv.stages.mejora import actuales, suspendida
+    from aqpv.stages.mejora import actuales, apta
 
     por_tema: dict[str, list] = {}
     for e in actuales().values():
@@ -187,8 +191,8 @@ def render_review() -> str:
             marca = " ✅ adoptada" if q["id"] in adoptadas else ""
             if e["ronda"]:
                 marca += f" ✏️ reformulada ({e['ronda']})"
-            if nota and suspendida(nota):
-                marca += " ❌ suspendida"
+            if nota and not apta(nota):
+                marca += " ❌ no apta"
             lines += [f"### `{q['id']}`{marca}", "", f"**{q['texto']}**", ""]
             if q["contexto"]:
                 lines += [f"_{q['contexto']}_", ""]

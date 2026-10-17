@@ -16,12 +16,15 @@ def fake_claude(monkeypatch, tmp_path):
 
     class Calls(list):
         contextos: list[str]
+        ids: list[list[str]]
 
     calls = Calls()
     calls.contextos = []
+    calls.ids = []
 
     def call(stage, items, contexto=""):
-        calls.append([i["id"] for i in items])
+        calls.append([i["v"] for i in items])  # el id que ve el modelo es un alias
+        calls.ids.append([i["id"] for i in items])
         calls.contextos.append(contexto)
         assert all(llm.CONTEXTO not in i for i in items)  # el contexto no va en el mensaje
         usage = {"entrada": 1, "cache_escrita": 0, "cache_leida": 0, "salida": 1, "coste_usd": 0.0}
@@ -36,7 +39,8 @@ def test_only_changed_items_are_resent(stage, fake_claude):
     llm.run(stage, items, log=lambda *_: None)
     llm.run(stage, items, log=lambda *_: None)
     llm.run(stage, [("a", {"v": "uno"}), ("b", {"v": "DOS!"})], log=lambda *_: None)
-    assert fake_claude == [["a", "b"], ["b"]]
+    assert fake_claude == [["uno", "dos"], ["DOS!"]]
+    assert fake_claude.ids == [["e1", "e2"], ["e1"]]  # alias cortos, se guardan con el real
     rec = llm.Proposals("t").records["b"]
     assert rec["output"] == {"x": "DOS!"} and rec["model"] == "modelo-exacto"
 
@@ -46,7 +50,7 @@ def test_prompt_change_invalidates_everything(stage, fake_claude):
     llm.run(stage, items, log=lambda *_: None)
     other = llm.Stage("t", "system v2", stage.item_schema, "m")
     llm.run(other, items, log=lambda *_: None)
-    assert fake_claude == [["a"], ["a"]]
+    assert fake_claude == [["uno"], ["uno"]]
 
 
 def test_batch_schema_requires_id(stage):
@@ -64,13 +68,13 @@ def test_invalid_output_is_not_saved_and_is_retried(stage, fake_claude):
     assert set(llm.Proposals("t").records) == {"b"}
     llm.run(stage, [("a", {"v": "mal"}), ("b", {"v": "ok"})], batch_size=1,
             validate=validate, log=lambda *_: None)  # fmt: skip
-    assert fake_claude == [["a"], ["b"], ["a"]]
+    assert fake_claude == [["mal"], ["ok"], ["mal"]]
 
 
 def test_saved_record_that_no_longer_validates_is_pending(stage, fake_claude):
     llm.run(stage, [("a", {"v": "uno"})], log=lambda *_: None)
     llm.run(stage, [("a", {"v": "uno"})], validate=lambda e, s: "ya no", log=lambda *_: None)
-    assert fake_claude == [["a"], ["a"]]
+    assert fake_claude == [["uno"], ["uno"]]
 
 
 def test_batch_schema_does_not_duplicate_existing_id():
@@ -88,12 +92,22 @@ def test_items_sharing_context_go_together_and_warm_first(stage, fake_claude):
     ]
     llm.run(stage, items, batch_size=1, jobs=1, log=lambda *_: None)
     # primero un lote por contexto (calienta la caché), luego el resto
-    assert fake_claude[:2] == [["a1"], ["b1"]]
-    assert sorted(map(tuple, fake_claude[2:])) == [("a2",), ("a3",)]
+    assert fake_claude[:2] == [["1"], ["2"]]
+    assert sorted(map(tuple, fake_claude[2:])) == [("3",), ("4",)]
     assert fake_claude.contextos[:2] == ["pack A", "pack B"]
 
 
 def test_context_is_part_of_the_input(stage, fake_claude):
     llm.run(stage, [("a", {"v": "1", llm.CONTEXTO: "v1"})], log=lambda *_: None)
     llm.run(stage, [("a", {"v": "1", llm.CONTEXTO: "v2"})], log=lambda *_: None)
-    assert fake_claude == [["a"], ["a"]]
+    assert fake_claude == [["1"], ["1"]]
+
+
+def test_single_item_batch_accepts_any_returned_id(stage, monkeypatch, fake_claude):
+    def call(stage, items, contexto=""):
+        usage = {"entrada": 1, "cache_escrita": 0, "cache_leida": 0, "salida": 1, "coste_usd": 0.0}
+        return [{"id": "otro-id", "x": "X"}], "m", usage
+
+    monkeypatch.setattr(llm, "call_claude", call)
+    assert llm.run(stage, [("a@123", {"v": "x"})], log=lambda *_: None)["lotes_fallidos"] == 0
+    assert llm.Proposals("t").records["a@123"]["output"] == {"x": "X"}

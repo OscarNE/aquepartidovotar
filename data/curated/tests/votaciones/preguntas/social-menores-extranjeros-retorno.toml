@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la moción sobre Ceuta que pedía priorizar el retorno de los menores extranjeros no acompañados (v013) votaron sí PP, Vox, Junts y PNV; votaron no PSOE, Sumar, Podemos, ERC, Bildu y BNG. Captura la división entre priorizar el retorno y no hacerlo.
+
+id = "social-menores-extranjeros-retorno"
+tema = "social"
+texto = "Cuando llegan a España menores extranjeros no acompañados, ¿qué debería hacer principalmente el Estado?"
+contexto = "El Congreso votó una moción sobre Ceuta que pedía priorizar la identificación de estos menores y la localización de sus familias para su retorno al entorno familiar o a los servicios de protección de su país de origen. Las posturas difieren sobre si el retorno debe ser la prioridad o si deben permanecer en España bajo protección."
+votaciones = ["leg15-s198-20260916-v013"]
+
+[[respuestas]]
+id = "retorno-prioritario"
+texto = "Priorizar su identificación y su retorno a la familia o a los servicios de protección de su país de origen."
+
+[[respuestas]]
+id = "caso-por-caso"
+texto = "Decidir en cada caso entre retorno y permanencia, según el interés superior del menor."
+
+[[respuestas]]
+id = "permanencia-proteccion"
+texto = "Mantenerlos en España bajo la protección de los servicios públicos, sin priorizar el retorno."

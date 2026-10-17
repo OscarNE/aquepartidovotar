@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Votaron a favor de exigir la expulsión de las selecciones israelíes y retirar a la representación española si no se lograba Bildu, BNG, ERC, Podemos y Sumar. Votaron en contra Junts, PNV, PP, PSOE y Vox.
+
+id = "tecnologia_cultura-israel-competiciones-sanciones"
+tema = "tecnologia_cultura"
+texto = "¿Qué postura debería adoptar España ante la participación de selecciones israelíes en competiciones deportivas y artísticas internacionales?"
+contexto = "En octubre de 2025 el Congreso votó una moción sobre las relaciones económicas con Israel que incluía exigir la expulsión de las selecciones israelíes de las competiciones deportivas o artísticas internacionales en las que participe España y retirar a la representación española si no se lograba. La moción fue rechazada."
+votaciones = ["leg15-s136-20251008-v106"]
+
+[[respuestas]]
+id = "expulsion-y-retirada"
+texto = "Exigir su expulsión y retirar a la representación española si no se consigue."
+
+[[respuestas]]
+id = "expulsion-sin-retirada"
+texto = "Exigir su expulsión, pero mantener la participación española aunque no se consiga."
+
+[[respuestas]]
+id = "via-diplomatica"
+texto = "No pedir su exclusión de las competiciones y plantear la postura de España por vías diplomáticas."
+
+[[respuestas]]
+id = "sin-vinculo"
+texto = "No pedir su exclusión ni vincular las competiciones deportivas y artísticas a conflictos políticos."

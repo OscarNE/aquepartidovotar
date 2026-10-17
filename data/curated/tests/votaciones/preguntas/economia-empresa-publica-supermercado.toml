@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sobre la empresa pública de generación, Podemos, Sumar, ERC y BNG votaron sí, Bildu y PSOE se abstuvieron y PP, Vox, Junts y PNV votaron no. Sobre limitar precios de carburantes y electricidad, PSOE se suma al sí de Podemos, Sumar, ERC, Bildu y BNG, mientras PP, Vox, Junts y PNV votaron no; así se separa quien apoya ambas medidas, quien solo apoya limitar precios y quien rechaza ambas.
+
+id = "economia-empresa-publica-supermercado"
+tema = "economia"
+texto = "¿Qué papel debería tener el Estado en el sector de la energía: operar con una empresa propia, limitar precios, ambas cosas o ninguna?"
+contexto = "En septiembre de 2026 el Congreso votó dos propuestas sobre energía: constituir una empresa pública de generación con control público de todo el proceso hasta el consumidor, y establecer mecanismos de intervención y limitación de los precios de carburantes y electricidad. Ninguna salió adelante."
+votaciones = ["leg15-s202-20260930-v005", "leg15-s202-20260930-v004"]
+
+[[respuestas]]
+id = "empresa-y-precios"
+texto = "Crear una empresa pública de generación y, además, limitar los precios de carburantes y electricidad"
+
+[[respuestas]]
+id = "solo-empresa"
+texto = "Crear una empresa pública de generación, pero sin limitar los precios de carburantes y electricidad"
+
+[[respuestas]]
+id = "solo-precios"
+texto = "No crear una empresa pública de generación, pero sí limitar los precios de carburantes y electricidad"
+
+[[respuestas]]
+id = "ninguna"
+texto = "No crear una empresa pública de generación ni limitar los precios de carburantes y electricidad"
