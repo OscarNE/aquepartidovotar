@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox votan sí a pedir al Gobierno que cese sus críticas a jueces y que detenga los ataques a la Guardia Civil, y PSOE y Sumar no respaldan lo segundo, aunque sí reconocer la labor de la UCO. Sumar, Podemos, ERC, Junts, Bildu y BNG votan sí a reconocer casos de «guerra judicial» contra partidos de izquierdas, mientras PP, Vox y PSOE votan no.
+
+id = "seguridad_justicia-actitud-poder-politico-justicia"
+tema = "seguridad_justicia"
+texto = "Cuando jueces, fiscales o policías investigan a personas del ámbito político, ¿cómo debería comportarse el Gobierno en sus declaraciones públicas sobre esas actuaciones?"
+contexto = "Las declaraciones de miembros del Gobierno sobre investigaciones judiciales y policiales que afectan a personas del ámbito político han sido objeto de debate en el Congreso. Se discute hasta dónde pueden llegar esas declaraciones."
+votaciones = ["leg15-s043-20240530-v003", "leg15-s091-20250212-v005", "leg15-s121-20250619-v006", "leg15-s121-20250619-v007"]
+
+[[respuestas]]
+id = "no-pronunciarse"
+texto = "Debería abstenerse de opinar sobre casos concretos en curso y limitarse a respetar el trabajo de jueces, fiscales y agentes."
+
+[[respuestas]]
+id = "criticar-resoluciones"
+texto = "Debería poder criticar resoluciones judiciales concretas, siempre sin cuestionar la profesionalidad de las personas ni de las instituciones."
+
+[[respuestas]]
+id = "denunciar-persecucion"
+texto = "Debería poder denunciar abiertamente cuando considere que se están usando los tribunales contra partidos o políticos determinados."
+
+[[respuestas]]
+id = "sin-limites-especiales"
+texto = "Debería tener la misma libertad de expresión que cualquier otro actor político, sin pautas específicas sobre estas investigaciones."

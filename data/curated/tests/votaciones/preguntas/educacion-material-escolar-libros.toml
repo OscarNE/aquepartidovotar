@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sobre elevar la dotación estatal de libros a las comunidades votan sí PP, Vox, Podemos, BNG y Junts, y no PSOE, Sumar, Bildu y PNV (ERC se abstiene). Sobre el plan estatal de gratuidad y reutilización para todo el alumnado votan sí Podemos, Bildu y ERC, no PP y Vox, y se abstienen PSOE, Sumar, Junts, PNV y BNG. En el acceso universal a materiales reutilizables se suma BNG al sí. Ninguna votación del pack plantea ayudas solo por renta.
+
+id = "educacion-material-escolar-libros"
+tema = "educacion"
+texto = "¿Cómo debería garantizarse el acceso a libros de texto y material escolar?"
+contexto = "Los libros y el material escolar se financian con programas de las comunidades autónomas y con fondos del Estado. Hay propuestas para extender la gratuidad, para aumentar los fondos estatales o para mantener el reparto actual."
+votaciones = ["leg15-s130-20250910-v001", "leg15-s198-20260916-v008", "leg15-s198-20260916-v009"]
+
+[[respuestas]]
+id = "gratuidad-universal"
+texto = "Un plan estatal que garantice material gratuito a todo el alumnado."
+
+[[respuestas]]
+id = "mas-fondos-estatales"
+texto = "Más fondos del Estado a las comunidades, que gestionan sus programas."
+
+[[respuestas]]
+id = "sistema-actual"
+texto = "Mantener el sistema actual, con cada comunidad decidiendo sus ayudas."
+
+[[respuestas]]
+id = "solo-bajos-ingresos"
+texto = "Ayudas públicas solo para las familias con menos ingresos."

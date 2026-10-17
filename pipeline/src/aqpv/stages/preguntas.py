@@ -126,7 +126,9 @@ def plan(ronda: int, estados: dict[str, dict], temas: list[str]) -> dict[str, in
     }
 
 
-def items(ronda: int, cuantas: dict[str, int]) -> list[tuple[str, dict]]:
+def items(
+    ronda: int, cuantas: dict[str, int], saturados: list[str] | None = None
+) -> list[tuple[str, dict]]:
     pks = packs.load("preguntas")
     originales = list(candidatas().values())
     out = []
@@ -156,6 +158,7 @@ def items(ronda: int, cuantas: dict[str, int]) -> list[tuple[str, dict]]:
                     "cuantas": k,
                     "existentes": existentes,
                     "ids_ocupados": sorted(x["id"] for x in existentes),
+                    **({"asuntos_muy_cubiertos": saturados} if saturados else {}),
                 },
             )
         )
@@ -231,7 +234,7 @@ def render_review() -> str:
 
 def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
     """Rondas de generación y mejora hasta tener N aptas repartidas (ver arriba), y al
-    final los duplicados."""
+    final el agrupamiento (duplicados y asuntos)."""
     from aqpv.stages import mejora
 
     stage = llm.Stage.load("preguntas", model)
@@ -243,14 +246,17 @@ def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:
         cuantas = plan(ronda, estados, temas)
         if not cuantas:
             break
-        print(
-            f"Generación, ronda {ronda}: {sum(cuantas.values())} preguntas en {len(cuantas)} temas"
-        )
-        s = llm.run(stage, items(ronda, cuantas), batch_size=1, jobs=jobs, limit=limit,
+        n = sum(cuantas.values())
+        print(f"Generación, ronda {ronda}: {n} preguntas en {len(cuantas)} temas")
+        saturados = None
+        if ronda > 0:  # los asuntos ya muy cubiertos en lo generado hasta aquí
+            fallidos += mejora.agrupar(None, limit, hasta_ronda=ronda)
+            saturados = mejora.saturados(ronda)
+        s = llm.run(stage, items(ronda, cuantas, saturados), batch_size=1, jobs=jobs, limit=limit,
                     validate=validate)  # fmt: skip
         fallidos += s["lotes_fallidos"]
     fallidos += mejora.mejorar(None, limit, jobs, batch_size)
-    fallidos += mejora.duplicados(None, limit)
+    fallidos += mejora.agrupar(None, limit)
     REVIEW.write_text(render_review())
     estados = mejora.todas()
     aptas = sum(mejora.aprobada(e) for e in estados.values())

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Bildu, BNG, ERC, Podemos y Sumar votaron sí a instar al Gobierno a prohibir el reparto de dividendos de las generadoras hasta que aporten la información y adopten las medidas. PP, PSOE, Vox, Junts y PNV votaron no. No hubo abstenciones.
+
+id = "economia-dividendos-electricas"
+tema = "economia"
+texto = "Cuando una empresa eléctrica está implicada en un fallo grave del suministro, ¿qué debería poder hacer el Estado con el reparto de sus dividendos?"
+contexto = "En mayo de 2025 el Congreso votó una moción sobre el reparto de dividendos de las empresas generadoras de energía tras el apagón. La moción planteaba prohibirlo hasta que las empresas entregaran la información sobre las causas y adoptaran medidas para la estabilidad de la red."
+votaciones = ["leg15-s111-20250514-v003"]
+
+[[respuestas]]
+id = "prohibir"
+texto = "Prohibir el reparto de dividendos mientras no se aclaren las causas del fallo"
+
+[[respuestas]]
+id = "sancionar"
+texto = "Permitir el reparto y sancionar después a la empresa si se prueba su responsabilidad"
+
+[[respuestas]]
+id = "no-actuar"
+texto = "No actuar sobre los dividendos y aplicar solo la regulación y los tribunales ordinarios"

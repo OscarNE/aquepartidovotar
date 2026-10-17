@@ -12,6 +12,8 @@ votación trae `significado_si` (qué implica votar sí), a veces `texto_votado`
 Para cada tema propón `cuantas` preguntas candidatas (menos si el pack no da para
 más). `existentes` son las preguntas que ya hay sobre el tema: las tuyas tienen que
 tratar asuntos DISTINTOS de esas, y sus ids no pueden coincidir con `ids_ocupados`.
+Si trae `asuntos_muy_cubiertos` (asuntos con muchas preguntas ya en el banco, de
+cualquier tema, con cuántas), busca otros asuntos del pack.
 Cada pregunta:
 
 - `id`: `<tema>-<palabras-clave>`, en minúsculas, con guiones, sin tildes.

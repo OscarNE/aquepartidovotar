@@ -18,15 +18,19 @@ primeras de la selección. Una sola regla para las tres longitudes:
    - calidad: (claridad + neutralidad + distinguibles + 5 si las respuestas son
      excluyentes y completas) / 20: lo que no descarta, resta;
    - relevancia: la de la nota / 5 (cuánto le importa a un votante corriente).
-4. Round robin por temas: en cada vuelta, la mejor que le quede a cada tema, y las de
-   la vuelta ordenadas por puntuación; hasta N. Un tema sin aptas deja de aportar y
-   los demás siguen: no hay cupo fijo por tema. Empates: por id.
+4. Round robin por temas con variedad de asuntos: en cada vuelta, cada tema aporta una
+   pregunta; se elige una a una la de mayor puntuación AJUSTADA entre los temas que aún
+   no han aportado en la vuelta. Ajustada = puntuación - PENALIZACION por cada pregunta
+   ya elegida que comparte un asunto con ella (``agrupar_preguntas``): la segunda sobre
+   Israel baja puestos, la tercera más. Hasta N. Un tema sin aptas deja de aportar y
+   los demás siguen: no hay cupo fijo por tema. Empates: la adoptada, luego por id.
 """
 
 from __future__ import annotations
 
 import json
 import os
+from collections import Counter
 
 from aqpv import packs
 from aqpv.paths import DATA
@@ -34,6 +38,9 @@ from aqpv.release import NIVELES, nivel
 from aqpv.stages import mejora
 
 OUT = DATA / "proposals" / "seleccion_preguntas"
+PENALIZACION = (
+    0.1  # por pregunta ya elegida que comparte un asunto (las puntuaciones van de ~0,5 a ~0,9)
+)
 N = NIVELES[-1]
 MIN_CALIDAD = mejora.MIN_APTA
 
@@ -44,7 +51,7 @@ def division(votacion: dict) -> float:
     return min(vals.count("si"), vals.count("no")) / mitad if mitad else 0.0
 
 
-def evaluar(estado: dict, pack: dict, grupo: str) -> dict:
+def evaluar(estado: dict, pack: dict, grupo: str, asuntos: list[str] | None = None) -> dict:
     q, rev, ronda = estado["pregunta"], estado["nota"], estado["ronda"]
     votos = {v["votacion"]: v for v in pack.get("votaciones", [])}
     ligadas = [votos[v] for v in q.get("votaciones", []) if v in votos]
@@ -66,6 +73,7 @@ def evaluar(estado: dict, pack: dict, grupo: str) -> dict:
         "id": q["id"],
         "tema": estado["tema"],
         "grupo": grupo,
+        "asuntos": asuntos or [],
         "adoptada": estado["adoptada"],
         "division": round(div, 3),
         "calidad": round(calidad, 3),
@@ -93,9 +101,21 @@ def seleccionar(evals: list[dict], temas: list[str], n: int = N) -> list[dict]:
     por_tema = {t: [e for e in aptas if e["tema"] == t and not e["descartada"]] for t in temas}
 
     elegidas: list[dict] = []
+    cuenta: Counter[str] = Counter()  # asunto -> preguntas ya elegidas que lo tocan
+
+    def ajustada(e):
+        return e["puntuacion"] - PENALIZACION * sum(cuenta[a] for a in e.get("asuntos", []))
+
     while len(elegidas) < n and any(por_tema.values()):
-        vuelta = sorted((xs.pop(0) for xs in por_tema.values() if xs), key=clave)
-        elegidas += vuelta[: n - len(elegidas)]
+        sin_turno = {t for t, xs in por_tema.items() if xs}  # temas que aún eligen en esta vuelta
+        while sin_turno and len(elegidas) < n:
+            e = min((x for t in sin_turno for x in por_tema[t]),
+                    key=lambda x: (-ajustada(x), not x["adoptada"], x["id"]))  # fmt: skip
+            e["ajustada"] = round(ajustada(e), 3)
+            elegidas.append(e)
+            por_tema[e["tema"]].remove(e)
+            sin_turno.discard(e["tema"])
+            cuenta.update(e.get("asuntos", []))
     for e in aptas:
         if not e["descartada"] and e not in elegidas:
             e["descartada"] = "fuera de cupo"
@@ -109,16 +129,21 @@ def run() -> int:
     if not any(e["nota"] for e in estados.values()):
         print("No hay notas: ejecuta `aqpv llm preguntas` (o `aqpv llm mejorar-preguntas`).")
         return 1
-    grupos = mejora.grupos()
+    grupos, asuntos = mejora.grupos(), mejora.asuntos()
     pks = packs.load("preguntas")
     temas = [t["tema"] for t in packs.temas()]
     evals = [
-        evaluar(e, pks.get(e["tema"], {}), grupos.get(qid, qid))
+        evaluar(e, pks.get(e["tema"], {}), grupos.get(qid, qid), asuntos.get(qid))
         for qid, e in sorted(estados.items())
     ]
     elegidas = seleccionar(evals, temas)
     result = {
-        "parametros": {"n": N, "niveles": list(NIVELES), "min_calidad": MIN_CALIDAD},
+        "parametros": {
+            "n": N,
+            "niveles": list(NIVELES),
+            "min_calidad": MIN_CALIDAD,
+            "penalizacion": PENALIZACION,
+        },
         "seleccion": [e["id"] for e in elegidas],
         "evaluaciones": sorted(evals, key=lambda e: e["id"]),
     }
@@ -148,17 +173,20 @@ def render(result: dict, estados: dict) -> str:
         f"(niveles {p['niveles']}). ✅ = ya adoptada · ✏️ = reformulada tras la revisión. "
         "Para adoptarla: `aqpv adopt --seleccion`.",
         "",
-        "| # | Pregunta | Tema | División | Calidad | Relevancia | Puntuación |",
-        "|---|---|---|---|---|---|---|",
+        "| # | Pregunta | Tema | Asuntos | División | Calidad | Relevancia | Puntuación "
+        "| Ajustada |",
+        "|---|---|---|---|---|---|---|---|---|",
     ]
     for i, qid in enumerate(result["seleccion"], 1):
         e = by_id[qid]
         texto = estados[qid]["pregunta"]["texto"].replace("|", "/")
         marca = (" ✅" if e["adoptada"] else "") + (" ✏️" if e["ronda"] else "")
-        notas = f"{e['division']} | {e['calidad']} | {e['relevancia']} | {e['puntuacion']}"
-        lines.append(f"| {i} | `{qid}`{marca}<br>{texto} | {e['tema']} | {notas} |")
+        notas = (f"{e['division']} | {e['calidad']} | {e['relevancia']} | {e['puntuacion']} | "
+                 f"{e.get('ajustada', '')}")  # fmt: skip
+        temas_q = ", ".join(e["asuntos"])
+        lines.append(f"| {i} | `{qid}`{marca}<br>{texto} | {e['tema']} | {temas_q} | {notas} |")
         if i in NIVELES[:-1]:
-            lines.append(f"| | **— fin del test de {i} —** | | | | | |")
+            lines.append(f"| | **— fin del test de {i} —** | | | | | | | |")
     lines += ["", "## Descartadas", "", "| Pregunta | Motivo | Problemas según la revisión |",
               "|---|---|---|"]  # fmt: skip
     for e in result["evaluaciones"]:

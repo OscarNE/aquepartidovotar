@@ -49,3 +49,16 @@ def test_skips_discarded_and_ties_by_id():
 def test_division_measures_split():
     assert select.division({"posiciones": {"x": "si", "y": "no", "z": None}}) == 1.0
     assert select.division({"posiciones": {"x": "si", "y": "si"}}) == 0.0
+
+
+def test_shared_topics_are_penalised_across_themes():
+    evals = [
+        {**ev("a1", "a", 0.9), "asuntos": ["israel"]},
+        {**ev("b1", "b", 0.85), "asuntos": ["israel"]},
+        {**ev("b2", "b", 0.8), "asuntos": ["vivienda"]},
+        {**ev("c1", "c", 0.7), "asuntos": ["israel", "otan"]},
+    ]
+    out = select.seleccionar(evals, ["a", "b", "c"], n=3)
+    # b1 (0.85 - 0.1) pierde frente a b2 (0.8); c1 (0.7 - 0.1) entra igual: único de c
+    assert ids(out) == ["a1", "b2", "c1"]
+    assert out[1]["ajustada"] == 0.8 and out[2]["ajustada"] == 0.6

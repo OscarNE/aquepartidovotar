@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación sobre rebajar temporalmente el IVA de los alimentos básicos votaron a favor PP, Vox y Junts; en contra PSOE, Sumar, ERC y Bildu; y se abstuvieron Podemos, PNV y BNG.
+
+id = "social-iva-alimentos-basicos"
+tema = "social"
+texto = "Ante la evolución del precio de los alimentos básicos, ¿qué medida, si alguna, debería priorizar el Gobierno para ayudar a las familias?"
+contexto = "Rebajar el IVA abarata la compra a todos los consumidores, pero reduce la recaudación. Las ayudas directas se dirigen a los hogares con menos ingresos, pero suponen gasto público y gestión. Reforzar la supervisión de la cadena alimentaria busca más competencia, aunque su efecto sobre los precios es incierto. No adoptar medidas evita gasto público, pero deja a los hogares expuestos a las variaciones de precios."
+votaciones = ["leg15-s154-20251211-v001"]
+
+[[respuestas]]
+id = "rebajar-iva"
+texto = "Rebajar temporalmente el IVA de los alimentos básicos para todos los consumidores."
+
+[[respuestas]]
+id = "ayudas-directas"
+texto = "Conceder ayudas económicas temporales a los hogares con menos ingresos."
+
+[[respuestas]]
+id = "vigilar-cadena"
+texto = "Reforzar la supervisión de la competencia en la cadena de producción y distribución."
+
+[[respuestas]]
+id = "no-intervenir"
+texto = "No adoptar medidas específicas y dejar que el mercado fije los precios."

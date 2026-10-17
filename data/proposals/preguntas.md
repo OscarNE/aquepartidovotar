@@ -311,7 +311,7 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan posturas e
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `defensa-renuncia-guerra-constitucion` ✏️ reformulada (2)
+### `defensa-renuncia-guerra-constitucion` ✅ adoptada ✏️ reformulada (2)
 
 **¿Debería la Constitución española mencionar expresamente la renuncia a la guerra como instrumento de política internacional?**
 
@@ -381,7 +381,7 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Las respuestas no
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `economia-dividendos-electricas` ✏️ reformulada (2)
+### `economia-dividendos-electricas` ✅ adoptada ✏️ reformulada (2)
 
 **Cuando una empresa eléctrica está implicada en un fallo grave del suministro, ¿qué debería poder hacer el Estado con el reparto de sus dividendos?**
 
@@ -690,7 +690,7 @@ Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Las respuestas '
 
 <sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `educacion-material-escolar-libros` ✏️ reformulada (1)
+### `educacion-material-escolar-libros` ✅ adoptada ✏️ reformulada (1)
 
 **¿Cómo debería garantizarse el acceso a libros de texto y material escolar?**
 
@@ -1023,7 +1023,7 @@ Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Las respuestas no
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `inmigracion-control-fronterizo-asilo` ✏️ reformulada (2)
+### `inmigracion-control-fronterizo-asilo` ✅ adoptada ✏️ reformulada (2)
 
 **¿Qué debería ser la prioridad principal de España en la gestión de la inmigración irregular y el asilo?**
 
@@ -1102,7 +1102,7 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las respuestas s
 
 <sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `inmigracion-migracion-laboral-puntos` ✏️ reformulada (1)
+### `inmigracion-migracion-laboral-puntos` ✅ adoptada ✏️ reformulada (1)
 
 **¿Con qué criterio debería decidirse qué personas extranjeras pueden venir a España a trabajar?**
 
@@ -1344,7 +1344,7 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto menc
 
 <sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `institucional-presupuestos-estado-nacion` ✏️ reformulada (2)
+### `institucional-presupuestos-estado-nacion` ✅ adoptada ✏️ reformulada (2)
 
 **Cuando un Gobierno no cuenta con apoyos suficientes en el Congreso para aprobar sus Presupuestos, ¿qué le parece más adecuado que haga?**
 
@@ -2379,7 +2379,7 @@ Nota: claridad 3, neutralidad 3, relevancia 4, respuestas bien. Jerga («PAC», 
 
 <sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `rural-agua-regadio` ✏️ reformulada (2)
+### `rural-agua-regadio` ✅ adoptada ✏️ reformulada (2)
 
 **Cuando hay sequía y el agua no basta para todo el riego agrario, ¿qué debería hacer la administración?**
 
@@ -2639,7 +2639,7 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. "Aportación med
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `sanidad-falta-medicos-primaria` ✏️ reformulada (1)
+### `sanidad-falta-medicos-primaria` ✅ adoptada ✏️ reformulada (1)
 
 **Si faltan médicos y otros profesionales en los centros de salud, ¿qué medida debería priorizarse?**
 
@@ -2775,7 +2775,7 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto solo
 
 ## Seguridad y justicia
 
-### `seguridad_justicia-actitud-poder-politico-justicia` ✏️ reformulada (1)
+### `seguridad_justicia-actitud-poder-politico-justicia` ✅ adoptada ✏️ reformulada (1)
 
 **Cuando jueces, fiscales o policías investigan a personas del ámbito político, ¿cómo debería comportarse el Gobierno en sus declaraciones públicas sobre esas actuaciones?**
 
@@ -3177,7 +3177,7 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto repr
 
 <sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `social-iva-alimentos-basicos` ✏️ reformulada (1)
+### `social-iva-alimentos-basicos` ✅ adoptada ✏️ reformulada (1)
 
 **Ante la evolución del precio de los alimentos básicos, ¿qué medida, si alguna, debería priorizar el Gobierno para ayudar a las familias?**
 
@@ -4209,7 +4209,7 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las opciones son 
 
 ## Vivienda
 
-### `vivienda-aumentar-oferta` ✏️ reformulada (2)
+### `vivienda-aumentar-oferta` ✅ adoptada ✏️ reformulada (2)
 
 **¿Cómo debería aumentarse la oferta de vivienda asequible?**
 
@@ -4235,7 +4235,7 @@ Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. La cuarta opció
 
 <sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `vivienda-ayudas-compra-jovenes` ✏️ reformulada (2)
+### `vivienda-ayudas-compra-jovenes` ✅ adoptada ✏️ reformulada (2)
 
 **¿Qué debería priorizar el Estado para mejorar el acceso de los jóvenes a la vivienda?**
 

@@ -141,8 +141,8 @@ valor. Estado a 2026-10-17:
 | `partidos.csv` | El agente: formaciones y grupos sacados del dataset del Congreso; siglas, colores y descripciones propuestos por él | El criterio de `en_test` (CC y UPN fuera); los colores y descripciones no |
 | `afiliacion.csv` | El agente: fechas del dataset de diputados, fuente de prensa buscada por él | El criterio (los votos de Podemos, aparte de los de Sumar) |
 | `alias_diputados.csv` | El agente (un caso evidente en los datos) | No |
-| `tests/votaciones/preguntas/*.toml` | 65: 30 del flujo anterior (Opus) y 34 del actual (Sonnet, `aqpv llm preguntas`), generadas, puntuadas y reformuladas por LLM; la del aborto, reescrita a mano por el agente | Las 30 primeras, en bloque; ninguna editada aún. Las 34 nuevas, no |
-| `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-17): 50 en 20 temas, 16 de las anteriores | El criterio (round robin, listones); la lista, no |
+| `tests/votaciones/preguntas/*.toml` | 77: 30 del flujo anterior (Opus) y 46 del actual (Sonnet, `aqpv llm preguntas`), generadas, puntuadas y reformuladas por LLM; la del aborto, reescrita a mano por el agente. No todas están en el test: lo decide `seleccion.csv` | Las 30 primeras, en bloque; ninguna editada aún. Las 46 nuevas, no |
+| `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-18, ya con asuntos): 50 en 20 temas | El criterio (round robin, listones, variedad de asuntos); la lista, no |
 | `tests/votaciones/efectos.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos`): 1.070 de las 31 primeras y los de las 34 nuevas | Adoptados en bloque; las marcadas `DUDOSO` sin revisar |
 | `tests/*/test.toml` | Títulos y descripciones, propuestos por el agente | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
@@ -272,7 +272,7 @@ aprobar su propio estilo); un juez de otro modelo queda para más adelante.
 | `preguntas` | Sonnet | Redactar preguntas neutrales que dividan a los partidos, a partir del pack; las malas las filtra la puntuación |
 | `puntuar-preguntas` | Sonnet | Aplicar una rúbrica |
 | `reformular-preguntas` | Sonnet | Reescribir con restricciones de neutralidad; pocas llamadas (solo las suspendidas) |
-| `duplicados-preguntas` | Sonnet | Una sola llamada: el coste es despreciable y agrupar mal tira preguntas buenas |
+| `agrupar-preguntas` | Sonnet | Una sola llamada con todo el banco (vocabulario de asuntos coherente): el coste es despreciable y agrupar mal tira preguntas buenas |
 | `efectos-a` | Sonnet, esfuerzo bajo | Traducir posiciones de voto a -2..+2 es sencillo. Medido: con esfuerzo bajo, misma codificación en 29 de 30 casillas y 40 % menos coste |
 | `efectos-b` | Haiku | El segundo codificador tiene que ser OTRO modelo para que el acuerdo signifique algo; Haiku basta para la tarea y sus errores salen como desacuerdos que ve el árbitro |
 | `efectos-arbitro` | Sonnet | Solo ve los conflictos, con las dos razones y el pack delante |
@@ -289,7 +289,7 @@ repetir un texto largo en cada punto. Para una votación que esté en las dos et
 manda la de `puntos-iniciativas`: vio el texto.
 
 | `preguntas` | `packs/preguntas/<tema>.json` + lo que ya hay del tema | Candidatas por tema, por rondas hasta tener 50 aptas repartidas (con respuestas, las votaciones en que se apoyan y la división que capturan); en cada ronda, la mejora |
-| `mejorar-preguntas` | candidatas, adoptadas y packs | Una nota por versión de cada pregunta, reformulaciones de las candidatas suspendidas y grupos de duplicados |
+| `mejorar-preguntas` | candidatas, adoptadas y packs | Una nota por versión de cada pregunta, reformulaciones de las candidatas mejorables, y grupos de duplicados y asuntos (`agrupar`) |
 | `efectos` | preguntas del test (`seleccion.csv`) + packs | Doble codificación (A y B), arbitraje de los conflictos y la propuesta combinada en `proposals/efectos.csv` |
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
@@ -321,6 +321,9 @@ sola idea: cubrir todos los temas por igual mientras tengan contenido.
    asuntos distintos.
 4. Un tema se agota cuando una ronda no le da ninguna apta nueva, o tras 4 rondas.
    Entonces la cuota de los demás sube y compensan.
+5. Antes de cada ronda posterior a la primera se agrupa lo generado en las anteriores
+   (sin las adoptadas, para que adoptar no cambie la entrada) y los asuntos con 3 o
+   más aptas se pasan al generador como `asuntos_muy_cubiertos`: que busque otros.
 
 Un tema no tiene por qué tener preguntas: si su contenido no da para ninguna apta, se
 agota y ya está. El elemento de la ronda r de un tema es `<tema>#<r>`; para decidir la
@@ -347,8 +350,11 @@ todo de la caché.
   el pack del tema. Es una versión nueva, así que se vuelve a puntuar. Como mucho 2
   reformulaciones, y de cada pregunta cuenta su MEJOR versión puntuada, no la última.
   Las adoptadas no se reformulan: se editan a mano.
-- **Duplicados**: al final, una llamada con todas las aprobadas que solo agrupa las
-  que preguntan lo mismo; no pone notas.
+- **Agrupar**: al final, una llamada con todas las aptas que marca las que preguntan lo
+  mismo (`grupo`) y pone a cada una de 1 a 4 **asuntos**: etiquetas del asunto concreto
+  del debate (`israel`, `otan`, `ingreso-minimo`), transversales a los temas. Una sola
+  llamada para que el vocabulario sea coherente; no pone notas. Las etiquetas no se
+  arrastran entre ejecuciones: cada agrupamiento las decide de nuevo.
 
 **La selección** (`pipeline/src/aqpv/select.py`) es un algoritmo fijo: misma entrada,
 misma selección. Da el ORDEN del test, y el test de N son las N primeras: una sola
@@ -361,9 +367,12 @@ regla para 10, 30 y 50.
    el bando menor entre sí y no sobre la mitad de los partidos con datos. Calidad:
    (claridad + neutralidad + distinguibles + 5 si las respuestas son excluyentes y
    completas) / 20. Relevancia: la de la nota / 5.
-4. Round robin por temas: en cada vuelta, la mejor que le quede a cada tema, y las de
-   la vuelta ordenadas por puntuación; hasta 50. Sin cupo fijo por tema: el que se
-   queda sin aptas deja de aportar.
+4. Round robin por temas con variedad de asuntos: en cada vuelta cada tema aporta una
+   pregunta, y se elige una a una la de mayor puntuación *ajustada* entre los temas que
+   aún no han aportado. Ajustada = puntuación − 0,1 por cada pregunta ya elegida que
+   comparte un asunto con ella: la segunda sobre Israel baja puestos y la tercera más,
+   aunque vengan de temas distintos. Hasta 50. Sin cupo fijo por tema: el que se queda
+   sin aptas deja de aportar.
 
 El `level` que ve la web sale de la posición (1–10: 10; 11–30: 30; 31–50: 50); no se
 guarda en ningún sitio.

@@ -1,0 +1,28 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Separa a PP, Vox y Junts, que votaron sí a rebajar el IVA de la vivienda nueva, a la política de avales y rebaja de IVA para jóvenes y a reorientar la política hacia más oferta y menos burocracia (con el PNV a favor en lo de jóvenes), de Bildu, Podemos, Sumar y PSOE, que votaron no a esas medidas. Bildu, ERC, Podemos y BNG votaron sí a rebajar los alquileres un 40% por ley, con PP, Vox, Junts y PNV en contra y PSOE y Sumar abstenidos; el impuesto a la acumulación de viviendas tuvo el sí de Bildu, BNG, ERC, Podemos y Sumar, y el no de PP, Vox, Junts, PNV y PSOE. En el uso del suelo público para alquiler asequible votaron sí PP, Vox, ERC y BNG, y no Bildu, Podemos y Sumar, con abstención del PSOE.
+
+id = "vivienda-ayudas-compra-jovenes"
+tema = "vivienda"
+texto = "¿Qué debería priorizar el Estado para mejorar el acceso de los jóvenes a la vivienda?"
+contexto = "En el Congreso se han votado propuestas muy distintas sobre vivienda: ayudas fiscales y avales, medidas para facilitar la construcción, uso de suelo público, límites a los precios del alquiler e impuestos a quienes tienen varias viviendas. Quienes las defienden discrepan sobre cuál es la más eficaz."
+votaciones = ["leg15-s161-20260218-v010", "leg15-s180-20260520-v010", "leg15-s180-20260520-v007", "leg15-s161-20260218-v007", "leg15-s198-20260916-v003", "leg15-s136-20251008-v090"]
+
+[[respuestas]]
+id = "ayudas-compra"
+texto = "Ayudas a la compra: rebajas de impuestos y avales públicos para jóvenes."
+
+[[respuestas]]
+id = "menos-trabas"
+texto = "Menos trabas: reducir trámites y reforzar la seguridad jurídica para que se construya más."
+
+[[respuestas]]
+id = "suelo-publico"
+texto = "Suelo público: destinar el del Estado a alquiler asequible por debajo del precio de mercado."
+
+[[respuestas]]
+id = "limite-alquileres"
+texto = "Límite de precios: rebajar por ley los alquileres respecto a los actuales."
+
+[[respuestas]]
+id = "impuesto-tenencia"
+texto = "Impuesto a la tenencia: gravar la posesión de varias viviendas a partir de la tercera."

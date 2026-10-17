@@ -1,5 +1,5 @@
-"""Mejora de las preguntas candidatas: puntuar, reformular las suspendidas, agrupar
-duplicados. ``aqpv llm mejorar-preguntas`` ejecuta todo en orden.
+"""Mejora de las preguntas candidatas: puntuar, reformular las mejorables, agrupar
+duplicados y etiquetar asuntos. ``aqpv llm mejorar-preguntas`` ejecuta todo en orden.
 
 Cada VERSIÓN de una pregunta (su texto, contexto y respuestas) se puntúa una sola vez:
 la clave de la puntuación es ``<id>@<hash del contenido>``. Una versión que no cambia
@@ -23,7 +23,7 @@ reformulan: lo adoptado solo se edita a mano.
 
 Salidas (data/proposals/): puntuar_preguntas.jsonl (una nota por versión),
 reformular_preguntas.jsonl (una reformulación por versión suspendida),
-duplicados_preguntas.jsonl (grupos entre las versiones aprobadas).
+agrupar_preguntas.jsonl (grupos de duplicados y asuntos de las aptas).
 """
 
 from __future__ import annotations
@@ -155,31 +155,66 @@ def validar_reformulada(entrada: dict, salida: dict) -> str | None:
     return preguntas.validate({"tema": entrada["tema"], "votaciones": pack}, {"preguntas": [q]})
 
 
-def _items_duplicados(estados: dict[str, dict]) -> list[tuple[str, dict]]:
+FINAL = "aprobadas"  # el agrupamiento de todo el banco, el que usa la selección
+SATURADO = 3  # un asunto con tantas preguntas aptas se da por muy cubierto
+
+
+def _items_agrupar(estados: dict[str, dict], hasta_ronda: int | None) -> list[tuple[str, dict]]:
+    """Con ``hasta_ronda`` r: solo las candidatas aptas de rondas anteriores a r, sin las
+    adoptadas (así la entrada no cambia al adoptar ni al generar más). Sin él: todo el
+    banco, adoptadas incluidas."""
     cands = [
         {
             "id": qid,
             "tema": e["tema"],
             "texto": e["pregunta"]["texto"],
             "respuestas": [a["texto"] for a in e["pregunta"]["respuestas"]],
-        }  # fmt: skip
+        }
         for qid, e in sorted(estados.items())
         if aprobada(e)
+        and (
+            hasta_ronda is None
+            or (not e["adoptada"] and preguntas.ronda_de(e["registro"]["id"]) < hasta_ronda)
+        )
     ]
-    return [("aprobadas", {"candidatas": cands})] if cands else []
+    clave_item = FINAL if hasta_ronda is None else f"ronda{hasta_ronda}"
+    return [(clave_item, {"candidatas": cands})] if cands else []
 
 
-def validar_duplicados(entrada: dict, salida: dict) -> str | None:
+def validar_agrupar(entrada: dict, salida: dict) -> str | None:
     enviadas = {c["id"] for c in entrada["candidatas"]}
     devueltas = [g["id"] for g in salida["grupos"]]
     if set(devueltas) != enviadas or len(devueltas) != len(enviadas):
-        return "grupos distintos de las candidatas enviadas"
+        faltan = sorted(enviadas - set(devueltas))[:10]
+        return f"tiene que haber exactamente una entrada por candidata (faltan {faltan}…)"
+    malas = sorted({a for g in salida["grupos"] for a in g["asuntos"]
+                    if not preguntas.SLUG.match(a)})  # fmt: skip
+    if malas:
+        return f"asuntos que no son slug (minúsculas, guiones, sin tildes): {malas[:10]}"
     return None
 
 
+def _agrupamiento(clave_item: str = FINAL) -> list[dict]:
+    r = llm.Proposals("agrupar_preguntas").records.get(clave_item)
+    return r["output"]["grupos"] if r else []
+
+
 def grupos() -> dict[str, str]:
-    r = llm.Proposals("duplicados_preguntas").records.get("aprobadas")
-    return {g["id"]: g["grupo"] for g in r["output"]["grupos"]} if r else {}
+    return {g["id"]: g["grupo"] for g in _agrupamiento()}
+
+
+def asuntos() -> dict[str, list[str]]:
+    return {g["id"]: sorted(set(g["asuntos"])) for g in _agrupamiento()}
+
+
+def saturados(hasta_ronda: int) -> list[str]:
+    """Los asuntos con SATURADO o más candidatas aptas antes de esa ronda, de más a menos."""
+    from collections import Counter
+
+    n = Counter(a for g in _agrupamiento(f"ronda{hasta_ronda}") for a in set(g["asuntos"]))
+    return [
+        f"{a} ({k})" for a, k in sorted(n.items(), key=lambda x: (-x[1], x[0])) if k >= SATURADO
+    ]
 
 
 def mejorar(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
@@ -201,19 +236,19 @@ def mejorar(model: str | None, limit: int | None, jobs: int, batch_size: int) ->
     return fallidos
 
 
-def duplicados(model: str | None, limit: int | None) -> int:
-    """Agrupa las aprobadas que preguntan lo mismo (una llamada). Devuelve los lotes
-    fallidos. Va al final: cualquier pregunta nueva cambia su entrada."""
-    dup = llm.Stage.load("duplicados_preguntas", llm.modelo("duplicados-preguntas", model))
-    s = llm.run(dup, _items_duplicados(todas()), batch_size=1, jobs=1, limit=limit,
-                validate=validar_duplicados)  # fmt: skip
+def agrupar(model: str | None, limit: int | None, hasta_ronda: int | None = None) -> int:
+    """Grupos de duplicados y asuntos de las aptas (una llamada; ver ``_items_agrupar``).
+    Devuelve los lotes fallidos."""
+    st = llm.Stage.load("agrupar_preguntas", llm.modelo("agrupar-preguntas", model))
+    s = llm.run(st, _items_agrupar(todas(), hasta_ronda), batch_size=1, jobs=1, limit=limit,
+                validate=validar_agrupar)  # fmt: skip
     return s["lotes_fallidos"]
 
 
 def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
-    """``aqpv llm mejorar-preguntas``: mejorar y duplicados, sin generar (p. ej. tras
+    """``aqpv llm mejorar-preguntas``: mejorar y agrupar, sin generar (p. ej. tras
     editar una adoptada). ``model`` sustituye a los de modelos.toml."""
-    fallidos = mejorar(model, limit, jobs, batch_size) + duplicados(model, limit)
+    fallidos = mejorar(model, limit, jobs, batch_size) + agrupar(model, limit)
     estados = todas()
     aprobadas = sum(aprobada(e) for e in estados.values())
     sin_nota = sum(e["nota"] is None for e in estados.values())

@@ -2329,3 +2329,493 @@ trabajo-trade-autonomos-dependientes,menos-regulacion,junts,-1,estimada,congreso
 trabajo-trade-autonomos-dependientes,menos-regulacion,bildu,-1,estimada,congreso:leg15-s159-20260212-v016,"diferencia leve (A=-2, B=-1): el más cercano a 0"
 trabajo-trade-autonomos-dependientes,menos-regulacion,pnv,-1,estimada,congreso:leg15-s159-20260212-v016,"diferencia leve (A=-2, B=-1): el más cercano a 0"
 trabajo-trade-autonomos-dependientes,menos-regulacion,bng,-1,estimada,congreso:leg15-s159-20260212-v016,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,ayudas-compra,pp,2,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,acuerdo A/B
+vivienda-ayudas-compra-jovenes,ayudas-compra,psoe,-1,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,acuerdo A/B
+vivienda-ayudas-compra-jovenes,ayudas-compra,vox,2,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,acuerdo A/B
+vivienda-ayudas-compra-jovenes,ayudas-compra,sumar,-1,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,ayudas-compra,podemos,-1,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,ayudas-compra,erc,0,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,"diferencia leve (A=0, B=-1): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,ayudas-compra,junts,1,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,"diferencia leve (A=1, B=2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,ayudas-compra,bildu,-1,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,ayudas-compra,pnv,1,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,"diferencia leve (A=1, B=2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,ayudas-compra,bng,0,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,acuerdo A/B
+vivienda-ayudas-compra-jovenes,menos-trabas,pp,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,menos-trabas,psoe,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,menos-trabas,vox,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,menos-trabas,sumar,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,menos-trabas,podemos,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,menos-trabas,erc,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,menos-trabas,junts,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,menos-trabas,bildu,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,menos-trabas,pnv,0,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,menos-trabas,bng,-1,documentada,congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,suelo-publico,pp,2,documentada,congreso:leg15-s161-20260218-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,suelo-publico,psoe,0,documentada,congreso:leg15-s161-20260218-v007,"árbitro (A=0, B=-2): El pack muestra que el PSOE se abstuvo (no votó no) en movilizar suelo público estatal para alquiler asequible: posición intermedia."
+vivienda-ayudas-compra-jovenes,suelo-publico,vox,2,documentada,congreso:leg15-s161-20260218-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,suelo-publico,sumar,-1,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,suelo-publico,podemos,-1,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,suelo-publico,erc,1,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=1, B=2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,suelo-publico,junts,0,documentada,congreso:leg15-s161-20260218-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,suelo-publico,bildu,-1,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,suelo-publico,pnv,0,documentada,congreso:leg15-s161-20260218-v007,acuerdo A/B
+vivienda-ayudas-compra-jovenes,suelo-publico,bng,1,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=1, B=2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,limite-alquileres,pp,-2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,limite-alquileres,psoe,0,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,"diferencia leve (A=0, B=-1): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,limite-alquileres,vox,-2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,limite-alquileres,sumar,0,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,"diferencia leve (A=0, B=1): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,limite-alquileres,podemos,2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,limite-alquileres,erc,2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,limite-alquileres,junts,-2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,limite-alquileres,bildu,2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,limite-alquileres,pnv,-2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,limite-alquileres,bng,2,documentada,congreso:leg15-s034-20240409-v005|congreso:leg15-s198-20260916-v003,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,pp,-2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,psoe,-1,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,vox,-2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,sumar,2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,podemos,2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,erc,2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,junts,-2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,bildu,2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,pnv,-1,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+vivienda-ayudas-compra-jovenes,impuesto-tenencia,bng,2,documentada,congreso:leg15-s118-20250612-v012|congreso:leg15-s136-20251008-v090,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,pp,2,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,psoe,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,vox,2,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,sumar,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,podemos,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,erc,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,junts,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,bildu,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,pnv,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,no-pronunciarse,bng,-1,documentada,congreso:leg15-s091-20250212-v005|congreso:leg15-s121-20250619-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,pp,-1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,psoe,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,vox,-1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,sumar,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,podemos,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,erc,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,junts,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,bildu,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,pnv,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,criticar-resoluciones,bng,1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,pp,-2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,psoe,-2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,vox,-2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,sumar,2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,podemos,2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,erc,2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,junts,2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,bildu,2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,pnv,0,estimada,,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,denunciar-persecucion,bng,2,documentada,congreso:leg15-s043-20240530-v003,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,pp,-1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,psoe,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,vox,-1,documentada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,sumar,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,podemos,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,erc,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,junts,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,bildu,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,pnv,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+seguridad_justicia-actitud-poder-politico-justicia,sin-limites-especiales,bng,1,estimada,congreso:leg15-s091-20250212-v005,acuerdo A/B
+vivienda-aumentar-oferta,promotores-privados,pp,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-aumentar-oferta,promotores-privados,psoe,0,estimada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=0, B=-1): el más cercano a 0"
+vivienda-aumentar-oferta,promotores-privados,vox,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-aumentar-oferta,promotores-privados,sumar,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,promotores-privados,podemos,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,promotores-privados,erc,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,promotores-privados,junts,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-aumentar-oferta,promotores-privados,bildu,-1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,promotores-privados,pnv,1,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
+vivienda-aumentar-oferta,promotores-privados,bng,-1,documentada,congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,suelo-publico-alquiler,pp,2,documentada,congreso:leg15-s161-20260218-v007,acuerdo A/B
+vivienda-aumentar-oferta,suelo-publico-alquiler,psoe,0,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=0, B=1): el más cercano a 0"
+vivienda-aumentar-oferta,suelo-publico-alquiler,vox,2,documentada,congreso:leg15-s161-20260218-v007,acuerdo A/B
+vivienda-aumentar-oferta,suelo-publico-alquiler,sumar,-1,estimada,congreso:leg15-s161-20260218-v007,"DUDOSO, revisar: árbitro (A=0, B=-2): Votó no a poner todo el suelo público a disposición del mercado para alquiler asequible; el rechazo puede deberse al enfoque de mercado."
+vivienda-aumentar-oferta,suelo-publico-alquiler,podemos,-1,estimada,congreso:leg15-s161-20260218-v007,"DUDOSO, revisar: árbitro (A=0, B=-2): Votó no a poner todo el suelo público a disposición del mercado para alquiler asequible; el rechazo puede deberse al enfoque de mercado."
+vivienda-aumentar-oferta,suelo-publico-alquiler,erc,1,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=1, B=2): el más cercano a 0"
+vivienda-aumentar-oferta,suelo-publico-alquiler,junts,0,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=0, B=1): el más cercano a 0"
+vivienda-aumentar-oferta,suelo-publico-alquiler,bildu,-1,estimada,congreso:leg15-s161-20260218-v007,"DUDOSO, revisar: árbitro (A=0, B=-2): Votó no a poner todo el suelo público a disposición del mercado para alquiler asequible; el rechazo puede deberse al enfoque de mercado."
+vivienda-aumentar-oferta,suelo-publico-alquiler,pnv,0,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=0, B=1): el más cercano a 0"
+vivienda-aumentar-oferta,suelo-publico-alquiler,bng,1,documentada,congreso:leg15-s161-20260218-v007,"diferencia leve (A=1, B=2): el más cercano a 0"
+vivienda-aumentar-oferta,parque-publico-protegido,pp,-1,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,parque-publico-protegido,psoe,2,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,acuerdo A/B
+vivienda-aumentar-oferta,parque-publico-protegido,vox,-1,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,parque-publico-protegido,sumar,2,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,acuerdo A/B
+vivienda-aumentar-oferta,parque-publico-protegido,podemos,2,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,acuerdo A/B
+vivienda-aumentar-oferta,parque-publico-protegido,erc,2,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,acuerdo A/B
+vivienda-aumentar-oferta,parque-publico-protegido,junts,-1,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,parque-publico-protegido,bildu,2,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,acuerdo A/B
+vivienda-aumentar-oferta,parque-publico-protegido,pnv,0,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,"diferencia leve (A=0, B=1): el más cercano a 0"
+vivienda-aumentar-oferta,parque-publico-protegido,bng,2,documentada,congreso:leg15-s136-20251008-v089|congreso:leg15-s180-20260520-v004,acuerdo A/B
+vivienda-aumentar-oferta,uso-grandes-propietarios,pp,-2,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,acuerdo A/B
+vivienda-aumentar-oferta,uso-grandes-propietarios,psoe,0,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,"diferencia leve (A=0, B=1): el más cercano a 0"
+vivienda-aumentar-oferta,uso-grandes-propietarios,vox,-2,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,acuerdo A/B
+vivienda-aumentar-oferta,uso-grandes-propietarios,sumar,1,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,acuerdo A/B
+vivienda-aumentar-oferta,uso-grandes-propietarios,podemos,2,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,acuerdo A/B
+vivienda-aumentar-oferta,uso-grandes-propietarios,erc,2,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,acuerdo A/B
+vivienda-aumentar-oferta,uso-grandes-propietarios,junts,-1,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,uso-grandes-propietarios,bildu,2,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,acuerdo A/B
+vivienda-aumentar-oferta,uso-grandes-propietarios,pnv,-1,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-aumentar-oferta,uso-grandes-propietarios,bng,2,documentada,congreso:leg15-s198-20260916-v004|congreso:leg15-s198-20260916-v005,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,pp,2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,psoe,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,vox,2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,sumar,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,podemos,0,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,erc,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,junts,2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,bildu,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,pnv,0,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,rebajar-iva,bng,0,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
+social-iva-alimentos-basicos,ayudas-directas,pp,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,psoe,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,vox,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,sumar,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,podemos,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,erc,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,junts,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,bildu,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,pnv,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-iva-alimentos-basicos,ayudas-directas,bng,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-iva-alimentos-basicos,vigilar-cadena,pp,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,psoe,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,vox,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,sumar,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,podemos,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,erc,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,junts,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,bildu,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,pnv,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,vigilar-cadena,bng,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,no-intervenir,pp,-1,documentada,congreso:leg15-s154-20251211-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+social-iva-alimentos-basicos,no-intervenir,psoe,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,no-intervenir,vox,-1,documentada,congreso:leg15-s154-20251211-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+social-iva-alimentos-basicos,no-intervenir,sumar,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,no-intervenir,podemos,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,no-intervenir,erc,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,no-intervenir,junts,-1,documentada,congreso:leg15-s154-20251211-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+social-iva-alimentos-basicos,no-intervenir,bildu,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,no-intervenir,pnv,0,estimada,,acuerdo A/B
+social-iva-alimentos-basicos,no-intervenir,bng,0,estimada,,acuerdo A/B
+inmigracion-control-fronterizo-asilo,control-fronterizo,pp,2,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,control-fronterizo,psoe,-1,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,control-fronterizo,vox,2,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,control-fronterizo,sumar,-1,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,control-fronterizo,podemos,-1,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,control-fronterizo,erc,-1,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,control-fronterizo,junts,-1,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,control-fronterizo,bildu,-1,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,control-fronterizo,pnv,0,estimada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008,"DUDOSO, revisar: árbitro (A=1, B=-1): Sí a Frontex en Canarias, pero no al refuerzo de medios con Frontex: posición mixta."
+inmigracion-control-fronterizo-asilo,control-fronterizo,bng,-1,documentada,congreso:leg15-s101-20250320-v016|congreso:leg15-s164-20260226-v008|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v012|congreso:leg15-s202-20260930-v001|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,pp,2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,psoe,-1,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,vox,2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,sumar,-2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,podemos,-2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,erc,-2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,junts,1,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,"diferencia leve (A=2, B=1): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,bildu,-2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,pnv,0,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,"diferencia leve (A=0, B=-1): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,retornos-expulsiones,bng,-2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s164-20260226-v006|congreso:leg15-s164-20260226-v007|congreso:leg15-s166-20260318-v003|congreso:leg15-s198-20260916-v010|congreso:leg15-s198-20260916-v013|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-control-fronterizo-asilo,reforma-asilo,pp,2,documentada,congreso:leg15-s142-20251028-v021,acuerdo A/B
+inmigracion-control-fronterizo-asilo,reforma-asilo,psoe,-1,documentada,congreso:leg15-s142-20251028-v021,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,reforma-asilo,vox,2,documentada,congreso:leg15-s142-20251028-v021,acuerdo A/B
+inmigracion-control-fronterizo-asilo,reforma-asilo,sumar,-1,documentada,congreso:leg15-s142-20251028-v021,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,reforma-asilo,podemos,-1,documentada,congreso:leg15-s142-20251028-v021,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,reforma-asilo,erc,-1,documentada,congreso:leg15-s142-20251028-v021,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,reforma-asilo,junts,0,documentada,congreso:leg15-s142-20251028-v021,"diferencia leve (A=0, B=1): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,reforma-asilo,bildu,-1,documentada,congreso:leg15-s142-20251028-v021,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,reforma-asilo,pnv,2,documentada,congreso:leg15-s142-20251028-v021,acuerdo A/B
+inmigracion-control-fronterizo-asilo,reforma-asilo,bng,0,documentada,congreso:leg15-s142-20251028-v021,"diferencia leve (A=0, B=1): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,vias-legales,pp,1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=1, B=2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,vias-legales,psoe,0,estimada,congreso:leg15-s142-20251028-v017,"árbitro (A=0, B=-2): Voto no a moción PP con puntos; no consta rechazo claro de vías legales."
+inmigracion-control-fronterizo-asilo,vias-legales,vox,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,vias-legales,sumar,0,estimada,congreso:leg15-s142-20251028-v017,"árbitro (A=0, B=-2): Voto no a moción PP con puntos; no consta rechazo claro de vías legales."
+inmigracion-control-fronterizo-asilo,vias-legales,podemos,0,estimada,congreso:leg15-s142-20251028-v017,"árbitro (A=0, B=-2): Voto no a moción PP con puntos; no consta rechazo claro de vías legales."
+inmigracion-control-fronterizo-asilo,vias-legales,erc,0,estimada,congreso:leg15-s142-20251028-v017,"árbitro (A=0, B=-2): Voto no a moción PP con puntos; paquete concreto, no rechazo claro de vías legales."
+inmigracion-control-fronterizo-asilo,vias-legales,junts,2,documentada,congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-control-fronterizo-asilo,vias-legales,bildu,0,estimada,congreso:leg15-s142-20251028-v017,"árbitro (A=0, B=-2): Voto no a moción PP con puntos; paquete concreto, no rechazo claro de vías legales."
+inmigracion-control-fronterizo-asilo,vias-legales,pnv,0,estimada,congreso:leg15-s142-20251028-v017,"árbitro (A=0, B=-2): Voto no a moción PP con puntos; no consta rechazo claro de vías legales."
+inmigracion-control-fronterizo-asilo,vias-legales,bng,0,estimada,congreso:leg15-s142-20251028-v017,"árbitro (A=0, B=-2): Voto no a moción PP con puntos; paquete concreto, no rechazo claro de vías legales."
+inmigracion-control-fronterizo-asilo,regularizacion,pp,-2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-control-fronterizo-asilo,regularizacion,psoe,1,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,"DUDOSO, revisar: árbitro (A=0, B=2): Abstención en PNL, pero votó no a renunciar a la regularización y a restringir el arraigo."
+inmigracion-control-fronterizo-asilo,regularizacion,vox,-2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-control-fronterizo-asilo,regularizacion,sumar,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-control-fronterizo-asilo,regularizacion,podemos,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-control-fronterizo-asilo,regularizacion,erc,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-control-fronterizo-asilo,regularizacion,junts,-1,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,regularizacion,bildu,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-control-fronterizo-asilo,regularizacion,pnv,0,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-control-fronterizo-asilo,regularizacion,bng,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s166-20260318-v003,acuerdo A/B
+sanidad-falta-medicos-primaria,homologar-titulos,pp,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
+sanidad-falta-medicos-primaria,homologar-titulos,psoe,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,homologar-titulos,vox,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
+sanidad-falta-medicos-primaria,homologar-titulos,sumar,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,homologar-titulos,podemos,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
+sanidad-falta-medicos-primaria,homologar-titulos,erc,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
+sanidad-falta-medicos-primaria,homologar-titulos,junts,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,homologar-titulos,bildu,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,homologar-titulos,pnv,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
+sanidad-falta-medicos-primaria,homologar-titulos,bng,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,pp,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
+sanidad-falta-medicos-primaria,residentes-supervisados,psoe,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,vox,1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=1, B=2): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,sumar,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,podemos,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,erc,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,junts,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,bildu,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,pnv,1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=1, B=2): el más cercano a 0"
+sanidad-falta-medicos-primaria,residentes-supervisados,bng,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
+sanidad-falta-medicos-primaria,mejorar-condiciones,pp,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-falta-medicos-primaria,mejorar-condiciones,psoe,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-falta-medicos-primaria,mejorar-condiciones,vox,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-falta-medicos-primaria,mejorar-condiciones,sumar,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-falta-medicos-primaria,mejorar-condiciones,podemos,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-falta-medicos-primaria,mejorar-condiciones,erc,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
+sanidad-falta-medicos-primaria,mejorar-condiciones,junts,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
+sanidad-falta-medicos-primaria,mejorar-condiciones,bildu,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
+sanidad-falta-medicos-primaria,mejorar-condiciones,pnv,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
+sanidad-falta-medicos-primaria,mejorar-condiciones,bng,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-falta-medicos-primaria,mas-formacion,pp,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,psoe,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,vox,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,sumar,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,podemos,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,erc,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,junts,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,bildu,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,pnv,0,estimada,,acuerdo A/B
+sanidad-falta-medicos-primaria,mas-formacion,bng,0,estimada,,acuerdo A/B
+rural-agua-regadio,prioridad-familiares,pp,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+rural-agua-regadio,prioridad-familiares,psoe,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+rural-agua-regadio,prioridad-familiares,vox,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+rural-agua-regadio,prioridad-familiares,sumar,2,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,acuerdo A/B
+rural-agua-regadio,prioridad-familiares,podemos,2,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,acuerdo A/B
+rural-agua-regadio,prioridad-familiares,erc,2,documentada,congreso:leg15-s029-20240314-v034,"árbitro (A=2, B=-1): ERC votó sí en v034 a priorizar riego familiar y recortar el 80% a hiperintensivos; B leyó mal su voto."
+rural-agua-regadio,prioridad-familiares,junts,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+rural-agua-regadio,prioridad-familiares,bildu,2,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,acuerdo A/B
+rural-agua-regadio,prioridad-familiares,pnv,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,acuerdo A/B
+rural-agua-regadio,prioridad-familiares,bng,0,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,acuerdo A/B
+rural-agua-regadio,usos-por-zona,pp,-1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,psoe,-1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,vox,-1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,sumar,1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,podemos,1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,erc,1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,junts,0,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,bildu,1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,pnv,0,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,usos-por-zona,bng,-1,estimada,congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,recorte-proporcional,pp,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,recorte-proporcional,psoe,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,recorte-proporcional,vox,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,recorte-proporcional,sumar,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,recorte-proporcional,podemos,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,recorte-proporcional,erc,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046|congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,recorte-proporcional,junts,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,recorte-proporcional,bildu,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,recorte-proporcional,pnv,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046|congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,recorte-proporcional,bng,0,estimada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046|congreso:leg15-s029-20240314-v048,acuerdo A/B
+rural-agua-regadio,compensar-perdidas,pp,0,documentada,congreso:leg15-s029-20240314-v039,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,compensar-perdidas,psoe,-1,documentada,congreso:leg15-s029-20240314-v039,acuerdo A/B
+rural-agua-regadio,compensar-perdidas,vox,-1,documentada,congreso:leg15-s029-20240314-v039,acuerdo A/B
+rural-agua-regadio,compensar-perdidas,sumar,1,documentada,congreso:leg15-s029-20240314-v039,acuerdo A/B
+rural-agua-regadio,compensar-perdidas,podemos,1,documentada,congreso:leg15-s029-20240314-v039,acuerdo A/B
+rural-agua-regadio,compensar-perdidas,erc,0,documentada,congreso:leg15-s029-20240314-v039,"diferencia leve (A=0, B=1): el más cercano a 0"
+rural-agua-regadio,compensar-perdidas,junts,0,documentada,congreso:leg15-s029-20240314-v039,"diferencia leve (A=1, B=0): el más cercano a 0"
+rural-agua-regadio,compensar-perdidas,bildu,1,documentada,congreso:leg15-s029-20240314-v039,acuerdo A/B
+rural-agua-regadio,compensar-perdidas,pnv,0,documentada,congreso:leg15-s029-20240314-v039,"diferencia leve (A=0, B=-1): el más cercano a 0"
+rural-agua-regadio,compensar-perdidas,bng,0,documentada,congreso:leg15-s029-20240314-v039,"diferencia leve (A=1, B=0): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,pp,-1,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,psoe,0,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=0, B=1): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,vox,-1,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,sumar,0,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=0, B=1): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,podemos,0,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=0, B=1): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,erc,0,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=0, B=1): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,junts,-1,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,bildu,0,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=0, B=1): el más cercano a 0"
+institucional-presupuestos-estado-nacion,prorrogar,pnv,0,estimada,congreso:leg15-s188-20260618-v013,acuerdo A/B
+institucional-presupuestos-estado-nacion,prorrogar,bng,0,estimada,congreso:leg15-s188-20260618-v013,"diferencia leve (A=0, B=1): el más cercano a 0"
+institucional-presupuestos-estado-nacion,negociar-antes,pp,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,psoe,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,vox,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,sumar,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,podemos,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,erc,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,junts,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,bildu,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,pnv,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,negociar-antes,bng,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,pp,1,estimada,congreso:leg15-s188-20260618-v013,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,psoe,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,vox,1,estimada,congreso:leg15-s188-20260618-v013,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,sumar,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,podemos,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,erc,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,junts,1,estimada,congreso:leg15-s188-20260618-v013,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,bildu,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,pnv,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,presentar-igualmente,bng,0,estimada,,acuerdo A/B
+institucional-presupuestos-estado-nacion,cuestion-confianza,pp,2,documentada,congreso:leg15-s191-20260625-v018,acuerdo A/B
+institucional-presupuestos-estado-nacion,cuestion-confianza,psoe,-1,documentada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,cuestion-confianza,vox,2,documentada,congreso:leg15-s191-20260625-v018,acuerdo A/B
+institucional-presupuestos-estado-nacion,cuestion-confianza,sumar,-1,documentada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,cuestion-confianza,podemos,-1,documentada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,cuestion-confianza,erc,-1,documentada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,cuestion-confianza,junts,2,documentada,congreso:leg15-s191-20260625-v018,acuerdo A/B
+institucional-presupuestos-estado-nacion,cuestion-confianza,bildu,-1,documentada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,cuestion-confianza,pnv,-1,documentada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,cuestion-confianza,bng,-1,documentada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+institucional-presupuestos-estado-nacion,convocar-elecciones,pp,1,estimada,congreso:leg15-s191-20260625-v018,acuerdo A/B
+institucional-presupuestos-estado-nacion,convocar-elecciones,psoe,0,estimada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=0): el más cercano a 0"
+institucional-presupuestos-estado-nacion,convocar-elecciones,vox,1,estimada,congreso:leg15-s191-20260625-v018,acuerdo A/B
+institucional-presupuestos-estado-nacion,convocar-elecciones,sumar,0,estimada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=0): el más cercano a 0"
+institucional-presupuestos-estado-nacion,convocar-elecciones,podemos,0,estimada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=0): el más cercano a 0"
+institucional-presupuestos-estado-nacion,convocar-elecciones,erc,0,estimada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=0): el más cercano a 0"
+institucional-presupuestos-estado-nacion,convocar-elecciones,junts,1,estimada,congreso:leg15-s191-20260625-v018,acuerdo A/B
+institucional-presupuestos-estado-nacion,convocar-elecciones,bildu,0,estimada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=0): el más cercano a 0"
+institucional-presupuestos-estado-nacion,convocar-elecciones,pnv,0,estimada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=0): el más cercano a 0"
+institucional-presupuestos-estado-nacion,convocar-elecciones,bng,0,estimada,congreso:leg15-s191-20260625-v018,"diferencia leve (A=-1, B=0): el más cercano a 0"
+educacion-material-escolar-libros,gratuidad-universal,pp,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,psoe,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,vox,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,sumar,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,podemos,2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,erc,2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,junts,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,bildu,2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,pnv,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,gratuidad-universal,bng,1,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=1, B=2): el más cercano a 0"
+educacion-material-escolar-libros,mas-fondos-estatales,pp,2,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,acuerdo A/B
+educacion-material-escolar-libros,mas-fondos-estatales,psoe,-1,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-material-escolar-libros,mas-fondos-estatales,vox,2,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,acuerdo A/B
+educacion-material-escolar-libros,mas-fondos-estatales,sumar,-1,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-material-escolar-libros,mas-fondos-estatales,podemos,2,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,acuerdo A/B
+educacion-material-escolar-libros,mas-fondos-estatales,erc,0,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+educacion-material-escolar-libros,mas-fondos-estatales,junts,2,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,acuerdo A/B
+educacion-material-escolar-libros,mas-fondos-estatales,bildu,-1,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-material-escolar-libros,mas-fondos-estatales,pnv,-1,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-material-escolar-libros,mas-fondos-estatales,bng,2,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s130-20250910-v002,acuerdo A/B
+educacion-material-escolar-libros,sistema-actual,pp,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,"diferencia leve (A=0, B=1): el más cercano a 0"
+educacion-material-escolar-libros,sistema-actual,psoe,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,acuerdo A/B
+educacion-material-escolar-libros,sistema-actual,vox,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,"diferencia leve (A=0, B=1): el más cercano a 0"
+educacion-material-escolar-libros,sistema-actual,sumar,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,acuerdo A/B
+educacion-material-escolar-libros,sistema-actual,podemos,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,"diferencia leve (A=0, B=-1): el más cercano a 0"
+educacion-material-escolar-libros,sistema-actual,erc,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,"diferencia leve (A=0, B=-1): el más cercano a 0"
+educacion-material-escolar-libros,sistema-actual,junts,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,acuerdo A/B
+educacion-material-escolar-libros,sistema-actual,bildu,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,"diferencia leve (A=0, B=-1): el más cercano a 0"
+educacion-material-escolar-libros,sistema-actual,pnv,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,acuerdo A/B
+educacion-material-escolar-libros,sistema-actual,bng,0,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008,"diferencia leve (A=0, B=-1): el más cercano a 0"
+educacion-material-escolar-libros,solo-bajos-ingresos,pp,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=0, B=1): el más cercano a 0"
+educacion-material-escolar-libros,solo-bajos-ingresos,psoe,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,solo-bajos-ingresos,vox,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=0, B=1): el más cercano a 0"
+educacion-material-escolar-libros,solo-bajos-ingresos,sumar,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,solo-bajos-ingresos,podemos,-1,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-material-escolar-libros,solo-bajos-ingresos,erc,-1,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-material-escolar-libros,solo-bajos-ingresos,junts,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,solo-bajos-ingresos,bildu,-1,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-material-escolar-libros,solo-bajos-ingresos,pnv,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-material-escolar-libros,solo-bajos-ingresos,bng,-1,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"árbitro (A=0, B=-2): Apoyó acceso universal sin depender de la renta (v009), pero se abstuvo en el plan estatal gratuito (v008); no votó ayudas por renta directamente."
+economia-dividendos-electricas,prohibir,pp,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,psoe,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,vox,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,sumar,2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,podemos,2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,erc,2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,junts,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,bildu,2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,pnv,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,prohibir,bng,2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,sancionar,pp,0,estimada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=0, B=1): el más cercano a 0"
+economia-dividendos-electricas,sancionar,psoe,0,estimada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=0, B=1): el más cercano a 0"
+economia-dividendos-electricas,sancionar,vox,0,estimada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=0, B=1): el más cercano a 0"
+economia-dividendos-electricas,sancionar,sumar,-1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+economia-dividendos-electricas,sancionar,podemos,-1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+economia-dividendos-electricas,sancionar,erc,-1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+economia-dividendos-electricas,sancionar,junts,0,estimada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=0, B=1): el más cercano a 0"
+economia-dividendos-electricas,sancionar,bildu,-1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+economia-dividendos-electricas,sancionar,pnv,0,estimada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=0, B=1): el más cercano a 0"
+economia-dividendos-electricas,sancionar,bng,-1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+economia-dividendos-electricas,no-actuar,pp,1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=1, B=2): el más cercano a 0"
+economia-dividendos-electricas,no-actuar,psoe,1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=1, B=2): el más cercano a 0"
+economia-dividendos-electricas,no-actuar,vox,1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=1, B=2): el más cercano a 0"
+economia-dividendos-electricas,no-actuar,sumar,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,no-actuar,podemos,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,no-actuar,erc,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,no-actuar,junts,1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=1, B=2): el más cercano a 0"
+economia-dividendos-electricas,no-actuar,bildu,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+economia-dividendos-electricas,no-actuar,pnv,1,documentada,congreso:leg15-s111-20250514-v003,"diferencia leve (A=1, B=2): el más cercano a 0"
+economia-dividendos-electricas,no-actuar,bng,-2,documentada,congreso:leg15-s111-20250514-v003,acuerdo A/B
+inmigracion-migracion-laboral-puntos,puntos-perfil,pp,2,documentada,congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-migracion-laboral-puntos,puntos-perfil,psoe,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,puntos-perfil,vox,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,puntos-perfil,sumar,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,puntos-perfil,podemos,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,puntos-perfil,erc,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,puntos-perfil,junts,2,documentada,congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-migracion-laboral-puntos,puntos-perfil,bildu,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,puntos-perfil,pnv,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,puntos-perfil,bng,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,necesidad-sectores,pp,1,documentada,congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,psoe,0,estimada,,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,vox,0,estimada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,necesidad-sectores,sumar,0,estimada,,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,podemos,0,estimada,,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,erc,0,estimada,,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,junts,1,documentada,congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,bildu,0,estimada,,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,pnv,0,estimada,,acuerdo A/B
+inmigracion-migracion-laboral-puntos,necesidad-sectores,bng,0,estimada,,acuerdo A/B
+inmigracion-migracion-laboral-puntos,mantener-reglas,pp,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,mantener-reglas,psoe,0,estimada,congreso:leg15-s056-20240723-v063|congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-migracion-laboral-puntos,mantener-reglas,vox,0,estimada,congreso:leg15-s131-20250916-v001|congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,mantener-reglas,sumar,0,estimada,congreso:leg15-s056-20240723-v063|congreso:leg15-s095-20250226-v007|congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,mantener-reglas,podemos,0,estimada,congreso:leg15-s056-20240723-v063|congreso:leg15-s095-20250226-v007|congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,mantener-reglas,erc,0,estimada,congreso:leg15-s056-20240723-v063|congreso:leg15-s095-20250226-v007|congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,mantener-reglas,junts,-1,documentada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,mantener-reglas,bildu,0,estimada,congreso:leg15-s056-20240723-v063|congreso:leg15-s095-20250226-v007|congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,mantener-reglas,pnv,0,estimada,congreso:leg15-s056-20240723-v063|congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-migracion-laboral-puntos,mantener-reglas,bng,0,estimada,congreso:leg15-s056-20240723-v063|congreso:leg15-s095-20250226-v007|congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=0): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,limitar-entrada,pp,-1,estimada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,limitar-entrada,psoe,-1,estimada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-migracion-laboral-puntos,limitar-entrada,vox,1,estimada,congreso:leg15-s131-20250916-v001|congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-migracion-laboral-puntos,limitar-entrada,sumar,-1,estimada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,limitar-entrada,podemos,-1,estimada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,limitar-entrada,erc,-1,estimada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,limitar-entrada,junts,-1,estimada,congreso:leg15-s142-20251028-v017,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,limitar-entrada,bildu,-1,estimada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+inmigracion-migracion-laboral-puntos,limitar-entrada,pnv,-1,estimada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-migracion-laboral-puntos,limitar-entrada,bng,-1,estimada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,si-incluir,pp,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,psoe,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,vox,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,sumar,2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,podemos,2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,erc,2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,junts,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,bildu,0,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=1, B=0): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,si-incluir,pnv,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,si-incluir,bng,2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,pp,1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,psoe,1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,vox,1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,sumar,-1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,podemos,-1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,erc,-1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,junts,1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,bildu,0,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=-1, B=0): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,no-ya-regulado,pnv,1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-ya-regulado,bng,-1,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,pp,1,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=1, B=2): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,psoe,1,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=1, B=2): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,vox,1,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=1, B=2): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,sumar,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,podemos,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,erc,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,junts,1,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=1, B=2): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,bildu,0,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=-1, B=0): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,pnv,1,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=1, B=2): el más cercano a 0"
+defensa-renuncia-guerra-constitucion,no-sin-renuncia,bng,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
