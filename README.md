@@ -44,3 +44,9 @@ Detalle en [docs/data-architecture.md](docs/data-architecture.md).
 La arquitectura propuesta, la recogida opcional de respuestas y las prioridades de
 privacidad y metodología se resumen en
 [Investigación de infraestructura](docs/infrastructure-research.md).
+
+La aplicación AWS CDK en TypeScript está en [`infra/`](infra/README.md), con stacks
+separados de frontend y backend, cuenta y región configurables. El consumidor
+Lambda queda pendiente y la recogida de respuestas está deshabilitada.
+Es un proyecto pnpm independiente: sus dependencias se instalan desde `infra/`
+con `pnpm install --frozen-lockfile`.

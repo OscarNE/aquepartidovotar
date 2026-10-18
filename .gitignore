@@ -9,6 +9,8 @@ node_modules/
 # Build output and generated files
 dist/
 build/
+cdk.out/
+cdk.context.json
 .cache/
 .parcel-cache/
 .next/

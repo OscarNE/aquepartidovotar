@@ -1,0 +1,7 @@
+{
+  "app": "node build/bin/app.js",
+  "context": {
+    "stage": "dev",
+    "region": "eu-west-1"
+  }
+}

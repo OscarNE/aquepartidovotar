@@ -1,0 +1,22 @@
+{
+  "name": "@aqpv/infra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "test": "pnpm build && node --test build/test/*.test.js",
+    "cdk": "pnpm build && cdk",
+    "synth": "pnpm build && cdk synth --no-lookups",
+    "check": "pnpm test && pnpm synth"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.272.0",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "aws-cdk": "2.1144.0",
+    "typescript": "5.9.3"
+  }
+}
