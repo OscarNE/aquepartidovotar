@@ -515,14 +515,13 @@ uv run aqpv release --test votaciones  # solo ese test
 uv run aqpv release --version 2026.11  # además congela data/release/2026.11/
 ```
 
-`public/data/quiz-<test>.json` (uno por test, con la forma de `quiz.json`) es **el
+`public/data/quiz-<test>.json` (uno por test) es **el
 límite entre el pipeline y la web**: la web no sabe nada del pipeline. Formato en
 `public/data/README.md`. Las preguntas van en el orden de `seleccion.csv`; la release
 añade a cada una su `level` y a cada respuesta un campo opcional `evidence` (confianza
 y fuentes por partido). También avisa de las respuestas que puntúan casi igual a todos
 los partidos (para el resultado da lo mismo cuál se elija): son para reformular. Un
-test sin preguntas no genera fichero. `public/data/quiz.json` es el formato anterior (un solo test); se
-queda mientras la web no lea los nuevos.
+test sin preguntas no genera fichero.
 
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
 proposals (qué dice ahora el LLM) y, tras adoptar, curated. Una release congela los

@@ -1,7 +1,7 @@
 """data/curated -> public/data/quiz-<test>.json, el formato que lee la web.
 
 Un fichero por test (``votaciones``, ``programas``: ``curated/tests/<test>/``), cada uno
-con la forma de ``quiz.json`` (public/data/README.md). Entran las preguntas de
+con el formato de public/data/README.md. Entran las preguntas de
 ``seleccion.csv``, en su orden: el test de N son las N primeras. Esos ficheros son el límite entre
 el pipeline y la web: la web no sabe nada del pipeline, y este solo los escribe.
 Determinista: mismas decisiones en curated, mismo JSON byte a byte.
