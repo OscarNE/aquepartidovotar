@@ -49,7 +49,7 @@ Each file adds two things to the `quiz.json` shape:
   is the first N questions, in file order (the 30 include the 10). `level` says the
   shortest quiz a question is in, so "the first N" and "`level <= N`" are the same.
   The order already spreads topics evenly, so do not reorder or shuffle before
-  cutting. A draft may have fewer than 50 (the votes test has 31 today).
+  cutting. A draft may have fewer than 50.
 
 ## Optional evidence
 
