@@ -26,7 +26,7 @@ and [GitHub's AWS OIDC guide](https://docs.github.com/en/actions/how-tos/secure-
 
 In the repository's **Settings → Environments**:
 
-1. Create an environment named **`production`**.
+1. Create an environment named **`prod`**.
 2. Under deployment branches and tags, select the option for selected branches
    and tags. Add **branch** rules for `release` and `release_*`.
 3. Add required reviewers if desired and available for your GitHub plan.
@@ -78,7 +78,7 @@ In **IAM → Roles → Create role**:
     "Condition": {
       "StringEquals": {
         "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-        "token.actions.githubusercontent.com:sub": "repo:OscarNE/aquepartidovotar:environment:production"
+        "token.actions.githubusercontent.com:sub": "repo:OscarNE/aquepartidovotar:environment:prod"
       }
     }
   }]
@@ -162,7 +162,7 @@ bootstrapping Ireland. Enabling the workflow step alone does not grant access.
 
 Under **Settings → Secrets and variables → Actions → Variables**, add these
 **repository variables**. The build job has no environment, so account and regions
-must not exist only in `production` environment variables.
+must not exist only in `prod` environment variables.
 
 | Variable | Value |
 |---|---|
@@ -171,7 +171,7 @@ must not exist only in `production` environment variables.
 | `BACKEND_AWS_REGION` | `eu-west-1` (also the default) |
 | `DEPLOY_STAGE` | `prod` (also the default) |
 
-In **Settings → Environments → production → Environment variables**, add:
+In **Settings → Environments → prod → Environment variables**, add:
 
 | Variable | Value |
 |---|---|
@@ -189,7 +189,7 @@ workflow will:
 
 1. Build frontend artifacts, run infrastructure checks, and synthesize both stacks
    without AWS credentials.
-2. Assume the GitHub role via OIDC in the `production` environment.
+2. Assume the GitHub role via OIDC in the `prod` environment.
 3. Deploy **only the frontend stack in `us-east-1`**, upload the website to S3, and
    invalidate CloudFront.
 4. Skip the separate backend deployment step by default.

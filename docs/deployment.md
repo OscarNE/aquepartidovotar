@@ -8,7 +8,7 @@ ramas no lo activan. Tiene dos jobs:
 1. **Build**, sin credenciales AWS: instala la web y `infra/` por separado con sus
    lockfiles, construye la web, ejecuta tests y sintetiza CDK sin consultas AWS.
    Guarda `dist/` y `infra/cdk.out/` como artefacto de la ejecución durante tres días.
-2. **Deploy**, en el environment `production`: obtiene una sesión temporal por OIDC.
+2. **Deploy**, en el environment `prod`: obtiene una sesión temporal por OIDC.
    Un paso despliega solo el frontend en `us-east-1`, publica assets, datos y
    finalmente `index.html`, e invalida CloudFront. Otro paso separado despliega solo
    el backend en `eu-west-1`, deshabilitado por defecto. Se activa con la variable
@@ -52,7 +52,7 @@ Definir estas **variables de repositorio**, disponibles también en build:
 | `DEPLOY_STAGE` | Opcional; `prod` por defecto |
 | `AWS_WEB_ACL_ARN` | Opcional; ARN de WAF ACL global existente en `us-east-1` |
 
-En el environment **`production`**, definir `AWS_DEPLOY_ROLE_ARN` con el ARN del rol
+En el environment **`prod`**, definir `AWS_DEPLOY_ROLE_ARN` con el ARN del rol
 existente. Los ARN e IDs de cuenta no son contraseñas. No configurar claves AWS
 permanentes como secretos de GitHub.
 

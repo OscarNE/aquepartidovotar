@@ -63,7 +63,7 @@ jobs:
     needs: build
     if: github.ref == 'refs/heads/release' || startsWith(github.ref, 'refs/heads/release_')
     runs-on: ubuntu-24.04
-    environment: production
+    environment: prod
     timeout-minutes: 45
     permissions:
       contents: read
