@@ -699,46 +699,36 @@ igualdad-paridad-ley,no-regular,junts,-2,documentada,congreso:leg15-s023-2024022
 igualdad-paridad-ley,no-regular,bildu,-2,documentada,congreso:leg15-s023-20240222-v017|congreso:leg15-s052-20240627-v043|congreso:leg15-s052-20240627-v044|congreso:leg15-s056-20240723-v068,acuerdo A/B
 igualdad-paridad-ley,no-regular,pnv,-2,documentada,congreso:leg15-s023-20240222-v017|congreso:leg15-s052-20240627-v043|congreso:leg15-s052-20240627-v044|congreso:leg15-s056-20240723-v068,acuerdo A/B
 igualdad-paridad-ley,no-regular,bng,-2,documentada,congreso:leg15-s023-20240222-v017|congreso:leg15-s052-20240627-v043|congreso:leg15-s052-20240627-v044|congreso:leg15-s056-20240723-v068,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,pp,1,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=2, B=1): el más cercano a 0"
-lgtbi-educacion-diferenciada,garantizar-acceso,psoe,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,vox,1,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=2, B=1): el más cercano a 0"
-lgtbi-educacion-diferenciada,garantizar-acceso,sumar,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,podemos,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,erc,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,junts,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,bildu,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,pnv,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,garantizar-acceso,bng,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,pp,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=1, B=0): el más cercano a 0"
-lgtbi-educacion-diferenciada,segun-planificacion,psoe,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,vox,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=1, B=0): el más cercano a 0"
-lgtbi-educacion-diferenciada,segun-planificacion,sumar,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,podemos,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,erc,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,junts,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,bildu,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,pnv,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,segun-planificacion,bng,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,pp,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
-lgtbi-educacion-diferenciada,solo-privados,psoe,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,vox,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
-lgtbi-educacion-diferenciada,solo-privados,sumar,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,podemos,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,erc,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,junts,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,bildu,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,pnv,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,solo-privados,bng,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,pp,-2,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,psoe,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,vox,-2,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,sumar,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,podemos,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,erc,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,junts,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,bildu,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,pnv,0,estimada,,acuerdo A/B
-lgtbi-educacion-diferenciada,prohibir,bng,0,estimada,,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,pp,-1,documentada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+lgtbi-difusion-terapias-internet,prohibir-todo,psoe,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,vox,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,sumar,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,podemos,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,erc,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,junts,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,bildu,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,prohibir-todo,pnv,0,documentada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
+lgtbi-difusion-terapias-internet,prohibir-todo,bng,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,solo-publicidad,pp,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
+lgtbi-difusion-terapias-internet,solo-publicidad,psoe,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
+lgtbi-difusion-terapias-internet,solo-publicidad,vox,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
+lgtbi-difusion-terapias-internet,solo-publicidad,sumar,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
+lgtbi-difusion-terapias-internet,solo-publicidad,podemos,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
+lgtbi-difusion-terapias-internet,solo-publicidad,erc,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
+lgtbi-difusion-terapias-internet,solo-publicidad,junts,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
+lgtbi-difusion-terapias-internet,solo-publicidad,bildu,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
+lgtbi-difusion-terapias-internet,solo-publicidad,pnv,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=1): el más cercano a 0"
+lgtbi-difusion-terapias-internet,solo-publicidad,bng,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
+lgtbi-difusion-terapias-internet,sin-prohibicion,pp,1,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=1, B=2): el más cercano a 0"
+lgtbi-difusion-terapias-internet,sin-prohibicion,psoe,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,sin-prohibicion,vox,2,estimada,congreso:leg15-s191-20260625-v015|congreso:leg15-s191-20260625-v022,acuerdo A/B
+lgtbi-difusion-terapias-internet,sin-prohibicion,sumar,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,sin-prohibicion,podemos,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,sin-prohibicion,erc,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,sin-prohibicion,junts,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,sin-prohibicion,bildu,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+lgtbi-difusion-terapias-internet,sin-prohibicion,pnv,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
+lgtbi-difusion-terapias-internet,sin-prohibicion,bng,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
 vivienda-ayudas-compra-jovenes,ayudas-compra,pp,2,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,acuerdo A/B
 vivienda-ayudas-compra-jovenes,ayudas-compra,psoe,-1,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,acuerdo A/B
 vivienda-ayudas-compra-jovenes,ayudas-compra,vox,2,documentada,congreso:leg15-s161-20260218-v010|congreso:leg15-s180-20260520-v010|congreso:leg15-s196-20260910-v010,acuerdo A/B
@@ -819,46 +809,6 @@ economia-impuesto-beneficios-extraordinarios,no,junts,1,documentada,congreso:leg
 economia-impuesto-beneficios-extraordinarios,no,bildu,-2,documentada,congreso:leg15-s034-20240409-v002|congreso:leg15-s089-20250122-v002|congreso:leg15-s202-20260930-v003,acuerdo A/B
 economia-impuesto-beneficios-extraordinarios,no,pnv,2,documentada,congreso:leg15-s034-20240409-v002|congreso:leg15-s089-20250122-v002|congreso:leg15-s202-20260930-v003,acuerdo A/B
 economia-impuesto-beneficios-extraordinarios,no,bng,-2,documentada,congreso:leg15-s034-20240409-v002|congreso:leg15-s089-20250122-v002|congreso:leg15-s202-20260930-v003,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,pp,2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,psoe,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,vox,2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,sumar,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,podemos,0,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,erc,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,junts,2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,bildu,-2,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,pnv,0,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,rebajar-iva,bng,0,documentada,congreso:leg15-s154-20251211-v001,acuerdo A/B
-social-iva-alimentos-basicos,ayudas-directas,pp,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=-1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,psoe,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,vox,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=-1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,sumar,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,podemos,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,erc,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,junts,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=-1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,bildu,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,pnv,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-social-iva-alimentos-basicos,ayudas-directas,bng,0,estimada,congreso:leg15-s103-20250326-v001|congreso:leg15-s156-20260127-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-social-iva-alimentos-basicos,vigilar-cadena,pp,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,psoe,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,vox,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,sumar,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,podemos,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,erc,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,junts,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,bildu,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,pnv,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,vigilar-cadena,bng,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,no-intervenir,pp,-1,documentada,congreso:leg15-s154-20251211-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-social-iva-alimentos-basicos,no-intervenir,psoe,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,no-intervenir,vox,-1,documentada,congreso:leg15-s154-20251211-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-social-iva-alimentos-basicos,no-intervenir,sumar,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,no-intervenir,podemos,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,no-intervenir,erc,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,no-intervenir,junts,-1,documentada,congreso:leg15-s154-20251211-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-social-iva-alimentos-basicos,no-intervenir,bildu,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,no-intervenir,pnv,0,estimada,,acuerdo A/B
-social-iva-alimentos-basicos,no-intervenir,bng,0,estimada,,acuerdo A/B
 defensa-referendum-otan,referendum-ya,pp,-2,documentada,congreso:leg15-s174-20260422-v009,acuerdo A/B
 defensa-referendum-otan,referendum-ya,psoe,-2,documentada,congreso:leg15-s174-20260422-v009,acuerdo A/B
 defensa-referendum-otan,referendum-ya,vox,-2,documentada,congreso:leg15-s174-20260422-v009,acuerdo A/B
@@ -1149,46 +1099,6 @@ trabajo-sector-turistico-condiciones,normas-generales,junts,-2,documentada,congr
 trabajo-sector-turistico-condiciones,normas-generales,bildu,-2,documentada,congreso:leg15-s049-20240620-v018,acuerdo A/B
 trabajo-sector-turistico-condiciones,normas-generales,pnv,1,documentada,congreso:leg15-s049-20240620-v018,"diferencia leve (A=1, B=2): el más cercano a 0"
 trabajo-sector-turistico-condiciones,normas-generales,bng,-2,documentada,congreso:leg15-s049-20240620-v018,acuerdo A/B
-sanidad-falta-medicos-primaria,homologar-titulos,pp,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
-sanidad-falta-medicos-primaria,homologar-titulos,psoe,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,homologar-titulos,vox,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
-sanidad-falta-medicos-primaria,homologar-titulos,sumar,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,homologar-titulos,podemos,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
-sanidad-falta-medicos-primaria,homologar-titulos,erc,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
-sanidad-falta-medicos-primaria,homologar-titulos,junts,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,homologar-titulos,bildu,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,homologar-titulos,pnv,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
-sanidad-falta-medicos-primaria,homologar-titulos,bng,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,pp,2,documentada,congreso:leg15-s052-20240627-v023,acuerdo A/B
-sanidad-falta-medicos-primaria,residentes-supervisados,psoe,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,vox,1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=1, B=2): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,sumar,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,podemos,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,erc,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,junts,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,bildu,-1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,pnv,1,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=1, B=2): el más cercano a 0"
-sanidad-falta-medicos-primaria,residentes-supervisados,bng,0,documentada,congreso:leg15-s052-20240627-v023,"diferencia leve (A=0, B=-1): el más cercano a 0"
-sanidad-falta-medicos-primaria,mejorar-condiciones,pp,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-falta-medicos-primaria,mejorar-condiciones,psoe,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-falta-medicos-primaria,mejorar-condiciones,vox,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-falta-medicos-primaria,mejorar-condiciones,sumar,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-falta-medicos-primaria,mejorar-condiciones,podemos,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-falta-medicos-primaria,mejorar-condiciones,erc,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
-sanidad-falta-medicos-primaria,mejorar-condiciones,junts,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
-sanidad-falta-medicos-primaria,mejorar-condiciones,bildu,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
-sanidad-falta-medicos-primaria,mejorar-condiciones,pnv,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,acuerdo A/B
-sanidad-falta-medicos-primaria,mejorar-condiciones,bng,0,estimada,congreso:leg15-s083-20241210-v001|congreso:leg15-s169-20260326-v051,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-falta-medicos-primaria,mas-formacion,pp,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,psoe,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,vox,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,sumar,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,podemos,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,erc,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,junts,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,bildu,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,pnv,0,estimada,,acuerdo A/B
-sanidad-falta-medicos-primaria,mas-formacion,bng,0,estimada,,acuerdo A/B
 rural-agua-regadio,prioridad-familiares,pp,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=-1, B=-2): el más cercano a 0"
 rural-agua-regadio,prioridad-familiares,psoe,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=-1, B=-2): el más cercano a 0"
 rural-agua-regadio,prioridad-familiares,vox,-1,documentada,congreso:leg15-s029-20240314-v034|congreso:leg15-s029-20240314-v046,"diferencia leve (A=-1, B=-2): el más cercano a 0"
@@ -1319,6 +1229,46 @@ medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,junts,0,estimada,congreso:leg15
 medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,bildu,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
 medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,pnv,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
 medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,bng,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,pp,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,psoe,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,vox,-1,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,sumar,1,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=2, B=1): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,podemos,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,erc,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,junts,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,bildu,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,pnv,0,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,bng,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,pp,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,psoe,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,vox,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,sumar,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,podemos,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,erc,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,junts,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,bildu,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,pnv,0,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,ley-con-incentivos,bng,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,solo-campanas,pp,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,solo-campanas,psoe,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,solo-campanas,vox,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,solo-campanas,sumar,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,solo-campanas,podemos,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,solo-campanas,erc,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,solo-campanas,junts,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,solo-campanas,bildu,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,solo-campanas,pnv,0,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,solo-campanas,bng,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,sin-intervencion,pp,0,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,sin-intervencion,psoe,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,sin-intervencion,vox,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,sin-intervencion,sumar,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,sin-intervencion,podemos,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,sin-intervencion,erc,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,sin-intervencion,junts,0,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,sin-intervencion,bildu,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
+sanidad-promocion-alimentacion-saludable,sin-intervencion,pnv,0,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=0): el más cercano a 0"
+sanidad-promocion-alimentacion-saludable,sin-intervencion,bng,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
 educacion-libros-texto-gratuidad,plan-gratuidad,pp,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
 educacion-libros-texto-gratuidad,plan-gratuidad,psoe,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
 educacion-libros-texto-gratuidad,plan-gratuidad,vox,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
@@ -1489,36 +1439,96 @@ tecnologia_cultura-ia-economia-administracion,limitar-uso,junts,0,estimada,congr
 tecnologia_cultura-ia-economia-administracion,limitar-uso,bildu,0,estimada,congreso:leg15-s046-20240613-v016|congreso:leg15-s098-20250313-v001|congreso:leg15-s154-20251211-v002|congreso:leg15-s177-20260430-v008,"diferencia leve (A=0, B=1): el más cercano a 0"
 tecnologia_cultura-ia-economia-administracion,limitar-uso,pnv,-2,documentada,congreso:leg15-s046-20240613-v016|congreso:leg15-s098-20250313-v001|congreso:leg15-s154-20251211-v002|congreso:leg15-s177-20260430-v008,acuerdo A/B
 tecnologia_cultura-ia-economia-administracion,limitar-uso,bng,0,estimada,congreso:leg15-s046-20240613-v016|congreso:leg15-s098-20250313-v001|congreso:leg15-s154-20251211-v002|congreso:leg15-s177-20260430-v008,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,pp,-1,documentada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-lgtbi-difusion-terapias-internet,prohibir-todo,psoe,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,vox,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,sumar,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,podemos,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,erc,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,junts,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,bildu,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,prohibir-todo,pnv,0,documentada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
-lgtbi-difusion-terapias-internet,prohibir-todo,bng,2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,solo-publicidad,pp,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
-lgtbi-difusion-terapias-internet,solo-publicidad,psoe,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
-lgtbi-difusion-terapias-internet,solo-publicidad,vox,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
-lgtbi-difusion-terapias-internet,solo-publicidad,sumar,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
-lgtbi-difusion-terapias-internet,solo-publicidad,podemos,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
-lgtbi-difusion-terapias-internet,solo-publicidad,erc,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
-lgtbi-difusion-terapias-internet,solo-publicidad,junts,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
-lgtbi-difusion-terapias-internet,solo-publicidad,bildu,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
-lgtbi-difusion-terapias-internet,solo-publicidad,pnv,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=1): el más cercano a 0"
-lgtbi-difusion-terapias-internet,solo-publicidad,bng,0,estimada,congreso:leg15-s191-20260625-v015,"DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza."
-lgtbi-difusion-terapias-internet,sin-prohibicion,pp,1,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=1, B=2): el más cercano a 0"
-lgtbi-difusion-terapias-internet,sin-prohibicion,psoe,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,sin-prohibicion,vox,2,estimada,congreso:leg15-s191-20260625-v015|congreso:leg15-s191-20260625-v022,acuerdo A/B
-lgtbi-difusion-terapias-internet,sin-prohibicion,sumar,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,sin-prohibicion,podemos,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,sin-prohibicion,erc,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,sin-prohibicion,junts,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,sin-prohibicion,bildu,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
-lgtbi-difusion-terapias-internet,sin-prohibicion,pnv,0,estimada,congreso:leg15-s191-20260625-v015,"diferencia leve (A=0, B=-1): el más cercano a 0"
-lgtbi-difusion-terapias-internet,sin-prohibicion,bng,-2,documentada,congreso:leg15-s191-20260625-v015,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-smi-grado,pp,-1,documentada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-smi-grado,psoe,0,documentada,congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-smi-grado,vox,-1,documentada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-smi-grado,sumar,0,documentada,congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-smi-grado,podemos,2,documentada,congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-smi-grado,erc,2,documentada,congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-smi-grado,junts,-1,documentada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-smi-grado,bildu,2,documentada,congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-smi-grado,pnv,0,estimada,,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-smi-grado,bng,2,documentada,congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,pp,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,psoe,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,vox,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,sumar,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,podemos,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,erc,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,junts,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,bildu,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,pnv,0,estimada,congreso:leg15-s192-20260714-v052,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,si-ayuda-menor,bng,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,pp,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,psoe,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,vox,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,servicios-publicos,sumar,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,podemos,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,erc,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,junts,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,bildu,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,pnv,0,estimada,congreso:leg15-s192-20260714-v052,"diferencia leve (A=0, B=1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,servicios-publicos,bng,0,estimada,congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,no-cambiar,pp,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=1, B=0): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,no-cambiar,psoe,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,no-cambiar,vox,1,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,no-cambiar,sumar,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,no-cambiar,podemos,-2,documentada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,no-cambiar,erc,-2,documentada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,no-cambiar,junts,0,estimada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,"diferencia leve (A=1, B=0): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,no-cambiar,bildu,-2,documentada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,acuerdo A/B
+social-cuidadoras-familiares-prestacion,no-cambiar,pnv,0,estimada,congreso:leg15-s192-20260714-v052,"diferencia leve (A=0, B=-1): el más cercano a 0"
+social-cuidadoras-familiares-prestacion,no-cambiar,bng,-2,documentada,congreso:leg15-s192-20260714-v052|congreso:leg15-s200-20260923-v002,acuerdo A/B
+lgtbi-lengua-escuela,espanol-garantizado,pp,1,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=2, B=1): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,psoe,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,vox,1,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=2, B=1): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,sumar,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,podemos,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,erc,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,junts,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,bildu,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,pnv,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,espanol-garantizado,bng,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,eleccion-familias,pp,1,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=2, B=1): el más cercano a 0"
+lgtbi-lengua-escuela,eleccion-familias,psoe,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,eleccion-familias,vox,1,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=2, B=1): el más cercano a 0"
+lgtbi-lengua-escuela,eleccion-familias,sumar,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,eleccion-familias,podemos,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,eleccion-familias,erc,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,eleccion-familias,junts,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,eleccion-familias,bildu,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,eleccion-familias,pnv,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,eleccion-familias,bng,-1,estimada,congreso:leg15-s066-20241010-v013,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,pp,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,psoe,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,vox,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,sumar,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,podemos,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,erc,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,junts,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,bildu,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,pnv,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,reparto-equilibrado,bng,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,pp,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,prioridad-cooficial,psoe,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,vox,-2,estimada,congreso:leg15-s066-20241010-v013,"árbitro (A=-2, B=0): Vox vota sí a evitar la exclusión del español en la enseñanza; opuesto a que la cooficial sea principal y el español mera materia."
+lgtbi-lengua-escuela,prioridad-cooficial,sumar,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,podemos,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,erc,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,junts,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,bildu,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,pnv,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,prioridad-cooficial,bng,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,pp,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,decide-territorio,psoe,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,vox,0,estimada,congreso:leg15-s066-20241010-v013,"diferencia leve (A=-1, B=0): el más cercano a 0"
+lgtbi-lengua-escuela,decide-territorio,sumar,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,podemos,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,erc,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,junts,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,bildu,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,pnv,0,estimada,,acuerdo A/B
+lgtbi-lengua-escuela,decide-territorio,bng,0,estimada,,acuerdo A/B
 vivienda-aumentar-oferta,promotores-privados,pp,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
 vivienda-aumentar-oferta,promotores-privados,psoe,0,estimada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,"diferencia leve (A=0, B=-1): el más cercano a 0"
 vivienda-aumentar-oferta,promotores-privados,vox,2,documentada,congreso:leg15-s161-20260218-v005|congreso:leg15-s173-20260421-v001|congreso:leg15-s180-20260520-v007,acuerdo A/B
@@ -1759,46 +1769,6 @@ pensiones-policia-guardia-civil-jubilacion,mismas-reglas,junts,2,documentada,con
 pensiones-policia-guardia-civil-jubilacion,mismas-reglas,bildu,2,documentada,congreso:leg15-s068-20241016-v004|congreso:leg15-s183-20260528-v004,acuerdo A/B
 pensiones-policia-guardia-civil-jubilacion,mismas-reglas,pnv,0,documentada,congreso:leg15-s068-20241016-v004|congreso:leg15-s183-20260528-v004,"diferencia leve (A=0, B=-1): el más cercano a 0"
 pensiones-policia-guardia-civil-jubilacion,mismas-reglas,bng,2,documentada,congreso:leg15-s068-20241016-v004|congreso:leg15-s183-20260528-v004,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,pp,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,psoe,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,vox,-1,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,sumar,1,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=2, B=1): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,podemos,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,erc,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,junts,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,bildu,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,pnv,0,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-obligaciones,bng,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,pp,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,psoe,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,vox,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,sumar,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,podemos,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,erc,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,junts,-1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,bildu,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,pnv,0,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,ley-con-incentivos,bng,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,solo-campanas,pp,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,solo-campanas,psoe,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,solo-campanas,vox,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,solo-campanas,sumar,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,solo-campanas,podemos,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,solo-campanas,erc,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,solo-campanas,junts,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,solo-campanas,bildu,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,solo-campanas,pnv,0,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,solo-campanas,bng,-1,documentada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,sin-intervencion,pp,0,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,sin-intervencion,psoe,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,sin-intervencion,vox,1,estimada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,sin-intervencion,sumar,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,sin-intervencion,podemos,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,sin-intervencion,erc,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,sin-intervencion,junts,0,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,sin-intervencion,bildu,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
-sanidad-promocion-alimentacion-saludable,sin-intervencion,pnv,0,estimada,congreso:leg15-s181-20260526-v001,"diferencia leve (A=-1, B=0): el más cercano a 0"
-sanidad-promocion-alimentacion-saludable,sin-intervencion,bng,-2,documentada,congreso:leg15-s181-20260526-v001,acuerdo A/B
 defensa-renuncia-guerra-constitucion,si-incluir,pp,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
 defensa-renuncia-guerra-constitucion,si-incluir,psoe,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
 defensa-renuncia-guerra-constitucion,si-incluir,vox,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
@@ -1869,3 +1839,33 @@ educacion-competencias-estado-autonomias,mas-autonomia,junts,1,estimada,congreso
 educacion-competencias-estado-autonomias,mas-autonomia,bildu,1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012|congreso:leg15-s136-20251008-v099|congreso:leg15-s200-20260923-v004,acuerdo A/B
 educacion-competencias-estado-autonomias,mas-autonomia,pnv,1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012|congreso:leg15-s136-20251008-v099|congreso:leg15-s188-20260618-v021|congreso:leg15-s200-20260923-v004,acuerdo A/B
 educacion-competencias-estado-autonomias,mas-autonomia,bng,1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012|congreso:leg15-s136-20251008-v099|congreso:leg15-s200-20260923-v004,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,pp,2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,psoe,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,vox,2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,sumar,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,podemos,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,erc,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,junts,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,bildu,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,pnv,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,ampliar,bng,-2,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,mantener,pp,-1,documentada,congreso:leg15-s165-20260317-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-prision-permanente-revisable,mantener,psoe,1,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,mantener,vox,-1,documentada,congreso:leg15-s165-20260317-v002,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+seguridad_justicia-prision-permanente-revisable,mantener,sumar,0,estimada,congreso:leg15-s165-20260317-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+seguridad_justicia-prision-permanente-revisable,mantener,podemos,0,estimada,congreso:leg15-s165-20260317-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+seguridad_justicia-prision-permanente-revisable,mantener,erc,0,estimada,congreso:leg15-s165-20260317-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+seguridad_justicia-prision-permanente-revisable,mantener,junts,1,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,mantener,bildu,0,estimada,congreso:leg15-s165-20260317-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+seguridad_justicia-prision-permanente-revisable,mantener,pnv,1,documentada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,mantener,bng,0,estimada,congreso:leg15-s165-20260317-v002,"diferencia leve (A=0, B=1): el más cercano a 0"
+seguridad_justicia-prision-permanente-revisable,suprimir,pp,-2,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,psoe,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,vox,-2,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,sumar,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,podemos,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,erc,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,junts,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,bildu,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,pnv,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B
+seguridad_justicia-prision-permanente-revisable,suprimir,bng,0,estimada,congreso:leg15-s165-20260317-v002,acuerdo A/B

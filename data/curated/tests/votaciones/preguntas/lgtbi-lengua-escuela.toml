@@ -1,0 +1,28 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la moción sobre educación que incluía evitar la exclusión del español (junto con otras medidas sobre la elección de los padres), PP y Vox votaron sí y PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no. La votación agrupa varios puntos, así que refleja la división en bloque y no solo sobre la lengua.
+
+id = "lgtbi-lengua-escuela"
+tema = "lgtbi"
+texto = "¿Cómo debería organizarse el uso de las lenguas en la enseñanza en los territorios con lengua cooficial?"
+contexto = "En los territorios con lengua cooficial conviven distintos modelos lingüísticos en la escuela. Existen posturas diferentes sobre qué lengua o lenguas deben usarse para enseñar y quién debe decidirlo: el Estado, cada territorio o las familias."
+votaciones = ["leg15-s066-20241010-v013"]
+
+[[respuestas]]
+id = "espanol-garantizado"
+texto = "El Estado debe asegurar que el español sea lengua de enseñanza en todo el sistema educativo."
+
+[[respuestas]]
+id = "eleccion-familias"
+texto = "Las familias deben poder elegir la lengua en que estudian sus hijos."
+
+[[respuestas]]
+id = "reparto-equilibrado"
+texto = "La enseñanza debe repartirse a partes similares entre español y lengua cooficial."
+
+[[respuestas]]
+id = "prioridad-cooficial"
+texto = "La lengua cooficial debe ser la principal en la enseñanza y el español una materia."
+
+[[respuestas]]
+id = "decide-territorio"
+texto = "Cada territorio debe decidir su propio modelo lingüístico para la enseñanza."

@@ -5,7 +5,7 @@
 # Votaciones en que se apoyó: leg15-s079-20241121-v025 (cubre solo el acceso en la sanidad
 # pública; hacen falta los programas del 29-N para el resto de posturas).
 # Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a una propuesta que pedía completar el protocolo de objetores de conciencia para garantizar el aborto en el sistema público; el PP se abstuvo y Vox votó no.
-
+# Contexto revisado por el agente (2026-10-18): coincide con la LO 2/2010 (reformada en 2023).
 id = "bioetica-aborto-regulacion"
 tema = "bioetica"
 texto = "¿Qué debería pasar con la regulación del aborto en España?"

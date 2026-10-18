@@ -1600,7 +1600,7 @@ Nota: claridad 4, neutralidad 3, relevancia 2, respuestas bien. La pregunta pres
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `lgtbi-lengua-escuela` ✏️ reformulada (1)
+### `lgtbi-lengua-escuela` ✅ adoptada ✏️ reformulada (1)
 
 **¿Cómo debería organizarse el uso de las lenguas en la enseñanza en los territorios con lengua cooficial?**
 

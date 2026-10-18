@@ -9,8 +9,9 @@ primeras de la selección. Una sola regla para las tres longitudes:
 
 1. Filtro: la mejor versión está puntuada y es apta (claridad, neutralidad y
    distinguibles >= 3) y se apoya en al menos una votación del pack. Las adoptadas
-   pasan el mismo filtro, con su texto actual.
-2. Duplicados: de cada grupo de ``duplicados_preguntas`` se queda la de mejor
+   pasan el mismo filtro, con su texto actual. Las de ``excluidas.csv`` (decisión de
+   una revisión) no entran nunca.
+2. Duplicados: de cada grupo de ``agrupar_preguntas`` se queda la de mejor
    puntuación (en empate, la adoptada).
 3. Puntuación = (división + calidad + relevancia) / 3, las tres en [0, 1]:
    - división: en sus votaciones, media del bando menor entre sí y no, sobre la
@@ -30,6 +31,7 @@ primeras de la selección. Una sola regla para las tres longitudes:
 
 from __future__ import annotations
 
+import csv
 import json
 import os
 from collections import Counter
@@ -135,6 +137,16 @@ def seleccionar(evals: list[dict], temas: list[str], n: int = N) -> list[dict]:
     return elegidas
 
 
+def excluidas() -> dict[str, str]:
+    """id -> motivo, de curated/tests/<test>/excluidas.csv: preguntas que no pueden entrar
+    en el test (lo decide una revisión, p. ej. respuestas que no aportan nada)."""
+    path = banco.actual().dir / "excluidas.csv"
+    if not path.exists():
+        return {}
+    with open(path, newline="") as f:
+        return {r["pregunta"]: r["motivo"] for r in csv.DictReader(f)}
+
+
 def run() -> int:
     estados = mejora.todas()
     if not any(e["nota"] for e in estados.values()):
@@ -147,6 +159,10 @@ def run() -> int:
         evaluar(e, pks.get(e["tema"], {}), grupos.get(qid, qid), asuntos.get(qid))
         for qid, e in sorted(estados.items())
     ]
+    fuera = excluidas()
+    for e in evals:
+        if e["id"] in fuera:
+            e["descartada"] = f"excluida en la revisión: {fuera[e['id']]}"
     elegidas = seleccionar(evals, temas)
     result = {
         "parametros": {

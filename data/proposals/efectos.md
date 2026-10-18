@@ -4,7 +4,7 @@ Generado por `aqpv llm efectos`; no editar. Para adoptarlos: `aqpv adopt --efect
 
 Leyenda: ~ diferencia leve entre codificadores · ⚖ decidido por el árbitro · ❓ el árbitro no lo ve claro (revisar) · valores en *cursiva*: confianza estimada.
 
-acuerdo: 1237, leve: 577, arbitrado: 23, dudoso: 33, pendiente: 0
+acuerdo: 1228, leve: 585, arbitrado: 24, dudoso: 33, pendiente: 0
 
 ## `vivienda-ocupacion-desalojos`
 
@@ -232,16 +232,24 @@ Para revisar:
 Para revisar:
 - pp / no-regular: DUDOSO, revisar: árbitro (A=0, B=2): Votó no a la ley de paridad en las tres votaciones finales, pero no apoyó devolverla (enmienda de Vox); rechazo parcial, no total.
 
-## `lgtbi-educacion-diferenciada`
+## `lgtbi-difusion-terapias-internet`
 
-**¿Qué trato debería dar la administración educativa a los centros de educación diferenciada (separados por sexo)?**
+**¿Qué debería hacer el Estado respecto a la promoción y difusión de las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona, también en internet?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Garantizar a las familias que lo pidan una plaza en estos centros, con financiación pública. | *+1*~ | *-1* | *+1*~ | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* |
-| Admitirlos y financiarlos como los demás, según la planificación general, sin plaza garantizada. | *0*~ | *0* | *0*~ | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-| Permitirlos solo como centros privados, sin conciertos ni fondos públicos. | *0*~ | *0* | *0*~ | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-| No permitir centros que separen al alumnado por sexo. | *-2* | *0* | *-2* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
+| Prohibir toda su promoción y difusión, también en internet. | -1~ | +2 | -2 | +2 | +2 | +2 | +2 | +2 | 0~ | +2 |
+| Prohibir solo su publicidad comercial y permitir otros mensajes. | *0*~ | *0*❓ | *0*~ | *0*❓ | *0*❓ | *0*❓ | *0*❓ | *0*❓ | *0*~ | *0*❓ |
+| No prohibir su difusión y permitirla como cualquier otra opinión. | *+1*~ | -2 | *+2* | -2 | -2 | -2 | -2 | -2 | *0*~ | -2 |
+
+Para revisar:
+- psoe / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
+- sumar / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
+- podemos / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
+- erc / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
+- junts / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
+- bildu / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
+- bng / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
 
 ## `vivienda-ayudas-compra-jovenes`
 
@@ -264,17 +272,6 @@ Para revisar:
 | Sí, un impuesto permanente a bancos y energéticas sobre esos beneficios | -2 | -1 | -2 | +2 | +2 | +2 | -2 | +2 | -2 | +2 |
 | Solo un impuesto temporal mientras dure una crisis de precios | -2 | +1~ | -2 | +1 | +1 | +1 | -1~ | +1 | -2 | +1 |
 | No, deberían pagar los mismos impuestos que el resto de empresas | +2 | 0~ | +2 | -2 | -2 | -2 | +1~ | -2 | +2 | -2 |
-
-## `social-iva-alimentos-basicos`
-
-**Ante la evolución del precio de los alimentos básicos, ¿qué medida, si alguna, debería priorizar el Gobierno para ayudar a las familias?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Rebajar temporalmente el IVA de los alimentos básicos para todos los consumidores. | +2 | -2 | +2 | -2 | 0 | -2 | +2 | -2 | 0 | 0 |
-| Conceder ayudas económicas temporales a los hogares con menos ingresos. | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
-| Reforzar la supervisión de la competencia en la cadena de producción y distribución. | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-| No adoptar medidas específicas y dejar que el mercado fije los precios. | -1~ | *0* | -1~ | *0* | *0* | *0* | -1~ | *0* | *0* | *0* |
 
 ## `defensa-referendum-otan`
 
@@ -367,17 +364,6 @@ Para revisar:
 | Reforzar las inspecciones de trabajo, sin crear normas laborales nuevas para el sector | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
 | No aplicar medidas específicas: mantener para el sector las normas laborales generales | +1~ | +1~ | +1~ | +1~ | -2 | -2 | -2 | -2 | +1~ | -2 |
 
-## `sanidad-falta-medicos-primaria`
-
-**Si faltan médicos y otros profesionales en los centros de salud, ¿qué medida debería priorizarse?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Agilizar la homologación de los títulos sanitarios obtenidos fuera de la Unión Europea. | +2 | -1~ | +2 | -1~ | 0~ | 0~ | -1~ | -1~ | +2 | 0~ |
-| Permitir que los residentes de último año atiendan pacientes en los centros de salud con supervisión. | +2 | -1~ | +1~ | -1~ | 0~ | 0~ | -1~ | -1~ | +1~ | 0~ |
-| Mejorar sueldos y condiciones laborales para atraer y retener a los profesionales. | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0* | *0* | *0* | *0* | *0*~ |
-| Aumentar las plazas de formación sanitaria para formar a más profesionales. | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-
 ## `rural-agua-regadio`
 
 **Cuando hay sequía y el agua no basta para todo el riego agrario, ¿qué debería hacer la administración?**
@@ -411,6 +397,17 @@ Para revisar:
 | Prorrogar solo algunas centrales, según informes técnicos, y cerrar el resto. | *-1* | *-1* | *-1* | *-1* | *-1* | *0*~ | *+1* | *-1* | *0*~ | *-1* |
 | Prorrogar la vida útil de todas las centrales existentes, sin construir nuevas. | +2 | -2 | +1 | -2 | -2 | 0~ | *0*~ | -2 | -2 | -2 |
 | Prorrogar las centrales existentes y planificar la construcción de otras nuevas. | *+1* | -2 | +2 | -2 | -2 | -1~ | *0* | -2 | -2 | -2 |
+
+## `sanidad-promocion-alimentacion-saludable`
+
+**¿Qué papel debería tener el Estado para favorecer una alimentación saludable en la población?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Aprobar una ley estatal que imponga obligaciones, por ejemplo sobre etiquetado, publicidad o impuestos. | *-1* | *+1* | *-1*~ | *+1*~ | *+1* | *+1* | *-1* | *+1* | *0* | *+1* |
+| Aprobar una ley estatal basada en incentivos y ayudas, sin nuevas obligaciones para las empresas. | *-1* | *+1* | *-1* | *+1* | *+1* | *+1* | *-1* | *+1* | *0* | *+1* |
+| Limitarse a campañas informativas y educativas, sin ley específica. | *+1* | -1~ | *+1* | -1~ | -1~ | -1~ | *+1* | -1~ | *0* | -1~ |
+| No intervenir: la alimentación es una decisión personal y del mercado. | *0*~ | -2 | *+1* | -2 | -2 | -2 | *0*~ | -2 | *0*~ | -2 |
 
 ## `educacion-libros-texto-gratuidad`
 
@@ -460,24 +457,28 @@ Para revisar:
 | Debe abstenerse de intervenir: ni normas específicas ni ayudas, y dejar la adopción al mercado. | -1~ | -2 | 0~ | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
 | Debe restringir su extensión en la economía y la Administración. | -2 | -2 | -2 | -2 | *0*~ | *0* | *0* | *0*~ | -2 | *0* |
 
-## `lgtbi-difusion-terapias-internet`
+## `social-cuidadoras-familiares-prestacion`
 
-**¿Qué debería hacer el Estado respecto a la promoción y difusión de las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona, también en internet?**
+**Si una persona cuida en casa a un familiar dependiente, ¿debería cobrar una prestación equivalente a una parte del salario mínimo?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Prohibir toda su promoción y difusión, también en internet. | -1~ | +2 | -2 | +2 | +2 | +2 | +2 | +2 | 0~ | +2 |
-| Prohibir solo su publicidad comercial y permitir otros mensajes. | *0*~ | *0*❓ | *0*~ | *0*❓ | *0*❓ | *0*❓ | *0*❓ | *0*❓ | *0*~ | *0*❓ |
-| No prohibir su difusión y permitirla como cualquier otra opinión. | *+1*~ | -2 | *+2* | -2 | -2 | -2 | -2 | -2 | *0*~ | -2 |
+| Sí, una prestación ligada al salario mínimo según el grado de dependencia. | -1~ | 0 | -1~ | 0 | +2 | +2 | -1~ | +2 | *0* | +2 |
+| Sí, pero una ayuda más moderada que no se ligue al salario mínimo. | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
+| No, priorizar servicios públicos de cuidado como residencias y ayuda a domicilio. | *0*~ | *0*~ | *0* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
+| No ampliar el gasto: mantener las prestaciones tal como están. | *0*~ | *0*~ | *+1* | *0*~ | -2 | -2 | *0*~ | -2 | *0*~ | -2 |
 
-Para revisar:
-- psoe / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
-- sumar / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
-- podemos / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
-- erc / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
-- junts / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
-- bildu / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
-- bng / solo-publicidad: DUDOSO, revisar: árbitro (A=-1, B=1): Votó sí a prohibir promoción y difusión en general; limitarlo a publicidad coincide solo en parte y permite mensajes que rechaza.
+## `lgtbi-lengua-escuela`
+
+**¿Cómo debería organizarse el uso de las lenguas en la enseñanza en los territorios con lengua cooficial?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| El Estado debe asegurar que el español sea lengua de enseñanza en todo el sistema educativo. | *+1*~ | *0*~ | *+1*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
+| Las familias deben poder elegir la lengua en que estudian sus hijos. | *+1*~ | *-1* | *+1*~ | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* |
+| La enseñanza debe repartirse a partes similares entre español y lengua cooficial. | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
+| La lengua cooficial debe ser la principal en la enseñanza y el español una materia. | *0*~ | *0* | *-2*⚖ | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
+| Cada territorio debe decidir su propio modelo lingüístico para la enseñanza. | *0*~ | *0* | *0*~ | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
 
 ## `vivienda-aumentar-oferta`
 
@@ -564,17 +565,6 @@ Para revisar:
 | Solo si un estudio previo demuestra que está justificado | +1 | +1 | +1 | +1 | +1 | -1 | -1 | -1 | +1~ | -1 |
 | No, deberían jubilarse con las mismas reglas que los demás | -2 | +1 | -2 | -1 | 0 | +2 | +2 | +2 | 0~ | +2 |
 
-## `sanidad-promocion-alimentacion-saludable`
-
-**¿Qué papel debería tener el Estado para favorecer una alimentación saludable en la población?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Aprobar una ley estatal que imponga obligaciones, por ejemplo sobre etiquetado, publicidad o impuestos. | *-1* | *+1* | *-1*~ | *+1*~ | *+1* | *+1* | *-1* | *+1* | *0* | *+1* |
-| Aprobar una ley estatal basada en incentivos y ayudas, sin nuevas obligaciones para las empresas. | *-1* | *+1* | *-1* | *+1* | *+1* | *+1* | *-1* | *+1* | *0* | *+1* |
-| Limitarse a campañas informativas y educativas, sin ley específica. | *+1* | -1~ | *+1* | -1~ | -1~ | -1~ | *+1* | -1~ | *0* | -1~ |
-| No intervenir: la alimentación es una decisión personal y del mercado. | *0*~ | -2 | *+1* | -2 | -2 | -2 | *0*~ | -2 | *0*~ | -2 |
-
 ## `defensa-renuncia-guerra-constitucion`
 
 **¿Debería la Constitución española mencionar expresamente la renuncia a la guerra como instrumento de política internacional?**
@@ -595,4 +585,14 @@ Para revisar:
 | Las comunidades deberían seguir gestionando, pero con currículos y pruebas de acceso comunes en todo el país. | +2 | -1 | +1~ | -1 | -1 | -1~ | -1~ | -1~ | -1~ | -1~ |
 | Debería mantenerse el reparto actual de competencias entre el Estado y las comunidades. | *0*~ | *+1* | -2 | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* |
 | Las comunidades deberían tener más capacidad que ahora para decidir sobre su educación. | *0*~ | *0* | -2 | *0* | *0* | *+1* | *+1* | *+1* | *+1* | *+1* |
+
+## `seguridad_justicia-prision-permanente-revisable`
+
+**¿Qué postura defiendes sobre la prisión permanente revisable y su posible aplicación a más delitos?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mantenerla y ampliarla a más delitos de los actuales. | +2 | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+| Mantenerla solo en los delitos actuales, sin ampliarla. | -1~ | +1 | -1~ | *0*~ | *0*~ | *0*~ | +1 | *0*~ | +1 | *0*~ |
+| Suprimirla y sustituirla por penas de duración fija. | *-2* | *0* | *-2* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
 

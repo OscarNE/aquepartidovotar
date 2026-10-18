@@ -142,21 +142,24 @@ valor. Estado a 2026-10-17:
 | `afiliacion.csv` | El agente: fechas del dataset de diputados, fuente de prensa buscada por él | El criterio (los votos de Podemos, aparte de los de Sumar) |
 | `alias_diputados.csv` | El agente (un caso evidente en los datos) | No |
 | `tests/votaciones/preguntas/*.toml` | 77: 30 del flujo anterior (Opus) y 46 del actual (Sonnet, `aqpv llm preguntas`), generadas, puntuadas y reformuladas por LLM; la del aborto, reescrita a mano por el agente. No todas están en el test: lo decide `seleccion.csv` | Las 30 primeras, en bloque; ninguna editada aún. Las 46 nuevas, no |
+| `tests/*/excluidas.csv` | El agente, al revisar las respuestas que puntúan casi igual (2026-10-18) | No |
 | `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-18, con el banco regenerado y asuntos): 50 en 20 temas | El criterio (round robin, listones, variedad de asuntos); la lista, no |
-| `tests/votaciones/efectos.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos`): 1.070 de las 31 primeras y los de las 34 nuevas | Adoptados en bloque; las marcadas `DUDOSO` sin revisar |
+| `tests/votaciones/efectos.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos`): 1.070 de las 31 primeras y los de las 34 nuevas | Adoptados en bloque; las `DUDOSO` del test, revisadas por el agente (ver abajo) |
 | `tests/*/test.toml` | Títulos, descripciones y `partidos_fuera` (Podemos en programas), propuestos por el agente | No |
 | `programas.csv` | El agente: URLs de los programas de 2023 buscadas por él (PSOE y Junts, copias en prensa) | No |
-| `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline (2026-10-18): posiciones con cita verificada, 80 candidatas, 50 elegidas, 1.710 efectos por doble codificación (24 `DUDOSO`) | No |
+| `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline (2026-10-18): posiciones con cita verificada, 80 candidatas, 50 elegidas, 1.710 efectos por doble codificación (24 `DUDOSO`, revisadas por el agente) | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
 
-**Pendiente de revisión humana**, por orden de impacto: las 10 primeras de
-`seleccion.csv` (el test que hará más gente); las casillas `DUDOSO` de
-`tests/votaciones/efectos.csv`; las 3 preguntas con respuestas que puntúan casi igual
-(las lista `aqpv release`); el contexto de `bioetica-aborto-regulacion` (escrito sin
-fuente del pipeline); las descripciones de `partidos.csv`, que salen en la pantalla
-de resultados.
-Cuando alguien revise algo, que lo diga en la `nota` (efectos) o en un comentario
-(preguntas), y que actualice esta tabla: el historial de git dice quién cambió qué.
+**Revisión del agente (2026-10-18)**, a petición de una persona: las casillas `DUDOSO`
+de los dos tests (65: 61 confirmadas y 4 cambiadas, con el motivo en la `nota`, que
+empieza por "revisado por el agente"); las respuestas que puntúan casi igual (11 se
+quedan: son posturas distintas que las pruebas no separan; 3 preguntas a
+`excluidas.csv`); el contexto del aborto (coincide con la ley vigente); las
+descripciones de `partidos.csv` (neutrales y factuales). Queda sabido y sin arreglar:
+algunas citas de programas llevan espacios rotos por cómo codifica el PDF el texto
+("MA YOR"). Una revisión de una persona sigue siendo deseable, empezando por los dos
+tests de 10. Quien revise algo, que lo diga en la `nota` (efectos) o en un comentario
+(preguntas) y actualice esta tabla.
 
 ### Partidos y candidaturas
 
@@ -408,7 +411,9 @@ misma selección. Da el ORDEN del test, y el test de N son las N primeras: una s
 regla para 10, 30 y 50.
 
 1. Descarta las que no están puntuadas o no son aptas, y las que no se apoyan en
-   ninguna votación del pack. Las adoptadas, igual.
+   ninguna votación del pack. Las adoptadas, igual. Y las de
+   `curated/tests/<test>/excluidas.csv`: preguntas que una revisión ha sacado del test,
+   con su motivo (p. ej., dos respuestas que valen 0 para todos los partidos).
 2. De cada grupo de duplicados se queda la de mejor puntuación (en empate, la adoptada).
 3. Puntuación = (división + calidad + relevancia) / 3. División: en sus votaciones,
    el bando menor entre sí y no sobre la mitad de los partidos con datos. Calidad:

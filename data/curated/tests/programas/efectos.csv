@@ -21,8 +21,8 @@ territorial-encaje-cataluna,nuevo-pacto-votado,pp,-1,estimada,programa:pp-territ
 territorial-encaje-cataluna,nuevo-pacto-votado,psoe,0,estimada,,acuerdo A/B
 territorial-encaje-cataluna,nuevo-pacto-votado,vox,-2,estimada,programa:vox-territorial-1|programa:vox-territorial-3|programa:vox-territorial-7,acuerdo A/B
 territorial-encaje-cataluna,nuevo-pacto-votado,sumar,2,documentada,programa:sumar-territorial-1|programa:sumar-territorial-3,acuerdo A/B
-territorial-encaje-cataluna,nuevo-pacto-votado,erc,-1,documentada,programa:erc-territorial-1,"DUDOSO, revisar: árbitro (A=1, B=-1): Propone negociar un referéndum de autodeterminación, no un pacto dentro de España; se aleja."
-territorial-encaje-cataluna,nuevo-pacto-votado,junts,-1,estimada,programa:junts-territorial-2,"DUDOSO, revisar: árbitro (A=1, B=-1): Busca reconocimiento de la autodeterminación y un Estado propio, no un pacto votado dentro de España."
+territorial-encaje-cataluna,nuevo-pacto-votado,erc,-1,documentada,programa:erc-territorial-1,"revisado por el agente (2026-10-18): confirmado. árbitro (A=1, B=-1): Propone negociar un referéndum de autodeterminación, no un pacto dentro de España; se aleja."
+territorial-encaje-cataluna,nuevo-pacto-votado,junts,-1,estimada,programa:junts-territorial-2,"revisado por el agente (2026-10-18): confirmado. árbitro (A=1, B=-1): Busca reconocimiento de la autodeterminación y un Estado propio, no un pacto votado dentro de España."
 territorial-encaje-cataluna,nuevo-pacto-votado,bildu,1,estimada,programa:bildu-territorial-1|programa:bildu-territorial-2|programa:bildu-territorial-6,acuerdo A/B
 territorial-encaje-cataluna,nuevo-pacto-votado,pnv,1,estimada,programa:pnv-territorial-1,acuerdo A/B
 territorial-encaje-cataluna,nuevo-pacto-votado,bng,1,estimada,programa:bng-territorial-5,acuerdo A/B
@@ -81,7 +81,7 @@ vivienda-control-alquileres,topes-obligatorios,bildu,1,estimada,programa:bildu-v
 vivienda-control-alquileres,topes-obligatorios,pnv,-1,estimada,programa:pnv-vivienda-2,acuerdo A/B
 vivienda-control-alquileres,topes-obligatorios,bng,0,estimada,,acuerdo A/B
 vivienda-control-alquileres,topes-autonomicos,pp,0,estimada,programa:pp-vivienda-1,"diferencia leve (A=-1, B=0): el más cercano a 0"
-vivienda-control-alquileres,topes-autonomicos,psoe,0,estimada,programa:psoe-vivienda-2,"DUDOSO, revisar: árbitro (A=1, B=-1): Solo habla de desarrollar medidas de contención de precios de la Ley de Vivienda; no menciona decisión autonómica sobre topes. Ni encaja ni contradice."
+vivienda-control-alquileres,topes-autonomicos,psoe,0,estimada,programa:psoe-vivienda-2,"revisado por el agente (2026-10-18): confirmado. árbitro (A=1, B=-1): Solo habla de desarrollar medidas de contención de precios de la Ley de Vivienda; no menciona decisión autonómica sobre topes. Ni encaja ni contradice."
 vivienda-control-alquileres,topes-autonomicos,vox,-2,documentada,programa:vox-vivienda-8,acuerdo A/B
 vivienda-control-alquileres,topes-autonomicos,sumar,-1,documentada,programa:sumar-vivienda-2,"diferencia leve (A=-1, B=-2): el más cercano a 0"
 vivienda-control-alquileres,topes-autonomicos,erc,2,documentada,programa:erc-vivienda-1,acuerdo A/B
@@ -237,10 +237,10 @@ sanidad-competencias-territoriales,estado-coordina,pp,1,estimada,programa:pp-san
 sanidad-competencias-territoriales,estado-coordina,psoe,1,estimada,programa:psoe-sanidad-1|programa:psoe-sanidad-2|programa:psoe-sanidad-3,"diferencia leve (A=2, B=1): el más cercano a 0"
 sanidad-competencias-territoriales,estado-coordina,vox,-1,documentada,programa:vox-sanidad-1|programa:vox-sanidad-2,"árbitro (A=1, B=-1): Quiere recuperar competencias y un sistema único; rechaza que las comunidades sigan gestionando, aunque coincida en cartera común."
 sanidad-competencias-territoriales,estado-coordina,sumar,0,estimada,programa:sumar-sanidad-2,acuerdo A/B
-sanidad-competencias-territoriales,estado-coordina,erc,0,estimada,programa:erc-sanidad-5,"DUDOSO, revisar: árbitro (A=-1, B=1): Pide traspasos de equipamientos; no trata normas comunes estatales ni se opone a ellas. Postura neutra."
-sanidad-competencias-territoriales,estado-coordina,junts,0,estimada,programa:junts-sanidad-3,"DUDOSO, revisar: árbitro (A=-1, B=1): Reclama traspasos de hospitales a la Generalitat; nada sobre coordinación estatal. Neutra."
+sanidad-competencias-territoriales,estado-coordina,erc,0,estimada,programa:erc-sanidad-5,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Pide traspasos de equipamientos; no trata normas comunes estatales ni se opone a ellas. Postura neutra."
+sanidad-competencias-territoriales,estado-coordina,junts,0,estimada,programa:junts-sanidad-3,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Reclama traspasos de hospitales a la Generalitat; nada sobre coordinación estatal. Neutra."
 sanidad-competencias-territoriales,estado-coordina,bildu,0,estimada,,acuerdo A/B
-sanidad-competencias-territoriales,estado-coordina,pnv,0,estimada,programa:pnv-sanidad-1|programa:pnv-sanidad-3,"DUDOSO, revisar: árbitro (A=-1, B=1): Pide más competencias y participar en órganos estatales; no define normas comunes. Neutra."
+sanidad-competencias-territoriales,estado-coordina,pnv,0,estimada,programa:pnv-sanidad-1|programa:pnv-sanidad-3,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Pide más competencias y participar en órganos estatales; no define normas comunes. Neutra."
 sanidad-competencias-territoriales,estado-coordina,bng,0,estimada,programa:bng-sanidad-4|programa:bng-sanidad-5,"diferencia leve (A=0, B=1): el más cercano a 0"
 sanidad-competencias-territoriales,mas-transferencias,pp,0,estimada,programa:pp-sanidad-4,"diferencia leve (A=-1, B=0): el más cercano a 0"
 sanidad-competencias-territoriales,mas-transferencias,psoe,0,estimada,programa:psoe-sanidad-3,"diferencia leve (A=-1, B=0): el más cercano a 0"
@@ -346,7 +346,7 @@ social-ayuda-hijos,dirigida,psoe,2,documentada,programa:psoe-social-5,acuerdo A/
 social-ayuda-hijos,dirigida,vox,0,estimada,programa:vox-social-6,acuerdo A/B
 social-ayuda-hijos,dirigida,sumar,0,estimada,programa:sumar-social-1|programa:sumar-social-2,"diferencia leve (A=-1, B=0): el más cercano a 0"
 social-ayuda-hijos,dirigida,erc,0,estimada,programa:erc-social-5,"diferencia leve (A=-1, B=0): el más cercano a 0"
-social-ayuda-hijos,dirigida,junts,-1,documentada,programa:junts-social-3,"DUDOSO, revisar: árbitro (A=1, B=-1): Pide subir la prestación por hijo con vocación de universalidad futura; se aleja de limitarla a rentas bajas."
+social-ayuda-hijos,dirigida,junts,-1,documentada,programa:junts-social-3,"revisado por el agente (2026-10-18): confirmado. árbitro (A=1, B=-1): Pide subir la prestación por hijo con vocación de universalidad futura; se aleja de limitarla a rentas bajas."
 social-ayuda-hijos,dirigida,bildu,1,estimada,programa:bildu-social-1,acuerdo A/B
 social-ayuda-hijos,dirigida,pnv,1,estimada,programa:pnv-social-1,acuerdo A/B
 social-ayuda-hijos,dirigida,bng,0,estimada,,acuerdo A/B
@@ -551,8 +551,8 @@ pensiones-edad-jubilacion,modalidades-voluntarias,bng,1,documentada,programa:bng
 ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,pp,2,documentada,programa:pp-ue_exterior-1,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,psoe,1,documentada,programa:psoe-ue_exterior-1,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,vox,0,estimada,,acuerdo A/B
-ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,sumar,-1,estimada,programa:sumar-ue_exterior-3,"DUDOSO, revisar: árbitro (A=-1, B=1): Refuerza ayuda humanitaria y reconstrucción con ayudas; no menciona armas ni sanciones, el énfasis se aleja del apoyo militar."
-ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,erc,1,estimada,programa:erc-ue_exterior-4,"DUDOSO, revisar: árbitro (A=1, B=-1): Solidaridad con Ucrania ante invasión ilegal; no detalla armas ni sanciones. El recorte de armamento es de gasto general, no sobre Ucrania."
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,sumar,-1,estimada,programa:sumar-ue_exterior-3,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Refuerza ayuda humanitaria y reconstrucción con ayudas; no menciona armas ni sanciones, el énfasis se aleja del apoyo militar."
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,erc,1,estimada,programa:erc-ue_exterior-4,"revisado por el agente (2026-10-18): confirmado. árbitro (A=1, B=-1): Solidaridad con Ucrania ante invasión ilegal; no detalla armas ni sanciones. El recorte de armamento es de gasto general, no sobre Ucrania."
 ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,junts,1,documentada,programa:junts-ue_exterior-7,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,bildu,0,estimada,,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,pnv,1,documentada,programa:pnv-ue_exterior-4,acuerdo A/B
@@ -570,7 +570,7 @@ ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,pp,-2,documentada,program
 ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,psoe,-1,estimada,programa:psoe-ue_exterior-1,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,vox,0,estimada,,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,sumar,1,estimada,programa:sumar-ue_exterior-3,acuerdo A/B
-ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,erc,-1,estimada,programa:erc-ue_exterior-4,"DUDOSO, revisar: árbitro (A=-1, B=1): Mantiene solidaridad con Ucrania frente a la invasión ilegal rusa; no propone dejar de enviar armas ni negociar. Recorte militar es general."
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,erc,-1,estimada,programa:erc-ue_exterior-4,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Mantiene solidaridad con Ucrania frente a la invasión ilegal rusa; no propone dejar de enviar armas ni negociar. Recorte militar es general."
 ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,junts,-1,estimada,programa:junts-ue_exterior-7,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,bildu,0,estimada,,acuerdo A/B
 ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,pnv,-1,estimada,programa:pnv-ue_exterior-4,acuerdo A/B
@@ -694,7 +694,7 @@ tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,pnv,0,estimada,,acue
 tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,bng,0,estimada,,acuerdo A/B
 tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,pp,0,estimada,,acuerdo A/B
 tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,psoe,1,estimada,programa:psoe-tecnologia_cultura-10|programa:psoe-tecnologia_cultura-5,acuerdo A/B
-tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,vox,0,estimada,programa:vox-tecnologia_cultura-3|programa:vox-tecnologia_cultura-8,"DUDOSO, revisar: árbitro (A=-1, B=1): Plan público de patrimonio implica gasto, pero prohíbe ayudas directas a medios y favorece vías fiscales (mecenazgo, tauromaquia); no hay subida clara."
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,vox,0,estimada,programa:vox-tecnologia_cultura-3|programa:vox-tecnologia_cultura-8,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Plan público de patrimonio implica gasto, pero prohíbe ayudas directas a medios y favorece vías fiscales (mecenazgo, tauromaquia); no hay subida clara."
 tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,sumar,2,documentada,programa:sumar-tecnologia_cultura-5|programa:sumar-tecnologia_cultura-6,acuerdo A/B
 tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,erc,1,estimada,programa:erc-tecnologia_cultura-10,acuerdo A/B
 tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,junts,1,estimada,programa:junts-tecnologia_cultura-7|programa:junts-tecnologia_cultura-8,acuerdo A/B
@@ -786,7 +786,7 @@ igualdad-ley-violencia-genero,mantener-actualizar,pp,2,documentada,programa:pp-i
 igualdad-ley-violencia-genero,mantener-actualizar,psoe,2,documentada,programa:psoe-igualdad-4,acuerdo A/B
 igualdad-ley-violencia-genero,mantener-actualizar,vox,-2,documentada,programa:vox-igualdad-1,acuerdo A/B
 igualdad-ley-violencia-genero,mantener-actualizar,sumar,1,documentada,programa:sumar-igualdad-4,acuerdo A/B
-igualdad-ley-violencia-genero,mantener-actualizar,erc,0,estimada,programa:erc-igualdad-1,"DUDOSO, revisar: árbitro (A=1, B=-1): Amplía la ley vigente en lugar de solo mantenerla y actualizarla con el Pacto de Estado; coincide solo en parte, pues conserva la ley."
+igualdad-ley-violencia-genero,mantener-actualizar,erc,1,estimada,programa:erc-igualdad-1,"revisado por el agente (2026-10-18): de 0 a 1, su programa pide ampliar la ley integral: mantenerla y actualizarla es compatible. Antes: árbitro (A=1, B=-1): Amplía la ley vigente en lugar de solo mantenerla y actualizarla con el Pacto de Estado; coincide solo en parte, pues conserva la ley."
 igualdad-ley-violencia-genero,mantener-actualizar,junts,0,estimada,programa:junts-igualdad-1|programa:junts-igualdad-2,"diferencia leve (A=0, B=1): el más cercano a 0"
 igualdad-ley-violencia-genero,mantener-actualizar,bildu,0,estimada,programa:bildu-igualdad-2,"diferencia leve (A=0, B=1): el más cercano a 0"
 igualdad-ley-violencia-genero,mantener-actualizar,pnv,2,documentada,programa:pnv-igualdad-1,acuerdo A/B
@@ -814,7 +814,7 @@ igualdad-ley-violencia-genero,derogar-sin-sustituto,psoe,-2,estimada,programa:ps
 igualdad-ley-violencia-genero,derogar-sin-sustituto,vox,0,documentada,programa:vox-igualdad-1,"diferencia leve (A=0, B=1): el más cercano a 0"
 igualdad-ley-violencia-genero,derogar-sin-sustituto,sumar,-2,estimada,programa:sumar-igualdad-4,acuerdo A/B
 igualdad-ley-violencia-genero,derogar-sin-sustituto,erc,-2,estimada,programa:erc-igualdad-1|programa:erc-igualdad-2,acuerdo A/B
-igualdad-ley-violencia-genero,derogar-sin-sustituto,junts,-1,estimada,programa:junts-igualdad-2,"DUDOSO, revisar: árbitro (A=0, B=-2): No propone derogar; sus medidas específicas en violencia machista se alejan de aplicar solo el Código Penal general."
+igualdad-ley-violencia-genero,derogar-sin-sustituto,junts,-1,estimada,programa:junts-igualdad-2,"revisado por el agente (2026-10-18): confirmado. árbitro (A=0, B=-2): No propone derogar; sus medidas específicas en violencia machista se alejan de aplicar solo el Código Penal general."
 igualdad-ley-violencia-genero,derogar-sin-sustituto,bildu,-1,estimada,programa:bildu-igualdad-2,"diferencia leve (A=-1, B=-2): el más cercano a 0"
 igualdad-ley-violencia-genero,derogar-sin-sustituto,pnv,-2,estimada,programa:pnv-igualdad-1|programa:pnv-igualdad-7,acuerdo A/B
 igualdad-ley-violencia-genero,derogar-sin-sustituto,bng,-2,estimada,programa:bng-igualdad-1|programa:bng-igualdad-3,acuerdo A/B
@@ -874,7 +874,7 @@ inmigracion-control-fronteras,control-y-retornos,pnv,0,estimada,programa:pnv-inm
 inmigracion-control-fronteras,control-y-retornos,bng,-2,documentada,programa:bng-inmigracion-2,acuerdo A/B
 inmigracion-control-fronteras,rechazo-con-registro,pp,0,estimada,programa:pp-inmigracion-1|programa:pp-inmigracion-3,"diferencia leve (A=0, B=1): el más cercano a 0"
 inmigracion-control-fronteras,rechazo-con-registro,psoe,0,estimada,programa:psoe-inmigracion-1|programa:psoe-inmigracion-5,acuerdo A/B
-inmigracion-control-fronteras,rechazo-con-registro,vox,-1,estimada,programa:vox-inmigracion-2|programa:vox-inmigracion-7,"DUDOSO, revisar: árbitro (A=-1, B=1): Comparte el control fronterizo, pero propone expulsión inmediata de todos, sin registro ni comprobación de tratados; se aleja del enfoque garantista."
+inmigracion-control-fronteras,rechazo-con-registro,vox,-1,estimada,programa:vox-inmigracion-2|programa:vox-inmigracion-7,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Comparte el control fronterizo, pero propone expulsión inmediata de todos, sin registro ni comprobación de tratados; se aleja del enfoque garantista."
 inmigracion-control-fronteras,rechazo-con-registro,sumar,0,estimada,programa:sumar-inmigracion-3,"diferencia leve (A=0, B=-1): el más cercano a 0"
 inmigracion-control-fronteras,rechazo-con-registro,erc,-1,documentada,programa:erc-inmigracion-4|programa:erc-inmigracion-5,"diferencia leve (A=-1, B=-2): el más cercano a 0"
 inmigracion-control-fronteras,rechazo-con-registro,junts,-1,estimada,programa:junts-inmigracion-2,acuerdo A/B
@@ -963,7 +963,7 @@ trabajo-despido-mochila,mantener-regulacion,bildu,-2,estimada,programa:bildu-tra
 trabajo-despido-mochila,mantener-regulacion,pnv,0,estimada,programa:pnv-trabajo-2,"diferencia leve (A=0, B=-1): el más cercano a 0"
 trabajo-despido-mochila,mantener-regulacion,bng,-2,documentada,programa:bng-trabajo-1,acuerdo A/B
 defensa-otan-europa,salir-otan,pp,-2,documentada,programa:pp-defensa-2|programa:pp-defensa-7,acuerdo A/B
-defensa-otan-europa,salir-otan,psoe,-1,estimada,programa:psoe-defensa-1,"DUDOSO, revisar: árbitro (A=-2, B=0): Cumple compromisos internacionales de inversión y apoya a aliados; no plantea salir, aunque no cita explícitamente la OTAN."
+defensa-otan-europa,salir-otan,psoe,-1,estimada,programa:psoe-defensa-1,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-2, B=0): Cumple compromisos internacionales de inversión y apoya a aliados; no plantea salir, aunque no cita explícitamente la OTAN."
 defensa-otan-europa,salir-otan,vox,0,estimada,programa:vox-defensa-5,"diferencia leve (A=0, B=1): el más cercano a 0"
 defensa-otan-europa,salir-otan,sumar,-1,documentada,programa:sumar-defensa-5,"árbitro (A=-1, B=1): Desplazar progresivamente las garantías de la OTAN hacia autonomía europea no es salir de la OTAN ni de forma inmediata."
 defensa-otan-europa,salir-otan,erc,0,estimada,,acuerdo A/B
@@ -972,14 +972,14 @@ defensa-otan-europa,salir-otan,bildu,0,estimada,,acuerdo A/B
 defensa-otan-europa,salir-otan,pnv,0,estimada,,acuerdo A/B
 defensa-otan-europa,salir-otan,bng,2,documentada,programa:bng-defensa-1,acuerdo A/B
 defensa-otan-europa,sustituir-otan-ue,pp,-2,documentada,programa:pp-defensa-2|programa:pp-defensa-7,acuerdo A/B
-defensa-otan-europa,sustituir-otan-ue,psoe,0,estimada,programa:psoe-defensa-3,"DUDOSO, revisar: árbitro (A=-1, B=1): Refuerza la defensa europea y PESCO, pero no propone sustituir la OTAN: ni a favor ni en contra."
+defensa-otan-europa,sustituir-otan-ue,psoe,0,estimada,programa:psoe-defensa-3,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Refuerza la defensa europea y PESCO, pero no propone sustituir la OTAN: ni a favor ni en contra."
 defensa-otan-europa,sustituir-otan-ue,vox,0,estimada,,acuerdo A/B
 defensa-otan-europa,sustituir-otan-ue,sumar,2,documentada,programa:sumar-defensa-5,acuerdo A/B
 defensa-otan-europa,sustituir-otan-ue,erc,0,estimada,,acuerdo A/B
 defensa-otan-europa,sustituir-otan-ue,junts,0,estimada,programa:junts-defensa-1|programa:junts-defensa-4,"diferencia leve (A=0, B=1): el más cercano a 0"
 defensa-otan-europa,sustituir-otan-ue,bildu,0,estimada,,acuerdo A/B
 defensa-otan-europa,sustituir-otan-ue,pnv,1,estimada,programa:pnv-defensa-1,acuerdo A/B
-defensa-otan-europa,sustituir-otan-ue,bng,-1,estimada,programa:bng-defensa-1,"DUDOSO, revisar: árbitro (A=-1, B=1): Defiende salir de la OTAN y disolverla, pero no propone defensa de la UE; rechaza alianzas militares, así que encaja mal."
+defensa-otan-europa,sustituir-otan-ue,bng,-1,estimada,programa:bng-defensa-1,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Defiende salir de la OTAN y disolverla, pero no propone defensa de la UE; rechaza alianzas militares, así que encaja mal."
 defensa-otan-europa,ejercito-ue-en-otan,pp,0,documentada,programa:pp-defensa-2|programa:pp-defensa-7,"diferencia leve (A=0, B=1): el más cercano a 0"
 defensa-otan-europa,ejercito-ue-en-otan,psoe,1,estimada,programa:psoe-defensa-3,acuerdo A/B
 defensa-otan-europa,ejercito-ue-en-otan,vox,0,estimada,,acuerdo A/B
@@ -1451,15 +1451,15 @@ sanidad-gestion-privada,ampliar-conciertos,bng,-2,documentada,programa:bng-sanid
 vivienda-okupacion,desalojo-rapido-general,pp,2,documentada,programa:pp-vivienda-5,acuerdo A/B
 vivienda-okupacion,desalojo-rapido-general,psoe,2,documentada,programa:psoe-vivienda-8,acuerdo A/B
 vivienda-okupacion,desalojo-rapido-general,vox,1,documentada,programa:vox-vivienda-1,"diferencia leve (A=2, B=1): el más cercano a 0"
-vivienda-okupacion,desalojo-rapido-general,sumar,-1,estimada,programa:sumar-vivienda-8,"DUDOSO, revisar: árbitro (A=-2, B=0): No trata la ocupación, pero prioriza vivienda alternativa frente a desahucios; se aleja del desalojo rápido general."
+vivienda-okupacion,desalojo-rapido-general,sumar,-1,estimada,programa:sumar-vivienda-8,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-2, B=0): No trata la ocupación, pero prioriza vivienda alternativa frente a desahucios; se aleja del desalojo rápido general."
 vivienda-okupacion,desalojo-rapido-general,erc,0,estimada,,acuerdo A/B
 vivienda-okupacion,desalojo-rapido-general,junts,-1,documentada,programa:junts-vivienda-4,acuerdo A/B
 vivienda-okupacion,desalojo-rapido-general,bildu,0,estimada,,acuerdo A/B
 vivienda-okupacion,desalojo-rapido-general,pnv,0,estimada,,acuerdo A/B
 vivienda-okupacion,desalojo-rapido-general,bng,0,estimada,,acuerdo A/B
-vivienda-okupacion,desalojo-rapido-acotado,pp,0,documentada,programa:pp-vivienda-5,"DUDOSO, revisar: árbitro (A=1, B=-1): Desalojo en 24 horas para toda ocupación: acelera como la respuesta, pero sin limitarlo a delito ni valorar vulnerabilidad."
-vivienda-okupacion,desalojo-rapido-acotado,psoe,0,documentada,programa:psoe-vivienda-8,"DUDOSO, revisar: árbitro (A=1, B=-1): Desalojo en 48 horas para ocupas ilegales, sin distinguir supuestos ni valorar vulnerabilidad: coincide en plazo, no en alcance."
-vivienda-okupacion,desalojo-rapido-acotado,vox,0,estimada,programa:vox-vivienda-1,"DUDOSO, revisar: árbitro (A=1, B=-1): Tolerancia cero con reformas penales y procesales, sin plazo concreto ni distinción de casos ni vulnerabilidad."
+vivienda-okupacion,desalojo-rapido-acotado,pp,1,documentada,programa:pp-vivienda-5,"revisado por el agente (2026-10-18): de 0 a 1, pide desalojos en 24 horas en general: la opción acotada va en su dirección, aunque limitada. Antes: árbitro (A=1, B=-1): Desalojo en 24 horas para toda ocupación: acelera como la respuesta, pero sin limitarlo a delito ni valorar vulnerabilidad."
+vivienda-okupacion,desalojo-rapido-acotado,psoe,1,documentada,programa:psoe-vivienda-8,"revisado por el agente (2026-10-18): de 0 a 1, pide desalojos en 48 horas de ocupas ilegales: la opción acotada va en su dirección, aunque limitada. Antes: árbitro (A=1, B=-1): Desalojo en 48 horas para ocupas ilegales, sin distinguir supuestos ni valorar vulnerabilidad: coincide en plazo, no en alcance."
+vivienda-okupacion,desalojo-rapido-acotado,vox,0,estimada,programa:vox-vivienda-1,"revisado por el agente (2026-10-18): confirmado. árbitro (A=1, B=-1): Tolerancia cero con reformas penales y procesales, sin plazo concreto ni distinción de casos ni vulnerabilidad."
 vivienda-okupacion,desalojo-rapido-acotado,sumar,0,estimada,programa:sumar-vivienda-8,"diferencia leve (A=-1, B=0): el más cercano a 0"
 vivienda-okupacion,desalojo-rapido-acotado,erc,0,estimada,,acuerdo A/B
 vivienda-okupacion,desalojo-rapido-acotado,junts,2,documentada,programa:junts-vivienda-4,acuerdo A/B
@@ -1617,7 +1617,7 @@ memoria-ley-amnistia-1977,derogar-amnistia,sumar,0,estimada,programa:sumar-memor
 memoria-ley-amnistia-1977,derogar-amnistia,erc,2,documentada,programa:erc-memoria-1|programa:erc-memoria-7,acuerdo A/B
 memoria-ley-amnistia-1977,derogar-amnistia,junts,0,estimada,programa:junts-memoria-2,"diferencia leve (A=0, B=1): el más cercano a 0"
 memoria-ley-amnistia-1977,derogar-amnistia,bildu,0,estimada,programa:bildu-memoria-1,"diferencia leve (A=0, B=1): el más cercano a 0"
-memoria-ley-amnistia-1977,derogar-amnistia,pnv,-1,estimada,programa:pnv-memoria-2|programa:pnv-memoria-5,"DUDOSO, revisar: árbitro (A=-1, B=1): Pide reformas para acceso a la justicia sin derogar la Amnistía; critica su interpretación judicial, no pide derogarla."
+memoria-ley-amnistia-1977,derogar-amnistia,pnv,-1,estimada,programa:pnv-memoria-2|programa:pnv-memoria-5,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Pide reformas para acceso a la justicia sin derogar la Amnistía; critica su interpretación judicial, no pide derogarla."
 memoria-ley-amnistia-1977,derogar-amnistia,bng,2,documentada,programa:bng-memoria-1,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-reformar,pp,0,estimada,programa:pp-memoria-1,"diferencia leve (A=-1, B=0): el más cercano a 0"
 memoria-ley-amnistia-1977,mantener-y-reformar,psoe,0,estimada,programa:psoe-memoria-1,acuerdo A/B
@@ -1633,7 +1633,7 @@ memoria-ley-amnistia-1977,mantener-y-desarrollar,psoe,2,documentada,programa:pso
 memoria-ley-amnistia-1977,mantener-y-desarrollar,vox,-2,documentada,programa:vox-memoria-1,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-desarrollar,sumar,2,documentada,programa:sumar-memoria-1,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-desarrollar,erc,-1,documentada,programa:erc-memoria-1|programa:erc-memoria-2,acuerdo A/B
-memoria-ley-amnistia-1977,mantener-y-desarrollar,junts,0,estimada,programa:junts-memoria-2,"DUDOSO, revisar: árbitro (A=-1, B=1): Critica la ley de memoria por mantener impunidad y quiere homologarla; no trata la Amnistía ni su desarrollo íntegro. Ambiguo."
+memoria-ley-amnistia-1977,mantener-y-desarrollar,junts,0,estimada,programa:junts-memoria-2,"revisado por el agente (2026-10-18): confirmado. árbitro (A=-1, B=1): Critica la ley de memoria por mantener impunidad y quiere homologarla; no trata la Amnistía ni su desarrollo íntegro. Ambiguo."
 memoria-ley-amnistia-1977,mantener-y-desarrollar,bildu,1,documentada,programa:bildu-memoria-1,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-desarrollar,pnv,1,documentada,programa:pnv-memoria-1,"diferencia leve (A=1, B=2): el más cercano a 0"
 memoria-ley-amnistia-1977,mantener-y-desarrollar,bng,-2,documentada,programa:bng-memoria-1|programa:bng-memoria-3,acuerdo A/B
@@ -1642,7 +1642,7 @@ memoria-ley-amnistia-1977,mantener-y-sustituir,psoe,-2,documentada,programa:psoe
 memoria-ley-amnistia-1977,mantener-y-sustituir,vox,2,documentada,programa:vox-memoria-1|programa:vox-memoria-2,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-sustituir,sumar,-2,documentada,programa:sumar-memoria-1,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-sustituir,erc,-2,documentada,programa:erc-memoria-1|programa:erc-memoria-2,acuerdo A/B
-memoria-ley-amnistia-1977,mantener-y-sustituir,junts,-1,estimada,programa:junts-memoria-2,"DUDOSO, revisar: árbitro (A=0, B=-2): Quiere homologar y reforzar la ley de memoria, no sustituirla por reconciliación; no lo dice expresamente."
+memoria-ley-amnistia-1977,mantener-y-sustituir,junts,-1,estimada,programa:junts-memoria-2,"revisado por el agente (2026-10-18): confirmado. árbitro (A=0, B=-2): Quiere homologar y reforzar la ley de memoria, no sustituirla por reconciliación; no lo dice expresamente."
 memoria-ley-amnistia-1977,mantener-y-sustituir,bildu,-2,documentada,programa:bildu-memoria-1,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-sustituir,pnv,-2,documentada,programa:pnv-memoria-1,acuerdo A/B
 memoria-ley-amnistia-1977,mantener-y-sustituir,bng,-2,documentada,programa:bng-memoria-1|programa:bng-memoria-3,acuerdo A/B
