@@ -203,7 +203,10 @@ the consumer remains TODO and response collection remains disabled.
 Use `SiteUrl` to visit the frontend. Browser testing can be done later as agreed;
 no live deployment or IAM changes were made while preparing these files.
 
-If OIDC assumption fails, compare the actual token subject, configured audience,
-role ARN and environment branch restrictions. Do not print the token itself. If
+If OIDC assumption fails, the workflow's **Show OIDC trust claims** step prints only
+the issuer, audience, subject, role ARN and workflow reference. Compare its subject
+exactly with the role trust policy, including any immutable IDs or custom claims;
+also check the provider ARN's account and the audience. It never prints the token.
+Do not replace the subject with a wildcard to diagnose a mismatch. If
 assumption succeeds but deployment/upload fails, inspect the failed AWS action and
 resource in the log and compare it with the permissions from step 5.
