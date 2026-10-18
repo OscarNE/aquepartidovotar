@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { AnswerDebug } from './AnswerDebug'
 
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 10 | 30 | 50
@@ -20,7 +21,7 @@ export const TESTS: { id: TestId; title: string; shortTitle: string; description
 
 export const QUIZ_LENGTHS: QuizLength[] = [10, 30, 50]
 
-type Party = {
+export type Party = {
   id: string
   name: string
   shortName: string
@@ -28,10 +29,25 @@ type Party = {
   description: string
 }
 
-type QuizAnswer = {
+export type EvidenceSource = {
+  type: 'vote' | 'program' | 'statement' | 'other'
+  title: string
+  url: string
+  date?: string
+  vote?: 'yes' | 'no' | 'abstain'
+  quote?: string
+}
+
+export type Evidence = {
+  confidence: 'documented' | 'estimated'
+  sources: EvidenceSource[]
+}
+
+export type QuizAnswer = {
   id: string
   label: string
   effects: Record<string, number>
+  evidence?: Record<string, Evidence>
 }
 
 type Question = {
@@ -138,6 +154,7 @@ export function QuizExperience({ test, length, onExit }: {
   }
 
   const question = questions[currentIndex]
+  const debugOn = import.meta.env.DEV && debugEnabled
   const selectedAnswer = answers[question.id]
   const progress = ((currentIndex + 1) / questions.length) * 100
 
@@ -214,6 +231,7 @@ export function QuizExperience({ test, length, onExit }: {
       <div className="question-copy">
         <h1>{question.prompt}</h1>
         {question.context && <p>{question.context}</p>}
+        {debugOn && <code className="debug-id">{question.id} · nivel {question.level ?? '—'}</code>}
       </div>
 
       {import.meta.env.DEV && (
@@ -229,32 +247,20 @@ export function QuizExperience({ test, length, onExit }: {
 
       <div className="answer-list" role="radiogroup" aria-label="Elige una respuesta">
         {question.answers.map((answer, index) => (
-          <button
-            className={selectedAnswer === answer.id ? 'answer selected' : 'answer'}
-            key={answer.id}
-            type="button"
-            role="radio"
-            aria-checked={selectedAnswer === answer.id}
-            onClick={() => setAnswers((current) => ({ ...current, [question.id]: answer.id }))}
-          >
-            <span className="answer-key" aria-hidden="true">{String.fromCharCode(65 + index)}</span>
-            <span className="answer-content">
+          <div className="answer-item" key={answer.id}>
+            <button
+              className={selectedAnswer === answer.id ? 'answer selected' : 'answer'}
+              type="button"
+              role="radio"
+              aria-checked={selectedAnswer === answer.id}
+              onClick={() => setAnswers((current) => ({ ...current, [question.id]: answer.id }))}
+            >
+              <span className="answer-key" aria-hidden="true">{String.fromCharCode(65 + index)}</span>
               <span>{answer.label}</span>
-              {import.meta.env.DEV && debugEnabled && (
-                <span className="answer-scores">
-                  {data.parties.map((party) => {
-                    const score = answer.effects[party.id] ?? 0
-                    return (
-                      <span className="answer-score" key={party.id} title={party.name}>
-                        {party.shortName}: {score > 0 ? `+${score}` : score}
-                      </span>
-                    )
-                  })}
-                </span>
-              )}
-            </span>
-            <i aria-hidden="true" />
-          </button>
+              <i aria-hidden="true" />
+            </button>
+            {debugOn && <AnswerDebug key={`${question.id}:${answer.id}`} answer={answer} parties={data.parties} />}
+          </div>
         ))}
       </div>
 
