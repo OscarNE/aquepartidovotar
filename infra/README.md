@@ -3,7 +3,8 @@
 Aplicación CDK v2 en TypeScript estricto, con dos stacks independientes:
 
 - **`Aqpv-<stage>-Frontend`**: S3 privado, CloudFront con OAC, HTTPS y cabeceras de
-  seguridad. Publica el contenido de `dist/` e invalida la caché al desplegar.
+  seguridad. El script de despliegue publica `dist/` e invalida la caché después
+  del despliegue CDK.
 - **`Aqpv-<stage>-Backend`**: SQS Standard, DLQ, bucket privado para respuestas,
   alarmas de antigüedad y DLQ, y una HTTP API con integración directa de
   `POST /submissions` a SQS, sin endpoint habilitado ni stage. No recoge respuestas
@@ -11,8 +12,7 @@ Aplicación CDK v2 en TypeScript estricto, con dos stacks independientes:
 
 El consumidor Lambda queda como **TODO**: aún no se decide entre código empaquetado
 y una imagen. No hay contenedor de ejemplo ni una función que descarte mensajes.
-Las Lambdas que CDK genera para publicar assets del frontend son proveedores del
-despliegue, no el consumidor de respuestas.
+La publicación del frontend no crea Lambdas auxiliares.
 
 `infra/` es un proyecto pnpm independiente: tiene su propio `package.json`,
 `pnpm-lock.yaml`, `pnpm-workspace.yaml` y `.nvmrc`. No forma parte del workspace de
@@ -65,8 +65,8 @@ pnpm check
 
 `pnpm check` en la raíz construye `dist/`. Dentro de `infra/`, compila, ejecuta
 tests de las plantillas y sintetiza en `infra/cdk.out/`, sin desplegar recursos ni
-consultar AWS. Los tests usan una web temporal y no necesitan `dist/`; la síntesis
-de la aplicación sí lo necesita. No se usan Docker ni una imagen del backend.
+consultar AWS. Ni los tests ni la síntesis necesitan `dist/`; la publicación de la
+web sí. No se usan Docker ni una imagen del backend.
 
 Ejemplo de síntesis para España y una cuenta explícita, desde `infra/`:
 
@@ -74,23 +74,22 @@ Ejemplo de síntesis para España y una cuenta explícita, desde `infra/`:
 pnpm synth -c account=123456789012 -c region=eu-south-2 -c stage=prod
 ```
 
-## Despliegue, cuando se configure el acceso
+## Despliegue local o desde GitHub
 
-Los siguientes comandos modifican AWS; no se ejecutan como parte de `check`.
-Configurar primero las credenciales o un perfil que asuma el futuro rol de
-despliegue. CDK usa el sintetizador y los roles estándar de bootstrap; no crea la
-relación de confianza del futuro rol de CI. Ese rol necesitará los permisos para
-asumir los roles de CDK adecuados. `--role-arn` puede seleccionar el rol de ejecución
-de CloudFormation; no sustituye la configuración de credenciales del CLI.
+El workflow construye sin acceso AWS y después asume el rol existente por OIDC,
+despliega CDK y sube la web a S3. Configuración de confianza, permisos, variables,
+bootstrap y costes en [Despliegue](../docs/deployment.md).
 
-Ejemplo desde la raíz con un perfil ya configurado (sustituir la cuenta):
+Con las dependencias de ambos proyectos instaladas y un perfil ya configurado,
+desde la raíz (estos comandos de despliegue modifican AWS):
 
 ```sh
-pnpm check
-cd infra
-pnpm cdk bootstrap aws://123456789012/eu-west-1 --profile aqpv-deploy
-pnpm cdk diff --all --profile aqpv-deploy -c account=123456789012 -c region=eu-west-1 -c stage=prod
-pnpm cdk deploy --all --profile aqpv-deploy -c account=123456789012 -c region=eu-west-1 -c stage=prod
+export AWS_ACCOUNT_ID=123456789012
+export AWS_REGION=eu-west-1
+export DEPLOY_STAGE=prod
+bash infra/scripts/build.sh
+export AWS_PROFILE=aqpv-deploy
+bash infra/scripts/deploy.sh
 ```
 
 No hace falta bootstrap en Virginia para el despliegue inicial. Los outputs indican

@@ -1,0 +1,107 @@
+import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join, resolve } from 'node:path'
+import { test } from 'node:test'
+
+function deployFixture(overrides: NodeJS.ProcessEnv = {}, targetAccount = '123456789012') {
+  const directory = mkdtempSync(join(tmpdir(), 'aqpv-deployment-'))
+  try {
+    const infra = join(directory, 'infra')
+    mkdirSync(join(infra, 'cdk.out'), { recursive: true })
+    mkdirSync(join(directory, 'dist/assets'), { recursive: true })
+    mkdirSync(join(directory, 'bin'))
+    cpSync(resolve(__dirname, '../../scripts'), join(infra, 'scripts'), { recursive: true })
+    writeFileSync(join(directory, 'dist/index.html'), '<title>Test</title>')
+    writeFileSync(join(directory, 'dist/assets/app.hash.js'), '')
+    writeFileSync(join(infra, 'cdk.out/release-target.json'), JSON.stringify({
+      account: targetAccount, region: 'eu-west-1', stage: 'prod',
+    }))
+    writeFileSync(join(infra, 'cdk.out/manifest.json'), JSON.stringify({
+      artifacts: Object.fromEntries(['Frontend', 'Backend'].map((name) => [
+        `Aqpv-prod-${name}`, { type: 'aws:cloudformation:stack', environment: 'aws://123456789012/eu-west-1' },
+      ])),
+    }))
+    const outputs = join(directory, 'mock-outputs.json')
+    writeFileSync(outputs, JSON.stringify({
+      'Aqpv-prod-Frontend': {
+        SiteBucketName: overrides.MOCK_MISSING_BUCKET ? undefined : 'test-site-bucket',
+        DistributionId: 'E123EXAMPLE',
+      },
+    }))
+    writeFileSync(join(directory, 'bin/pnpm'), `#!/usr/bin/env bash
+set -euo pipefail
+printf 'pnpm:%s\\n' "$*" >> "$COMMAND_LOG"
+if [[ "\${MOCK_CDK_FAIL:-}" == 1 ]]; then exit 1; fi
+cp "$MOCK_OUTPUTS" cdk.out/outputs.json
+`, { mode: 0o755 })
+    writeFileSync(join(directory, 'bin/aws'), `#!/usr/bin/env bash
+set -euo pipefail
+printf 'aws:%s\\n' "$*" >> "$COMMAND_LOG"
+case "$1 $2" in
+  'sts get-caller-identity') echo "\${MOCK_ACCOUNT:-123456789012}" ;;
+  'cloudfront create-invalidation') echo 'I123EXAMPLE' ;;
+  's3 sync') if [[ "\${MOCK_UPLOAD_FAIL:-}" == 1 ]]; then exit 1; fi ;;
+esac
+`, { mode: 0o755 })
+    const log = join(directory, 'commands.log')
+    writeFileSync(log, '')
+    const result = spawnSync('bash', [join(infra, 'scripts/deploy.sh')], {
+      env: {
+        ...process.env,
+        AWS_ACCOUNT_ID: '123456789012', AWS_REGION: 'eu-west-1', DEPLOY_STAGE: 'prod',
+        PATH: `${join(directory, 'bin')}:${process.env.PATH}`,
+        COMMAND_LOG: log, MOCK_OUTPUTS: outputs, ...overrides,
+      },
+      encoding: 'utf8',
+    })
+    return { status: result.status, log: readFileSync(log, 'utf8'), stderr: result.stderr }
+  } finally {
+    rmSync(directory, { recursive: true, force: true })
+  }
+}
+
+test('deployment uses the built assembly, publishes HTML last and waits for invalidation', () => {
+  const result = deployFixture()
+  assert.equal(result.status, 0, result.stderr)
+  const commands = result.log.trim().split('\n')
+  assert.match(commands[0] ?? '', /^aws:sts get-caller-identity/)
+  assert.match(commands[1] ?? '', /^pnpm:exec cdk --app cdk.out deploy --all/)
+  assert.match(commands[2] ?? '', /s3 sync .*dist\/assets\/ s3:\/\/test-site-bucket\/assets\//)
+  assert.match(commands[3] ?? '', /--exclude assets\/\* --exclude index.html/)
+  assert.match(commands[4] ?? '', /s3 cp .*index.html s3:\/\/test-site-bucket\/index.html/)
+  assert.match(commands[5] ?? '', /cloudfront create-invalidation/)
+  assert.match(commands[6] ?? '', /cloudfront wait invalidation-completed/)
+  assert.doesNotMatch(result.log, /--delete/)
+})
+
+test('deployment stops before AWS access when build and deploy destinations differ', () => {
+  const result = deployFixture({}, '999999999999')
+  assert.notEqual(result.status, 0)
+  assert.equal(result.log, '')
+})
+
+test('deployment stops before CDK when credentials belong to another account', () => {
+  const result = deployFixture({ MOCK_ACCOUNT: '999999999999' })
+  assert.notEqual(result.status, 0)
+  assert.doesNotMatch(result.log, /pnpm:|s3 |cloudfront /)
+})
+
+test('failed CDK deployment never publishes frontend files', () => {
+  const result = deployFixture({ MOCK_CDK_FAIL: '1' })
+  assert.notEqual(result.status, 0)
+  assert.doesNotMatch(result.log, /s3 |cloudfront /)
+})
+
+test('failed asset upload never replaces the entrypoint or invalidates CloudFront', () => {
+  const result = deployFixture({ MOCK_UPLOAD_FAIL: '1' })
+  assert.notEqual(result.status, 0)
+  assert.doesNotMatch(result.log, /s3 cp |cloudfront /)
+})
+
+test('missing CDK output stops publication', () => {
+  const result = deployFixture({ MOCK_MISSING_BUCKET: '1' })
+  assert.notEqual(result.status, 0)
+  assert.doesNotMatch(result.log, /s3 |cloudfront /)
+})

@@ -1,17 +1,10 @@
 import assert from 'node:assert/strict'
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
-import { tmpdir } from 'node:os'
-import { join } from 'node:path'
-import { after, test } from 'node:test'
+import { test } from 'node:test'
 import { App } from 'aws-cdk-lib'
 import { Match, Template } from 'aws-cdk-lib/assertions'
 import { BackendStack } from '../lib/backend-stack'
 import { readConfig } from '../lib/config'
 import { FrontendStack } from '../lib/frontend-stack'
-
-const siteDirectory = mkdtempSync(join(tmpdir(), 'aqpv-infra-test-'))
-writeFileSync(join(siteDirectory, 'index.html'), '<!doctype html><title>Fixture</title>')
-after(() => rmSync(siteDirectory, { recursive: true, force: true }))
 
 test('configuration supports offline synthesis, account overrides and Spain', () => {
   assert.deepEqual(readConfig(() => undefined, {}), {
@@ -83,7 +76,7 @@ test('unfinished backend cannot receive or acknowledge submissions', () => {
 })
 
 test('frontend uses private S3, signed OAC, HTTPS and distinct cache policies', () => {
-  const template = Template.fromStack(new FrontendStack(new App(), 'Frontend', { siteDirectory }))
+  const template = Template.fromStack(new FrontendStack(new App(), 'Frontend', {}))
   template.hasResourceProperties('AWS::S3::Bucket', {
     PublicAccessBlockConfiguration: {
       BlockPublicAcls: true, BlockPublicPolicy: true, IgnorePublicAcls: true, RestrictPublicBuckets: true,
@@ -111,15 +104,15 @@ test('frontend uses private S3, signed OAC, HTTPS and distinct cache policies', 
       CacheBehaviors: Match.arrayWith([Match.objectLike({ PathPattern: '/assets/*' })]),
     }),
   })
-  template.hasResourceProperties('Custom::CDKBucketDeployment', {
-    Prune: false, RetainOnDelete: true, DistributionPaths: ['/*'],
-  })
+  // Publishing happens after CDK in the release script, without a deployment Lambda.
+  template.resourceCountIs('Custom::CDKBucketDeployment', 0)
+  template.resourceCountIs('AWS::Lambda::Function', 0)
 })
 
 test('a European frontend stack can attach an existing global WAF ACL', () => {
   const webAclArn = 'arn:aws:wafv2:us-east-1:123456789012:global/webacl/aqpv/00000000-0000-0000-0000-000000000000'
   const template = Template.fromStack(new FrontendStack(new App(), 'Frontend', {
-    siteDirectory, env: { account: '123456789012', region: 'eu-south-2' }, webAclArn,
+    env: { account: '123456789012', region: 'eu-south-2' }, webAclArn,
   }))
   template.hasResourceProperties('AWS::CloudFront::Distribution', {
     DistributionConfig: Match.objectLike({ WebACLId: webAclArn }),

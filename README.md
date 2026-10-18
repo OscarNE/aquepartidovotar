@@ -50,3 +50,7 @@ separados de frontend y backend, cuenta y región configurables. El consumidor
 Lambda queda pendiente y la recogida de respuestas está deshabilitada.
 Es un proyecto pnpm independiente: sus dependencias se instalan desde `infra/`
 con `pnpm install --frozen-lockfile`.
+
+El [workflow de despliegue](.github/workflows/deploy.yml) usa OIDC para asumir el
+rol AWS existente con credenciales temporales. Configuración y ejecución de los
+mismos pasos localmente en [docs/deployment.md](docs/deployment.md).

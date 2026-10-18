@@ -2,11 +2,9 @@ import { Duration, CfnOutput, RemovalPolicy, Stack, type StackProps } from 'aws-
 import * as cloudfront from 'aws-cdk-lib/aws-cloudfront'
 import * as origins from 'aws-cdk-lib/aws-cloudfront-origins'
 import * as s3 from 'aws-cdk-lib/aws-s3'
-import * as deployment from 'aws-cdk-lib/aws-s3-deployment'
 import type { Construct } from 'constructs'
 
 export interface FrontendStackProps extends StackProps {
-  readonly siteDirectory: string
   readonly webAclArn?: string
 }
 
@@ -61,17 +59,6 @@ export class FrontendStack extends Stack {
           compress: true,
         },
       },
-    })
-
-    new deployment.BucketDeployment(this, 'DeploySite', {
-      sources: [deployment.Source.asset(props.siteDirectory)],
-      destinationBucket: bucket,
-      distribution,
-      distributionPaths: ['/*'],
-      cacheControl: [deployment.CacheControl.fromString('public, max-age=0, must-revalidate')],
-      // Keep old hashed assets available for browsers running a previous release.
-      prune: false,
-      retainOnDelete: true,
     })
 
     new CfnOutput(this, 'SiteUrl', { value: `https://${distribution.distributionDomainName}` })
