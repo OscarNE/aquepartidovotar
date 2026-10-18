@@ -142,9 +142,11 @@ valor. Estado a 2026-10-17:
 | `afiliacion.csv` | El agente: fechas del dataset de diputados, fuente de prensa buscada por él | El criterio (los votos de Podemos, aparte de los de Sumar) |
 | `alias_diputados.csv` | El agente (un caso evidente en los datos) | No |
 | `tests/votaciones/preguntas/*.toml` | 77: 30 del flujo anterior (Opus) y 46 del actual (Sonnet, `aqpv llm preguntas`), generadas, puntuadas y reformuladas por LLM; la del aborto, reescrita a mano por el agente. No todas están en el test: lo decide `seleccion.csv` | Las 30 primeras, en bloque; ninguna editada aún. Las 46 nuevas, no |
-| `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-18, ya con asuntos): 50 en 20 temas | El criterio (round robin, listones, variedad de asuntos); la lista, no |
+| `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-18, con el banco regenerado y asuntos): 50 en 20 temas | El criterio (round robin, listones, variedad de asuntos); la lista, no |
 | `tests/votaciones/efectos.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos`): 1.070 de las 31 primeras y los de las 34 nuevas | Adoptados en bloque; las marcadas `DUDOSO` sin revisar |
-| `tests/*/test.toml` | Títulos y descripciones, propuestos por el agente | No |
+| `tests/*/test.toml` | Títulos, descripciones y `partidos_fuera` (Podemos en programas), propuestos por el agente | No |
+| `programas.csv` | El agente: URLs de los programas de 2023 buscadas por él (PSOE y Junts, copias en prensa) | No |
+| `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline (2026-10-18): posiciones con cita verificada, 80 candidatas, 50 elegidas, 1.710 efectos por doble codificación (24 `DUDOSO`) | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
 
 **Pendiente de revisión humana**, por orden de impacto: las 10 primeras de

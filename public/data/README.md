@@ -36,7 +36,7 @@ never these files):
 | File | Test | Evidence |
 |---|---|---|
 | `quiz-votaciones.json` | "Según lo que han votado" | How each party voted in the Congreso |
-| `quiz-programas.json` | "Según sus programas" | Each party's election manifesto (not generated yet) |
+| `quiz-programas.json` | "Según sus programas" | Each party's 2023 election manifesto; Podemos is not in it (no manifesto of its own) |
 
 A test with no questions yet has no file. `quiz.json` is the previous single-test
 file, kept until the UI reads the new ones; it will then be removed.
@@ -76,7 +76,9 @@ party scores as it does:
 - `confidence`: `documented` (needs at least one source) or `estimated` (no explicit
   source; the UI should say so).
 - `sources[].type`: `vote`, `program`, `statement` or `other`; `title` and `url` are
-  required, `date`, `vote` (`yes`/`no`/`abstain`) and `quote` optional.
+  required, `date`, `vote` (`yes`/`no`/`abstain`) and `quote` optional. A `program`
+  source links to the manifesto PDF at the page (`#page=N`) and carries the literal
+  `quote`, in the manifesto's language (Catalan for ERC and Junts, Galician for BNG).
 
 The validator checks this shape when present; the UI does not use it yet.
 

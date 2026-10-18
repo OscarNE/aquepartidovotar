@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox proponen una prueba de acceso común o única para todo el territorio nacional; PNV defiende que se respete su modelo propio de EBAU y las competencias autonómicas en estas pruebas.
+
+id = "educacion-acceso-universidad"
+tema = "educacion"
+texto = "¿Quién debería establecer y organizar la prueba de acceso a la universidad?"
+contexto = "La prueba de acceso a la universidad se organiza actualmente en cada comunidad autónoma. Los programas de los partidos proponen mantener esa organización, unificarla o combinar ambas."
+propuestas = ["pp-educacion-5", "vox-educacion-3", "pnv-educacion-2"]
+
+[[respuestas]]
+id = "unica-estatal"
+texto = "Una prueba única, con el mismo contenido y organización estatal en todo el territorio."
+
+[[respuestas]]
+id = "comun-con-parte-autonomica"
+texto = "Una prueba común en lo esencial, con una parte propia que fije cada comunidad."
+
+[[respuestas]]
+id = "autonomica"
+texto = "Una prueba que diseñe y organice cada comunidad con sus propias competencias."

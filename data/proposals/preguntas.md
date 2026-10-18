@@ -4,48 +4,95 @@ Generado por `aqpv llm preguntas`; no editar. Para usar una: `aqpv adopt <id>`.
 
 ## Bioética
 
-### `bioetica-crioconservacion-ovocitos` ✏️ reformulada (2)
+### `bioetica-aborto-objecion` ✏️ reformulada (1)
 
-**¿Qué debería hacer el Congreso ante una propuesta de modificar la regulación de la crioconservación de ovocitos (congelación de óvulos)?**
+**¿Cómo debería regularse la objeción de conciencia del personal sanitario en la interrupción voluntaria del embarazo?**
 
-_La crioconservación de ovocitos es la técnica que permite conservar óvulos congelados para usarlos más adelante. El Congreso votó si iniciaba la tramitación de una proposición de ley para modificar su regulación; esa votación no fijaba el contenido final de la reforma, que se concretaría durante el trámite parlamentario._
+_La ley reconoce al personal sanitario el derecho a la objeción de conciencia en la interrupción voluntaria del embarazo. Se debate si esa objeción necesita más desarrollo normativo y en qué sentido._
 
-- `tramitar-ya`: Iniciar la tramitación ahora y decidir el contenido durante el debate parlamentario
-- `tramitar-tras-concretar`: Iniciar la tramitación solo cuando estén definidos los cambios concretos que se proponen
-- `no-tramitar`: No iniciar la tramitación de ninguna reforma de esta regulación
+- `protocolo`: Aprobar un protocolo que fije cómo se ejerce la objeción y cómo se organiza la prestación en la sanidad pública.
+- `sin-cambios`: Mantener la regulación actual de la objeción, sin añadir un protocolo nuevo.
+- `mas-objecion`: Ampliar las garantías de quienes objetan, sin nuevas obligaciones de organización para la sanidad pública.
 
-Por qué: En la votación para tramitar la proposición socialista sobre crioconservación de ovocitos votan sí PSOE, PP, Sumar, Podemos, ERC, PNV, Bildu y BNG; Junts se abstiene y Vox vota no. La pregunta separa a quienes aceptan abrir el trámite, a quien se abstiene (representado por la opción de esperar a concretar los cambios) y a quien lo rechaza.
+Por qué: En la PNL que pedía culminar el protocolo de personas objetoras, PSOE, Sumar, Podemos, ERC, Bildu, BNG, PNV y Junts votaron sí, el PP se abstuvo y Vox votó no. La pregunta recoge la división entre desarrollar ese protocolo, no desarrollarlo y mantener la regulación actual, o reforzar la objeción.
 
-Cambios tras la revisión: Reformulé la pregunta como abierta sobre qué debe hacer el Congreso, puse las tres respuestas en el mismo eje (momento de iniciar el trámite) con igual extensión y tono, y quité el 'mantener la regulación actual' para que 'no tramitar' no se presente como statu quo.
+Cambios tras la revisión: Pregunta abierta y neutral que ya no presupone «garantizar» el acceso; tres respuestas sobre un mismo eje (regulación de la objeción), con extensión similar, sin jerga y sin el cambio de asunto hacia el apoyo a la maternidad.
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. La pregunta es procedimental (tramitar o no) y no sobre qué postura tiene el votante sobre la crioconservación; no se sabe qué se reformaría (ampliar, restringir), así que votar 'tramitar' no expresa una postura de fondo. El contexto usa 'votó' en pasado, algo confuso. Faltan opciones de fondo y 'tramitar-ya' y 'tramitar-tras-concretar' se parecen para un ciudadano. Tema de nicho para el votante medio.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s173-20260421-v002 | Permitir que el Congreso debata la proposición de ley del PSOE para modificar la regulación sobre la crioconservación de ovocitos. | sí | sí | no | sí | sí | sí | abs | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `bioetica-objecion-conciencia-sanitarios`
-
-**Cuando un profesional sanitario del sistema público se niega a practicar un aborto por motivos de conciencia, ¿qué debería hacerse?**
-
-_Se trata de equilibrar la libertad de conciencia del personal sanitario con la garantía de que la prestación esté disponible en la sanidad pública._
-
-- `protocolo-estricto`: Fijar un protocolo estatal que regule la objeción y obligue a la sanidad pública a garantizar la prestación
-- `protocolo-flexible`: Mantener la objeción con una regulación básica, y que cada servicio de salud organice cómo cubrir la prestación
-- `objecion-amplia`: Proteger la objeción de conciencia sin protocolos añadidos, aunque la prestación quede sin cubrir en algunos centros
-- `sin-prestacion`: Que la sanidad pública no ofrezca el aborto, por lo que la objeción dejaría de ser necesaria
-
-Por qué: En la PNL socialista sobre salud sexual y reproductiva, que pide completar el protocolo de objeción de conciencia, votan sí PSOE, Sumar, Podemos, ERC, Junts, PNV, Bildu y BNG; el PP se abstiene y Vox vota no.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las opciones 1 y 2 usan vocabulario algo técnico (protocolo, servicio de salud) y difieren por un matiz competencial; la primera es más larga y la opción 'sin prestación' va más allá de la objeción, desplazando el asunto. Convendría equilibrar longitud y redacción.
+Nota: claridad 3, neutralidad 4, relevancia 3, respuestas mal. Falta una opción de restringir la objeción (p. ej. limitarla o registro más estricto); el abanico es asimétrico. «Protocolo» y «garantías» son jerga poco clara y «sin cambios» vs «más objeción» se solapan en parte. Pregunta algo técnica.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s079-20241121-v025 | Votar sí implica apoyar que el Gobierno siga desarrollando políticas de igualdad de género centradas en los derechos sexuales y reproductivos, que complete el protocolo de objeción de conciencia en la Ley del aborto para garantizar el acceso en el sistema público, y que rechace públicamente los planteamientos y asociaciones contrarias a la interrupción voluntaria del embarazo. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `bioetica-educacion-sexual` ✏️ reformulada (2)
+
+**¿Qué papel deberían tener los centros educativos en la educación sexual del alumnado y qué margen deberían tener las familias?**
+
+_En febrero de 2026 el Congreso rechazó una proposición no de ley que pedía garantizar el derecho a la educación sexual integral en los centros educativos, según la ley de salud sexual y reproductiva de 2023. El debate gira en torno a si los centros deben impartirla, con qué contenidos y qué decisión corresponde a las familias._
+
+- `obligatoria-todos`: Los centros la imparten a todo el alumnado como materia obligatoria, sin exenciones.
+- `centros-exencion`: Los centros la imparten y las familias pueden pedir que su hijo no la curse.
+- `centros-autorizacion`: Los centros la ofrecen solo si las familias la autorizan de forma expresa.
+- `centros-basica`: Los centros imparten solo nociones básicas de biología y prevención sanitaria.
+- `solo-familias`: Corresponde a las familias y los centros no la imparten.
+
+Por qué: En la votación sobre garantizar la educación sexual integral en los centros, PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron sí, mientras que PP, Vox, Junts y PNV votaron no. La pregunta recoge esa división entre quienes apoyan garantizarla en los centros y quienes la rechazan.
+
+Cambios tras la revisión: Aclaro el contexto sobre la proposición y su resultado, añado a la pregunta el margen de las familias, igualo la extensión de las respuestas y añado una opción de autorización expresa de las familias distinta de la exención.
+
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Tema ubicado en bioética pero es educación; la pregunta doble (papel de centros y margen de familias) es algo densa; las respuestas intermedias (exención, autorización, solo biología) son parecidas para un votante; 'sin exenciones' y 'nociones básicas' tienen matices desiguales; el contexto menciona un rechazo parlamentario que puede orientar.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s164-20260226-v001 | Significa apoyar que se garantice de forma efectiva el derecho a la educación sexual integral en los centros educativos, conforme a la ley de salud sexual y reproductiva. | no | sí | no | sí | sí | sí | no | sí | no | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `bioetica-instrucciones-previas` ✅ adoptada
+
+**¿Debería aprobarse una ley estatal específica sobre las instrucciones previas (voluntades anticipadas) en la atención sanitaria?**
+
+_Las instrucciones previas permiten dejar por escrito qué tratamientos se desean o rechazan si más adelante no se puede decidir._
+
+- `ley-nueva`: Sí, una ley nueva que regule este derecho de forma uniforme.
+- `normas-actuales`: No, basta con las normas ya existentes.
+- `autonomicas`: Debería regularse sobre todo en cada comunidad autónoma, no con una ley estatal.
+- `sin-opinion`: No tengo una opinión formada sobre este asunto.
+
+Por qué: Ley sobre instrucciones previas: PSOE, Sumar, Podemos, ERC, Bildu y BNG sí; PP, Vox, Junts y PNV no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s083-20241210-v002 | Votar sí supone iniciar la tramitación de una ley que regula el derecho de las personas a otorgar instrucciones previas sobre su atención sanitaria. | no | sí | no | sí | sí | sí | no | sí | no | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `bioetica-muerte-digna` ✏️ reformulada (2)
+
+**¿Qué debería hacer el Congreso con la regulación de la ayuda para morir?**
+
+_El Congreso ha votado iniciar la tramitación de una proposición de ley del Parlamento de Cataluña relacionada con el derecho a morir dignamente. Hay posturas distintas sobre si esta regulación debe cambiar y en qué sentido._
+
+- `ampliar`: Ampliar los supuestos en que se puede recibir la ayuda para morir.
+- `mantener`: Mantener la regulación actual sin introducir cambios.
+- `restringir`: Restringir los supuestos en que se puede recibir la ayuda para morir.
+- `derogar`: Eliminar la regulación y prohibir la ayuda para morir.
+
+Por qué: En la votación para iniciar la tramitación de la proposición de ley catalana sobre el derecho a morir dignamente, PSOE, Sumar, Podemos, ERC, Junts, PNV, Bildu y BNG votaron sí, y PP y Vox votaron no. La pregunta separa a quienes están dispuestos a abrir el debate sobre esta regulación de quienes se oponen.
+
+Cambios tras la revisión: Quito del contexto el dato procesal, separo cada respuesta en una sola medida sobre el alcance de la regulación (ampliar, mantener, restringir, eliminar) con redacción y extensión similares, y retiro la referencia a enfermedad grave para no fijar premisas.
+
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. El contexto es técnico y específico (proposición de ley del Parlamento de Cataluña) y no explica qué regula hoy la ley de eutanasia; la pregunta y el contexto no encajan del todo (trámite concreto frente a postura general). Hay que quitar la referencia al trámite o explicar la regulación actual. 'Derecho a morir dignamente' es una expresión con carga de un bando. Falta una opción intermedia clara, y 'restringir' y 'prohibir' son bastante distintas, así que se distinguen bien.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s185-20260611-v042 | Iniciar la tramitación de la proposición de ley catalana que modifica disposiciones procesales relacionadas con el derecho a morir dignamente. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `bioetica-politicas-igualdad-salud-reproductiva` ✏️ reformulada (2)
 
@@ -70,28 +117,6 @@ Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Pregunta doble (a
 | leg15-s164-20260226-v001 | Significa apoyar que se garantice de forma efectiva el derecho a la educación sexual integral en los centros educativos, conforme a la ley de salud sexual y reproductiva. | no | sí | no | sí | sí | sí | no | sí | no | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `bioetica-politicas-publicas-salud-reproductiva` ✏️ reformulada (2)
-
-**¿Qué debería hacer el Estado en relación con el acceso a la interrupción voluntaria del embarazo en la sanidad pública?**
-
-_El Congreso votó una proposición no de ley que instaba al Gobierno a completar el protocolo de objeción de conciencia previsto en la ley de salud sexual y reproductiva y de la interrupción voluntaria del embarazo._
-
-- `desarrollar-garantias`: Desarrollar la ley con un protocolo de objeción de conciencia que asegure el acceso en la sanidad pública
-- `mantener-ley`: Mantener la ley como está, sin aprobar protocolos ni medidas adicionales de desarrollo
-- `restringir-ley`: Reformar la ley para reducir los supuestos permitidos y ampliar la objeción de conciencia
-
-Por qué: En la PNL sobre igualdad y salud sexual y reproductiva, que incluía completar el protocolo de objeción de conciencia, votan sí PSOE, Sumar, Podemos, ERC, Bildu, BNG, Junts y PNV; el PP se abstiene y Vox vota no. Captura la división entre quienes apoyan desarrollar la ley, la abstención del PP y el rechazo de Vox.
-
-Cambios tras la revisión: Separo el aborto de la educación sexual y dejo solo el acceso a la interrupción del embarazo, con respuestas del mismo largo y sin solapes, que incluyen la postura restrictiva; el contexto ya no sugiere una premisa.
-
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Pregunta vaga y contexto técnico (proposición no de ley, protocolo de objeción). Respuestas asimétricas: la primera mezcla protocolo y garantía de acceso, la tercera mezcla restringir supuestos y ampliar objeción; faltan posturas como ampliar el derecho/despenalizar del todo o prohibir el aborto, y 'mantener sin protocolos' parece un sesgo de formulación.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s079-20241121-v025 | Votar sí implica apoyar que el Gobierno siga desarrollando políticas de igualdad de género centradas en los derechos sexuales y reproductivos, que complete el protocolo de objeción de conciencia en la Ley del aborto para garantizar el acceso en el sistema público, y que rechace públicamente los planteamientos y asociaciones contrarias a la interrupción voluntaria del embarazo. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `bioetica-postura-institucional-asociaciones-antiaborto` ✏️ reformulada (2)
 
@@ -120,51 +145,26 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Pregunta enrevesa
 
 ### `defensa-ayuda-militar-exterior` ✏️ reformulada (2)
 
-**¿Qué postura debería adoptar España sobre el envío de ayuda militar a países en guerra, como Ucrania?**
+**¿Qué debería hacer España respecto al envío de ayuda militar a Ucrania?**
 
-_El Congreso ha votado sobre el envío de material militar a Ucrania junto a los aliados europeos y sobre una reforma de la Ley de Defensa Nacional para regular el envío de ayuda militar al extranjero. Hay quien defiende enviar material militar y quien prefiere limitar la ayuda a otros ámbitos._
+_El Congreso ha votado sobre el envío a Ucrania de material militar, como sistemas antimisil, munición de artillería y tanques, y sobre una reforma de la Ley de Defensa Nacional para regular los envíos de ayuda militar al extranjero._
 
-- `militar-con-ley`: Enviar material militar, con una ley que fije de antemano cómo se decide
-- `militar-caso-a-caso`: Enviar material militar, decidido por el Gobierno en cada caso con los aliados
-- `no-militar`: Enviar solo ayuda humanitaria y económica, sin material militar
+- `sin-ayuda-militar`: No enviar material militar y limitar la ayuda a la humanitaria o civil
+- `ayuda-con-aliados`: Enviar material militar de acuerdo con los aliados de la UE, con la ley actual
+- `ayuda-con-reforma`: Enviar material militar y reformar la ley para facilitar estos envíos
 
-Por qué: En la moción de mayo de 2024 sobre ayuda militar a Ucrania votaron sí PP, PSOE, PNV y Vox; no Bildu, BNG, ERC, Podemos y Sumar; Junts se abstuvo. En la reforma de la Ley de Defensa para el envío de ayuda militar votaron sí PP, Vox y Podemos; no PSOE, PNV, ERC, Junts y Bildu; Sumar y BNG se abstuvieron. Separa a quienes apoyan el envío con reforma legal (PP, Vox), a quienes lo apoyan sin reformar la ley (PSOE, PNV) y a quienes lo rechazan.
+Por qué: En la votación sobre reiterar la condena a Rusia y enviar ayuda militar a Ucrania, PP, Vox, PSOE y PNV votaron sí, Junts se abstuvo y Sumar, Podemos, ERC, Bildu y BNG votaron no. En el trámite de la reforma de la Ley de Defensa Nacional para el envío de ayuda militar, PP, Vox y Podemos votaron sí; PSOE, PNV, Junts, ERC y Bildu votaron no, y Sumar y BNG se abstuvieron. Así se separa quien rechaza el envío de material militar, quien lo apoya sin reformar la ley (PSOE, PNV) y quien además respalda la reforma (PP, Vox).
 
-Cambios tras la revisión: Pregunta y contexto reformulados sin dilema asimétrico ni premisa de invasión; respuestas reducidas a tres posturas claras y de igual longitud, con la diferencia legal expresada en términos concretos y sin la opción absoluta de no dar ayuda alguna.
+Cambios tras la revisión: Centro la pregunta en Ucrania, neutralizo el contexto, elimino la contraposición cargada y rehago las respuestas sobre un solo eje (si se envía material militar y bajo qué marco legal), añadiendo la opción de no enviar material militar y la de reformar la ley.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan posturas (no enviar ninguna ayuda a países en guerra; o ayuda militar sin condiciones). Dos de tres respuestas son militares y matizadas (ley vs. caso a caso), lo que sobrerrepresenta esa postura; la opción 'no militar' suma 'humanitaria y económica' como único contrapunto. El contexto menciona la reforma de ley, que sesga hacia la primera opción. Pregunta mezcla dos asuntos (enviar o no y mecanismo legal).
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las opciones 2 y 3 mezclan dos asuntos (enviar armas y reformar la ley), y la 2 incluye 'acuerdo con aliados UE' y 'ley actual' como condiciones; falta la opción de enviar sin reformar la ley sin condición de aliados y la de reformar la ley sin enviar. La opción 'sin ayuda militar' añade matiz humanitario, y la 3 es más pesada. El contexto, centrado en una reforma legal poco conocida, es técnico; simplificar y separar envío de reforma legal.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s040-20240523-v008 | Votar sí implica reiterar la condena a la invasión rusa de Ucrania y pedir al Gobierno que envíe la ayuda militar solicitada por los aliados, incluidos sistemas antimisil Patriot, munición de artillería y tanques Leopard. | sí | sí | sí | no | no | no | abs | no | sí | no |
 | leg15-s069-20241022-v001 | Apoyar que se inicie el trámite de la proposición para reformar la Ley de Defensa Nacional y permitir el envío de ayuda militar al extranjero. | sí | no | sí | abs | sí | no | no | no | no | abs |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `defensa-control-congreso-inversiones` ✏️ reformulada (2)
-
-**¿Qué nivel de gasto en defensa debería tener España?**
-
-_El Congreso ha votado en 2024-2026 sobre cuánto dinero público debe destinar España a las Fuerzas Armadas y al material militar, y sobre los objetivos de gasto acordados con la UE y la OTAN._
-
-- `reducir`: Reducirlo por debajo del nivel actual
-- `mantener`: Mantenerlo en el nivel actual
-- `objetivos-acordados`: Aumentarlo hasta los objetivos acordados con la UE y la OTAN
-
-Por qué: Bildu, BNG, ERC, Podemos y Sumar votaron sí a renunciar a cualquier aumento del gasto militar y a revertir el ya realizado, y no al objetivo del 2% con la OTAN; PSOE, PP, Vox y PNV votaron sí a ese objetivo, y PSOE, PNV y Junts rechazaron renunciar a todo aumento. PP y Vox, a diferencia de PSOE y Sumar, apoyaron además un plan plurianual de inversiones acorde con los compromisos con la UE y la OTAN.
-
-Cambios tras la revisión: Reformulo la pregunta como una sola cuestión (nivel de gasto), elimino el eje de quién decide, uso lenguaje llano y opciones de igual extensión que cubren reducir, mantener y cumplir los objetivos.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Falta una opción de aumentar más allá de los objetivos acordados (o un aumento intermedio); la única opción de subida es la oficial, lo que inclina hacia ella y deja hueco en el abanico. Además, 'objetivos acordados con la UE y la OTAN' es vago y no indica cifra (p. ej. % del PIB), y mezcla dos organismos distintos.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s040-20240523-v007 | Votar sí implica apoyar que España cumpla el compromiso con la OTAN de alcanzar en 2030 una inversión en Defensa equivalente al 2% del PIB. | sí | sí | sí | no | no | no | abs | no | sí | no |
-| leg15-s103-20250326-v010 | Votar sí implica apoyar que el Gobierno elabore y presente al Congreso para su aprobación un plan plurianual de inversiones en Defensa acorde con los compromisos de la UE y la OTAN. | sí | no | sí | no | no | no | abs | no | abs | no |
-| leg15-s101-20250320-v009 | Significa rechazar cualquier aumento del gasto militar por considerar que reduciría los recursos disponibles para políticas sociales e inversiones públicas. | no | no | no | sí | sí | sí | no | sí | no | sí |
-| leg15-s174-20260422-v011 | Apoyar que el Congreso inste al Gobierno a revertir por completo el aumento del gasto militar realizado en el marco de los acuerdos de la OTAN. | no | no | no | sí | sí | sí | no | sí | no | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `defensa-control-parlamentario-planes` ✏️ reformulada (1)
 
@@ -191,27 +191,32 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Primera respuest
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `defensa-cooperacion-tratados-europeos` ✏️ reformulada (1)
+### `defensa-embargo-israel` ✏️ reformulada (2)
 
-**¿Qué postura debería adoptar España ante los tratados de cooperación en defensa con otros países europeos?**
+**¿Qué régimen debería aplicar España al comercio de material de defensa con Israel?**
 
-_En mayo de 2024 el Congreso aprobó un tratado de cooperación en defensa entre España y Francia. Este tipo de acuerdos regula la colaboración entre fuerzas armadas, industria y formación militar, y puede implicar compromisos para el país que los firma._
+_El Congreso ha votado distintas fórmulas sobre el comercio de material de defensa con Israel, desde no introducir cambios hasta prohibirlo por completo. Hay posturas que subrayan los contratos y relaciones vigentes y otras que subrayan las consideraciones políticas y humanitarias._
 
-- `ampliar-tratados`: Firmar más tratados de defensa con países europeos y ampliar la colaboración entre sus fuerzas armadas
-- `proyectos-concretos`: Firmar tratados de defensa solo para proyectos concretos, como industria o formación militar
-- `sin-nuevos-tratados`: No firmar nuevos tratados de defensa con países europeos y mantener solo los marcos vigentes
+- `sin-restricciones`: Mantener el control de exportaciones actual, sin nuevas restricciones a Israel
+- `ley-caso-por-caso`: Crear por ley la figura del embargo, para aplicarla según las circunstancias
+- `suspension-y-ue`: Suspender las ventas de armas a Israel y promover un embargo conjunto en la UE
+- `prohibicion-total`: Prohibir por real decreto toda importación y exportación de material de defensa con Israel, sin excepciones
 
-Por qué: En la votación del tratado de defensa con Francia votaron sí PP, PSOE, Vox, Sumar y PNV; votó no Junts; y se abstuvieron Bildu, ERC y Podemos. La pregunta recoge esa división entre apoyar este tipo de tratados, aceptarlos con reservas y rechazarlos o no ampliarlos.
+Por qué: PP y Vox votan no a tramitar la ley que introduce la figura del embargo, mientras PSOE, Junts, PNV y el resto votan sí. En 2024, PSOE, PNV, Sumar, Podemos, ERC, Bildu y BNG votaron sí a suspender el comercio de armas y a promover un embargo en la UE, y Junts, PP y Vox no. En 2025, el embargo integral por real decreto y la prohibición sin excepciones solo recibieron el sí de Sumar, Podemos, ERC, Bildu y BNG; PSOE, PNV, Junts, PP y Vox votaron no.
 
-Cambios tras la revisión: Se reformula la pregunta y el contexto en términos neutrales, se acota a tratados de defensa con países europeos, se pasan las respuestas a un único eje (alcance de los tratados) con igual extensión y sin solapes, y se usa solo la votación del tratado con Francia.
+Cambios tras la revisión: Elimino la opción que mezclaba la ruptura de relaciones, añado una opción intermedia de suspensión y embargo europeo, aclaro 'embargo' y 'marco actual' y neutralizo el contexto y la formulación de la pregunta.
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Pregunta vaga y técnica ("tratados de cooperación en defensa"); el contexto menciona solo "compromisos" como riesgo y la opción 2 es intermedia y difusa frente a la 1; la respuesta 3 incluye "mantener marcos vigentes" que añade matiz; tema de baja prioridad para el votante y falta opción de preferir OTAN u otra vía.
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Jerga ('régimen', 'figura del embargo', 'real decreto', 'control de exportaciones') poco accesible; las respuestas mezclan varias dimensiones (ley vs decreto, UE, importación y exportación) y tienen longitud y matiz desiguales; 'caso por caso' y 'suspender y promover embargo UE' no quedan nítidamente separadas; la opción 'sin restricciones' está presentada como mantener el control actual, y 'sin excepciones' enfatiza la última; el contexto contrapone 'contratos' frente a 'consideraciones políticas y humanitarias' de forma desigual.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s040-20240523-v054 | Vota sí aprueba el tratado de cooperación en materia de defensa entre España y Francia. | sí | sí | sí | sí | abs | abs | no | abs | sí | · |
+| leg15-s112-20250520-v002 | Apoyar que se tramite la reforma de la ley de control del comercio exterior de material de defensa para introducir la figura del embargo. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s026-20240229-v006 | Apoyar que España suspenda de forma inmediata el comercio de armas con Israel. | no | sí | no | sí | sí | sí | no | sí | sí | sí |
+| leg15-s026-20240229-v009 | Apoyar que España promueva en la Unión Europea un embargo total de armas a Israel en todo el territorio comunitario. | no | sí | no | sí | sí | sí | no | sí | sí | sí |
+| leg15-s136-20251008-v100 | Vale a favor de que el Gobierno apruebe, por real decreto, un embargo integral de armas a Israel. | no | no | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s136-20251008-v101 | Vale a favor de prohibir sin excepciones toda importación o exportación de material de defensa y de doble uso con Israel. | no | no | no | sí | sí | sí | no | sí | no | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `defensa-fondo-europeo-rearme` ✏️ reformulada (2)
 
@@ -238,30 +243,53 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Faltan posturas (
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `defensa-fuerzas-armadas-interior` ✏️ reformulada (2)
+### `defensa-gasto-militar` ✅ adoptada
 
-**¿Qué papel deberían tener las Fuerzas Armadas dentro de España cuando se produce una crisis interna grave?**
+**¿Qué debería hacer España con su gasto en defensa?**
 
-_En situaciones como catástrofes o crisis en la frontera, las Fuerzas Armadas pueden colaborar con policías y otros servicios de emergencia. Se debate hasta dónde debe llegar esa colaboración y con qué facultades._
+_Subir el gasto militar puede cumplir compromisos con aliados, pero deja menos recursos disponibles para otras políticas públicas._
 
-- `solo-exterior`: Ninguno: deben limitarse a la defensa exterior y la seguridad interior corresponde a los cuerpos civiles
-- `apoyo-emergencia`: Apoyo logístico y de emergencia, sin realizar tareas de vigilancia ni de seguridad
-- `apoyo-seguridad-sin-autoridad`: Apoyo a la policía en vigilancia y protección, sin las facultades legales de los agentes
-- `apoyo-seguridad-con-autoridad`: Apoyo a la policía en vigilancia y protección, con condición de agentes de la autoridad
+- `aumentar-compromisos`: Aumentarlo hasta cumplir los compromisos con la OTAN y la UE, con un plan de inversiones a varios años
+- `mantener-actual`: Mantenerlo en los niveles actuales, sin nuevos compromisos de aumento
+- `reducir-social`: Reducirlo y revertir los aumentos recientes para destinar ese dinero a políticas sociales y servicios públicos
 
-Por qué: Separa a PP y Vox, que votaron sí a dotar de medios a las Fuerzas Armadas en Ceuta y a darles condición de agentes de la autoridad (PNV se abstuvo en esta última), del resto de grupos (PSOE, Sumar, Podemos, ERC, Bildu, BNG, Junts), que votaron no en ambas. En la moción de la gota fría, que pedía mando único del Ejecutivo, solo Vox votó sí y PP se abstuvo; el resto votó no.
+Por qué: PP, Vox (y PSOE en 2024) apoyan cumplir el 2% y un plan plurianual; Sumar, Podemos, Bildu, BNG y ERC votan a favor de renunciar a aumentos y revertirlos; PSOE y PNV rechazaron renunciar a aumentos en 2025.
 
-Cambios tras la revisión: Se unifica el eje en el papel de las Fuerzas Armadas, ordenado de menor a mayor, se quita la respuesta sobre quién dirige, se separan las dos opciones de apoyo en seguridad por la condición de agente de la autoridad, se elimina la vaguedad de 'todos los medios' y se neutraliza la pregunta.
-
-Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. Jerga poco clara ('agentes de la autoridad', 'facultades legales', 'seguridad interior'); la pregunta mezcla catástrofes y crisis fronteriza; la primera respuesta ('Ninguno') no encaja con la pregunta sobre 'qué papel' y las dos últimas solo difieren en un matiz jurídico que el votante no entiende; falta una opción de mayor protagonismo militar.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s202-20260930-v008 | Votar sí implica otorgar a los militares desplegados en Ceuta la condición de agentes de la autoridad para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección en la ciudad. | sí | no | sí | no | no | no | no | no | abs | no |
-| leg15-s202-20260930-v007 | Votar sí implica pedir al Gobierno que cumpla los objetivos de la política de defensa en la crisis de Ceuta, dote de todos los medios necesarios a las Fuerzas Armadas allí desplegadas y que informe con claridad sobre las alertas previas a la crisis y la cadena de mando que las gestionó. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s079-20241121-v029 | Vota a favor de instar al Gobierno a declarar la catástrofe de la gota fría como situación de interés para la Seguridad Nacional, para que el Ejecutivo asuma el mando único y obligue a aportar los medios necesarios. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s040-20240523-v007 | Votar sí implica apoyar que España cumpla el compromiso con la OTAN de alcanzar en 2030 una inversión en Defensa equivalente al 2% del PIB. | sí | sí | sí | no | no | no | abs | no | sí | no |
+| leg15-s103-20250326-v010 | Votar sí implica apoyar que el Gobierno elabore y presente al Congreso para su aprobación un plan plurianual de inversiones en Defensa acorde con los compromisos de la UE y la OTAN. | sí | no | sí | no | no | no | abs | no | abs | no |
+| leg15-s101-20250320-v009 | Significa rechazar cualquier aumento del gasto militar por considerar que reduciría los recursos disponibles para políticas sociales e inversiones públicas. | no | no | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s118-20250612-v007 | Votar sí implica instar al Gobierno a revocar el plan de rearme militar aprobado sin respaldo parlamentario, no comprometerse a nuevos aumentos del gasto militar en el marco de la OTAN, y destinar esos 10.500 millones de euros a reforzar servicios públicos y políticas sociales, repartiendo al menos la mitad entre las comunidades autónomas según sus competencias. | no | no | no | sí | sí | sí | abs | sí | no | sí |
+| leg15-s174-20260422-v011 | Apoyar que el Congreso inste al Gobierno a revertir por completo el aumento del gasto militar realizado en el marco de los acuerdos de la OTAN. | no | no | no | sí | sí | sí | no | sí | no | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `defensa-otan-permanencia` ✏️ reformulada (2)
+
+**¿Qué postura debería mantener España respecto a la OTAN y a los compromisos de gasto militar que conlleva?**
+
+_España es miembro de la OTAN, alianza militar de la que también forman parte otros países europeos, Estados Unidos y Canadá. En el Congreso se han votado propuestas para cumplir los compromisos de inversión en defensa acordados en la alianza, para renunciar a cualquier aumento del gasto militar y para abandonar la organización._
+
+- `permanecer-cumpliendo`: Permanecer en la OTAN y cumplir los compromisos de inversión en defensa acordados
+- `permanecer-sin-aumento`: Permanecer en la OTAN, pero sin aumentar el gasto militar
+- `salir`: Abandonar la OTAN y dejar de pertenecer a la alianza
+
+Por qué: Sobre cumplir el compromiso con la OTAN de llegar al 2% del PIB en Defensa en 2030 votan sí PP, PSOE, PNV y Vox, y no Bildu, BNG, ERC, Podemos y Sumar, con Junts abstenido. Sobre renunciar a cualquier aumento del gasto militar votan sí Bildu, BNG, ERC, Podemos y Sumar, y no PP, PSOE, Vox, Junts y PNV. Sobre abandonar la OTAN votan sí Bildu, BNG, Podemos y Sumar, ERC se abstiene y PP, PSOE, Vox, Junts y PNV votan no.
+
+Cambios tras la revisión: Elimino la opción de referéndum (mezclaba procedimiento y fondo) y fusiono las dos de salida; añado una opción de permanecer cumpliendo los compromisos de gasto y otra de permanecer sin aumentarlo, y equilibro el contexto.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas mal. Faltan posturas: permanecer y aumentar el gasto más allá de los compromisos actuales, o permanecer y reducirlo; el abanico está sesgado hacia el centro. Además 'cumplir los compromisos' no concreta la cifra (p. ej. % del PIB) y 'sin aumentar' deja ambiguo si se mantiene o se recorta.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s040-20240523-v007 | Votar sí implica apoyar que España cumpla el compromiso con la OTAN de alcanzar en 2030 una inversión en Defensa equivalente al 2% del PIB. | sí | sí | sí | no | no | no | abs | no | sí | no |
+| leg15-s101-20250320-v009 | Significa rechazar cualquier aumento del gasto militar por considerar que reduciría los recursos disponibles para políticas sociales e inversiones públicas. | no | no | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s101-20250320-v011 | Significa apoyar que España abandone la OTAN y pida su disolución. | no | no | no | sí | sí | abs | no | sí | no | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `defensa-referendum-otan` ✅ adoptada ✏️ reformulada (1)
 
@@ -427,6 +455,32 @@ Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Pregunta doble (
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `economia-energeticas` ✏️ reformulada (2)
+
+**¿Qué impuestos específicos, si alguno, deberían pagar los bancos y las grandes empresas energéticas por encima de los que pagan otras empresas?**
+
+_En los últimos años el Congreso ha votado gravar de forma específica los beneficios extraordinarios de la banca y de las energéticas, y también suprimir impuestos que ya soporta el sector eléctrico. Las posturas van desde mantener gravámenes especiales hasta equiparar a estas empresas con el resto._
+
+- `gravamen-permanente`: Un impuesto permanente sobre los beneficios extraordinarios de bancos y energéticas.
+- `gravamen-temporal`: Un gravamen solo temporal sobre esos beneficios, mientras dure una situación de crisis.
+- `mismo-regimen`: El mismo régimen fiscal que el resto de empresas, sin gravámenes específicos nuevos.
+- `eliminar-especificos`: El mismo régimen que el resto, y suprimir los impuestos específicos que ya pagan.
+
+Por qué: Podemos, Sumar, ERC, Bildu y BNG votaron a favor de gravar los beneficios extraordinarios de la banca y de un impuesto permanente a las energéticas; PP, Vox y PNV votaron en contra de ambos, y Junts se abstuvo ante la banca y votó en contra del impuesto energético. El PSOE votó en contra de gravar a la banca, a favor del gravamen temporal energético y se abstuvo ante el permanente. En la supresión del impuesto del 7 % a la producción eléctrica votaron a favor PP, Vox, Junts, PNV y ERC, y en contra PSOE, Sumar, Podemos y Bildu.
+
+Cambios tras la revisión: Reformulada la pregunta como abierta sobre un único eje (grado de gravamen específico), con respuestas simétricas para bancos y energéticas, contexto neutral y breve, y una última opción claramente distinta (suprimir impuestos específicos existentes).
+
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. La pregunta mezcla «qué impuestos» con opciones de grado, y el término «beneficios extraordinarios» se usa sin definir y ya es de un bando. Las opciones están desequilibradas: hay dos posturas de gravamen y dos de equiparación, pero la última añade matiz. Falta una opción para gravar más a otros sectores o a todas las empresas por igual. «Mismo régimen» y «eliminar específicos» se parecen para un lector corriente, y «impuestos específicos que ya pagan» no se explica. Convendría reformular como «¿Deben pagar más impuestos que otras empresas?» y aclarar cuáles son los impuestos vigentes.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s034-20240409-v002 | Vota a favor de tomar en consideración la proposición de ley para gravar los beneficios extraordinarios ('caídos del cielo') de la gran banca. | no | no | no | sí | sí | sí | abs | sí | no | sí |
+| leg15-s089-20250122-v002 | Votar sí supone convalidar el establecimiento de un gravamen temporal a las energéticas durante 2025. | no | sí | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s202-20260930-v003 | Votar sí implica pedir al Gobierno que establezca un impuesto permanente sobre los beneficios extraordinarios de las grandes empresas energéticas y petroleras desde la crisis de 2022. | no | abs | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s169-20260326-v015 | Vale a favor de eliminar el impuesto del 7% sobre la producción de energía eléctrica para abaratar la factura eléctrica de familias y empresas. | sí | no | sí | no | no | sí | sí | no | sí | abs |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `economia-financiacion-examenes-conducir` ✏️ reformulada (1)
 
 **Cuando una exigencia técnica obliga a modernizar un servicio público, como la digitalización de los exámenes de conducir, ¿quién debería asumir el coste?**
@@ -473,104 +527,81 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Es un impuesto t�
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `economia-impuesto-produccion-electrica` ✏️ reformulada (2)
+### `economia-intervencion-energia` ✏️ reformulada (2)
 
-**¿Qué debería hacer el Estado con los impuestos específicos a las empresas eléctricas y energéticas?**
+**¿Qué medida debería priorizar el Estado ante los precios de la electricidad y los carburantes?**
 
-_Las empresas que generan electricidad pagan un impuesto del 7% sobre lo que producen, con independencia de si ganan o pierden dinero. Aparte, se ha debatido crear un impuesto sobre sus beneficios extraordinarios, es decir, los que superan con mucho sus ganancias habituales, por ejemplo en una crisis de precios de la energía. Son dos decisiones distintas y se pueden combinar._
+_En el Congreso se han votado propuestas muy distintas sobre los precios de la energía: bajar impuestos, limitar precios, gravar beneficios de las empresas del sector o crear una empresa pública de generación de energía._
 
-- `eliminar-sin-nuevo`: Eliminar el impuesto del 7% y no crear un impuesto a los beneficios extraordinarios
-- `mantener-sin-nuevo`: Mantener el impuesto del 7% y no crear un impuesto a los beneficios extraordinarios
-- `mantener-y-beneficios`: Mantener el impuesto del 7% y crear un impuesto a los beneficios extraordinarios
-- `eliminar-y-beneficios`: Eliminar el impuesto del 7% y crear un impuesto a los beneficios extraordinarios
+- `bajar-impuestos`: Bajar los impuestos que gravan la energía, como el IVA y el impuesto a la generación eléctrica.
+- `limitar-precios`: Fijar por ley límites a los precios de la electricidad y de los carburantes.
+- `gravar-beneficios`: Crear un impuesto permanente sobre los beneficios extraordinarios de las grandes energéticas.
+- `empresa-publica`: Crear una empresa pública de generación de energía que opere en el sector.
 
-Por qué: Sobre suprimir el impuesto del 7%, PP, Vox, Junts, PNV y ERC votan sí, mientras PSOE, Sumar, Podemos y Bildu votan no. Sobre crear un impuesto permanente a los beneficios extraordinarios de las energéticas, Sumar, Podemos, ERC, Bildu y BNG votan sí, PSOE se abstiene y PP, Vox, Junts y PNV votan no. ERC es el partido que apoya a la vez suprimir el 7% y gravar esos beneficios.
+Por qué: Bajar impuestos (suprimir el gravamen del 7 % a la producción eléctrica y bajar el IVA) lo apoyaron PP, Vox, Junts, PNV y ERC, mientras PSOE, Sumar, Podemos y Bildu votaron no. Limitar precios lo apoyaron PSOE, Sumar, Podemos, ERC, Bildu y BNG, y rechazaron PP, Vox, Junts y PNV. El impuesto permanente a beneficios extraordinarios lo apoyaron Sumar, Podemos, ERC, Bildu y BNG, con PSOE abstenido y PP, Vox, Junts y PNV en contra. La empresa pública la apoyaron Sumar, Podemos, ERC y BNG, con PSOE y Bildu abstenidos y PP, Vox, Junts y PNV en contra.
 
-Cambios tras la revisión: Simplifico el lenguaje de pregunta y respuestas, explico en el contexto qué son los beneficios extraordinarios y el impuesto del 7%, y quito una votación poco relacionada con el 7%.
+Cambios tras la revisión: Reformulo la pregunta de forma abierta, uso cuatro respuestas de extensión y estructura similares (todas son medidas aplicables a la energía), elimino el término técnico y la opción de mercado con matiz añadido, e incorporo la postura de gravar beneficios extraordinarios, que aparece en las votaciones.
 
-Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. Combina dos decisiones en una sola pregunta con cuatro respuestas largas y simétricas; resulta algo densa ("beneficios extraordinarios", impuesto del 7% sin precisar que es el IVPEE). Mejor separar en dos preguntas. El contexto es razonablemente neutral.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan opciones evidentes (no intervenir/dejar al mercado, ayudas directas a hogares vulnerables) y las opciones mezclan niveles distintos (impuestos, topes, empresa pública); 'impuesto a la generación eléctrica' es algo técnico y 'beneficios extraordinarios' es vocabulario de un bando; la respuesta de bajar impuestos lleva ejemplos y la de gravar beneficios no responde directamente a bajar precios; presupone que el Estado debe actuar.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s169-20260326-v015 | Vale a favor de eliminar el impuesto del 7% sobre la producción de energía eléctrica para abaratar la factura eléctrica de familias y empresas. | sí | no | sí | no | no | sí | sí | no | sí | abs |
-| leg15-s169-20260326-v032 | Vale a favor de eliminar el impuesto del 7% sobre la generación eléctrica, fijándolo en 0%, para abaratar la electricidad industrial. | sí | no | sí | no | no | sí | sí | no | sí | no |
+| leg15-s169-20260326-v048 | Votar sí implica apoyar medidas para frenar la subida de precios energéticos: suprimir el impuesto a la producción eléctrica, bajar al 10 % el IVA de electricidad, gas y combustibles, y bonificar un 11 % el precio de los carburantes para transporte y sectores agrario y pesquero. | sí | no | sí | no | no | sí | sí | no | sí | abs |
+| leg15-s202-20260930-v004 | Votar sí implica pedir al Gobierno que establezca mecanismos de intervención y limitación de los precios de los carburantes y de la electricidad. | no | sí | no | sí | sí | sí | no | sí | no | sí |
 | leg15-s202-20260930-v003 | Votar sí implica pedir al Gobierno que establezca un impuesto permanente sobre los beneficios extraordinarios de las grandes empresas energéticas y petroleras desde la crisis de 2022. | no | abs | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s202-20260930-v005 | Votar sí implica pedir al Gobierno que impulse la creación de una empresa pública de generación de energía que controle públicamente todo el proceso, desde la generación hasta la llegada a los consumidores. | no | abs | no | sí | sí | sí | no | abs | no | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
-### `economia-irpf-inflacion-progresividad` ✏️ reformulada (2)
+### `economia-irpf-inflacion` ✏️ reformulada (2)
 
-**¿Qué debería hacerse con la tarifa del IRPF, el impuesto sobre la renta?**
+**Cuando suben los precios, ¿qué debería hacerse con el IRPF, el impuesto sobre la renta de las personas?**
 
-_Cuando los precios suben y los tramos del IRPF no se actualizan, algunos contribuyentes pueden pagar un porcentaje mayor sin que su poder adquisitivo haya aumentado. Actualizar los tramos reduce lo que recauda el Estado; otras propuestas reducen el impuesto solo a una parte de los contribuyentes o dejan la tarifa como está._
+_Los tramos del IRPF fijan qué porcentaje se paga según los ingresos. Si no se actualizan cuando los precios y los salarios suben, algunas personas pasan a un tramo con mayor porcentaje aunque su poder adquisitivo no haya aumentado. Actualizarlos con la inflación reduce lo que pagan los contribuyentes y la recaudación del Estado; las alternativas son una rebaja dirigida a determinadas rentas o no tocar el impuesto._
 
-- `actualizar-inflacion`: Actualizar los tramos, mínimos y deducciones según la inflación, para todos los contribuyentes
-- `bajar-rentas-bajas`: Bajar el IRPF solo a las rentas bajas y compensarlo con más impuestos a las grandes empresas
-- `mantener-tarifa`: Mantener la tarifa actual del IRPF, sin cambios en tramos ni deducciones
+- `actualizar-inflacion`: Actualizar los tramos y mínimos del IRPF con la inflación para todos los contribuyentes.
+- `rebaja-rentas-bajas`: Rebajar el IRPF solo a las rentas inferiores a 25.000 euros, y compensarlo con más impuestos a grandes empresas.
+- `no-modificar`: No modificar el IRPF y mantener los tramos y porcentajes actuales.
 
-Por qué: Actualizar el IRPF a la inflación lo apoyan PP, Vox y Junts, y lo rechazan PSOE, Sumar y Podemos (BNG lo apoya en varias votaciones; ERC y Bildu votan no o se abstienen). La bajada del tramo estatal a rentas inferiores a 25.000 euros, junto con una subida de Sociedades a grandes empresas, la apoyan Sumar, Podemos, ERC, Bildu y BNG y la rechazan PP, Vox y PSOE. PSOE vota no a ambas propuestas.
+Por qué: Separa a PP, Vox y Junts, que votaron sí a ajustar o deflactar el IRPF con la inflación y PSOE, Sumar y Podemos votaron no, de ERC, Bildu, BNG, Sumar y Podemos, que votaron sí a bajar el tramo estatal a rentas inferiores a 25.000 euros junto con subir Sociedades a grandes empresas, medida a la que PP, Vox y PSOE votaron no.
 
-Cambios tras la revisión: Contexto reescrito de forma neutral y equilibrada, respuestas acortadas y simétricas, la opción de rentas bajas se separa con una diferencia concreta (compensación con más impuestos a grandes empresas, como en la votación) y se elimina el umbral arbitrario y la mezcla con 'sin ajuste'.
+Cambios tras la revisión: Sustituyo la jerga (tarifa, deflactar) por explicaciones llanas, equilibro el contexto para que no favorezca el ajuste, y dejo tres respuestas del mismo formato (qué hacer con el IRPF) con la rebaja dirigida precisada y compensada como en la votación.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. La opción 2 mezcla dos medidas (bajar IRPF a rentas bajas y subir impuestos a grandes empresas), lo que condiciona la respuesta; faltan posturas como bajar el IRPF a todos o subirlo; el contexto es técnico (tramos, deflactación) y sugiere que no actualizar implica pagar más sin ganar poder adquisitivo; 'mantener' queda más corta y sin matiz frente a las otras.
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. La opción de rebaja a rentas bajas añade una compensación (más impuestos a grandes empresas) que mezcla dos asuntos y es más detallada que las demás; faltan posturas como actualizar solo parcialmente o compensar con recorte de gasto; el contexto explica con tecnicismos (tramos, mínimos, poder adquisitivo) y solo detalla el efecto de actualizar.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s118-20250612-v001 | Votar sí significa apoyar que el Gobierno modifique la tarifa del IRPF (al menos los tres primeros tramos, mínimos personales y deducciones) para ajustarla a la inflación y compensar la pérdida de poder adquisitivo causada por la 'progresividad en frío'. | sí | no | sí | no | no | no | sí | no | abs | sí |
 | leg15-s169-20260326-v010 | Vale a favor de deflactar los tres primeros tramos estatales del IRPF y aumentar el mínimo exento, reduciendo la presión fiscal sobre rentas bajas y medias. | sí | no | sí | no | no | abs | sí | abs | abs | sí |
-| leg15-s169-20260326-v049 | Votar sí implica apoyar actualizar a la inflación los tres primeros tramos del IRPF y los mínimos personales, y duplicar los mínimos por descendientes para las familias con hijos. | sí | no | sí | no | no | no | sí | no | abs | sí |
 | leg15-s174-20260422-v014 | Apoyar que el Gobierno deflacte el IRPF para adaptarlo a la subida de precios y salarios y así compensar la pérdida de poder adquisitivo. | sí | no | sí | no | no | no | sí | no | abs | no |
 | leg15-s159-20260212-v020 | Votar sí implica apoyar bajar un 5% el tramo estatal del IRPF para rentas inferiores a 25.000 euros y subir entre un 5 y un 7% el Impuesto de Sociedades a las grandes empresas con más de 4 millones de facturación. | no | no | no | sí | sí | sí | abs | sí | abs | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
-### `economia-objetivos-deficit-gasto` ✏️ reformulada (2)
+### `economia-iva-alimentos`
 
-**¿Qué postura debería adoptar el Congreso ante los objetivos de déficit y deuda y el límite de gasto del Estado que propone el Gobierno?**
+**¿Qué haría con el IVA de los alimentos básicos para aliviar la cesta de la compra?**
 
-_Cada año el Gobierno propone cuánto déficit y deuda pueden tener las administraciones públicas y cuánto puede gastar el Estado, y el Congreso vota esa propuesta. Hay posturas distintas sobre si el Congreso debe aprobarla, rechazarla o no pronunciarse._
+_Rebajar el IVA abarata los productos pero reduce lo que ingresa el Estado. Otras opciones actúan sobre los márgenes de las empresas distribuidoras._
 
-- `aprobar`: Aprobar la propuesta del Gobierno con los límites de déficit, deuda y gasto que plantea
-- `rechazar-mas-estricto`: Rechazar la propuesta y exigir al Gobierno límites de déficit, deuda y gasto más estrictos
-- `abstenerse`: Abstenerse, sin aprobar la propuesta del Gobierno ni bloquearla con un voto en contra
+- `bajar-iva`: Rebajar temporalmente el IVA de alimentos básicos, carne y pescado.
+- `topar-margenes`: Limitar por ley los márgenes de beneficio de las grandes distribuidoras.
+- `supermercado-publico`: Crear un supermercado público que compita en la distribución de alimentos.
+- `nada`: No intervenir ni en impuestos ni en precios de los alimentos.
 
-Por qué: En las cuatro votaciones sobre los objetivos de estabilidad y el límite de gasto, PSOE, Sumar, ERC, Bildu, BNG y PNV votan sí, PP, Vox y Junts votan no, y Podemos se abstiene.
+Por qué: PP, Vox, Junts y en parte Podemos y BNG apoyaron bajar el IVA de alimentos; PSOE y Sumar votaron no. Bildu, ERC, Podemos y BNG apoyaron topar márgenes y el supermercado público, que PP, Vox, Junts, PNV y PSOE rechazaron.
 
-Cambios tras la revisión: Reduzco las respuestas a un solo eje (postura ante la propuesta), quito las referencias a impuestos y sectores concretos y las votaciones sobre gravámenes, y formulo la pregunta de forma abierta y simétrica.
-
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Tema técnico (techo de gasto/regla de gasto) poco reconocible; faltan posturas (rechazar por límites más laxos/mayor gasto, o rechazar sin más); 'rechazar' solo con exigir más estricto mezcla dos cosas y la opción de aprobar es neutra pero la de rechazo está acotada a una sola dirección; abstenerse es poco una postura de fondo.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s151-20251127-v018 | Votar sí aprueba los objetivos de estabilidad presupuestaria y de deuda pública, y el límite de gasto no financiero del Estado, propuestos por el Gobierno para 2026-2028. | no | sí | no | sí | abs | sí | no | sí | sí | sí |
-| leg15-s154-20251211-v029 | Votar sí implica aprobar los objetivos de estabilidad presupuestaria y deuda pública y el límite de gasto no financiero del Estado propuestos por el Gobierno para el periodo 2026-2028. | no | sí | no | sí | abs | sí | no | sí | sí | sí |
-| leg15-s192-20260714-v050 | Aprobar los objetivos de estabilidad presupuestaria y de deuda pública, y el límite de gasto no financiero del Estado, propuestos por el Gobierno para 2027-2029 | no | sí | no | sí | abs | sí | no | sí | sí | sí |
-| leg15-s193-20260723-v020 | Votar sí implica aprobar los objetivos de estabilidad presupuestaria y de deuda pública, y el límite de gasto no financiero del Estado, fijados por el Gobierno para 2027-2029. | no | sí | no | sí | abs | sí | no | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `economia-sucesiones-donaciones` ✏️ reformulada (2)
-
-**¿Qué debería hacerse con el impuesto de sucesiones y donaciones?**
-
-_Es el impuesto que paga quien recibe una herencia o una donación. Hay quien defiende reducirlo o suprimirlo por el coste que supone para los herederos, y quien defiende mantenerlo por la recaudación que aporta a las administraciones públicas._
-
-- `suprimir`: Suprimirlo para todos los herederos y donatarios
-- `bonificar-familiares`: Bonificarlo casi por completo solo entre familiares directos
-- `mantener`: Mantenerlo tal como está actualmente
-
-Por qué: PP, Vox y Junts votan sí tanto a derogar el impuesto como a una moción que incluye bonificar el 99% de la cuota entre familiares directos (junto a otras medidas fiscales); PSOE, Sumar, Podemos, ERC, Bildu y BNG votan no en ambas; el PNV se abstiene en ambas.
-
-Cambios tras la revisión: Reescribo el contexto para dar el mismo peso a ambos argumentos, hago las tres respuestas paralelas, de igual extensión y menos técnicas, y ajusto la justificación para indicar que la bonificación va dentro de una moción con más medidas.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan posturas: endurecerlo o armonizarlo entre comunidades, y reducirlo sin suprimirlo; el contexto habla de 'coste para los herederos' frente a 'recaudación', y 'tal como está' es ambiguo por las diferencias autonómicas.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La pregunta asume que hay que 'aliviar' la cesta (premisa); el contexto habla de 'márgenes de las empresas' y de lo que pierde el Estado, mientras que 'nada' es menos matizada; la opción de bajar IVA añade 'carne y pescado' y 'temporalmente' sin equivalente en las demás; falta opciones como ayudas directas a familias vulnerables y la opción 'nada' queda ligada a no intervenir en impuestos y precios a la vez.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s169-20260326-v009 | Vale a favor de suprimir por completo el impuesto de sucesiones y donaciones en todo el ordenamiento tributario. | sí | no | sí | no | no | no | sí | no | abs | no |
-| leg15-s124-20250626-v007 | Votar sí implica apoyar que el Gobierno rebaje el IVA de servicios funerarios y de atención a mayores/dependencia, bonifique casi totalmente el impuesto de sucesiones entre familiares directos, deflacte el IRPF, y amplíe deducciones y protección patrimonial para autónomos, entre otras medidas fiscales. | sí | no | sí | no | no | no | sí | no | abs | no |
+| leg15-s040-20240523-v003 | Votar sí implica apoyar mantener la rebaja del IVA en productos básicos y ampliarla, como mínimo, a carne, pescado y conservas. | sí | no | sí | no | sí | no | no | no | abs | sí |
+| leg15-s154-20251211-v001 | Votar sí implica pedir al Gobierno que rebaje temporalmente el IVA de los alimentos básicos (huevos, leche, productos frescos) del 4% al 0%, y el de carnes, pescados y conservas del 10% al 4%, para abaratar la cesta de la compra de las familias. | sí | no | sí | no | abs | no | sí | no | abs | abs |
+| leg15-s198-20260916-v006 | Votar sí implica apoyar que se limiten por ley los márgenes de beneficio de las grandes distribuidoras de alimentos, especialmente en productos básicos, para garantizar precios asequibles. | no | no | no | abs | sí | sí | no | sí | no | sí |
+| leg15-s198-20260916-v007 | Votar sí implica apoyar la creación de un supermercado público con empresa de distribución propia para garantizar precios asequibles e introducir competencia pública en la distribución alimentaria. | no | no | no | abs | sí | sí | no | sí | no | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `economia-transparencia-rescates-empresas` ✏️ reformulada (1)
 
@@ -597,6 +628,31 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las opciones de t
 
 ## Educación
 
+### `educacion-afectivo-sexual` ✏️ reformulada (1)
+
+**¿Qué papel debería tener la educación afectivo-sexual y emocional en los centros educativos?**
+
+_El Congreso ha votado iniciativas sobre este asunto con enfoques distintos, sobre todo en cuanto a quién decide si se imparte y con qué contenidos._
+
+- `garantia-estatal`: Debería garantizarla el Estado en todos los centros, con contenidos comunes.
+- `decide-territorio`: Debería impulsarse, y cada comunidad o centro decidiría si la ofrece y cómo.
+- `permiso-familias`: Debería ofrecerse en la escuela solo con autorización previa de cada familia.
+- `fuera-escuela`: No debería formar parte de la escuela, porque corresponde a las familias.
+
+Por qué: Separa a Bildu, BNG, ERC, Podemos, PSOE y Sumar, que votaron sí a garantizar e impulsar esta educación, de PP y Vox, que votaron no a ambas y sí a una moción que defendía el derecho de los padres a elegir la educación de sus hijos frente a imposiciones afectivo-sexuales. Junts y PNV quedan en medio: Junts votó no a garantizarla y se abstuvo en impulsarla; PNV votó no a garantizarla y sí a impulsarla.
+
+Cambios tras la revisión: Pregunta abierta y neutral sobre el papel de esta educación; contexto sin presuponer la garantía; cuatro respuestas de igual extensión que varían en quién decide; eliminadas las opciones 'sin-opinion' y la del statu quo, y añadida la de autorización familiar.
+
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las dos primeras respuestas son más largas/matizadas que las otras; 'educación afectivo-sexual y emocional' y 'contenidos comunes' pueden resultar algo vagos; el contexto es correcto pero poco concreto. Hay un solapamiento menor entre 'decide territorio' y 'permiso familias' (se pueden combinar).
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s164-20260226-v001 | Significa apoyar que se garantice de forma efectiva el derecho a la educación sexual integral en los centros educativos, conforme a la ley de salud sexual y reproductiva. | no | sí | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s191-20260625-v014 | Vota sí quien apoya impulsar la educación afectivo-sexual y emocional en el ámbito educativo. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
+| leg15-s066-20241010-v013 | Votar sí implica apoyar el derecho de los padres a elegir la educación de sus hijos, evitando el adoctrinamiento ideológico, lingüístico o afectivo-sexual, garantizando el acceso a la educación diferenciada y la enseñanza en español. | sí | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `educacion-alumnado-migrante-coste`
 
 **¿Quién debería pagar los recursos extra necesarios para escolarizar a alumnado migrante?**
@@ -617,6 +673,32 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las opciones 'Es
 | leg15-s130-20250910-v005 | Votar sí implica pedir que el Estado financie el sobrecoste que supone para las administraciones educativas escolarizar a alumnos migrantes en la educación obligatoria. | sí | no | no | no | no | no | sí | no | no | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `educacion-competencias-estado-ccaa` ✏️ reformulada (1)
+
+**¿Quién debería tener las competencias sobre la educación no universitaria?**
+
+_Hoy las comunidades autónomas gestionan buena parte de la educación no universitaria, y el Estado fija el marco general. Se puede plantear que el Estado asuma más funciones (como el contenido de las asignaturas, las pruebas de evaluación o el acceso a la docencia) o que las comunidades tengan más margen para decidir._
+
+- `estado-todo`: El Estado debería asumir todas las competencias educativas.
+- `estado-comun`: El Estado debería fijar contenidos y pruebas comunes, y las comunidades gestionar el resto.
+- `mantener-reparto`: Debería mantenerse el reparto actual de competencias entre el Estado y las comunidades.
+- `mas-autonomia`: Las comunidades deberían asumir más competencias educativas que las actuales.
+
+Por qué: Vox votó sí en las cuatro votaciones que piden devolver competencias al Estado o establecer currículos y pruebas comunes. El PP votó sí en la de currículos comunes (v012), no en la de devolución de competencias (v008) y se abstuvo en v099 y v004. El resto de partidos votó no en todas.
+
+Cambios tras la revisión: Igualo el registro de las respuestas (quito «de forma inmediata» y «recuperar»), simplifico los términos técnicos y hago el contexto equilibrado, mencionando también la opción de más margen para las comunidades.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. El contexto da ejemplos solo de lo que asumiría el Estado (contenidos, pruebas, acceso a la docencia) y no de lo que ganarían las comunidades; "competencias" es algo técnico; falta una opción de devolver toda la educación a las comunidades.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s066-20241010-v008 | Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas. | no | no | sí | no | no | no | no | no | no | no |
+| leg15-s066-20241010-v012 | Votar sí implica apoyar currículos comunes para todas las regiones, contenidos unificados sobre la historia y los símbolos nacionales, garantizar la enseñanza del español en todo el territorio, una prueba única de acceso a la universidad y un sistema estatal de becas. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s136-20251008-v099 | Vale a favor de devolver al Estado las competencias educativas de las comunidades autónomas, garantizar la enseñanza en español en todo el territorio, derogar la ley que eliminó el español como lengua vehicular, crear un sistema de inspección sancionador y un plan estatal contra el 'adoctrinamiento' en las aulas. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s200-20260923-v004 | Votar sí significa pedir derogar la LOMLOE, restablecer un modelo educativo basado en el mérito y el esfuerzo (impidiendo pasar de curso con asignaturas suspensas), combatir el 'adoctrinamiento ideológico' en las aulas, garantizar el español como lengua vehicular en todo el territorio, implantar currículos, evaluaciones y una prueba de acceso a la universidad comunes a nivel nacional, devolver al Estado competencias educativas cedidas a las comunidades autónomas y recuperar oposiciones docentes comunes, entre otras medidas. | abs | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `educacion-educacion-afectivo-sexual`
 
@@ -641,71 +723,47 @@ Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. "Educación afec
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `educacion-infantil-0-3`
+### `educacion-infantil-0-3-modelo` ✏️ reformulada (1)
 
-**¿Qué debería hacer el sector público con la educación de 0 a 3 años?**
+**¿Qué debería hacer el Estado respecto a la educación de 0 a 3 años?**
 
-_Hacerla gratuita para todos supone un gasto elevado y cofinanciación con las comunidades. Mejorar la red pública (menos niños por educador, mejores condiciones laborales) cuesta también dinero y se orienta a la calidad._
+_Esta etapa es competencia de las comunidades autónomas. En el Congreso se han votado propuestas para que sea gratuita con cofinanciación del Estado y de las comunidades, y otras para fijar ratios máximas de alumnos por educador y mejorar las condiciones laborales del personal._
 
-- `gratuidad-universal`: Hacerla gratuita en todos los centros, públicos y privados, con financiación compartida entre Estado y comunidades.
-- `red-publica`: Reforzar la red pública: menos niños por educador, mejores condiciones laborales y gestión pública.
-- `ayudas-familias`: Dar deducciones fiscales o ayudas a las familias que pagan estos centros, sin gratuidad general.
-- `mantener`: Mantener el sistema actual, que cada comunidad lo organice con sus propios recursos.
+- `solo-gratuidad`: Cofinanciar con las comunidades la gratuidad de la etapa en todos los centros, sin regular ratios.
+- `solo-ratios`: Fijar ratios máximas y condiciones laborales del personal, sin establecer la gratuidad general.
+- `gratuidad-y-ratios`: Cofinanciar la gratuidad en todos los centros y fijar además ratios y condiciones laborales.
+- `sin-cambios`: No introducir cambios estatales y dejar la etapa en manos de cada comunidad.
 
-Por qué: PP y Vox votan sí a la gratuidad 0-3 (cofinanciada y en presupuestos) y no a las ratios y gestión pública; Sumar, Podemos, PSOE, ERC, Bildu, BNG y PNV apoyan ratios/gestión pública y votan no a la gratuidad. Junts apoya la gratuidad en algunas votaciones y se abstiene en la de ratios.
+Por qué: La gratuidad 0-3 recibió el sí de PP y Vox, con Junts y Podemos abstenidos y el resto en contra (v003); PP y Vox también votaron sí a la gratuidad efectiva en la moción fiscal (v062). La regulación de ratios y condiciones laborales tuvo el sí de Bildu, BNG, ERC, PNV, Podemos, PSOE y Sumar, la abstención de Junts y el no de PP y Vox (v006).
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto es asimétrico: describe gratuidad y red pública pero no las ayudas fiscales ni mantener; las respuestas 'red pública' (más detalle, 'gestión pública') y 'gratuidad' son más largas/matizadas que 'mantener'. Además 'gestión pública' introduce una carga ideológica. Gratuidad y red pública no son del todo excluyentes (se podrían combinar).
+Cambios tras la revisión: Reformulé la pregunta como abierta sobre el papel del Estado, quité del contexto la frase sobre el gasto público y la expresión 'potenciar la gestión pública', y dejé las respuestas como opciones excluyentes en un mismo eje (solo gratuidad, solo ratios, ambas, ninguna).
+
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las respuestas son largas y la combinación 2x2 es algo técnica (ratios, cofinanciación); falta una opción de gratuidad solo para rentas bajas; «sin regular ratios» y «sin establecer gratuidad» añaden matiz a las opciones intermedias, y la opción sin cambios es más corta.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s066-20241010-v011 | Votar sí implica apoyar que existan las mismas deducciones fiscales por gastos educativos en todo el territorio nacional y la gratuidad de la etapa escolar de 0 a 3 años. | sí | no | sí | no | no | no | no | no | no | no |
 | leg15-s130-20250910-v003 | Votar sí implica pedir que el primer ciclo de Educación Infantil (0-3 años) sea gratuito en todos los centros, cofinanciado al 50% entre Estado y Comunidades Autónomas. | sí | no | sí | no | abs | no | abs | no | no | no |
 | leg15-s146-20251113-v062 | Votar sí significa pedir al Gobierno que presente unos Presupuestos Generales del Estado para 2026 que incluyan: gratuidad efectiva de la educación de 0 a 3 años, medidas para facilitar el ahorro y el acceso a la vivienda a los jóvenes, una ayuda anual de 600 euros a personas celíacas, y el ajuste a la inflación de los primeros tramos del IRPF y de deducciones por maternidad, familia numerosa o discapacidad. | sí | no | sí | no | no | no | abs | no | abs | no |
 | leg15-s180-20260520-v006 | Vota a favor de instar al Gobierno a reducir las ratios de alumnado por educador en el ciclo 0-3 años, incorporar esta etapa a la legislación educativa básica, mejorar las condiciones laborales y salariales del personal educativo, impulsar la gestión pública de las escuelas infantiles frente a la externalización y reforzar los equipos de atención temprana, siempre sin perjuicio de las competencias autonómicas. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
-### `educacion-lengua-eleccion-familias` ✏️ reformulada (1)
+### `educacion-libros-texto-gratuidad` ✅ adoptada ✏️ reformulada (1)
 
-**En las comunidades con lengua cooficial, ¿quién debería decidir en qué lengua o lenguas se imparten las clases?**
+**¿Cómo debería afrontarse el coste de libros de texto y material escolar?**
 
-_En varias comunidades autónomas hay una lengua cooficial junto al español. Las propuestas debatidas en el Congreso difieren sobre si la lengua de enseñanza la fija el Estado, las familias o cada comunidad._
+_Las familias asumen parte de estos gastos y la gestión de las ayudas corresponde a las comunidades autónomas. En el Congreso se han debatido propuestas que van desde aumentar la financiación estatal a las comunidades hasta crear un plan estatal de gratuidad._
 
-- `estado-espanol`: El Estado, que debería fijar el español como lengua de enseñanza en todo el territorio.
-- `familias`: Las familias, que deberían elegir la lengua de enseñanza de sus hijos.
-- `estado-minimos`: El Estado y la comunidad, con mínimos comunes en español y en la lengua cooficial.
-- `comunidad`: Cada comunidad autónoma, que debería fijar el modelo lingüístico de sus escuelas.
+- `plan-gratuidad`: Un plan estatal que dé libros y material gratis a todo el alumnado.
+- `mas-fondos-ccaa`: Más fondos estatales a las comunidades, que siguen gestionando las ayudas.
+- `ayudas-por-renta`: Ayudas solo para las familias con menor renta.
+- `sin-cambios`: Mantener la financiación y el reparto de funciones actuales.
 
-Por qué: Vox vota sí en las tres votaciones sobre enseñanza en español y derecho de los padres a elegir; el PP vota sí en la de elección de los padres y se abstiene en las otras dos; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votan no en las tres, rechazando que el Estado o las familias fijen la lengua de enseñanza.
+Por qué: Sobre elevar a 100 millones la dotación a las comunidades, PP, Vox, BNG, Podemos y Junts votaron sí, mientras PSOE, Sumar, PNV y Bildu votaron no y ERC se abstuvo. Sobre el plan estatal de gratuidad con préstamo y reutilización, Bildu, ERC y Podemos votaron sí, PP y Vox no, y PSOE, Sumar, BNG, Junts y PNV se abstuvieron; sobre el acceso universal a materiales reutilizables, BNG también votó sí.
 
-Cambios tras la revisión: Unifico el eje en «quién decide» (Estado, familias, Estado con comunidad, comunidad), elimino los modelos solapados y los términos cargados («sin excepciones», «garantizada»), y añado la opción de mínimos comunes.
+Cambios tras la revisión: Contexto neutral que cita ambas propuestas sin detallar solo una, y respuestas redefinidas para separar gratuidad universal, más fondos con gestión autonómica, ayudas por renta y statu quo.
 
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Las respuestas 'estado-minimos' (Estado y comunidad con mínimos comunes) y 'comunidad' (cada comunidad fija el modelo) pueden confundirse, y 'estado-espanol' es más larga y específica (impone el español) que las demás; además el contexto menciona 'propuestas debatidas en el Congreso' de forma vaga. Convendría igualar la longitud y aclarar qué diferencia el reparto de competencias entre Estado y comunidad.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s066-20241010-v013 | Votar sí implica apoyar el derecho de los padres a elegir la educación de sus hijos, evitando el adoctrinamiento ideológico, lingüístico o afectivo-sexual, garantizando el acceso a la educación diferenciada y la enseñanza en español. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s136-20251008-v099 | Vale a favor de devolver al Estado las competencias educativas de las comunidades autónomas, garantizar la enseñanza en español en todo el territorio, derogar la ley que eliminó el español como lengua vehicular, crear un sistema de inspección sancionador y un plan estatal contra el 'adoctrinamiento' en las aulas. | abs | no | sí | no | no | no | no | no | no | no |
-| leg15-s200-20260923-v004 | Votar sí significa pedir derogar la LOMLOE, restablecer un modelo educativo basado en el mérito y el esfuerzo (impidiendo pasar de curso con asignaturas suspensas), combatir el 'adoctrinamiento ideológico' en las aulas, garantizar el español como lengua vehicular en todo el territorio, implantar currículos, evaluaciones y una prueba de acceso a la universidad comunes a nivel nacional, devolver al Estado competencias educativas cedidas a las comunidades autónomas y recuperar oposiciones docentes comunes, entre otras medidas. | abs | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `educacion-material-escolar-libros` ✅ adoptada ✏️ reformulada (1)
-
-**¿Cómo debería garantizarse el acceso a libros de texto y material escolar?**
-
-_Los libros y el material escolar se financian con programas de las comunidades autónomas y con fondos del Estado. Hay propuestas para extender la gratuidad, para aumentar los fondos estatales o para mantener el reparto actual._
-
-- `gratuidad-universal`: Un plan estatal que garantice material gratuito a todo el alumnado.
-- `mas-fondos-estatales`: Más fondos del Estado a las comunidades, que gestionan sus programas.
-- `sistema-actual`: Mantener el sistema actual, con cada comunidad decidiendo sus ayudas.
-- `solo-bajos-ingresos`: Ayudas públicas solo para las familias con menos ingresos.
-
-Por qué: Sobre elevar la dotación estatal de libros a las comunidades votan sí PP, Vox, Podemos, BNG y Junts, y no PSOE, Sumar, Bildu y PNV (ERC se abstiene). Sobre el plan estatal de gratuidad y reutilización para todo el alumnado votan sí Podemos, Bildu y ERC, no PP y Vox, y se abstienen PSOE, Sumar, Junts, PNV y BNG. En el acceso universal a materiales reutilizables se suma BNG al sí. Ninguna votación del pack plantea ayudas solo por renta.
-
-Cambios tras la revisión: Unifico las respuestas en un solo eje (alcance de la financiación pública), elimino comedor y transporte, quito el mecanismo concreto de la primera, añado mantener el sistema actual y ayudas por ingresos, y suavizo el contexto para que no presente nada como hecho.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. «Más fondos estatales» y «sistema actual» se parecen (ambas mantienen la gestión autonómica); «solo bajos ingresos» se solapa con ellas porque mezcla el criterio de quién recibe con el de quién paga. Convendría separar mejor las dimensiones (universal/focalizado y estatal/autonómico). Asunto de relevancia media.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las opciones 'plan-gratuidad' y 'mas-fondos-ccaa' se solapan algo (más fondos podrían financiar gratuidad); el contexto menciona solo propuestas de ampliar gasto, y la opción 'ayudas-por-renta' es más corta; falta opción de reducir la intervención pública.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -713,7 +771,7 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. «Más fondos es
 | leg15-s198-20260916-v008 | Votar sí implica apoyar un Plan Estatal que garantice gratuitamente a todo el alumnado, sin importar renta familiar o comunidad autónoma, los libros de texto y materiales escolares mediante préstamo y reutilización. | no | abs | no | abs | sí | sí | abs | sí | abs | abs |
 | leg15-s198-20260916-v009 | Votar sí implica apoyar que los centros públicos garanticen a todo el alumnado el acceso universal a materiales pedagógicos diversos y reutilizables, sin que dependa de la capacidad económica familiar. | no | abs | no | abs | sí | sí | abs | sí | abs | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `educacion-necesidades-especiales-centros` ✏️ reformulada (2)
 
@@ -764,29 +822,6 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. «Ley nueva» y 
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `igualdad-discurso-odio-negacionismo` ✏️ reformulada (1)
-
-**¿Qué papel debería tener el Gobierno ante los discursos de odio dirigidos a minorías y colectivos vulnerables?**
-
-_El Congreso votó una iniciativa para impulsar un acuerdo de país con medidas educativas, campañas de sensibilización, apoyo a asociaciones y formación de funcionarios. Otras posturas prefieren limitarse a la ley vigente o no intervenir públicamente en el debate de ideas._
-
-- `acuerdo-educativo`: Impulsar un acuerdo político amplio con medidas educativas y de sensibilización.
-- `endurecer-sanciones`: Ampliar las sanciones y los delitos vinculados a estos discursos.
-- `codigo-penal-actual`: Aplicar solo los delitos que ya recoge el Código Penal.
-- `sin-intervencion`: Dejar estos discursos fuera de toda actuación pública.
-
-Por qué: En la votación sobre un Acuerdo de País contra los discursos de odio, PSOE, Sumar, Podemos, ERC, Bildu, PNV, BNG y Junts votaron sí, el PP se abstuvo y Vox votó no.
-
-Cambios tras la revisión: Centrada la pregunta en los discursos de odio (se quita el negacionismo, que mezclaba dos asuntos y usaba un término de bando), con pregunta abierta, contexto equilibrado y cuatro respuestas de igual extensión y más distinguibles.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. El contexto describe con detalle la opción educativa (acuerdo de país, campañas, formación) y resume brevemente las otras; la primera respuesta está más matizada y positiva. 'Dejar fuera de toda actuación pública' es una formulación extrema y confusa. 'Endurecer sanciones' y 'Código Penal actual' se solapan con la educativa (no son excluyentes: se pueden combinar educación con sanciones). Falta la postura de derogar o reducir los delitos de odio por libertad de expresión; la última opción no la recoge bien. 'Discursos de odio' es un término cargado que no se define.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s049-20240620-v008 | Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
 ### `igualdad-discursos-odio-negacionismo` ✏️ reformulada (1)
 
 **¿Qué papel debería tener el Estado ante los discursos de odio?**
@@ -809,6 +844,29 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto menc
 | leg15-s049-20240620-v008 | Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `igualdad-educacion-negacionismo` ✏️ reformulada (1)
+
+**¿Qué papel debería tener el sistema educativo en la educación afectivo-sexual y emocional del alumnado?**
+
+_En junio de 2026 el Congreso votó una proposición no de ley para impulsar la educación afectivo-sexual y emocional en el ámbito educativo. Se aprobó con el voto en contra de PP y Vox y la abstención de Junts._
+
+- `obligatoria`: Debe impartirse en todos los centros como contenido obligatorio del currículo.
+- `optativa-familias`: Debe ofrecerse en los centros, pero con participación voluntaria autorizada por las familias.
+- `solo-sanitaria`: Debe limitarse a información biológica y sanitaria, sin contenidos afectivos ni emocionales.
+- `familias`: Debe quedar fuera de la escuela y corresponder únicamente a las familias.
+
+Por qué: En la votación sobre impulsar la educación afectivo-sexual y emocional en el ámbito educativo, votaron sí PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG; votaron no PP y Vox; Junts se abstuvo. Las respuestas recogen desde el apoyo a su impulso en las aulas hasta el rechazo de un papel del sistema educativo.
+
+Cambios tras la revisión: He separado el asunto doble y me he centrado en la educación afectivo-sexual con una pregunta abierta y un contexto neutral. He reescrito las respuestas con extensión y tono parejos y he añadido posturas intermedias.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto menciona qué partidos votaron en contra, lo que puede condicionar la respuesta; la opción 'solo-sanitaria' está formulada con una negación ('sin contenidos afectivos') y la pregunta mezcla educación afectivo-sexual y emocional; faltaría una opción intermedia (p. ej., obligatoria pero con contenidos limitados por edad).
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s191-20260625-v014 | Vota sí quien apoya impulsar la educación afectivo-sexual y emocional en el ámbito educativo. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `igualdad-justicia-especializada-violencia` ✅ adoptada ✏️ reformulada (1)
 
@@ -833,28 +891,29 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. El contexto menc
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `igualdad-ley-violencia-genero`
+### `igualdad-leyes-paridad` ✏️ reformulada (1)
 
-**¿Qué debería hacerse con la ley de protección integral contra la violencia de género y el Pacto de Estado en esta materia?**
+**¿Qué papel debería tener la ley en la composición de mujeres y hombres en los cargos de decisión?**
 
-_Hoy existe una ley específica y un Pacto de Estado con medidas y financiación. Hay quien propone mantenerlos, quien propone reformarlos y quien propone suprimirlos._
+_El Congreso aprobó en 2024 una ley de representación paritaria y presencia equilibrada de mujeres y hombres. Los partidos discrepan sobre si la ley debe regular la composición de estos cargos o si debe dejarse a cada organización._
 
-- `mantener-reforzar`: Mantener la ley y el Pacto de Estado y reforzarlos con más medidas y recursos.
-- `mantener-revisar`: Mantenerlos, pero revisar y auditar cómo se gasta el dinero y qué resultados dan.
-- `reformar-ley`: Sustituir la ley actual por otra que proteja a víctimas sin distinguir por sexo del agresor.
-- `derogar-suspender`: Derogar la ley y suspender el Pacto de Estado.
+- `obligar-ley`: La ley debe fijar porcentajes obligatorios de mujeres y hombres en los cargos.
+- `incentivos`: La ley debe ofrecer incentivos y recomendaciones, sin porcentajes obligatorios.
+- `sin-regulacion`: La ley no debe regular la composición; cada organización decide sus cargos.
 
-Por qué: Vox votó sí a derogar la ley de 2004 y a suspender el Pacto de Estado, mientras el resto votó no, incluido el PP. En el informe del Pacto de Estado, todos votaron sí salvo Vox, que votó no.
+Por qué: La enmienda de devolución de Vox solo contó con el apoyo de Vox. En la votación de la ley de paridad votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, mientras que PP y Vox votaron no.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las respuestas están desequilibradas: 'mantener-revisar' es más matizada y 'reformar-ley' incluye una justificación implícita; 'mantener-reforzar' y 'mantener-revisar' pueden solaparse en parte; el contexto presenta 'suprimirlos' junto a reformar sin matices equivalentes. Falta distinguir ley y Pacto (se tratan como un bloque) y 'reformar-ley' habla de 'sustituir' mientras el id dice reformar; conviene igualar longitud y neutralidad de las opciones.
+Cambios tras la revisión: Reformulo la pregunta sin 'equilibrada' ni 'Sí', igualo la longitud y el formato de las tres respuestas y retiro 'mérito' del contexto y de las opciones para no oponerlo a la paridad.
+
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La pregunta es algo vaga ("papel de la ley", "cargos de decisión" sin precisar si son consejos de administración, política o público). La respuesta de incentivos es más matizada y larga que las otras. El contexto afirma que el Congreso aprobó la ley en 2024, lo que conviene verificar.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s142-20251028-v010 | Significa pedir la derogación de la Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género. | no | no | sí | no | no | no | no | no | no | no |
-| leg15-s142-20251028-v012 | Significa pedir la suspensión del Pacto de Estado contra la Violencia de Género. | no | no | sí | no | no | no | no | no | no | no |
-| leg15-s095-20250226-v022 | Aprobar el informe de la Subcomisión para la renovación y actualización del Pacto de Estado en materia de violencia de género. | sí | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s023-20240222-v017 | Votar sí supone rechazar en su totalidad el Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, devolviéndolo al Gobierno sin continuar su tramitación. | no | no | sí | no | no | no | no | no | no | no |
+| leg15-s052-20240627-v044 | Aprobar en conjunto el proyecto de ley orgánica de representación paritaria y presencia equilibrada de mujeres y hombres. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s056-20240723-v068 | Aprueba definitivamente, por su carácter orgánico, la ley de representación paritaria y presencia equilibrada de mujeres y hombres. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `igualdad-patronato-reparacion` ✏️ reformulada (1)
 
@@ -879,20 +938,19 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Tema de nicho co
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `igualdad-responsabilidad-ministra-pulseras` ❌ no apta
+### `igualdad-pulseras-responsabilidad` ❌ no apta
 
-**Ante los fallos en las pulseras de control de órdenes de alejamiento, ¿qué responsabilidades deberían exigirse?**
+**Ante los fallos de las pulseras de control de maltratadores, ¿qué debería hacerse?**
 
-_El sistema telemático controla a maltratadores con órdenes de alejamiento. Se ha debatido pedir auditoría, reprobación o cese de la ministra._
+_Se detectaron fallos en el sistema telemático que vigila las órdenes de alejamiento. Se plantearon desde auditar el sistema hasta pedir el cese de la ministra responsable._
 
-- `cese-ministra`: Reprobar y exigir el cese de la ministra responsable.
-- `auditoria-externa`: Hacer una auditoría integral del sistema sin exigir ceses.
-- `corregir-fallos`: Corregir los fallos técnicos y seguir con el sistema, sin auditoría ni ceses.
-- `no-actuar`: No hace falta actuar: el sistema funciona de forma aceptable.
+- `cese-ministra`: Exigir responsabilidades políticas, con la reprobación y el cese de la ministra.
+- `auditoria`: Encargar una auditoría integral del sistema, sin exigir ceses.
+- `corregir-sin-auditoria`: Corregir los fallos con los medios actuales del Gobierno, sin reprobaciones ni auditorías externas.
 
-Por qué: PP y Vox votaron sí a reprobar y cesar a la ministra; PSOE, Sumar y Podemos votaron no. En la auditoría, PP, Vox y BNG votaron sí, Podemos no y PSOE, Sumar y otros se abstuvieron.
+Por qué: Reprobar y cesar a la ministra: sí PP y Vox, no PSOE, Sumar, Podemos, Bildu y PNV, y abstención de BNG, ERC y Junts en la moción de septiembre. La auditoría: sí PP, Vox y BNG; no Podemos; abstención del resto.
 
-Nota: claridad 4, neutralidad 2, relevancia 3, respuestas mal. Contexto y respuestas sesgados: señalan a 'la ministra' (alusión a un caso concreto, premisa de culpabilidad) y 'fallos' como hecho; la opción de cese es la más dura y personalizada, 'no actuar' es un hombre de paja. Faltan posturas intermedias (auditoría Y cese; exigir responsabilidades a la empresa contratista) y las opciones no son excluyentes en el eje auditoría/cese. Conviene formular de forma general (qué responsabilidades políticas/técnicas) sin nombrar cargo ni vocabulario de un bando.
+Nota: claridad 4, neutralidad 2, relevancia 3, respuestas mal. El contexto menciona el cese de la ministra como opción ya planteada y la respuesta 1 es más larga y cargada; las opciones mezclan dos ejes (auditoría y cese) y faltan posturas (auditoría Y responsabilidades, o no hacer nada/defender el sistema); 'corregir sin auditoría' y 'auditoría' se solapan en el fondo. Mejor formular el asunto sin aludir a una ministra concreta.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -900,31 +958,7 @@ Nota: claridad 4, neutralidad 2, relevancia 3, respuestas mal. Contexto y respue
 | leg15-s141-20251022-v002 | Votar sí apoya instar al Gobierno a realizar una auditoría integral del sistema de control telemático de las órdenes de alejamiento en casos de violencia de género y violencia sexual. | sí | abs | sí | abs | no | abs | abs | abs | abs | sí |
 | leg15-s142-20251028-v009 | Significa reprobar a la ministra de Igualdad y pedir al presidente del Gobierno que la destituya por la gestión del sistema de seguimiento telemático de las órdenes de alejamiento en violencia de género y violencia sexual. | sí | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `igualdad-subvenciones-igualdad` ✏️ reformulada (2)
-
-**¿Qué debería hacer la Administración General del Estado con las subvenciones que concede al amparo de la ley de igualdad entre mujeres y hombres?**
-
-_La Administración General del Estado concede subvenciones a entidades y programas amparados en la Ley Orgánica 3/2007, de igualdad efectiva de mujeres y hombres. Hay posturas distintas sobre si deben mantenerse y con qué cuantía._
-
-- `aumentar`: Aumentar el importe total que se destina a estas subvenciones.
-- `mantener`: Mantener el importe total que se destina a estas subvenciones.
-- `reducir`: Reducir el importe total, pero mantener estas subvenciones.
-- `eliminar`: Eliminar por completo estas subvenciones.
-
-Por qué: Capta la división sobre eliminar las subvenciones amparadas en la ley de igualdad: Vox votó sí en 2024 y en 2025, mientras que PP, PSOE, Sumar, Podemos, ERC, Junts, PNV, Bildu y BNG votaron no en ambas votaciones.
-
-Cambios tras la revisión: Concreto qué subvenciones son, dejo un único eje (qué hacer con su cuantía, de aumentar a eliminar), separo eliminar de redirigir, quito la auditoría y equilibro la extensión y el tono de las opciones.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Referencia a la Ley Orgánica 3/2007 y a 'Administración General del Estado' algo técnica; mejor 'el Gobierno central'. Abanico algo asimétrico (solo una opción de aumento, pero cubre bien); aclarar que 'reducir' mantiene la existencia.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s142-20251028-v015 | Significa pedir eliminar las subvenciones concedidas al amparo de la Ley Orgánica 3/2007 de igualdad efectiva y destinar esos fondos a la atención directa de víctimas. | no | no | sí | no | no | no | no | no | no | no |
-| leg15-s040-20240523-v015 | Significa pedir al Gobierno que elimine las subvenciones concedidas al amparo de la ley de igualdad y de la ley de Memoria Democratica, las que colaboren con la inmigracion ilegal y las vinculadas al colectivo LGTBI+. | no | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `igualdad-velo-integral` ✏️ reformulada (1)
 
@@ -948,6 +982,33 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. "Estudiar antes"
 | leg15-s183-20260528-v015 | Apoyar la creación de una subcomisión en la Comisión Constitucional para estudiar posibles medidas legislativas sobre el uso de prendas que cubran totalmente el rostro, como el velo integral, en espacios y establecimientos públicos. | sí | sí | sí | no | no | abs | sí | abs | sí | abs |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `igualdad-violencia-genero-marco` ✏️ reformulada (2)
+
+**¿Qué debería hacerse con la ley de 2004, el Pacto de Estado y el Ministerio de Igualdad en materia de violencia de género?**
+
+_El Congreso ha votado el informe de renovación del Pacto de Estado contra la Violencia de Género, una auditoría del sistema telemático de control de órdenes de alejamiento, y propuestas de Vox para derogar la ley de 2004, suspender el Pacto y suprimir el Ministerio de Igualdad._
+
+- `mantener-todo`: Mantener la ley de 2004, el Pacto de Estado y el Ministerio de Igualdad tal como están.
+- `mantener-auditando`: Mantener los tres y auditar el funcionamiento de sistemas concretos, como el control de alejamiento.
+- `sin-ministerio`: Mantener la ley y el Pacto, pero suprimir el Ministerio de Igualdad y auditar su gasto.
+- `derogar-suspender`: Derogar la ley de 2004, suspender el Pacto de Estado y suprimir el Ministerio de Igualdad.
+
+Por qué: El informe del Pacto de Estado lo apoyaron todos los partidos salvo Vox. La auditoría del control telemático de alejamiento la apoyaron PP, Vox y BNG, con abstención de la mayoría y el no de Podemos. Suprimir el Ministerio y auditar el gasto lo apoyó solo Vox, con abstención del PP y no del resto. Derogar la ley de 2004 y suspender el Pacto solo lo apoyó Vox, con el resto en contra, incluido el PP.
+
+Cambios tras la revisión: Reformulé la pregunta como abierta y sin jerga, ordené las respuestas por grado de cambio, diferencié 'mantener tal cual' de 'mantener y auditar', y sustituí fórmulas vagas o cargadas por medidas concretas votadas.
+
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Pregunta triple (ley, Pacto, Ministerio) que mezcla asuntos distintos; el contexto es técnico y alude a votaciones concretas y a Vox; faltan posturas intermedias (reformar la ley, mantener el Ministerio pero reformar, ampliar a otras violencias); la opción 'mantener-auditando' añade matiz que las demás no tienen y se solapa con 'sin-ministerio' en la auditoría; la última opción es un paquete que obliga a aceptar tres medidas a la vez.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s095-20250226-v022 | Aprobar el informe de la Subcomisión para la renovación y actualización del Pacto de Estado en materia de violencia de género. | sí | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s141-20251022-v002 | Votar sí apoya instar al Gobierno a realizar una auditoría integral del sistema de control telemático de las órdenes de alejamiento en casos de violencia de género y violencia sexual. | sí | abs | sí | abs | no | abs | abs | abs | abs | sí |
+| leg15-s142-20251028-v010 | Significa pedir la derogación de la Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género. | no | no | sí | no | no | no | no | no | no | no |
+| leg15-s142-20251028-v012 | Significa pedir la suspensión del Pacto de Estado contra la Violencia de Género. | no | no | sí | no | no | no | no | no | no | no |
+| leg15-s142-20251028-v013 | Significa pedir la supresión del Ministerio de Igualdad y una auditoría del gasto público en políticas contra la violencia de género desde 2005 hasta 2025. | abs | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `igualdad-violencia-sexual-ley` ✏️ reformulada (2) ❌ no apta
 
@@ -974,30 +1035,6 @@ Nota: claridad 3, neutralidad 2, relevancia 3, respuestas mal. El contexto es as
 
 ## Inmigración
 
-### `inmigracion-acceso-prestaciones` ✏️ reformulada (2)
-
-**¿Qué criterios debería exigirse para acceder a las ayudas públicas y a la vivienda protegida?**
-
-_El acceso a ayudas y vivienda protegida puede depender de la necesidad, del tiempo de residencia o cotización, de la nacionalidad o de la situación administrativa de la persona. Los partidos difieren en qué criterios deben aplicarse._
-
-- `preferencia-nacionalidad-arraigo`: Dar preferencia a quienes tengan nacionalidad española o más arraigo, y limitar la atención de quienes estén en situación irregular a la urgencia vital.
-- `residencia-minima-sin-nacionalidad`: Exigir a todos un tiempo mínimo de residencia legal o de cotización, sin preferencia por nacionalidad, y limitar a la urgencia vital a quienes estén en situación irregular.
-- `necesidad-residentes-legales`: Conceder las ayudas según la necesidad a todos los residentes legales por igual, sin acceso para quienes estén en situación irregular.
-- `necesidad-todos`: Conceder las ayudas según la necesidad a todas las personas que vivan en España, también a quienes estén en situación irregular.
-
-Por qué: Captura la división entre PP y Vox, que votaron sí a la prioridad nacional en las prestaciones y a restringir el padrón en casos de inmigración ilegal, y el resto de partidos con voto (PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y, en la primera votación, BNG), que votaron no en ambas.
-
-Cambios tras la revisión: Simplifico la pregunta a un solo asunto (criterios de acceso) y reordeno las respuestas en un único eje, de más a menos restrictivo, con redacción simétrica y sin solapamientos entre ellas.
-
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Las respuestas mezclan varias dimensiones (nacionalidad, residencia mínima, situación irregular) y la 1 y la 2 se parecen (ambas limitan a urgencia vital); 'arraigo' es ambiguo y las dos primeras son más largas y matizadas que las demás. Conviene separar ayudas de vivienda protegida y simplificar.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s191-20260625-v013 | Votar sí implica apoyar que el acceso a ayudas, subvenciones, prestaciones públicas y vivienda protegida o alquiler social se rija por un principio de 'prioridad nacional', favoreciendo a quienes tengan mayor arraigo en España (empadronamiento, cotización, familiares de primer grado) frente a los extranjeros, y excluyendo de prestaciones y servicios sociales estructurales a quienes estén en situación irregular, salvo urgencia vital. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s092-20250218-v002 | Apoya modificar la ley de régimen local para restringir el empadronamiento en casos de ocupación de vivienda e inmigración ilegal. | sí | no | sí | no | no | no | no | no | no | · |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
 ### `inmigracion-asilo-tramitacion` ✏️ reformulada (2) ❌ no apta
 
 **¿Qué cambios, si alguno, debería hacer España en el sistema de asilo y protección internacional?**
@@ -1023,33 +1060,29 @@ Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Las respuestas no
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `inmigracion-control-fronterizo-asilo` ✅ adoptada ✏️ reformulada (2)
+### `inmigracion-competencias-cataluna` ✏️ reformulada (2)
 
-**¿Qué debería ser la prioridad principal de España en la gestión de la inmigración irregular y el asilo?**
+**¿Quién debería gestionar los permisos de residencia y trabajo de los extranjeros en España?**
 
-_España gestiona la inmigración irregular y las solicitudes de asilo con controles en frontera, procedimientos de protección internacional, retornos y vías de residencia. Los partidos difieren en cuál de estos elementos debe tener prioridad._
+_Hoy estos permisos los concede la Administración del Estado. En el Congreso se han votado propuestas sobre si una comunidad autónoma puede encargarse de parte de esa gestión o si debe seguir siempre en manos del Estado._
 
-- `control-fronterizo`: Reforzar el control de las fronteras con más medios y apoyo de Frontex.
-- `retornos-expulsiones`: Agilizar los retornos y las expulsiones de quienes no tienen derecho a residir.
-- `reforma-asilo`: Reformar el asilo para resolver las solicitudes con más rapidez y más personal.
-- `vias-legales`: Crear vías legales de entrada y trabajo, como un sistema de autorizaciones por puntos.
-- `regularizacion`: Regularizar de forma extraordinaria a quienes ya viven en España sin papeles.
+- `solo-estado`: Solo el Estado, en todo el territorio y sin traspasar su gestión a ninguna comunidad.
+- `estado-encarga-comunidad`: El Estado conserva la competencia, pero puede encargar la gestión a una comunidad que lo pida.
+- `comunidades-competencia-propia`: Las comunidades autónomas que lo pidan, con competencia propia y no solo por encargo del Estado.
 
-Por qué: PP, Vox y PNV votan sí a pedir el despliegue de Frontex en la ruta canaria, y PP, Vox y PNV también votan sí a reformar la ley de asilo (BNG y Junts se abstienen); el resto vota no. PP y Junts votan sí a agilizar retornos y expulsiones (Vox se abstiene), y también a un sistema de autorizaciones por puntos con contratación en origen, que el resto rechaza. En la regularización extraordinaria votan sí Bildu, BNG, ERC, Podemos y Sumar, el PSOE se abstiene y PP, Vox, Junts y PNV votan no.
+Por qué: Separa a PP y Vox, que votaron sí a mantener estas competencias sin transferirlas y a rechazar el acuerdo con Junts, de PSOE, Junts, Sumar, ERC, Bildu, PNV y BNG, que votaron sí a la ley para delegarlas en Cataluña y no a mantenerlas exclusivamente en el Estado. Podemos votó no a ambas propuestas.
 
-Cambios tras la revisión: Reformulo la pregunta como la prioridad principal y dejo cinco respuestas en un solo eje (medida prioritaria), de longitud similar y excluyentes, añadiendo retornos y vías legales, quitando el statu quo y separando protección y regularización.
+Cambios tras la revisión: Reformulo la pregunta y el contexto con vocabulario más sencillo y sin destacar un caso concreto, y reequilibro las respuestas (una a favor del Estado, una intermedia y una de competencia propia de las comunidades) sin solapamientos.
 
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. Las opciones mezclan niveles distintos (control, retornos, asilo, vías legales, regularización) y se solapan en parte (vías legales y regularización; control fronterizo y retornos). Falta una opción de reducir la inmigración o de mantener el sistema actual. Las respuestas tienen longitud y detalle desiguales (Frontex, 'puntos', 'más personal'), y 'quienes no tienen derecho a residir' presenta un encuadre jurídico favorable a esa postura. El término 'sin papeles' es de un bando.
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Las opciones 2 y 3 (encargo del Estado vs competencia propia) son una distinción jurídica sutil para un ciudadano; además la 1ª es más larga y falta una opción de competencia total/exclusiva autonómica o de «sin postura». Simplificar la diferencia entre delegar la gestión y tener competencia propia.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s101-20250320-v016 | Votar sí significa apoyar que se despliegue de inmediato a Frontex en la ruta migratoria canaria para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado. | sí | no | sí | no | no | no | no | no | sí | no |
-| leg15-s142-20251028-v019 | Significa pedir agilizar los retornos y expulsiones de inmigrantes, incluida la expulsión como regla general ante delitos graves o reincidencia. | sí | no | abs | no | no | no | sí | no | no | no |
-| leg15-s142-20251028-v021 | Significa pedir reformar la ley de asilo para agilizar su tramitación, dotarla de más medios y reforzar los controles antifraude. | sí | no | sí | no | no | no | abs | no | sí | abs |
-| leg15-s142-20251028-v017 | Significa pedir un sistema de autorizaciones de residencia y trabajo por puntos para inmigrantes, con vías de contratación en origen y migración circular coordinada con las comunidades autónomas. | sí | no | no | no | no | no | sí | no | no | no |
-| leg15-s095-20250226-v007 | Votar sí implica aprobar un procedimiento extraordinario para que las personas extranjeras en situación irregular presentes en España antes del 20 de mayo de 2025, incluidas las que han solicitado asilo, puedan obtener una autorización de residencia por circunstancias excepcionales. | no | abs | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s133-20250923-v001 | Apoyar que se tramite una ley orgánica que delegue en la Comunidad Autónoma de Cataluña competencias estatales en materia de inmigración. | no | sí | no | sí | no | sí | sí | sí | sí | sí |
+| leg15-s098-20250313-v007 | Instar al Gobierno a impedir que se transfieran a comunidades autónomas o entidades locales competencias como los permisos de trabajo y residencia de extranjeros, el asilo o la gestión de los pasos fronterizos, manteniéndolas en manos del Estado (lo que supone oponerse a la cesión de competencias migratorias a Cataluña). | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s101-20250320-v014 | Votar sí significa rechazar el acuerdo entre PSOE y Junts para delegar en Cataluña competencias estatales en materia de inmigración. | sí | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `inmigracion-control-fronterizo-medios` ✏️ reformulada (1)
 
@@ -1077,53 +1110,28 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Las respuestas me
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `inmigracion-menores-no-acompanados` ✏️ reformulada (1)
+### `inmigracion-expulsiones-retornos` ✅ adoptada
 
-**¿Qué debería priorizar España con los menores extranjeros que llegan solos?**
+**¿Qué prioridad debería darse a las expulsiones y retornos de extranjeros sin derecho a permanecer?**
 
-_Las instituciones y los partidos discrepan sobre si estos menores deben permanecer en España bajo protección pública o regresar a su país de origen, y sobre en qué condiciones._
+_Se votó agilizar procedimientos, expulsar como regla ante delitos graves y penalizar a países que incumplan acuerdos de retorno._
 
-- `acogida-permanencia`: Su acogida y protección en España, con medidas urgentes ante llegadas extraordinarias.
-- `retorno-selectivo`: Comprobar su edad en pocos días y retornar a quienes tengan familia o protección en origen.
-- `retorno-general`: Su retorno general al país de origen, sin repartirlos por el territorio español.
+- `expulsion-regla-general`: Expulsar de forma inmediata y como regla general a quien esté en situación irregular.
+- `agilizar-delitos-graves`: Agilizar las expulsiones, sobre todo en delitos graves o reincidencia, y presionar a países que no cooperen.
+- `retornos-garantias`: Aplicar retornos solo con garantías individuales, sin endurecer plazos ni presionar a otros países.
 
-Por qué: El decreto de protección de la infancia ante contingencias migratorias lo apoyan casi todos los partidos, incluido Junts, y solo PP y Vox votan no. PP y Vox impulsan la determinación de edad en 72 horas (Junts se abstiene) y el retorno de menores en Ceuta, donde se suman Junts y PNV. La paralización del reparto y el retorno de todos los menores los apoyan solo PP y Vox, mientras el resto vota no.
+Por qué: PP y Vox apoyaron agilizar expulsiones y condicionar acuerdos; Junts apoyó algunas y se abstuvo en otras; PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron no. Vox pidió la expulsión inmediata de todos, donde PP se abstuvo.
 
-Cambios tras la revisión: Reduzco las respuestas a un único eje (acogida frente a retorno, de menor a mayor intensidad), elimino la opción de ayudas a internados, separo el retorno selectivo del general y neutralizo el contexto.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las respuestas son asimétricas: la primera añade 'medidas urgentes' y la segunda detalla plazos y condiciones, mientras la tercera incluye 'sin repartirlos', que introduce otro asunto (reparto territorial). Conviene igualar longitud y quitar la cláusula del reparto o usarla en todas. Además 'retorno selectivo' y 'general' se solapan algo en el retorno, y falta una postura intermedia sobre acogida con reparto o permanencia condicionada.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s106-20250410-v015 | Convalidar el decreto que establece medidas urgentes para proteger el interés superior de menores y adolescentes en situaciones de contingencia migratoria extraordinaria. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s142-20251028-v022 | Significa pedir determinar en un máximo de 72 horas la edad de quienes llegan declarándose menores extranjeros no acompañados y tipificar penalmente el fraude de edad. | sí | no | sí | no | no | no | abs | no | no | no |
-| leg15-s198-20260916-v013 | Votar sí implica pedir al Gobierno acelerar las devoluciones y retornos de quienes entraron ilegalmente en Ceuta y priorizar, para los menores extranjeros no acompañados, su identificación y el retorno a su entorno familiar o a los servicios de protección de su país de origen. | sí | no | sí | no | no | no | sí | no | sí | no |
-| leg15-s198-20260916-v001 | Votar sí significa pedir al Gobierno que aplique el acuerdo España-Marruecos de 2007 para retornar a Marruecos a todos los menores extranjeros no acompañados llegados a Ceuta y que se paralice de inmediato cualquier traslado o reparto de esos menores por el resto de España mientras se resuelven las pruebas de edad y los expedientes de devolución. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s164-20260226-v002 | Votar sí significa pedir al Gobierno que garantice que se ejecuten de forma efectiva las órdenes de expulsión de extranjeros de terceros países sin derecho a permanecer en España. | sí | no | sí | no | no | no | sí | no | abs | no |
+| leg15-s164-20260226-v007 | Votar sí significa pedir revisar los acuerdos con países de origen y tránsito de inmigración irregular, introduciendo consecuencias diplomáticas o económicas para los que los incumplan. | sí | no | sí | no | no | no | abs | no | abs | no |
+| leg15-s142-20251028-v019 | Significa pedir agilizar los retornos y expulsiones de inmigrantes, incluida la expulsión como regla general ante delitos graves o reincidencia. | sí | no | abs | no | no | no | sí | no | no | no |
+| leg15-s202-20260930-v006 | Votar sí implica pedir al Gobierno la expulsión inmediata de inmigrantes irregulares, cambios legales para facilitar devoluciones, el retorno de menores no acompañados a sus países y el fin de su reparto por España, una auditoría de los costes de la crisis, la suspensión del Tratado de Amistad con Marruecos, revisar las relaciones bilaterales y exigir a Marruecos que acepte las devoluciones, además de reforzar las Fuerzas Armadas y de seguridad en Ceuta y Melilla. | abs | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `inmigracion-migracion-laboral-puntos` ✅ adoptada ✏️ reformulada (1)
-
-**¿Con qué criterio debería decidirse qué personas extranjeras pueden venir a España a trabajar?**
-
-_Hoy se conceden permisos de trabajo y residencia a quienes vienen de fuera de la UE. En el Congreso se ha debatido si cambiar el criterio de selección, por ejemplo con un sistema de puntos que valore formación, experiencia, idioma e integración, y con contratación en el país de origen._
-
-- `puntos-perfil`: Por el perfil de cada persona: puntos según formación, experiencia, idioma e integración.
-- `necesidad-sectores`: Por las necesidades de empleo: contratar solo donde falte mano de obra.
-- `mantener-reglas`: Con las reglas actuales de permisos de trabajo y residencia, sin cambiarlas.
-- `limitar-entrada`: Limitando la entrada para trabajar a casos muy excepcionales.
-
-Por qué: El sistema de puntos con contratación en origen solo recibe el sí de PP y Junts; PSOE, Sumar, Podemos, ERC, Bildu, PNV, BNG y Vox votan no. Separa a quienes quieren cambiar el criterio de selección de los que no lo apoyan.
-
-Cambios tras la revisión: Reduzco las opciones a un único eje (criterio de selección laboral), quito la opción de ampliar derechos, añado una opción restrictiva, separo puntos y necesidades de empleo, y simplifico la jerga.
-
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. El contexto menciona solo el sistema de puntos (opción 1) y 'contratación en origen', dándole más detalle que a las demás; la opción 'mantener reglas' es la única sin descripción de contenido y 'limitar' es más tajante. Las opciones puntos y necesidad de sectores pueden solaparse parcialmente (ambas selectivas); conviene aclarar que una es por persona y otra por sector.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s142-20251028-v017 | Significa pedir un sistema de autorizaciones de residencia y trabajo por puntos para inmigrantes, con vías de contratación en origen y migración circular coordinada con las comunidades autónomas. | sí | no | no | no | no | no | sí | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `inmigracion-padron-municipal` ✏️ reformulada (2)
 
@@ -1147,6 +1155,53 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. El término 'pad
 | leg15-s092-20250218-v002 | Apoya modificar la ley de régimen local para restringir el empadronamiento en casos de ocupación de vivienda e inmigración ilegal. | sí | no | sí | no | no | no | no | no | no | · |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `inmigracion-prioridad-prestaciones` ✏️ reformulada (2)
+
+**Cuando las ayudas públicas y la vivienda protegida no alcanzan para todos los solicitantes, ¿qué criterio principal debería usarse para repartirlas?**
+
+_El Congreso votó en 2026 una proposición no de ley sobre establecer un principio de «prioridad nacional» en prestaciones públicas, ayudas y vivienda protegida, basado en el arraigo (empadronamiento, cotización, familiares de primer grado). Actualmente se debate si el reparto debe atender a la nacionalidad, al arraigo o a la necesidad._
+
+- `nacionalidad`: Dar prioridad a las personas con nacionalidad española.
+- `arraigo`: Dar prioridad a quien acredite más arraigo, sea cual sea su nacionalidad.
+- `necesidad`: Dar prioridad a quien tenga más necesidad, sea cual sea su nacionalidad.
+
+Por qué: PP y Vox votaron sí a basar el acceso a ayudas y vivienda protegida en la «prioridad nacional», con preferencia por arraigo; PSOE, Sumar, Podemos, ERC, Junts, PNV, Bildu y BNG votaron no. La pregunta recoge esa división entre priorizar por nacionalidad o arraigo y no hacerlo.
+
+Cambios tras la revisión: Elimino la atribución a partidos del contexto, centro la pregunta en un único eje (criterio principal de reparto) con tres opciones distintas y de igual extensión, y dejo fuera la cuestión del acceso de personas irregulares y la votación del padrón.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto detalla el arraigo (empadronamiento, cotización, familiares) y cita la «prioridad nacional», dando más peso a esa opción; «arraigo» es abstracto y «necesidad» no aclara qué mide; falta una opción neutra (sorteo, orden de solicitud) o «sin prioridad por origen».
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s191-20260625-v013 | Votar sí implica apoyar que el acceso a ayudas, subvenciones, prestaciones públicas y vivienda protegida o alquiler social se rija por un principio de 'prioridad nacional', favoreciendo a quienes tengan mayor arraigo en España (empadronamiento, cotización, familiares de primer grado) frente a los extranjeros, y excluyendo de prestaciones y servicios sociales estructurales a quienes estén en situación irregular, salvo urgencia vital. | sí | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `inmigracion-regularizacion-irregulares` ✅ adoptada ✏️ reformulada (2)
+
+**¿Qué debería hacerse con las personas extranjeras que están en España en situación irregular?**
+
+_En la legislatura el Congreso ha votado propuestas distintas sobre este asunto: un proceso extraordinario de residencia, restricciones a la regularización por arraigo y la petición de ejecutar más retornos y expulsiones._
+
+- `regularizacion-extraordinaria`: Abrir un proceso extraordinario de residencia para quienes ya estén en España en una fecha fijada.
+- `mantener-vias-actuales`: Mantener las vías individuales actuales, como el arraigo, sin proceso extraordinario ni cambios.
+- `restringir-vias`: Endurecer los requisitos de las vías individuales, como el arraigo, y regularizar solo casos excepcionales.
+- `retorno-expulsion`: No regularizar a nadie y ejecutar el retorno o la expulsión de quienes estén en situación irregular.
+
+Por qué: Captura varias divisiones: la regularización extraordinaria fue apoyada por Podemos, Sumar, ERC, Bildu y BNG, con el PSOE abstenido y PNV, Junts, PP y Vox en contra. Restringir el arraigo solo lo apoyaron PP y Vox; el resto votó no. Renunciar a la regularización masiva y reforzar retornos y expulsiones lo apoyaron PP, Vox y Junts.
+
+Cambios tras la revisión: Acorto el contexto y lo hago descriptivo sin citar fechas ni asilo, y reformulo las respuestas 2 y 3 para separar 'mantener sin cambios' de 'endurecer requisitos', con extensión y tono parejos.
+
+Nota: claridad 4, neutralidad 4, relevancia 5, respuestas bien. Las opciones 'mantener' y 'restringir' son cercanas y la tercera es más larga/matizada; 'arraigo' es término algo técnico; falta opción de regularización amplia permanente sin fecha o de expulsiones selectivas intermedias.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s095-20250226-v007 | Votar sí implica aprobar un procedimiento extraordinario para que las personas extranjeras en situación irregular presentes en España antes del 20 de mayo de 2025, incluidas las que han solicitado asilo, puedan obtener una autorización de residencia por circunstancias excepcionales. | no | abs | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s131-20250916-v001 | Apoyar que se tramite la propuesta para restringir la regularización de inmigrantes en situación irregular a través del arraigo. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s166-20260318-v003 | Apoyar que el Gobierno renuncie al proyecto de regularización masiva de inmigrantes sin requisitos, ejecute de forma efectiva las órdenes de retorno, revise los acuerdos migratorios con terceros países y garantice la expulsión de extranjeros que cometan delitos graves o sean reincidentes. | sí | no | sí | no | no | no | sí | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `inmigracion-relacion-marruecos-cruces` ✏️ reformulada (2)
 
@@ -1270,79 +1325,51 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto es m
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `institucional-control-parlamentario-gobierno` ✏️ reformulada (1)
+### `institucional-independencia-rtve-cis` ✏️ reformulada (2) ❌ no apta
 
-**¿Cómo debería cambiar, si es que debe cambiar, lo que se le exige al Gobierno ante el Congreso?**
+**¿Debería cambiarse la forma de designar a los responsables del CIS, de RTVE y de la Agencia EFE, y en qué organismos?**
 
-_El Gobierno responde ante el Congreso en las sesiones de control, en los debates anuales y en la tramitación de leyes y presupuestos. Hay posturas distintas sobre cuánto debe exigirle la Cámara._
+_En 2025 el Congreso admitió a trámite una proposición de ley del PP para modificar la ley del CIS, con el sí de PP, Vox y Junts. Ese mismo año rechazó una moción que pedía rectificar las decisiones sobre el Consejo de Administración de RTVE y la presidencia de EFE, con el sí solo de PP y Vox._
 
-- `exigir-mas-todo`: Exigirle más: respuestas directas en el control, presupuestos y debate anual
-- `exigir-presupuestos`: Exigirle sobre todo presupuestos y debate anual, sin tocar el control
-- `mantener`: Mantener las obligaciones actuales del Gobierno ante el Congreso
-- `menos-exigencias`: Reducirle exigencias para que gobierne con más margen de actuación
+- `mantener-sistema`: Mantener el sistema actual de designación en los tres organismos.
+- `cambiar-solo-cis`: Cambiar el sistema de designación solo en el CIS.
+- `cambiar-rtve-efe`: Cambiar el sistema de designación en RTVE y EFE, pero no en el CIS.
+- `cambiar-los-tres`: Cambiar el sistema de designación en los tres organismos.
 
-Por qué: PP y Vox votaron sí en todas: exigir respuestas reales en el control, respetar al Congreso en las proposiciones de ley, y censurar la falta de presupuestos y de debate del Estado de la Nación. Junts se sumó solo en esta última, y PNV se abstuvo. Podemos apoyó únicamente criticar las ausencias de la vicepresidenta Ribera en el control. PSOE, Sumar, ERC, Bildu, BNG y PNV votaron no en el resto.
+Por qué: Recoge dos divisiones: la reforma del CIS recibió el sí de PP, Vox y Junts y el no del resto, mientras que la petición de rectificar las decisiones sobre RTVE y EFE recibió el sí solo de PP y Vox, con el no de Junts y de los demás partidos.
 
-Cambios tras la revisión: Pregunta abierta y sin jerga; respuestas de longitud y tono similares en un único eje (nivel de exigencia al Gobierno), con la opción de presupuestos y debate anual separada de la de control, y justificación ajustada a las posiciones del pack.
+Cambios tras la revisión: Pregunta abierta sobre si cambiar la designación y en qué organismos, sin presuponer falta de independencia; contexto con ambas votaciones y sus apoyos; respuestas de igual forma y extensión que cubren todas las combinaciones de reforma.
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Pregunta abstracta y con jerga (sesiones de control, debate anual); la opción 'exigir más' agrupa tres cosas y la 2 es un caso intermedio muy específico; la opción de menos exigencias lleva justificación ('más margen') y la de más no, y falta una opción de exigir más solo en el control. Tema de poca resonancia para el votante.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s091-20250212-v011 | Votar sí implica exigir al Gobierno que recupere el espíritu de rendición de cuentas en las sesiones de control, respondiendo realmente a las preguntas de la oposición sin evasivas ni ataques personales. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s091-20250212-v010 | Votar sí implica pedir al Gobierno que respete a las Cortes Generales y deje de vetar de forma generalizada, por razones económicas, las proposiciones de ley presentadas por la oposición. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s188-20260618-v013 | Votar sí significa censurar al Gobierno por no haber tramitado Presupuestos Generales del Estado ni celebrado un Debate del Estado de la Nación en toda la legislatura, constatar el bloqueo político y exigir que el Gobierno y su presidente asuman responsabilidad política por los casos de presunta corrupción vinculados al PSOE y a altos cargos del Ejecutivo. | sí | no | sí | no | no | no | sí | no | abs | no |
-| leg15-s052-20240627-v029 | Votar sí respalda criticar a la Vicepresidenta Tercera Teresa Ribera por faltar a sesiones de control parlamentario sin justificación institucional. | sí | no | sí | no | sí | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `institucional-eleccion-fiscal-general-cgpj` ✏️ reformulada (1)
-
-**¿Quién debería nombrar al fiscal general del Estado?**
-
-_Actualmente el fiscal general es propuesto por el Gobierno. Las votaciones recientes del Congreso han tratado sobre cómo garantizar su neutralidad y sobre la reforma de las leyes que afectan al Ministerio Fiscal._
-
-- `gobierno-propone`: Debería seguir proponiéndolo el Gobierno, como ahora
-- `parlamento-mayoria`: Debería elegirlo el Parlamento por una mayoría reforzada
-- `carrera-fiscal`: Deberían elegirlo los propios miembros de la carrera fiscal
-- `otro-organo`: Debería elegirlo un órgano independiente del Gobierno y del Parlamento
-
-Por qué: PP y Vox votaron sí a pedir al Gobierno medidas para garantizar la neutralidad e independencia del próximo fiscal general y a que no dé indicaciones a la Fiscalía; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no en ambas votaciones.
-
-Cambios tras la revisión: Centro la pregunta solo en el fiscal general (antes mezclaba Fiscalía y CGPJ), neutralizo el contexto y reformulo cuatro respuestas de igual extensión y sin justificaciones, distinguiendo quién nombra.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto es vago y alude a «votaciones recientes» sin precisar, lo que sugiere polémica; la opción 'Gobierno' lleva «como ahora» y es la única con matiz de statu quo. 'Órgano independiente' es ambiguo (¿cuál? ¿quién lo nombra?) y se solapa con 'carrera fiscal' y 'Parlamento mayoría reforzada'; falta aclarar mejor qué es independiente.
+Nota: claridad 2, neutralidad 3, relevancia 2, respuestas mal. Pregunta triple (CIS, RTVE, EFE) y jerga institucional; el contexto sobre votos de partidos es parcial e implica sesgo. Las respuestas omiten combinaciones (p. ej. CIS+RTVE sin EFE) y no dicen qué sistema alternativo. Conviene centrarse en un solo organismo o en un principio general (p. ej. designación por el Gobierno vs. mayoría cualificada/concurso).
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s154-20251211-v003 | Votar sí implica pedir al Gobierno que garantice la neutralidad del próximo Fiscal General, renuncie a proponer a Teresa Peramato para el cargo, retire las reformas de la Ley Orgánica del Poder Judicial y de Enjuiciamiento Criminal que afectan a la independencia judicial y al Ministerio Fiscal, y cambie el sistema de elección de los vocales judiciales del CGPJ para que sean elegidos por los propios jueces. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s154-20251211-v004 | Votar sí implica instar al Gobierno a no dar indicaciones que comprometan la autonomía de la nueva Fiscal General, a no promover a Álvaro García Ortiz para ningún cargo público, a no promover manifestaciones o movilizaciones contra el Tribunal Supremo o el Poder Judicial, y a adaptar el funcionamiento de RTVE para garantizar su independencia editorial. | sí | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `institucional-independencia-medios-publicos` ✏️ reformulada (2)
-
-**¿Cómo debería decidirse quién dirige RTVE y la Agencia EFE?**
-
-_En febrero y diciembre de 2025 el Congreso votó mociones que pedían al Gobierno rectificar las decisiones sobre el Consejo de Administración de RTVE y la presidencia de EFE, y adaptar RTVE a la exigencia europea de independencia editorial de los medios de servicio público._
-
-- `mantener-sistema`: Mantener el sistema actual de elección de directivos, sin cambios
-- `mayoria-parlamentaria`: Que el Parlamento los elija, pero con un apoyo mucho más amplio que la mayoría actual
-- `seleccion-profesional`: Que los elija un comité o concurso de profesionales ajeno a los partidos
-- `control-gobierno`: Que los designe directamente el Gobierno, que respondería de su gestión
-
-Por qué: PP y Vox votaron sí a pedir al Gobierno que rectifique las decisiones sobre el Consejo de RTVE y la presidencia de EFE y que adapte RTVE a la exigencia europea de independencia editorial; el resto de partidos votó no en ambas votaciones. La pregunta recoge esa división entre cambiar el sistema de designación y mantenerlo.
-
-Cambios tras la revisión: Reformulo la pregunta de forma abierta sin llamar a EFE agencia pública, quito la respuesta que mezclaba cesar directivos y nuevo sistema, explico la mayoría amplia en lenguaje llano, añado la opción de designación gubernamental y concreto el contexto con las votaciones.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto menciona mociones que piden rectificar al Gobierno y la 'exigencia europea de independencia', lo que sugiere una postura; 'mayoría actual' es ambiguo (¿mayoría reforzada vigente?) y la opción del Gobierno incluye una justificación ('respondería de su gestión') que otras no tienen. Conviene un contexto descriptivo del sistema vigente y respuestas de longitud similar.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s110-20250513-v002 | Apoyar que se tramite la reforma para reforzar la independencia del Centro de Investigaciones Sociológicas. | sí | no | sí | no | no | no | sí | no | no | no |
 | leg15-s091-20250212-v009 | Votar sí implica pedir al Gobierno que rectifique las decisiones sobre el Consejo de Administración de RTVE y la presidencia de la Agencia EFE para garantizar su independencia editorial y funcional. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s154-20251211-v004 | Votar sí implica instar al Gobierno a no dar indicaciones que comprometan la autonomía de la nueva Fiscal General, a no promover a Álvaro García Ortiz para ningún cargo público, a no promover manifestaciones o movilizaciones contra el Tribunal Supremo o el Poder Judicial, y a adaptar el funcionamiento de RTVE para garantizar su independencia editorial. | sí | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `institucional-oficina-anticorrupcion-lobbies` ✅ adoptada
+
+**¿Qué papel debería tener el Estado en prevenir la corrupción y vigilar la influencia de los grupos de presión?**
+
+_Se han planteado crear un organismo específico de prevención de la corrupción y regular por ley la actividad de los grupos de interés (lobbies). Más organismos y normas suponen más control, pero también más burocracia._
+
+- `organo-y-regulacion`: Crear un organismo independiente de prevención de la corrupción y una ley que regule los grupos de interés.
+- `solo-regulacion-lobbies`: Regular por ley la actividad de los grupos de interés, sin crear un nuevo organismo.
+- `reforzar-existentes`: Reforzar los controles internos y los organismos que ya existen, sin nuevas leyes ni organismos.
+- `no-nuevas-medidas`: No hacen falta nuevas medidas: bastan las normas y los tribunales actuales.
+
+Por qué: La oficina de prevención de la corrupción recibió el sí de PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG, y el no de PP, Vox y Junts. El decreto de lobbies tuvo sí de PSOE, Sumar, ERC, Bildu y BNG, y no de PP, Vox y Junts, con abstención de PNV y Podemos.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s131-20250916-v002 | Apoyar que se tramite la creación de una Oficina de prevención de la corrupción. | no | sí | no | sí | sí | sí | no | sí | sí | sí |
+| leg15-s198-20260916-v016 | Convalidar el decreto-ley que regula la transparencia e integridad de la actividad de los grupos de interés (lobbies). | no | sí | no | sí | abs | sí | no | sí | abs | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `institucional-presupuestos-estado-nacion` ✅ adoptada ✏️ reformulada (2)
 
@@ -1369,27 +1396,53 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las opciones 'ne
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `institucional-reforma-organismos-tc-cis` ✏️ reformulada (2)
+### `institucional-reforma-tribunal-constitucional-cgpj` ✏️ reformulada (2)
 
-**¿Debería el Congreso abrir la tramitación de una reforma de la ley que regula el funcionamiento del Tribunal Constitucional?**
+**¿Quién debería elegir a los vocales de procedencia judicial del Consejo General del Poder Judicial (CGPJ)?**
 
-_El Tribunal Constitucional se rige por una ley que el Congreso puede modificar. En septiembre de 2025 el Congreso votó si empezaba a tramitar una propuesta de reforma de esa ley; la votación era sobre iniciar el trámite, no sobre el texto final._
+_El CGPJ es el órgano de gobierno de los jueces. El Congreso votó una iniciativa que pedía cambiar el sistema de elección de sus vocales judiciales para que los eligieran los propios jueces. No salió adelante._
 
-- `tramitar-ya`: Sí, el Congreso debe empezar ya a tramitar una reforma y debatir su contenido en el proceso
-- `tramitar-con-texto-pactado`: No por ahora, el Congreso solo debe tramitarla cuando haya un texto pactado entre los grandes partidos
-- `no-tramitar`: No, el Congreso no debe tramitar ninguna reforma y la ley actual debe mantenerse
+- `jueces`: Los propios jueces y magistrados, mediante votación entre ellos.
+- `cortes`: Las Cortes Generales, por mayoría cualificada de diputados y senadores.
+- `mixto`: Un sistema mixto, con candidatos propuestos por los jueces y elegidos por las Cortes.
 
-Por qué: En la votación para tramitar una reforma de la ley del Tribunal Constitucional votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, y no PP y Vox. La pregunta recoge la división entre quienes quieren abrir el trámite de reforma y quienes se oponen.
+Por qué: Captura la división sobre el sistema de elección de los vocales judiciales del CGPJ: PP y Vox votaron sí a que los elijan los propios jueces, mientras PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
 
-Cambios tras la revisión: Reformulo la pregunta como tramitar o no una reforma (sin dar por hecho su contenido), quito la referencia al PNV y a 'ley orgánica', y pongo respuestas del mismo eje (cuándo o si tramitar) con diferencias claras.
+Cambios tras la revisión: Se centra en una sola institución (la elección de vocales judiciales del CGPJ), con tres respuestas excluyentes sobre quién elige, sin jerga ni votos de partidos en el contexto.
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Pregunta procedimental (iniciar trámite) poco clara para un ciudadano y sin explicar qué reforma se plantea; las respuestas mezclan trámite con condición política (texto pactado), la primera es más larga/matizada, y falta una opción como reformar con otro contenido o dudar; 'No por ahora' y 'No' se solapan en parte.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. El contexto menciona una iniciativa rechazada, lo que puede sesgar levemente; 'mayoría cualificada' es algo técnico y la opción mixta solapa parcialmente con las otras dos.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s133-20250923-v002 | Apoyar que se tramite una reforma de la Ley Orgánica del Tribunal Constitucional. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s154-20251211-v003 | Votar sí implica pedir al Gobierno que garantice la neutralidad del próximo Fiscal General, renuncie a proponer a Teresa Peramato para el cargo, retire las reformas de la Ley Orgánica del Poder Judicial y de Enjuiciamiento Criminal que afectan a la independencia judicial y al Ministerio Fiscal, y cambie el sistema de elección de los vocales judiciales del CGPJ para que sean elegidos por los propios jueces. | sí | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `institucional-responsabilidad-politica-gobierno` ✏️ reformulada (2)
+
+**Cuando hay investigaciones judiciales por presunta corrupción en el entorno del Gobierno, ¿qué debería hacer el presidente?**
+
+_En esta legislatura el Congreso ha votado iniciativas sobre qué debe hacer el presidente del Gobierno ante estas investigaciones: desde dar explicaciones hasta dimitir o someterse a una votación de confianza del Congreso. Hay posturas distintas sobre qué corresponde, o si corresponde algo más allá del procedimiento judicial._
+
+- `dimitir`: Dimitir o convocar elecciones anticipadas.
+- `votacion-confianza`: Someterse a una votación de confianza del Congreso.
+- `dar-explicaciones`: Dar explicaciones en el Congreso y asumir responsabilidades.
+- `nada-adicional`: Ninguna actuación adicional: que decidan los tribunales.
+
+Por qué: Las votaciones sobre pedir la dimisión del presidente o que plantee una cuestión de confianza recibieron el sí de PP, Vox y Junts y el no de PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG. Pedirle explicaciones urgentes y asunción de responsabilidad tuvo el sí de PP y Vox, la abstención del PNV y el no del resto. Exigir responsabilidad política por los casos de presunta corrupción tuvo el sí de PP, Vox y Junts, la abstención del PNV y el no de los demás.
+
+Cambios tras la revisión: Pregunta más corta y abierta sin referirse a cargos ni partidos concretos; respuestas excluyentes, de igual extensión, con lenguaje llano y con la opción de que no corresponda actuación adicional.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las respuestas «dar explicaciones» y «votación de confianza» son graduales y la primera añade «asumir responsabilidades», ambiguo; «dimitir o convocar elecciones» junta dos opciones distintas. El contexto alude a votaciones de «esta legislatura» y es algo largo, con riesgo de datar la pregunta; la opción «nada adicional» tiene un matiz explícito («que decidan los tribunales») que otras no.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s191-20260625-v018 | Votar sí respalda instar al Presidente del Gobierno a considerar plantear una cuestión de confianza ante el Congreso si decide no convocar elecciones. | sí | no | sí | no | no | no | sí | no | no | no |
+| leg15-s191-20260625-v019 | Votar sí respalda considerar que la acumulación de investigaciones por corrupción que afectan a responsables políticos nombrados por el presidente Pedro Sánchez exige su dimisión. | sí | no | sí | no | no | no | sí | no | no | no |
+| leg15-s121-20250619-v008 | Apoyar instar al Presidente del Gobierno a dar explicaciones urgentes y asumir responsabilidad sobre las tramas de corrupción destapadas por la UCO, incluida la presunta organización que gestionaba pagos a cambio de obra pública. | sí | no | sí | no | no | no | no | no | abs | no |
+| leg15-s188-20260618-v013 | Votar sí significa censurar al Gobierno por no haber tramitado Presupuestos Generales del Estado ni celebrado un Debate del Estado de la Nación en toda la legislatura, constatar el bloqueo político y exigir que el Gobierno y su presidente asuman responsabilidad política por los casos de presunta corrupción vinculados al PSOE y a altos cargos del Ejecutivo. | sí | no | sí | no | no | no | sí | no | abs | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `institucional-veto-leyes-oposicion` ✏️ reformulada (1)
 
@@ -1415,54 +1468,6 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Asunto procedime
 
 ## Derechos LGTBI
 
-### `lgtbi-acuerdo-discursos-odio` ✏️ reformulada (1)
-
-**¿Qué papel debería tener el Estado ante los discursos de odio hacia minorías y colectivos vulnerables?**
-
-_En junio de 2024 el Congreso votó una proposición no de ley para impulsar un Acuerdo de País contra los discursos de odio. Las posturas sobre qué debe hacer el Estado en este ámbito difieren._
-
-- `acuerdo-con-medidas`: Impulsar un acuerdo amplio con medidas educativas, campañas y apoyo a asociaciones.
-- `ley-vigente`: Aplicar la legislación vigente a las conductas delictivas, sin un acuerdo específico.
-- `sin-intervencion`: Limitar la intervención del Estado sobre los discursos y priorizar la libertad de expresión.
-
-Por qué: En la votación del Acuerdo de País contra los discursos de odio votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG; el PP se abstuvo y Vox votó no. La pregunta separa a quienes respaldan un acuerdo con nuevas medidas de quienes no lo apoyan.
-
-Cambios tras la revisión: Pregunta y contexto neutrales sin enumerar medidas solo para una postura; respuestas de igual extensión y tono, con las dos últimas diferenciadas (ley vigente frente a limitar la intervención); eliminada la mezcla de colectivos.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La primera respuesta es más larga y detallada que las otras, 'Acuerdo de País' es jerga y falta una postura de endurecer sanciones penales; conviene equilibrar longitud y formulación.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s049-20240620-v008 | Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `lgtbi-codigo-penal-terapias-conversion` ✏️ reformulada (2)
-
-**¿Cómo debería tratar la ley las llamadas «terapias de conversión», es decir, las prácticas que pretenden cambiar o suprimir la orientación sexual o la identidad de género de una persona?**
-
-_Hay varias vías posibles: incluirlas en el Código Penal como delito, sancionarlas con multas fuera del ámbito penal, impulsar un plan de prevención y ayuda a las víctimas con más controles a los centros y entidades, o no crear una norma específica. En el Congreso se han votado una reforma del Código Penal y una moción sobre un plan estatal de ayuda a las víctimas._
-
-- `delito-penal`: Castigarlas como delito en el Código Penal, con penas.
-- `sancion-administrativa`: Castigarlas con multas, sin que sean delito.
-- `plan-prevencion-apoyo`: Crear un plan de prevención y ayuda a las víctimas, con más controles, sin nuevos castigos.
-- `sin-norma-especifica`: No crear una norma específica y usar solo las leyes que ya existen.
-
-Por qué: En la reforma del Código Penal sobre estas terapias votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, y Vox votó no; el PP votó sí en 2025 y se abstuvo en 2026. En la moción sobre una estrategia contra las pseudoterapias, PP y Vox votaron no y el PNV se abstuvo.
-
-Cambios tras la revisión: Contexto equilibrado con las cuatro vías descritas por igual y vocabulario simplificado («tipificar», «inspección»); la opción de prevención se distingue de la última al plantear un plan activo con controles frente a no crear norma alguna.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. «Plan de prevención y ayuda... con más controles, sin nuevos castigos» es la opción más larga y matizada; el contexto añade detalle de votaciones parlamentarias que sobra. Además, la opción de plan no excluye combinarse con delito o multa, aunque se aclara con «sin nuevos castigos».
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s122-20250624-v002 | Votar sí implica apoyar que se tramite una reforma del Código Penal para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual o identidad de género. | sí | sí | no | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s191-20260625-v015 | Votar sí significa respaldar una estrategia estatal integral contra las pseudoterapias de conversión dirigidas a personas LGTBIQ+, incluyendo reparación y ayudas a las víctimas, protocolos de detección en los ámbitos sanitario, educativo y social, formación de profesionales, refuerzo de la inspección sobre centros educativos y entidades que reciben financiación pública, y prohibición de la promoción y difusión de estas prácticas, también en internet. | no | sí | no | sí | sí | sí | sí | sí | abs | sí |
-| leg15-s191-20260625-v021 | Vota sí quien apoya penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s191-20260625-v022 | Vota sí quien apoya, en su conjunto, penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
 ### `lgtbi-difusion-terapias-internet` ✅ adoptada ✏️ reformulada (2)
 
 **¿Qué debería hacer el Estado respecto a la promoción y difusión de las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona, también en internet?**
@@ -1484,6 +1489,51 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La pregunta es l
 | leg15-s191-20260625-v015 | Votar sí significa respaldar una estrategia estatal integral contra las pseudoterapias de conversión dirigidas a personas LGTBIQ+, incluyendo reparación y ayudas a las víctimas, protocolos de detección en los ámbitos sanitario, educativo y social, formación de profesionales, refuerzo de la inspección sobre centros educativos y entidades que reciben financiación pública, y prohibición de la promoción y difusión de estas prácticas, también en internet. | no | sí | no | sí | sí | sí | sí | sí | abs | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `lgtbi-discursos-odio` ✏️ reformulada (2)
+
+**¿Qué actuación deberían llevar a cabo los poderes públicos ante los mensajes de odio dirigidos contra las personas LGTBI?**
+
+_En junio de 2024 el Congreso aprobó una proposición no de ley para impulsar un Acuerdo de País contra los discursos de odio, dirigido a minorías y colectivos vulnerables. Plantea el debate sobre qué papel corresponde a las administraciones y cómo se relaciona con la libertad de expresión._
+
+- `acuerdo-educativo`: Pactar entre partidos y organizaciones un plan con educación, campañas y formación.
+- `endurecer-sanciones`: Ampliar las sanciones y los delitos para castigar con más dureza estos mensajes.
+- `mantener-ley-actual`: Aplicar las leyes vigentes tal como están, sin crear planes ni delitos nuevos.
+- `reducir-regulacion`: Recortar la regulación actual de estos mensajes para ampliar la libertad de expresión.
+
+Por qué: En la votación sobre el Acuerdo de País contra los discursos de odio votan sí PSOE, Sumar, Podemos, ERC, Junts, PNV, Bildu y BNG, el PP se abstiene y Vox vota no, lo que separa a quienes respaldan un plan consensuado de quienes se abstienen o lo rechazan.
+
+Cambios tras la revisión: Centro la pregunta en las personas LGTBI, contexto neutral sin medidas de una sola opción, y respuestas de igual longitud y tono sobre un mismo eje (qué actuación pública), con posturas diferenciadas.
+
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La primera respuesta añade detalle (educación, campañas, formación) y es más positiva que las demás; la pregunta presupone el término «mensajes de odio» y el contexto menciona solo un Acuerdo de País. Convendría igualar longitud/matiz y que 'mantener' y 'recortar' no estén redactadas de forma tan distinta en carga.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s049-20240620-v008 | Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `lgtbi-educacion-afectivo-sexual` ✅ adoptada
+
+**¿Qué papel debería tener la escuela en la educación afectivo-sexual y emocional del alumnado?**
+
+_Se discute entre impulsarla desde las administraciones educativas y reservar más decisión a las familias sobre estos contenidos._
+
+- `impulso-publico`: Las administraciones educativas deben impulsarla en todos los centros.
+- `compartido`: Debe impartirse en la escuela, pero con la posibilidad de que las familias decidan sobre sus contenidos.
+- `familias`: Debe decidirla principalmente cada familia, con la escuela limitada a otros contenidos.
+- `fuera-escuela`: No debería formar parte de la educación escolar.
+
+Por qué: Impulsar la educación afectivo-sexual: PP y Vox votan no, Junts se abstiene y el resto sí. En la moción sobre elección de los padres, PP y Vox votan sí y el resto no.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s191-20260625-v014 | Vota sí quien apoya impulsar la educación afectivo-sexual y emocional en el ámbito educativo. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
+| leg15-s066-20241010-v013 | Votar sí implica apoyar el derecho de los padres a elegir la educación de sus hijos, evitando el adoctrinamiento ideológico, lingüístico o afectivo-sexual, garantizando el acceso a la educación diferenciada y la enseñanza en español. | sí | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `lgtbi-educacion-diferenciada` ✅ adoptada ✏️ reformulada (1)
 
@@ -1508,28 +1558,27 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Tema 'lgtbi' mal
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `lgtbi-exterior-hungria-orgullo` ✏️ reformulada (2)
+### `lgtbi-exterior-hungria` ✏️ reformulada (1)
 
-**Si el Gobierno de otro país de la UE prohibiera una marcha del Orgullo LGTBI, ¿qué debería hacer el Gobierno de España, si es que debe hacer algo?**
+**Cuando un país de la Unión Europea prohíbe una marcha del Orgullo LGTBI, ¿cómo deberían responder España y las instituciones europeas?**
 
-_Los Estados miembros de la UE pueden reaccionar de formas distintas ante decisiones que otro Estado miembro toma sobre derechos de reunión y manifestación: desde actuar a través de las instituciones europeas hasta respetar que es un asunto de cada país._
+_En junio de 2025 el Congreso votó una proposición no de ley que condenaba la prohibición de la marcha del Orgullo LGTBI en Hungría e instaba a las instituciones europeas a actuar. Hay posturas distintas sobre si corresponde intervenir y con qué instrumentos._
 
-- `condena-sanciones-ue`: Condenarla públicamente y pedir a la UE sanciones contra ese Gobierno.
-- `condena-foros-ue`: Condenarla públicamente y llevar el asunto a la UE sin pedir sanciones.
-- `via-bilateral`: Expresar su desacuerdo solo por vía diplomática bilateral, sin actuar en la UE.
-- `no-actuar`: No actuar ni pronunciarse, por ser un asunto interno de ese Estado.
+- `sanciones`: Con condena pública y sanciones europeas si el país persiste.
+- `solo-diplomacia`: Con condena pública y diálogo diplomático, sin sanciones.
+- `no-intervenir`: Sin intervenir, por ser un asunto interno de cada país.
 
-Por qué: En la votación sobre la prohibición del Orgullo en Hungría, PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí; el PP se abstuvo y Vox votó no. La pregunta separa quienes apoyan condenar y activar medidas europeas de quienes se abstienen o rechazan esa actuación.
+Por qué: La condena a Hungría y la petición de medidas europeas reciben el sí de casi todos los partidos, el PP se abstiene y Vox vota no.
 
-Cambios tras la revisión: Se formula como hipótesis abierta sin citar la votación ni el país en el contexto, se iguala la extensión de las respuestas y se diferencia la opción bilateral por el canal (solo diplomacia directa, sin actuar en la UE).
+Cambios tras la revisión: Reformulé la pregunta como abierta sin dar por vulnerado el Estado de Derecho, atribuí el contexto a la votación, igualé la extensión de las respuestas y corregí la concordancia verbal.
 
-Nota: claridad 4, neutralidad 3, relevancia 2, respuestas bien. Hipotético y de política exterior, poco central para el voto; las dos primeras opciones son largas y detalladas frente a las otras, y falta una opción intermedia (pronunciarse sin actuar en la UE). Las dos primeras se parecen (condena pública + UE), solo difieren en sanciones.
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto cita la condena del Congreso (sugiere una postura) y la pregunta presupone que hay que "responder"; las opciones con condena están más desarrolladas que la de no intervenir; tema (Hungría) algo lejano para el votante.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s121-20250619-v003 | Votar sí significa condenar la prohibición de la marcha del Orgullo LGTBI en Hungría, exigir al Gobierno húngaro que respete los derechos de reunión y expresión de las personas LGTBI, instar a la UE a activar mecanismos de sanción por vulneración del Estado de Derecho, reforzar el apoyo a organizaciones LGTBI amenazadas y defender el liderazgo de España en la promoción de estos derechos a nivel internacional. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `lgtbi-inspeccion-entidades-financiadas`
 
@@ -1619,56 +1668,59 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Usa el eufemismo
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `lgtbi-reparacion-victimas-inspeccion` ✏️ reformulada (2)
+### `lgtbi-terapias-conversion` ✏️ reformulada (1)
 
-**¿Qué debería hacer el Estado, si debe hacer algo, ante las llamadas terapias de conversión dirigidas a personas LGTBI?**
+**¿Qué papel debería tener la ley ante las llamadas terapias de conversión, es decir, las prácticas que pretenden cambiar la orientación sexual o la identidad de género de una persona?**
 
-_Las terapias de conversión son prácticas que pretenden cambiar o suprimir la orientación sexual o la identidad de género de una persona. El Congreso votó una moción que pedía una estrategia estatal con ayudas a las víctimas, protocolos y más inspección, y una reforma del Código Penal para sancionar estas prácticas._
+_El Congreso ha votado sobre estas prácticas una reforma del Código Penal y, por separado, una estrategia estatal con ayudas a víctimas, inspección y formación. Hay posturas que defienden sancionarlas penalmente, otras que prefieren medidas no penales y otras que no ven necesaria una regulación específica._
 
-- `penal-y-estrategia`: Reformar el Código Penal para sancionarlas y aprobar además una estrategia con ayudas a víctimas y controles.
-- `solo-penal`: Reformar el Código Penal para sancionarlas, sin aprobar una estrategia con ayudas ni controles específicos.
-- `normativa-vigente`: Aplicar la normativa y los servicios existentes, sin reformar el Código Penal ni crear programas nuevos.
-- `sin-intervencion`: No hacer ninguna intervención pública específica, por considerar que no corresponde al Estado.
+- `solo-penal`: Sancionarlas en el Código Penal, sin añadir otras medidas específicas.
+- `penal-y-apoyo`: Sancionarlas en el Código Penal y además crear ayudas a víctimas, inspección y formación.
+- `solo-no-penal`: Combatirlas con ayudas a víctimas, inspección y formación, sin usar el Código Penal.
+- `sin-regulacion`: No aprobar ninguna norma ni programa específico, al bastar con la legislación existente.
 
-Por qué: En la moción sobre una estrategia estatal votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG, PNV se abstuvo y PP y Vox votaron no. En la reforma del Código Penal votaron sí todos salvo PP, que se abstuvo, y Vox, que votó no. Se separa así entre sanción penal con estrategia, solo sanción penal y rechazo de ambas.
+Por qué: Recoge la división sobre la reforma penal: Vox vota no, PP la apoya en 2025 y se abstiene en 2026, y el resto vota sí. En la estrategia integral con ayudas e inspección, PP y Vox votan no, PNV se abstiene y el resto vota sí.
 
-Cambios tras la revisión: Igualé la longitud y estructura de las respuestas, expliqué qué son las terapias de conversión, sustituí "limitación de su difusión" por términos más claros y añadí la opción intermedia de solo reforma penal sin estrategia, dejando la combinada como primera.
+Cambios tras la revisión: Reescribo el contexto sin presuponer regular, y separo las respuestas en cuatro posturas excluyentes (solo penal, penal más apoyo, solo no penal, sin norma) con extensión similar.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto describe solo la moción favorable a sancionar y la última respuesta añade una justificación ('por considerar que no corresponde al Estado') que las demás no llevan; falta la combinación 'estrategia sin reforma penal'; 'normativa vigente' y 'sin intervención' pueden confundirse algo.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las respuestas combinan dos dimensiones (penal y medidas de apoyo), lo que las hace algo más complejas; 'penal' y 'sin regulación' no son simétricas en detalle. Contexto algo largo y 'llamadas terapias' puede leerse como connotación; el tema es de relevancia media.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s191-20260625-v015 | Votar sí significa respaldar una estrategia estatal integral contra las pseudoterapias de conversión dirigidas a personas LGTBIQ+, incluyendo reparación y ayudas a las víctimas, protocolos de detección en los ámbitos sanitario, educativo y social, formación de profesionales, refuerzo de la inspección sobre centros educativos y entidades que reciben financiación pública, y prohibición de la promoción y difusión de estas prácticas, también en internet. | no | sí | no | sí | sí | sí | sí | sí | abs | sí |
+| leg15-s122-20250624-v002 | Votar sí implica apoyar que se tramite una reforma del Código Penal para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual o identidad de género. | sí | sí | no | sí | sí | sí | sí | sí | sí | sí |
 | leg15-s191-20260625-v021 | Vota sí quien apoya penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s191-20260625-v022 | Vota sí quien apoya, en su conjunto, penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s191-20260625-v015 | Votar sí significa respaldar una estrategia estatal integral contra las pseudoterapias de conversión dirigidas a personas LGTBIQ+, incluyendo reparación y ayudas a las víctimas, protocolos de detección en los ámbitos sanitario, educativo y social, formación de profesionales, refuerzo de la inspección sobre centros educativos y entidades que reciben financiación pública, y prohibición de la promoción y difusión de estas prácticas, también en internet. | no | sí | no | sí | sí | sí | sí | sí | abs | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ## Medio ambiente y energía
 
-### `medio_ambiente-agua-infraestructuras` ✏️ reformulada (2)
+### `medio_ambiente-agua-infraestructuras` ✏️ reformulada (1)
 
-**¿Cuál debería ser el principal enfoque para garantizar el agua en las zonas con escasez?**
+**¿Qué enfoque debería seguir España para garantizar el agua en los territorios con escasez?**
 
-_En las votaciones del Congreso sobre agua se han planteado trasvases entre cuencas, nuevas presas, embalses y desaladoras, y planes o pactos nacionales del agua. Se pide elegir la vía que debería tener más peso, aunque se puedan complementar con otras._
+_Las votaciones del Congreso han tratado el mantenimiento de trasvases entre cuencas, obras hídricas pendientes y un plan nacional con nuevos embalses. Estas medidas tienen costes y efectos ambientales distintos._
 
-- `trasvases-cuencas`: Mantener los trasvases y conectar más unas cuencas con otras
-- `nuevas-obras`: Construir nuevas presas, embalses y desaladoras en cada zona
-- `ahorro-reutilizacion`: Reducir el consumo y reutilizar más agua ya usada
+- `reducir-trasvases`: Reducir los trasvases y priorizar el ahorro de agua y los caudales de los ríos.
+- `mantener-trasvases`: Mantener los trasvases actuales sin construir nuevas grandes infraestructuras.
+- `obras-pendientes`: Terminar las obras hídricas estatales pendientes en cada territorio, sin conectar cuencas.
+- `embalses-interconexion`: Aprobar un plan nacional que conecte cuencas y construya nuevos embalses.
 
-Por qué: PP y Vox votaron sí a seguir tramitando el mantenimiento del trasvase Tajo-Segura, a un plan urgente de infraestructuras hídricas en Andalucía y a impulsar un Pacto Nacional del Agua. Vox también votó sí a un plan con interconexión de cuencas y nuevos embalses, con el PP abstenido. El resto de partidos votó no en estas votaciones, con Podemos abstenido en el trasvase.
+Por qué: PP y Vox votaron sí a seguir tramitando el mantenimiento del trasvase Tajo-Segura, al plan de obras hídricas en Andalucía y al pacto nacional del agua; PSOE, Sumar, Bildu, BNG, ERC, Junts y PNV votaron no en todas, y Podemos se abstuvo en el trasvase. En el plan con interconexión de cuencas y nuevos embalses, Vox votó sí, PP se abstuvo y el resto votó no.
 
-Cambios tras la revisión: Reformulo la pregunta como elección de un enfoque principal, elimino la opción mixta solapada y dejo tres respuestas excluyentes de igual extensión sobre el origen del agua (trasvases, obras nuevas, ahorro y reutilización).
+Cambios tras la revisión: Unifiqué el eje en cómo garantizar el agua (de menos a más infraestructura), quité el pacto de consenso por ser un método, cuatro opciones distintas de igual extensión, sin jerga local y con enunciado abierto.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Las opciones de oferta se solapan (trasvases y nuevas obras son ambas infraestructura hidráulica) y faltan posturas como desalación frente a presas o gestión de la demanda en agricultura; 'Mantener' los trasvases implica statu quo mientras otras son 'construir', y 'reutilizar agua ya usada' es algo vago; el contexto menciona planes nacionales del agua que no tienen respuesta; 'nuevas obras' agrupa presas y desaladoras, que tienen apoyos distintos.
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las respuestas mezclan dimensiones (trasvases, obras, embalses, ahorro) y no son excluyentes: 'obras pendientes sin conectar cuencas' y 'mantener trasvases sin nuevas infraestructuras' se solapan, y falta una opción de desalación/reutilización; la primera opción añade 'ahorro y caudales de los ríos' (más matizada) y 'obras hídricas', 'cuencas' y 'caudales' son algo técnicos.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s110-20250513-v001 | Apoyar que se siga tramitando la proposición de ley para mantener el trasvase Tajo-Segura. | sí | no | sí | no | abs | no | no | no | no | no |
 | leg15-s177-20260430-v003 | Votar sí implica instar al Gobierno a aprobar y financiar con urgencia un plan para culminar las infraestructuras hídricas estatales pendientes en Andalucía (presas, desaladoras, encauzamientos y otras obras), en los términos originales presentados por el PP. | sí | no | sí | no | no | no | no | no | · | no |
-| leg15-s136-20251008-v112 | Vale a favor de impulsar la negociación de un Pacto Nacional del Agua basado en el consenso con todos los territorios y sectores afectados. | sí | no | sí | no | no | no | no | no | no | no |
 | leg15-s118-20250612-v009 | Votar sí implica apoyar un Plan Nacional de Soberanía Energética que aproveche todas las fuentes sin veto ideológico, prorrogue las centrales nucleares y planifique nuevas, impulse el almacenamiento hidroeléctrico y apruebe un Plan Nacional del Agua con nuevos embalses. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s136-20251008-v112 | Vale a favor de impulsar la negociación de un Pacto Nacional del Agua basado en el consenso con todos los territorios y sectores afectados. | sí | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `medio_ambiente-apagon-red-electrica` ✏️ reformulada (1)
 
@@ -1720,27 +1772,6 @@ Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. Tema técnico y 
 | leg15-s141-20251022-v004 | Votar sí implica apoyar frenar la expansión de renovables, mantener y ampliar la energía nuclear, derogar la Ley de cambio climático y las políticas del Pacto Verde europeo, suprimir el sistema de comercio de derechos de emisión, reforzar la red eléctrica e impulsar la destitución de la presidenta de Red Eléctrica, además de un Plan Nacional del Agua. | abs | no | sí | no | no | no | no | no | no | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `medio_ambiente-costas-edificaciones` ❌ no apta
-
-**¿Qué debería pasar con las viviendas y edificios tradicionales que quedaron en dominio público de costas?**
-
-_La Ley de Costas protege el litoral, pero algunos núcleos tradicionales quedaron en terrenos de dominio público. Preservarlos puede chocar con la protección de la costa._
-
-- `aplicar-ley`: Aplicar la Ley de Costas tal como está para proteger el litoral
-- `excepciones-limitadas`: Permitir excepciones muy limitadas, caso por caso
-- `preservar-conjuntos`: Modificar la ley para preservar los conjuntos urbanos costeros tradicionales
-- `preservar-amplio`: Reformar la ley de forma amplia para dar seguridad a los propietarios actuales
-
-Por qué: PP, Vox, ERC, Junts y PNV votaron sí a modificar la Ley de Costas; PSOE, Sumar, Podemos y Bildu votaron no, y el BNG se abstuvo.
-
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Las respuestas 'preservar-conjuntos' y 'preservar-amplio' se confunden (ambas reformar la ley a favor de propietarios/núcleos); 'excepciones limitadas' también queda cerca. Jerga ('dominio público de costas') poco clara; el contexto enmarca la reforma como 'preservar' (vocabulario de un bando) y hay más matices para las posturas de reforma que para la de mantener la ley. Tema de relevancia limitada fuera de zonas costeras.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s116-20250610-v001 | Vota a favor de tomar en consideración la modificación de la Ley de Costas para preservar conjuntos urbanos costeros tradicionales y otras instalaciones de interés público en terrenos que han pasado a ser dominio público marítimo-terrestre | sí | no | sí | no | no | sí | sí | no | sí | abs |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `medio_ambiente-costas-viviendas-litoral` ✏️ reformulada (1)
 
@@ -1812,53 +1843,80 @@ Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Mezcla IVA, impue
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `medio_ambiente-movilidad-sostenible` ✏️ reformulada (2)
+### `medio_ambiente-nuclear-futuro` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué postura debería adoptar el Congreso ante la Ley de Movilidad Sostenible, que regula el transporte y las emisiones asociadas?**
+**¿Qué debería hacer España con el calendario de cierre de sus centrales nucleares?**
 
-_La Ley de Movilidad Sostenible es una norma estatal que regula el transporte público y la reducción de emisiones del transporte. Implica obligaciones y costes para administraciones y usuarios, y busca mejorar el servicio y reducir la contaminación. El Congreso votó rechazarla en bloque (no prosperó) y después la aprobó definitivamente._
+_España tiene un calendario previsto para el cierre de sus centrales nucleares. Quienes defienden mantenerlo señalan cuestiones como los residuos, la seguridad y el impulso a otras fuentes de energía; quienes defienden retrasarlo o revertirlo apuntan a la estabilidad del suministro y a la descarbonización. ¿Qué postura se acerca más a la tuya?_
 
-- `aprobar`: Aprobarla, con su regulación del transporte público y de las emisiones
-- `rechazar-sin-alternativa`: Rechazarla y no sustituirla por otra ley estatal de movilidad
-- `rechazar-y-nueva`: Rechazarla y que el Gobierno presente otra ley con contenido distinto
+- `mantener-calendario`: Mantener el calendario de cierre actual y no ampliar la vida útil de ninguna central.
+- `prorrogar-algunas`: Prorrogar solo algunas centrales, según informes técnicos, y cerrar el resto.
+- `prorrogar-todas`: Prorrogar la vida útil de todas las centrales existentes, sin construir nuevas.
+- `prorrogar-y-nuevas`: Prorrogar las centrales existentes y planificar la construcción de otras nuevas.
 
-Por qué: En la votación para rechazar la ley en bloque, PP y Vox votaron a favor y el resto de partidos en contra. En la votación del dictamen final, PSOE, Sumar, ERC, Junts, PNV, Bildu y BNG votaron a favor, PP y Vox en contra y Podemos se abstuvo. Captura la división entre aprobar la ley y rechazarla.
+Por qué: PP y Vox votaron a favor de extender la vida útil de las nucleares y de tramitar una ley que garantice su papel (Vox además pidió planificar nuevas), mientras PSOE, Sumar, Podemos, Bildu, BNG y PNV votaron en contra; ERC y Junts se abstuvieron en alguna votación.
 
-Cambios tras la revisión: Concreto la ley por su nombre, simplifico el contexto y reformulo las respuestas como posturas ante la ley (aprobar, rechazar sin alternativa, rechazar y sustituir), con redacción equilibrada y más distinguibles.
+Cambios tras la revisión: Contexto equilibrado con argumentos de ambos lados, pregunta centrada en el calendario, y respuestas de longitud similar, sin términos vagos y con 'algunas' frente a 'todas' como diferencia concreta.
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Pregunta sobre una ley concreta y su trámite parlamentario, ya votada (obsoleta). El contexto es confuso (rechazada y luego aprobada) y enumera beneficios de la ley ('mejorar el servicio'). La opción aprobar es más positiva y detallada. Faltan posturas como aprobarla con cambios, y las dos de rechazo son poco distinguibles del fondo. Convendría plantear la cuestión de fondo (más inversión pública en transporte, restricciones a vehículos contaminantes).
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Falta la opción de adelantar el cierre; el contexto menciona 'descarbonización' y 'impulso a otras fuentes' en un orden que podría favorecer ligeramente, y las respuestas de prórroga son más matizadas que la de mantener.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s063-20240926-v006 | Apoyar rechazar en bloque el Proyecto de Ley de Movilidad Sostenible y devolverlo al Gobierno sin continuar su tramitación. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s136-20251008-v116 | Apoyar la aprobación definitiva de la Ley de Movilidad Sostenible. | no | sí | no | sí | abs | sí | sí | sí | sí | sí |
+| leg15-s091-20250212-v001 | Votar sí implica instar al Gobierno a extender la vida útil de las centrales nucleares, facilitar su sostenibilidad económica, dialogar con los territorios afectados por su cierre, pedir informes de impacto a CNMC y REE, derogar el artículo 10 de la Ley de Cambio Climático y revisar el calendario y los planes de cierre nuclear. | sí | no | sí | no | no | abs | abs | no | no | no |
+| leg15-s119-20250617-v001 | Votar sí implica apoyar que se tramite una ley para garantizar el papel de la energía nuclear en la descarbonización del sistema energético. | sí | no | sí | no | no | no | abs | no | no | no |
+| leg15-s111-20250514-v006 | Votar sí significa pedir al Gobierno que solicite una auditoría de la UE sobre el apagón eléctrico del 28 de abril, actualice la Estrategia de Seguridad Energética Nacional (incluyendo el impacto del cierre de las nucleares), apruebe nuevos protocolos de protección de la red, introduzca el principio de neutralidad tecnológica en la revisión del PNIEC, impulse las interconexiones eléctricas con Europa hasta el 15% y cree incentivos para reforzar la resiliencia de la red eléctrica. | sí | no | sí | no | no | no | abs | no | no | no |
+| leg15-s118-20250612-v009 | Votar sí implica apoyar un Plan Nacional de Soberanía Energética que aproveche todas las fuentes sin veto ideológico, prorrogue las centrales nucleares y planifique nuevas, impulse el almacenamiento hidroeléctrico y apruebe un Plan Nacional del Agua con nuevos embalses. | abs | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
-### `medio_ambiente-renovables-terreno-agricola` ✏️ reformulada (2)
+### `medio_ambiente-pacto-verde` ✏️ reformulada (2)
 
-**¿Qué trámite de autorización ambiental debería aplicarse a las grandes plantas de energía renovable en terrenos agrícolas?**
+**¿Qué postura debería adoptar España ante el Pacto Verde europeo, el conjunto de políticas de la UE para reducir las emisiones contaminantes hasta compensar las que se emiten en 2050?**
 
-_Actualmente, algunas grandes plantas renovables pueden tramitarse con un procedimiento ambiental más rápido, con menos pasos y plazos más cortos. Se discute si ese procedimiento debe aplicarse también cuando el proyecto se ubica en terrenos agrícolas. Unos destacan la rapidez para generar energía renovable; otros, la protección del suelo agrícola._
+_El Pacto Verde europeo es el marco de políticas de la UE para reducir las emisiones de gases de efecto invernadero hasta lograr en 2050 un balance neto de cero. En el Congreso se ha votado respaldarlo, rechazarlo y revertir las políticas derivadas de él. También se ha votado apoyar el veto en el Consejo de la UE a una norma concreta derivada de él, la Ley de Restauración de la Naturaleza._
 
-- `mantener-rapido`: Mantener el procedimiento rápido actual en todos los terrenos, también en los agrícolas
-- `rapido-con-excepciones`: Mantener el procedimiento rápido, pero no en las zonas agrícolas de especial valor
-- `procedimiento-completo`: Exigir el procedimiento ambiental completo en todos los terrenos agrícolas
-- `prohibir-agricola`: No permitir estas plantas en terrenos agrícolas, solo en tejados o suelos degradados
+- `respaldar`: Respaldar sus objetivos y seguir aplicando las políticas que los desarrollan.
+- `no-respaldar-vetar-normas`: No respaldarlo en conjunto, sin pedir su rechazo, y vetar en la UE normas concretas.
+- `rechazar-revertir`: Pedir a la UE su rechazo y revertir en España las políticas derivadas de él.
 
-Por qué: Según las posiciones, solo Vox votó sí a dejar sin efecto los trámites simplificados para las macroplantas renovables en terreno agrícola, a revertir el sobredimensionamiento renovable y a frenar su expansión; PSOE, Sumar, PNV, Junts, ERC, Bildu, BNG y Podemos votaron no. El PP votó no en las dos primeras y se abstuvo en la moción de octubre de 2025.
+Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron a favor de respaldar el Pacto Verde y en contra de rechazarlo o revertir sus políticas. Vox votó en contra de respaldarlo y a favor de rechazarlo, revertir sus políticas y apoyar el veto a la Ley de Restauración de la Naturaleza. El PP votó no a respaldarlo, se abstuvo en rechazarlo y en revertirlo, y votó sí al veto a esa ley.
 
-Cambios tras la revisión: Simplifico el lenguaje técnico (procedimiento rápido/completo), equilibro el contexto, igualo la longitud de las respuestas y separo mejor la 2 de la 3 (excepciones puntuales frente a trámite completo en todo suelo agrícola).
+Cambios tras la revisión: Simplifico el lenguaje (sin «neutralidad climática»), equilibro el contexto y las respuestas en extensión y tono, y separo la postura intermedia (no respaldar y vetar normas concretas) de la de rechazar y revertir, manteniendo el eje de la postura de España ante la UE.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Lenguaje técnico ("procedimiento ambiental rápido/completo" sin explicar qué es); contexto describe el procedimiento rápido con ventajas y la protección del suelo de forma desigual; la opción 'rapido-con-excepciones' es más matizada y 'especial valor' es vago; falta postura de simplificar aún más.
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Pregunta larga y jerga (Pacto Verde, veto en el Consejo, Ley de Restauración); falta una opción intermedia de apoyar objetivos pero flexibilizar/ralentizar plazos; la opción 1 es de apoyo total mientras la 2 y 3 son más matizadas (asimetría de longitud y matiz); 'no respaldarlo sin pedir su rechazo' es confusa y se solapa con la 3 para quien quiera vetar y revertir; la definición 'compensar las que se emiten' es algo imprecisa.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s111-20250514-v001 | Votar sí significa respaldar los objetivos del Pacto Verde europeo (neutralidad climática en 2050) y apoyar que España siga impulsando la transición energética, la descarbonización y medidas de adaptación al cambio climático en colaboración con comunidades autónomas y entes locales. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s043-20240530-v034 | Votar sí implica pedir que España rechace ante la UE el Pacto Verde Europeo y toda la normativa derivada de él. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s043-20240530-v035 | Votar sí implica pedir que se reviertan todas las políticas y estrategias derivadas del Pacto Verde Europeo. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s043-20240530-v036 | Votar sí implica apoyar el veto a la Ley de Restauración de la Naturaleza de la UE en el Consejo. | sí | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `medio_ambiente-renovables-suelo-agricola` ✏️ reformulada (2)
+
+**¿Qué criterio debería seguir España para autorizar grandes plantas de energía renovable en terrenos agrícolas?**
+
+_Algunas grandes plantas de energía renovable se proyectan en terrenos de cultivo. Existen procedimientos de evaluación ambiental simplificados para tramitar estos proyectos._
+
+- `sin-restricciones`: Autorizarlas en terreno agrícola con los mismos trámites que en cualquier otro suelo, sin limitaciones adicionales.
+- `zonas-planificadas`: Autorizarlas solo en las zonas de terreno agrícola que señale una planificación territorial previa.
+- `evaluacion-completa`: Exigir en terreno agrícola una evaluación ambiental completa, sin el procedimiento simplificado.
+- `prohibir-suelo-agricola`: No autorizarlas en terreno agrícola y situarlas en otros tipos de suelo.
+
+Por qué: En las dos votaciones de junio de 2025 sobre renovables y terreno agrícola, solo Vox votó sí a preservar el terreno agrícola y dejar sin efecto los trámites simplificados, y a revertir el sobredimensionamiento de las instalaciones renovables. Todos los demás partidos, incluido el PP, votaron no.
+
+Cambios tras la revisión: Sustituyo las respuestas solapadas por cuatro posturas distintas y de extensión similar, todas centradas en el terreno agrícola (incluida la de no autorizarlas); concreto el procedimiento simplificado, quito la referencia al Congreso del contexto y retiro la votación mixta de marzo de 2025.
+
+Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. Jerga: «evaluación ambiental simplificada/completa» y «planificación territorial» poco comprensibles para un ciudadano; 'zonas-planificadas' y 'evaluacion-completa' se solapan en parte (ambas son vías intermedias con control) y no queda claro qué las separa; falta una postura que priorice sin límite la rapidez/renovables frente a protección, aunque la primera la cubre; el contexto sugiere implícitamente que el procedimiento simplificado es una facilidad especial.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s118-20250612-v004 | Votar sí implica preservar el terreno agrícola frente a movimientos especulativos para instalar macroplantas de energías renovables, en especial eliminando los trámites simplificados de evaluación ambiental previstos en los Reales Decretos-ley 6/2022 y 20/2022. | no | no | sí | no | no | no | no | no | no | no |
 | leg15-s118-20250612-v003 | Votar sí implica pedir evaluar y acometer la reversión del actual sobredimensionamiento de las instalaciones de generación eléctrica a partir de fuentes de energía renovables en España. | no | no | sí | no | no | no | no | no | no | no |
-| leg15-s141-20251022-v004 | Votar sí implica apoyar frenar la expansión de renovables, mantener y ampliar la energía nuclear, derogar la Ley de cambio climático y las políticas del Pacto Verde europeo, suprimir el sistema de comercio de derechos de emisión, reforzar la red eléctrica e impulsar la destitución de la presidenta de Red Eléctrica, además de un Plan Nacional del Agua. | abs | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `medio_ambiente-restauracion-naturaleza-ue` ✏️ reformulada (1)
 
@@ -1885,6 +1943,29 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Tema europeo alg
 
 ## Memoria histórica
 
+### `memoria-desclasificar-23f` ✏️ reformulada (1)
+
+**¿Qué debería hacer el Gobierno con los documentos reservados que conserva sobre el intento de golpe de Estado del 23 de febrero de 1981?**
+
+_Hay documentos sobre el 23-F que el Gobierno mantiene con acceso restringido. Hacerlos públicos puede dar más información histórica. También puede afectar a datos que se protegen por motivos de seguridad u otras razones._
+
+- `publicar-todo`: Hacer pública toda la documentación que conserva sobre el 23-F.
+- `publicar-con-excepciones`: Hacer pública la documentación salvo la que afecte a la seguridad del Estado.
+- `acceso-bajo-peticion`: Permitir el acceso solo cuando lo soliciten la justicia o investigadores.
+- `no-publicar-mas`: No hacer pública más documentación de la que ya se puede consultar.
+
+Por qué: En la votación sobre instar al Gobierno a hacer pública toda la documentación del 23-F, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí, mientras que PSOE, PP y Vox votaron no. Esto separa al PSOE de sus socios de investidura.
+
+Cambios tras la revisión: Pregunta abierta en lugar de «¿debería publicar todo?», sin el término técnico «desclasificar»; cuatro respuestas del mismo tono y longitud, sin la justificación de «ya juzgado» y con una diferencia clara entre publicar con excepciones y dar acceso solo bajo petición.
+
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. El contexto menciona los beneficios de publicar antes que los límites; "acceso restringido" y "reservados" son algo técnicos. Las respuestas 'publicar-con-excepciones' y 'acceso-bajo-peticion' se parecen algo, y falta una opción tipo 'no sabe/otra'; el asunto tiene relevancia media-baja en el voto.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s079-20241121-v027 | Votar sí implica apoyar que el Gobierno desclasifique y haga pública toda la documentación en su poder sobre el intento de Golpe de Estado del 23 de febrero de 1981. | no | no | no | sí | sí | sí | sí | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `memoria-enaltecimiento-fascismo` ✏️ reformulada (1)
 
 **¿Qué debería establecer la ley sobre el enaltecimiento público del fascismo y del nazismo?**
@@ -1907,72 +1988,28 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La opción 1 añ
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `memoria-enaltecimiento-fascismo-prohibicion`
+### `memoria-legado-historia-espana` ✏️ reformulada (2)
 
-**¿Debería prohibirse por ley el enaltecimiento del fascismo y del nazismo?**
+**¿Cómo debería abordar el Gobierno la enseñanza de la historia de España y la difusión de su pasado cultural?**
 
-_Se enfrenta la protección frente a la apología de estos regímenes con la libertad de expresión y de opinión._
+_En marzo de 2024 el Congreso votó una moción que pedía al Gobierno impulsar políticas culturales sobre la aportación histórica de España, elaborar un nuevo currículo de Historia con criterios de la Real Academia de la Historia y reforzar la acción diplomática y cultural en el exterior. Fue rechazada. Hay posturas distintas sobre qué papel debe tener el Gobierno en estos ámbitos._
 
-- `prohibir-ambos`: Sí, prohibirlo expresamente en la ley con sanciones
-- `solo-actos-violentos`: Solo cuando incite directamente a la violencia o al odio
-- `sin-prohibicion`: No, la libertad de expresión debe amparar también estas opiniones
+- `politica-y-curriculo`: Impulsar desde el Gobierno la difusión cultural y diplomática del pasado de España y cambiar el currículo de Historia.
+- `solo-difusion`: Impulsar desde el Gobierno la difusión cultural y diplomática del pasado de España, sin cambiar el currículo de Historia.
+- `solo-curriculo`: Cambiar el currículo de Historia con criterio de expertos, sin una acción cultural y diplomática específica del Gobierno.
+- `mantener-actual`: Mantener el currículo y la difusión actuales, sin nuevas iniciativas del Gobierno sobre la historia.
 
-Por qué: Vox votó no a impulsar la prohibición; PP, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí y el PSOE se abstuvo.
+Por qué: Recoge la división en la moción sobre el legado cultural y el currículo de Historia: PP y Vox votaron sí, mientras PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La opción 'Sí' lleva 'expresamente... con sanciones' y 'enaltecimiento' es vocabulario jurídico/de un bando; la opción 'No' va más argumentada que las demás (apela a la libertad de expresión). La respuesta 'prohibir-ambos' no cuadra con el id. Se podría igualar la longitud y precisar que ya existen límites legales (incitación al odio).
+Cambios tras la revisión: Pregunta abierta sin la palabra «legado», contexto más neutro y respuestas separadas por dos ejes concretos (difusión y currículo), eliminando la opción solapada.
 
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s043-20240530-v013 | Votar sí implica apoyar reformas legislativas para prohibir el enaltecimiento del fascismo y el nazismo. | sí | abs | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `memoria-eta-crimenes-sin-resolver` ✏️ reformulada (2)
-
-**¿Qué debería hacer el Estado respecto a los crímenes de ETA que siguen sin resolver?**
-
-_El Congreso votó en febrero de 2024 tomar en consideración una proposición de ley orgánica sobre los crímenes de ETA sin resolver. Se debate si hace falta una ley propia para impulsar su esclarecimiento o si bastan los instrumentos ya existentes._
-
-- `ley-especifica`: Aprobar una ley propia dedicada a los casos de ETA sin resolver
-- `medios-actuales`: Usar los instrumentos legales actuales, reforzando sus medios judiciales y policiales
-- `cerrar-asunto`: Dar por concluida la vía de investigación de los casos pendientes
-
-Por qué: Captura la división sobre la toma en consideración de la ley orgánica de crímenes de ETA sin resolver: PP y Vox votaron sí; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
-
-Cambios tras la revisión: Elimino la opción de norma general sobre víctimas (se confundía con la ley nueva) y la de 'sin nuevas medidas', y añado una de cierre del asunto con redacción neutra; igualo la extensión de las respuestas y concreto el contexto sin dar por buena ninguna postura.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La opción 'cerrar-asunto' es un extremo poco defendido y formulada de forma eufemística; la primera opción es más concreta que las demás; el contexto da por hecho que hay una ley específica en debate y es un tema algo de nicho frente a otros asuntos de voto.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s019-20240206-v002 | Implica apoyar que se tome en consideración la proposición de ley orgánica sobre crímenes de ETA sin resolver y sus víctimas, para cumplir el informe del Parlamento Europeo de 2022. | sí | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `memoria-historia-legado-espana-curriculo` ✏️ reformulada (2)
-
-**¿Qué papel debería tener el Estado en la difusión y la enseñanza de la historia de España?**
-
-_En 2024 el Congreso votó una moción sobre políticas culturales y currículo de Historia, y varias iniciativas sobre cómo los poderes públicos abordan el pasado, entre ellas las políticas de memoria democrática. Los grupos discreparon sobre qué debe promover el Estado y con qué enfoque._
-
-- `legado-cultural`: El Estado debería promover la contribución histórica y cultural de España y su proyección en Iberoamérica.
-- `memoria-democratica`: El Estado debería promover la memoria democrática y el reconocimiento de las víctimas de la dictadura.
-- `ambas-lineas`: El Estado debería promover a la vez el legado cultural de España y la memoria democrática.
-- `sin-linea-oficial`: El Estado debería limitarse a garantizar contenidos elaborados por historiadores, sin promover una línea oficial.
-- `no-intervenir`: El Estado no debería intervenir en la difusión de la historia, que correspondería a comunidades y centros.
-
-Por qué: En la moción sobre el legado cultural y el currículo de Historia votaron sí PP y Vox, y no PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG. En la proposición sobre políticas de memoria democrática votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, y no PP y Vox.
-
-Cambios tras la revisión: Contexto neutralizado citando ambas votaciones, respuestas reescritas con una sola idea y mismo formato, eliminado el solape entre currículo común y mínimos comunes, y añadida la postura de no intervención del Estado.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto es vago (moción de 2024 sin concretar) y las dos primeras opciones usan vocabulario de cada bando ("proyección en Iberoamérica" vs "víctimas de la dictadura"); falta acotar si se trata del currículo escolar o de la difusión cultural general.
+Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. La pregunta mezcla dos asuntos (difusión cultural/diplomática y currículo) y el contexto cita una moción con criterios de la RAH, lo que la politiza; las respuestas no cubren 'cambiar currículo' con otros criterios, ni reducir la acción actual; 'solo-curriculo' añade 'criterio de expertos' que la hace más atractiva que las demás; formulación 'cambiar el currículo' sin decir en qué sentido. Tema de relevancia media-baja.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s029-20240314-v033 | Votar sí significa instar al Gobierno a impulsar políticas culturales que resalten la aportación histórica de España a la civilización e Iberoamérica, proteger monumentos y patrimonio frente a ataques, reformar el currículo de Historia conforme a criterios de la Real Academia de la Historia, y reforzar la acción diplomática y de difusión cultural (Instituto Cervantes, Reales Academias) en defensa del legado español. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s040-20240523-v004 | Vota sí implica rechazar la derogación de normativas de memoria democrática (incluidas las llamadas leyes de 'concordia'), instar al Gobierno a preservar la memoria democrática en todo el territorio frente a esas derogaciones autonómicas, y reiterar el compromiso del Estado español con los mandatos de la ONU y la Ley de Memoria Democrática en materia de verdad, justicia, reparación y garantía de no repetición. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `memoria-patronato-proteccion-mujer` ✏️ reformulada (2)
 
@@ -1997,6 +2034,33 @@ Nota: claridad 4, neutralidad 3, relevancia 2, respuestas bien. El contexto pres
 | leg15-s169-20260326-v053 | Convalidar (mantener en vigor) el decreto que amplía el reconocimiento y la reparación a personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la democracia, modificando la Ley de Memoria Democrática. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `memoria-politicas-memoria-democratica` ✅ adoptada ✏️ reformulada (2)
+
+**¿Qué debería hacer el Estado con la actual Ley de Memoria Democrática?**
+
+_La Ley de Memoria Democrática, de 2022, regula la retirada de símbolos franquistas, la reparación a víctimas de la Guerra Civil y la dictadura y otras actuaciones públicas. Algunas comunidades autónomas tienen normas propias de memoria, y otras han impulsado normas llamadas de «concordia» que sustituyen a las anteriores._
+
+- `ampliar`: Ampliar la ley con nuevas medidas de reconocimiento y reparación a víctimas.
+- `mantener`: Mantener la ley tal como está y cumplir las medidas que ya prevé.
+- `reducir`: Reformar la ley para limitar sus medidas y centrarla en la reparación a víctimas.
+- `derogar`: Derogar la ley y dejar de financiar con dinero público sus programas.
+
+Por qué: Captura la división entre PSOE, Sumar, Podemos, ERC, Bildu, PNV, BNG y Junts, que votaron sí a exigir el desarrollo de la ley, a rechazar su derogación autonómica y a ampliar el reconocimiento de víctimas (Junts se abstuvo en el decreto), y PP y Vox, que votaron no. En la moción de Vox para eliminar subvenciones, incluidas las de memoria, solo Vox votó sí y el resto, PP incluido, votó no.
+
+Cambios tras la revisión: Equilibro el contexto (menciono normas autonómicas de memoria y de «concordia»), simplifico el vocabulario y hago las cuatro opciones del mismo eje (qué hacer con la ley), separando 'reformar para limitar' de 'derogar y dejar de financiar'.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Respuesta «derogar» añade la condición de dejar de financiar, y «reducir» incluye matiz de centrar en reparación; el contexto menciona leyes de «concordia» solo de un bando y es algo largo; «ampliar» y «derogar» tienen asimetría de longitud/matices.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s019-20240206-v005 | Significa instar al Gobierno a que, antes de acabar el periodo de sesiones, presente al Congreso el catálogo de símbolos franquistas a retirar, informes sobre la retirada de dichos símbolos y sobre la auditoría de bienes expoliados durante la Guerra y la Dictadura, designe en dos meses una comisión técnica para estudiar las vulneraciones de derechos humanos entre 1978 y 1983, informe sobre el reglamento de restitución de bienes a partidos políticos, informe sobre reparación a víctimas de trabajos forzados y dé cuenta del estado del Banco Estatal de ADN de víctimas de la Guerra y la Dictadura, en desarrollo de la Ley de Memoria Democrática. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s040-20240523-v004 | Vota sí implica rechazar la derogación de normativas de memoria democrática (incluidas las llamadas leyes de 'concordia'), instar al Gobierno a preservar la memoria democrática en todo el territorio frente a esas derogaciones autonómicas, y reiterar el compromiso del Estado español con los mandatos de la ONU y la Ley de Memoria Democrática en materia de verdad, justicia, reparación y garantía de no repetición. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s040-20240523-v015 | Significa pedir al Gobierno que elimine las subvenciones concedidas al amparo de la ley de igualdad y de la ley de Memoria Democratica, las que colaboren con la inmigracion ilegal y las vinculadas al colectivo LGTBI+. | no | no | sí | no | no | no | no | no | no | no |
+| leg15-s169-20260326-v053 | Convalidar (mantener en vigor) el decreto que amplía el reconocimiento y la reparación a personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la democracia, modificando la Ley de Memoria Democrática. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
+| leg15-s172-20260415-v001 | Reconocer oficialmente como víctimas de la represión franquista a las mujeres internadas en el Patronato de Protección a la Mujer entre 1941 y 1985, modificar la Ley de Memoria Democrática para incluirlas, estudiar una indemnización, elaborar inventarios de documentación y crear un grupo de trabajo con las comunidades autónomas para la verdad, justicia y reparación. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `memoria-reconocimiento-mujeres-constituyentes` ✏️ reformulada (2)
 
@@ -2043,30 +2107,6 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. La pregunta es t�
 | leg15-s169-20260326-v053 | Convalidar (mantener en vigor) el decreto que amplía el reconocimiento y la reparación a personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la democracia, modificando la Ley de Memoria Democrática. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `memoria-sanfermines-transicion-esclarecimiento` ✏️ reformulada (1)
-
-**¿Qué debería hacer el Estado respecto a las muertes ocurridas en protestas durante la Transición, como las de Vitoria en 1976 o Sanfermines en 1978?**
-
-_El Congreso votó en 2025 una iniciativa sobre los sucesos de Sanfermines de 1978 que incluía reconocimiento a las víctimas, colaboración con la Justicia y desclasificación de documentación oficial._
-
-- `reconocer-e-investigar`: Reconocer oficialmente a las víctimas y además investigar los hechos y abrir los archivos
-- `solo-reconocimiento`: Reconocer oficialmente a las víctimas, sin abrir nuevas investigaciones ni archivos
-- `solo-investigar`: Investigar los hechos y abrir los archivos, sin acto oficial de reconocimiento
-- `no-actuar`: No emprender ninguna actuación nueva por parte del Estado
-
-Por qué: En la iniciativa sobre Sanfermines 1978 (reconocimiento, colaboración con la Justicia y desclasificación), PP y Vox votaron no y el resto, incluidos PSOE, Sumar, ERC, Junts, PNV y Bildu, votó sí. En el decreto de reconocimiento a quienes defendieron la democracia, PP y Vox votaron no, Junts se abstuvo y el resto votó sí.
-
-Cambios tras la revisión: Neutralizo la pregunta (sin 'violencia policial'), equilibro longitud y tono de las respuestas, añado la opción intermedia de investigar sin acto simbólico y quito la justificación de la opción de no actuar.
-
-Nota: claridad 4, neutralidad 4, relevancia 2, respuestas bien. Tema de nicho para el votante medio; la pregunta menciona dos sucesos concretos que muchos no sitúan, y 'abrir los archivos' es algo vago (desclasificar). Respuestas 'no actuar' frente a las demás son algo más escuetas, pero aceptable.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s124-20250626-v001 | Apoyar el reconocimiento institucional a Germán Rodríguez y las víctimas de los sucesos de Sanfermines de 1978, impulsar el esclarecimiento de la verdad, la colaboración del Gobierno con la Justicia, un acto oficial de reconocimiento a las víctimas y la desclasificación de documentación oficial relacionada con estos hechos y con los del 3 de marzo de 1976 en Vitoria-Gasteiz. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s169-20260326-v053 | Convalidar (mantener en vigor) el decreto que amplía el reconocimiento y la reparación a personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la democracia, modificando la Ley de Memoria Democrática. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `memoria-simbolos-franquistas-retirada` ✅ adoptada ✏️ reformulada (2)
 
@@ -2140,6 +2180,29 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Pregunta larga y 
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `memoria-victimas-eta-sin-resolver` ✏️ reformulada (1)
+
+**¿Qué debería hacer el Estado respecto a los crímenes de ETA que siguen sin resolverse?**
+
+_En febrero de 2024 el Congreso votó si tramitaba una proposición de ley orgánica sobre los crímenes de ETA sin resolver y sus víctimas, para cumplir un informe de 2022 del Parlamento Europeo. Quienes la apoyaron defendían una ley específica; quienes la rechazaron, que no era la vía adecuada._
+
+- `ley-especifica`: Aprobar una ley específica sobre los crímenes de ETA sin resolver.
+- `mas-medios`: No aprobar una ley nueva y dar más medios a jueces y policía.
+- `ley-general`: No aprobar una ley solo sobre ETA y regular estos casos en una ley para todas las víctimas.
+- `nada-adicional`: No tomar ninguna medida adicional sobre estos casos.
+
+Por qué: PP y Vox votaron sí a tramitar la ley orgánica sobre crímenes de ETA sin resolver; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no, y la iniciativa no salió adelante.
+
+Cambios tras la revisión: Pregunta abierta y contexto equilibrado sin premisas; respuestas de igual longitud y formato, con ley general separada de la específica y lenguaje más llano.
+
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Tres de las cuatro respuestas empiezan con "No aprobar..." y las opciones se solapan (mas-medios y ley-general no son excluyentes entre sí, podrían combinarse). El contexto, con referencia a un informe del Parlamento Europeo y a una votación concreta, es algo técnico y la expresión "ley orgánica" no se explica. El contexto atribuye a los partidarios una postura más concreta que a los detractores ("no era la vía adecuada"). Faltan matices: la pregunta mezcla ley/medios/nada. Convendría simplificar y reformular las respuestas en paralelo.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s019-20240206-v002 | Implica apoyar que se tome en consideración la proposición de ley orgánica sobre crímenes de ETA sin resolver y sus víctimas, para cumplir el informe del Parlamento Europeo de 2022. | sí | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ## Pensiones y Seguridad Social
 
 ### `pensiones-ayudas-natalidad-familias` ✏️ reformulada (1)
@@ -2187,27 +2250,30 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto cita
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `pensiones-caja-unica-gestion` ✏️ reformulada (2)
+### `pensiones-caja-unica-territorial` ✏️ reformulada (2)
 
-**¿Quién debería encargarse de gestionar y pagar las prestaciones de la Seguridad Social, como el ingreso mínimo vital?**
+**¿Debería tenerse en cuenta el coste de la vida de cada territorio al revalorizar las pensiones?**
 
-_Hoy la Seguridad Social se gestiona de forma centralizada, y en las comunidades forales (régimen fiscal propio) se ha cedido la gestión y el pago del ingreso mínimo vital, una ayuda para hogares con pocos recursos. El Congreso votó si mantener la gestión unitaria y centralizada de todo el sistema, lo que implicaba derogar esa cesión._
+_Las pensiones se revalorizan con un criterio común para todo el Estado. En el Congreso se han votado propuestas para que el coste de la vida, que varía entre comunidades autónomas, influya en la revalorización o en la fiscalidad de los pensionistas._
 
-- `solo-estado`: El Estado debe gestionar y pagar todas las prestaciones en todo el territorio, sin excepciones
-- `excepcion-foral`: El Estado debe gestionar y pagar las prestaciones, salvo en las comunidades forales, que pueden asumirlas
-- `cualquier-comunidad`: Cualquier comunidad autónoma que lo solicite debe poder asumir la gestión y el pago de prestaciones
+- `criterio-unico`: No: la revalorización debe ser igual en todo el Estado, con un único criterio.
+- `ajuste-fiscal`: Solo en impuestos y copagos: revalorización común, con ajustes fiscales según el coste de vida.
+- `complemento-territorial`: Con un complemento: revalorización común y un añadido en los territorios más caros.
+- `revalorizacion-territorial`: Sí: cada territorio debe tener su propia revalorización según su coste de vida.
 
-Por qué: En la votación sobre mantener la gestión unitaria de la Seguridad Social y derogar la cesión del ingreso mínimo vital a las comunidades forales, solo PP y Vox votaron sí; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no, lo que separa a quienes defienden la gestión únicamente estatal de quienes aceptan la gestión por parte de territorios.
+Por qué: Las votaciones sobre ajustar fiscalidad, pensiones y SMI al coste de vida territorial separan a Junts, ERC, Bildu y PNV (sí en dos de ellas, y PNV abstención en la tercera) de PP, PSOE, Sumar, Podemos y Vox, que votaron no. BNG votó sí en la de fiscalidad y copagos y no en las otras dos.
 
-Cambios tras la revisión: Sustituyo la jerga («caja única», «forales») por explicaciones sencillas, aclaro el contexto sin dar por buena ninguna postura y rehago las respuestas con una sola escala (quién gestiona y paga), de igual extensión y claramente distintas, añadiendo la opción de que cualquier comunidad pueda asumirlas.
+Cambios tras la revisión: Reformulo la pregunta como abierta sin premisa implícita, y reordeno las respuestas en un solo eje (grado de diferenciación territorial), separando el ajuste fiscal del complemento y de la revalorización propia.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Tema etiquetado como pensiones pero trata de gestión del IMV y competencias territoriales; el contexto es técnico (comunidades forales, derogar cesión) y la opción 'solo Estado' dice 'sin excepciones' mientras las otras son más matizadas; falta una opción de descentralización más amplia o de otras vías, y conviene simplificar el lenguaje y aclarar que se refiere a Navarra y País Vasco.
+Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. La pregunta mezcla revalorización y fiscalidad, y es un asunto poco central; 'ajuste-fiscal' y 'complemento-territorial' son matices técnicos próximos que cuesta distinguir, y las opciones intermedias son más largas/matizadas que las extremas.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s060-20240918-v003 | Votar sí implica apoyar mantener el principio de 'caja única' de la Seguridad Social (gestión unitaria y centralizada), reafirmar los principios de universalidad, unidad, solidaridad e igualdad del sistema, y derogar la cesión a las comunidades forales de la gestión y pago del ingreso mínimo vital. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s169-20260326-v020 | Vale a favor de que la fiscalidad y los copagos estatales se ajusten al coste real de la vida de cada comunidad autónoma para proteger el poder adquisitivo de pensionistas y clases medias. | no | no | no | no | no | sí | sí | sí | sí | sí |
+| leg15-s169-20260326-v024 | Vale a favor de revalorizar las pensiones según el coste de vida de cada territorio en lugar de aplicar un criterio único estatal. | no | no | no | no | no | sí | sí | sí | sí | no |
+| leg15-s169-20260326-v026 | Vale a favor de crear un mecanismo de actualización periódica del SMI y de las pensiones según la evolución del coste de vida en cada territorio. | no | no | no | no | no | sí | sí | sí | abs | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `pensiones-jornada-laboral-reduccion` ✏️ reformulada (2)
 
@@ -2231,53 +2297,33 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. El tema está mal
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `pensiones-jubilacion-40-anos-sin-penalizacion` ✏️ reformulada (1)
+### `pensiones-jubilacion-anticipada-profesiones` ✏️ reformulada (2) ❌ no apta
 
-**¿Qué debería pasar con la pensión de quien se jubila antes de la edad ordinaria habiendo cotizado 40 años?**
+**¿Debería ampliarse la lista de profesiones que pueden jubilarse antes de la edad general y, en su caso, con qué criterio?**
 
-_Hoy la jubilación anticipada suele aplicar una reducción a la cuantía de la pensión. Cambiar esa reducción afecta tanto a los ingresos de quienes se jubilan como al gasto de la Seguridad Social._
+_Hoy algunas profesiones pueden jubilarse antes de la edad general. Hay quien defiende mantener la lista actual y quien propone ampliarla según distintos criterios, con efectos sobre el coste del sistema de pensiones._
 
-- `sin-reduccion`: Que no se le aplique ninguna reducción a partir de 40 años cotizados
-- `reduccion-menor`: Que se le aplique una reducción menor que la actual, sin eliminarla
-- `mantener-reglas`: Que se le aplique la misma reducción que rige hoy para todos
+- `no-ampliar`: No ampliarla: mantener solo las profesiones que ya tienen ese derecho.
+- `solo-salud`: Ampliarla solo a profesiones con daño para la salud reconocido.
+- `solo-riesgo`: Ampliarla solo a profesiones con riesgo para la integridad física.
+- `salud-riesgo`: Ampliarla a profesiones con daño para la salud o riesgo para la integridad física.
+- `condiciones`: Ampliarla también a profesiones con condiciones laborales duras, sin daño ni riesgo concretos.
 
-Por qué: Separa a los partidos que votaron sí a eliminar la penalización por jubilación anticipada con 40 años cotizados (PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, en la moción y en la proposición de ley) de PP, que se abstuvo en ambas, y de Vox, que se abstuvo en la moción y votó no a la proposición de ley.
+Por qué: Separa según el colectivo al que se adelanta la jubilación. En la silicosis del sector de la piedra casi todos votan sí, con PNV, PSOE y Vox abstenidos. Para policías y guardias civiles, PP, Vox, Podemos y Sumar votan sí en 2024; Bildu, BNG, ERC y Junts no; PSOE y PNV se abstienen. En 2026 PP y Vox votan sí, Sumar y PNV se abstienen y el resto vota no. En transporte votan sí Bildu, BNG, ERC, PNV y Podemos; el resto se abstiene. En turismo votan sí Bildu, BNG, ERC, Junts y Podemos; PP, PSOE, PNV, Sumar y Vox no.
 
-Cambios tras la revisión: Contexto neutral (se menciona el efecto en pensionistas y en gasto), pregunta corregida de tilde, y respuestas reducidas a tres posturas claras sobre el mismo eje (reducción nula, menor o actual), eliminando la opción confusa de edad y gasto.
+Cambios tras la revisión: Reformulé la pregunta para admitir no ampliar, unifiqué las respuestas en un solo eje (criterio de ampliación), las hice excluyentes con la misma estructura y quité los ejemplos que inclinaban.
 
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas mal. Faltan posturas (p. ej. endurecer la reducción o que dependa de otros factores como años de adelanto); la opción de mantener se formula como 'para todos', lo que pesa algo más que las otras; 'reducción' y 'edad ordinaria' podrían explicarse mejor.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s146-20251113-v060 | Votar sí significa pedir al Gobierno que elimine los coeficientes reductores de la pensión para quienes se jubilen tras haber cotizado 40 años, tanto en jubilaciones ya concedidas como futuras. | abs | sí | abs | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s199-20260922-v002 | Apoyar tomar en consideración una proposición de ley para permitir la jubilación anticipada sin penalización en la pensión. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `pensiones-jubilacion-anticipada-oficios-duros` ✏️ reformulada (2)
-
-**¿Debería ampliarse el número de oficios que pueden jubilarse antes de la edad ordinaria, y con qué criterio?**
-
-_Hoy algunas profesiones pueden adelantar su jubilación mediante coeficientes que reducen la edad exigida, sin recortar la pensión, por la dureza o el riesgo de su trabajo. Quienes defienden ampliar esta posibilidad apuntan al desgaste físico o a los riesgos de ciertos empleos; quienes se oponen, al coste para el sistema y a la desigualdad de trato entre sectores._
-
-- `ampliar-general`: Ampliarla a más sectores con trabajos duros o de riesgo
-- `ampliar-dano`: Ampliarla solo a oficios con daño a la salud demostrado
-- `mantener`: Mantener los oficios actuales y no añadir otros nuevos
-- `igualar`: Suprimirla y aplicar a todos los oficios la misma edad
-
-Por qué: Capta la división sobre extender la jubilación anticipada a más oficios. En el sector de la piedra votaron sí Bildu, BNG, ERC, Junts, Podemos, PP y Sumar, con abstención de PNV, PSOE y Vox. En el transporte votaron sí Bildu, BNG, ERC, PNV y Podemos, y se abstuvieron Junts, PP, PSOE, Sumar y Vox. En el turismo votaron sí Bildu, BNG, ERC, Junts y Podemos, y no PNV, PP, PSOE, Sumar y Vox.
-
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre si ampliar y con qué criterio, explico en el contexto el mecanismo y equilibro los argumentos, y homogeneizo las cuatro respuestas en un mismo eje y extensión, sin ejemplos ni soluciones añadidas.
-
-Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. Pregunta doble (cuántos oficios y con qué criterio) y jerga (coeficientes reductores); 'ampliar-general' y 'ampliar-dano' se solapan en parte (¿trabajos duros vs. daño demostrado?); 'mantener' y 'suprimir' tienen formulación algo asimétrica y el contexto cita coste y desigualdad en el lado opositor con más detalle; tema de nicho para el votante medio.
+Nota: claridad 3, neutralidad 4, relevancia 2, respuestas mal. Tema de nicho y pregunta doble (si ampliar y con qué criterio); 'daño para la salud reconocido', 'riesgo para la integridad física' y 'condiciones duras' son criterios técnicos y solapados (salud vs riesgo se confunden); falta opción de reducir la lista; 'salud-riesgo' es la unión de dos anteriores, no excluyente en la práctica.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s013-20231219-v005 | Apoyar la aplicación de coeficientes reductores de jubilación y el reconocimiento de incapacidad permanente por silicosis a los trabajadores del sector de la piedra. | sí | abs | abs | sí | sí | sí | sí | sí | abs | sí |
+| leg15-s068-20241016-v004 | Votar sí implica pedir al Gobierno que estudie y modifique la legislación necesaria para permitir la jubilación voluntaria anticipada de los Policías Nacionales y Guardias Civiles. | sí | abs | sí | sí | sí | no | no | no | abs | no |
+| leg15-s183-20260528-v004 | Vota a favor de que se reconozca legalmente la profesión de riesgo a Policía Nacional y Guardia Civil para que puedan jubilarse antes por la peligrosidad de su trabajo. | sí | no | sí | abs | no | no | no | no | abs | no |
 | leg15-s088-20241219-v072 | Vota sí a adelantar la edad de jubilación de los profesionales del transporte a los 60 años, o a los 58 con coeficientes reductores. | abs | abs | abs | abs | sí | sí | abs | sí | sí | sí |
 | leg15-s049-20240620-v018 | Votar sí significa apoyar reformas laborales para el sector turístico, incluyendo jubilación anticipada con coeficientes reductores, prohibir la subcontratación de actividades propias de las empresas turísticas y aumentar las inspecciones de trabajo. | no | no | no | no | sí | sí | sí | sí | no | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `pensiones-jubilacion-sectores-penosos` ✏️ reformulada (2)
 
@@ -2304,6 +2350,30 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Las respuestas '
 | leg15-s068-20241016-v004 | Votar sí implica pedir al Gobierno que estudie y modifique la legislación necesaria para permitir la jubilación voluntaria anticipada de los Policías Nacionales y Guardias Civiles. | sí | abs | sí | sí | sí | no | no | no | abs | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `pensiones-jubilacion-sin-penalizacion` ✏️ reformulada (1)
+
+**¿Qué debería hacerse con la reducción de la pensión que se aplica a quienes se jubilan antes de la edad ordinaria?**
+
+_Hoy la jubilación anticipada aplica coeficientes que reducen la cuantía de la pensión. Mantenerlos supone una pensión menor para quienes se retiran antes y un menor gasto para el sistema; eliminarlos o reducirlos supone una pensión mayor para ellos y un mayor gasto para el sistema._
+
+- `mantener`: Mantener la reducción actual en todos los casos de jubilación anticipada.
+- `reducir`: Suavizar la reducción para todos, sin llegar a eliminarla.
+- `40-anos`: Eliminarla solo para quienes hayan cotizado 40 años o más.
+- `todos`: Eliminarla para cualquiera que se jubile antes, con independencia de los años cotizados.
+
+Por qué: En la moción sobre los 40 años cotizados y en la proposición de jubilación sin penalización, casi todos los partidos votaron sí; el PP se abstuvo en ambas y Vox se abstuvo en la primera y votó no en la segunda. Captura la división entre eliminar la reducción de la pensión (para quienes tienen 40 años cotizados o para todos) y no apoyarlo.
+
+Cambios tras la revisión: Contexto equilibrado con costes y beneficios de ambas opciones, eliminada la opción vaga 'revisar', añadida la postura intermedia de suavizar la reducción y quitada la votación sobre la edad de 65 años por tratar otro eje.
+
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. "Coeficientes" en el contexto es algo técnico; "reducir" (id) vs "suavizar" es claro, pero conviene aclarar que las opciones 40 años y todos son eliminaciones parciales/totales; el contexto es algo más largo y explica ambos lados de forma simétrica, aceptable.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s146-20251113-v060 | Votar sí significa pedir al Gobierno que elimine los coeficientes reductores de la pensión para quienes se jubilen tras haber cotizado 40 años, tanto en jubilaciones ya concedidas como futuras. | abs | sí | abs | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s199-20260922-v002 | Apoyar tomar en consideración una proposición de ley para permitir la jubilación anticipada sin penalización en la pensión. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `pensiones-mutualidades-profesionales-jubilacion` ✏️ reformulada (1)
 
@@ -2332,101 +2402,55 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Tema de nicho (mu
 
 ### `pensiones-proteccion-autonomos` ✏️ reformulada (1)
 
-**¿Qué línea de actuación debería seguir el Estado respecto a los trabajadores autónomos?**
+**¿Qué medidas, si alguna, debería adoptar el Estado en materia de cuotas y protección social de los autónomos?**
 
-_En el Congreso se han votado dos tipos de medidas para los autónomos: ampliar su protección social y reducir sus cuotas e impuestos. Cada una afecta de forma distinta a los ingresos públicos y a la Seguridad Social._
+_Los trabajadores autónomos cotizan a la Seguridad Social por cuenta propia y tienen un esquema de prestaciones distinto al de los asalariados. En el Congreso se han votado propuestas sobre su protección y sobre sus cuotas._
 
-- `ampliar-proteccion`: Ampliar su protección social, por ejemplo con un subsidio para mayores de 52 años
-- `reducir-cargas`: Reducir sus cargas, con menos cuotas y un IRPF más bajo
-- `sin-cambios`: Mantener el actual sistema de cotización y protección
+- `sin-cambios`: No introducir cambios en las cuotas ni en la protección actuales de los autónomos.
+- `solo-subsidio`: Solo crear un subsidio para autónomos mayores de 52 años, similar al de los asalariados.
+- `solo-cuota`: Solo eliminar la cuota de autónomos para quienes ingresan menos que el salario mínimo.
+- `subsidio-y-cuota`: Adoptar las dos medidas: el subsidio para mayores de 52 años y la eliminación de la cuota por debajo del salario mínimo.
 
-Por qué: El subsidio para autónomos mayores de 52 años recibió el sí de PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, con abstención de PP y Vox. El paquete de rebaja de cuotas e IRPF para autónomos solo tuvo el sí de Vox, con abstención del PP y el no del resto de partidos.
+Por qué: Dos votaciones separan posturas distintas. El subsidio para autónomos mayores de 52 años recibió el sí de Bildu, BNG, ERC, Junts, PNV, Podemos, PSOE y Sumar, con PP y Vox abstenidos. El paquete para autónomos, que incluye eliminar la cuota por debajo del salario mínimo, solo lo apoyó Vox; el PP se abstuvo y el resto votó no.
 
-Cambios tras la revisión: Reformulo la pregunta con una redacción más clara, equilibro la extensión y el tipo de ejemplo de cada respuesta, elimino la opción «ambas» que se solapaba y neutralizo el contexto.
+Cambios tras la revisión: Reformulo la pregunta como abierta y el contexto sin mención al coste público; dejo las respuestas en un solo eje (qué medida concreta), con 'solo' para que sean excluyentes, y quito la rebaja de impuestos, ajena a la Seguridad Social.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Tema mal etiquetado como pensiones; las dos primeras opciones no son excluyentes (se pueden hacer ambas) y falta una opción de subir cuotas/igualar con asalariados; la opción 1 lleva ejemplo concreto (subsidio 52 años) y la 2 no tiene ejemplo equivalente de calado; el contexto sobre efecto en ingresos públicos insinúa coste; 'cargas' es vocabulario connotado.
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. La pregunta es vaga («medidas, si alguna») y mezcla dos medidas distintas con detalles técnicos (subsidio a mayores de 52, cuota bajo el SMI). La eliminación total de la cuota es una propuesta extrema y no hay opciones intermedias (cuotas por ingresos reales, reducción de cuotas); el tema «pensiones» no encaja bien con cuotas y subsidios. Las respuestas con dos medidas combinadas son más largas y parecen opciones del propio diseño del cuestionario, no posturas claras; convendría separar en dos preguntas más simples.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s159-20260212-v013 | Votar sí implica apoyar crear un subsidio para autónomos mayores de 52 años equivalente al que existe para los trabajadores asalariados. | abs | sí | abs | sí | sí | sí | sí | sí | sí | sí |
 | leg15-s146-20251113-v061 | Votar sí significa apoyar un paquete de medidas fiscales y laborales a favor de los autónomos: eliminar la cuota para quienes ganen menos del SMI, ampliar plazos de pago a Hacienda, rebajar el IRPF, reducir el gasto público considerado superfluo, bonificar contrataciones, impulsar la FP dual y derogar el actual sistema de cotización por rendimientos (RD-ley 13/2022), entre otras. | abs | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ## Mundo rural y agricultura
 
-### `rural-agricultura-medioambiente`
+### `rural-importaciones-terceros` ✏️ reformulada (1)
 
-**Cuando chocan la producción agraria y la política ambiental, ¿qué debería primar?**
+**¿Qué enfoque debería seguir España ante los productos agrarios que se importan de países de fuera de la UE?**
 
-_Las normas climáticas europeas buscan reducir emisiones, pero algunos productores señalan que suben sus costes y reducen su competitividad._
+_Los productos agrarios de países de fuera de la UE entran en España según las normas sanitarias vigentes y los acuerdos comerciales firmados. Los partidos discrepan sobre si esas reglas deben cambiar y en qué medida._
 
-- `derogar-pacto-verde`: Derogar las políticas climáticas europeas que perjudiquen al campo y destinar la PAC solo a fines agrarios.
-- `consultar-sector`: Mantener las políticas ambientales, pero consultar al sector y evaluar su impacto rural antes de aprobarlas.
-- `ambiental-ayudas`: Mantener las políticas ambientales y compensar al campo con ayudas para la transición.
-- `ambiental-primero`: Priorizar los objetivos climáticos aunque obliguen a cambiar el modelo de producción agraria.
+- `vetar-incumplimiento`: Vetar la entrada de productos elaborados con métodos no permitidos en la UE.
+- `mas-inspecciones`: Aumentar las inspecciones en frontera, sin cambiar los acuerdos comerciales.
+- `paralizar-acuerdos`: Paralizar los acuerdos comerciales con países de fuera de la UE que afecten al campo.
+- `mantener-reglas`: Mantener las normas, los controles y los acuerdos comerciales actuales.
 
-Por qué: Vox votó sí a rechazar el Pacto Verde y apartar la PAC de objetivos climáticos; el PP se abstuvo en esas, pero votó sí con Vox y PNV al mecanismo de evaluación rural; PSOE, Sumar, Podemos, Bildu y ERC votaron no o se abstuvieron.
+Por qué: Vox votó sí en las cuatro votaciones (prohibir importaciones con fitosanitarios vetados en la UE, más controles en frontera, rechazo de Mercosur y la moción con rechazo y paralización de ese acuerdo). El PP votó sí a lo primero y se abstuvo en las otras tres. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no en todas.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas bien. Jerga («PAC», «transición», «evaluar impacto rural») poco clara; el contexto presenta solo la queja de los productores y no el argumento ambiental; la opción 1 es más larga y combina derogar políticas con destinar la PAC; las opciones 2 y 3 (mantener políticas con consulta vs. con ayudas) se parecen y no son excluyentes.
+Cambios tras la revisión: Reformulo la pregunta como enfoque abierto, hago el contexto neutral, convierto las opciones en medidas principales excluyentes sobre un mismo eje (de más a menos restricción), quito el ejemplo de Mercosur y la jerga, y añado la opción de mantener las reglas actuales con redacción equivalente.
 
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s139-20251016-v007 | Significa apoyar un conjunto de medidas proteccionistas para el campo español: rechazar el Pacto Verde Europeo y el Acuerdo de París, oponerse a integrar la PAC en un fondo presupuestario común y a los recortes en fondos pesqueros, exigir reciprocidad y más controles frente a importaciones agrícolas, limitar la implantación de renovables en suelo agrícola y en el mar, impulsar un Plan Nacional del Agua y medidas de relevo generacional en el sector primario (sin incluir el punto sobre el Sáhara Occidental, votado aparte). | abs | no | sí | no | no | no | no | no | no | no |
-| leg15-s142-20251028-v007 | Votar sí implica oponerse a que la PAC quede supeditada a los objetivos del Pacto Verde Europeo o la Agenda 2030, pidiendo que sus fondos se destinen exclusivamente a fines agrarios y no a estrategias climáticas. | abs | no | sí | no | no | no | no | no | no | no |
-| leg15-s052-20240627-v028 | Votar sí respalda que el Gobierno dialogue con el sector primario y aplique un mecanismo de evaluación de impacto rural antes de aprobar leyes medioambientales. | sí | abs | sí | no | no | abs | abs | no | sí | abs |
-| leg15-s095-20250226-v010 | Votar sí significa pedir que se rechace el acuerdo comercial UE-Mercosur en todo lo que perjudique a los productores españoles, al sector primario y al mundo rural. | abs | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `rural-agua-regadio` ✅ adoptada ✏️ reformulada (2)
-
-**Cuando hay sequía y el agua no basta para todo el riego agrario, ¿qué debería hacer la administración?**
-
-_En una emergencia por sequía, el agua disponible para riego puede ser insuficiente. Se han planteado fórmulas distintas: repartirla según el tipo de explotación, según el uso de la tierra en cada zona, o mantener los derechos actuales y compensar las pérdidas._
-
-- `prioridad-familiares`: Dar prioridad de riego a las explotaciones familiares y recortar el agua de las grandes explotaciones intensivas.
-- `usos-por-zona`: Ajustar qué cultivos se riegan en cada zona a su disponibilidad de agua, con independencia del tamaño.
-- `recorte-proporcional`: Recortar el agua de riego en la misma proporción a todas las explotaciones, según sus derechos actuales.
-- `compensar-perdidas`: No recortar derechos de riego y compensar con ayudas públicas a quienes pierdan producción.
-
-Por qué: Recortar el agua de explotaciones hiperintensivas y priorizar las familiares contó con el sí de Bildu, Podemos y Sumar, con PP, PSOE y Vox en contra. En el mapa agronómico votaron sí Bildu, ERC, Podemos y Sumar, y no PP, PSOE y Vox. En el fondo de ayudas por sequía votaron sí Bildu, BNG, Junts, Podemos y Sumar, y no PSOE y Vox, con PP, ERC y PNV abstenidos.
-
-Cambios tras la revisión: Reformulo la pregunta como abierta y centrada solo en el riego, igualo la extensión y el tono de las respuestas, separo el recorte proporcional de las ayudas compensatorias y retiro la expresión «mapa científico».
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La primera opción usa lenguaje cargado (grandes explotaciones intensivas) y es más específica que las demás; 'usos-por-zona' y 'recorte-proporcional' pueden confundirse en la práctica; el contexto habla de fórmulas distintas a las de las respuestas.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s029-20240314-v034 | Votar sí significa apoyar priorizar el agua de riego a la agricultura y ganadería familiar y recortar un 80% el consumo de agua de explotaciones de regadío y ganadería hiperintensivos en manos de fondos de inversión en situaciones de emergencia hídrica. | no | no | no | sí | sí | sí | no | sí | no | abs |
-| leg15-s029-20240314-v048 | Votar sí significa apoyar realizar un 'mapa agronómico' científico para redefinir los usos de la tierra según la disponibilidad de agua y proteger a pequeñas y medianas explotaciones afectadas por el cambio climático. | no | no | no | sí | sí | sí | abs | sí | abs | no |
-| leg15-s029-20240314-v039 | Votar sí significa apoyar la creación, junto con las comunidades autónomas, de un fondo específico de ayudas para paliar los efectos de la sequía en el sector agrario. | abs | no | no | sí | sí | abs | sí | sí | abs | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `rural-importaciones-comercio`
-
-**¿Qué debería hacer España ante los productos agrarios importados de países de fuera de la UE?**
-
-_Endurecer las condiciones de entrada protege a los productores locales, pero puede encarecer los alimentos y afectar a las relaciones comerciales._
-
-- `rechazar-acuerdos`: Rechazar los acuerdos comerciales que perjudiquen al sector agrario y priorizar la producción nacional.
-- `prohibir-no-cumplen`: Prohibir la entrada de productos que no cumplan las normas de producción exigidas en la UE y reforzar los controles.
-- `mantener-comercio`: Mantener los acuerdos y los controles actuales, sin nuevas restricciones a las importaciones.
-- `abrir-mas`: Facilitar más las importaciones para ampliar la oferta y abaratar los alimentos.
-
-Por qué: Vox votó sí a prohibir importaciones con fitosanitarios vetados, reforzar controles, rechazar Mercosur y reasignar financiación; el PP votó sí en lo de fitosanitarios y se abstuvo en el resto; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Contexto algo desequilibrado (más consecuencias para endurecer que para abrir); las dos primeras respuestas son largas y se solapan (ambas restrictivas, una vía acuerdos y otra vía normas/controles) y no son excluyentes; la opción de abrir menciona solo beneficios; 'normas de producción exigidas' algo vago.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Falta una postura de más apertura comercial/liberalización; 'vetar' y 'más inspecciones' se solapan algo (ambos refuerzan controles). El contexto es correcto, pero 'métodos no permitidos' es algo técnico.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s023-20240222-v005 | Significa pedir al Gobierno que promueva en la UE la prohibición de importar productos agroalimentarios tratados con fitosanitarios prohibidos en la UE. | sí | no | sí | no | no | no | no | no | no | no |
 | leg15-s023-20240222-v006 | Significa pedir al Gobierno que aumente los controles en frontera, especialmente con Marruecos, para asegurar el cumplimiento de la reciprocidad y las normativas de importación. | abs | no | sí | no | no | no | no | no | no | no |
 | leg15-s095-20250226-v010 | Votar sí significa pedir que se rechace el acuerdo comercial UE-Mercosur en todo lo que perjudique a los productores españoles, al sector primario y al mundo rural. | abs | no | sí | no | no | no | no | no | no | no |
-| leg15-s095-20250226-v012 | Votar sí significa pedir que se suspenda de inmediato la financiación del sector agrícola de terceros países y se destinen esos fondos a la producción agroalimentaria nacional. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s191-20260625-v017 | Votar sí respalda rechazar la integración de la PAC en un fondo presupuestario único de la UE, rechazar y paralizar el acuerdo UE-Mercosur sometiéndolo a referéndum, suspender el régimen de comercio de derechos de emisión de CO2 y el Mecanismo de Ajuste en Frontera por Carbono, y reforzar controles fronterizos y cláusulas espejo frente a importaciones agroalimentarias de terceros países. | abs | no | sí | no | no | no | no | no | no | · |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `rural-leyes-ambientales-impacto-rural` ✏️ reformulada (2)
 
@@ -2474,6 +2498,77 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. La pregunta es va
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `rural-mano-obra-inmigrante` ✏️ reformulada (2)
+
+**¿Qué debería hacer el Gobierno ante las dificultades de algunas explotaciones agrarias para encontrar trabajadores en las zonas rurales?**
+
+_Las explotaciones agrarias de zonas rurales señalan a veces que no logran cubrir todos sus puestos. Las posturas difieren sobre cuáles son las causas y sobre qué medidas, si alguna, debería adoptar el Gobierno._
+
+- `flexibilizar-normativa`: Flexibilizar la normativa laboral y social para facilitar la contratación, incluida la de extranjeros en origen.
+- `mejorar-condiciones`: Mantener la normativa y mejorar salarios y condiciones del empleo agrario para atraer a residentes.
+- `priorizar-residentes`: Priorizar la contratación de residentes y limitar la contratación de extranjeros en origen.
+- `sin-medidas`: No adoptar medidas específicas y dejar que el mercado de trabajo se ajuste por sí solo.
+
+Por qué: Captura la división sobre revisar la regulación social y laboral para facilitar el acceso a mano de obra rural, incluida la contratación de inmigrantes regulares en origen: votan sí PP y PNV; votan no Bildu, BNG, ERC, Podemos, PSOE y Sumar; Junts y Vox se abstienen.
+
+Cambios tras la revisión: Reformulé la pregunta y el contexto de forma neutral, sin referencia a la votación, y rehíce las respuestas como cuatro posturas distintas sobre la misma cuestión (flexibilizar, mejorar condiciones, priorizar residentes, no intervenir).
+
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Respuestas con longitud y matiz desiguales (la de flexibilizar y la de mejorar condiciones son más largas que 'sin medidas'); 'en origen' y 'normativa laboral y social' son jerga poco clara; el contexto presupone escasez de mano de obra; 'atraer a residentes' y 'mercado se ajuste' tienen carga ideológica; las posturas mezclan dos ejes (inmigración y condiciones) sin opción de combinar.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s136-20251008-v115 | Vale a favor de revisar la regulación social y laboral que dificulta el acceso a mano de obra en el mundo rural, incluida la contratación de inmigrantes regulares en origen. | sí | no | abs | no | no | no | abs | no | sí | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `rural-modelo-explotaciones` ✅ adoptada
+
+**¿A qué tipo de explotaciones agrarias debería dar prioridad la política agraria?**
+
+_Las ayudas y el agua de riego son limitados. Orientarlos a un tipo de explotación puede restar recursos a otros._
+
+- `familiares`: A las explotaciones pequeñas y familiares, aunque se reduzcan ayudas a las grandes.
+- `familiares-con-limites`: A las pequeñas y familiares, y también limitar el consumo de agua de las muy intensivas en épocas de sequía.
+- `todas-igual`: A todas por igual, sin distinguir por tamaño ni tipo de propietario.
+- `competitivas`: A las más competitivas y productivas, sin limitar su tamaño ni su uso de agua.
+
+Por qué: Reorientar la PAC a pequeñas explotaciones: sí de PSOE-abst, Sumar, Podemos, ERC, Junts, Bildu, BNG, PNV; no PP y Vox. Recorte de agua y moratoria a regadíos hiperintensivos: sí Sumar, Podemos, Bildu; no PP, Vox, PSOE, Junts. Ley de agricultura familiar: sí PSOE, Sumar, Podemos; no PP, ERC, Junts, PNV, BNG.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s029-20240314-v043 | Votar sí significa pedir a la UE que reoriente los fondos de la Política Agraria Común hacia las pequeñas explotaciones familiares frente a la gran producción. | no | abs | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s029-20240314-v034 | Votar sí significa apoyar priorizar el agua de riego a la agricultura y ganadería familiar y recortar un 80% el consumo de agua de explotaciones de regadío y ganadería hiperintensivos en manos de fondos de inversión en situaciones de emergencia hídrica. | no | no | no | sí | sí | sí | no | sí | no | abs |
+| leg15-s029-20240314-v046 | Votar sí significa apoyar una moratoria a nuevos regadíos hiperintensivos y macrogranjas en manos de fondos de inversión, extendida a cuencas en sequía, exceptuando a la ganadería familiar. | no | no | no | sí | sí | abs | no | sí | abs | abs |
+| leg15-s029-20240314-v036 | Votar sí significa apoyar la elaboración de una ley estatal específica para proteger y priorizar el modelo de agricultura y ganadería familiar, reduciendo su carga burocrática. | no | sí | abs | sí | sí | no | no | abs | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `rural-pac-presupuesto` ✏️ reformulada (2)
+
+**En la negociación del presupuesto de la UE para 2028-2034, ¿qué postura debería defender España sobre cómo financiar las ayudas agrarias europeas (la PAC)?**
+
+_La PAC es el conjunto de ayudas de la UE a agricultores y ganaderos. La Comisión Europea ha propuesto integrarla en un fondo común con otras políticas y reducir su presupuesto. Unos partidos piden mantenerla como política separada, otros aceptan el fondo común y otros no se han opuesto a la propuesta._
+
+- `separada-sin-recorte`: Mantener la PAC como política separada, con presupuesto propio y sin recortes.
+- `fondo-comun-flexible`: Aceptar un fondo común con otras políticas, si cada país decide cómo reparte el dinero.
+- `presupuesto-menor`: Aceptar un presupuesto menor para la PAC, para destinar fondos a otras prioridades de la UE.
+
+Por qué: Las posiciones muestran una división sobre mantener la PAC con presupuesto propio. PP y Vox votaron sí a rechazar su integración en un fondo común y su recorte (v004). En defender una PAC con presupuesto propio (v110) votaron también sí Junts, PNV y BNG, con PSOE y Sumar en abstención y Bildu, ERC y Podemos en contra. En la votación de oponerse al recorte y al fondo único (v002) votaron sí PP y BNG, con la mayoría del resto en abstención y Podemos en contra.
+
+Cambios tras la revisión: Reduzco las respuestas a un único eje (cómo se financia la PAC), elimino las que mezclaban reparto de ayudas, añado la opción de aceptar un presupuesto menor y neutralizo el contexto y la jerga.
+
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Jerga (fondo común, presupuesto marco UE) y respuestas desiguales: la primera es firme y sin matices, la segunda incluye condición; falta una postura de recortar/reorientar claramente o de rechazar el fondo aunque se mantenga el dinero; 'fondo común flexible' y 'presupuesto menor' se solapan (se puede aceptar ambos); el contexto 'otros no se han opuesto' es vago y la premisa del recorte se presenta como hecho.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s136-20251008-v110 | Vale a favor de que el Gobierno defienda en la UE una Política Agraria Común con presupuesto propio suficiente, no diluido en fondos generales. | sí | abs | sí | abs | no | no | sí | no | sí | sí |
+| leg15-s142-20251028-v004 | Votar sí implica pedir que España rechace de forma explícita la propuesta de la Comisión Europea de integrar la PAC en un fondo presupuestario único y de recortar más del 20% su presupuesto, defendiendo que mantenga autonomía presupuestaria propia. | sí | no | sí | no | no | no | no | no | no | · |
+| leg15-s148-20251119-v002 | Votar sí implica pedir al Gobierno que defienda ante la UE un presupuesto fuerte y autónomo para la Política Agraria Común y la Política Pesquera Común en 2028-2034, oponiéndose a los recortes propuestos (22% PAC, 60% PPC), rechazando su fusión en un fondo único, blindando las ayudas directas a agricultores y pescadores y protegiendo el POSEI para Canarias. | sí | abs | abs | abs | no | abs | abs | abs | abs | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `rural-peste-porcina-control` ✏️ reformulada (2)
 
 **Ante un brote de peste porcina africana, ¿qué papel debería tener el Gobierno central?**
@@ -2519,30 +2614,6 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las opciones 'ha
 | leg15-s029-20240314-v035 | Votar sí significa pedir a las comunidades autónomas que hagan cumplir la Ley de Cadena Alimentaria, incluyendo la prohibición de venta a pérdidas y el respeto a los costes de producción al fijar precios a los agricultores. | no | sí | abs | sí | sí | no | sí | sí | abs | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `rural-presupuesto-pac` ✏️ reformulada (2)
-
-**En la negociación del presupuesto de la Unión Europea para 2028-2034, ¿cómo debería defender España que se financie la PAC, el conjunto de ayudas europeas a agricultores y ganaderos?**
-
-_La Política Agraria Común (PAC) es la política de la UE que financia ayudas al sector agrario. En la negociación del próximo presupuesto europeo se discute si seguirá teniendo presupuesto propio o si se integrará, junto con otras políticas, en un fondo común. Hay posturas a favor de cada fórmula._
-
-- `presupuesto-propio`: La PAC debe seguir siendo una política separada, con presupuesto propio dentro del presupuesto europeo.
-- `fondo-comun-minimo`: La PAC puede integrarse en un fondo común, siempre que se reserve un porcentaje mínimo para ayudas agrarias.
-- `fondo-comun-flexible`: La PAC puede integrarse en un fondo común, sin porcentaje reservado, y su dotación se decidiría según las prioridades de cada momento.
-
-Por qué: Captura la división sobre el modelo de financiación de la PAC. PP y Vox votaron sí a rechazar el fondo común y mantener la PAC como política propia, y el resto de partidos votó no. En la votación sobre una PAC autónoma con presupuesto propio, además de PP y Vox votaron sí Junts, PNV y BNG, PSOE y Sumar se abstuvieron, y Podemos, Bildu y ERC votaron no. En la proposición del PP contra el fondo único votaron sí PP y BNG, Podemos votó no y la mayoría se abstuvo.
-
-Cambios tras la revisión: Reduzco las respuestas a un solo eje (estructura de financiación), quito la reorientación a pequeñas explotaciones y el 'sin recortes', y reformulo pregunta y contexto en lenguaje neutral y sin dar por hecho el recorte.
-
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Tema técnico de política europea que pocos votantes sitúan; jerga (fondo común, dotación, porcentaje reservado). Las respuestas 2 y 3 son más largas y matizadas que la 1; falta la opción de reducir o redirigir la PAC hacia otras prioridades, y la diferencia entre 'porcentaje mínimo' y 'sin porcentaje' no es evidente para un ciudadano.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s136-20251008-v110 | Vale a favor de que el Gobierno defienda en la UE una Política Agraria Común con presupuesto propio suficiente, no diluido en fondos generales. | sí | abs | sí | abs | no | no | sí | no | sí | sí |
-| leg15-s142-20251028-v004 | Votar sí implica pedir que España rechace de forma explícita la propuesta de la Comisión Europea de integrar la PAC en un fondo presupuestario único y de recortar más del 20% su presupuesto, defendiendo que mantenga autonomía presupuestaria propia. | sí | no | sí | no | no | no | no | no | no | · |
-| leg15-s148-20251119-v002 | Votar sí implica pedir al Gobierno que defienda ante la UE un presupuesto fuerte y autónomo para la Política Agraria Común y la Política Pesquera Común en 2028-2034, oponiéndose a los recortes propuestos (22% PAC, 60% PPC), rechazando su fusión en un fondo único, blindando las ayudas directas a agricultores y pescadores y protegiendo el POSEI para Canarias. | sí | abs | abs | abs | no | abs | abs | abs | abs | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `rural-renovables-suelo-agricola` ✏️ reformulada (1)
 
@@ -2594,6 +2665,50 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las respuestas t
 
 ## Sanidad
 
+### `sanidad-acceso-extranjeros` ✏️ reformulada (1)
+
+**¿Qué cobertura sanitaria con cargo a fondos públicos debería tener una persona extranjera que vive en España sin residencia legal?**
+
+_El Congreso ha votado iniciativas sobre un real decreto que regula la atención sanitaria pública de las personas extranjeras sin residencia legal. En el debate se mencionan el derecho a la protección de la salud, el gasto público, la capacidad del sistema y el acceso de los nacionales._
+
+- `igual-residentes`: La misma cobertura que las personas con residencia legal
+- `primaria-urgencias`: Atención primaria y urgencias, pero no la atención especializada programada
+- `solo-urgencias`: Solo atención de urgencias
+- `sin-cobertura`: Ninguna cobertura pública; que la costee la persona o su seguro
+
+Por qué: En las dos votaciones Vox votó sí a derogar el decreto sobre la atención sanitaria de extranjeros sin residencia legal y a establecer la prioridad nacional en el acceso. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no en ambas. El PP se abstuvo en la de marzo de 2026 y votó no en la de abril de 2026.
+
+Cambios tras la revisión: Reordené las respuestas en un único eje, el alcance de la cobertura, de más a menos amplia. Añadí la opción de solo urgencias, eliminé la mezcla de criterios de cotización y prioridad de nacionales, y reformulé el contexto para incluir los argumentos de ambos lados.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Falta una opción intermedia habitual (urgencias más embarazo, menores y enfermedades graves/infecciosas) y 'atención especializada programada' es algo técnica; el contexto menciona 'acceso de los nacionales' que es un argumento de un bando, y 'sin cobertura' es más larga que las demás.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s169-20260326-v051 | Votar sí significa pedir derogar el decreto que amplía el acceso sanitario a los extranjeros sin residencia legal, establecer la prioridad nacional en el acceso al sistema sanitario y la remigración de extranjeros que no cotizan, combatir el turismo sanitario, reforzar personal y financiación del Sistema Nacional de Salud, retirar la reforma del Estatuto Marco y crear un Estatuto Médico propio. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s177-20260430-v001 | Votar sí implica apoyar derogar el Real Decreto que regula el acceso sanitario con cargo a fondos públicos de extranjeros sin residencia legal, establecer la prioridad nacional en el acceso al sistema sanitario, vincular el deterioro de la sanidad pública a la inmigración masiva y combatir el 'turismo sanitario'. | no | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `sanidad-agencia-salud-publica` ✅ adoptada
+
+**¿Debería crearse un organismo estatal dedicado a coordinar la salud pública?**
+
+_Se votó crear una Agencia Estatal de Salud Pública con competencias de vigilancia y coordinación. Implica más estructura estatal y gasto, a cambio de una respuesta más coordinada._
+
+- `crear`: Sí, crear una agencia estatal con funciones propias de coordinación
+- `existente`: No, reforzar los organismos ya existentes en lugar de crear uno nuevo
+- `ccaa`: No, la salud pública debe quedar en manos de las comunidades autónomas
+
+Por qué: PSOE, Sumar, Podemos, ERC, Bildu y PNV votaron sí; PP, Vox y Junts votaron no; el BNG se abstuvo.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s101-20250320-v019 | Vota a favor de crear la Agencia Estatal de Salud Pública y modificar la Ley General de Salud Pública para regular su funcionamiento. | no | sí | no | sí | sí | sí | no | sí | sí | abs |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `sanidad-agresiones-personal-sanitario` ✏️ reformulada (1)
 
 **¿Qué debería hacer el Estado, en su caso, respecto a las agresiones al personal sanitario?**
@@ -2639,74 +2754,6 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. "Aportación med
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `sanidad-falta-medicos-primaria` ✅ adoptada ✏️ reformulada (1)
-
-**Si faltan médicos y otros profesionales en los centros de salud, ¿qué medida debería priorizarse?**
-
-_Hay medidas que pueden cubrir plazas con rapidez y otras que tardan más en dar resultado. Unas cambian quién puede ejercer o atender pacientes, y otras afectan a la formación o a las condiciones de trabajo._
-
-- `homologar-titulos`: Agilizar la homologación de los títulos sanitarios obtenidos fuera de la Unión Europea.
-- `residentes-supervisados`: Permitir que los residentes de último año atiendan pacientes en los centros de salud con supervisión.
-- `mejorar-condiciones`: Mejorar sueldos y condiciones laborales para atraer y retener a los profesionales.
-- `mas-formacion`: Aumentar las plazas de formación sanitaria para formar a más profesionales.
-
-Por qué: En la votación sobre la falta de profesionales en atención primaria, que priorizaba la homologación de títulos extracomunitarios y la atención de pacientes por MIR de cuarto año con supervisión, votaron sí PP, VOX y PNV; no PSOE, Sumar, Junts y Bildu; y se abstuvieron BNG, ERC y Podemos. En la votación de VOX que incluía mejorar condiciones laborales y salariales del personal sanitario, VOX votó sí, el PP se abstuvo y el resto votó no.
-
-Cambios tras la revisión: Separo en dos respuestas la homologación y los residentes supervisados, sustituyo las opciones de procedimiento ('pacto', 'no urgente') por medidas de fondo (añado más plazas de formación), y reformulo la pregunta y el contexto para que no destaquen solo los riesgos de una opción.
-
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Términos como 'homologación' y 'residentes de último año' son algo técnicos; las respuestas varían en longitud y la de mejorar condiciones es más genérica y atractiva; falta opción de 'ninguna/otra' (p. ej. más gasto o reorganización).
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s052-20240627-v023 | Votar sí significa pedir al Gobierno/Ministerio de Sanidad que, coordinándose con las Comunidades Autónomas y los profesionales, adopte con urgencia medidas para cubrir la falta de sanitarios en Atención Primaria este verano, priorizando la homologación de títulos extracomunitarios y permitiendo que los MIR de cuarto año atiendan pacientes con supervisión. | sí | no | sí | no | abs | abs | no | no | sí | abs |
-| leg15-s019-20240206-v006 | Significa instar al Gobierno a garantizar el acceso igualitario a los servicios sanitarios en toda España independientemente de la comunidad autónoma de residencia, a promover una ley de atención integral para enfermos de ELA y personas en gran dependencia, a facilitar el diagnóstico y tratamiento de enfermedades raras, a elaborar un Plan Nacional de Sanidad con tarjeta sanitaria única e historia clínica digital común, y a mejorar las condiciones laborales y salariales del personal sanitario en todo el país. | abs | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `sanidad-historia-clinica-comun` ✏️ reformulada (2)
-
-**¿Cómo debería organizarse el acceso a los datos sanitarios de un paciente cuando se atiende en una comunidad autónoma distinta de la suya?**
-
-_Hoy cada comunidad autónoma gestiona su sanidad y sus propios sistemas de datos de pacientes. Existen distintas formas de organizar el acceso a esos datos cuando alguien se atiende fuera de su comunidad._
-
-- `ley-estatal`: Mediante una ley estatal que fije un sistema común de datos para todas las comunidades.
-- `acuerdos-comunidades`: Mediante acuerdos voluntarios entre comunidades que establezcan cómo compartir los datos.
-- `cada-comunidad`: Mediante la decisión de cada comunidad sobre cómo organiza sus datos y con quién los comparte.
-
-Por qué: En la proposición de ley de VOX sobre tarjeta sanitaria e interoperabilidad de historias clínicas, VOX votó sí, el PP se abstuvo y PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no. En la votación de febrero de 2024, que incluía también una tarjeta sanitaria única y acceso igualitario, se repite ese reparto: sí de VOX, abstención del PP y no del resto.
-
-Cambios tras la revisión: Acorto y equilibro el contexto sin ventajas ni costes de ninguna opción, igualo longitud, estructura y concreción de las respuestas, y sustituyo términos técnicos como «historia clínica» y «registros» por «datos».
-
-Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. Tema técnico y de nicho (interoperabilidad de datos sanitarios); simplificar el lenguaje ("sistema común de datos") y enfocarlo en el debate real de centralización frente a autonomía sanitaria; la tercera respuesta es algo más larga que las otras.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s080-20241126-v003 | Vota a favor de iniciar la tramitación de una ley para garantizar a nivel estatal el funcionamiento de la tarjeta sanitaria individual y la plena interoperabilidad de las historias clínicas entre comunidades autónomas. | abs | no | sí | no | no | no | no | no | no | no |
-| leg15-s019-20240206-v006 | Significa instar al Gobierno a garantizar el acceso igualitario a los servicios sanitarios en toda España independientemente de la comunidad autónoma de residencia, a promover una ley de atención integral para enfermos de ELA y personas en gran dependencia, a facilitar el diagnóstico y tratamiento de enfermedades raras, a elaborar un Plan Nacional de Sanidad con tarjeta sanitaria única e historia clínica digital común, y a mejorar las condiciones laborales y salariales del personal sanitario en todo el país. | abs | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `sanidad-investigar-compras-covid`
-
-**¿Debería el Congreso investigar cómo se compró el material sanitario durante la pandemia?**
-
-_Una comisión de investigación puede aclarar responsabilidades de todas las administraciones, pero consume tiempo y puede politizarse._
-
-- `comision-parlamentaria`: Sí, mediante una comisión de investigación parlamentaria sobre todas las administraciones.
-- `solo-justicia`: Solo deben investigar los tribunales y los órganos de control habituales.
-- `auditoria-tecnica`: Sí, pero con una auditoría técnica independiente en lugar de una comisión política.
-- `no-investigar`: No, ya pasó la emergencia y no hace falta una nueva investigación.
-
-Por qué: La comisión de investigación sobre compras de material sanitario contó con el sí de PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG, la abstención del PP y el no de VOX.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto menciona 'puede politizarse' y 'consume tiempo' (matiz crítico hacia la comisión); la respuesta de comisión es más larga que las demás; 'solo-justicia' y 'auditoría técnica' se solapan parcialmente (ambas son vías no parlamentarias) y 'no-investigar' mezcla un argumento ('ya pasó la emergencia'). Equilibrar el contexto y simplificar las respuestas.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s033-20240321-v014 | Vota a favor de crear una comisión de investigación sobre la contratación de material sanitario por las Administraciones públicas durante la pandemia de COVID-19. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
 ### `sanidad-profesionales-atencion-primaria`
 
 **Si faltan médicos en atención primaria, ¿qué medida prefieres?**
@@ -2727,29 +2774,6 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. El id "coordinar-
 | leg15-s052-20240627-v023 | Votar sí significa pedir al Gobierno/Ministerio de Sanidad que, coordinándose con las Comunidades Autónomas y los profesionales, adopte con urgencia medidas para cubrir la falta de sanitarios en Atención Primaria este verano, priorizando la homologación de títulos extracomunitarios y permitiendo que los MIR de cuarto año atiendan pacientes con supervisión. | sí | no | sí | no | abs | abs | no | no | sí | abs |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `sanidad-ratios-enfermeras` ✏️ reformulada (1)
-
-**¿Debería una ley fijar un número mínimo de enfermeras por paciente (ratios) en los centros sanitarios?**
-
-_Una ratio es el número máximo de pacientes que atiende cada enfermera, o el mínimo de enfermeras por paciente. Se debate si fijarla por ley y quién debe hacerlo, o si es mejor dejarlo a la organización de cada centro._
-
-- `ley-estatal`: Una ley estatal debería fijar ratios obligatorios, iguales para todos los centros.
-- `ley-autonomica`: Cada comunidad autónoma debería fijar por ley sus propios ratios obligatorios.
-- `recomendaciones`: Debería haber ratios solo como recomendación, sin obligación legal para los centros.
-- `sin-ratios`: No debería haber ratios; cada centro debería decidir su plantilla según sus necesidades.
-
-Por qué: En la votación de la ley de ratios de enfermeras votaron sí PSOE, PP, VOX, Sumar, Podemos y BNG; no PNV; y se abstuvieron Bildu, ERC y Junts. Capta la división entre apoyar ratios fijados por ley, dudar o abstenerse, y rechazarlos.
-
-Cambios tras la revisión: Contexto reescrito de forma simétrica y con 'ratios' explicado; respuestas igualadas en extensión y tono, con la diferencia entre ley estatal, ley autonómica y recomendación no vinculante más clara.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La pregunta mezcla dos asuntos (si fijar ratios y quién) y el contexto define ratio de forma ambigua (máximo de pacientes o mínimo de enfermeras); la opción 'sin ratios' es algo más larga y argumentada.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s083-20241210-v001 | Votar sí supone iniciar la tramitación de una ley que fija ratios mínimas de enfermeras en los centros sanitarios para garantizar la seguridad del paciente. | sí | sí | sí | sí | sí | abs | abs | abs | no | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `sanidad-salud-mental-recursos`
 
@@ -2773,83 +2797,54 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto solo
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `sanidad-sistema-estatal-unico` ✏️ reformulada (2)
+
+**¿Cómo debería organizarse el intercambio de datos sanitarios, como la tarjeta sanitaria y el historial médico, entre comunidades autónomas?**
+
+_La sanidad la gestionan las comunidades autónomas, cada una con su propia tarjeta sanitaria y su propio historial médico. Cuando una persona recibe atención en una comunidad distinta de la suya, esos datos pueden no estar disponibles de forma directa. Existen distintas opiniones sobre quién debe regular esta cuestión._
+
+- `sistema-unico`: El Estado establece por ley una tarjeta y un historial médico únicos para todo el país
+- `requisitos-comunes`: El Estado fija requisitos técnicos comunes, y cada comunidad mantiene su propio sistema
+- `acuerdo-voluntario`: Las comunidades acuerdan voluntariamente entre ellas cómo compartir los datos
+- `cada-comunidad`: Cada comunidad decide por su cuenta, sin acuerdos ni requisitos comunes
+
+Por qué: Recoge la división sobre una regulación estatal de la tarjeta sanitaria y la interoperabilidad de historias clínicas: en ambas votaciones Vox votó sí, el PP se abstuvo y PSOE, Sumar, Podemos, ERC, Junts, PNV, Bildu y BNG votaron no.
+
+Cambios tras la revisión: Simplifico el vocabulario, hago la pregunta abierta y el contexto neutral sin citar una ley concreta, y reformulo las respuestas con la misma extensión y tono, añadiendo la opción de que el Estado fije requisitos sin imponer un sistema único.
+
+Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. Pregunta algo técnica (tarjeta e historial, 'requisitos técnicos'); la opción 'sistema único' es más larga y concreta, y 'cada comunidad decide por su cuenta' suena algo peyorativo; el contexto afirma que los datos 'pueden no estar disponibles' sin matizar que ya existe interoperabilidad parcial.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s019-20240206-v006 | Significa instar al Gobierno a garantizar el acceso igualitario a los servicios sanitarios en toda España independientemente de la comunidad autónoma de residencia, a promover una ley de atención integral para enfermos de ELA y personas en gran dependencia, a facilitar el diagnóstico y tratamiento de enfermedades raras, a elaborar un Plan Nacional de Sanidad con tarjeta sanitaria única e historia clínica digital común, y a mejorar las condiciones laborales y salariales del personal sanitario en todo el país. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s080-20241126-v003 | Vota a favor de iniciar la tramitación de una ley para garantizar a nivel estatal el funcionamiento de la tarjeta sanitaria individual y la plena interoperabilidad de las historias clínicas entre comunidades autónomas. | abs | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ## Seguridad y justicia
 
-### `seguridad_justicia-actitud-poder-politico-justicia` ✅ adoptada ✏️ reformulada (1)
+### `seguridad_justicia-control-poder-judicial` ✏️ reformulada (1)
 
-**Cuando jueces, fiscales o policías investigan a personas del ámbito político, ¿cómo debería comportarse el Gobierno en sus declaraciones públicas sobre esas actuaciones?**
+**¿Quién debería elegir a los 12 vocales de origen judicial del Consejo General del Poder Judicial, el órgano de gobierno de los jueces?**
 
-_Las declaraciones de miembros del Gobierno sobre investigaciones judiciales y policiales que afectan a personas del ámbito político han sido objeto de debate en el Congreso. Se discute hasta dónde pueden llegar esas declaraciones._
+_Hoy es el Parlamento quien designa a esos vocales. Existen propuestas para que los elijan los propios jueces y magistrados, y otras para mantener la designación parlamentaria._
 
-- `no-pronunciarse`: Debería abstenerse de opinar sobre casos concretos en curso y limitarse a respetar el trabajo de jueces, fiscales y agentes.
-- `criticar-resoluciones`: Debería poder criticar resoluciones judiciales concretas, siempre sin cuestionar la profesionalidad de las personas ni de las instituciones.
-- `denunciar-persecucion`: Debería poder denunciar abiertamente cuando considere que se están usando los tribunales contra partidos o políticos determinados.
-- `sin-limites-especiales`: Debería tener la misma libertad de expresión que cualquier otro actor político, sin pautas específicas sobre estas investigaciones.
+- `jueces`: Que los elijan los propios jueces y magistrados mediante voto entre ellos.
+- `parlamento`: Que los siga eligiendo el Parlamento, como ocurre ahora.
+- `mitad-y-mitad`: Que la mitad los elijan los jueces y la otra mitad el Parlamento.
 
-Por qué: PP y Vox votan sí a pedir al Gobierno que cese sus críticas a jueces y que detenga los ataques a la Guardia Civil, y PSOE y Sumar no respaldan lo segundo, aunque sí reconocer la labor de la UCO. Sumar, Podemos, ERC, Junts, Bildu y BNG votan sí a reconocer casos de «guerra judicial» contra partidos de izquierdas, mientras PP, Vox y PSOE votan no.
+Por qué: En las dos votaciones sobre el modelo de elección de los vocales judiciales, PP y Vox votaron sí a cambiarlo (que los elijan los jueces) y PSOE, Sumar, Junts, PNV, ERC, Bildu, BNG y Podemos votaron no.
 
-Cambios tras la revisión: Centro la pregunta en un solo eje (cómo debe expresarse el Gobierno), elimino el vocabulario de bando y las respuestas solapadas o de otro eje, y añado la postura de no pronunciarse sobre casos concretos.
+Cambios tras la revisión: Separo el asunto: la pregunta trata solo de quién elige a los vocales judiciales, sin las reformas de carreras judicial y fiscal; simplifico la jerga y dejo tres respuestas excluyentes con la misma extensión y tono.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La opción 'denunciar-persecucion' es más específica y conlleva carga (lawfare implícito) y las dos primeras son más matizadas/largas; 'criticar-resoluciones' y 'sin-limites-especiales' se solapan algo. Conviene igualar longitud y tono, y aclarar el contexto, que alude a un debate sin concretar.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s043-20240530-v003 | Votar sí implica reconocer que ha habido casos de 'guerra judicial' (lawfare) del Estado contra partidos de izquierdas españoles. | no | no | no | sí | sí | sí | sí | sí | · | sí |
-| leg15-s091-20250212-v005 | Votar sí implica pedir al Gobierno que deje de criticar a los jueces y magistrados que resuelven con independencia sobre la aplicación de los beneficios de la ley de amnistía de 2024. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s121-20250619-v006 | Apoyar que el Congreso reconozca la labor y profesionalidad de la Guardia Civil, en especial de la UCO, y garantice la independencia de sus investigaciones. | sí | sí | sí | sí | no | no | no | no | abs | no |
-| leg15-s121-20250619-v007 | Apoyar instar al Gobierno a detener los ataques e insinuaciones contra la Guardia Civil por parte de altos cargos y miembros del Gobierno, exigiendo disculpas a quienes difundieron informaciones falsas sobre ella. | sí | no | sí | no | no | no | no | no | abs | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `seguridad_justicia-agentes-de-la-autoridad` ✏️ reformulada (2)
-
-**¿A qué colectivos, si a alguno, debería reconocerse por ley la condición de «agente de la autoridad» (más protección penal frente a agresiones o desobediencia mientras trabajan)?**
-
-_Quien tiene la condición de agente de la autoridad recibe una protección penal reforzada: agredirle o desobedecerle en el ejercicio de sus funciones se castiga de forma específica. En esta legislatura el Congreso ha votado sobre dos casos: los funcionarios de prisiones y los militares desplegados en Ceuta para apoyar a las fuerzas de seguridad._
-
-- `prisiones-y-militares`: A los funcionarios de prisiones y también a los militares desplegados en apoyo de la seguridad.
-- `solo-prisiones`: A los funcionarios de prisiones, pero no a los militares desplegados en apoyo de la seguridad.
-- `ninguno`: Ni a los funcionarios de prisiones ni a los militares desplegados en apoyo de la seguridad.
-
-Por qué: PP y Vox votaron a favor tanto de reconocer la condición a los funcionarios de prisiones como de otorgarla a los militares en Ceuta. PSOE, PNV, Junts y Sumar apoyaron la ley de prisiones en la votación final de 2026 (en la de 2024 Junts se abstuvo y Sumar votó no), pero PSOE, Junts y Sumar votaron no en el caso de los militares y PNV se abstuvo. Podemos (abstención en 2024, no en 2026), ERC, Bildu y BNG votaron no en ambos casos.
-
-Cambios tras la revisión: Simplifico la jerga explicándola en la pregunta y el contexto, elimino la doble pregunta, igualo la extensión de las tres respuestas y las formulo como un abanico por colectivo sin dar por buena la ampliación.
-
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Jerga jurídica («agente de la autoridad») y asunto de nicho ligado a votaciones concretas; faltan opciones (solo militares, otros colectivos como sanitarios o docentes) y el contexto sobre Ceuta es confuso y puede no ser exacto; combina dos colectivos en una pregunta, lo que deja huecos.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Término 'vocales de origen judicial' y CGPJ algo técnicos; la opción 'Parlamento' añade 'como ocurre ahora' (leve sesgo de statu quo) y falta matizar que el sistema actual es parlamentario entre candidatos judiciales (y el contexto simplifica); falta opción de sistema mixto con candidatos propuestos por jueces y elegidos por Parlamento.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s077-20241119-v002 | Votar sí significa iniciar la tramitación de la propuesta para reconocer a los funcionarios de los cuerpos penitenciarios la condición de agentes de la autoridad en el ejercicio de sus funciones. | sí | sí | sí | no | abs | no | abs | no | sí | no |
-| leg15-s185-20260611-v038 | Reconocer legalmente el carácter de agentes de la autoridad a los funcionarios de la Administración Penitenciaria. | sí | sí | sí | sí | no | no | sí | no | sí | no |
-| leg15-s202-20260930-v008 | Votar sí implica otorgar a los militares desplegados en Ceuta la condición de agentes de la autoridad para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección en la ciudad. | sí | no | sí | no | no | no | no | no | abs | no |
+| leg15-s196-20260910-v015 | Votar sí implica apoyar que se tramite la propuesta del Grupo Popular para cambiar el modelo de elección de los vocales del Consejo General del Poder Judicial. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s183-20260528-v010 | Votar sí implica instar al Gobierno a abandonar su actitud hacia la independencia judicial, reformar la elección de los vocales judiciales del CGPJ para que sean elegidos por jueces y magistrados, retirar los proyectos de ley sobre el Poder Judicial, el Ministerio Fiscal y el Enjuiciamiento Criminal, dotar de más medios a la Administración de Justicia y restringir los MASC como requisito de procedibilidad. | sí | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `seguridad_justicia-condiciones-policia-guardia-civil` ✏️ reformulada (2)
-
-**¿Qué debería hacer el Estado, si algo, respecto a los medios y las condiciones laborales de la Policía Nacional y la Guardia Civil?**
-
-_El Congreso ha votado medidas sobre estos cuerpos: aumentar plantillas, dotarlos de más material, reconocer la profesión de riesgo con posible jubilación anticipada y equiparar sus salarios con los de las policías autonómicas._
-
-- `paquete-completo`: Ampliar plantillas y material, y además mejorar salarios y jubilación.
-- `plantillas-y-material`: Ampliar plantillas y material, sin cambiar salarios ni jubilación.
-- `solo-plantillas`: Ampliar solo las plantillas, sin más material ni cambios salariales.
-- `sin-cambios`: No adoptar medidas nuevas y mantener los medios y condiciones actuales.
-
-Por qué: PP y Vox votan sí a las cuatro medidas: profesión de riesgo, plantillas, material y equiparación salarial. Sumar vota sí a aumentar plantillas y se abstiene en profesión de riesgo y en material. El PNV se abstiene en las tres primeras y vota no a la equiparación salarial. PSOE, Podemos, ERC, Junts, Bildu y BNG votan no en todas.
-
-Cambios tras la revisión: Elimino la advertencia de coste del contexto, centro la pregunta en medios y condiciones, y reordeno las respuestas en un solo eje de menos a más medidas, quitando el asunto concreto del narcotráfico.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las respuestas son escalonadas y acumulativas, con huecos: no existe opción de mejorar salarios/jubilación sin ampliar plantillas, ni de reducir medios; 'solo-plantillas' y 'plantillas-y-material' se parecen. El contexto enumera solo medidas favorables a más gasto, e incluye jerga como 'profesión de riesgo' y 'equiparar salarios'; tres de las cuatro respuestas implican aumentar y solo una mantener, inclinando hacia más gasto.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s183-20260528-v004 | Vota a favor de que se reconozca legalmente la profesión de riesgo a Policía Nacional y Guardia Civil para que puedan jubilarse antes por la peligrosidad de su trabajo. | sí | no | sí | abs | no | no | no | no | abs | no |
-| leg15-s183-20260528-v006 | Vota a favor de aumentar urgentemente las plantillas de Policía Nacional y Guardia Civil en zonas afectadas por el narcotráfico, cubriendo vacantes y reforzando unidades contra el crimen organizado. | sí | no | sí | sí | no | no | no | no | abs | no |
-| leg15-s183-20260528-v007 | Vota a favor de dotar a las Fuerzas y Cuerpos de Seguridad del Estado de más recursos materiales para combatir el narcotráfico con seguridad. | sí | no | sí | abs | no | no | no | no | abs | no |
-| leg15-s151-20251127-v011 | Votar sí implica apoyar el conjunto de medidas de la moción: equiparación salarial de Policía Nacional y Guardia Civil con policías autonómicas, reconocimiento de profesión de riesgo, aumento de penas por atentado y resistencia a la autoridad, restablecimiento del OCON-Sur, mantenimiento de todos los cuarteles de la Guardia Civil en el medio rural y refuerzo de plantillas en fronteras para el control de la inmigración ilegal. | sí | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `seguridad_justicia-cuarteles-guardia-civil-rural` ✏️ reformulada (2)
 
@@ -2921,6 +2916,32 @@ Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. La pregunta agru
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `seguridad_justicia-medios-policiales` ✏️ reformulada (1)
+
+**¿Qué debería hacer el Estado con los medios y las condiciones laborales de la Policía Nacional y la Guardia Civil?**
+
+_El Congreso ha votado medidas sobre estos cuerpos: más agentes, más material, mejoras de salario y jubilación anticipada para los agentes._
+
+- `paquete-completo`: Aumentar plantillas y material, y mejorar salarios y jubilación de los agentes.
+- `plantillas-material`: Aumentar plantillas y material, sin cambiar salarios ni jubilación de los agentes.
+- `solo-plantillas`: Aumentar solo las plantillas, sin más inversión en material ni cambios laborales.
+- `mantener`: Mantener los medios y las condiciones actuales, sin nuevas medidas.
+
+Por qué: PP y Vox votaron sí en las cuatro votaciones (plantillas, material, profesión de riesgo y equiparación salarial). Sumar votó sí a aumentar plantillas y se abstuvo en material y profesión de riesgo. PNV se abstuvo en las tres votaciones de mayo de 2026. PSOE, Podemos, ERC, Junts, Bildu y BNG votaron no a todas las medidas.
+
+Cambios tras la revisión: Contexto neutral sin mención al coste, pregunta abierta, respuestas de igual longitud sin jerga, añadida la postura intermedia de solo plantillas y sustituidas las respuestas evasivas por 'mantener lo actual'.
+
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las respuestas no cubren el abanico: faltan recortar o mejorar solo salarios/jubilación sin más plantillas, y la opción 'solo plantillas' es artificial; la pregunta mezcla varias medidas (plantillas, material, salarios, jubilación) en paquetes, y el contexto sobre votaciones del Congreso presenta solo medidas de mejora, lo que sesga hacia aumentar. Conviene separar en preguntas o reformular las opciones de forma simétrica.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s183-20260528-v004 | Vota a favor de que se reconozca legalmente la profesión de riesgo a Policía Nacional y Guardia Civil para que puedan jubilarse antes por la peligrosidad de su trabajo. | sí | no | sí | abs | no | no | no | no | abs | no |
+| leg15-s183-20260528-v006 | Vota a favor de aumentar urgentemente las plantillas de Policía Nacional y Guardia Civil en zonas afectadas por el narcotráfico, cubriendo vacantes y reforzando unidades contra el crimen organizado. | sí | no | sí | sí | no | no | no | no | abs | no |
+| leg15-s183-20260528-v007 | Vota a favor de dotar a las Fuerzas y Cuerpos de Seguridad del Estado de más recursos materiales para combatir el narcotráfico con seguridad. | sí | no | sí | abs | no | no | no | no | abs | no |
+| leg15-s151-20251127-v011 | Votar sí implica apoyar el conjunto de medidas de la moción: equiparación salarial de Policía Nacional y Guardia Civil con policías autonómicas, reconocimiento de profesión de riesgo, aumento de penas por atentado y resistencia a la autoridad, restablecimiento del OCON-Sur, mantenimiento de todos los cuarteles de la Guardia Civil en el medio rural y refuerzo de plantillas en fronteras para el control de la inmigración ilegal. | sí | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `seguridad_justicia-militares-seguridad-interior`
 
 **¿Deberían las Fuerzas Armadas apoyar a la policía en tareas de vigilancia y protección dentro de España en situaciones de crisis?**
@@ -2940,6 +2961,31 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. La pregunta mezc
 | leg15-s202-20260930-v008 | Votar sí implica otorgar a los militares desplegados en Ceuta la condición de agentes de la autoridad para apoyar a las Fuerzas y Cuerpos de Seguridad del Estado en las operaciones de vigilancia y protección en la ciudad. | sí | no | sí | no | no | no | no | no | abs | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `seguridad_justicia-multirreincidencia` ✅ adoptada ✏️ reformulada (2)
+
+**¿Cómo debería tratar la ley a quienes cometen de forma reiterada delitos como hurtos o estafas?**
+
+_En España se debate si la reiteración de delitos de menor gravedad debe tener una respuesta legal específica. Quienes defienden cambiar la ley sostienen que la reiteración merece una respuesta más firme; quienes se oponen sostienen que las normas actuales bastan o que conviene priorizar otras vías distintas a la cárcel._
+
+- `penas-mayores`: Reformar el Código Penal para que reiterar delitos conlleve penas más largas.
+- `juicios-rapidos`: Agilizar los juicios por delitos reiterados, sin cambiar las penas actuales.
+- `alternativas-carcel`: Evitar penas mayores y reforzar medidas como el tratamiento o los trabajos comunitarios.
+- `mantener-ley`: Mantener la legislación vigente tal y como está, sin reformas.
+
+Por qué: En las tres votaciones sobre multirreincidencia, PP, PSOE, Junts, PNV y Vox votaron sí a endurecer el tratamiento penal, mientras Sumar, Podemos, Bildu y BNG votaron no. ERC votó no en junio de 2024 y se abstuvo en las de septiembre de 2024 y febrero de 2026.
+
+Cambios tras la revisión: Contexto reescrito de forma equilibrada y sin efectos supuestos; pregunta abierta; respuestas igualadas en longitud y tono, con lenguaje llano en la procesal y sin justificar 'no cambiar' con una premisa.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Leve desequilibrio: la opción de alternativas a la cárcel es más larga y matizada que las demás, y 'mantener-ley' se solapa parcialmente con 'juicios-rapidos' (ambas sin cambiar penas); además 'Evitar penas mayores' mezcla rechazo de penas con propuesta de tratamiento.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s044-20240611-v002 | Supone apoyar que se tramite una modificación del Código Penal para endurecer el tratamiento de la multirreincidencia en los delitos de hurto y estafa. | sí | sí | sí | no | no | no | sí | no | sí | no |
+| leg15-s059-20240917-v002 | Apoyar que se tramite una reforma del Código Penal y de la Ley de Enjuiciamiento Criminal para endurecer la respuesta frente a la multirreincidencia delictiva. | sí | sí | sí | no | no | abs | sí | no | sí | no |
+| leg15-s159-20260212-v023 | Apoyar la aprobación final de la ley que endurece el Código Penal frente a la multirreincidencia delictiva. | sí | sí | sí | no | no | abs | sí | no | sí | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `seguridad_justicia-narcotrafico-coordinacion-armamento` ✏️ reformulada (2)
 
@@ -2966,6 +3012,30 @@ Nota: claridad 4, neutralidad 4, relevancia 4, respuestas mal. Falta la opción 
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `seguridad_justicia-penas-prision-permanente` ✏️ reformulada (1)
+
+**¿Qué cambios haría falta en las penas del Código Penal para delitos violentos y agresiones a agentes?**
+
+_En esta legislatura se han votado propuestas para ampliar los supuestos de prisión permanente revisable, aumentar las penas por atentado o resistencia a agentes y elevar la pena por tenencia de armas prohibidas._
+
+- `endurecer-amplio`: Endurecer las penas de forma amplia, incluida la ampliación de la prisión permanente revisable.
+- `endurecer-concreto`: Endurecer las penas solo en delitos concretos, como atentado a agentes o armas prohibidas, sin ampliar la prisión permanente revisable.
+- `mantener`: No modificar las penas actuales de estos delitos.
+
+Por qué: PP y Vox votaron sí a ampliar la prisión permanente revisable y a subir las penas por atentado a agentes; el resto de partidos votó no en ambas. En la subida de penas por armas prohibidas, PP y Vox votaron sí, Junts y PNV se abstuvieron y los demás votaron no, lo que separa el endurecimiento general del selectivo.
+
+Cambios tras la revisión: Centrada la pregunta en un solo eje (grado de endurecimiento penal), con tres respuestas excluyentes de igual extensión y sin matices de prevención o reinserción; retirada la opción de reducir penas, que no aparece en las votaciones.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Falta la opción de reducir/suavizar penas (abanico incompleto); la pregunta mezcla delitos violentos, agresiones a agentes y armas; 'qué cambios haría falta' presupone que hacen falta cambios; el contexto solo menciona propuestas de endurecimiento y las respuestas de endurecer son más largas y matizadas que 'mantener'; la opción amplia ata el endurecimiento general a la prisión permanente revisable.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s165-20260317-v002 | Votar sí supone admitir a trámite la ampliación de los supuestos en que se puede imponer la prisión permanente revisable. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s183-20260528-v009 | Vota a favor de endurecer las penas del Código Penal por atentado, resistencia o desobediencia a agentes de seguridad y crear una fiscalía especial para estos delitos. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s174-20260422-v006 | Votar sí implica apoyar endurecer el Código Penal, aumentando la pena de prisión por tenencia de armas prohibidas (de 1-3 a 2-5 años) e introduciendo la privación del derecho a tenencia y porte de armas en lesiones del art. 148.4. | sí | no | sí | no | no | no | abs | no | abs | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `seguridad_justicia-prision-permanente-revisable` ✅ adoptada ✏️ reformulada (1)
 
 **¿Qué postura defiendes sobre la prisión permanente revisable y su posible aplicación a más delitos?**
@@ -2987,31 +3057,6 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Pregunta doble (
 | leg15-s165-20260317-v002 | Votar sí supone admitir a trámite la ampliación de los supuestos en que se puede imponer la prisión permanente revisable. | sí | no | sí | no | no | no | no | no | no | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `seguridad_justicia-reforma-organizacion-justicia` ✏️ reformulada (2)
-
-**Para que la justicia funcione mejor, ¿cuál debería ser la prioridad principal?**
-
-_El Congreso ha votado en esta legislatura sobre la agilización de los procedimientos judiciales, la ampliación de las carreras judicial y fiscal y el modo de elegir a los vocales del Consejo General del Poder Judicial (CGPJ)._
-
-- `agilizar-procedimientos`: Reformar las leyes de procedimiento para agilizar los trámites y los procesos.
-- `ampliar-plantillas`: Aumentar el número de jueces y fiscales para reducir la carga de trabajo.
-- `elegir-vocales-jueces`: Cambiar la elección del CGPJ para que los vocales judiciales los elijan los jueces.
-- `mantener-sistema`: Mantener el marco legal actual, sin nuevas reformas de la organización judicial.
-
-Por qué: La ley de eficiencia de la justicia recibe el sí de todos los partidos con posición salvo PP y Vox, que votan no. PP y Vox votan sí a devolver el proyecto de ampliación de las carreras judicial y fiscal y a cambiar el modelo de elección de los vocales del CGPJ, y el resto vota no en ambos casos.
-
-Cambios tras la revisión: Sustituyo las opciones solapadas por cuatro vías distintas (procedimientos, plantillas, elección del CGPJ y mantener el marco actual), concreto el contexto sin dar nada por bueno y ajusto votaciones y justificación.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las respuestas mezclan asuntos distintos (agilidad, medios, elección del CGPJ) que no son excluyentes y 'mantener' no es una prioridad; falta la opción de que el Parlamento elija a los vocales; la opción de que elijan los jueces es una postura concreta y el contexto, con 'ampliación de carreras', es técnico y poco neutral; 'CGPJ' y 'vocales' son jerga.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s088-20241219-v088 | Votar sí implica rechazar el veto del Senado y mantener el texto aprobado por el Congreso de la Ley Orgánica de medidas en materia de eficiencia del Servicio Público de Justicia. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s118-20250612-v018 | Votar sí implica devolver al Gobierno el proyecto de ley que reforma el Poder Judicial y el Estatuto del Ministerio Fiscal, rechazando que se tramite tal como está planteado. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s196-20260910-v015 | Votar sí implica apoyar que se tramite la propuesta del Grupo Popular para cambiar el modelo de elección de los vocales del Consejo General del Poder Judicial. | sí | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `seguridad_justicia-reincidencia-extranjeria` ✏️ reformulada (1)
 
@@ -3038,22 +3083,21 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. La pregunta mezcl
 
 ## Servicios sociales
 
-### `social-accesibilidad-empresas-tamano` ✏️ reformulada (1)
+### `social-accesibilidad-discapacidad` ✏️ reformulada (1)
 
-**Al fijar obligaciones de accesibilidad para personas con discapacidad en empresas y entidades, ¿qué criterio debería aplicarse?**
+**¿Cómo debería aplicarse a empresas y entidades la obligación de accesibilidad para personas con discapacidad?**
 
-_Una reforma legal reciente regula las obligaciones de accesibilidad de empresas y entidades. Se debate si esas obligaciones deben ser iguales para todas o tener en cuenta su tamaño y su capacidad técnica._
+_Una reforma legal amplía las obligaciones de accesibilidad de empresas y entidades. Unos defienden aplicarlas por igual a todas; otros, adaptarlas a su tamaño y capacidad técnica; y otros, no ampliar las exigencias actuales._
 
-- `iguales`: Obligaciones iguales para todas las empresas, sea cual sea su tamaño.
-- `segun-tamano`: Obligaciones graduadas según el tamaño y la capacidad técnica de cada empresa.
-- `iguales-con-ayudas`: Obligaciones iguales para todas, con ayudas públicas para costearlas.
-- `voluntarias`: Medidas voluntarias de fomento, sin nuevas obligaciones legales.
+- `igual-todos`: Las mismas obligaciones para todas, sin distinguir por tamaño.
+- `segun-tamano`: Obligaciones adaptadas al tamaño y capacidad de cada entidad.
+- `sin-ampliar`: Mantener las exigencias actuales, sin ampliar obligaciones.
 
-Por qué: En la votación sobre tener en cuenta la capacidad técnica y el tamaño en las obligaciones de accesibilidad, votaron sí Junts y PP; votaron no PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG; Vox se abstuvo. En el dictamen de la reforma, la mayoría votó sí, PP se abstuvo y Vox votó no.
+Por qué: Junts y PP votaron sí a que las obligaciones tengan en cuenta capacidad técnica y tamaño, mientras PSOE, Sumar, Podemos, ERC, Bildu, BNG y PNV votaron no y Vox se abstuvo. En el dictamen de la reforma votaron sí todos salvo Vox (no) y PP (abstención), y Junts apoyó devolver el proyecto al Gobierno, con PP y Vox abstenidos.
 
-Cambios tras la revisión: Contexto neutralizado (sin mencionar solo costes para negocios pequeños), respuestas igualadas en extensión y 'ayudas' separada de 'graduadas' al exigir obligaciones iguales, para que sean excluyentes.
+Cambios tras la revisión: Contexto equilibrado que recoge las tres posturas; pregunta abierta; respuestas reducidas a tres, de igual longitud y sin solapamiento (se eliminan 'con ayudas' y 'graduada' duplicadas), todas en el eje de cómo se aplica la obligación.
 
-Nota: claridad 4, neutralidad 4, relevancia 2, respuestas bien. Tema de nicho para el votante medio; 'iguales' e 'iguales-con-ayudas' se solapan en parte (la segunda añade ayudas), y 'según tamaño' es más matizada; el contexto habla de 'reforma reciente' sin concretar.
+Nota: claridad 4, neutralidad 4, relevancia 2, respuestas bien. Tema de relevancia media-baja en el voto; "capacidad técnica" algo abstracto, y la opción intermedia es la más matizada; no hay opción de reducir exigencias.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -3061,30 +3105,7 @@ Nota: claridad 4, neutralidad 4, relevancia 2, respuestas bien. Tema de nicho pa
 | leg15-s192-20260714-v054 | Aprobar la reforma legal que extiende y refuerza los derechos de las personas con discapacidad a la inclusión, la autonomía y la accesibilidad universal | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
 | leg15-s154-20251211-v025 | Votar sí implica devolver al Gobierno el proyecto de ley que amplía y refuerza los derechos de las personas con discapacidad en inclusión, autonomía y accesibilidad, impidiendo que siga tramitándose como está planteado. | abs | no | abs | no | no | no | sí | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `social-apoyo-natalidad-hijos` ✏️ reformulada (1)
-
-**¿Qué tipo de apoyo público, si alguno, deberían recibir las familias por tener hijos?**
-
-_Las propuestas debatidas van desde una prestación económica por hijo o rebajas de impuestos hasta no crear ayudas específicas por tener hijos. Todas las opciones implican un coste o un renuncio de ingresos para las arcas públicas._
-
-- `prestacion-universal`: Una prestación económica mensual por hijo para todas las familias, con independencia de su renta.
-- `rebajas-fiscales`: Rebajas de impuestos para las familias con hijos, sin una prestación económica directa.
-- `ayudas-renta-baja`: Ayudas dirigidas solo a las familias con hijos que tengan menos recursos.
-- `sin-ayudas-especificas`: Ninguna ayuda específica por tener hijos, y destinar ese gasto a otras prioridades.
-
-Por qué: Captura la división sobre la moción de Vox con prestación universal por hijo, rebajas de IRPF/IVA y educación de 0 a 3 años: Vox votó sí, el PP se abstuvo y PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no.
-
-Cambios tras la revisión: Pregunta abierta sin dar por buena la premisa; respuestas de igual extensión, separando prestación universal, fiscal y focalizada en un mismo eje (tipo de ayuda), y contexto neutro sobre el coste de todas las opciones.
-
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Contexto con errata ('renuncio' en vez de 'renuncia'); la última opción añade 'destinar ese gasto a otras prioridades', más matizada que las demás; las rebajas fiscales y las ayudas por renta baja podrían combinarse (no hay opción mixta), aunque son distinguibles.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s091-20250212-v004 | Votar sí implica apoyar un amplio paquete de medidas natalistas: una prestación universal por hijo, rebajas fiscales en IRPF e IVA para familias, educación infantil gratuita de 0 a 3 años, bonificaciones en pensiones e IBI según número de hijos, y un plan de acceso a la vivienda para familias con hijos. | abs | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `social-ayudas-escolares-comedor-transporte` ✏️ reformulada (1)
 
@@ -3108,6 +3129,53 @@ Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. Tema de nicho (f
 | leg15-s130-20250910-v002 | Votar sí implica pedir un programa urgente de cooperación territorial para reforzar ayudas educativas como comedores y transporte escolar. | sí | no | sí | no | sí | no | abs | no | no | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `social-ayudas-natalidad` ✏️ reformulada (1)
+
+**¿Qué tipo de apoyo económico debería priorizar el Estado para las familias?**
+
+_En el Congreso se han votado propuestas de distinto tipo: ayudas y rebajas fiscales por hijo, y prestaciones para quienes cuidan en casa a personas dependientes._
+
+- `ayudas-por-hijo`: Ayudas universales y rebajas fiscales por cada hijo a cargo.
+- `pago-cuidadores`: Prestaciones económicas a quienes cuidan en casa a personas dependientes.
+- `ayudas-por-renta`: Ayudas dirigidas solo a las familias con menos ingresos.
+- `sin-ayudas-especificas`: Ningún apoyo específico a las familias, más allá de los servicios públicos generales.
+
+Por qué: Sobre el paquete de ayudas por hijo, Vox votó sí, el PP se abstuvo y el resto de partidos votó no. Sobre la prestación a cuidadoras y la Ley de Familias, votaron sí Podemos, ERC, Bildu y BNG; PSOE y Sumar se abstuvieron; PP, Vox y Junts votaron no. Así separa a quienes apoyan ayudas por hijo, a quienes apoyan pagar los cuidados y a quienes rechazan ambas.
+
+Cambios tras la revisión: Reformulo la pregunta sin dar por supuesto el objetivo de más natalidad, quito la mención al coste del contexto y pongo cuatro respuestas del mismo tipo (tipo de apoyo), sin vocabulario ideológico y sin solapes.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas mal. Las opciones mezclan ejes distintos (por hijo, por cuidado de dependientes, por renta, ninguna) y no son excluyentes: 'ayudas por renta' se solapa con 'por hijo'; los cuidadores de dependientes son otro asunto (dependencia) que no es apoyo a familias con hijos; falta p. ej. conciliación/permisos o guarderías. Aclarar si 'por hijo' es universal o por renta.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s091-20250212-v004 | Votar sí implica apoyar un amplio paquete de medidas natalistas: una prestación universal por hijo, rebajas fiscales en IRPF e IVA para familias, educación infantil gratuita de 0 a 3 años, bonificaciones en pensiones e IBI según número de hijos, y un plan de acceso a la vivienda para familias con hijos. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s200-20260923-v002 | Votar sí significa instar al Gobierno a aprobar de forma inmediata el Proyecto de Ley de Familias, reconocer económicamente a las cuidadoras principales de personas dependientes con una prestación vinculada al SMI, y modificar la Ley de Dependencia para fijar prestaciones del 100%, 70% y 40% del SMI según el grado de dependencia. | no | abs | no | abs | sí | sí | no | sí | · | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `social-ayudas-prioridad-nacionalidad` ✏️ reformulada (2)
+
+**Cuando las ayudas sociales no alcanzan para todos los solicitantes, ¿qué criterio debería pesar más para decidir quién las recibe primero?**
+
+_En España, las administraciones definen los requisitos para acceder a las ayudas sociales. Entre los criterios que se pueden usar están la nacionalidad, el nivel de ingresos, los años de residencia o la situación familiar._
+
+- `nacionalidad`: La nacionalidad: tienen prioridad quienes tienen nacionalidad española.
+- `necesidad`: El nivel de ingresos: tienen prioridad quienes tienen menos recursos.
+- `arraigo`: Los años de residencia: tienen prioridad quienes llevan más tiempo residiendo.
+- `familia`: La situación familiar: tienen prioridad quienes tienen hijos o personas dependientes.
+
+Por qué: En la moción de Vox que pedía establecer la prioridad nacional en las ayudas sociales, Vox votó sí, el PP se abstuvo y el resto de partidos votó no. La pregunta recoge esa división entre priorizar por nacionalidad y otros criterios.
+
+Cambios tras la revisión: Centro la pregunta en ayudas sociales (sin vivienda), quito la votación de Ceuta, elimino la opción vaga de igualdad sin criterio y añado situación familiar, con respuestas de igual extensión y mismo eje.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Los criterios no son del todo excluyentes en la práctica (se pueden combinar) y falta una opción de sorteo/orden de solicitud; el ejemplo de 'nacionalidad' primero puede resultar cargado, pero el conjunto es equilibrado.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s034-20240409-v013 | Instar al Gobierno a dar prioridad nacional en ayudas sociales y vivienda, reforzar las partidas de dependencia y cuidado de mayores, apoyar a las familias y promover una inmigración legal, ordenada y con prioridad para quienes comparten idioma y lazos culturales con España. | abs | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `social-cuidadoras-familiares-prestacion` ✅ adoptada
 
@@ -3154,51 +3222,27 @@ Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. Tema de nicho y 
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `social-gasto-militar-o-social` ✏️ reformulada (2)
+### `social-ingreso-minimo-condicion` ✏️ reformulada (2)
 
-**Si el Gobierno dispone de unos 10.500 millones de euros previstos para reforzar la defensa, ¿qué debería hacerse con ese dinero?**
+**¿Qué relación debería haber entre cobrar el Ingreso Mínimo Vital y buscar empleo?**
 
-_En junio de 2025 el Congreso rechazó una moción que pedía revocar el plan de rearme militar, no asumir nuevos aumentos del gasto militar en la OTAN y destinar esos 10.500 millones de euros a servicios públicos y políticas sociales. La pregunta es qué uso debería darse a esa cantidad._
+_El Ingreso Mínimo Vital es una prestación para hogares con pocos recursos. Existe debate sobre si su cobro debe condicionarse a la búsqueda activa de empleo o mantenerse independiente de ella._
 
-- `todo-social`: Destinarlo íntegramente a servicios públicos y políticas sociales, sin aumentar el gasto militar.
-- `mayoria-social`: Destinar la mayor parte a servicios públicos y políticas sociales y una parte menor a defensa.
-- `mayoria-defensa`: Destinar la mayor parte a defensa y una parte menor a servicios públicos y políticas sociales.
-- `todo-defensa`: Destinarlo íntegramente a reforzar la defensa, tal como estaba previsto.
+- `condicion-general`: Debería condicionarse a buscar empleo activamente, y retirarse a quien no lo haga.
+- `condicion-limitada`: Debería pedirse buscar empleo solo a quien pueda trabajar, y retirarse solo si rechaza sin causa una oferta adecuada.
+- `sin-condicion`: No debería condicionarse a buscar empleo, y los programas de inserción deberían ser voluntarios.
 
-Por qué: En la moción para revocar el plan de rearme y destinar esos fondos a servicios públicos votaron sí Sumar, Podemos, ERC, Bildu y BNG; votaron no PSOE, PP, Vox y PNV; Junts se abstuvo. La pregunta recoge esa división sobre si el dinero debe ir a defensa o a gasto social.
+Por qué: En la moción que pedía vincular el Ingreso Mínimo Vital a la búsqueda activa de empleo votaron sí PP y Junts; votaron no PSOE, Sumar, Podemos, ERC, Bildu, BNG y Vox, y el PNV se abstuvo.
 
-Cambios tras la revisión: Concreto el hecho (moción, cifra) en el contexto, formulo la pregunta sobre un único eje (destino del dinero entre defensa y gasto social) y sustituyo las respuestas por una escala simétrica sin mezclar la financiación.
+Cambios tras la revisión: Neutralicé el contexto (sin argumentos con distinto peso) y rehice las respuestas para que difieran en algo concreto (alcance y causa de retirada de la ayuda) con extensión y tono similares.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto reproduce la formulación de una moción de un bando (revocar rearme, destinar a servicios sociales) y presenta como premisa que los 10.500 millones son una bolsa alternativa; la pregunta enfrenta defensa y gasto social como dilema excluyente, omitiendo otras opciones (bajar impuestos, reducir deuda). 'Mayor parte' y 'parte menor' son algo vagos, aunque distinguibles.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s118-20250612-v007 | Votar sí implica instar al Gobierno a revocar el plan de rearme militar aprobado sin respaldo parlamentario, no comprometerse a nuevos aumentos del gasto militar en el marco de la OTAN, y destinar esos 10.500 millones de euros a reforzar servicios públicos y políticas sociales, repartiendo al menos la mitad entre las comunidades autónomas según sus competencias. | no | no | no | sí | sí | sí | abs | sí | no | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `social-iva-alimentos-basicos` ✅ adoptada ✏️ reformulada (1)
-
-**Ante la evolución del precio de los alimentos básicos, ¿qué medida, si alguna, debería priorizar el Gobierno para ayudar a las familias?**
-
-_Rebajar el IVA abarata la compra a todos los consumidores, pero reduce la recaudación. Las ayudas directas se dirigen a los hogares con menos ingresos, pero suponen gasto público y gestión. Reforzar la supervisión de la cadena alimentaria busca más competencia, aunque su efecto sobre los precios es incierto. No adoptar medidas evita gasto público, pero deja a los hogares expuestos a las variaciones de precios._
-
-- `rebajar-iva`: Rebajar temporalmente el IVA de los alimentos básicos para todos los consumidores.
-- `ayudas-directas`: Conceder ayudas económicas temporales a los hogares con menos ingresos.
-- `vigilar-cadena`: Reforzar la supervisión de la competencia en la cadena de producción y distribución.
-- `no-intervenir`: No adoptar medidas específicas y dejar que el mercado fije los precios.
-
-Por qué: En la votación sobre rebajar temporalmente el IVA de los alimentos básicos votaron a favor PP, Vox y Junts; en contra PSOE, Sumar, ERC y Bildu; y se abstuvieron Podemos, PNV y BNG.
-
-Cambios tras la revisión: Se amplía el contexto para describir las cuatro opciones con sus costes, se iguala la longitud de las respuestas, se sustituye 'controlar los precios' por supervisión de la competencia y se formula la pregunta sin dar por supuesta una subida ni la necesidad de actuar.
-
-Nota: claridad 5, neutralidad 4, relevancia 4, respuestas bien. El contexto es algo más largo y matizado para la opción de no intervenir y la de supervisión ("efecto incierto"); la opción de no intervenir usa "dejar que el mercado fije los precios", algo connotado. Faltan opciones como topes de precios o bajar otros impuestos.
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La opción intermedia es más larga y matizada que las otras, lo que la hace parecer más razonable. Además, 'oferta adecuada' y 'programas de inserción' son poco claros para un ciudadano sin conocimientos técnicos. Conviene igualar la longitud de las respuestas y simplificar los términos.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s154-20251211-v001 | Votar sí implica pedir al Gobierno que rebaje temporalmente el IVA de los alimentos básicos (huevos, leche, productos frescos) del 4% al 0%, y el de carnes, pescados y conservas del 10% al 4%, para abaratar la cesta de la compra de las familias. | sí | no | sí | no | abs | no | sí | no | abs | abs |
+| leg15-s142-20251028-v023 | Significa pedir condicionar la percepción del Ingreso Mínimo Vital a la búsqueda activa de empleo. | sí | no | no | no | no | no | sí | no | abs | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `social-menores-extranjeros-retorno` ✅ adoptada ✏️ reformulada (1)
 
@@ -3431,101 +3475,156 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Las dos últimas
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `tecnologia_cultura-legado-historico-patrimonio` ✏️ reformulada (2)
+### `tecnologia_cultura-libertad-expresion-medios` ✏️ reformulada (2)
 
-**¿Qué nuevas medidas estatales, si alguna, debería adoptarse en relación con el patrimonio histórico y la historia de España?**
+**¿Qué grado de regulación pública deberían tener los contenidos que circulan en las redes sociales?**
 
-_El Congreso ha debatido una propuesta de ley para proteger el patrimonio histórico frente a los daños intencionados y otra de impulsar políticas culturales, educativas y diplomáticas sobre la historia de España. Hay posturas distintas sobre si el Estado debe actuar en uno, en ambos o en ninguno de esos ámbitos._
+_El Congreso ha votado iniciativas sobre la supervisión de las plataformas digitales, la transparencia de sus algoritmos y las acusaciones de censura en redes sociales._
 
-- `ley-y-politicas`: Aprobar una ley específica de protección del patrimonio e impulsar políticas estatales sobre la historia de España.
-- `solo-ley`: Aprobar una ley específica de protección del patrimonio, sin nuevas políticas estatales sobre la historia de España.
-- `solo-politicas`: Impulsar políticas estatales sobre la historia de España, sin una ley específica de protección del patrimonio.
-- `sin-novedades`: No adoptar medidas nuevas y mantener la normativa y las políticas actuales en ambos ámbitos.
+- `supervision-publica`: Un organismo público debería supervisar a las plataformas y sancionar los incumplimientos de sus obligaciones.
+- `transparencia-algoritmos`: Las plataformas deberían estar obligadas a ser transparentes con sus algoritmos, sin que un organismo público supervise sus contenidos.
+- `solo-tribunales`: Los contenidos solo deberían retirarse por decisión judicial, aplicando las leyes ya existentes.
 
-Por qué: PP y Vox votaron sí tanto a la moción sobre políticas culturales, educativas y diplomáticas relativas a la historia de España como a tramitar la ley de protección del patrimonio histórico. PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG votaron no a ambas; el PNV votó no a la moción y se abstuvo en la ley.
+Por qué: En la propuesta para reforzar la regulación contra la opacidad algorítmica, todos votaron sí salvo PP y Vox, que votaron no. En habilitar a la CNMC como coordinador de servicios digitales votaron sí Bildu, BNG, PNV, Podemos, PSOE y Sumar, ERC se abstuvo y Junts, PP y Vox votaron no. En la PNL de Vox contra la censura en redes, Vox fue el único sí, el PP se abstuvo y el resto votó no.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre nuevas medidas, con lenguaje neutral (sin «vandalismo» ni «dar a conocer»), contexto más claro y cuatro opciones excluyentes que cubren todas las combinaciones, incluida políticas sin ley.
+Cambios tras la revisión: He centrado la pregunta en un solo asunto, la regulación de contenidos en redes, y he reescrito las tres respuestas como posturas excluyentes en un mismo eje, con vocabulario neutral y sin mezclar medios públicos ni publicidad institucional.
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Pregunta doble (ley de protección y políticas sobre la historia) que mezcla dos asuntos distintos; "políticas estatales sobre la historia de España" es vago y puede leerse como control del relato histórico; "daños intencionados" solo aparece en el contexto; tema de baja prioridad para el votante. Conviene separar en dos preguntas y concretar qué políticas.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s029-20240314-v033 | Votar sí significa instar al Gobierno a impulsar políticas culturales que resalten la aportación histórica de España a la civilización e Iberoamérica, proteger monumentos y patrimonio frente a ataques, reformar el currículo de Historia conforme a criterios de la Real Academia de la Historia, y reforzar la acción diplomática y de difusión cultural (Instituto Cervantes, Reales Academias) en defensa del legado español. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s047-20240618-v002 | Votar sí significa apoyar iniciar la tramitación de una ley para proteger el patrimonio histórico frente al vandalismo. | sí | no | sí | no | no | no | no | no | abs | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `tecnologia_cultura-medios-publicos-independencia` ✏️ reformulada (2)
-
-**¿Cómo debería decidirse quién dirige los medios públicos, como RTVE y la agencia EFE?**
-
-_El Congreso ha votado en varias ocasiones sobre el nombramiento de los órganos de dirección de RTVE y EFE y sobre las normas que regulan RTVE._
-
-- `gobierno-mayoria`: Debe decidirlo el Gobierno con el apoyo de su mayoría parlamentaria, mediante las normas habituales.
-- `parlamento-reforzada`: Debe decidirlo el Parlamento por mayoría reforzada, de modo que se requiera acuerdo entre varios partidos.
-- `organo-independiente`: Debe decidirlo un órgano independiente de profesionales y expertos, sin designación directa de partidos ni del Gobierno.
-- `control-europeo`: Debe decidirlo el Gobierno o el Parlamento, pero ajustándose a los criterios de independencia fijados por la normativa europea.
-
-Por qué: PP y Vox votaron sí a pedir al Gobierno que rectifique sus decisiones sobre el Consejo de RTVE y la presidencia de EFE, y el resto de grupos votó no. En el decreto sobre RTVE de 2026, PSOE, Sumar, Podemos, ERC, Bildu, BNG y PNV votaron sí, y PP, Vox y Junts votaron no. En el de 2024, Junts, PNV, ERC, Bildu, Podemos, PSOE y Sumar votaron sí y BNG votó no.
-
-Cambios tras la revisión: Reformulada como una única pregunta sobre quién decide, con lenguaje llano y contexto sin presuponer controversia; las respuestas pasan a un único eje (quién nombra), con una opción de órgano independiente y sin mezclar revisión externa.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. La respuesta 'control-europeo' mezcla un criterio distinto (cumplir normativa europea) con 'Gobierno o Parlamento', solapándose con las opciones 1 y 2; además la opción de mayoría reforzada y la de órgano independiente están más matizadas/largas que la de gobierno-mayoria, y 'normas habituales' es vago. Falta una opción como 'que los gestione sin cambios el sistema actual' o 'participación de profesionales/trabajadores'. El contexto es procedimental y poco informativo.
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Faltan posturas (p. ej. autorregulación de las plataformas sin intervención pública, o regulación más estricta); las respuestas no son simétricas: la 1 mezcla supervisión y sanciones, la 2 y 3 añaden cláusulas 'sin...' y 'ya existentes'; 'censura' en el contexto es vocabulario de un bando; 'transparencia de algoritmos' es algo técnico y la 2 se solapa parcialmente con la 1 (obligaciones/supervisión).
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s091-20250212-v009 | Votar sí implica pedir al Gobierno que rectifique las decisiones sobre el Consejo de Administración de RTVE y la presidencia de la Agencia EFE para garantizar su independencia editorial y funcional. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s154-20251211-v004 | Votar sí implica instar al Gobierno a no dar indicaciones que comprometan la autonomía de la nueva Fiscal General, a no promover a Álvaro García Ortiz para ningún cargo público, a no promover manifestaciones o movilizaciones contra el Tribunal Supremo o el Poder Judicial, y a adaptar el funcionamiento de RTVE para garantizar su independencia editorial. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s192-20260714-v051 | Convalidar el real decreto-ley que adopta medidas para garantizar la prestación del servicio público de RTVE | no | sí | no | sí | sí | sí | no | sí | sí | sí |
-| leg15-s073-20241030-v001 | Vota a favor de convalidar el decreto-ley que modifica el régimen jurídico de la Corporación RTVE. | · | sí | · | sí | sí | sí | sí | sí | sí | no |
+| leg15-s098-20250313-v001 | Aprobar el conjunto de medidas para impulsar una red social pública de ámbito europeo, reforzar la regulación contra la opacidad algorítmica y la desinformación (DSA, DMA, IA), limitar la publicidad basada en vigilancia masiva y el diseño adictivo de plataformas, y ampliar las competencias de las comunidades autónomas para controlar las plataformas digitales en su territorio. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s171-20260414-v002 | Apoyar que se tome en consideración la propuesta para habilitar legalmente a la CNMC como coordinador de servicios digitales en España. | no | sí | no | sí | sí | abs | no | sí | sí | sí |
+| leg15-s166-20260318-v001 | Votar sí implica apoyar el derecho a la libertad de información, expresión y opinión y el trabajo periodístico sin censura; defender los medios públicos de comunicación; reconocer la dimensión machista del acoso digital contra periodistas; revisar la publicidad institucional para que no financie medios que difundan odio; reforzar la responsabilidad de las plataformas digitales frente al acoso a periodistas (incluidos los deepfakes); e impulsar infraestructuras digitales públicas seguras y plurales. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s109-20250508-v007 | Votar sí implica apoyar condenar la censura en redes sociales (como en Brasil o por parte de la Comisión Europea), exigir garantías plenas a la libertad de expresión, información, cátedra y creación, rechazar la 'cultura de la cancelación' y oponerse al Plan de Acción para la Democracia del Gobierno de España por considerarlo una intromisión en la libertad de prensa y de expresión. | abs | no | sí | no | no | no | no | no | no | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
-### `tecnologia_cultura-tauromaquia-proteccion` ✏️ reformulada (1)
+### `tecnologia_cultura-menores-entorno-digital` ✏️ reformulada (2)
 
-**¿Qué debería pasar con la ley estatal que regula la tauromaquia como patrimonio cultural?**
+**¿Qué medida debería ser la prioritaria para proteger a los menores en el entorno digital?**
 
-_Una ley de 2013 regula la tauromaquia como patrimonio cultural. En octubre de 2025 el Congreso votó si tramitar una proposición para derogarla, y no salió adelante._
+_En el Congreso se han debatido varias vías: verificar la edad de quien accede a contenidos, exigir a las plataformas sistemas de denuncia y moderación, fijar un marco general de protección de derechos y datos de los menores, o no aprobar una ley nueva. Se pide elegir la que debería tener prioridad, aunque pudieran combinarse con otras. Cada vía tiene ventajas e inconvenientes, por ejemplo en privacidad, eficacia o carga para las plataformas._
 
-- `derogar`: Derogarla, de modo que el Estado deje de regular la tauromaquia como patrimonio cultural.
-- `revisar`: Mantenerla en vigor, pero revisar su contenido para cambiar el alcance del reconocimiento cultural.
-- `mantener`: Mantenerla en vigor tal como está, con el reconocimiento cultural actual de la tauromaquia.
+- `verificacion-edad`: Priorizar la verificación fiable de la edad en el acceso a contenidos digitales.
+- `denuncia-moderacion`: Priorizar los sistemas de denuncia y los equipos de moderación en las plataformas.
+- `marco-derechos-datos`: Priorizar un marco legal general de derechos y protección de datos de los menores.
+- `sin-nueva-ley`: Priorizar las normas ya vigentes, sin aprobar una nueva ley específica.
 
-Por qué: Captura la división sobre derogar la ley de la tauromaquia como patrimonio cultural: Bildu, BNG, ERC, Junts, PNV, Podemos y Sumar votaron sí a tramitar su derogación; PP y Vox votaron no; el PSOE se abstuvo.
+Por qué: Captura qué vía se prefiere. En verificación de edad votaron sí PP, Vox, Podemos, BNG y ERC, y se abstuvieron PSOE, Sumar, PNV, Junts y Bildu. En denuncia y moderación votaron sí ERC, Junts, Podemos, PP y Vox, y el resto se abstuvo. En el marco de derechos y datos votaron sí BNG, ERC, Junts, Podemos, PP y Vox, y se abstuvieron PSOE, Sumar, PNV y Bildu. Sobre devolver al Gobierno la ley de menores en entornos digitales, Vox votó sí, PP se abstuvo y el resto votó no.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre la ley, precisando el contexto con la votación real, y sustituyo las cuatro opciones por tres en el mismo eje (derogar, revisar, mantener) que reflejan lo votado; quito 'reforzar' y la opción sin protección, que no tenían apoyo en las votaciones y se confundían con otras.
+Cambios tras la revisión: Reformulo la pregunta como prioridad principal para que las respuestas sean excluyentes, uniformo la extensión y la estructura de las opciones, defino el marco general en positivo y distingo la cuarta como mantener las normas vigentes; retiro la votación v007 y no añado educación digital porque ninguna votación del pack la recoge.
 
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La opción «revisar» es vaga (no dice en qué sentido cambiar el alcance) y puede confundirse con derogar o mantener; además faltan posturas como prohibir la tauromaquia o reforzar su protección. El contexto menciona la votación sin aclarar el sentido, y «patrimonio cultural» está solo en la ley, no en otras opciones.
+Nota: claridad 3, neutralidad 4, relevancia 3, respuestas mal. El contexto es largo y la pregunta de «priorizar» entre medidas combinables es confusa; «marco legal general de derechos y datos» es abstracto y se solapa con «sin nueva ley» (normas vigentes); falta una opción de límites de uso/educación o responsabilidad de las familias, y mezcla medidas con una postura de no legislar.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s046-20240613-v004 | Vota sí implica apoyar que se exijan procedimientos de verificación de edad eficaces y fiables para el acceso a contenidos digitales, en línea con el certificado electrónico europeo eIDAS2. | sí | abs | sí | abs | sí | sí | abs | abs | abs | sí |
+| leg15-s046-20240613-v005 | Vota sí implica apoyar que se creen sistemas accesibles para denunciar contenido inapropiado online y equipos de moderación capacitados para actuar rápido. | sí | abs | sí | abs | sí | sí | sí | abs | abs | abs |
+| leg15-s046-20240613-v006 | Vota sí implica apoyar el impulso de marcos regulatorios y tecnológicos que garanticen la protección de los derechos fundamentales de los menores en el entorno digital, incluida su privacidad. | sí | abs | sí | abs | sí | sí | sí | abs | abs | sí |
+| leg15-s130-20250910-v009 | Rechazar el proyecto de ley de protección de los menores en los entornos digitales y devolverlo al Gobierno. | abs | no | sí | no | no | no | no | no | no | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `tecnologia_cultura-regulacion-ia-plataformas` ✏️ reformulada (2)
+
+**¿Qué grado de supervisión pública deberían tener las grandes plataformas digitales y los sistemas de inteligencia artificial?**
+
+_El Congreso ha votado propuestas sobre este asunto: un marco europeo para la inteligencia artificial con una agencia española de supervisión, y designar al organismo estatal de competencia (la CNMC) como coordinador de los servicios digitales en España._
+
+- `reforzar-organismos`: Más normas y organismos públicos con poder para auditar algoritmos y sancionar.
+- `marco-europeo`: Normas comunes europeas, sin crear nuevos organismos públicos en España.
+- `mantener-actual`: Mantener las normas y los organismos actuales, sin ampliarlos.
+- `autorregulacion`: Que las empresas fijen sus normas, con intervención pública solo ante delitos.
+
+Por qué: Sobre el marco europeo de IA con agencia de supervisión, PSOE, Sumar, Podemos, Bildu, BNG, ERC, Junts y PNV votaron sí, el PP se abstuvo y Vox votó no. Sobre habilitar a la CNMC como coordinador de servicios digitales, PSOE, Sumar, Podemos, Bildu, BNG y PNV votaron sí, Junts, PP y Vox no, y ERC se abstuvo. En la regulación contra la opacidad algorítmica, PP y Vox votaron no y el resto sí.
+
+Cambios tras la revisión: Centro la pregunta solo en el grado de supervisión pública, saco la red social pública de las opciones, quito la jerga del contexto y reformulo las respuestas como una escala clara de intervención.
+
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Mezcla dos asuntos (plataformas e IA) y usa jerga (auditar algoritmos, CNMC, coordinador de servicios digitales); 'marco-europeo' y 'mantener-actual' se solapan porque ya existen normas europeas, y la opción de reforzar es más detallada y la de autorregulación añade 'solo ante delitos'; falta una postura sobre prohibir o limitar usos concretos; el contexto es técnico y poco conocido.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s046-20240613-v016 | Votar sí significa respaldar que el Gobierno impulse en el ámbito de la UE un marco jurídico para una IA centrada en los derechos humanos y los derechos culturales y lingüísticos, refuerce la Agencia Española de Supervisión de la IA (en cooperación con las comunidades autónomas), impulse mecanismos de supervisión de algoritmos a nivel europeo e internacional, y cree un grupo de trabajo sobre el acceso de los menores a las redes sociales. | abs | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s171-20260414-v002 | Apoyar que se tome en consideración la propuesta para habilitar legalmente a la CNMC como coordinador de servicios digitales en España. | no | sí | no | sí | sí | abs | no | sí | sí | sí |
+| leg15-s098-20250313-v001 | Aprobar el conjunto de medidas para impulsar una red social pública de ámbito europeo, reforzar la regulación contra la opacidad algorítmica y la desinformación (DSA, DMA, IA), limitar la publicidad basada en vigilancia masiva y el diseño adictivo de plataformas, y ampliar las competencias de las comunidades autónomas para controlar las plataformas digitales en su territorio. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `tecnologia_cultura-tauromaquia` ✏️ reformulada (1)
+
+**¿Qué debería hacerse con la ley de 2013 que regula la tauromaquia como patrimonio cultural?**
+
+_La Ley 18/2013 regula la tauromaquia como patrimonio cultural. En octubre de 2025 el Congreso votó si tramitar una proposición de ley para derogarla._
+
+- `mantener-ley`: Mantener la ley tal como está, con el reconocimiento actual.
+- `modificar-ley`: Mantener la ley, pero modificar su contenido, por ejemplo las ayudas públicas.
+- `derogar-ley`: Derogar la ley y dejar de regular la tauromaquia como patrimonio cultural.
+- `derogar-y-restringir`: Derogar la ley y, además, restringir o prohibir los espectáculos taurinos.
+
+Por qué: Recoge la división sobre derogar la ley: Bildu, BNG, ERC, Junts, PNV, Podemos y Sumar votaron sí a tramitar su derogación, PP y Vox votaron no y el PSOE se abstuvo.
+
+Cambios tras la revisión: Contexto concreto, sin justificación añadida en ninguna respuesta, diferencia clara entre mantener y modificar la ley, y una opción de derogar y restringir o prohibir, con extensión y tono parejos.
+
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La opción mantener tiene dos variantes y la de derogar+prohibir es más extrema; 'modificar' solo ejemplifica ayudas. Falta opción de derogar sin prohibir pero con matiz (cubierta). El contexto menciona la votación sin detallar resultado; 'patrimonio cultural' en la pregunta presupone el marco de la ley. Tema de relevancia media.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s135-20251007-v001 | Apoyar que se tramite la derogación de la ley que regula la tauromaquia como patrimonio cultural. | no | abs | no | sí | sí | sí | sí | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ## Modelo territorial
 
-### `territorial-compensacion-perdidas-ingresos` ✏️ reformulada (2)
+### `territorial-amnistia-proces` ✅ adoptada
 
-**Cuando cambian los datos que sirven para repartir el dinero entre comunidades autónomas y una de ellas recibe menos que el año anterior, ¿qué debería hacer el Estado?**
+**¿Qué postura prefieres ante los delitos cometidos en el proceso independentista catalán?**
 
-_En 2025 el Congreso votó una propuesta para crear un fondo transitorio que compensara a Aragón por recibir menos ingresos tras cambiar los datos de población usados en el reparto. Quienes defienden compensar señalan que evita caídas bruscas en los servicios públicos. Quienes se oponen señalan que supone más gasto estatal y que las reglas deberían ser iguales para todas las comunidades._
+_Se ha aprobado una ley de amnistía para las personas implicadas. Otras propuestas pedían renunciar a ella y volver a tipificar delitos como la sedición o endurecer la malversación._
 
-- `fondo-puntual`: Crear un fondo temporal solo para la comunidad que pierde ingresos
-- `regla-general`: Fijar una regla permanente que compense a cualquier comunidad que pierda ingresos
-- `sin-compensacion`: No compensar y aplicar la misma fórmula a todas las comunidades
+- `amnistia-apoyo`: Amnistiar a los implicados para normalizar la situación política e institucional en Cataluña.
+- `sin-amnistia-penas`: No amnistiar y recuperar o endurecer delitos como la sedición y la malversación.
+- `sin-amnistia-actual`: No amnistiar, pero mantener el Código Penal tal como está ahora.
+- `otra-via`: Buscar una solución distinta, como indultos o medidas individuales caso a caso.
 
-Por qué: En la votación sobre un fondo transitorio para compensar a Aragón, PP, Sumar, Podemos y ERC votaron sí; PSOE y Vox votaron no; Bildu, Junts y PNV se abstuvieron. La pregunta recoge la división entre compensar con un fondo específico y no compensar, con una vía intermedia de regla común de compensación.
+Por qué: PP y Vox votan no a la amnistía y sí a renunciar a ella y endurecer delitos; PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votan a favor de la amnistía y en contra de la moción.
 
-Cambios tras la revisión: Simplifico el lenguaje técnico, hago el contexto equilibrado con argumentos a favor y en contra de compensar, y diferencio las respuestas (fondo temporal puntual vs. regla permanente general vs. no compensar).
-
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Pregunta abstracta y técnica (datos de reparto, financiación autonómica); el contexto centra el caso en Aragón y los argumentos a favor de compensar van antes y con más matiz que los contrarios; la opción 'sin compensación' incluye 'misma fórmula' que enmarca la igualdad solo en un lado. Conviene simplificar y equilibrar la extensión de las respuestas.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s093-20250219-v002 | Votar sí implica crear un fondo específico, transitorio y complementario para compensar a la Comunidad Autónoma de Aragón con al menos 87 millones de euros por la pérdida de ingresos que sufrirá en 2025 derivada del cálculo de la población ajustada. | sí | no | no | sí | sí | sí | abs | abs | abs | · |
+| leg15-s018-20240130-v009 | Implica apoyar la aprobación de la Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s023-20240222-v016 | Votar sí implica instar al Gobierno a renunciar a la amnistía por el 'procés', frenar las presiones sobre jueces y fiscales, exigir al Fiscal General el cumplimiento de sus obligaciones, y recuperar o endurecer mediante proyecto de ley los delitos de sedición y malversación que fueron modificados por la Ley Orgánica 14/2022. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s030-20240314-v001 | Apoyar la aprobación de la Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `territorial-competencias-estado` ✅ adoptada ✏️ reformulada (1)
+
+**¿Cómo debería evolucionar el reparto de competencias entre el Estado y las comunidades autónomas?**
+
+_En el Congreso se han votado propuestas en sentidos distintos: que el Estado recupere competencias hoy autonómicas, que fije contenidos comunes en ámbitos como la educación, y que se traspasen a las comunidades nuevas competencias, como la gestión de Cercanías ferroviarias._
+
+- `recentralizar`: El Estado debería recuperar competencias que hoy ejercen las comunidades autónomas.
+- `normas-comunes`: Las comunidades deberían conservar sus competencias, pero con normas estatales comunes que se apliquen en todo el territorio.
+- `mantener-actual`: El reparto actual debería mantenerse tal como está, sin recuperar ni traspasar competencias.
+- `mas-traspasos`: El Estado debería traspasar nuevas competencias a las comunidades autónomas que las soliciten.
+
+Por qué: Recoge una división sobre el grado de descentralización. Vox vota sí a devolver al Estado las competencias educativas y a un paquete de recuperación de competencias; el PP apoya los currículos comunes, pero se abstiene en el paquete de Vox y vota no a traspasar Cercanías. Bildu, BNG, ERC, Podemos y Sumar votan sí a traspasar Cercanías, y Junts se suma en el caso valenciano. El PSOE vota no a los currículos comunes y a Cercanías en Valencia, y se abstiene en Cataluña.
+
+Cambios tras la revisión: Reformulé la pregunta de forma abierta sobre un único eje (cómo debería cambiar el reparto de competencias), y dejé cuatro respuestas excluyentes y de redacción pareja, sin ejemplos desiguales. Añadí una opción de traspaso general y separé las normas comunes del mantenimiento del reparto actual.
+
+Nota: claridad 4, neutralidad 4, relevancia 5, respuestas bien. Falta una opción de 'menos competencias para las comunidades' vs. recentralizar es parecida a normas comunes; el contexto cita solo el ejemplo de Cercanías para traspasos (ejemplo concreto que favorece esa opción) y 'normas-comunes' es más larga y matizada; 'competencias' es algo abstracto.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s066-20241010-v008 | Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas. | no | no | sí | no | no | no | no | no | no | no |
+| leg15-s066-20241010-v012 | Votar sí implica apoyar currículos comunes para todas las regiones, contenidos unificados sobre la historia y los símbolos nacionales, garantizar la enseñanza del español en todo el territorio, una prueba única de acceso a la universidad y un sistema estatal de becas. | sí | no | sí | no | no | no | no | no | no | no |
+| leg15-s103-20250326-v003 | Significa apoyar un amplio paquete de medidas para 'recuperar soberanía': recuperar competencias cedidas a las comunidades autónomas en seguridad, educación, sanidad y justicia, cerrar fronteras a la inmigración irregular, derogar el Acuerdo de París y la Ley de cambio climático, mantener y potenciar la energía nuclear, rechazar el acuerdo UE-Mercosur y el acuerdo UE-Marruecos, endurecer penas por delitos contra la unidad nacional e ilegalizar partidos separatistas, y reducir el número de administraciones autonómicas. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s103-20250326-v007 | Votar sí implica apoyar que se acelere el traspaso integral de la gestión de los servicios ferroviarios en Cataluña a la Generalitat de Catalunya. | no | abs | no | sí | sí | sí | abs | sí | sí | sí |
+| leg15-s164-20260226-v011 | Apoyar que se inicie el procedimiento de transferencia a la Generalitat Valenciana de las competencias de gestión de Cercanías, con dotación económica equivalente al coste real, cesión de infraestructuras y subrogación del personal. | no | no | no | sí | sí | sí | sí | sí | abs | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `territorial-coste-ampliar-derechos` ✅ adoptada ✏️ reformulada (2)
 
@@ -3550,28 +3649,29 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La premisa de qu
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `territorial-educacion-competencias`
+### `territorial-financiacion-singular` ✏️ reformulada (2)
 
-**¿Quién debería tener las competencias en educación?**
+**¿Cómo debería organizarse la recaudación y el reparto de recursos en la financiación de las comunidades autónomas?**
 
-_Hoy las comunidades autónomas gestionan la educación. Centralizarla permitiría contenidos y pruebas iguales en todo el país, pero reduciría la capacidad de decisión de las comunidades._
+_Las comunidades autónomas de régimen común se financian con un sistema compartido, cuyo reparto depende de variables como la población ajustada. En el Congreso se han debatido propuestas distintas: que algunas comunidades recauden sus impuestos y transfieran después una parte al Estado, o que se mantenga el sistema común con ajustes o sin ellos._
 
-- `estado-todo`: El Estado, que debería recuperar todas las competencias en educación
-- `estado-contenidos-comunes`: Las comunidades gestionan, pero con currículos, prueba de acceso y becas comunes fijados por el Estado
-- `comunidades-actual`: Las comunidades, con el reparto actual de competencias
-- `comunidades-mas`: Las comunidades, con aún más capacidad para decidir sus contenidos educativos
+- `sistema-comun`: Mantener un sistema común para todas las comunidades, con las mismas reglas y sin fondos adicionales.
+- `comun-con-fondos`: Mantener un sistema común para todas, con fondos transitorios para las comunidades que pierdan ingresos.
+- `recaudacion-propia`: Que las comunidades que lo pidan recauden sus impuestos y acuerden con el Estado su aportación.
 
-Por qué: Vox votó sí a devolver las competencias educativas al Estado y a los currículos comunes; PP apoyó solo los currículos comunes (sí en v012) y se abstuvo en el paquete de soberanía. El resto (PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV, BNG) votó no a ambas.
+Por qué: La recaudación propia con transferencia al Estado (Cataluña) reúne el sí de Bildu, BNG, ERC, Junts y Podemos frente al no de PP, PSOE y Vox; en Galicia votan sí Bildu, BNG, ERC y PNV y no PP, PSOE y Vox. El fondo transitorio para Aragón separa a PP, Sumar, ERC y Podemos (sí) de PSOE y Vox (no), lo que distingue la opción de ajustes dentro del sistema común.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto menciona ventajas de centralizar (contenidos iguales) y solo el coste de decisión autonómica, sin ventajas de la descentralización (adaptación local, lenguas); las respuestas centrales son más largas y matizadas que las extremas; 'currículos' es algo técnico.
+Cambios tras la revisión: Reescrito el contexto en términos neutrales, reducido a tres respuestas de igual extensión en un solo eje (grado de recaudación propia frente a sistema común), con la opción de mantener el sistema sin ajustes claramente separada de la de fondos, y retirada la votación del paquete de soberanía por mezclar competencias con financiación.
+
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Jerga (población ajustada, régimen común, recaudación y aportación); las dos primeras respuestas casi se confunden (solo difieren en fondos transitorios) y la tercera es más matizada y con tono favorable; faltan posturas como más centralización o un reparto distinto (p. ej. más solidaridad o más autonomía fiscal general); el contexto menciona 'Congreso' y 'ajustes' sin precisar.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s066-20241010-v008 | Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas. | no | no | sí | no | no | no | no | no | no | no |
-| leg15-s066-20241010-v012 | Votar sí implica apoyar currículos comunes para todas las regiones, contenidos unificados sobre la historia y los símbolos nacionales, garantizar la enseñanza del español en todo el territorio, una prueba única de acceso a la universidad y un sistema estatal de becas. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s103-20250326-v003 | Significa apoyar un amplio paquete de medidas para 'recuperar soberanía': recuperar competencias cedidas a las comunidades autónomas en seguridad, educación, sanidad y justicia, cerrar fronteras a la inmigración irregular, derogar el Acuerdo de París y la Ley de cambio climático, mantener y potenciar la energía nuclear, rechazar el acuerdo UE-Mercosur y el acuerdo UE-Marruecos, endurecer penas por delitos contra la unidad nacional e ilegalizar partidos separatistas, y reducir el número de administraciones autonómicas. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s036-20240423-v024 | Votar sí implica apoyar que sea la Generalitat de Cataluña quien recaude y gestione todos los impuestos pagados en Cataluña, transfiriendo después al Estado lo correspondiente a los servicios comunes y al reequilibrio territorial (un modelo de 'cupo' o financiación singular catalana). | no | no | no | abs | sí | sí | sí | sí | abs | sí |
+| leg15-s154-20251211-v006 | Votar sí implica instar al Gobierno a negociar bilateralmente con la Xunta de Galicia un nuevo modelo de financiación que otorgue a Galicia plena capacidad para recaudar sus impuestos y gestionar una hacienda propia, en línea con un modelo de concierto económico. | no | no | no | abs | abs | sí | abs | sí | sí | sí |
+| leg15-s093-20250219-v002 | Votar sí implica crear un fondo específico, transitorio y complementario para compensar a la Comunidad Autónoma de Aragón con al menos 87 millones de euros por la pérdida de ingresos que sufrirá en 2025 derivada del cálculo de la población ajustada. | sí | no | no | sí | sí | sí | abs | abs | abs | · |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `territorial-gestion-prestaciones-vivienda` ✅ adoptada ✏️ reformulada (1)
 
@@ -3619,6 +3719,28 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las opciones 1 y
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `territorial-lenguas-cooficiales` ✏️ reformulada (1)
+
+**¿Qué uso deberían tener las lenguas cooficiales ante las instituciones del Estado?**
+
+_El Congreso votó en diciembre de 2025 tramitar una ley orgánica sobre el uso de las lenguas cooficiales y los derechos lingüísticos de la ciudadanía ante las instituciones del Estado._
+
+- `todas-en-todo-el-estado`: Cualquier ciudadano debería poder usar cualquier lengua cooficial ante las instituciones del Estado en todo el territorio.
+- `solo-en-su-territorio`: Las lenguas cooficiales deberían poder usarse ante el Estado solo en las comunidades donde son oficiales.
+- `solo-espanol`: Las instituciones del Estado deberían usar únicamente el español.
+
+Por qué: Según las posiciones, PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a tramitar la ley orgánica sobre plurilingüismo y derechos lingüísticos ante el Estado, mientras que PP y Vox votaron no.
+
+Cambios tras la revisión: Contexto en términos neutrales (sin 'garantiza'); respuestas reducidas a tres posturas distintas sobre un mismo eje (alcance del uso de lenguas), de igual extensión, eliminando la opción sobre si regular o no y el solapamiento.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Falta una postura intermedia (p. ej. uso en territorios bilingües más ampliado a otras vías); la tercera opción es algo más tajante, y 'ante el Estado' es algo abstracto. Las dos primeras son distinguibles pero requieren atención al matiz territorial.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s152-20251209-v003 | Votar sí apoya tramitar una ley orgánica que garantiza el plurilingüismo y los derechos lingüísticos de la ciudadanía ante las instituciones del Estado. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `territorial-partidos-independentistas-limites` ✏️ reformulada (2)
 
 **¿Qué trato debería dar la ley a los partidos que defienden la independencia de un territorio de España?**
@@ -3640,29 +3762,6 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto menc
 | leg15-s103-20250326-v003 | Significa apoyar un amplio paquete de medidas para 'recuperar soberanía': recuperar competencias cedidas a las comunidades autónomas en seguridad, educación, sanidad y justicia, cerrar fronteras a la inmigración irregular, derogar el Acuerdo de París y la Ley de cambio climático, mantener y potenciar la energía nuclear, rechazar el acuerdo UE-Mercosur y el acuerdo UE-Marruecos, endurecer penas por delitos contra la unidad nacional e ilegalizar partidos separatistas, y reducir el número de administraciones autonómicas. | abs | no | sí | no | no | no | no | no | no | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `territorial-plurilinguismo-estado` ✏️ reformulada (2)
-
-**¿Qué alcance debería tener el uso del catalán, el euskera y el gallego ante las instituciones del Estado, como el Congreso, los ministerios o la administración central?**
-
-_El español es la lengua oficial del Estado y el catalán, el euskera y el gallego son cooficiales en sus comunidades. En diciembre de 2025 el Congreso votó la tramitación de una proposición de ley orgánica sobre plurilingüismo y derechos lingüísticos ante las instituciones del Estado. Unos defienden ampliar su uso por el reconocimiento de la diversidad lingüística; otros defienden mantener el español como lengua común de la administración, entre otras razones por el coste y la complejidad que supondría._
-
-- `solo-espanol`: Las instituciones del Estado deberían funcionar solo en español.
-- `solo-parlamento`: Las lenguas cooficiales deberían usarse únicamente en el debate parlamentario del Congreso.
-- `parlamento-y-escrito`: Deberían usarse en el Congreso y en las comunicaciones escritas con la administración central, pero no en todos los trámites.
-- `derecho-general`: Toda persona debería poder usarlas en todos sus trámites con cualquier institución del Estado.
-
-Por qué: Captura la división sobre la ley orgánica de plurilingüismo y derechos lingüísticos ante las instituciones del Estado: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí, mientras que PP y Vox votaron no.
-
-Cambios tras la revisión: Pregunta abierta sobre el alcance, contexto con argumentos de ambos lados y sin llamar ley a lo votado (fue tramitación), y añadida una postura intermedia (Congreso y comunicaciones escritas) con respuestas de extensión y tono similares.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto justifica la ampliación con 'reconocimiento de la diversidad' y la postura contraria con 'coste y complejidad', en un tono algo desigual; la opción 'parlamento-y-escrito' es más larga y matizada que las demás; 'solo-parlamento' y 'parlamento-y-escrito' se parecen algo.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s152-20251209-v003 | Votar sí apoya tramitar una ley orgánica que garantiza el plurilingüismo y los derechos lingüísticos de la ciudadanía ante las instituciones del Estado. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `territorial-reforma-constitucion-estatutos` ✏️ reformulada (2)
 
@@ -3690,30 +3789,6 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Solo la opción 
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `territorial-traspaso-transporte` ✏️ reformulada (1)
-
-**¿Quién debería gestionar los trenes de cercanías de una comunidad autónoma?**
-
-_Se han planteado traspasos de la gestión de cercanías a comunidades como Cataluña o la Comunitat Valenciana, que implicarían transferir también infraestructuras, personal y financiación. Otras posturas defienden mantener la gestión en manos del Estado._
-
-- `estado`: El Estado, igual en todo el territorio
-- `estado-con-comunidad`: El Estado, con la comunidad participando en las decisiones
-- `traspaso-pactado`: La comunidad, tras pactar con el Estado el calendario y la financiación
-- `traspaso-integral`: La comunidad, con traspaso completo y rápido de todos los recursos
-
-Por qué: Captura la división sobre traspasar los servicios de cercanías a las comunidades: en el tren catalán votan sí Bildu, BNG, ERC, PNV, Podemos y Sumar, mientras Junts y PSOE se abstienen y PP y Vox votan no. En el de Cercanías valenciana votan sí Bildu, BNG, ERC, Junts, Podemos y Sumar, PNV se abstiene y PSOE, PP y Vox votan no.
-
-Cambios tras la revisión: Limito la pregunta a las cercanías (quito las autopistas), reescribo el contexto para exponer ambas posturas, y igualo la extensión y el eje de las respuestas, con una opción intermedia de participación autonómica.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Las respuestas pro-traspaso son más largas y matizadas (calendario, financiación, 'completo y rápido') que las pro-Estado; 'rápido' carga la opción integral y 'igual en todo el territorio' es un argumento. 'traspaso-pactado' e 'integral' se distinguen por matices de ritmo y pacto, y 'estado-con-comunidad' es una vía intermedia poco clara. El contexto menciona solo traspasos y es técnico (infraestructuras, financiación); el tema es muy regional.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s103-20250326-v007 | Votar sí implica apoyar que se acelere el traspaso integral de la gestión de los servicios ferroviarios en Cataluña a la Generalitat de Catalunya. | no | abs | no | sí | sí | sí | abs | sí | sí | sí |
-| leg15-s164-20260226-v011 | Apoyar que se inicie el procedimiento de transferencia a la Generalitat Valenciana de las competencias de gestión de Cercanías, con dotación económica equivalente al coste real, cesión de infraestructuras y subrogación del personal. | no | no | no | sí | sí | sí | sí | sí | abs | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
 ### `territorial-traspaso-transporte-infraestructuras` ✏️ reformulada (2)
 
 **¿Quién debería gestionar los servicios de transporte de titularidad estatal, como las Cercanías o determinadas autopistas?**
@@ -3740,29 +3815,29 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. La pregunta mezcl
 
 ## Trabajo
 
-### `trabajo-cuota-autonomos-bajos-ingresos` ✏️ reformulada (2)
+### `trabajo-cuotas-autonomos` ✏️ reformulada (2)
 
-**¿Qué deberían pagar a la Seguridad Social los autónomos que ganan menos que el salario mínimo interprofesional (SMI)?**
+**¿Cuánto debería pagar de cuota a la Seguridad Social un autónomo cuyos ingresos son inferiores al salario mínimo interprofesional (SMI)?**
 
-_El SMI es el sueldo mínimo mensual que fija el Gobierno cada año. Pagar menos cuota o no pagarla alivia a los autónomos con ingresos bajos, pero reduce lo que recibe la Seguridad Social o exige que el Estado cubra la diferencia. Pagar según los ingresos reales ajusta la cuota a lo que gana cada uno, pero implica que quien gana poco siga cotizando._
+_Los autónomos pagan una cuota mensual a la Seguridad Social, que se calcula según sus ingresos. El SMI es el sueldo mensual mínimo legal de un asalariado. Se han debatido distintas propuestas para los autónomos que ingresan menos que el SMI._
 
-- `exencion-total`: Nada: quedarían exentos de cuota mientras ganen menos que el SMI
-- `reducida-con-presupuestos`: Una cuota reducida, con dinero de los Presupuestos que mantenga sus derechos futuros
-- `proporcional-ingresos`: Una cuota proporcional a sus ingresos, sin exención ni ayuda pública específica
+- `misma-cuota`: Que paguen la misma cuota que ahora, calculada con las reglas vigentes.
+- `cuota-reducida`: Que paguen una cuota menor que la actual mientras ingresen menos que el SMI.
+- `sin-cuota`: Que no paguen ninguna cuota mientras ingresen menos que el SMI.
 
-Por qué: Vox votó sí a eximir de cuota a quienes ingresan menos del SMI, con el PP abstenido. Bildu, BNG, ERC, Junts, PNV, Podemos y Sumar apoyaron una cuota reducida con fondos de los Presupuestos, que PSOE y Vox rechazaron y ante la que PP se abstuvo. Todos menos Vox apoyaron un sistema de cotización según ingresos reales.
+Por qué: Eliminar o eximir de la cuota a quienes ingresan menos que el SMI lo apoyó solo Vox, con el PP abstenido y el resto en contra. Una cuota reducida para esos autónomos la apoyaron Bildu, BNG, ERC, Junts, PNV, Podemos y Sumar, con el PP abstenido y PSOE y Vox en contra. PSOE votó en contra de ambas propuestas, lo que se corresponde con mantener la cuota actual.
 
-Cambios tras la revisión: Simplifico la pregunta y el contexto, equilibro los argumentos a favor y en contra, y dejo tres respuestas de igual longitud y claramente distintas (exención, reducida con fondos públicos, proporcional sin ayuda), eliminando la distinción confusa de financiación y la opción 'sin cambios'.
+Cambios tras la revisión: Simplifico el lenguaje y el contexto, dejo un solo eje (cuánto pagan) y quito la financiación como segundo asunto, quedando tres respuestas: misma cuota, reducida y ninguna.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. El contexto es más largo y matizado en los costes de las opciones de exención y reducción que en la de proporcional; la opción 2 mezcla cuota reducida y financiación pública, y la 3 añade 'sin ayuda pública' como condición. Faltan posturas como mantener el sistema actual de cuotas por tramos. Jerga ('cotizar', 'derechos futuros') y poco claro qué ocurre hoy; simplificar y equilibrar el contexto.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Falta aclarar que la cuota actual ya depende de los ingresos reales (tramos); "calculada con las reglas vigentes" es algo abstracto y no hay opción de cuota igual/mayor para todos o subir; "cuota menor" no concreta cuánto.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s049-20240620-v011 | Votar sí significa apoyar eximir de cuota a los autónomos cuyos ingresos netos no alcancen el Salario Mínimo Interprofesional y bonificar totalmente la cuota de los autónomos de baja médica. | abs | no | sí | no | no | no | no | no | no | no |
+| leg15-s146-20251113-v061 | Votar sí significa apoyar un paquete de medidas fiscales y laborales a favor de los autónomos: eliminar la cuota para quienes ganen menos del SMI, ampliar plazos de pago a Hacienda, rebajar el IRPF, reducir el gasto público considerado superfluo, bonificar contrataciones, impulsar la FP dual y derogar el actual sistema de cotización por rendimientos (RD-ley 13/2022), entre otras. | abs | no | sí | no | no | no | no | no | no | no |
 | leg15-s159-20260212-v011 | Votar sí implica apoyar una cuota reducida para los autónomos con ingresos inferiores al SMI, financiada con aportaciones de los Presupuestos Generales del Estado para no perder derechos a futuras prestaciones. | abs | no | no | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s159-20260212-v009 | Votar sí implica apoyar que los autónomos coticen a la Seguridad Social según un sistema real y progresivo basado en sus ingresos reales, con tramos ajustados a su capacidad económica. | sí | sí | no | sí | sí | sí | sí | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `trabajo-deslocalizacion-empresas` ✏️ reformulada (2)
 
@@ -3810,52 +3885,53 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La expresión "c
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `trabajo-incentivos-contratacion` ✏️ reformulada (2)
+### `trabajo-indemnizacion-despido` ✏️ reformulada (2)
 
-**¿Cuál debería ser el principal instrumento público para favorecer la contratación indefinida?**
+**¿Qué cambio, si alguno, debería hacerse en la indemnización por despido improcedente?**
 
-_Los poderes públicos pueden fomentar los contratos indefinidos con ayudas económicas a las empresas, que reducen sus costes pero también los ingresos públicos, o con normas laborales, que fijan las condiciones en que se contrata sin conceder ayudas._
+_La indemnización por despido improcedente es la cantidad que paga la empresa a un trabajador cuando un juez o la propia empresa reconoce que el despido no estaba justificado. Una cuantía mayor supone más protección económica para el trabajador despedido y un mayor coste para la empresa; una menor supone lo contrario. El Congreso ha votado propuestas para aumentarla, algunas de ellas con el objetivo de recuperar el nivel previo a la reforma laboral de 2012._
 
-- `bonificar-cotizaciones`: Bonificar las cotizaciones sociales de las empresas por cada nuevo contrato indefinido
-- `deducciones-fiscales`: Aplicar deducciones en impuestos a las empresas que contraten de forma indefinida
-- `incentivos-colectivos`: Dar incentivos solo para contratar a colectivos concretos, como familias numerosas
-- `solo-regulacion`: No dar ayudas económicas y actuar solo mediante normas laborales sobre la contratación
+- `reducir`: Reducirla respecto a la cuantía actual.
+- `mantener`: Mantenerla en la cuantía actual.
+- `aumentar-sin-fijar-nivel`: Aumentarla, sin fijar como meta la cuantía previa a 2012.
+- `aumentar-previa-2012`: Aumentarla hasta recuperar la cuantía previa a la reforma de 2012.
 
-Por qué: Vox votó sí a bonificar las cotizaciones, a los incentivos para colectivos concretos y a los incentivos fiscales generales para la contratación indefinida. El PP votó sí a los dos últimos pero no a la bonificación de cotizaciones. El resto de partidos votó no a las tres medidas, lo que apunta a la opción de no dar ayudas.
+Por qué: En las votaciones sobre aumentar la indemnización por despido improcedente, PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron a favor en ambas y PNV a favor en la de 2025 (abstención en la de 2024); PP y Vox votaron en contra; Junts se abstuvo en las dos.
 
-Cambios tras la revisión: Pregunta en singular sobre el instrumento principal, contexto equilibrado entre ayudas y normas, y respuestas diferenciadas por instrumento (cotizaciones, impuestos, colectivos, solo normas) sin mezclar ejes.
+Cambios tras la revisión: Sustituyo las dos opciones de aumento solapadas por una que no fija nivel de referencia y otra que recupera la cuantía previa a 2012 (explicada en el contexto), para que sean excluyentes y de igual formato.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Bonificar cotizaciones y deducciones fiscales son casi lo mismo para un ciudadano (ayuda económica a empresas); 'cotizaciones sociales' es técnico. El contexto añade que las ayudas 'reducen ingresos públicos' sin dar contrapartida a las normas. Falta opción de no hacer nada/otra vía y la opción de colectivos mezcla un enfoque distinto (focalización) con el instrumento; 'familias numerosas' es ejemplo poco natural. Conviene simplificar y fusionar o diferenciar las dos primeras.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s049-20240620-v010 | Votar sí significa apoyar bonificar al 100% las cotizaciones de las empresas por nuevos empleos indefinidos durante el primer año y al 50% en el segundo. | no | no | sí | no | no | no | no | no | no | no |
-| leg15-s049-20240620-v012 | Votar sí significa apoyar reformas legislativas con deducciones fiscales y reducciones de cotizaciones a empresas que creen empleo para familias numerosas, personas con hijos con discapacidad o mujeres embarazadas o con hijos pequeños. | sí | no | sí | no | no | no | no | no | no | no |
-| leg15-s049-20240620-v013 | Votar sí significa apoyar incentivos fiscales para fomentar la contratación indefinida como vía para mejorar la calidad del empleo. | sí | no | sí | no | no | no | no | no | no | no |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `trabajo-indemnizacion-despido` ❌ no apta
-
-**¿Qué debería pasar con la indemnización por despido improcedente?**
-
-_Una indemnización más alta protege más al trabajador despedido, pero encarece el despido para las empresas._
-
-- `subir-nivel-previo`: Subirla por ley hasta recuperar el nivel anterior a 2012, para que desincentive despedir
-- `subir-moderado`: Subirla algo, pero sin volver al nivel anterior a 2012
-- `mantener`: Mantenerla como está ahora, sin cambios en la ley
-- `reducir`: Reducirla para facilitar que las empresas contraten y despidan
-
-Por qué: Bildu, BNG, ERC, Podemos, PSOE y Sumar votaron sí a subir la indemnización; PP y Vox votaron no; Junts se abstuvo en ambas y PNV se abstuvo en una y votó sí en otra.
-
-Nota: claridad 3, neutralidad 2, relevancia 3, respuestas bien. Respuestas sesgadas: la primera añade justificación ('para que desincentive despedir') y la última ('facilitar que contraten y despidan'), con distinta longitud; 'nivel anterior a 2012' exige conocimiento técnico; el contexto es desigual; 'subir-moderado' y 'subir-nivel-previo' se confunden algo; 'mantener' es ambigua tras reformas.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las opciones de aumento tienen más peso (dos) que la de reducir; el contexto añade datos sobre votaciones en el Congreso y la reforma de 2012, que orientan hacia aumentar; falta indicar la cuantía actual (33 días por año) y la expresión «cuantía previa a 2012» puede no ser clara para todos.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s088-20241219-v056 | Votar sí implica pedir al Gobierno que aumente la indemnización por despido improcedente hasta recuperar el nivel previo a la reforma laboral de 2012, para que sea más disuasoria para las empresas. | no | sí | no | sí | sí | sí | abs | sí | abs | sí |
 | leg15-s132-20250917-v003 | Pedir al Gobierno que modifique la ley para que la indemnización por despido improcedente sea realmente disuasoria y reparadora para la persona trabajadora, conforme a la Carta Social Europea y el Convenio 158 de la OIT. | no | sí | no | sí | sí | sí | abs | sí | sí | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `trabajo-jornada-laboral` ✅ adoptada
+
+**¿Qué debería hacerse con la duración de la jornada laboral máxima legal?**
+
+_Reducir la jornada puede mejorar el tiempo libre de los trabajadores, pero algunas empresas señalan que aumenta sus costes._
+
+- `mantener`: Mantener la jornada máxima actual tal como está.
+- `reducir-pactada`: Reducirla solo si se pacta en cada sector o empresa.
+- `reducir-ley-37`: Reducirla por ley, de forma moderada y sin bajar el salario.
+- `reducir-ley-35`: Reducirla por ley a 35 horas semanales sin bajar el salario.
+
+Por qué: Sumar, Podemos, PSOE, ERC, Bildu y BNG apoyaron reducir la jornada y las 35 horas; Vox y PP votaron en contra o se abstuvieron; Junts votó contra las 35 horas y a favor de devolver el proyecto de ley; PNV se abstuvo en las 35 horas.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto da un argumento a cada lado pero sin cifras (equilibrado, aunque 'mejorar tiempo libre' es más positivo que 'aumenta costes'). Las respuestas 'moderada' y '35 horas' se solapan (no se indica la jornada actual ni qué es moderada; 37,5 solo en el id), y la opción 'sin bajar el salario' solo aparece en las de reducir por ley; falta la opción de reducir con salario proporcional o de flexibilizar/aumentar. Concretar '37,5 horas' y cuál es la jornada actual (40 h).
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s023-20240222-v002 | Votar sí supone apoyar la reducción de la jornada máxima legal de trabajo ordinario. | abs | sí | no | sí | sí | sí | abs | sí | sí | sí |
+| leg15-s058-20240911-v010 | Votar sí significa instar al Gobierno a reducir la jornada laboral máxima semanal sin reducir el salario, adoptar medidas para racionalizar y reducir el tiempo de trabajo (limitando el trabajo nocturno, los turnos rotatorios y las horas complementarias) y volver a fijar la edad ordinaria de jubilación en los 65 años. | no | sí | no | sí | sí | sí | · | sí | abs | sí |
+| leg15-s130-20250910-v010 | Rechazar el proyecto de ley que reduce la jornada laboral máxima y refuerza el registro de jornada y el derecho a la desconexión, devolviéndolo al Gobierno. | sí | no | sí | no | no | no | sí | no | no | no |
+| leg15-s137-20251014-v001 | Apoyar que se tramite una ley para reducir la jornada laboral máxima a 35 horas semanales. | no | sí | no | sí | sí | sí | no | sí | abs | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `trabajo-permisos-parentales` ✏️ reformulada (2)
 
@@ -3902,6 +3978,28 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto menc
 | leg15-s049-20240620-v010 | Votar sí significa apoyar bonificar al 100% las cotizaciones de las empresas por nuevos empleos indefinidos durante el primer año y al 50% en el segundo. | no | no | sí | no | no | no | no | no | no | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `trabajo-salario-minimo-territorial` ✅ adoptada ✏️ reformulada (1)
+
+**¿Cómo debería fijarse el salario mínimo: con la misma cuantía en toda España o teniendo en cuenta el coste de vida de cada territorio?**
+
+_Hoy el salario mínimo interprofesional es una única cuantía estatal. Quienes proponen ajustarlo por territorio señalan que los precios de bienes y servicios esenciales varían entre comunidades. Quienes defienden una cuantía única destacan que garantiza la misma protección mínima a todos los trabajadores con independencia de dónde vivan._
+
+- `unico`: Una única cuantía para todo el Estado, sin diferencias entre territorios.
+- `suelo-estatal-ampliable`: Una cuantía estatal común que pueda superarse en los territorios donde la vida es más cara.
+- `propio-por-territorio`: Una cuantía distinta en cada territorio, fijada según su coste de vida.
+
+Por qué: Captura la división sobre ajustar el SMI al coste de vida de cada territorio: Bildu, ERC, Junts y PNV votaron a favor, mientras que BNG, Podemos, PP, PSOE, Sumar y Vox votaron en contra.
+
+Cambios tras la revisión: Pregunta abierta y contexto equilibrado con argumentos de ambas posturas, y respuestas reformuladas en un mismo eje (cómo se fija la cuantía) para que sean claramente distintas y excluyentes.
+
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Respuesta 'suelo-estatal-ampliable' es algo más larga y matizada; el contexto dedica más texto a justificar cada postura con argumentos (equilibrado, pero 'misma protección mínima' suena algo valorativo). Falta matiz de quién fija la cuantía territorial.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s169-20260326-v025 | Vale a favor de que el salario mínimo interprofesional varíe según el coste de vida de cada territorio en lugar de ser único para todo el Estado. | no | no | no | no | no | sí | sí | sí | sí | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `trabajo-sector-turistico-condiciones` ✅ adoptada ✏️ reformulada (2)
 
@@ -3999,49 +4097,26 @@ Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. El contexto menc
 
 ### `ue_exterior-comercio-agricola-ue` ✏️ reformulada (2)
 
-**¿Qué postura debería defender España en la UE sobre los acuerdos comerciales con países de fuera de la UE en lo que afecta a la agricultura?**
+**¿Qué postura debería defender España en la Unión Europea sobre los acuerdos comerciales con países de fuera de la UE que afectan a la agricultura?**
 
-_Los acuerdos comerciales con países de fuera de la UE pueden abaratar productos y abrir mercados a los exportadores, pero también influir en los precios y en la situación de los agricultores europeos. Existen posturas distintas sobre cuánta protección debe tener el sector agrícola._
+_Los acuerdos comerciales con países de fuera de la UE pueden abrir mercados a los productos agrarios europeos y también permitir la entrada de productos que compiten con los de los agricultores. Hay distintas posturas sobre qué hacer con los acuerdos y sobre si conviene limitar esa competencia._
 
-- `preferencia-europea`: Dar preferencia a los productos europeos en los acuerdos comerciales y aplicar medidas de defensa comercial frente a las importaciones agrícolas
-- `revisar-y-paralizar`: Revisar los acuerdos comerciales ya firmados y paralizar las negociaciones abiertas hasta evitar la competencia con los productos agrícolas europeos
-- `mantener-acuerdos`: Mantener los acuerdos comerciales firmados y seguir negociando los nuevos, sin dar preferencia a los productos europeos ni paralizar negociaciones
+- `preferencia-europea`: Seguir con los acuerdos, pero dando preferencia a los productos europeos y usando medidas comerciales de defensa.
+- `paralizar-revisar`: Revisar los acuerdos existentes y paralizar las negociaciones de los que están en tramitación.
+- `mantener-acuerdos`: Mantener los acuerdos existentes y en negociación, sin dar preferencia a lo europeo ni paralizarlos.
 
-Por qué: Separa tres posturas. La preferencia comunitaria y las defensas comerciales reciben el sí solo de PP y Vox, y el resto vota no. Revisar y paralizar los tratados recibe el sí de Sumar, Podemos, ERC y Bildu, con el no de PP y PSOE y la abstención de Vox, Junts, PNV y BNG. PSOE vota no en ambas.
+Por qué: Sobre exigir preferencia comunitaria y defensas comerciales, PP y Vox votan sí y el resto no. Sobre revisar y paralizar los tratados de libre comercio, Bildu, ERC, Podemos y Sumar votan sí, PP y PSOE no, y Vox, Junts, PNV y BNG se abstienen. PSOE vota no en ambas.
 
-Cambios tras la revisión: Reformulo las tres respuestas con la misma extensión y el mismo eje (grado de protección agrícola), diferencio la preferencia de la paralización, concreto la opción de mantener y sustituyo la jerga ('tratados de libre comercio', 'en trámite') por lenguaje llano.
+Cambios tras la revisión: Sustituyo la jerga ('terceros países', 'protección comercial'), equilibro el contexto sin costes desiguales, y diferencio las dos primeras opciones: seguir con los acuerdos con preferencia europea frente a paralizar las negociaciones, con la misma extensión y formato.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Las dos primeras respuestas se solapan (ambas proteccionistas, una con matices más largos) y la tercera es más larga por exclusiones; falta una opción intermedia (mantener acuerdos con cláusulas espejo/exigir mismos estándares). Jerga como 'defensa comercial'; las respuestas 2 y 3 añaden negaciones que las hacen más largas que la 1. El contexto menciona 'abaratar' y 'abrir mercados' antes que la protección, ligeramente desequilibrado.
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Las respuestas son largas y desiguales: la primera es compuesta (seguir + preferencia europea + medidas de defensa) y 'mantener' lleva negaciones que enmarcan negativamente esa postura. Faltan posturas (p. ej. liberalizar más/acelerar acuerdos o exigir reciprocidad de normas sin frenar); 'revisar' y 'paralizar' se agrupan en una. 'Preferencia europea' y 'medidas de defensa' son jerga y la pregunta mezcla dos asuntos. El contexto es algo largo y vago.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s023-20240222-v010 | Significa pedir al Gobierno que exija en la UE aplicar el Principio de Preferencia Comunitaria en los acuerdos comerciales que afecten al sector primario y que emplee defensas comerciales para proteger la agricultura europea. | sí | no | sí | no | no | no | no | no | no | no |
 | leg15-s029-20240314-v044 | Votar sí significa apoyar revisar y paralizar en la UE los tratados de libre comercio en tramitación que generan competencia desleal a la producción agrícola española. | no | no | abs | sí | sí | sí | abs | sí | abs | abs |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `ue_exterior-eeuu-medidas-coercitivas` ✏️ reformulada (1)
-
-**¿Qué postura debería adoptar España ante los aranceles y otras medidas de Estados Unidos contra Cuba?**
-
-_En septiembre de 2026 el Congreso votó una propuesta sobre las medidas de Estados Unidos contra Cuba, que incluyen aranceles. Hay posturas distintas sobre si España debe pronunciarse y con qué alcance, teniendo en cuenta su relación con Estados Unidos y con Cuba._
-
-- `respaldar-medidas`: Respaldar públicamente las medidas de Estados Unidos contra Cuba
-- `no-pronunciarse`: No pronunciarse sobre ellas y preservar la relación con Estados Unidos
-- `rechazar-solo-espana`: Rechazar las medidas desde España, sin buscar una posición común europea
-- `rechazar-con-ue`: Rechazar las medidas y promover una posición común de la UE
-
-Por qué: En la votación sobre rechazar las medidas de Estados Unidos contra Cuba y promover una posición firme en la UE, votan sí PSOE, Sumar, Podemos, ERC, Bildu y BNG; votan no PP y Vox; y se abstienen Junts y PNV.
-
-Cambios tras la revisión: Centro la pregunta solo en las medidas contra Cuba (quito Gaza, que mezclaba dos asuntos), neutralizo el contexto sin dar por hecho que sean ilegales, y reformulo las respuestas con la misma extensión y eje, añadiendo apoyo y rechazo sin liderazgo en la UE.
-
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Las respuestas mezclan dos ejes (postura sobre las medidas y vía nacional/UE) y quedan huecos: no hay 'rechazar sin implicar a la UE' neutro ni 'apoyar con la UE'; 'no pronunciarse' lleva una justificación (preservar relación con EEUU) que otras no tienen; el tema es de nicho para el votante medio y el contexto es vago sobre qué medidas son.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s198-20260916-v002 | Votar sí implica expresar el rechazo a las medidas arancelarias de la Orden ejecutiva de EE. UU. del 29 de enero de 2026 contra Cuba, reafirmar los principios de la Carta de la ONU frente a las medidas coercitivas unilaterales de EE. UU., seguir exigiendo el levantamiento de dichas medidas contra Cuba, liderar en la UE una posición firme contra medidas contrarias al Derecho Internacional y reforzar la cooperación con Cuba en ámbitos como energía, alimentación y farmacia. | no | sí | no | sí | sí | sí | abs | sí | abs | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `ue_exterior-eeuu-medidas-unilaterales` ✏️ reformulada (2)
 
@@ -4091,6 +4166,31 @@ Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Las respuestas '
 | leg15-s101-20250320-v005 | Votar sí significa reafirmar el compromiso de España con la integridad territorial y soberanía de Ucrania, respaldar que la UE y Ucrania participen en cualquier negociación de paz, defender el vínculo transatlántico con EEUU y Canadá, cumplir los compromisos de inversión en Defensa con la OTAN cuanto antes, y exigir que las decisiones sobre Ucrania, la OTAN o la relación transatlántica se aprueben por mayoría en el Congreso. | sí | no | abs | no | no | no | abs | no | abs | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `ue_exterior-israel-medidas` ✅ adoptada
+
+**¿Qué medidas debería adoptar España ante la ofensiva militar de Israel en Gaza?**
+
+_Las opciones van desde no actuar hasta romper todas las relaciones, pasando por medidas comerciales o de armas. Cada una tiene costes diplomáticos y económicos distintos._
+
+- `ninguna`: Ninguna medida específica contra Israel; mantener las relaciones actuales.
+- `ayuda-humanitaria`: Aprobar medidas de apoyo a la población palestina, sin restringir el comercio con Israel.
+- `embargo-armas`: Suspender el comercio de armas con Israel y apoyar investigaciones internacionales sobre los crímenes.
+- `ruptura-total`: Romper las relaciones diplomáticas, militares, comerciales y culturales con Israel.
+
+Por qué: El embargo de armas a Israel lo apoyan Bildu, BNG, ERC, PNV, Podemos, PSOE y Sumar en 2024, pero en 2025 PSOE, PNV y Junts votan no a un embargo por real decreto. La suspensión de relaciones diplomáticas y la ruptura total solo las apoyan Bildu, BNG, Podemos y Sumar (más ERC en la de 2025). PP y Vox votan no en todas, y el decreto de medidas por Gaza lo apoyan todos salvo PP y Vox.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s026-20240229-v005 | Apoyar que España suspenda sus relaciones diplomáticas con Israel hasta que cese la ofensiva militar sobre Gaza y Cisjordania. | no | no | no | sí | sí | no | no | sí | no | sí |
+| leg15-s026-20240229-v006 | Apoyar que España suspenda de forma inmediata el comercio de armas con Israel. | no | sí | no | sí | sí | sí | no | sí | sí | sí |
+| leg15-s136-20251008-v087 | Convalidar el Real Decreto-ley que adopta medidas urgentes frente a lo que el texto califica de genocidio en Gaza y de apoyo a la población palestina. | no | sí | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s136-20251008-v100 | Vale a favor de que el Gobierno apruebe, por real decreto, un embargo integral de armas a Israel. | no | no | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s136-20251008-v104 | Vale a favor de incluir el tránsito por las bases de Rota y Morón en el embargo, prohibir contratos con empresas armamentísticas israelíes y romper de inmediato las relaciones diplomáticas, militares, comerciales, tecnológicas, económicas, deportivas y culturales con Israel. | no | no | no | sí | sí | sí | no | sí | no | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `ue_exterior-justicia-internacional-crimenes`
 
@@ -4158,111 +4258,83 @@ Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. El contexto es t
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
-### `ue_exterior-sahara-nacionalidad` ✏️ reformulada (2)
+### `ue_exterior-ucrania-ayuda-militar`
 
-**¿Qué debería hacer España respecto a la nacionalidad de las personas saharauis nacidas cuando el Sáhara estaba bajo administración española?**
+**¿Debería España enviar armamento y ayuda militar a Ucrania frente a la invasión rusa?**
 
-_España administró el Sáhara Occidental hasta 1975. Hoy hay personas nacidas allí en esa época y sus descendientes, y existen distintas posturas sobre si deben tener un acceso específico a la nacionalidad española._
+_Los aliados europeos han solicitado material como sistemas antimisil, munición y tanques. Enviarlo supone un coste económico y una implicación mayor en el conflicto._
 
-- `concesion-general`: Concederles la nacionalidad española por ley a todas ellas
-- `concesion-condicionada`: Concederles la nacionalidad por ley solo si prueban su nacimiento allí
-- `no-ley-especifica`: No aprobar una ley específica y mantener las normas generales vigentes
+- `enviar-armas`: Sí, enviar la ayuda militar solicitada junto a los aliados europeos.
+- `solo-compromiso`: Mantener el apoyo político a Ucrania y su integridad territorial, pero sin aumentar el envío de armas.
+- `solo-humanitaria`: Limitarse a ayuda humanitaria y a impulsar una salida negociada.
+- `no-implicarse`: No implicarse ni militar ni políticamente en el conflicto.
 
-Por qué: Captura la división sobre conceder por ley la nacionalidad: PSOE, Sumar, Podemos, ERC, Bildu, BNG y PNV votan sí, Vox vota no, y PP y Junts se abstienen.
+Por qué: En 2024 PP, Vox, PNV y PSOE apoyan enviar ayuda militar a Ucrania, y Bildu, BNG, ERC, Podemos y Sumar votan no. En 2025, ante una PNL del PP sobre Ucrania y la relación transatlántica, PP vota sí, PSOE y la izquierda votan no, y Vox, PNV y Junts se abstienen.
 
-Cambios tras la revisión: Reduzco a tres respuestas claramente distintas (fusiono las dos últimas, que se confundían), quito jerga como 'dictamen' y 'vínculo documental', y neutralizo el contexto sin aludir a una votación concreta.
-
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Tema de nicho para el votante medio; la primera opción "a todas ellas" y la segunda (condicionada a probar nacimiento) se solapan, pues la primera también exigiría acreditación. Faltan posturas intermedias (p. ej. facilitar la nacionalidad por residencia o solo a quienes ya la tuvieron) y la pregunta no aclara si incluye descendientes. El contexto habla de "distintas posturas" sin precisión; "saharauis" y "nacidas" mezclan nacidos y descendientes.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La pregunta usa "invasión rusa" (término de un bando) y la primera respuesta añade "junto a los aliados europeos", que da respaldo social; la segunda opción (apoyo político sin más armas) es más larga y matizada que las demás. Además "solo-humanitaria" y "no-implicarse" se solapan en parte, y falta una opción de mantener el envío actual sin aumentarlo con claridad.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s196-20260910-v003 | Votar sí implica apoyar conceder la nacionalidad española a las personas saharauis nacidas bajo la administración española. | abs | sí | no | sí | sí | sí | abs | sí | sí | sí |
+| leg15-s040-20240523-v008 | Votar sí implica reiterar la condena a la invasión rusa de Ucrania y pedir al Gobierno que envíe la ayuda militar solicitada por los aliados, incluidos sistemas antimisil Patriot, munición de artillería y tanques Leopard. | sí | sí | sí | no | no | no | abs | no | sí | no |
+| leg15-s101-20250320-v005 | Votar sí significa reafirmar el compromiso de España con la integridad territorial y soberanía de Ucrania, respaldar que la UE y Ucrania participen en cualquier negociación de paz, defender el vínculo transatlántico con EEUU y Canadá, cumplir los compromisos de inversión en Defensa con la OTAN cuanto antes, y exigir que las decisiones sobre Ucrania, la OTAN o la relación transatlántica se aprueben por mayoría en el Congreso. | sí | no | abs | no | no | no | abs | no | abs | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
-### `ue_exterior-venezuela-actitud` ✏️ reformulada (1)
+### `ue_exterior-venezuela-posicion` ✏️ reformulada (2)
 
-**¿Hasta qué punto debería implicarse España en la situación política y de derechos humanos de Venezuela?**
+**¿Qué postura debería adoptar España ante la situación política en Venezuela?**
 
-_El Congreso ha votado varias iniciativas sobre Venezuela, desde pedir elecciones con observadores hasta llevar el caso ante la Corte Penal Internacional. Cada opción indica el límite máximo de actuación que se considera adecuado._
+_Tras las elecciones presidenciales venezolanas del 28 de julio de 2024, el Congreso de los Diputados votó varias iniciativas sobre Venezuela: pedir elecciones con observadores, exigir al Gobierno venezolano el fin de la represión, reconocer a uno de los candidatos como ganador y respaldar actuaciones ante el Tribunal Penal Internacional. Las opciones van de menor a mayor implicación._
 
-- `no-intervenir`: No pronunciarse sobre la política interna venezolana y mantener las relaciones diplomáticas habituales.
-- `elecciones-observadores`: Exigir elecciones libres con observadores internacionales, sin ir más allá de esa petición.
-- `comunicado-presos`: Exigir públicamente a Maduro el fin de la represión y la liberación de los presos políticos.
-- `reconocer-gonzalez`: Reconocer oficialmente a Edmundo González como ganador de las elecciones de julio de 2024.
-- `orden-arresto`: Pedir a la Corte Penal Internacional una orden de arresto contra Maduro por crímenes de lesa humanidad.
+- `no-pronunciarse`: No pronunciarse sobre los asuntos internos de Venezuela ni adoptar medidas.
+- `pedir-elecciones`: Pedir elecciones libres con observadores internacionales, sin otras medidas.
+- `exigir-fin-represion`: Exigir al Gobierno venezolano que cese la represión y libere a los presos políticos.
+- `reconocer-gonzalez`: Reconocer a Edmundo González Urrutia como ganador de las elecciones de 2024.
+- `apoyar-tpi`: Respaldar ante el Tribunal Penal Internacional una orden de arresto contra Maduro.
 
-Por qué: PP y Vox votan sí en las cuatro votaciones: elecciones libres, reconocer a González, comunicado a Maduro y orden de arresto. PNV vota sí en las tres primeras y se abstiene en la orden de arresto. PSOE vota sí a exigir elecciones libres y no al resto. Junts apoya el comunicado a Maduro y se abstiene en la orden de arresto. Bildu, BNG, ERC, Podemos y Sumar votan no en todas.
+Por qué: Las posiciones muestran una escala: Bildu, BNG, ERC, Podemos y Sumar votan no a todas las medidas. PSOE apoya exigir elecciones libres con observadores, pero vota no al comunicado a Maduro, al reconocimiento de González y a la orden de arresto. PNV y Junts apoyan exigir el fin de la represión; PNV apoya además reconocer a González (Junts no consta) y ambos se abstienen en la orden de arresto. PP y Vox apoyan todas las medidas.
 
-Cambios tras la revisión: Separo las medidas en opciones excluyentes y de igual longitud, ordenadas por grado de implicación; pregunto abierta y sin premisas, uso lenguaje menos técnico y quito el 'todo lo anterior y además'.
+Cambios tras la revisión: Reformulé la pregunta como abierta (sin «medida más firme»), neutralicé el contexto quitando «resultados electorales» y la premisa de «ganador», y igualé la extensión de las cinco respuestas, con la opción del TPI redactada como respaldo a una orden de arresto en lugar de que España la «pida».
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las opciones son una escalera acumulativa que mezcla instrumentos distintos (reconocer a González vs. pedir orden de arresto a la CPI), no un eje único; faltan posturas como sanciones o apoyo a una intervención. 'Exigir a Maduro' y 'ganador de las elecciones' asumen como hechos premisas discutidas, y 'comunicado-presos' se solapa con 'elecciones-observadores'. Las opciones intermedias son más largas y concretas que la de no intervenir.
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Las opciones son acumulativas, no excluyentes (exigir el fin de la represión incluye pedir elecciones), y mezclan acciones de naturaleza distinta (declaración, reconocimiento, vía judicial); "TPI orden de arresto contra Maduro" es técnico y la más específica; falta una opción de mediación/diálogo; el contexto es largo y detallado, y nombrar a González Urrutia y Maduro sin equivalentes inclina algo hacia posturas más intervencionistas.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | leg15-s040-20240523-v010 | Votar sí implica exigir en los foros internacionales la celebración de elecciones libres y justas en Venezuela con observadores internacionales, condicionando a ello cualquier revisión de sanciones de la UE. | sí | sí | sí | no | no | no | no | no | sí | no |
-| leg15-s058-20240911-v001 | Votar sí implica que el Congreso reconozca a Edmundo González Urrutia como ganador de las elecciones presidenciales de Venezuela del 28 de julio de 2024. | sí | no | sí | no | no | no | · | no | sí | no |
 | leg15-s085-20241212-v002 | Votar sí implica pedir al Gobierno que emita un comunicado público exigiendo a Maduro el cese de la represión y la liberación de los presos políticos en Venezuela. | sí | no | sí | no | no | no | sí | no | sí | no |
+| leg15-s058-20240911-v001 | Votar sí implica que el Congreso reconozca a Edmundo González Urrutia como ganador de las elecciones presidenciales de Venezuela del 28 de julio de 2024. | sí | no | sí | no | no | no | · | no | sí | no |
 | leg15-s085-20241212-v003 | Votar sí implica pedir al Gobierno que respalde ante el Tribunal Penal Internacional la petición de una orden de arresto contra Nicolás Maduro y otros responsables de crímenes de lesa humanidad en Venezuela. | sí | no | sí | no | no | no | abs | no | abs | no |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ## Vivienda
 
-### `vivienda-aumentar-oferta` ✅ adoptada ✏️ reformulada (2)
+### `vivienda-control-alquileres` ✏️ reformulada (2)
 
-**¿Cómo debería aumentarse la oferta de vivienda asequible?**
+**¿Cuál debería ser la vía principal del Estado para abordar el precio de los alquileres de vivienda?**
 
-_Hay propuestas distintas sobre quién debe aportar nuevas viviendas y cómo: facilitar la construcción privada, combinar suelo público con iniciativa privada, ampliar el parque público o incorporar a él viviendas ya existentes. Cada vía tiene costes y plazos distintos._
+_Las propuestas debatidas en el Congreso sobre el alquiler van desde intervenir en los precios y en los tipos de contrato hasta aumentar la vivienda disponible. Se pregunta por la vía que debería ser prioritaria._
 
-- `promotores-privados`: Facilitando que los promotores privados construyan más, con menos trámites.
-- `suelo-publico-alquiler`: Cediendo suelo público para construir vivienda de alquiler con precio limitado.
-- `parque-publico-protegido`: Construyendo las administraciones vivienda protegida de titularidad pública permanente.
-- `uso-grandes-propietarios`: Incorporando al parque público el uso de viviendas de grandes propietarios.
+- `rebajar-precios-por-ley`: Rebajar por ley el precio de los alquileres actuales.
+- `extender-reglas-modalidades`: Extender a los alquileres de temporada y por habitaciones las reglas de la vivienda habitual.
+- `construir-publico-privado`: Facilitar la construcción de vivienda mediante colaboración público-privada.
+- `suelo-publico-alquiler`: Destinar el suelo público del Estado a alquiler asequible por debajo del mercado.
 
-Por qué: Separa cuatro vías. Facilitar la construcción con colaboración público-privada tuvo sí de PP, Vox y Junts, abstención de PNV y PSOE y no de Sumar, Podemos, ERC y Bildu. Movilizar el suelo público del Estado para alquiler asequible tuvo sí de PP, Vox, ERC y BNG, no de Bildu, Podemos y Sumar y abstención de Junts, PNV y PSOE. Reforzar el parque público protegido tuvo sí de PSOE, Sumar, Podemos, ERC, Bildu y BNG, y no de PP, Vox y Junts. Expropiar el uso de viviendas de grandes propietarios tuvo sí de Bildu, BNG, ERC y Podemos, abstención de PSOE y Sumar, y no de PP, Vox, Junts y PNV.
+Por qué: Separa a quienes quieren intervenir precios y contratos de quienes priorizan la oferta. Bildu, ERC y Podemos votaron sí a rebajar los alquileres por ley, con PSOE y Sumar abstenidos. Bildu, ERC, Podemos y Sumar votaron sí a extender las reglas a temporada y habitaciones, y PSOE, PP, Vox, Junts y PNV votaron no. PP, Vox y Junts votaron sí a facilitar un millón de viviendas con colaboración público-privada, con PNV y PSOE abstenidos y Bildu, Podemos y Sumar en contra. En poner suelo público a alquiler asequible votaron sí PP, Vox, ERC y BNG, y Bildu, Podemos y Sumar votaron no.
 
-Cambios tras la revisión: Igualadas longitud y tono de las respuestas, sustituida la opción de cooperación solapada por una de suelo público con alquiler limitado, quitadas las rebajas fiscales y la formulación de bando, y la pregunta ya no presupone ninguna vía.
+Cambios tras la revisión: Reformulo la pregunta como abierta sobre la vía principal, para que las respuestas sean excluyentes en un solo eje (instrumento prioritario). Quito la opción extrema de dejar actuar al mercado y añado la de suelo público, con extensión y tono parejos.
 
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. La cuarta opción ("incorporando al parque público el uso de viviendas de grandes propietarios") es ambigua y no aclara si implica alquiler forzoso, expropiación del uso o acuerdo voluntario, y su redacción es más intervencionista y vaga. La respuesta pública permanente es más larga y matizada que otras. Falta una opción de no intervenir o de actuar sobre la demanda, y la pregunta presupone que la oferta pública es la vía. Las dos opciones de suelo público y parque público pueden solaparse algo.
+Nota: claridad 3, neutralidad 3, relevancia 5, respuestas mal. Las respuestas mezclan niveles distintos (controlar precios, regular modalidades de contrato, oferta privada, oferta pública) y no son del todo excluyentes: construir en colaboración público-privada y usar suelo público para alquiler asequible se solapan. Faltan posturas como bajar impuestos/desregular o no intervenir, y bajar el IVA o dar ayudas directas. La opción de extender reglas a temporada y habitaciones es técnica y poco comprensible. Las opciones intervencionistas están más detalladas que otras; el contexto enmarca 'intervenir' frente a 'aumentar la vivienda'.
 
 | Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s198-20260916-v003 | Votar sí implica apoyar que se obligue por ley a rebajar un 40% el precio de todos los alquileres respecto a los precios actuales. | no | abs | no | abs | sí | sí | no | sí | no | sí |
+| leg15-s034-20240409-v004 | Votar sí significa pedir que los alquileres de temporada queden sujetos a las mismas obligaciones y regulaciones que los arrendamientos de vivienda habitual, para evitar que se usen para eludir esa regulación. | no | no | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s034-20240409-v005 | Votar sí significa pedir que el alquiler por habitaciones se rija por los mismos criterios que el alquiler de vivienda completa, de modo que la suma de las rentas por habitación no pueda superar el precio máximo estipulado para esa vivienda. | no | no | no | sí | sí | sí | no | sí | no | sí |
 | leg15-s161-20260218-v005 | Vota sí implica apoyar que el Gobierno facilite, mediante colaboración público-privada, el inicio de la construcción de un millón de viviendas en España en cuatro años en las zonas de mayor demanda. | sí | abs | sí | no | no | no | sí | no | abs | no |
 | leg15-s161-20260218-v007 | Vota sí implica que el Estado ponga a disposición del mercado todo su suelo público para dedicarlo a alquiler de vivienda asequible a un precio un 30% por debajo de la media del mercado. | sí | abs | sí | no | no | sí | abs | no | abs | sí |
-| leg15-s180-20260520-v004 | Votar sí significa respaldar el resto de medidas de la proposición (no incorporadas al texto final aprobado): que la vivienda protegida financiada con ayudas públicas mantenga su protección de forma permanente sin descalificación, crear registros públicos de demandantes, desarrollar mecanismos de supervisión frente a irregularidades, elaborar un inventario del parque público de vivienda y realizar una auditoría de las adjudicaciones y ventas de suelo público de los últimos tres años. | no | sí | no | sí | sí | sí | no | sí | abs | sí |
-| leg15-s198-20260916-v005 | Votar sí implica apoyar que el Estado expropie el uso de las 650.000 viviendas en manos de grandes propietarios para incorporarlas al parque público de vivienda. | no | abs | no | abs | sí | sí | no | sí | no | sí |
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `vivienda-ayudas-compra-jovenes` ✅ adoptada ✏️ reformulada (2)
-
-**¿Qué debería priorizar el Estado para mejorar el acceso de los jóvenes a la vivienda?**
-
-_En el Congreso se han votado propuestas muy distintas sobre vivienda: ayudas fiscales y avales, medidas para facilitar la construcción, uso de suelo público, límites a los precios del alquiler e impuestos a quienes tienen varias viviendas. Quienes las defienden discrepan sobre cuál es la más eficaz._
-
-- `ayudas-compra`: Ayudas a la compra: rebajas de impuestos y avales públicos para jóvenes.
-- `menos-trabas`: Menos trabas: reducir trámites y reforzar la seguridad jurídica para que se construya más.
-- `suelo-publico`: Suelo público: destinar el del Estado a alquiler asequible por debajo del precio de mercado.
-- `limite-alquileres`: Límite de precios: rebajar por ley los alquileres respecto a los actuales.
-- `impuesto-tenencia`: Impuesto a la tenencia: gravar la posesión de varias viviendas a partir de la tercera.
-
-Por qué: Separa a PP, Vox y Junts, que votaron sí a rebajar el IVA de la vivienda nueva, a la política de avales y rebaja de IVA para jóvenes y a reorientar la política hacia más oferta y menos burocracia (con el PNV a favor en lo de jóvenes), de Bildu, Podemos, Sumar y PSOE, que votaron no a esas medidas. Bildu, ERC, Podemos y BNG votaron sí a rebajar los alquileres un 40% por ley, con PP, Vox, Junts y PNV en contra y PSOE y Sumar abstenidos; el impuesto a la acumulación de viviendas tuvo el sí de Bildu, BNG, ERC, Podemos y Sumar, y el no de PP, Vox, Junts, PNV y PSOE. En el uso del suelo público para alquiler asequible votaron sí PP, Vox, ERC y BNG, y no Bildu, Podemos y Sumar, con abstención del PSOE.
-
-Cambios tras la revisión: Igualé longitud y formato de las respuestas, separé límite de precios e impuesto en dos opciones, sustituí el lenguaje de bando por «impuesto a la tenencia», añadí la opción de reducir trabas (más cercana a dejar actuar al mercado), quité «inversión» del contexto y reescribí la justificación con las posiciones reales.
-
-Nota: claridad 4, neutralidad 4, relevancia 5, respuestas bien. Las respuestas son medidas con distinta lógica (demanda, oferta, precios, fiscalidad) y no se excluyen del todo, pues se pide una sola prioridad. «Rebajar por ley los alquileres respecto a los actuales» es más contundente que otras opciones, y «Menos trabas» y «seguridad jurídica» tienen un tono algo favorable. No hay opción de «ninguna/otra» ni de dejar al mercado.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s161-20260218-v010 | Vota sí implica bajar el IVA de la compra de primera vivienda nueva del 10% al 4% y permitir fraccionar el pago de IVA e ITP al ritmo de la hipoteca. | sí | no | sí | no | no | no | sí | no | abs | abs |
-| leg15-s180-20260520-v010 | Vota a favor de aplicar avales públicos y rebajar el IVA al 4% en vivienda nueva y rehabilitación, junto con otras deducciones, para facilitar el acceso a la vivienda de los jóvenes. | sí | no | sí | no | no | no | sí | no | sí | abs |
-| leg15-s180-20260520-v007 | Vota a favor de pedir al Gobierno que cambie por completo su política de vivienda para aumentar la oferta, dar seguridad jurídica y reducir la burocracia. | sí | no | sí | no | no | no | sí | no | abs | no |
-| leg15-s161-20260218-v007 | Vota sí implica que el Estado ponga a disposición del mercado todo su suelo público para dedicarlo a alquiler de vivienda asequible a un precio un 30% por debajo de la media del mercado. | sí | abs | sí | no | no | sí | abs | no | abs | sí |
-| leg15-s198-20260916-v003 | Votar sí implica apoyar que se obligue por ley a rebajar un 40% el precio de todos los alquileres respecto a los precios actuales. | no | abs | no | abs | sí | sí | no | sí | no | sí |
-| leg15-s136-20251008-v090 | Votar sí implica pedir que se inicie la tramitación de un impuesto sobre la acumulación de viviendas a partir del tercer inmueble, cuya recaudación iría íntegramente a las comunidades autónomas. | no | no | no | sí | sí | sí | no | sí | no | sí |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `vivienda-decretos-crisis-alquiler` ✏️ reformulada (2)
 
@@ -4290,6 +4362,33 @@ Nota: claridad 3, neutralidad 3, relevancia 5, respuestas mal. La pregunta mezcl
 | leg15-s180-20260520-v007 | Vota a favor de pedir al Gobierno que cambie por completo su política de vivienda para aumentar la oferta, dar seguridad jurídica y reducir la burocracia. | sí | no | sí | no | no | no | sí | no | abs | no |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
+
+### `vivienda-impuestos-especulacion` ✏️ reformulada (2)
+
+**¿Qué cambios fiscales, si alguno, debería hacer el Estado en relación con la vivienda?**
+
+_Las propuestas debatidas en el Congreso incluyen nuevos impuestos o recargos para quienes tienen varias viviendas, cambios en el régimen fiscal de las sociedades inmobiliarias cotizadas (SOCIMIs) y rebajas del IVA en la compra de vivienda._
+
+- `impuesto-estatal`: Crear un impuesto estatal sobre la tenencia de varias viviendas, a partir de la tercera, y retirar el régimen fiscal especial de las SOCIMIs.
+- `recargos-municipales`: Dejar que los ayuntamientos recarguen el IBI a grandes propietarios y retirar el régimen especial de las SOCIMIs, sin crear un impuesto estatal.
+- `rebajar-compra`: Rebajar los impuestos de la compra de vivienda, como el IVA para la primera vivienda o los jóvenes, sin subir los de los propietarios.
+- `sin-cambios`: Mantener la fiscalidad actual de la vivienda, sin crear nuevos impuestos ni recargos ni rebajar los existentes.
+
+Por qué: Bildu, BNG, ERC, Podemos y Sumar apoyaron el impuesto a la acumulación de viviendas, los recargos del IBI y eliminar los privilegios fiscales de las SOCIMIs. Junts y PNV rechazaron o se abstuvieron en el impuesto, pero apoyaron los recargos del IBI y eliminar esos privilegios. PP y Vox votaron no a las tres medidas y sí a rebajar el IVA de la vivienda nueva, igual que Junts. PSOE votó no a esas medidas de gravamen y no a la rebaja del IVA o se abstuvo.
+
+Cambios tras la revisión: Reformulo la pregunta como abierta, quito 'frenar la especulación' y 'acumulan', y sustituyo las opciones solapadas por cuatro posturas distintas (impuesto estatal, recargos locales, rebajar impuestos de compra, sin cambios) con votaciones sobre rebajas de IVA.
+
+Nota: claridad 3, neutralidad 3, relevancia 5, respuestas mal. Las respuestas mezclan varias medidas (SOCIMIs + impuesto/recargo) y falta la opción de rebajar impuestos y también gravar; las dos primeras se parecen (ambas retiran SOCIMIs) y difieren solo en el nivel administrativo; 'SOCIMIs' y 'IBI' son términos técnicos; el contexto menciona 'nuevos impuestos' antes que rebajas, y la opción 'sin cambios' es más larga.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s136-20251008-v090 | Votar sí implica pedir que se inicie la tramitación de un impuesto sobre la acumulación de viviendas a partir del tercer inmueble, cuya recaudación iría íntegramente a las comunidades autónomas. | no | no | no | sí | sí | sí | no | sí | no | sí |
+| leg15-s136-20251008-v092 | Votar sí implica pedir que se modifique el IBI para permitir a los municipios aplicar recargos específicos a grandes tenedores y a viviendas de uso turístico. | no | no | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s136-20251008-v093 | Votar sí implica pedir que se eliminen los privilegios fiscales de las SOCIMIs mediante los cambios legislativos necesarios. | no | no | no | sí | sí | sí | sí | sí | sí | sí |
+| leg15-s161-20260218-v010 | Vota sí implica bajar el IVA de la compra de primera vivienda nueva del 10% al 4% y permitir fraccionar el pago de IVA e ITP al ritmo de la hipoteca. | sí | no | sí | no | no | no | sí | no | abs | abs |
+| leg15-s180-20260520-v010 | Vota a favor de aplicar avales públicos y rebajar el IVA al 4% en vivienda nueva y rehabilitación, junto con otras deducciones, para facilitar el acceso a la vivienda de los jóvenes. | sí | no | sí | no | no | no | sí | no | sí | abs |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
 
 ### `vivienda-ley-vivienda-reforma` ✏️ reformulada (2)
 
@@ -4319,6 +4418,58 @@ Nota: claridad 4, neutralidad 3, relevancia 5, respuestas mal. Las respuestas ag
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
+### `vivienda-ocupacion-desalojos` ✅ adoptada
+
+**Ante la ocupación de viviendas sin permiso del propietario, ¿qué prefieres?**
+
+_Agilizar los desalojos refuerza la posición del propietario, pero puede dejar sin alternativa a personas en situación de vulnerabilidad._
+
+- `desalojo-rapido`: Permitir el desalojo en 24-48 horas y endurecer la ley contra la ocupación.
+- `ley-urgente`: Aprobar una ley con medidas urgentes contra la ocupación, sin fijar plazos tan cortos.
+- `suspender-desahucios`: Mantener la suspensión de desahucios a familias vulnerables y priorizar la solución social.
+- `actual`: Dejar la regulación como está, sin cambios en materia de ocupación.
+
+Por qué: PP, Vox, Junts y PNV apoyaron endurecer la lucha contra la ocupación, el desalojo en 24-48 h y retirar la suspensión generalizada de desahucios; Bildu, ERC, Podemos y Sumar votaron no. El PSOE apoyó tramitar la ley de Junts pero votó no en las otras.
+
+Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. El contexto es asimétrico (frase sobre propietario y salvedad sobre vulnerables) y las respuestas 'desalojo-rapido' y 'ley-urgente' se parecen (ambas endurecen contra la ocupación, solo difiere el plazo); 'suspender-desahucios' mezcla desahucios con ocupación y se describe con más matiz ('priorizar la solución social'); falta la opción de distinguir ocupación de vivienda vacía/grandes tenedores frente a vivienda habitual.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s093-20250219-v016 | Votar sí significa apoyar endurecer la lucha contra la ocupación ilegal de viviendas, permitiendo el desalojo de los ocupantes en un plazo de 24 a 48 horas. | sí | no | sí | no | no | no | sí | no | sí | · |
+| leg15-s099-20250318-v001 | Votar sí supone apoyar que se tramite una ley con medidas urgentes para hacer frente a la ocupación ilegal de inmuebles. | sí | sí | sí | no | no | no | sí | no | sí | no |
+| leg15-s169-20260326-v022 | Vale a favor de retirar la suspensión generalizada de desahucios prevista en las medidas de escudo social del Gobierno. | sí | no | sí | no | no | no | sí | no | sí | no |
+| leg15-s169-20260326-v047 | Votar sí implica pedir al Gobierno que no incluya en ningún decreto de ayudas por la guerra de Irán medidas que favorezcan la 'inquiokupación' de viviendas. | sí | no | sí | no | no | no | sí | no | sí | no |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
+### `vivienda-oferta-incentivos` ✏️ reformulada (2)
+
+**¿Qué vía debería priorizar el Gobierno para facilitar el acceso a la vivienda?**
+
+_En el Congreso se han votado propuestas muy distintas sobre vivienda: construcción, impuestos, alquiler y vivienda pública. Elige la vía que consideres más importante, aunque las demás también puedan aplicarse._
+
+- `colaboracion-construccion`: Aumentar la oferta de vivienda con colaboración entre el sector público y el privado en la construcción.
+- `rebaja-iva-compra`: Reducir el IVA y otros impuestos a quienes compran su primera vivienda.
+- `limite-alquileres`: Establecer por ley una bajada de los precios de los alquileres.
+- `ceder-uso-publico`: Ampliar el parque público incorporando el uso de viviendas de grandes propietarios.
+- `impuesto-varias-viviendas`: Crear un impuesto para quienes poseen varias viviendas, a partir de la tercera.
+
+Por qué: Recoge la división entre PP, Vox y Junts, que apoyaron fomentar la construcción con colaboración público-privada y bajar el IVA de la primera vivienda (PNV también en el IVA, aunque se abstuvo en la construcción), y Bildu, ERC y Podemos, que votaron a favor de rebajar los alquileres por ley y de expropiar el uso de viviendas de grandes propietarios (BNG también en lo segundo). PSOE y Sumar se abstuvieron en ambas votaciones de alquileres y expropiación. El impuesto a la acumulación de viviendas lo apoyaron Bildu, BNG, ERC, Podemos y Sumar, y lo rechazaron PSOE, PNV, Junts, PP y Vox.
+
+Cambios tras la revisión: Neutralicé el lenguaje de las respuestas (sin «para que bajen», «especulativa» ni «expropiando»), separé la oferta de la rebaja fiscal, aclaré la opción de uso de viviendas de grandes propietarios, retiré la de desalojos por ser de otro eje y reformulé la pregunta como vía prioritaria no excluyente en la práctica.
+
+Nota: claridad 4, neutralidad 3, relevancia 5, respuestas mal. Las respuestas mezclan instrumentos de distinta naturaleza y longitud (la de construcción y la de uso público son más largas/matizadas; 'grandes propietarios' y 'bajada por ley' tienen carga). Faltan opciones como agilizar suelo/simplificar trámites o no intervenir; 'ceder uso' y 'impuesto a varias viviendas' se solapan en el enfoque contra grandes propietarios; 'a partir de la tercera' es detalle innecesario.
+
+| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| leg15-s161-20260218-v005 | Vota sí implica apoyar que el Gobierno facilite, mediante colaboración público-privada, el inicio de la construcción de un millón de viviendas en España en cuatro años en las zonas de mayor demanda. | sí | abs | sí | no | no | no | sí | no | abs | no |
+| leg15-s161-20260218-v010 | Vota sí implica bajar el IVA de la compra de primera vivienda nueva del 10% al 4% y permitir fraccionar el pago de IVA e ITP al ritmo de la hipoteca. | sí | no | sí | no | no | no | sí | no | abs | abs |
+| leg15-s198-20260916-v003 | Votar sí implica apoyar que se obligue por ley a rebajar un 40% el precio de todos los alquileres respecto a los precios actuales. | no | abs | no | abs | sí | sí | no | sí | no | sí |
+| leg15-s198-20260916-v005 | Votar sí implica apoyar que el Estado expropie el uso de las 650.000 viviendas en manos de grandes propietarios para incorporarlas al parque público de vivienda. | no | abs | no | abs | sí | sí | no | sí | no | sí |
+| leg15-s136-20251008-v090 | Votar sí implica pedir que se inicie la tramitación de un impuesto sobre la acumulación de viviendas a partir del tercer inmueble, cuya recaudación iría íntegramente a las comunidades autónomas. | no | no | no | sí | sí | sí | no | sí | no | sí |
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 6947901bc74d1a83</sub>
+
 ### `vivienda-suelo-publico-urbanismo` ✏️ reformulada (2)
 
 **¿Qué uso debería darse a los terrenos de titularidad estatal aptos para construir vivienda?**
@@ -4340,55 +4491,6 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Las respuestas me
 | leg15-s161-20260218-v007 | Vota sí implica que el Estado ponga a disposición del mercado todo su suelo público para dedicarlo a alquiler de vivienda asequible a un precio un 30% por debajo de la media del mercado. | sí | abs | sí | no | no | sí | abs | no | abs | sí |
 
 <sub>claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `vivienda-suspension-desahucios` ✏️ reformulada (2)
-
-**Cuando una familia no puede pagar su vivienda, ¿qué debería hacerse con su desahucio?**
-
-_Una de las medidas de protección social del Gobierno incluía suspender los desahucios, y en el Congreso se votó retirarla. Hay posturas distintas sobre si suspender los desahucios, a quiénes y quién debe atender a las familias con dificultades para pagar._
-
-- `suspender-todos`: Suspender los desahucios de todas las familias que no puedan pagar, sin distinguir casos.
-- `suspender-vulnerables`: Suspender los desahucios solo de las familias cuya vulnerabilidad esté acreditada.
-- `sin-suspension-ayudas`: No suspender los desahucios y que el Estado financie ayudas a las familias afectadas.
-- `sin-suspension-judicial`: No suspender los desahucios y dejar que cada caso siga el procedimiento judicial ordinario.
-
-Por qué: Sobre retirar la suspensión generalizada de desahucios votaron sí Junts, PNV, PP y Vox, y no PSOE, Sumar, Podemos, ERC, Bildu y BNG. Sobre que el Estado, y no los propietarios, asuma el apoyo a las familias vulnerables votaron sí PP, Vox, Junts y PNV, no Bildu, Podemos y Sumar, y se abstuvieron PSOE, BNG y ERC.
-
-Cambios tras la revisión: Reformulo la pregunta sin dar por vigente una suspensión ni una crisis, quito la jerga, y reordeno las respuestas en un solo eje (suspender a todos, solo a vulnerables, o no suspender con o sin ayudas del Estado).
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La pregunta mezcla dos ejes (suspender o no, y quién atiende a las familias); el contexto alude a un episodio concreto del Gobierno y el Congreso, y 'sin distinguir casos' suena algo negativo frente al resto de respuestas.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s169-20260326-v022 | Vale a favor de retirar la suspensión generalizada de desahucios prevista en las medidas de escudo social del Gobierno. | sí | no | sí | no | no | no | sí | no | sí | no |
-| leg15-s161-20260218-v012 | Vota sí implica que sea el Estado quien asuma el apoyo a familias en riesgo de pobreza o con necesidades sociales para pagar su vivienda, en lugar de cargar esa responsabilidad sobre los propietarios. | sí | abs | sí | no | no | abs | sí | no | sí | abs |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
-
-### `vivienda-turismo-viviendas-turisticas` ✏️ reformulada (2)
-
-**¿Qué medida pública te parece más adecuada para las viviendas de uso turístico?**
-
-_Las viviendas de uso turístico pueden reducir la oferta de alquiler para residentes, y también generan ingresos a sus propietarios y a la economía local. Elige la opción que más se acerque a tu postura._
-
-- `sin-medidas-nuevas`: No hacen falta medidas estatales nuevas: bastan las normas actuales y las competencias de cada territorio.
-- `impuesto-municipal`: Que los ayuntamientos puedan cobrar un recargo en el impuesto local sobre inmuebles a estas viviendas.
-- `iva-general`: Que los alquileres turísticos tributen por IVA al tipo general del 21%, como medida estatal.
-- `uso-publico-ilegales`: Que el Estado se haga con el uso de las viviendas turísticas ilegales para destinarlas a vivienda pública.
-
-Por qué: Separa a quienes no apoyan medidas nuevas (PP, PSOE y Vox votaron no al IVA del 21% y al recargo en el impuesto local) de quienes aceptan solo el recargo local (Junts y PNV votaron sí a este, con abstención en el IVA), de quienes añaden el IVA del 21% (Bildu, BNG, ERC, Podemos y Sumar votaron sí) y de quienes van más lejos con el uso público de las viviendas ilegales (sí de Bildu, ERC y Podemos; abstención de BNG, PSOE y Sumar; no de PP, Vox, Junts y PNV).
-
-Cambios tras la revisión: Sustituyo los paquetes acumulativos por cuatro medidas alternativas distintas, simplifico la jerga y equilibro el contexto, para que se pueda elegir una sin aceptar las demás.
-
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Las opciones mezclan instrumentos y niveles distintos (recargo municipal, IVA estatal, apropiación) y no incluyen posturas como prohibir/limitar de forma estricta; la opción de 'hacerse con el uso' de las ilegales es poco clara y más drástica, y el contexto da más peso a los argumentos contra el turismo en su primera frase; falta una opción de menos regulación o más permisiva distinta de 'sin medidas'. Lenguaje técnico (recargo IVA, tipo general) y opciones desiguales en alcance.
-
-| Votación | Sí significa | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| leg15-s136-20251008-v092 | Votar sí implica pedir que se modifique el IBI para permitir a los municipios aplicar recargos específicos a grandes tenedores y a viviendas de uso turístico. | no | no | no | sí | sí | sí | sí | sí | sí | sí |
-| leg15-s136-20251008-v091 | Votar sí implica pedir que las viviendas destinadas a uso turístico pasen a tributar el IVA al tipo general del 21%. | no | no | no | sí | sí | sí | abs | sí | abs | sí |
-| leg15-s198-20260916-v004 | Votar sí implica apoyar que el Estado expropie el uso de las viviendas turísticas ilegales para incorporarlas al parque público de vivienda. | no | abs | no | abs | sí | sí | no | sí | no | abs |
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt a6b13bf921cf6756</sub>
 
 ### `vivienda-turistica-fiscalidad` ✏️ reformulada (1)
 

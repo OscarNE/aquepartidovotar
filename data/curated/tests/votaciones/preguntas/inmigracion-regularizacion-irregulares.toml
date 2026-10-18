@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Captura varias divisiones: la regularización extraordinaria fue apoyada por Podemos, Sumar, ERC, Bildu y BNG, con el PSOE abstenido y PNV, Junts, PP y Vox en contra. Restringir el arraigo solo lo apoyaron PP y Vox; el resto votó no. Renunciar a la regularización masiva y reforzar retornos y expulsiones lo apoyaron PP, Vox y Junts.
+
+id = "inmigracion-regularizacion-irregulares"
+tema = "inmigracion"
+texto = "¿Qué debería hacerse con las personas extranjeras que están en España en situación irregular?"
+contexto = "En la legislatura el Congreso ha votado propuestas distintas sobre este asunto: un proceso extraordinario de residencia, restricciones a la regularización por arraigo y la petición de ejecutar más retornos y expulsiones."
+votaciones = ["leg15-s095-20250226-v007", "leg15-s131-20250916-v001", "leg15-s166-20260318-v003"]
+
+[[respuestas]]
+id = "regularizacion-extraordinaria"
+texto = "Abrir un proceso extraordinario de residencia para quienes ya estén en España en una fecha fijada."
+
+[[respuestas]]
+id = "mantener-vias-actuales"
+texto = "Mantener las vías individuales actuales, como el arraigo, sin proceso extraordinario ni cambios."
+
+[[respuestas]]
+id = "restringir-vias"
+texto = "Endurecer los requisitos de las vías individuales, como el arraigo, y regularizar solo casos excepcionales."
+
+[[respuestas]]
+id = "retorno-expulsion"
+texto = "No regularizar a nadie y ejecutar el retorno o la expulsión de quienes estén en situación irregular."

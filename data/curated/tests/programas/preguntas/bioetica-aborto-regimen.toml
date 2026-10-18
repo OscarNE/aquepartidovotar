@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120).
+# Por qué: Vox propone derogar la ley del aborto y promover la adopción como alternativa; el PP plantea exigir el consentimiento de los padres a menores; PSOE lo quiere blindar como derecho; ERC y Sumar buscan garantizar el acceso efectivo.
+
+id = "bioetica-aborto-regimen"
+tema = "bioetica"
+texto = "¿Qué regulación del aborto te parece más adecuada?"
+contexto = "Hoy existe una ley que permite abortar en determinados plazos. Está en juego cuánto se protege la decisión de la mujer frente a la protección del feto."
+propuestas = ["vox-bioetica-1", "vox-bioetica-3", "pp-bioetica-1", "psoe-bioetica-2", "erc-bioetica-1", "sumar-bioetica-1"]
+
+[[respuestas]]
+id = "derogar-prohibir"
+texto = "Derogar la ley actual y restringir el aborto, ofreciendo alternativas a la mujer embarazada"
+
+[[respuestas]]
+id = "limitar-condiciones"
+texto = "Mantener el aborto pero con más requisitos, como el consentimiento de los padres en menores"
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener la regulación actual tal como está"
+
+[[respuestas]]
+id = "ampliar-garantias"
+texto = "Mantener el aborto y reforzar su acceso real y su protección como derecho en toda España"

@@ -2819,3 +2819,353 @@ defensa-renuncia-guerra-constitucion,no-sin-renuncia,junts,1,documentada,congres
 defensa-renuncia-guerra-constitucion,no-sin-renuncia,bildu,0,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=-1, B=0): el más cercano a 0"
 defensa-renuncia-guerra-constitucion,no-sin-renuncia,pnv,1,documentada,congreso:leg15-s174-20260422-v012,"diferencia leve (A=1, B=2): el más cercano a 0"
 defensa-renuncia-guerra-constitucion,no-sin-renuncia,bng,-2,documentada,congreso:leg15-s174-20260422-v012,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,pp,2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,psoe,-1,documentada,congreso:leg15-s093-20250219-v016,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ocupacion-desalojos,desalojo-rapido,vox,2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,sumar,-2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,podemos,-2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,erc,-2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,junts,2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,bildu,-2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,pnv,2,documentada,congreso:leg15-s093-20250219-v016,acuerdo A/B
+vivienda-ocupacion-desalojos,desalojo-rapido,bng,-1,estimada,congreso:leg15-s099-20250318-v001|congreso:leg15-s169-20260326-v047,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+vivienda-ocupacion-desalojos,ley-urgente,pp,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,psoe,2,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,vox,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,sumar,-2,documentada,congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,podemos,-2,documentada,congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,erc,-2,documentada,congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,junts,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,"diferencia leve (A=2, B=1): el más cercano a 0"
+vivienda-ocupacion-desalojos,ley-urgente,bildu,-2,documentada,congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,pnv,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,ley-urgente,bng,-2,documentada,congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,pp,-2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,psoe,2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,vox,-2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,sumar,2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,podemos,2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,erc,2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,junts,-2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,bildu,2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,pnv,-2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,suspender-desahucios,bng,2,documentada,congreso:leg15-s169-20260326-v022,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,pp,-2,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,psoe,-1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,vox,-2,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,sumar,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,podemos,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,erc,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,junts,-2,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,bildu,1,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,pnv,-2,documentada,congreso:leg15-s093-20250219-v016|congreso:leg15-s099-20250318-v001,acuerdo A/B
+vivienda-ocupacion-desalojos,actual,bng,1,documentada,congreso:leg15-s099-20250318-v001,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,pp,2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,psoe,2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,vox,1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=2, B=1): el más cercano a 0"
+seguridad_justicia-multirreincidencia,penas-mayores,sumar,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,podemos,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,erc,-1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,junts,2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,bildu,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,pnv,2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,penas-mayores,bng,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,juicios-rapidos,pp,-1,estimada,congreso:leg15-s088-20241219-v088|congreso:leg15-s159-20260212-v023,acuerdo A/B
+seguridad_justicia-multirreincidencia,juicios-rapidos,psoe,-1,estimada,congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v023,"árbitro (A=-1, B=1): Votó sí a endurecer el Código Penal en multirreincidencia; la respuesta excluye cambiar penas. Eficiencia judicial es tangencial."
+seguridad_justicia-multirreincidencia,juicios-rapidos,vox,-1,estimada,congreso:leg15-s088-20241219-v088|congreso:leg15-s159-20260212-v023,acuerdo A/B
+seguridad_justicia-multirreincidencia,juicios-rapidos,sumar,1,estimada,congreso:leg15-s088-20241219-v088|congreso:leg15-s159-20260212-v023,acuerdo A/B
+seguridad_justicia-multirreincidencia,juicios-rapidos,podemos,1,estimada,congreso:leg15-s088-20241219-v088|congreso:leg15-s159-20260212-v023,acuerdo A/B
+seguridad_justicia-multirreincidencia,juicios-rapidos,erc,0,estimada,congreso:leg15-s088-20241219-v088,"diferencia leve (A=0, B=1): el más cercano a 0"
+seguridad_justicia-multirreincidencia,juicios-rapidos,junts,-1,estimada,congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v023,"árbitro (A=-1, B=1): Impulsó y apoyó la reforma penal de multirreincidencia; la respuesta excluye cambiar penas. La ley de eficiencia es genérica."
+seguridad_justicia-multirreincidencia,juicios-rapidos,bildu,1,estimada,congreso:leg15-s088-20241219-v088|congreso:leg15-s159-20260212-v023,acuerdo A/B
+seguridad_justicia-multirreincidencia,juicios-rapidos,pnv,-1,estimada,congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v023,"árbitro (A=-1, B=1): Apoyó la reforma penal contra la multirreincidencia; la respuesta excluye cambiar penas. La ley de eficiencia no trata reiteración."
+seguridad_justicia-multirreincidencia,juicios-rapidos,bng,1,estimada,congreso:leg15-s088-20241219-v088|congreso:leg15-s159-20260212-v023,acuerdo A/B
+seguridad_justicia-multirreincidencia,alternativas-carcel,pp,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,alternativas-carcel,psoe,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,alternativas-carcel,vox,-1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+seguridad_justicia-multirreincidencia,alternativas-carcel,sumar,1,estimada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=1, B=2): el más cercano a 0"
+seguridad_justicia-multirreincidencia,alternativas-carcel,podemos,1,estimada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=1, B=2): el más cercano a 0"
+seguridad_justicia-multirreincidencia,alternativas-carcel,erc,1,estimada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,alternativas-carcel,junts,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,alternativas-carcel,bildu,1,estimada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=1, B=2): el más cercano a 0"
+seguridad_justicia-multirreincidencia,alternativas-carcel,pnv,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,alternativas-carcel,bng,1,estimada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=1, B=2): el más cercano a 0"
+seguridad_justicia-multirreincidencia,mantener-ley,pp,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,mantener-ley,psoe,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,mantener-ley,vox,-1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+seguridad_justicia-multirreincidencia,mantener-ley,sumar,1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,mantener-ley,podemos,1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,mantener-ley,erc,0,estimada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,"diferencia leve (A=0, B=1): el más cercano a 0"
+seguridad_justicia-multirreincidencia,mantener-ley,junts,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,mantener-ley,bildu,1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,mantener-ley,pnv,-2,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+seguridad_justicia-multirreincidencia,mantener-ley,bng,1,documentada,congreso:leg15-s044-20240611-v002|congreso:leg15-s059-20240917-v002|congreso:leg15-s159-20260212-v022|congreso:leg15-s159-20260212-v023|congreso:leg15-s169-20260326-v056,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,pp,-2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,psoe,1,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,vox,-2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,sumar,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,podemos,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,erc,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,junts,-2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,bildu,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,pnv,-1,documentada,congreso:leg15-s095-20250226-v007,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-regularizacion-irregulares,regularizacion-extraordinaria,bng,2,documentada,congreso:leg15-s095-20250226-v007|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,pp,-1,estimada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,psoe,1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,vox,-1,documentada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,sumar,-1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,podemos,-1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,erc,-1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,junts,1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001|congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,bildu,-1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,pnv,1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001,"diferencia leve (A=1, B=2): el más cercano a 0"
+inmigracion-regularizacion-irregulares,mantener-vias-actuales,bng,-1,estimada,congreso:leg15-s095-20250226-v007|congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,pp,2,documentada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,psoe,-2,documentada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,vox,1,documentada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=1, B=2): el más cercano a 0"
+inmigracion-regularizacion-irregulares,restringir-vias,sumar,-2,documentada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,podemos,-2,documentada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,erc,-2,documentada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,junts,-1,documentada,congreso:leg15-s131-20250916-v001|congreso:leg15-s142-20251028-v017,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,bildu,-2,documentada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,restringir-vias,pnv,-1,documentada,congreso:leg15-s131-20250916-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+inmigracion-regularizacion-irregulares,restringir-vias,bng,-2,documentada,congreso:leg15-s131-20250916-v001,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,pp,2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,psoe,-2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,vox,2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004|congreso:leg15-s202-20260930-v006,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,sumar,-2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,podemos,-2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,erc,-2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,junts,2,documentada,congreso:leg15-s142-20251028-v019|congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,bildu,-2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,pnv,0,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004|congreso:leg15-s198-20260916-v013,acuerdo A/B
+inmigracion-regularizacion-irregulares,retorno-expulsion,bng,-2,documentada,congreso:leg15-s164-20260226-v002|congreso:leg15-s166-20260318-v003|congreso:leg15-s196-20260910-v004,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,pp,2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,psoe,2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,vox,2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,sumar,2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,podemos,2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,erc,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,junts,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,bildu,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,pnv,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,unico,bng,2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,pp,-1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,psoe,-1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,vox,-1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,sumar,-1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,podemos,-1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,erc,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=2, B=1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,junts,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=2, B=1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,bildu,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=2, B=1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,pnv,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=2, B=1): el más cercano a 0"
+trabajo-salario-minimo-territorial,suelo-estatal-ampliable,bng,-1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+trabajo-salario-minimo-territorial,propio-por-territorio,pp,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,propio-por-territorio,psoe,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,propio-por-territorio,vox,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,propio-por-territorio,sumar,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,propio-por-territorio,podemos,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+trabajo-salario-minimo-territorial,propio-por-territorio,erc,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-salario-minimo-territorial,propio-por-territorio,junts,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-salario-minimo-territorial,propio-por-territorio,bildu,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-salario-minimo-territorial,propio-por-territorio,pnv,1,documentada,congreso:leg15-s169-20260326-v025,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-salario-minimo-territorial,propio-por-territorio,bng,-2,documentada,congreso:leg15-s169-20260326-v025,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,pp,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,psoe,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s169-20260326-v052,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,vox,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s118-20250612-v009|congreso:leg15-s141-20251022-v004,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,sumar,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s169-20260326-v052,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,podemos,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s169-20260326-v052,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,erc,1,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s169-20260326-v052,"diferencia leve (A=1, B=2): el más cercano a 0"
+medio_ambiente-nuclear-futuro,mantener-calendario,junts,0,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s141-20251022-v004|congreso:leg15-s169-20260326-v052,"diferencia leve (A=0, B=1): el más cercano a 0"
+medio_ambiente-nuclear-futuro,mantener-calendario,bildu,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s141-20251022-v004,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,pnv,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s169-20260326-v052,acuerdo A/B
+medio_ambiente-nuclear-futuro,mantener-calendario,bng,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s141-20251022-v004,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,pp,-1,estimada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,psoe,-1,estimada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,vox,-1,estimada,congreso:leg15-s091-20250212-v001|congreso:leg15-s118-20250612-v009,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,sumar,-1,estimada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,podemos,-1,estimada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,erc,0,estimada,congreso:leg15-s091-20250212-v001|congreso:leg15-s169-20260326-v052,"diferencia leve (A=0, B=1): el más cercano a 0"
+medio_ambiente-nuclear-futuro,prorrogar-algunas,junts,1,estimada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,bildu,-1,estimada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-algunas,pnv,0,estimada,congreso:leg15-s091-20250212-v001,"diferencia leve (A=-1, B=0): el más cercano a 0"
+medio_ambiente-nuclear-futuro,prorrogar-algunas,bng,-1,estimada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,pp,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,psoe,-2,documentada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,vox,1,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s118-20250612-v009,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,sumar,-2,documentada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,podemos,-2,documentada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,erc,0,documentada,congreso:leg15-s091-20250212-v001,"diferencia leve (A=-1, B=0): el más cercano a 0"
+medio_ambiente-nuclear-futuro,prorrogar-todas,junts,0,estimada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+medio_ambiente-nuclear-futuro,prorrogar-todas,bildu,-2,documentada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,pnv,-2,documentada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-todas,bng,-2,documentada,congreso:leg15-s091-20250212-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,pp,1,estimada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,psoe,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,vox,2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s118-20250612-v009,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,sumar,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,podemos,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,erc,-1,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001|congreso:leg15-s169-20260326-v052,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,junts,0,estimada,congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,bildu,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,pnv,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+medio_ambiente-nuclear-futuro,prorrogar-y-nuevas,bng,-2,documentada,congreso:leg15-s091-20250212-v001|congreso:leg15-s119-20250617-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,pp,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,psoe,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,vox,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,sumar,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,podemos,2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,erc,2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,junts,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,bildu,2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,pnv,0,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,plan-gratuidad,bng,1,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=1, B=2): el más cercano a 0"
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,pp,2,documentada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,psoe,-1,documentada,congreso:leg15-s130-20250910-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,vox,2,documentada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,sumar,-1,documentada,congreso:leg15-s130-20250910-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,podemos,2,documentada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,erc,0,documentada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,junts,2,documentada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,bildu,-1,documentada,congreso:leg15-s130-20250910-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,pnv,-1,documentada,congreso:leg15-s130-20250910-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-libros-texto-gratuidad,mas-fondos-ccaa,bng,2,documentada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,ayudas-por-renta,pp,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=0, B=1): el más cercano a 0"
+educacion-libros-texto-gratuidad,ayudas-por-renta,psoe,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,ayudas-por-renta,vox,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=0, B=1): el más cercano a 0"
+educacion-libros-texto-gratuidad,ayudas-por-renta,sumar,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,ayudas-por-renta,podemos,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"árbitro (A=0, B=-2): Votó sí a gratuidad universal del material, con independencia de la renta familiar; contrario a limitarla por renta."
+educacion-libros-texto-gratuidad,ayudas-por-renta,erc,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"árbitro (A=0, B=-2): Votó sí a gratuidad universal del material, con independencia de la renta familiar; contrario a limitarla por renta."
+educacion-libros-texto-gratuidad,ayudas-por-renta,junts,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,ayudas-por-renta,bildu,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"árbitro (A=0, B=-2): Votó sí a gratuidad universal del material, con independencia de la renta familiar; contrario a limitarla por renta."
+educacion-libros-texto-gratuidad,ayudas-por-renta,pnv,0,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,ayudas-por-renta,bng,-2,documentada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"árbitro (A=0, B=-2): Votó sí a gratuidad universal del material, con independencia de la renta familiar; contrario a limitarla por renta."
+educacion-libros-texto-gratuidad,sin-cambios,pp,-1,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,sin-cambios,psoe,1,estimada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,sin-cambios,vox,-1,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,sin-cambios,sumar,0,estimada,congreso:leg15-s130-20250910-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+educacion-libros-texto-gratuidad,sin-cambios,podemos,-2,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,sin-cambios,erc,-1,estimada,congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-libros-texto-gratuidad,sin-cambios,junts,-1,documentada,congreso:leg15-s130-20250910-v001,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+educacion-libros-texto-gratuidad,sin-cambios,bildu,-1,estimada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,acuerdo A/B
+educacion-libros-texto-gratuidad,sin-cambios,pnv,1,estimada,congreso:leg15-s130-20250910-v001,acuerdo A/B
+educacion-libros-texto-gratuidad,sin-cambios,bng,-1,documentada,congreso:leg15-s130-20250910-v001|congreso:leg15-s198-20260916-v008|congreso:leg15-s198-20260916-v009,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+memoria-politicas-memoria-democratica,ampliar,pp,-2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,psoe,2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,vox,-2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,sumar,2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,podemos,2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,erc,2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,junts,1,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,bildu,2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,pnv,2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,ampliar,bng,2,documentada,congreso:leg15-s124-20250626-v001|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,mantener,pp,-1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,acuerdo A/B
+memoria-politicas-memoria-democratica,mantener,psoe,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,mantener,vox,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,acuerdo A/B
+memoria-politicas-memoria-democratica,mantener,sumar,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,mantener,podemos,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,mantener,erc,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,mantener,junts,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,mantener,bildu,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,mantener,pnv,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,mantener,bng,1,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004,"diferencia leve (A=1, B=2): el más cercano a 0"
+memoria-politicas-memoria-democratica,reducir,pp,1,estimada,congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053|congreso:leg15-s172-20260415-v001,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,psoe,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,vox,1,estimada,congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,sumar,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,podemos,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,erc,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,junts,-1,documentada,congreso:leg15-s040-20240523-v004,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,bildu,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,pnv,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053,acuerdo A/B
+memoria-politicas-memoria-democratica,reducir,bng,-2,documentada,congreso:leg15-s019-20240206-v005|congreso:leg15-s040-20240523-v004|congreso:leg15-s169-20260326-v053,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,pp,-1,documentada,congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,psoe,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,vox,2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,sumar,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,podemos,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,erc,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,junts,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,bildu,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,pnv,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+memoria-politicas-memoria-democratica,derogar,bng,-2,documentada,congreso:leg15-s040-20240523-v004|congreso:leg15-s040-20240523-v015,acuerdo A/B
+territorial-competencias-estado,recentralizar,pp,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,psoe,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,vox,2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,sumar,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,podemos,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,erc,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,junts,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,bildu,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,pnv,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,recentralizar,bng,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003,acuerdo A/B
+territorial-competencias-estado,normas-comunes,pp,2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,psoe,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,vox,1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,"árbitro (A=2, B=0): Sí a currículos comunes, pero también a recuperar competencias educativas: coincide solo en parte con conservarlas."
+territorial-competencias-estado,normas-comunes,sumar,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,podemos,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,erc,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,junts,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,bildu,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,pnv,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,normas-comunes,bng,-1,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s066-20241010-v012,acuerdo A/B
+territorial-competencias-estado,mantener-actual,pp,1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=1, B=2): el más cercano a 0"
+territorial-competencias-estado,mantener-actual,psoe,0,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=0, B=1): el más cercano a 0"
+territorial-competencias-estado,mantener-actual,vox,0,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=-1, B=0): el más cercano a 0"
+territorial-competencias-estado,mantener-actual,sumar,0,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=-1, B=0): el más cercano a 0"
+territorial-competencias-estado,mantener-actual,podemos,0,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=-1, B=0): el más cercano a 0"
+territorial-competencias-estado,mantener-actual,erc,-1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mantener-actual,junts,-1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mantener-actual,bildu,-1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mantener-actual,pnv,-1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mantener-actual,bng,-1,estimada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mas-traspasos,pp,-1,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=-1, B=-2): el más cercano a 0"
+territorial-competencias-estado,mas-traspasos,psoe,-1,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s191-20260625-v023,"DUDOSO, revisar: árbitro (A=1, B=-1): Sí al AP-9, pero no a Cercanías valenciana, IMV catalán y velos; abstención en ferrocarril catalán. Predomina rechazo, posición mixta."
+territorial-competencias-estado,mas-traspasos,vox,-2,documentada,congreso:leg15-s066-20241010-v008|congreso:leg15-s103-20250326-v003|congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mas-traspasos,sumar,1,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=2, B=1): el más cercano a 0"
+territorial-competencias-estado,mas-traspasos,podemos,1,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=2, B=1): el más cercano a 0"
+territorial-competencias-estado,mas-traspasos,erc,2,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mas-traspasos,junts,2,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,acuerdo A/B
+territorial-competencias-estado,mas-traspasos,bildu,1,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=2, B=1): el más cercano a 0"
+territorial-competencias-estado,mas-traspasos,pnv,1,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=2, B=1): el más cercano a 0"
+territorial-competencias-estado,mas-traspasos,bng,1,documentada,congreso:leg15-s103-20250326-v007|congreso:leg15-s164-20260226-v011|congreso:leg15-s169-20260326-v019|congreso:leg15-s171-20260414-v001|congreso:leg15-s191-20260625-v023|congreso:leg15-s191-20260625-v024,"diferencia leve (A=2, B=1): el más cercano a 0"
+trabajo-jornada-laboral,mantener,pp,2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,psoe,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,vox,2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,sumar,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,podemos,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,erc,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,junts,1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-jornada-laboral,mantener,bildu,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,pnv,-1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,mantener,bng,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,pp,1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,psoe,-1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,vox,1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,sumar,-1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,podemos,-1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,erc,-1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,junts,1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,bildu,-1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,pnv,0,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-pactada,bng,-1,estimada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-37,pp,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-37,psoe,2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-37,vox,-2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-37,sumar,2,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-37,podemos,1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-jornada-laboral,reducir-ley-37,erc,1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-jornada-laboral,reducir-ley-37,junts,-1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,"diferencia leve (A=-2, B=-1): el más cercano a 0"
+trabajo-jornada-laboral,reducir-ley-37,bildu,1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-jornada-laboral,reducir-ley-37,pnv,1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,"diferencia leve (A=2, B=1): el más cercano a 0"
+trabajo-jornada-laboral,reducir-ley-37,bng,1,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s058-20240911-v010|congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,"diferencia leve (A=1, B=2): el más cercano a 0"
+trabajo-jornada-laboral,reducir-ley-35,pp,-2,documentada,congreso:leg15-s130-20250910-v010|congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,psoe,2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,vox,-2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,sumar,2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,podemos,2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,erc,2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,junts,-2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,bildu,2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B
+trabajo-jornada-laboral,reducir-ley-35,pnv,0,documentada,congreso:leg15-s023-20240222-v002|congreso:leg15-s137-20251014-v001,"diferencia leve (A=0, B=1): el más cercano a 0"
+trabajo-jornada-laboral,reducir-ley-35,bng,2,documentada,congreso:leg15-s137-20251014-v001,acuerdo A/B

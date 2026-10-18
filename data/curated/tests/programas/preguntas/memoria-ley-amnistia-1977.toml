@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: ERC y BNG proponen derogar la Ley de Amnistía de 1977; el PNV plantea reformas legislativas para allanar el acceso de las víctimas del franquismo a la justicia; PSOE y Sumar proponen desarrollar la Ley de Memoria Democrática; PP y Vox proponen derogar la legislación de memoria y aprobar una norma de reconciliación o una Ley de Concordia.
+
+id = "memoria-ley-amnistia-1977"
+tema = "memoria"
+texto = "¿Qué debería hacerse con la Ley de Amnistía de 1977 y con la legislación de memoria en lo relativo a los hechos de la Guerra Civil y el franquismo?"
+contexto = "La Ley de Amnistía se aprobó en 1977. ERC, BNG y PNV sostienen que, junto con la prescripción, ha condicionado la actuación de los tribunales ante las denuncias de víctimas del franquismo. PSOE y Sumar proponen desarrollar la Ley de Memoria Democrática de 2022, mientras que PP y Vox proponen derogarla y sustituirla por una norma de reconciliación o concordia."
+propuestas = ["erc-memoria-1", "bng-memoria-1", "pnv-memoria-2", "psoe-memoria-1", "sumar-memoria-1", "pp-memoria-1", "vox-memoria-1", "vox-memoria-2"]
+
+[[respuestas]]
+id = "derogar-amnistia"
+texto = "Derogar la Ley de Amnistía de 1977 y reconocer que los crímenes del franquismo no prescriben."
+
+[[respuestas]]
+id = "mantener-y-reformar"
+texto = "Mantener la Ley de Amnistía de 1977 y reformar otras leyes para facilitar el acceso de las víctimas a la justicia."
+
+[[respuestas]]
+id = "mantener-y-desarrollar"
+texto = "Mantener la Ley de Amnistía de 1977 y desarrollar por completo la Ley de Memoria Democrática de 2022."
+
+[[respuestas]]
+id = "mantener-y-sustituir"
+texto = "Mantener la Ley de Amnistía de 1977 y sustituir la legislación de memoria por una norma de reconciliación."

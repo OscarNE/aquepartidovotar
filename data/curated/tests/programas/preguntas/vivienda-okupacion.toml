@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP plantea desalojos en 24 horas y PSOE garantizar el desalojo en 48 horas en toda ocupación ilegal (Vox propone tolerancia cero con reformas penales y procesales); Junts limita el desalojo cautelar en 48 horas a ocupaciones que perturben la convivencia o sean delincuenciales, atendiendo la vulnerabilidad; Sumar plantea obligaciones de vivienda alternativa por parte de las administraciones frente a los desahucios.
+
+id = "vivienda-okupacion"
+tema = "vivienda"
+texto = "¿Cómo debería actuar la ley cuando una vivienda es ocupada sin permiso de su propietario?"
+contexto = "Los programas difieren en los plazos de desalojo, en si distinguen según el tipo de ocupación y en el papel que dan a las administraciones y a la situación de los ocupantes."
+propuestas = ["pp-vivienda-5", "psoe-vivienda-8", "vox-vivienda-1", "junts-vivienda-4", "sumar-vivienda-8"]
+
+[[respuestas]]
+id = "desalojo-rapido-general"
+texto = "Desalojo en un plazo máximo de 24 a 48 horas en todos los casos de ocupación ilegal, sea cual sea el caso."
+
+[[respuestas]]
+id = "desalojo-rapido-acotado"
+texto = "Desalojo cautelar en 48 horas solo si hay delito o perturbación de la convivencia, valorando la vulnerabilidad."
+
+[[respuestas]]
+id = "plazos-actuales-alojamiento"
+texto = "Plazos judiciales actuales y obligación de las administraciones de ofrecer alojamiento alternativo a los hogares vulnerables."

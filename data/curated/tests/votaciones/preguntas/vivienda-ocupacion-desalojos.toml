@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83).
+# Por qué: PP, Vox, Junts y PNV apoyaron endurecer la lucha contra la ocupación, el desalojo en 24-48 h y retirar la suspensión generalizada de desahucios; Bildu, ERC, Podemos y Sumar votaron no. El PSOE apoyó tramitar la ley de Junts pero votó no en las otras.
+
+id = "vivienda-ocupacion-desalojos"
+tema = "vivienda"
+texto = "Ante la ocupación de viviendas sin permiso del propietario, ¿qué prefieres?"
+contexto = "Agilizar los desalojos refuerza la posición del propietario, pero puede dejar sin alternativa a personas en situación de vulnerabilidad."
+votaciones = ["leg15-s093-20250219-v016", "leg15-s099-20250318-v001", "leg15-s169-20260326-v022", "leg15-s169-20260326-v047"]
+
+[[respuestas]]
+id = "desalojo-rapido"
+texto = "Permitir el desalojo en 24-48 horas y endurecer la ley contra la ocupación."
+
+[[respuestas]]
+id = "ley-urgente"
+texto = "Aprobar una ley con medidas urgentes contra la ocupación, sin fijar plazos tan cortos."
+
+[[respuestas]]
+id = "suspender-desahucios"
+texto = "Mantener la suspensión de desahucios a familias vulnerables y priorizar la solución social."
+
+[[respuestas]]
+id = "actual"
+texto = "Dejar la regulación como está, sin cambios en materia de ocupación."

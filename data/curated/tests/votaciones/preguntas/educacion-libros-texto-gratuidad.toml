@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sobre elevar a 100 millones la dotación a las comunidades, PP, Vox, BNG, Podemos y Junts votaron sí, mientras PSOE, Sumar, PNV y Bildu votaron no y ERC se abstuvo. Sobre el plan estatal de gratuidad con préstamo y reutilización, Bildu, ERC y Podemos votaron sí, PP y Vox no, y PSOE, Sumar, BNG, Junts y PNV se abstuvieron; sobre el acceso universal a materiales reutilizables, BNG también votó sí.
+
+id = "educacion-libros-texto-gratuidad"
+tema = "educacion"
+texto = "¿Cómo debería afrontarse el coste de libros de texto y material escolar?"
+contexto = "Las familias asumen parte de estos gastos y la gestión de las ayudas corresponde a las comunidades autónomas. En el Congreso se han debatido propuestas que van desde aumentar la financiación estatal a las comunidades hasta crear un plan estatal de gratuidad."
+votaciones = ["leg15-s130-20250910-v001", "leg15-s198-20260916-v008", "leg15-s198-20260916-v009"]
+
+[[respuestas]]
+id = "plan-gratuidad"
+texto = "Un plan estatal que dé libros y material gratis a todo el alumnado."
+
+[[respuestas]]
+id = "mas-fondos-ccaa"
+texto = "Más fondos estatales a las comunidades, que siguen gestionando las ayudas."
+
+[[respuestas]]
+id = "ayudas-por-renta"
+texto = "Ayudas solo para las familias con menor renta."
+
+[[respuestas]]
+id = "sin-cambios"
+texto = "Mantener la financiación y el reparto de funciones actuales."

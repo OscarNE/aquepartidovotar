@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Captura la división sobre ajustar el SMI al coste de vida de cada territorio: Bildu, ERC, Junts y PNV votaron a favor, mientras que BNG, Podemos, PP, PSOE, Sumar y Vox votaron en contra.
+
+id = "trabajo-salario-minimo-territorial"
+tema = "trabajo"
+texto = "¿Cómo debería fijarse el salario mínimo: con la misma cuantía en toda España o teniendo en cuenta el coste de vida de cada territorio?"
+contexto = "Hoy el salario mínimo interprofesional es una única cuantía estatal. Quienes proponen ajustarlo por territorio señalan que los precios de bienes y servicios esenciales varían entre comunidades. Quienes defienden una cuantía única destacan que garantiza la misma protección mínima a todos los trabajadores con independencia de dónde vivan."
+votaciones = ["leg15-s169-20260326-v025"]
+
+[[respuestas]]
+id = "unico"
+texto = "Una única cuantía para todo el Estado, sin diferencias entre territorios."
+
+[[respuestas]]
+id = "suelo-estatal-ampliable"
+texto = "Una cuantía estatal común que pueda superarse en los territorios donde la vida es más cara."
+
+[[respuestas]]
+id = "propio-por-territorio"
+texto = "Una cuantía distinta en cada territorio, fijada según su coste de vida."

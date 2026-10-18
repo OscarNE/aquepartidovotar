@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox propone derogar la ley trans de 2023; el PP aprobar una nueva ley de derechos de las personas transexuales, nacida del diálogo y legislando con prudencia; Sumar darle cumplimiento efectivo; ERC ampliar el reconocimiento legal a las personas no binarias y a los menores trans de menos de doce años.
+
+id = "lgtbi-ley-trans"
+tema = "lgtbi"
+texto = "¿Qué debería hacerse con la ley estatal de 2023 sobre los derechos de las personas trans (Ley 4/2023)?"
+contexto = "La ley de 2023 para la igualdad real y efectiva de las personas trans (Ley 4/2023) es la norma estatal vigente sobre sus derechos. Los partidos defienden opciones distintas: eliminarla, sustituirla por otra norma, aplicarla tal como está o ampliar los supuestos que reconoce, como el de las personas no binarias o el de los menores trans."
+propuestas = ["vox-lgtbi-2", "pp-lgtbi-1", "pp-lgtbi-2", "sumar-lgtbi-1", "erc-lgtbi-2", "erc-lgtbi-3"]
+
+[[respuestas]]
+id = "derogar"
+texto = "Derogarla sin aprobar otra ley que la sustituya"
+
+[[respuestas]]
+id = "sustituir"
+texto = "Derogarla y aprobar otra ley, tras dialogar con los sectores afectados"
+
+[[respuestas]]
+id = "mantener-aplicar"
+texto = "Mantenerla como está y asegurar que se cumpla de forma efectiva"
+
+[[respuestas]]
+id = "ampliar"
+texto = "Mantenerla y ampliar a más personas el reconocimiento que ofrece"

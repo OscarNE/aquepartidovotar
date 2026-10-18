@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83).
+# Por qué: Sumar, Podemos, PSOE, ERC, Bildu y BNG apoyaron reducir la jornada y las 35 horas; Vox y PP votaron en contra o se abstuvieron; Junts votó contra las 35 horas y a favor de devolver el proyecto de ley; PNV se abstuvo en las 35 horas.
+
+id = "trabajo-jornada-laboral"
+tema = "trabajo"
+texto = "¿Qué debería hacerse con la duración de la jornada laboral máxima legal?"
+contexto = "Reducir la jornada puede mejorar el tiempo libre de los trabajadores, pero algunas empresas señalan que aumenta sus costes."
+votaciones = ["leg15-s023-20240222-v002", "leg15-s058-20240911-v010", "leg15-s130-20250910-v010", "leg15-s137-20251014-v001"]
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener la jornada máxima actual tal como está."
+
+[[respuestas]]
+id = "reducir-pactada"
+texto = "Reducirla solo si se pacta en cada sector o empresa."
+
+[[respuestas]]
+id = "reducir-ley-37"
+texto = "Reducirla por ley, de forma moderada y sin bajar el salario."
+
+[[respuestas]]
+id = "reducir-ley-35"
+texto = "Reducirla por ley a 35 horas semanales sin bajar el salario."

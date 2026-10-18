@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sumar, BNG y Bildu proponen incorporar a la cartera pública prestaciones como salud bucodental, óptica o psicoterapia; el PSOE plantea incorporarlas de forma progresiva a más colectivos, empezando por los mayores de 75 años; el PP centra sus propuestas en reforzar la atención primaria sin añadir prestaciones; Vox propone excluir de la sanidad pública algunas intervenciones como cambio de sexo, aborto y eutanasia.
+
+id = "sanidad-cartera-copagos"
+tema = "sanidad"
+texto = "¿Qué alcance debería tener la cartera de servicios de la sanidad pública?"
+contexto = "La cartera de servicios es el conjunto de prestaciones que cubre la sanidad pública. Los programas difieren en si debe incluir prestaciones hoy poco o nada cubiertas, como la salud bucodental, la óptica o la psicoterapia, en si debe cambiar a un ritmo y para unos colectivos determinados, o en si debe mantenerse o reducirse."
+propuestas = ["sumar-sanidad-2", "bng-sanidad-4", "bildu-sanidad-4", "psoe-sanidad-8", "pp-sanidad-1", "vox-sanidad-6"]
+
+[[respuestas]]
+id = "ampliar-toda-poblacion"
+texto = "Ampliarla con prestaciones como dental, óptica o psicoterapia, para toda la población."
+
+[[respuestas]]
+id = "ampliar-gradual-colectivos"
+texto = "Ampliarla por fases, con esas prestaciones dirigidas primero a ciertos colectivos."
+
+[[respuestas]]
+id = "mantener-cartera"
+texto = "Mantenerla como está, sin añadir prestaciones y destinando los recursos a lo ya cubierto."
+
+[[respuestas]]
+id = "reducir-cartera"
+texto = "Reducirla, sacando de la cobertura pública algunas intervenciones que hoy incluye."

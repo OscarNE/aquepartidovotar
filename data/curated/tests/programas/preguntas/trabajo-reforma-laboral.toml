@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120).
+# Por qué: PSOE defiende mantener la reforma; Vox propone derogarla por no frenar la precariedad; ERC y BNG derogarla y recuperar la indemnización de 45 días; Sumar reforzar garantías frente al despido.
+
+id = "trabajo-reforma-laboral"
+tema = "trabajo"
+texto = "¿Qué debería hacerse con la reforma laboral vigente?"
+contexto = "La reforma laboral en vigor cambió las reglas de contratación y despido. Mantenerla da estabilidad normativa; cambiarla puede alterar el equilibrio entre empresas y trabajadores."
+propuestas = ["psoe-trabajo-2", "vox-trabajo-1", "erc-trabajo-1", "bng-trabajo-1", "sumar-trabajo-4"]
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla tal como está para evitar incertidumbre"
+
+[[respuestas]]
+id = "derogar-liberalizar"
+texto = "Derogarla y sustituirla por una regulación que dé más libertad a las empresas"
+
+[[respuestas]]
+id = "derogar-proteger"
+texto = "Derogarla íntegramente y reforzar la protección de los trabajadores"
+
+[[respuestas]]
+id = "reforzar"
+texto = "Mantenerla como base y reforzar las garantías frente al despido"

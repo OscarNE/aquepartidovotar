@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sumar, ERC y el BNG proponen cerrar los CIE, y el BNG añade acabar con las deportaciones. El PNV propone alternativas a la privación de libertad en los CIE y reformar su reglamento. El PP propone agilizar el cumplimiento de retornos y expulsiones, lo que apunta a mantener el sistema de retorno.
+
+id = "inmigracion-cie-internamiento"
+tema = "inmigracion"
+texto = "¿Qué debería hacerse con los centros de internamiento de extranjeros (CIE), donde se aloja a personas extranjeras sin permiso de residencia mientras se tramita su expulsión?"
+contexto = "Los CIE son centros donde, por decisión judicial, se retiene a personas extranjeras sin permiso de residencia durante un máximo de tiempo fijado por ley, mientras se tramita su expulsión de España."
+propuestas = ["sumar-inmigracion-2", "erc-inmigracion-3", "bng-inmigracion-2", "pnv-inmigracion-4", "pp-inmigracion-1"]
+
+[[respuestas]]
+id = "cerrar-cie"
+texto = "Cerrarlos todos y no crear otros centros que los sustituyan."
+
+[[respuestas]]
+id = "reformar-cie"
+texto = "Mantenerlos, pero reformando sus normas y evitando el internamiento cuando exista otra opción."
+
+[[respuestas]]
+id = "mantener-cie"
+texto = "Mantenerlos como parte del sistema de retorno y acelerar la ejecución de las expulsiones."

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox votaron a favor de extender la vida útil de las nucleares y de tramitar una ley que garantice su papel (Vox además pidió planificar nuevas), mientras PSOE, Sumar, Podemos, Bildu, BNG y PNV votaron en contra; ERC y Junts se abstuvieron en alguna votación.
+
+id = "medio_ambiente-nuclear-futuro"
+tema = "medio_ambiente"
+texto = "¿Qué debería hacer España con el calendario de cierre de sus centrales nucleares?"
+contexto = "España tiene un calendario previsto para el cierre de sus centrales nucleares. Quienes defienden mantenerlo señalan cuestiones como los residuos, la seguridad y el impulso a otras fuentes de energía; quienes defienden retrasarlo o revertirlo apuntan a la estabilidad del suministro y a la descarbonización. ¿Qué postura se acerca más a la tuya?"
+votaciones = ["leg15-s091-20250212-v001", "leg15-s119-20250617-v001", "leg15-s111-20250514-v006", "leg15-s118-20250612-v009"]
+
+[[respuestas]]
+id = "mantener-calendario"
+texto = "Mantener el calendario de cierre actual y no ampliar la vida útil de ninguna central."
+
+[[respuestas]]
+id = "prorrogar-algunas"
+texto = "Prorrogar solo algunas centrales, según informes técnicos, y cerrar el resto."
+
+[[respuestas]]
+id = "prorrogar-todas"
+texto = "Prorrogar la vida útil de todas las centrales existentes, sin construir nuevas."
+
+[[respuestas]]
+id = "prorrogar-y-nuevas"
+texto = "Prorrogar las centrales existentes y planificar la construcción de otras nuevas."

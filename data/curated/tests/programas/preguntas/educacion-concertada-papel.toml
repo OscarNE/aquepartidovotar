@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: BNG propone suprimir progresivamente los conciertos; Sumar, revisarlos para que la concertada sea subsidiaria de la pública y suprimir los que discriminen o seleccionen; PSOE, actualizar los módulos de los centros concertados para combatir la segregación; PP defiende la libertad de elegir entre centros públicos, privados o concertados, y Vox propone un cheque escolar para la libre elección de centro.
+
+id = "educacion-concertada-papel"
+tema = "educacion"
+texto = "¿Qué papel debería tener la financiación pública de los centros concertados en el sistema educativo?"
+contexto = "Los centros concertados son de titularidad privada y reciben fondos públicos mediante conciertos con las administraciones educativas. Los partidos difieren en si esos conciertos deben suprimirse, limitarse, mantenerse o sustituirse por otras fórmulas de financiación."
+propuestas = ["bng-educacion-2", "sumar-educacion-2", "psoe-educacion-3", "pp-educacion-3", "vox-educacion-5"]
+
+[[respuestas]]
+id = "suprimir"
+texto = "Suprimir gradualmente los conciertos, de modo que la financiación pública se dedique solo a centros públicos."
+
+[[respuestas]]
+id = "complementaria"
+texto = "Limitar los conciertos a lo necesario para completar la oferta pública y retirarlos a los centros que seleccionen al alumnado."
+
+[[respuestas]]
+id = "mantener-actualizar"
+texto = "Mantener los conciertos existentes y actualizar la financiación que reciben los centros concertados."
+
+[[respuestas]]
+id = "cheque-eleccion"
+texto = "Ampliar la elección de centro de las familias, con financiación pública vinculada al alumno, por ejemplo mediante cheque escolar."

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Bildu, ERC y BNG proponen recuperar la indemnización de 45 días por año trabajado; Junts (mochila austríaca con nuevo sistema de indemnizaciones) y el PP (cuentas individuales portables) apuestan por fondos individuales del trabajador; Sumar propone garantías frente al despido con un sistema restaurativo y disuasorio; el PSOE defiende no derogar las reformas laborales en marcha.
+
+id = "trabajo-despido-mochila"
+tema = "trabajo"
+texto = "¿Qué modelo debería seguir la protección económica de los trabajadores frente al despido?"
+contexto = "Los programas electorales plantean opciones distintas sobre cómo compensar a quien pierde su empleo: cambiar la cuantía de la indemnización, crear fondos individuales, reforzar las garantías frente al despido o mantener la regulación actual."
+propuestas = ["bildu-trabajo-1", "erc-trabajo-1", "bng-trabajo-1", "junts-trabajo-2", "pp-trabajo-3", "sumar-trabajo-4", "psoe-trabajo-2"]
+
+[[respuestas]]
+id = "indemnizacion-45-dias"
+texto = "Recuperar por ley una indemnización de 45 días de salario por año trabajado, con salarios de tramitación"
+
+[[respuestas]]
+id = "fondo-individual"
+texto = "Crear un fondo individual por trabajador, nutrido por la empresa, que se conserve al cambiar de empleo"
+
+[[respuestas]]
+id = "causa-y-readmision"
+texto = "Reforzar las garantías frente al despido, con readmisión o indemnización adicional si no hay causa"
+
+[[respuestas]]
+id = "mantener-regulacion"
+texto = "Mantener la regulación laboral vigente y no derogar las reformas ya aprobadas"

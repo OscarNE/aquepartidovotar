@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Recoge cuatro enfoques sobre el IRPF: Vox propone un tipo único reducido (15% hasta 70.000 euros); el PP corrige el efecto de la inflación en la tarifa; el PSOE mejora los incentivos por hijo y dependencia; Sumar y ERC suben la tributación de las rentas altas y del capital, y el BNG grava más el capital y menos el trabajo.
+
+id = "economia-irpf-modelo"
+tema = "economia"
+texto = "¿Cuál de estos cambios en el IRPF, el impuesto que pagan las personas según sus ingresos, debería tener prioridad?"
+contexto = "El IRPF se calcula sobre los ingresos anuales de cada persona. El porcentaje que se paga aumenta por escalones de renta y puede ser distinto si los ingresos vienen del trabajo o de inversiones y ahorros. Los partidos plantean cambios distintos."
+propuestas = ["vox-economia-1", "pp-economia-1", "psoe-economia-6", "sumar-economia-3", "erc-economia-3", "bng-economia-2"]
+
+[[respuestas]]
+id = "porcentaje-unico"
+texto = "Aplicar a casi todas las rentas un mismo porcentaje, en lugar de escalones de renta."
+
+[[respuestas]]
+id = "actualizar-inflacion"
+texto = "Actualizar los escalones de renta con la inflación, para que la subida de precios no eleve el pago."
+
+[[respuestas]]
+id = "ayudas-familia"
+texto = "Aumentar las deducciones para quienes tienen hijos o personas dependientes a su cargo."
+
+[[respuestas]]
+id = "mas-rentas-altas"
+texto = "Aumentar el porcentaje que pagan las rentas más altas y las procedentes de inversiones."

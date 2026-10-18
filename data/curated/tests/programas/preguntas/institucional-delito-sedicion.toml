@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: El PP propone recuperar el delito de sedición y la malversación anteriores a la reforma de 2022; Vox propone prohibir los indultos por delitos contra la integridad territorial; Junts plantea la amnistía para todos los represaliados como solución al conflicto.
+
+id = "institucional-delito-sedicion"
+tema = "institucional"
+texto = "¿Qué debería hacer el Estado respecto al Código Penal y a las personas procesadas o condenadas por los hechos de otoño de 2017 en Cataluña?"
+contexto = "Tras esos hechos hubo condenas, indultos y en 2022 una reforma del Código Penal que modificó los delitos de sedición y malversación. Los partidos proponen soluciones distintas."
+propuestas = ["pp-institucional-7", "vox-institucional-3", "junts-institucional-7"]
+
+[[respuestas]]
+id = "endurecer-codigo"
+texto = "Restablecer el delito de sedición y la malversación tal como estaban antes de la reforma de 2022."
+
+[[respuestas]]
+id = "limitar-indultos"
+texto = "Mantener el Código Penal actual y prohibir por ley los indultos en delitos contra la integridad territorial."
+
+[[respuestas]]
+id = "mantener-actual"
+texto = "Mantener el Código Penal actual y la situación de los condenados, sin nuevas leyes ni limitaciones a los indultos."
+
+[[respuestas]]
+id = "amnistia"
+texto = "Aprobar una ley de amnistía para todas las personas procesadas o condenadas por esos hechos."
