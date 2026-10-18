@@ -1,6 +1,24 @@
 import { useEffect, useMemo, useState } from 'react'
 
-export type QuizMode = 'quick' | 'advanced'
+export type TestId = 'votaciones' | 'programas'
+export type QuizLength = 10 | 30 | 50
+
+export const TESTS: { id: TestId; title: string; shortTitle: string; description: string }[] = [
+  {
+    id: 'votaciones',
+    title: 'Según lo que han votado',
+    shortTitle: 'Votaciones',
+    description: 'Lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).',
+  },
+  {
+    id: 'programas',
+    title: 'Según sus programas',
+    shortTitle: 'Programas',
+    description: 'Lo que propone cada partido en su programa para las generales de 2023. Podemos no aparece: no tuvo programa propio.',
+  },
+]
+
+export const QUIZ_LENGTHS: QuizLength[] = [10, 30, 50]
 
 type Party = {
   id: string
@@ -22,6 +40,7 @@ type Question = {
   prompt: string
   context?: string
   answers: QuizAnswer[]
+  level?: number
 }
 
 type QuizData = {
@@ -29,6 +48,12 @@ type QuizData = {
     title: string
     version: string
     status: 'dummy-data' | 'draft' | 'published' | string
+    test?: {
+      id: string
+      title: string
+      description: string
+      levels: number[]
+    }
   }
   scoring: {
     minEffect: number
@@ -39,15 +64,6 @@ type QuizData = {
 }
 
 type AnswerMap = Record<string, string>
-
-function quickSelection(questions: Question[], limit = 10) {
-  if (questions.length <= limit) return questions
-
-  return Array.from({ length: limit }, (_, index) => {
-    const position = Math.round((index * (questions.length - 1)) / (limit - 1))
-    return questions[position]
-  })
-}
 
 function calculateResults(data: QuizData, questions: Question[], answers: AnswerMap) {
   const maximum = questions.length * Math.max(
@@ -76,7 +92,11 @@ function datasetLabel(data: QuizData) {
   return 'Datos alfa en revisión'
 }
 
-export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () => void }) {
+export function QuizExperience({ test, length, onExit }: {
+  test: TestId
+  length: QuizLength
+  onExit: () => void
+}) {
   const [data, setData] = useState<QuizData | null>(null)
   const [loadError, setLoadError] = useState(false)
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -86,19 +106,17 @@ export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () =>
   const [debugEnabled, setDebugEnabled] = useState(false)
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/quiz.json`)
+    fetch(`${import.meta.env.BASE_URL}data/quiz-${test}.json`)
       .then((response) => {
         if (!response.ok) throw new Error('Quiz data could not be loaded')
         return response.json() as Promise<QuizData>
       })
       .then(setData)
       .catch(() => setLoadError(true))
-  }, [])
+  }, [test])
 
-  const questions = useMemo(() => {
-    if (!data) return []
-    return mode === 'quick' ? quickSelection(data.questions) : data.questions
-  }, [data, mode])
+  // The file order already spreads topics, so a length N is the first N questions.
+  const questions = useMemo(() => (data ? data.questions.slice(0, length) : []), [data, length])
 
   const results = useMemo(
     () => (data ? calculateResults(data, questions, answers) : []),
@@ -109,7 +127,7 @@ export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () =>
     return (
       <div className="quiz-card quiz-state" role="alert">
         <strong>No se ha podido cargar el cuestionario.</strong>
-        <span>Comprueba que <code>public/data/quiz.json</code> contiene datos válidos.</span>
+        <span>Comprueba que <code>public/data/quiz-{test}.json</code> contiene datos válidos.</span>
         <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
       </div>
     )
@@ -136,7 +154,7 @@ export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () =>
     return (
       <section className="quiz-card result-card" aria-live="polite">
         <div className="quiz-meta">
-          <span>Resultado orientativo</span>
+          <span>Resultado orientativo · {data.metadata.test?.title ?? test}</span>
           <span>{datasetLabel(data)}</span>
         </div>
         <div className="result-heading">

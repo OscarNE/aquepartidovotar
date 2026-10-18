@@ -50,6 +50,12 @@ h1, h2, p { margin-top: 0; }
 .picker-heading p { margin-bottom: 5px; color: var(--accent); text-transform: uppercase; letter-spacing: .1em; font-size: 9px; font-weight: 750; }
 .picker-heading h2 { margin: 0; font-size: 23px; letter-spacing: -.04em; }
 .picker-number { color: #bca096; font-size: 10px; }
+.source-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: 18px; padding: 4px; background: rgba(255,255,255,.08); border-radius: 6px; }
+.source-switch button { padding: 9px 10px; color: #ceb7ae; background: transparent; border: 0; border-radius: 4px; font-size: 12px; font-weight: 700; cursor: pointer; transition: color .2s ease, background .2s ease; }
+.source-switch button:hover { color: white; }
+.source-switch button[aria-checked="true"] { color: var(--ink); background: white; }
+.source-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.source-description { min-height: 3em; margin: 11px 0 0; padding-bottom: 6px; color: #ceb7ae; font-size: 11px; line-height: 1.45; border-bottom: 1px solid rgba(255,255,255,.2); }
 .test-option { width: 100%; min-height: 83px; display: grid; grid-template-columns: 30px 1fr auto; gap: 12px; align-items: center; padding: 17px 0; color: white; background: transparent; border: 0; border-bottom: 1px solid rgba(255,255,255,.2); text-align: left; cursor: pointer; }
 .test-option:not(.unavailable):hover .option-action { color: var(--accent); }
 .test-option.featured { min-height: 96px; }

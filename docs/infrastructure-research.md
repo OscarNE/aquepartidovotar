@@ -11,8 +11,8 @@ el test y consultar su afinidad.
 
 ## Punto de partida del repositorio
 
-La web usa React, TypeScript y Vite, carga `public/data/quiz.json` y calcula la
-afinidad en el navegador. El pipeline Python genera ese fichero desde los datos
+La web usa React, TypeScript y Vite, carga `public/data/quiz-<test>.json` (uno por test) y
+calcula la afinidad en el navegador. El pipeline Python genera esos ficheros desde los datos
 revisados. Su funcionamiento y las reglas de revisión están en
 [Arquitectura de datos](data-architecture.md).
 

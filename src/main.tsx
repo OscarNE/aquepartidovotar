@@ -1,6 +1,6 @@
 import { StrictMode, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { QuizExperience, type QuizMode } from './Quiz'
+import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
 
 function Brand() {
@@ -12,7 +12,18 @@ function Brand() {
   )
 }
 
-function Landing({ onStart }: { onStart: (mode: QuizMode) => void }) {
+const LENGTH_COPY: Record<QuizLength, { title: string; description: string; action: string }> = {
+  10: { title: 'Test rápido', description: 'Una selección diversa de 10 preguntas.', action: 'Empezar' },
+  30: { title: 'Test medio', description: '30 preguntas: más temas y más matices.', action: 'Abrir' },
+  50: { title: 'Test completo', description: 'Las 50 preguntas del test.', action: 'Abrir' },
+}
+
+type QuizChoice = { test: TestId; length: QuizLength }
+
+function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
+  const [test, setTest] = useState<TestId>('votaciones')
+  const selectedTest = TESTS.find((item) => item.id === test) ?? TESTS[0]
+
   return (
     <div className="landing-page">
       <header className="site-header">
@@ -29,7 +40,7 @@ function Landing({ onStart }: { onStart: (mode: QuizMode) => void }) {
               Responde sobre políticas concretas y compara tus prioridades con posiciones
               documentadas de los partidos.
             </p>
-            <button className="primary-cta" type="button" onClick={() => onStart('quick')}>
+            <button className="primary-cta" type="button" onClick={() => onStart({ test, length: 10 })}>
               <span>Empezar test rápido</span>
               <small>10 preguntas · unos 3 minutos</small>
               <b aria-hidden="true">→</b>
@@ -45,37 +56,41 @@ function Landing({ onStart }: { onStart: (mode: QuizMode) => void }) {
             <div className="picker-heading">
               <div>
                 <p>Elige tu recorrido</p>
-                <h2 id="test-picker-title">Tres formas de comparar.</h2>
+                <h2 id="test-picker-title">Dos fuentes, tres longitudes.</h2>
               </div>
               <span className="picker-number">01—03</span>
             </div>
 
-            <button className="test-option featured" type="button" onClick={() => onStart('quick')}>
-              <span className="option-number">01</span>
-              <span className="option-copy">
-                <strong>Test rápido</strong>
-                <small>Una selección diversa de 10 preguntas.</small>
-              </span>
-              <span className="option-action">Empezar <b aria-hidden="true">↗</b></span>
-            </button>
-
-            <button className="test-option" type="button" onClick={() => onStart('advanced')}>
-              <span className="option-number">02</span>
-              <span className="option-copy">
-                <strong>Test avanzado</strong>
-                <small>Todas las preguntas y más matices.</small>
-              </span>
-              <span className="option-action">Abrir <b aria-hidden="true">↗</b></span>
-            </button>
-
-            <div className="test-option unavailable" aria-disabled="true">
-              <span className="option-number">03</span>
-              <span className="option-copy">
-                <strong>Voto parlamentario</strong>
-                <small>Vota iniciativas reales y compara el resultado.</small>
-              </span>
-              <span className="coming-soon">Próximamente</span>
+            <div className="source-switch" role="radiogroup" aria-label="Con qué comparar tus respuestas">
+              {TESTS.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={item.id === test}
+                  onClick={() => setTest(item.id)}
+                >
+                  {item.title}
+                </button>
+              ))}
             </div>
+            <p className="source-description">{selectedTest.description}</p>
+
+            {QUIZ_LENGTHS.map((length, index) => (
+              <button
+                className={index === 0 ? 'test-option featured' : 'test-option'}
+                key={length}
+                type="button"
+                onClick={() => onStart({ test, length })}
+              >
+                <span className="option-number">{String(index + 1).padStart(2, '0')}</span>
+                <span className="option-copy">
+                  <strong>{LENGTH_COPY[length].title}</strong>
+                  <small>{LENGTH_COPY[length].description}</small>
+                </span>
+                <span className="option-action">{LENGTH_COPY[length].action} <b aria-hidden="true">↗</b></span>
+              </button>
+            ))}
           </aside>
         </section>
 
@@ -95,26 +110,33 @@ function Landing({ onStart }: { onStart: (mode: QuizMode) => void }) {
 }
 
 function App() {
-  const [activeMode, setActiveMode] = useState<QuizMode | null>(null)
+  const [choice, setChoice] = useState<QuizChoice | null>(null)
 
-  if (activeMode) {
+  if (choice) {
+    const test = TESTS.find((item) => item.id === choice.test) ?? TESTS[0]
+
     return (
       <div className="quiz-page">
         <header className="quiz-header">
-          <button type="button" className="back-button" onClick={() => setActiveMode(null)}>
+          <button type="button" className="back-button" onClick={() => setChoice(null)}>
             <span aria-hidden="true">←</span> Salir del test
           </button>
           <Brand />
-          <span className="mode-badge">{activeMode === 'quick' ? 'Test rápido' : 'Test avanzado'}</span>
+          <span className="mode-badge">{test.shortTitle} · {choice.length}</span>
         </header>
         <main className="quiz-main">
-          <QuizExperience mode={activeMode} onExit={() => setActiveMode(null)} />
+          <QuizExperience
+            key={`${choice.test}-${choice.length}`}
+            test={choice.test}
+            length={choice.length}
+            onExit={() => setChoice(null)}
+          />
         </main>
       </div>
     )
   }
 
-  return <Landing onStart={setActiveMode} />
+  return <Landing onStart={setChoice} />
 }
 
 createRoot(document.getElementById('root')!).render(
