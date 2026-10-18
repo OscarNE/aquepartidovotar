@@ -21,7 +21,7 @@ const LENGTH_COPY: Record<QuizLength, { title: string; description: string; acti
 type QuizChoice = { test: TestId; length: QuizLength }
 
 function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
-  const [test, setTest] = useState<TestId>('votaciones')
+  const [test, setTest] = useState<TestId>('programas')
   const selectedTest = TESTS.find((item) => item.id === test) ?? TESTS[0]
 
   return (
@@ -37,11 +37,11 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
             <p className="eyebrow"><span /> Decide con más contexto</p>
             <h1>¿Qué partido está más cerca de tus ideas?</h1>
             <p className="hero-lede">
-              Responde sobre políticas concretas y compara tus prioridades con posiciones
-              documentadas de los partidos.
+              Tus ideas, punto de partida. Compara lo que te importa con las propuestas
+              de los partidos, a tu ritmo.
             </p>
             <button className="primary-cta" type="button" onClick={() => onStart({ test, length: 10 })}>
-              <span>Empezar test rápido</span>
+              <span>{test === 'programas' ? 'Comparar con los programas' : 'Comparar con las votaciones'}</span>
               <small>10 preguntas · unos 3 minutos</small>
               <b aria-hidden="true">→</b>
             </button>
@@ -55,10 +55,10 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           <aside className="test-picker" aria-labelledby="test-picker-title">
             <div className="picker-heading">
               <div>
-                <p>Elige tu recorrido</p>
-                <h2 id="test-picker-title">Dos fuentes, tres longitudes.</h2>
+                <p>Un momento para tus ideas</p>
+                <h2 id="test-picker-title">¿Por dónde empezamos?</h2>
               </div>
-              <span className="picker-number">01—03</span>
+              <span className="picker-number" aria-hidden="true">↗</span>
             </div>
 
             <div className="source-switch" role="radiogroup" aria-label="Con qué comparar tus respuestas">
@@ -68,13 +68,15 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
                   type="button"
                   role="radio"
                   aria-checked={item.id === test}
+                  className={`source-choice source-${item.id}`}
                   onClick={() => setTest(item.id)}
                 >
-                  {item.title}
+                  <span>{item.title}</span>
+                  <small>{item.id === 'programas' ? 'Lo que proponen' : 'Otra mirada · Congreso'}</small>
                 </button>
               ))}
             </div>
-            <p className="source-description">{selectedTest.description}</p>
+            <p className="source-description" key={test}>{selectedTest.description}</p>
 
             {QUIZ_LENGTHS.map((length, index) => (
               <button

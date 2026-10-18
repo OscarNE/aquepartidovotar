@@ -5,16 +5,16 @@ export type QuizLength = 10 | 30 | 50
 
 export const TESTS: { id: TestId; title: string; shortTitle: string; description: string }[] = [
   {
-    id: 'votaciones',
-    title: 'Según lo que han votado',
-    shortTitle: 'Votaciones',
-    description: 'Lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).',
-  },
-  {
     id: 'programas',
     title: 'Según sus programas',
     shortTitle: 'Programas',
     description: 'Lo que propone cada partido en su programa para las generales de 2023. Podemos no aparece: no tuvo programa propio.',
+  },
+  {
+    id: 'votaciones',
+    title: 'Según lo que han votado',
+    shortTitle: 'Votaciones',
+    description: 'Lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).',
   },
 ]
 
@@ -127,7 +127,7 @@ export function QuizExperience({ test, length, onExit }: {
     return (
       <div className="quiz-card quiz-state" role="alert">
         <strong>No se ha podido cargar el cuestionario.</strong>
-        <span>Comprueba que <code>public/data/quiz-{test}.json</code> contiene datos válidos.</span>
+        <span>Vuelve al inicio e inténtalo de nuevo en unos momentos.</span>
         <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
       </div>
     )
@@ -211,7 +211,7 @@ export function QuizExperience({ test, length, onExit }: {
         <span style={{ width: `${progress}%` }} />
       </div>
 
-      <div className="question-copy">
+      <div className="question-copy" key={`question-${question.id}`}>
         <h1>{question.prompt}</h1>
         {question.context && <p>{question.context}</p>}
       </div>
@@ -227,7 +227,7 @@ export function QuizExperience({ test, length, onExit }: {
         </label>
       )}
 
-      <div className="answer-list" role="radiogroup" aria-label="Elige una respuesta">
+      <div className="answer-list" key={`answers-${question.id}`} role="radiogroup" aria-label="Elige una respuesta">
         {question.answers.map((answer, index) => (
           <button
             className={selectedAnswer === answer.id ? 'answer selected' : 'answer'}
