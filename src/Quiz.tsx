@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 
+export type QuizMode = 'quick' | 'advanced'
+
 type Party = {
   id: string
   name: string
@@ -26,7 +28,7 @@ type QuizData = {
   metadata: {
     title: string
     version: string
-    status: string
+    status: 'dummy-data' | 'draft' | 'published' | string
   }
   scoring: {
     minEffect: number
@@ -38,15 +40,24 @@ type QuizData = {
 
 type AnswerMap = Record<string, string>
 
-function calculateResults(data: QuizData, answers: AnswerMap) {
-  const maximum = data.questions.length * Math.max(
+function quickSelection(questions: Question[], limit = 10) {
+  if (questions.length <= limit) return questions
+
+  return Array.from({ length: limit }, (_, index) => {
+    const position = Math.round((index * (questions.length - 1)) / (limit - 1))
+    return questions[position]
+  })
+}
+
+function calculateResults(data: QuizData, questions: Question[], answers: AnswerMap) {
+  const maximum = questions.length * Math.max(
     Math.abs(data.scoring.minEffect),
     Math.abs(data.scoring.maxEffect),
   )
 
   return data.parties
     .map((party) => {
-      const rawScore = data.questions.reduce((total, question) => {
+      const rawScore = questions.reduce((total, question) => {
         const answer = question.answers.find((item) => item.id === answers[question.id])
         return total + (answer?.effects[party.id] ?? 0)
       }, 0)
@@ -59,12 +70,20 @@ function calculateResults(data: QuizData, answers: AnswerMap) {
     .sort((a, b) => b.rawScore - a.rawScore)
 }
 
-export function QuizExperience() {
+function datasetLabel(data: QuizData) {
+  if (data.metadata.status === 'published') return `Versión ${data.metadata.version}`
+  if (data.metadata.status === 'dummy-data') return 'Datos de demostración'
+  return 'Datos alfa en revisión'
+}
+
+export function QuizExperience({ mode, onExit }: { mode: QuizMode; onExit: () => void }) {
   const [data, setData] = useState<QuizData | null>(null)
   const [loadError, setLoadError] = useState(false)
   const [currentIndex, setCurrentIndex] = useState(0)
   const [answers, setAnswers] = useState<AnswerMap>({})
   const [finished, setFinished] = useState(false)
+  const [showAllResults, setShowAllResults] = useState(false)
+  const [debugEnabled, setDebugEnabled] = useState(false)
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/quiz.json`)
@@ -76,54 +95,64 @@ export function QuizExperience() {
       .catch(() => setLoadError(true))
   }, [])
 
+  const questions = useMemo(() => {
+    if (!data) return []
+    return mode === 'quick' ? quickSelection(data.questions) : data.questions
+  }, [data, mode])
+
   const results = useMemo(
-    () => (data ? calculateResults(data, answers) : []),
-    [data, answers],
+    () => (data ? calculateResults(data, questions, answers) : []),
+    [data, questions, answers],
   )
 
   if (loadError) {
     return (
-      <div className="question-card quiz-state" role="alert">
+      <div className="quiz-card quiz-state" role="alert">
         <strong>No se ha podido cargar el cuestionario.</strong>
-        <span>Comprueba que el archivo <code>public/data/quiz.json</code> existe y contiene JSON válido.</span>
+        <span>Comprueba que <code>public/data/quiz.json</code> contiene datos válidos.</span>
+        <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
       </div>
     )
   }
 
-  if (!data) {
-    return <div className="question-card quiz-state" aria-live="polite">Cargando cuestionario…</div>
+  if (!data || questions.length === 0) {
+    return <div className="quiz-card quiz-state" aria-live="polite">Cargando cuestionario…</div>
   }
 
-  const question = data.questions[currentIndex]
+  const question = questions[currentIndex]
   const selectedAnswer = answers[question.id]
-  const progress = ((currentIndex + 1) / data.questions.length) * 100
+  const progress = ((currentIndex + 1) / questions.length) * 100
 
   const restart = () => {
     setAnswers({})
     setCurrentIndex(0)
     setFinished(false)
+    setShowAllResults(false)
   }
 
   if (finished) {
+    const visibleResults = showAllResults ? results : results.slice(0, 5)
+
     return (
-      <div className="question-card quiz-results" aria-live="polite">
-        <div className="question-meta">
-          <span>Resultado de demostración</span>
-          <span>Datos ficticios · {data.metadata.version}</span>
+      <section className="quiz-card result-card" aria-live="polite">
+        <div className="quiz-meta">
+          <span>Resultado orientativo</span>
+          <span>{datasetLabel(data)}</span>
         </div>
-        <div className="quiz-result-heading">
+        <div className="result-heading">
           <div>
-            <p className="result-kicker">Tu coincidencia más cercana</p>
-            <h3>{results[0]?.name}</h3>
-            <p>{results[0]?.description}</p>
+            <p>Tu coincidencia más cercana</p>
+            <h1>{results[0]?.name}</h1>
+            <span>{results[0]?.description}</span>
           </div>
-          <div className="quiz-score">
-            <strong>{results[0]?.similarity}</strong><span>/100</span>
+          <div className="result-score">
+            <strong>{results[0]?.similarity}</strong>
+            <span>sobre 100</span>
           </div>
         </div>
 
         <div className="ranking" aria-label="Clasificación de afinidad">
-          {results.map((party, index) => (
+          {visibleResults.map((party, index) => (
             <div className="ranking-row" key={party.id}>
               <span className="rank">{index + 1}</span>
               <span className="party-dot" style={{ backgroundColor: party.color }} aria-hidden="true" />
@@ -136,65 +165,102 @@ export function QuizExperience() {
           ))}
         </div>
 
-        <p className="quiz-disclaimer">
-          Este resultado utiliza partidos y puntuaciones ficticias para probar la interfaz.
-          No representa una recomendación política real.
+        {results.length > 5 && (
+          <button className="show-results" type="button" onClick={() => setShowAllResults((value) => !value)}>
+            {showAllResults ? 'Mostrar solo los primeros' : `Ver los ${results.length} partidos`}
+          </button>
+        )}
+
+        <p className="result-note">
+          Este resultado compara afinidad política; no predice qué partido deberías votar.
+          {data.metadata.status !== 'published' && ' La metodología y los datos siguen en revisión.'}
         </p>
-        <button className="quiz-link-button" type="button" onClick={restart}>Repetir el cuestionario</button>
-      </div>
+        <div className="result-actions">
+          <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
+          <button className="solid-button" type="button" onClick={restart}>Repetir el test</button>
+        </div>
+      </section>
     )
   }
 
   return (
-    <div className="question-card">
-      <div className="question-meta">
-        <span>Cuestionario de demostración</span>
-        <span>{question.topic} · {currentIndex + 1} de {data.questions.length}</span>
+    <section className="quiz-card">
+      <div className="quiz-meta">
+        <span>{question.topic}</span>
+        <span>Pregunta {currentIndex + 1} de {questions.length}</span>
       </div>
-      <div className="quiz-progress" aria-label={`Progreso: ${Math.round(progress)}%`}>
+      <div className="progress-track" aria-label={`Progreso: ${Math.round(progress)}%`}>
         <span style={{ width: `${progress}%` }} />
       </div>
-      <h3>{question.prompt}</h3>
-      {question.context && <p className="question-context">{question.context}</p>}
 
-      <div className="options" role="radiogroup" aria-label="Elige una respuesta">
-        {question.answers.map((answer) => (
+      <div className="question-copy">
+        <h1>{question.prompt}</h1>
+        {question.context && <p>{question.context}</p>}
+      </div>
+
+      {import.meta.env.DEV && (
+        <label className="quiz-debug-toggle">
+          <input
+            type="checkbox"
+            checked={debugEnabled}
+            onChange={(event) => setDebugEnabled(event.target.checked)}
+          />
+          Depuración: mostrar puntuaciones por partido
+        </label>
+      )}
+
+      <div className="answer-list" role="radiogroup" aria-label="Elige una respuesta">
+        {question.answers.map((answer, index) => (
           <button
-            className={selectedAnswer === answer.id ? 'option selected' : 'option'}
+            className={selectedAnswer === answer.id ? 'answer selected' : 'answer'}
             key={answer.id}
             type="button"
             role="radio"
             aria-checked={selectedAnswer === answer.id}
             onClick={() => setAnswers((current) => ({ ...current, [question.id]: answer.id }))}
           >
-            <span className="radio" aria-hidden="true" />
-            {answer.label}
+            <span className="answer-key" aria-hidden="true">{String.fromCharCode(65 + index)}</span>
+            <span className="answer-content">
+              <span>{answer.label}</span>
+              {import.meta.env.DEV && debugEnabled && (
+                <span className="answer-scores">
+                  {data.parties.map((party) => {
+                    const score = answer.effects[party.id] ?? 0
+                    return (
+                      <span className="answer-score" key={party.id} title={party.name}>
+                        {party.shortName}: {score > 0 ? `+${score}` : score}
+                      </span>
+                    )
+                  })}
+                </span>
+              )}
+            </span>
+            <i aria-hidden="true" />
           </button>
         ))}
       </div>
 
       <div className="quiz-controls">
         <button
-          className="quiz-link-button"
+          className="text-button"
           type="button"
           disabled={currentIndex === 0}
           onClick={() => setCurrentIndex((index) => index - 1)}
         >
-          Anterior
+          ← Anterior
         </button>
         <button
-          className="button button-primary"
+          className="solid-button"
           type="button"
           disabled={!selectedAnswer}
           onClick={() => {
-            if (currentIndex === data.questions.length - 1) setFinished(true)
+            if (currentIndex === questions.length - 1) setFinished(true)
             else setCurrentIndex((index) => index + 1)
           }}
         >
-          {currentIndex === data.questions.length - 1 ? 'Ver resultado' : 'Siguiente'} <span aria-hidden="true">→</span>
+          {currentIndex === questions.length - 1 ? 'Ver resultado' : 'Siguiente'} →
         </button>
       </div>
-      <p className="data-source-note">Contenido cargado desde <code>public/data/quiz.json</code></p>
-    </div>
+    </section>
   )
 }

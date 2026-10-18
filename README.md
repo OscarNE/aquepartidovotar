@@ -13,6 +13,11 @@ pnpm dev
 
 Vite indica en consola la URL (por defecto http://localhost:5173).
 
+En desarrollo (`pnpm dev`), activa «Depuración: mostrar puntuaciones por partido»
+en el cuestionario para ver el efecto de cada respuesta sobre todos los partidos.
+Los valores positivos llevan signo `+`; los efectos ausentes cuentan como `0`, igual
+que en el cálculo. El control y las puntuaciones no aparecen en producción.
+
 ## Otros comandos
 
 - `pnpm check` — comprobaciones completas (typecheck + build).
@@ -33,3 +38,9 @@ uv run aqpv llm temas-votaciones  # -> data/proposals (solo lo nuevo)
 ```
 
 Detalle en [docs/data-architecture.md](docs/data-architecture.md).
+
+## Infraestructura
+
+La arquitectura propuesta, la recogida opcional de respuestas y las prioridades de
+privacidad y metodología se resumen en
+[Investigación de infraestructura](docs/infrastructure-research.md).
