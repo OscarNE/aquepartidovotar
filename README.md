@@ -54,3 +54,5 @@ con `pnpm install --frozen-lockfile`.
 El [workflow de despliegue](.github/workflows/deploy.yml) usa OIDC para asumir el
 rol AWS existente con credenciales temporales. Configuración y ejecución de los
 mismos pasos localmente en [docs/deployment.md](docs/deployment.md).
+Para crear el proveedor OIDC y el rol IAM y preparar el primer despliegue del
+frontend, seguir [docs/aws-oidc-setup.md](docs/aws-oidc-setup.md).

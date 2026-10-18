@@ -6,6 +6,11 @@ on:
       - release
       - 'release_*'
   workflow_dispatch:
+    inputs:
+      deploy_backend:
+        description: Also deploy the unfinished backend foundation in Ireland
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -16,7 +21,8 @@ concurrency:
 
 env:
   AWS_ACCOUNT_ID: ${{ vars.AWS_ACCOUNT_ID }}
-  AWS_REGION: ${{ vars.AWS_REGION || 'eu-west-1' }}
+  FRONTEND_AWS_REGION: ${{ vars.FRONTEND_AWS_REGION || 'us-east-1' }}
+  BACKEND_AWS_REGION: ${{ vars.BACKEND_AWS_REGION || 'eu-west-1' }}
   DEPLOY_STAGE: ${{ vars.DEPLOY_STAGE || 'prod' }}
   AWS_WEB_ACL_ARN: ${{ vars.AWS_WEB_ACL_ARN }}
 
@@ -84,11 +90,14 @@ jobs:
         uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
+          aws-region: ${{ env.FRONTEND_AWS_REGION }}
           allowed-account-ids: ${{ env.AWS_ACCOUNT_ID }}
           role-session-name: github-${{ github.run_id }}-${{ github.run_attempt }}
           role-duration-seconds: 3600
           unset-current-credentials: true
           action-timeout-s: 120
-      - name: Deploy CDK, upload frontend and invalidate CloudFront
-        run: bash infra/scripts/deploy.sh
+      - name: Deploy frontend, upload artifacts and invalidate CloudFront
+        run: bash infra/scripts/deploy.sh frontend
+      - name: Deploy backend foundation (opt-in)
+        if: vars.DEPLOY_BACKEND == 'true' || inputs.deploy_backend == true
+        run: bash infra/scripts/deploy.sh backend

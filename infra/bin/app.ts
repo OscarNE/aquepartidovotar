@@ -5,11 +5,11 @@ import { FrontendStack } from '../lib/frontend-stack'
 
 const app = new App()
 const config = readConfig((key) => app.node.tryGetContext(key))
-const env = { account: config.account, region: config.region }
-
-new BackendStack(app, `Aqpv-${config.stage}-Backend`, { env })
+new BackendStack(app, `Aqpv-${config.stage}-Backend`, {
+  env: { account: config.account, region: config.backendRegion },
+})
 new FrontendStack(app, `Aqpv-${config.stage}-Frontend`, {
-  env,
+  env: { account: config.account, region: config.frontendRegion },
   webAclArn: config.webAclArn,
 })
 

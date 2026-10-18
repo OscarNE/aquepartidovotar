@@ -21,13 +21,11 @@ instala las de infraestructura.
 
 ## Región y cuenta
 
-La región predeterminada es **Irlanda (`eu-west-1`)**. Se puede elegir **España
-(`eu-south-2`)** sin cambiar el código. No se afirma que Irlanda sea más barata para
-todos los servicios: el coste depende de peticiones, almacenamiento, transferencia
-y, cuando exista, memoria y duración del consumidor. Comparar ambos escenarios con
-la [calculadora de AWS](https://calculator.aws/), los precios de
-[S3](https://aws.amazon.com/s3/pricing/) y [Lambda](https://aws.amazon.com/lambda/pricing/)
-antes de elegir la región de producción.
+El frontend usa **N. Virginia (`us-east-1`)** y el backend usa **Irlanda
+(`eu-west-1`)** por defecto. Las regiones se configuran por separado mediante los
+contextos CDK `frontendRegion` y `backendRegion`, o las variables de los scripts
+`FRONTEND_AWS_REGION` y `BACKEND_AWS_REGION`. La cuenta sigue siendo configurable;
+el destino previsto es `354657266750`, indicado como variable de GitHub.
 
 CloudFront usa una red global de puntos de presencia; no obliga a alojar S3 ni el
 backend en Virginia. El contenido cacheado se sirve desde esa red, mientras que los
@@ -68,31 +66,35 @@ tests de las plantillas y sintetiza en `infra/cdk.out/`, sin desplegar recursos 
 consultar AWS. Ni los tests ni la síntesis necesitan `dist/`; la publicación de la
 web sí. No se usan Docker ni una imagen del backend.
 
-Ejemplo de síntesis para España y una cuenta explícita, desde `infra/`:
+Ejemplo de síntesis con el backend en España y una cuenta explícita, desde `infra/`:
 
 ```sh
-pnpm synth -c account=123456789012 -c region=eu-south-2 -c stage=prod
+pnpm synth -c account=354657266750 -c frontendRegion=us-east-1 -c backendRegion=eu-south-2 -c stage=prod
 ```
 
 ## Despliegue local o desde GitHub
 
 El workflow construye sin acceso AWS y después asume el rol existente por OIDC,
-despliega CDK y sube la web a S3. Configuración de confianza, permisos, variables,
-bootstrap y costes en [Despliegue](../docs/deployment.md).
+despliega CDK y sube la web a S3. Configuración detallada de OIDC, creación del rol y primer despliegue en
+[First AWS deployment](../docs/aws-oidc-setup.md); operación y costes en
+[Despliegue](../docs/deployment.md). El frontend y el backend tienen pasos de
+despliegue separados, con el backend deshabilitado por defecto.
 
 Con las dependencias de ambos proyectos instaladas y un perfil ya configurado,
 desde la raíz (estos comandos de despliegue modifican AWS):
 
 ```sh
-export AWS_ACCOUNT_ID=123456789012
-export AWS_REGION=eu-west-1
+export AWS_ACCOUNT_ID=354657266750
+export FRONTEND_AWS_REGION=us-east-1
+export BACKEND_AWS_REGION=eu-west-1
 export DEPLOY_STAGE=prod
 bash infra/scripts/build.sh
 export AWS_PROFILE=aqpv-deploy
-bash infra/scripts/deploy.sh
+bash infra/scripts/deploy.sh frontend
 ```
 
-No hace falta bootstrap en Virginia para el despliegue inicial. Los outputs indican
+Preparar bootstrap en Virginia para el frontend e Irlanda cuando se active el
+backend. `deploy.sh backend` despliega solo la base del backend. Los outputs indican
 la URL de CloudFront, su distribución, el bucket de la web, las colas, el bucket de
 respuestas, el ID de API y el estado pendiente del consumidor. No hay URL pública
 de recogida. Se puede desplegar solo el stack frontend o backend por su nombre.

@@ -2,6 +2,7 @@
   "app": "node build/bin/app.js",
   "context": {
     "stage": "dev",
-    "region": "eu-west-1"
+    "frontendRegion": "us-east-1",
+    "backendRegion": "eu-west-1"
   }
 }

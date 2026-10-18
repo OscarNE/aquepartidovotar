@@ -3,6 +3,14 @@
 set -euo pipefail
 source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 
+export DEPLOY_COMPONENT="${1:-frontend}"
+case "$DEPLOY_COMPONENT" in
+  frontend) stack_component=Frontend; export AWS_REGION="$FRONTEND_AWS_REGION" ;;
+  backend) stack_component=Backend; export AWS_REGION="$BACKEND_AWS_REGION" ;;
+  *) echo 'Usage: deploy.sh [frontend|backend]' >&2; exit 1 ;;
+esac
+export AWS_DEFAULT_REGION="$AWS_REGION"
+
 command -v aws >/dev/null
 cd "$infra_directory"
 
@@ -10,17 +18,21 @@ cd "$infra_directory"
 node --input-type=module <<'JS'
 import assert from 'node:assert/strict'
 import { readFileSync, statSync } from 'node:fs'
-const { AWS_ACCOUNT_ID: account, AWS_REGION: region, DEPLOY_STAGE: stage } = process.env
+const { AWS_ACCOUNT_ID: account, FRONTEND_AWS_REGION: frontendRegion,
+  BACKEND_AWS_REGION: backendRegion, DEPLOY_STAGE: stage, DEPLOY_COMPONENT: component } = process.env
 const target = JSON.parse(readFileSync('cdk.out/release-target.json', 'utf8'))
-assert.deepEqual(target, { account, region, stage }, 'Build target differs from deployment target; rebuild first')
+assert.deepEqual(target, { account, frontendRegion, backendRegion, stage }, 'Build target differs from deployment target; rebuild first')
 const manifest = JSON.parse(readFileSync('cdk.out/manifest.json', 'utf8'))
 const stacks = Object.entries(manifest.artifacts).filter(([, artifact]) => artifact.type === 'aws:cloudformation:stack')
 assert.equal(stacks.length, 2, 'Expected exactly two CDK stacks')
-for (const name of [`Aqpv-${stage}-Frontend`, `Aqpv-${stage}-Backend`]) {
+for (const [suffix, region] of [['Frontend', frontendRegion], ['Backend', backendRegion]]) {
+  const name = `Aqpv-${stage}-${suffix}`
   assert.equal(manifest.artifacts[name]?.environment, `aws://${account}/${region}`, 'Unexpected assembly environment')
 }
-assert.ok(statSync('../dist/index.html').isFile(), 'Frontend artifact is missing')
-assert.ok(statSync('../dist/assets').isDirectory(), 'Frontend assets are missing')
+if (component === 'frontend') {
+  assert.ok(statSync('../dist/index.html').isFile(), 'Frontend artifact is missing')
+  assert.ok(statSync('../dist/assets').isDirectory(), 'Frontend assets are missing')
+}
 JS
 
 actual_account="$(aws sts get-caller-identity --query Account --output text)"
@@ -30,11 +42,17 @@ if [[ "$actual_account" != "$AWS_ACCOUNT_ID" ]]; then
 fi
 
 # Deploy the already synthesized assembly. Do not rebuild or re-synthesize here.
-pnpm exec cdk --app cdk.out deploy --all --require-approval never --outputs-file cdk.out/outputs.json
+pnpm exec cdk --app cdk.out deploy "Aqpv-$DEPLOY_STAGE-$stack_component" \
+  --require-approval never --outputs-file "cdk.out/$DEPLOY_COMPONENT-outputs.json"
+
+if [[ "$DEPLOY_COMPONENT" == backend ]]; then
+  echo 'Backend foundation deployed; consumer remains TODO and collection remains disabled'
+  exit 0
+fi
 
 mapfile -t frontend_outputs < <(node --input-type=module <<'JS'
 import { readFileSync } from 'node:fs'
-const outputs = JSON.parse(readFileSync('cdk.out/outputs.json', 'utf8'))
+const outputs = JSON.parse(readFileSync('cdk.out/frontend-outputs.json', 'utf8'))
 const frontend = outputs[`Aqpv-${process.env.DEPLOY_STAGE}-Frontend`]
 if (!frontend || typeof frontend.SiteBucketName !== 'string' || typeof frontend.DistributionId !== 'string' ||
     !/^[a-z0-9][a-z0-9.-]{1,61}[a-z0-9]$/.test(frontend.SiteBucketName) ||

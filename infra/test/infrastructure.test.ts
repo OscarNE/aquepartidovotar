@@ -8,18 +8,19 @@ import { FrontendStack } from '../lib/frontend-stack'
 
 test('configuration supports offline synthesis, account overrides and Spain', () => {
   assert.deepEqual(readConfig(() => undefined, {}), {
-    stage: 'dev', account: undefined, region: 'eu-west-1', webAclArn: undefined,
+    stage: 'dev', account: undefined, frontendRegion: 'us-east-1', backendRegion: 'eu-west-1', webAclArn: undefined,
   })
-  const context: Record<string, unknown> = { account: '123456789012', region: 'eu-south-2', stage: 'prod' }
+  const context: Record<string, unknown> = { account: '123456789012', backendRegion: 'eu-south-2', stage: 'prod' }
   const config = readConfig((key) => context[key], { CDK_DEFAULT_ACCOUNT: '999999999999' })
   assert.equal(config.account, '123456789012')
-  assert.equal(config.region, 'eu-south-2')
+  assert.equal(config.frontendRegion, 'us-east-1')
+  assert.equal(config.backendRegion, 'eu-south-2')
   assert.equal(config.stage, 'prod')
   assert.equal(readConfig(() => undefined, { CDK_DEFAULT_ACCOUNT: '999999999999' }).account, '999999999999')
 })
 
 test('configuration rejects invalid account, region, stage and regional WAF ACLs', () => {
-  for (const [key, value] of Object.entries({ account: 'TODO', region: 'Spain', stage: '../prod',
+  for (const [key, value] of Object.entries({ account: 'TODO', frontendRegion: 'Virginia', backendRegion: 'Spain', stage: '../prod',
     webAclArn: 'arn:aws:wafv2:eu-west-1:123456789012:regional/webacl/name/id' })) {
     assert.throws(() => readConfig((name) => name === key ? value : undefined, {}))
   }
