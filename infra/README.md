@@ -91,6 +91,7 @@ export DEPLOY_STAGE=prod
 bash infra/scripts/build.sh
 export AWS_PROFILE=aqpv-deploy
 bash infra/scripts/deploy.sh frontend
+bash infra/scripts/publish-frontend.sh
 ```
 
 Preparar bootstrap en Virginia para el frontend e Irlanda cuando se active el

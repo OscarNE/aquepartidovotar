@@ -191,9 +191,12 @@ workflow will:
 1. Build frontend artifacts, run infrastructure checks, and synthesize both stacks
    without AWS credentials.
 2. Assume the GitHub role via OIDC in the `prod` environment.
-3. Deploy **only the frontend stack in `us-east-1`**, upload the website to S3, and
-   invalidate CloudFront.
-4. Skip the separate backend deployment step by default.
+3. Download and verify the separate frontend and infrastructure artifacts.
+4. Run **Deploy frontend infrastructure** for only the stack in `us-east-1`.
+5. Run **Upload frontend artifacts to S3 and invalidate CloudFront** as the next
+   explicit step. It logs the target bucket, uploads the website, and waits for
+   cache invalidation to complete.
+6. Skip the separate backend deployment step by default.
 
 Later, the backend step can be enabled through `DEPLOY_BACKEND=true` or the manual
 workflow's `deploy_backend` checkbox. It targets **only the backend in `eu-west-1`**

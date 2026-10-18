@@ -7,10 +7,13 @@ ramas no lo activan. Tiene dos jobs:
 
 1. **Build**, sin credenciales AWS: instala la web y `infra/` por separado con sus
    lockfiles, construye la web, ejecuta tests y sintetiza CDK sin consultas AWS.
-   Guarda `dist/` y `infra/cdk.out/` como artefacto de la ejecución durante tres días.
+   Verifica HTML, JavaScript y los dos JSON de preguntas. Guarda `dist/` como
+   `frontend-<sha>` y `infra/cdk.out/` como `infrastructure-<sha>` durante tres días.
 2. **Deploy**, en el environment `prod`: obtiene una sesión temporal por OIDC.
-   Un paso despliega solo el frontend en `us-east-1`, publica assets, datos y
-   finalmente `index.html`, e invalida CloudFront. Otro paso separado despliega solo
+   Descarga ambos artefactos en sus directorios y verifica de nuevo los ficheros de
+   la web. **Deploy frontend infrastructure** despliega solo el stack en `us-east-1`.
+   Después, **Upload frontend artifacts to S3 and invalidate CloudFront** sube
+   assets, datos y finalmente `index.html`, e invalida la caché. Otro paso despliega
    el backend en `eu-west-1`, deshabilitado por defecto. Se activa con la variable
    `DEPLOY_BACKEND=true` o la casilla manual `deploy_backend`.
 
@@ -89,6 +92,7 @@ identidad ya autenticada. Ejemplo con perfil SSO:
 aws sso login --profile aqpv-deploy
 export AWS_PROFILE=aqpv-deploy
 bash infra/scripts/deploy.sh frontend
+bash infra/scripts/publish-frontend.sh
 ```
 
 Para desplegar la base del backend explícitamente, usar `bash infra/scripts/deploy.sh backend`

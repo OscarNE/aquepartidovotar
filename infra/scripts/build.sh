@@ -5,6 +5,7 @@ source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 
 cd "$project_directory"
 pnpm check
+node infra/scripts/verify-frontend.mjs
 cd "$infra_directory"
 pnpm test
 
