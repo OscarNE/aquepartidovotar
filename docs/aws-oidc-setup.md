@@ -160,9 +160,10 @@ bootstrapping Ireland. Enabling the workflow step alone does not grant access.
 
 ## 6. Configure GitHub variables
 
-Under **Settings → Secrets and variables → Actions → Variables**, add these
-**repository variables**. The build job has no environment, so account and regions
-must not exist only in `prod` environment variables.
+Under **Settings → Environments → prod → Environment variables**, add these
+variables. Both build and deploy use `prod`; values are read at step execution
+time so environment-scoped configuration is available. Build still has no AWS
+credentials or OIDC token permission.
 
 | Variable | Value |
 |---|---|
@@ -179,7 +180,7 @@ In **Settings → Environments → prod → Environment variables**, add:
 
 Leave `DEPLOY_BACKEND` unset or `false` for now. `AWS_WEB_ACL_ARN` is optional and
 should also remain unset unless an ACL already exists. The old single `AWS_REGION`
-repository variable is no longer used by this pipeline. No permanent AWS credential
+variable is no longer used by this pipeline. No permanent AWS credential
 secrets are required.
 
 ## 7. Deploy through GitHub

@@ -41,7 +41,7 @@ despliegue solo del frontend. No se crea un rol desde el propio workflow.
 
 ## Variables de GitHub
 
-Definir estas **variables de repositorio**, disponibles también en build:
+Definir estas **variables del environment `prod`**, que usan tanto build como deploy:
 
 | Variable | Valor |
 |---|---|
@@ -56,8 +56,9 @@ En el environment **`prod`**, definir `AWS_DEPLOY_ROLE_ARN` con el ARN del rol
 existente. Los ARN e IDs de cuenta no son contraseñas. No configurar claves AWS
 permanentes como secretos de GitHub.
 
-Cuenta, regiones y stage deben coincidir en ambos jobs; no sobrescribirlos desde el
-environment. Los despliegues se serializan y no se cancela uno que esté en marcha.
+Cuenta, regiones y stage se leen del mismo environment en ambos jobs, al ejecutar
+los pasos. Build sigue sin credenciales AWS ni permiso para solicitar tokens OIDC.
+Los despliegues se serializan y no se cancela uno que esté en marcha.
 GitHub puede reemplazar una ejecución pendiente por otra más reciente dentro del
 mismo grupo de concurrencia.
 
