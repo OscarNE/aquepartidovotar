@@ -1,7 +1,9 @@
 # Despliegue: GitHub Actions y ejecución local
 
-El workflow [Deploy](../.github/workflows/deploy.yml) se ejecuta al hacer push a
-`master` o manualmente desde esa rama. Tiene dos jobs:
+El workflow [Deploy](../.github/workflows/deploy.yml) se ejecuta automáticamente al
+hacer push a `release` o a ramas con el patrón `release_*`, como `release_v.01`.
+También permite ejecución manual desde esas ramas. Los pushes a `master` y otras
+ramas no lo activan. Tiene dos jobs:
 
 1. **Build**, sin credenciales AWS: instala la web y `infra/` por separado con sus
    lockfiles, construye la web, ejecuta tests y sintetiza CDK sin consultas AWS.
@@ -45,7 +47,7 @@ Configuración inicial, fuera del pipeline habitual:
    incluir IDs de propietario y repositorio. Usar en ese caso el valor completo
    documentado por GitHub, sin abrir la confianza a `repo:*`.
 4. Crear el environment GitHub **`production`** y limitar sus ramas de despliegue a
-   **`master`**. El subject de environment no restringe por sí mismo la rama: esa
+   **`release`** y **`release_*`**. El subject de environment no restringe por sí mismo la rama: esa
    regla en GitHub es parte de la configuración de confianza. Se pueden añadir
    revisores según el plan y las preferencias del equipo.
 5. Preparar el bootstrap CDK de cuenta/región con una identidad administradora.

@@ -2,7 +2,9 @@ name: Deploy
 
 on:
   push:
-    branches: [master]
+    branches:
+      - release
+      - 'release_*'
   workflow_dispatch:
 
 permissions:
@@ -20,7 +22,7 @@ env:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/release' || startsWith(github.ref, 'refs/heads/release_')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -53,7 +55,7 @@ jobs:
 
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/release' || startsWith(github.ref, 'refs/heads/release_')
     runs-on: ubuntu-24.04
     environment: production
     timeout-minutes: 45
