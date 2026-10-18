@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación del dictamen de la Agencia Estatal de Salud Pública votaron sí Bildu, ERC, PNV, Podemos, PSOE y Sumar; en contra Junts, PP y Vox; el BNG se abstuvo.
+
+id = "sanidad-agencia-salud-publica"
+tema = "sanidad"
+texto = "¿Qué organismo debería encargarse de las funciones de vigilancia y coordinación de la salud pública en España?"
+contexto = "El Congreso votó en marzo de 2025 el dictamen del proyecto de ley que crea la Agencia Estatal de Salud Pública y modifica la Ley General de Salud Pública. La salud pública es una materia en la que intervienen el Estado y las comunidades autónomas."
+votaciones = ["leg15-s101-20250320-v019"]
+
+[[respuestas]]
+id = "agencia-estatal-ejecutiva"
+texto = "Una agencia estatal con funciones propias de vigilancia y gestión de la salud pública."
+
+[[respuestas]]
+id = "coordinacion-estatal"
+texto = "Un órgano estatal que solo coordine a las comunidades, sin funciones propias de gestión."
+
+[[respuestas]]
+id = "estructuras-actuales"
+texto = "Los organismos y mecanismos de coordinación que ya existen, sin crear ninguno nuevo."
+
+[[respuestas]]
+id = "competencia-autonomica"
+texto = "Cada comunidad autónoma, con sus propios servicios y sin organismo estatal."

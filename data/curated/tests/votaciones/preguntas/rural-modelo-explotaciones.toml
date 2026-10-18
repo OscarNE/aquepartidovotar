@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Podemos, Sumar, Bildu y otros socios votaron sí a orientar los fondos de la PAC a las pequeñas explotaciones familiares; PP y Vox votaron no, y el PSOE se abstuvo en esa votación. En la ley de agricultura familiar, Podemos, Sumar y PSOE votaron sí, y PP, BNG, ERC, Junts y PNV votaron no. Sobre usar terrenos de la SAREB para producción social y cooperativa, apoyaron Podemos, Sumar, Bildu, BNG y ERC, y votaron no PP, Vox, PSOE y PNV.
+
+id = "rural-modelo-explotaciones"
+tema = "rural"
+texto = "¿A qué tipo de explotaciones agrarias debería dirigir el Estado de forma preferente sus ayudas públicas?"
+contexto = "Los fondos públicos para el campo son limitados y pueden repartirse con criterios distintos, por ejemplo según el tamaño de la explotación o su modelo de propiedad."
+votaciones = ["leg15-s029-20240314-v043", "leg15-s029-20240314-v036", "leg15-s029-20240314-v042"]
+
+[[respuestas]]
+id = "familiares-pequenas"
+texto = "A las explotaciones familiares y pequeñas, con ayudas orientadas específicamente a ellas."
+
+[[respuestas]]
+id = "todas-igual"
+texto = "A todas las explotaciones por igual, con los mismos criterios sin distinguir por tamaño ni modelo."
+
+[[respuestas]]
+id = "grandes-competitivas"
+texto = "A las explotaciones grandes y competitivas, con ayudas orientadas a reforzar la producción y el abastecimiento."

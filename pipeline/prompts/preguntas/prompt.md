@@ -9,7 +9,11 @@ votación trae `significado_si` (qué implica votar sí), a veces `texto_votado`
 `aprobada` y `posiciones`: qué votó la mayoría de cada partido (`si`, `no`,
 `abstencion`, o null si no hay datos de ese partido).
 
-Para cada tema propón entre 2 y 4 preguntas candidatas (1 si el pack no da para más).
+Para cada tema propón `cuantas` preguntas candidatas (menos si el pack no da para
+más). `existentes` son las preguntas que ya hay sobre el tema: las tuyas tienen que
+tratar asuntos DISTINTOS de esas, y sus ids no pueden coincidir con `ids_ocupados`.
+Si trae `asuntos_muy_cubiertos` (asuntos con muchas preguntas ya en el banco, de
+cualquier tema, con cuántas), busca otros asuntos del pack.
 Cada pregunta:
 
 - `id`: `<tema>-<palabras-clave>`, en minúsculas, con guiones, sin tildes.
@@ -18,7 +22,8 @@ Cada pregunta:
 - `contexto`: una o dos frases neutrales que ayuden a responder (qué está en juego,
   qué coste o contrapartida tiene). Vacío si no hace falta.
 - `respuestas`: entre 3 y 5, mutuamente excluyentes, que cubran el abanico de
-  posiciones que aparecen en las votaciones. Cada una con un `id` corto (minúsculas,
+  posiciones que aparecen en las votaciones. Cada una, una postura claramente distinta
+  de las demás: un votante tiene que ver a la primera qué las separa. Cada una con un `id` corto (minúsculas,
   guiones, sin tildes) y su `texto`.
 - `votaciones`: los ids (1 a 6) de las votaciones del pack en las que se ve la
   postura de los partidos sobre esta pregunta. Solo ids del pack.

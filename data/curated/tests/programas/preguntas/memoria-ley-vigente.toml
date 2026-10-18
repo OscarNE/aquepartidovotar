@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox propone derogar toda la legislación de memoria y aprobar una Ley de Concordia; el PP, derogar la ley y sustituirla por una norma consensuada; PSOE, ERC y PNV, desarrollarla o garantizar su cumplimiento; Sumar pide su desarrollo urgente y Bildu ampliarla; el BNG la critica porque mantiene la impunidad de los crímenes del franquismo.
+
+id = "memoria-ley-vigente"
+tema = "memoria"
+texto = "¿Qué debería hacerse con la Ley de Memoria Democrática de 2022?"
+contexto = "La ley regula aspectos como las exhumaciones, los símbolos y el reconocimiento de las víctimas de la Guerra Civil y la dictadura. Los partidos proponen desde derogarla hasta aplicarla o modificarla."
+propuestas = ["vox-memoria-1", "vox-memoria-2", "pp-memoria-1", "psoe-memoria-1", "erc-memoria-2", "pnv-memoria-1", "sumar-memoria-1", "bildu-memoria-1", "bng-memoria-3"]
+
+[[respuestas]]
+id = "derogar-sin-sustituir"
+texto = "Derogarla y no aprobar otra ley equivalente sobre memoria histórica."
+
+[[respuestas]]
+id = "derogar-y-sustituir"
+texto = "Derogarla y aprobar en su lugar una norma nueva con otro enfoque."
+
+[[respuestas]]
+id = "mantener-y-aplicar"
+texto = "Mantenerla sin cambios y aplicar las medidas pendientes."
+
+[[respuestas]]
+id = "modificar-y-ampliar"
+texto = "Mantenerla y modificarla para extender su alcance y sus medidas."

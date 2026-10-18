@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP y PSOE hablan de la solución de dos Estados sin proponer reconocer ya a Palestina. Sumar propone políticas para avanzar hacia el reconocimiento del Estado palestino. El BNG plantea reconocerlo y condenar a Israel por la ocupación. ERC propone detener el comercio de armas con países que vulneran derechos humanos, entre ellos Israel.
+
+id = "ue_exterior-israel-palestina"
+tema = "ue_exterior"
+texto = "¿Qué medidas debería adoptar España en el conflicto israelo-palestino, en particular sobre el reconocimiento del Estado palestino?"
+contexto = "Los programas coinciden en mencionar la solución de dos Estados, pero difieren en si el reconocimiento de Palestina debe esperar a un acuerdo entre las partes o puede darse antes, y en si deben adoptarse medidas respecto a Israel, como el comercio de armas."
+propuestas = ["pp-ue_exterior-2", "psoe-ue_exterior-2", "sumar-ue_exterior-2", "bng-ue_exterior-5", "erc-ue_exterior-5"]
+
+[[respuestas]]
+id = "solo-tras-acuerdo"
+texto = "Defender los dos Estados mediante negociación entre las partes, y reconocer a Palestina solo como resultado de ese acuerdo."
+
+[[respuestas]]
+id = "avanzar-sin-fecha"
+texto = "Defender los dos Estados y adoptar medidas que acerquen el reconocimiento de Palestina, sin fijar una fecha para darlo."
+
+[[respuestas]]
+id = "reconocer-ya"
+texto = "Reconocer ya a Palestina como Estado por decisión propia, sin esperar a un acuerdo entre las partes."
+
+[[respuestas]]
+id = "reconocer-y-limitar"
+texto = "Reconocer ya a Palestina como Estado y suspender el comercio de armas con Israel como medida de presión."

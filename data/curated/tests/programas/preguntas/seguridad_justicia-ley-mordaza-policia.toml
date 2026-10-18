@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Bildu, BNG y ERC proponen derogar la ley o su marco de restricciones; Junts y Sumar plantean reformarla con límites concretos (pelotas de goma, devoluciones en caliente, paradas de identificación, perfiles raciales). Entre las propuestas del pack, ningún partido plantea cambiar la ley en sentido restrictivo, por lo que mantenerla sin cambios queda como la opción de no modificarla.
+
+id = "seguridad_justicia-ley-mordaza-policia"
+tema = "seguridad_justicia"
+texto = "¿Qué debería hacerse con la Ley de Seguridad Ciudadana de 2015?"
+contexto = "La Ley de Seguridad Ciudadana (2015) regula las sanciones administrativas por determinadas conductas en la vía pública, como la desobediencia o la falta de respeto a los agentes, y establece normas sobre manifestaciones, identificaciones y medios de actuación policial. Los partidos discrepan sobre si debe mantenerse, modificarse o derogarse."
+propuestas = ["bildu-seguridad_justicia-1", "bng-seguridad_justicia-1", "erc-seguridad_justicia-2", "junts-seguridad_justicia-6", "sumar-seguridad_justicia-2", "sumar-seguridad_justicia-4"]
+
+[[respuestas]]
+id = "derogar"
+texto = "Derogarla íntegramente y dejar sin efecto sus sanciones y sus normas."
+
+[[respuestas]]
+id = "reformar"
+texto = "Modificarla en aspectos concretos, como los medios antidisturbios o las identificaciones."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla en vigor tal como está, sin cambios en sus sanciones ni sus normas."

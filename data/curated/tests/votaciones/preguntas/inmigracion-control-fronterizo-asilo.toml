@@ -1,0 +1,28 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP, Vox y PNV votan sí a pedir el despliegue de Frontex en la ruta canaria, y PP, Vox y PNV también votan sí a reformar la ley de asilo (BNG y Junts se abstienen); el resto vota no. PP y Junts votan sí a agilizar retornos y expulsiones (Vox se abstiene), y también a un sistema de autorizaciones por puntos con contratación en origen, que el resto rechaza. En la regularización extraordinaria votan sí Bildu, BNG, ERC, Podemos y Sumar, el PSOE se abstiene y PP, Vox, Junts y PNV votan no.
+
+id = "inmigracion-control-fronterizo-asilo"
+tema = "inmigracion"
+texto = "¿Qué debería ser la prioridad principal de España en la gestión de la inmigración irregular y el asilo?"
+contexto = "España gestiona la inmigración irregular y las solicitudes de asilo con controles en frontera, procedimientos de protección internacional, retornos y vías de residencia. Los partidos difieren en cuál de estos elementos debe tener prioridad."
+votaciones = ["leg15-s101-20250320-v016", "leg15-s142-20251028-v019", "leg15-s142-20251028-v021", "leg15-s142-20251028-v017", "leg15-s095-20250226-v007"]
+
+[[respuestas]]
+id = "control-fronterizo"
+texto = "Reforzar el control de las fronteras con más medios y apoyo de Frontex."
+
+[[respuestas]]
+id = "retornos-expulsiones"
+texto = "Agilizar los retornos y las expulsiones de quienes no tienen derecho a residir."
+
+[[respuestas]]
+id = "reforma-asilo"
+texto = "Reformar el asilo para resolver las solicitudes con más rapidez y más personal."
+
+[[respuestas]]
+id = "vias-legales"
+texto = "Crear vías legales de entrada y trabajo, como un sistema de autorizaciones por puntos."
+
+[[respuestas]]
+id = "regularizacion"
+texto = "Regularizar de forma extraordinaria a quienes ya viven en España sin papeles."

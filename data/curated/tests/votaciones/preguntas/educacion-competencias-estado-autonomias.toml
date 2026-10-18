@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox votó sí a devolver las competencias educativas al Estado (v008, v099, v004) y el PP apoyó los currículos y la prueba de acceso comunes (v012, v004), aunque se abstuvo en v099. El resto de partidos votó no a esas propuestas. Junts y PNV votaron sí a devolver al Gobierno la reforma educativa (v021), frente al no de la mayoría.
+
+id = "educacion-competencias-estado-autonomias"
+tema = "educacion"
+texto = "¿Cómo debería repartirse la responsabilidad sobre la organización de la educación entre el Estado y las comunidades autónomas?"
+contexto = "Hoy las comunidades autónomas gestionan la educación en su territorio, dentro del marco que fija el Estado. Quienes defienden más peso estatal señalan la uniformidad y la igualdad entre territorios; quienes defienden más peso autonómico señalan la cercanía a cada realidad local y el respeto a las particularidades de cada comunidad."
+votaciones = ["leg15-s066-20241010-v008", "leg15-s066-20241010-v012", "leg15-s136-20251008-v099", "leg15-s200-20260923-v004", "leg15-s188-20260618-v021"]
+
+[[respuestas]]
+id = "estado-todo"
+texto = "El Estado debería recuperar las competencias educativas y fijar de forma común currículos y organización."
+
+[[respuestas]]
+id = "estado-marco-amplio"
+texto = "Las comunidades deberían seguir gestionando, pero con currículos y pruebas de acceso comunes en todo el país."
+
+[[respuestas]]
+id = "reparto-actual"
+texto = "Debería mantenerse el reparto actual de competencias entre el Estado y las comunidades."
+
+[[respuestas]]
+id = "mas-autonomia"
+texto = "Las comunidades deberían tener más capacidad que ahora para decidir sobre su educación."

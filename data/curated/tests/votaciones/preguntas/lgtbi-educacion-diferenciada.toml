@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: La moción de Vox incluía evitar limitaciones al acceso a centros de educación diferenciada o especial, junto con otras medidas sobre adoctrinamiento y lengua. PP y Vox votaron sí; PSOE, Sumar, Podemos, ERC, Junts, PNV, Bildu y BNG votaron no.
+
+id = "lgtbi-educacion-diferenciada"
+tema = "lgtbi"
+texto = "¿Qué trato debería dar la administración educativa a los centros de educación diferenciada (separados por sexo)?"
+contexto = "Hay centros que separan al alumnado por sexo. Existen posturas distintas sobre si deben existir, si pueden recibir fondos públicos y si las familias deben tener plaza garantizada en ellos."
+votaciones = ["leg15-s066-20241010-v013"]
+
+[[respuestas]]
+id = "garantizar-acceso"
+texto = "Garantizar a las familias que lo pidan una plaza en estos centros, con financiación pública."
+
+[[respuestas]]
+id = "segun-planificacion"
+texto = "Admitirlos y financiarlos como los demás, según la planificación general, sin plaza garantizada."
+
+[[respuestas]]
+id = "solo-privados"
+texto = "Permitirlos solo como centros privados, sin conciertos ni fondos públicos."
+
+[[respuestas]]
+id = "prohibir"
+texto = "No permitir centros que separen al alumnado por sexo."

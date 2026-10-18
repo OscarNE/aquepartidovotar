@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sobre convocar un referéndum acerca de la permanencia en la OTAN votaron sí Podemos, Bildu, BNG y ERC; Sumar se abstuvo; PP, PSOE, Vox, Junts y PNV votaron no. En la votación sobre abandonar la OTAN votaron sí Podemos, Bildu, BNG y Sumar, ERC se abstuvo y PP, PSOE, Vox, Junts y PNV votaron no. Separa a quienes apoyan la consulta directa de quienes dejan la decisión en manos de las instituciones.
+
+id = "defensa-referendum-otan"
+tema = "defensa"
+texto = "¿Debería convocarse un referéndum sobre la permanencia de España en la OTAN?"
+contexto = "Algunos grupos defienden que una decisión de este tipo se consulte directamente a la ciudadanía; otros, que corresponde tomarla al Gobierno y al Parlamento."
+votaciones = ["leg15-s174-20260422-v009", "leg15-s101-20250320-v011"]
+
+[[respuestas]]
+id = "referendum-ya"
+texto = "Sí, se debería convocar un referéndum sobre la permanencia en la OTAN"
+
+[[respuestas]]
+id = "referendum-si-cambio"
+texto = "Solo si el Gobierno planteara modificar la relación de España con la OTAN"
+
+[[respuestas]]
+id = "sin-referendum"
+texto = "No, la decisión corresponde al Gobierno y al Parlamento sin referéndum"

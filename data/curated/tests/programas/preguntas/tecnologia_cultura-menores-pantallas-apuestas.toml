@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: El PSOE propone un grupo de trabajo con el sector privado y expertos para regular el acceso de menores a redes sociales; Vox, programas de prevención y atención del uso, abuso y adicción a nuevas tecnologías; Sumar, una ley de cajas botín (loot boxes) para proteger a menores; el BNG, restringir los anuncios y promociones de las casas de apuestas y elaborar planes contra la ludopatía.
+
+id = "tecnologia_cultura-menores-pantallas-apuestas"
+tema = "tecnologia_cultura"
+texto = "Respecto al uso que hacen los menores de redes sociales, videojuegos y apuestas, ¿qué tipo de medida deberían priorizar los poderes públicos?"
+contexto = "Los programas electorales proponen instrumentos distintos: normas sobre el acceso a las redes, programas de prevención y atención, regulación de ciertos elementos de los videojuegos y límites a la publicidad de apuestas."
+propuestas = ["psoe-tecnologia_cultura-2", "vox-tecnologia_cultura-9", "sumar-tecnologia_cultura-11", "bng-tecnologia_cultura-8"]
+
+[[respuestas]]
+id = "acceso-redes"
+texto = "Normas que regulen el acceso de los menores a las redes sociales."
+
+[[respuestas]]
+id = "prevencion-atencion"
+texto = "Programas públicos de prevención y atención del uso problemático."
+
+[[respuestas]]
+id = "productos-videojuegos"
+texto = "Una ley que regule los pagos por premios aleatorios en videojuegos."
+
+[[respuestas]]
+id = "publicidad-apuestas"
+texto = "Restricciones a la publicidad y a las promociones de las apuestas."

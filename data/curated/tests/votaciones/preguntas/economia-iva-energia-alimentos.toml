@@ -1,0 +1,28 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Las rebajas del IVA las apoyan PP, Vox y Junts y las rechazan PSOE y Sumar. El impuesto permanente a los beneficios extraordinarios lo apoyan Podemos, Sumar, Bildu, BNG y ERC, con PSOE abstenido, y lo rechazan PP, Vox, Junts y PNV. Limitar precios lo apoyan también PSOE y Sumar, mientras limitar márgenes y crear un supermercado público lo apoyan Podemos, Bildu, BNG y ERC, con Sumar abstenido, y lo rechazan PP, Vox, Junts, PNV y PSOE.
+
+id = "economia-iva-energia-alimentos"
+tema = "economia"
+texto = "Ante el aumento de los precios de la energía y de los alimentos, ¿cuál debería ser la principal medida del Gobierno, si es que debe adoptar alguna?"
+contexto = "En el Congreso se han votado distintas vías ante el aumento de los precios de la energía y los alimentos: rebajas del IVA, un impuesto a los beneficios extraordinarios de las energéticas, límites a precios y márgenes de las empresas, y la creación de una empresa pública que opere en el mercado."
+votaciones = ["leg15-s154-20251211-v001", "leg15-s169-20260326-v048", "leg15-s202-20260930-v003", "leg15-s202-20260930-v004", "leg15-s198-20260916-v006", "leg15-s198-20260916-v007"]
+
+[[respuestas]]
+id = "bajar-iva"
+texto = "Bajar el IVA que se aplica a los alimentos y a la energía"
+
+[[respuestas]]
+id = "gravar-beneficios"
+texto = "Gravar los beneficios extraordinarios de las grandes empresas energéticas"
+
+[[respuestas]]
+id = "limitar-precios-margenes"
+texto = "Fijar por ley límites a los precios y a los márgenes de beneficio"
+
+[[respuestas]]
+id = "empresa-publica"
+texto = "Crear una empresa pública que compita en energía o distribución"
+
+[[respuestas]]
+id = "no-intervenir"
+texto = "No adoptar nuevas medidas y dejar que actúe el mercado"

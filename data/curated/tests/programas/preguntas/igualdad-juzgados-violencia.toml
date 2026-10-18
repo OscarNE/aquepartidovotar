@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox propone eliminar los Juzgados de Violencia sobre la Mujer. PSOE propone juzgados especializados en todo el territorio y BNG crear juzgados exclusivos en varias ciudades gallegas. PP quiere atribuirles los delitos del Convenio de Estambul, ERC convertirlos en juzgados de violencias machistas en todos los ámbitos y PNV especializar a fiscales y jueces en violencia sexual dentro de ellos.
+
+id = "igualdad-juzgados-violencia"
+tema = "igualdad"
+texto = "¿Qué debería hacerse con los juzgados de violencia sobre la mujer?"
+contexto = "En España existen juzgados especializados en violencia sobre la mujer. Los programas electorales proponen desde suprimirlos hasta extender su presencia por el territorio o ampliar los delitos que juzgan."
+propuestas = ["vox-igualdad-4", "psoe-igualdad-4", "bng-igualdad-1", "pp-igualdad-5", "erc-igualdad-2", "pnv-igualdad-7"]
+
+[[respuestas]]
+id = "suprimir"
+texto = "Suprimirlos, de modo que los juzgados ordinarios se encarguen de estos casos."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerlos como están, con las competencias y la implantación territorial actuales."
+
+[[respuestas]]
+id = "extender-territorio"
+texto = "Extender su implantación a más lugares del territorio, sin cambiar los delitos que juzgan."
+
+[[respuestas]]
+id = "ampliar-competencias"
+texto = "Ampliar los delitos que juzgan, como los sexuales, y especializar a sus jueces y fiscales."

@@ -1,0 +1,575 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Alquiler, precios, vivienda pública, desahucios, okupación",
+ "eleccion": "generales-2023",
+ "nombre": "Vivienda",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "Derogaremos la ley de vivienda, que ha generado inseguridad jurídica y no resuelve ninguno de los problemas de fondo del mercado de la vivienda.",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-1",
+   "pagina": 34,
+   "partido": "pp",
+   "resumen": "Derogar la ley de vivienda y proponer un Pacto de Estado de la vivienda con CCAA y entidades locales"
+  },
+  {
+   "cita": "LLEVAREMOS A CABO UN PROGRAMA DE AVALES DESTINADO A JÓVENES de hasta 35 años, a fin de garantizar la concesión de créditos hipotecarios por valor de hasta un 95% de la totalidad del precio de la vivienda.",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-2",
+   "pagina": 34,
+   "partido": "pp",
+   "resumen": "Programa de avales para jóvenes de hasta 35 años que cubra hasta el 95 % del precio de la vivienda"
+  },
+  {
+   "cita": "MOVILIZAREMOS EL SUELO DE TITULARIDAD PÚBLICA destinado a redes públicas de vivienda, tanto patrimonial como demanial, con destino a fórmulas de promoción de vivienda en alquiler asequible.",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-3",
+   "pagina": 34,
+   "partido": "pp",
+   "resumen": "Movilizar suelo público para vivienda en alquiler asequible y promover vivienda social"
+  },
+  {
+   "cita": "IMPULSAREMOS UNA LEY DE SEGURIDAD JURÍDICA EN MATERIA DE URBANISMO, que garantice la perdurabilidad de los planes urbanísticos cuando se impugnen cuestiones no estructurantes de los mismos.",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-4",
+   "pagina": 34,
+   "partido": "pp",
+   "resumen": "Ley de seguridad jurídica en urbanismo para preservar planes impugnados en cuestiones no estructurantes"
+  },
+  {
+   "cita": "APROBAREMOS UN PAQUETE DE MEDIDAS “ANTI-OKUPACIÓN” para permitir que los desalojos se produzcan en un plazo máximo de 24 horas",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-5",
+   "pagina": 82,
+   "partido": "pp",
+   "resumen": "Paquete anti-okupación: desalojos en 24 horas, sin carga tributaria y sin empadronamiento de ocupas"
+  },
+  {
+   "cita": "CREAREMOS UNIDADES DE LAS FUERZAS Y CUERPOS DE SEGURIDAD DEL ESTADO ESPECIALIZADAS EN LA LUCHA CONTRA LA OCUPACIÓN ILEGAL",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-6",
+   "pagina": 82,
+   "partido": "pp",
+   "resumen": "Crear unidades policiales especializadas contra la okupación"
+  },
+  {
+   "cita": "REFORZAREMOS LAS PENAS POR DELITO DE USURPACIÓN en el Código Penal con hasta 3 años de cárcel.",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-7",
+   "pagina": 82,
+   "partido": "pp",
+   "resumen": "Endurecer el delito de usurpación hasta 3 años de cárcel"
+  },
+  {
+   "cita": "para que se puedan devolver las cantidades abonadas por el propietario en concepto de IBI y en el Impuesto sobre el Patrimonio por el periodo que haya durado la ocupación",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-8",
+   "pagina": 83,
+   "partido": "pp",
+   "resumen": "Devolver IBI e Impuesto sobre el Patrimonio al propietario durante la ocupación"
+  },
+  {
+   "cita": "Bonificaremos el Impuesto de Transmisiones y de Actos Jurídicos Documentados o el IBI por compra de una vivienda en el rural",
+   "eleccion": "generales-2023",
+   "id": "pp-vivienda-9",
+   "pagina": 32,
+   "partido": "pp",
+   "resumen": "Bonificar ITP/AJD o IBI por comprar vivienda en el medio rural"
+  },
+  {
+   "cita": "El objetivo será alcanzar el 20% de vivienda pública en régimen de alquiler en los próximos años",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-1",
+   "pagina": 222,
+   "partido": "psoe",
+   "resumen": "Alcanzar el 20% de vivienda pública de alquiler social"
+  },
+  {
+   "cita": "Desarrollaremos las medidas contempladas para la contención de los precios de la vivienda.",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-2",
+   "pagina": 221,
+   "partido": "psoe",
+   "resumen": "Desarrollar las medidas de la Ley de Vivienda para contener precios"
+  },
+  {
+   "cita": "Impediremos cualquier posibilidad de incorporarse al mercado libre mediante procesos de descalificación y/o privatización de vivienda para un uso social, garantizando que no pueda venderse a ningún fondo de inversión.",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-3",
+   "pagina": 223,
+   "partido": "psoe",
+   "resumen": "Impedir la descalificación y privatización de vivienda protegida y su venta a fondos de inversión"
+  },
+  {
+   "cita": "destinen, por lo menos, el 50% a la construcción de viviendas en régimen de alquiler social y alquiler asequible.",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-4",
+   "pagina": 223,
+   "partido": "psoe",
+   "resumen": "Reservar al menos el 50% del suelo VPO a alquiler social y asequible"
+  },
+  {
+   "cita": "Desarrollaremos y aplicaremos la nueva línea de avales del Instituto de Crédito Oficial (ICO) de 2.500 millones de euros para ayudar a los jóvenes menores de 35 años.",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-5",
+   "pagina": 226,
+   "partido": "psoe",
+   "resumen": "Consolidar el Bono Alquiler Joven y avales ICO para jóvenes"
+  },
+  {
+   "cita": "una cuenta de ahorro bonificada para la compra de una primera vivienda. Podrán abrirla jóvenes de hasta 39 años",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-6",
+   "pagina": 226,
+   "partido": "psoe",
+   "resumen": "Cuenta de ahorro bonificada exenta de IRPF para jóvenes de hasta 39 años"
+  },
+  {
+   "cita": "El objetivo es poder rehabilitar más de 500.000 viviendas en esta legislatura.",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-7",
+   "pagina": 225,
+   "partido": "psoe",
+   "resumen": "Rehabilitar más de 500.000 viviendas en la legislatura"
+  },
+  {
+   "cita": "se impulsará la reforma Legislativa normativa para garantizar el desalojo de los ocupas ilegales en un plazo máximo de 48 horas.",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-8",
+   "pagina": 251,
+   "partido": "psoe",
+   "resumen": "Garantizar el desalojo de ocupas ilegales en 48 horas y combatir mafias de ocupación"
+  },
+  {
+   "cita": "utilizando metodologías como housing first o housing led, o programas No Second Night Out",
+   "eleccion": "generales-2023",
+   "id": "psoe-vivienda-9",
+   "pagina": 224,
+   "partido": "psoe",
+   "resumen": "Housing first y plan contra el chabolismo para personas sin hogar"
+  },
+  {
+   "cita": "Tolerancia cero con la ocupación ilegal. Reformaremos tanto del Código Penal como de las Leyes de",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-1",
+   "pagina": 40,
+   "partido": "vox",
+   "resumen": "Tolerancia cero con la okupación: reformas penales y procesales"
+  },
+  {
+   "cita": "de inmuebles okupados ilegalmente del pago del IBI durante el periodo de ocupación ilegal del inmueble",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-2",
+   "pagina": 40,
+   "partido": "vox",
+   "resumen": "Eximir del IBI a propietarios de inmuebles okupados"
+  },
+  {
+   "cita": "impedir que un okupa pueda empadronarse en la vivienda ocupada ilegalmente.",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-3",
+   "pagina": 41,
+   "partido": "vox",
+   "resumen": "Impedir el empadronamiento de okupas"
+  },
+  {
+   "cita": "que asegure un correcto, ágil y armónico desarrollo ur",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-4",
+   "pagina": 40,
+   "partido": "vox",
+   "resumen": "Liberar suelo con una nueva Ley del Suelo"
+  },
+  {
+   "cita": "Modificaremos la Ley del Impuesto sobre el Valor Añadido con el fin de eliminar el IVA en la adquisición de la primera vivienda habitual.",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-5",
+   "pagina": 40,
+   "partido": "vox",
+   "resumen": "Eliminar el IVA en la compra de la primera vivienda habitual"
+  },
+  {
+   "cita": "Recuperaremos la deducción por vivienda habitual en la declaración de la Renta.",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-6",
+   "pagina": 40,
+   "partido": "vox",
+   "resumen": "Recuperar la deducción por vivienda habitual en la Renta"
+  },
+  {
+   "cita": "Derogaremos la Ley por el derecho a la vivienda aprobada por el gobierno de Sánchez",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-7",
+   "pagina": 43,
+   "partido": "vox",
+   "resumen": "Derogar la Ley estatal de vivienda de Sánchez"
+  },
+  {
+   "cita": "Acabaremos con la expropiación temporal de inmuebles y con el control de rentas en el contrato de arrendamiento",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-8",
+   "pagina": 42,
+   "partido": "vox",
+   "resumen": "Acabar con la expropiación temporal y el control de rentas del alquiler"
+  },
+  {
+   "cita": "pondrá límite al encarecimiento que la proliferación masiva de pisos turísticos causa en el precio de la vivienda",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-9",
+   "pagina": 42,
+   "partido": "vox",
+   "resumen": "Limitar el encarecimiento por pisos turísticos con normativa homogénea"
+  },
+  {
+   "cita": "Fomentaremos que los propietarios pongan sus viviendas vacías en alquiler a través del incremento de los beneficios fiscales a las rentas de alquiler",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-10",
+   "pagina": 42,
+   "partido": "vox",
+   "resumen": "Incentivar fiscalmente el alquiler de viviendas vacías"
+  },
+  {
+   "cita": "bonificaremos el ITP en cuota del 100% para compra de vivienda habitual , cuyo precio sea inferior o igual a 300.000 euros",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-11",
+   "pagina": 78,
+   "partido": "vox",
+   "resumen": "Bonificar el ITP al 100% en vivienda habitual hasta 300.000 euros"
+  },
+  {
+   "cita": "El hogar familiar no podrá ser embargado como consecuencia del mero incumplimiento de obligaciones personales.",
+   "eleccion": "generales-2023",
+   "id": "vox-vivienda-12",
+   "pagina": 65,
+   "partido": "vox",
+   "resumen": "Impedir el embargo del hogar familiar por incumplimientos personales"
+  },
+  {
+   "cita": "Invertiremos sostenidamente, durante diez años, el 1% del PIB en construcción, compra, movilización y rehabilitación de vivienda",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-1",
+   "pagina": 76,
+   "partido": "sumar",
+   "resumen": "Invertir el 1% del PIB durante diez años para crear un parque de más de dos millones de viviendas protegidas de alquiler."
+  },
+  {
+   "cita": "haremos obligatoria la declaración de zona de mercado tensionado en las áreas geográficas en las que se cumplan objetivamente los requisitos que la Ley de Vivienda establece",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-2",
+   "pagina": 78,
+   "partido": "sumar",
+   "resumen": "Aplicar la regulación de alquileres a todas las zonas tensionadas, con precio de referencia del 30% de los ingresos de hogares que alquilan, sin depender de la comunidad autónoma."
+  },
+  {
+   "cita": "Estableceremos limitaciones al alquiler turístico, de habitaciones y de temporada para que no se conviertan en una opción que sortee la aplicación de la Ley de Vivienda.",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-3",
+   "pagina": 77,
+   "partido": "sumar",
+   "resumen": "Limitar el alquiler turístico, de habitaciones y de temporada."
+  },
+  {
+   "cita": "La cuantía del bono será de 1.000€ por hogar y ayudará a sufragar una parte del aumento de la hipoteca.",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-4",
+   "pagina": 77,
+   "partido": "sumar",
+   "resumen": "Bono de emergencia de 1.000 € para hogares con hipoteca variable y portabilidad obligatoria de hipotecas a tipo fijo."
+  },
+  {
+   "cita": "Reconoceremos el derecho subjetivo a la vivienda de forma progresiva incluyendo a diferentes colectivos, empezando por las personas en situación de sinhogarismo.",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-5",
+   "pagina": 79,
+   "partido": "sumar",
+   "resumen": "Reconocer progresivamente el derecho subjetivo a la vivienda, empezando por personas sin hogar, con estrategia Housing First."
+  },
+  {
+   "cita": "Desarrollaremos una normativa específica para que en suelo urbano consolidado se garantice una reserva del 30% para vivienda protegida.",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-6",
+   "pagina": 79,
+   "partido": "sumar",
+   "resumen": "Reserva del 30% de vivienda protegida en suelo urbano consolidado."
+  },
+  {
+   "cita": "Convertiremos la Sareb en una herramienta pública que tenga como objetivo garantizar el derecho a la vivienda.",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-7",
+   "pagina": 77,
+   "partido": "sumar",
+   "resumen": "Prohibir la venta de patrimonio público de suelo y vivienda y convertir la Sareb en herramienta pública de vivienda."
+  },
+  {
+   "cita": "el alquiler social obligatorio para grandes tenedores, la dación en pago, obligaciones de resultado para las Administraciones públicas en materia de vivienda alternativa frente a los desahucios",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-8",
+   "pagina": 77,
+   "partido": "sumar",
+   "resumen": "Alquiler social obligatorio para grandes tenedores, dación en pago y obligaciones de vivienda alternativa frente a desahucios."
+  },
+  {
+   "cita": "Aumentaremos la duración mínima de los contratos de arrendamiento de vivienda tendiendo a que sean indefinidos con causas de resolución excepcionales para proteger al propietario.",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-9",
+   "pagina": 77,
+   "partido": "sumar",
+   "resumen": "Aumentar la duración mínima de los contratos de alquiler tendiendo a indefinidos, y crear juzgados especializados y registro de fianzas."
+  },
+  {
+   "cita": "condicionar los beneficios fiscales en el impuesto de sociedades para las SOCIMIS, EDAVS, y las sociedades y fondos de inversión inmobiliarios",
+   "eleccion": "generales-2023",
+   "id": "sumar-vivienda-10",
+   "pagina": 76,
+   "partido": "sumar",
+   "resumen": "Condicionar beneficios fiscales de SOCIMI y fondos inmobiliarios a su valor social y gravar suelos ociosos."
+  },
+  {
+   "cita": "puguin regular íntegrament els contractes d’arrendaments urbans, incloent la regulació dels preus de lloguer, la durada dels contractes i les seves pròrrogues",
+   "eleccion": "generales-2023",
+   "id": "erc-vivienda-1",
+   "pagina": 114,
+   "partido": "erc",
+   "resumen": "Permitir a las comunidades regular íntegramente los alquileres, incluidos precios"
+  },
+  {
+   "cita": "Garantir la dació en pagament i la cancel·lació de deutes vinculats a l’adquisició de l’habitatge habitual",
+   "eleccion": "generales-2023",
+   "id": "erc-vivienda-2",
+   "pagina": 114,
+   "partido": "erc",
+   "resumen": "Garantizar la dación en pago y segunda oportunidad"
+  },
+  {
+   "cita": "Incrementar el parc d’habitatge existent sotmès a algun tipus de protecció pública",
+   "eleccion": "generales-2023",
+   "id": "erc-vivienda-3",
+   "pagina": 114,
+   "partido": "erc",
+   "resumen": "Aumentar el parque de vivienda protegida"
+  },
+  {
+   "cita": "Proposició de llei de per a recuperar els pisos de la Sareb.",
+   "eleccion": "generales-2023",
+   "id": "erc-vivienda-4",
+   "pagina": 115,
+   "partido": "erc",
+   "resumen": "Ley para recuperar los pisos de la Sareb"
+  },
+  {
+   "cita": "Restablir la deducció en l’IRPF de les rendes de lloguer de l’habitatge habitual als arrendataris",
+   "eleccion": "generales-2023",
+   "id": "erc-vivienda-5",
+   "pagina": 115,
+   "partido": "erc",
+   "resumen": "Restablecer la deducción del alquiler en el IRPF"
+  },
+  {
+   "cita": "Atribuir a les administracions competents en matèria d’habitatge la facultat de demanar judicialment la recuperació de la possessió d’habitatges",
+   "eleccion": "generales-2023",
+   "id": "erc-vivienda-6",
+   "pagina": 114,
+   "partido": "erc",
+   "resumen": "Permitir a las administraciones recuperar viviendas por inactividad de la propiedad"
+  },
+  {
+   "cita": "augmentar progressivament els fons estatals destinats a polítiques d’habitatge, per a situar-los en la mitjana europea, del 0,6 % del PIB",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-1",
+   "pagina": 94,
+   "partido": "junts",
+   "resumen": "Elevar el gasto estatal en vivienda a la media europea (0,6 % del PIB) y transferir a la Generalitat su parte proporcional para vivienda social y parque público de alquiler."
+  },
+  {
+   "cita": "Exigir la transmissió a la Generalitat i als ajuntaments del 30% dels pisos buits que la SAREB té a Catalunya",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-2",
+   "pagina": 95,
+   "partido": "junts",
+   "resumen": "Exigir la transmisión del 30 % de los pisos vacíos de la SAREB en Catalunya a Generalitat y ayuntamientos."
+  },
+  {
+   "cita": "Impulsar un canvi en profunditat de la Llei d’Arrendaments Urbans (LAU)",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-3",
+   "pagina": 96,
+   "partido": "junts",
+   "resumen": "Reformar la LAU para potenciar el alquiler con contratos indefinidos voluntarios o, si no, transferir la competencia para una ley catalana de arrendamientos."
+  },
+  {
+   "cita": "desallotjament cautelar en 48h en els supòsits d’ocupacions que pertorbin la convivència o que tinguin caràcter delinqüencial",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-4",
+   "pagina": 126,
+   "partido": "junts",
+   "resumen": "Agilizar la respuesta ante la okupación ilegal con desalojo cautelar en 48 h en casos que perturben la convivencia o sean delincuenciales, atendiendo la vulnerabilidad."
+  },
+  {
+   "cita": "Blindar contra possibles recursos d’inconstitucionalitat de les lleis i decrets llei del Parlament de Catalunya relatius a la protecció del dret a l’habitatge",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-5",
+   "pagina": 95,
+   "partido": "junts",
+   "resumen": "Blindar las leyes catalanas de vivienda y protección frente a desahucios contra recursos de inconstitucionalidad."
+  },
+  {
+   "cita": "Cal modificar els mecanismes per condonar els deutes i començar de nou.",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-6",
+   "pagina": 96,
+   "partido": "junts",
+   "resumen": "Reformar la ley de segunda oportunidad para condonar deudas por sobreendeudamiento hipotecario o fracaso empresarial."
+  },
+  {
+   "cita": "Limitar les reduccions dels rendiments del lloguer a l’IRPF quan els lloguers es trobin per sota de l'Índex de Referència de Preus del Lloguer",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-7",
+   "pagina": 95,
+   "partido": "junts",
+   "resumen": "Incentivos fiscales (IRPF, sociedades, IBI) a alquileres por debajo del índice de referencia de precios fijado por la Generalitat."
+  },
+  {
+   "cita": "Transformar el “Bono Joven” en una veritable renda per a l’emancipació́ juvenil",
+   "eleccion": "generales-2023",
+   "id": "junts-vivienda-8",
+   "pagina": 98,
+   "partido": "junts",
+   "resumen": "Medidas para jóvenes: transformar el Bono Joven en renta de emancipación, avales hipotecarios del ICO hasta 35 años y recuperar la deducción por alquiler para menores de 30."
+  },
+  {
+   "cita": "Recuperar, de manera indefinida, la prórroga automática de los contratos de alquiler en caso de renovación, manteniendo condiciones y cuantías de renta.",
+   "eleccion": "generales-2023",
+   "id": "bildu-vivienda-1",
+   "pagina": 4,
+   "partido": "bildu",
+   "resumen": "Recuperar de forma indefinida la prórroga automática de los contratos de alquiler"
+  },
+  {
+   "cita": "la congelación retroactiva de las cuotas hipotecarias para hipotecas inferiores a 250.000€ limitando el aumento a un máximo del 15%",
+   "eleccion": "generales-2023",
+   "id": "bildu-vivienda-2",
+   "pagina": 4,
+   "partido": "bildu",
+   "resumen": "Congelar retroactivamente las cuotas hipotecarias (hipotecas de menos de 250.000 €), con tope del 15 % de subida"
+  },
+  {
+   "cita": "Establecer la obligatoriedad de cumplir el Código de Buenas Prácticas de la Banca para hacer frente a los pagos hipotecarios y",
+   "eleccion": "generales-2023",
+   "id": "bildu-vivienda-3",
+   "pagina": 4,
+   "partido": "bildu",
+   "resumen": "Hacer obligatorio el Código de Buenas Prácticas de la Banca y ampliar su alcance"
+  },
+  {
+   "cita": "Abogamos por políticas que fomenten el alquiler y la promoción de vivienda pública sufi ciente para hacer frente a esta realidad",
+   "eleccion": "generales-2023",
+   "id": "pnv-vivienda-1",
+   "pagina": 45,
+   "partido": "pnv",
+   "resumen": "Fomentar el alquiler y la promoción de vivienda pública suficiente, atendiendo a emergencias sociales."
+  },
+  {
+   "cita": "Pero no podemos compartir las propuestas que erosionen nuestro autogobierno y menoscaben al Parlamento Vasco",
+   "eleccion": "generales-2023",
+   "id": "pnv-vivienda-2",
+   "pagina": 45,
+   "partido": "pnv",
+   "resumen": "Rechazar propuestas estatales de vivienda que erosionen las competencias vascas."
+  },
+  {
+   "cita": "EAJ-PNV se compromete igualmente a seguir impulsando acuerdos como el logrado para la ciudad de Donostia con los terrenos de Loiola, donde se construirán cientos de viviendas.",
+   "eleccion": "generales-2023",
+   "id": "pnv-vivienda-3",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Impulsar acuerdos como el de los terrenos de Loiola en Donostia para construir viviendas."
+  },
+  {
+   "cita": "Y abogaremos por un equilibrio entre arrendatario y arrendador que asegure los derechos de ambas partes.",
+   "eleccion": "generales-2023",
+   "id": "pnv-vivienda-4",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Buscar equilibrio entre arrendatario y arrendador que asegure los derechos de ambas partes."
+  },
+  {
+   "cita": "Aumentar o investimento destinado á vivenda até alcanzar os 250 euros por habitante.",
+   "eleccion": "generales-2023",
+   "id": "bng-vivienda-1",
+   "pagina": 15,
+   "partido": "bng",
+   "resumen": "Elevar la inversión en vivienda hasta 250 euros por habitante"
+  },
+  {
+   "cita": "transferir de forma gratuíta as vivendas, solos e promocións da SAREB, de forma que permitan aumentar a oferta de parque público de vivenda do IGVS",
+   "eleccion": "generales-2023",
+   "id": "bng-vivienda-2",
+   "pagina": 15,
+   "partido": "bng",
+   "resumen": "Transferir gratuitamente a Galicia las viviendas y suelos de la SAREB para ampliar el parque público"
+  },
+  {
+   "cita": "Incrementar as reservas mínimas de solo de vivenda protexida, especialmente para actuacións de renovación e rexeneración urbanas.",
+   "eleccion": "generales-2023",
+   "id": "bng-vivienda-3",
+   "pagina": 15,
+   "partido": "bng",
+   "resumen": "Aumentar las reservas mínimas de suelo de vivienda protegida"
+  },
+  {
+   "cita": "Impulsar a protección das persoas arrendadoras fomentando, entre outros, contratos máis longos e estábeis.",
+   "eleccion": "generales-2023",
+   "id": "bng-vivienda-4",
+   "pagina": 15,
+   "partido": "bng",
+   "resumen": "Proteger a arrendadores con contratos más largos y estables"
+  },
+  {
+   "cita": "Ampliar os criterios de recargo do IBI de forma que promovan unha maior mobilización da vivenda baleira.",
+   "eleccion": "generales-2023",
+   "id": "bng-vivienda-5",
+   "pagina": 15,
+   "partido": "bng",
+   "resumen": "Ampliar el recargo del IBI para movilizar la vivienda vacía y destinarla a alquiler accesible"
+  },
+  {
+   "cita": "Evitar a degradación, o alleamento e a privatización do patrimonio público do solo e da vivenda, nomeadamente de entidades estatais como AdIF, INVIEd ou Portos do Estado",
+   "eleccion": "generales-2023",
+   "id": "bng-vivienda-6",
+   "pagina": 15,
+   "partido": "bng",
+   "resumen": "Evitar la privatización del patrimonio público de suelo y vivienda de ADIF, INVIED o Puertos del Estado"
+  },
+  {
+   "cita": "Modificar os criterios do bono xove de vivenda, para adecualo á realidade dos pisos compartidos.",
+   "eleccion": "generales-2023",
+   "id": "bng-vivienda-7",
+   "pagina": 16,
+   "partido": "bng",
+   "resumen": "Adaptar el bono joven de vivienda a los pisos compartidos y dar prioridad a la juventud en vivienda pública"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "vivienda"
+}

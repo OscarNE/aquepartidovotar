@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: La moción incluía prohibir la promoción y difusión de estas prácticas: la apoyaron PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG; PNV se abstuvo; PP y Vox votaron no.
+
+id = "lgtbi-difusion-terapias-internet"
+tema = "lgtbi"
+texto = "¿Qué debería hacer el Estado respecto a la promoción y difusión de las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona, también en internet?"
+contexto = "Se denomina «terapias de conversión» a las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona. Quienes defienden prohibir su promoción y difusión señalan el posible daño a quienes las reciben. Quienes se oponen señalan que prohibirlas limitaría contenidos y mensajes protegidos por la libertad de expresión. El Congreso votó una moción que incluía prohibir esa promoción y difusión, también en internet."
+votaciones = ["leg15-s191-20260625-v015"]
+
+[[respuestas]]
+id = "prohibir-todo"
+texto = "Prohibir toda su promoción y difusión, también en internet."
+
+[[respuestas]]
+id = "solo-publicidad"
+texto = "Prohibir solo su publicidad comercial y permitir otros mensajes."
+
+[[respuestas]]
+id = "sin-prohibicion"
+texto = "No prohibir su difusión y permitirla como cualquier otra opinión."

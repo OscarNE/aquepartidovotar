@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP propone mantener las sanciones a Rusia y el apoyo militar, económico y humanitario a Ucrania; PSOE, ERC y PNV también expresan su apoyo a Ucrania. Sumar pone el acento en la ayuda humanitaria y en la reconstrucción. El BNG propone cesar el envío de armas, reforzar el material humanitario y buscar una salida negociada.
+
+id = "ue_exterior-ayuda-militar-ucrania"
+tema = "ue_exterior"
+texto = "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?"
+contexto = "España forma parte de la UE y la OTAN. Los programas de los partidos difieren en si la ayuda a Ucrania debe incluir el envío de armas, en si se mantienen las sanciones a Rusia y en qué peso se da a la ayuda humanitaria y a la vía negociada."
+propuestas = ["pp-ue_exterior-1", "psoe-ue_exterior-1", "sumar-ue_exterior-3", "bng-ue_exterior-2", "erc-ue_exterior-4", "pnv-ue_exterior-4"]
+
+[[respuestas]]
+id = "militar-y-sanciones"
+texto = "Mantener el apoyo militar, económico y humanitario a Ucrania y las sanciones a Rusia mientras sea necesario."
+
+[[respuestas]]
+id = "apoyo-sin-armas-nuevas"
+texto = "Mantener el apoyo a Ucrania y centrarlo en la ayuda humanitaria y la reconstrucción, sin ampliar el envío de armas."
+
+[[respuestas]]
+id = "cesar-armas-negociar"
+texto = "Dejar de enviar armas a Ucrania, enviar solo material humanitario y promover una salida negociada."

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Separa cuatro vías. Facilitar la construcción con colaboración público-privada tuvo sí de PP, Vox y Junts, abstención de PNV y PSOE y no de Sumar, Podemos, ERC y Bildu. Movilizar el suelo público del Estado para alquiler asequible tuvo sí de PP, Vox, ERC y BNG, no de Bildu, Podemos y Sumar y abstención de Junts, PNV y PSOE. Reforzar el parque público protegido tuvo sí de PSOE, Sumar, Podemos, ERC, Bildu y BNG, y no de PP, Vox y Junts. Expropiar el uso de viviendas de grandes propietarios tuvo sí de Bildu, BNG, ERC y Podemos, abstención de PSOE y Sumar, y no de PP, Vox, Junts y PNV.
+
+id = "vivienda-aumentar-oferta"
+tema = "vivienda"
+texto = "¿Cómo debería aumentarse la oferta de vivienda asequible?"
+contexto = "Hay propuestas distintas sobre quién debe aportar nuevas viviendas y cómo: facilitar la construcción privada, combinar suelo público con iniciativa privada, ampliar el parque público o incorporar a él viviendas ya existentes. Cada vía tiene costes y plazos distintos."
+votaciones = ["leg15-s161-20260218-v005", "leg15-s161-20260218-v007", "leg15-s180-20260520-v004", "leg15-s198-20260916-v005"]
+
+[[respuestas]]
+id = "promotores-privados"
+texto = "Facilitando que los promotores privados construyan más, con menos trámites."
+
+[[respuestas]]
+id = "suelo-publico-alquiler"
+texto = "Cediendo suelo público para construir vivienda de alquiler con precio limitado."
+
+[[respuestas]]
+id = "parque-publico-protegido"
+texto = "Construyendo las administraciones vivienda protegida de titularidad pública permanente."
+
+[[respuestas]]
+id = "uso-grandes-propietarios"
+texto = "Incorporando al parque público el uso de viviendas de grandes propietarios."

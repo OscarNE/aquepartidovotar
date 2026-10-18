@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s023-20240222-v017, leg15-s052-20240627-v043, leg15-s052-20240627-v044, leg15-s056-20240723-v068
+# Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a la ley de representación paritaria; PP y Vox votaron no. En la enmienda de devolución, solo Vox votó por rechazar la ley entera: el PP votó no a devolverla aunque luego votó en contra de aprobarla. Así se distingue una postura contraria pero moderada (PP) de un rechazo total (Vox).
+
+id = "igualdad-paridad-ley"
+tema = "igualdad"
+texto = "¿Debería la ley obligar a que haya una presencia equilibrada de mujeres y hombres en listas electorales, gobiernos y órganos de dirección?"
+contexto = "Una norma de paridad fija porcentajes mínimos para cada sexo en ciertos órganos. A favor se dice que corrige la infrarrepresentación de las mujeres; en contra, que limita la libertad de cada organización para elegir a sus miembros."
+votaciones = ["leg15-s023-20240222-v017", "leg15-s052-20240627-v043", "leg15-s052-20240627-v044", "leg15-s056-20240723-v068"]
+
+[[respuestas]]
+id = "obligar"
+texto = "Sí, la ley debería exigir esa presencia equilibrada"
+
+[[respuestas]]
+id = "fomentar"
+texto = "Debería fomentarse con incentivos, pero sin imponerla"
+
+[[respuestas]]
+id = "no-regular"
+texto = "No, cada organización debería decidir libremente"

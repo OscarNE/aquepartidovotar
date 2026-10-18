@@ -3,6 +3,9 @@ y guardado en git (data/packs/) para poder revisar qué vio el modelo.
 
 ``preguntas``: un pack por tema con las votaciones más útiles para formular preguntas
 que distingan a los partidos.
+
+``programas``: un pack por tema con las propuestas de cada partido sacadas de su
+programa (``aqpv llm posiciones-programas``), cada una con su cita y su página.
 """
 
 from __future__ import annotations
@@ -86,6 +89,47 @@ def build_preguntas() -> dict[str, dict]:
     return packs
 
 
+def build_programas(eleccion: str = "generales-2023") -> dict[str, dict]:
+    from aqpv import llm
+    from aqpv.sources import programas as src
+
+    partidos = _partidos_test()
+    con_programa = [
+        p["partido"]
+        for p in src.programas()
+        if p["eleccion"] == eleccion and p["url"] and p["partido"] in partidos
+    ]
+    regs = llm.Proposals("posiciones_programas").records
+    out = {}
+    for tema in temas():
+        t = tema["tema"]
+        propuestas = []
+        for partido in con_programa:
+            r = regs.get(f"{eleccion}/{partido}/{t}")
+            for n, pr in enumerate(r["output"]["propuestas"] if r else [], 1):
+                propuestas.append(
+                    {"id": f"{partido}-{t}-{n}", "partido": partido, "eleccion": eleccion, **pr}
+                )
+        out[t] = {
+            "tema": t,
+            "nombre": tema["nombre"],
+            "descripcion": tema["descripcion"],
+            "eleccion": eleccion,
+            "partidos": con_programa,
+            "con_programa": con_programa,
+            "sin_postura": [
+                p for p in con_programa if not any(x["partido"] == p for x in propuestas)
+            ],  # fmt: skip
+            "propuestas": propuestas,
+        }
+    return out
+
+
+def propuestas() -> dict[str, dict]:
+    """id de propuesta -> propuesta (de todos los packs de programas)."""
+    return {x["id"]: x for p in load("programas").values() for x in p["propuestas"]}
+
+
 def write(kind: str, packs: dict[str, dict]) -> None:
     d = PACKS / kind
     d.mkdir(parents=True, exist_ok=True)
@@ -104,9 +148,13 @@ def load(kind: str) -> dict[str, dict]:
 
 
 def run(kind: str) -> int:
-    packs = {"preguntas": build_preguntas}[kind]()
+    packs = {"preguntas": build_preguntas, "programas": build_programas}[kind]()
     write(kind, packs)
     for name, p in packs.items():
+        if kind == "programas":
+            aviso = f"  sin postura: {', '.join(p['sin_postura'])}" if p["sin_postura"] else ""
+            print(f"{name}: {len(p['propuestas'])} propuestas{aviso}")
+            continue
         sin = [x for x in p["partidos"] if all(v["posiciones"][x] is None for v in p["votaciones"])]
         aviso = f"  sin votos de: {', '.join(sin)}" if sin else ""
         print(f"{name}: {len(p['votaciones'])} de {p['candidatas']} votaciones{aviso}")

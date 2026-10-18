@@ -1,6 +1,6 @@
 """Efectos con doble codificación: cuánto encaja cada respuesta con cada partido.
 
-Para cada pregunta adoptada (data/curated/preguntas/):
+Para cada pregunta del test de votaciones (las de curated/tests/votaciones/seleccion.csv):
 
 1. **Dos codificadores independientes** (``efectos_a``, ``efectos_b``; modelos distintos
    en modelos.toml, mismo prompt) puntúan cada (partido, respuesta) de -2 a +2 con
@@ -17,7 +17,7 @@ El pack del tema va como contexto compartido (``llm.CONTEXTO``): las preguntas d
 mismo tema comparten caché.
 
 Salidas: data/proposals/efectos_{a,b,arbitro}.jsonl, y la propuesta combinada en
-data/proposals/efectos.csv (mismas columnas que curated/efectos.csv) con su vista
+data/proposals/efectos.csv (mismas columnas que su efectos.csv en curated) con su vista
 data/proposals/efectos.md. ``aqpv adopt --efectos`` la pasa a curated.
 """
 
@@ -27,24 +27,39 @@ import csv
 import io
 import json
 import tomllib
+from pathlib import Path
 
-from aqpv import llm, packs
-from aqpv.paths import CURATED, DATA
+from aqpv import banco, llm, packs
+from aqpv.paths import DATA
+from aqpv.stages.preguntas import leer_seleccion
 
-PROPUESTA = DATA / "proposals" / "efectos.csv"
-REVIEW = DATA / "proposals" / "efectos.md"
 COLUMNAS = ["pregunta", "respuesta", "partido", "valor", "confianza", "pruebas", "nota"]
 
 
+def propuesta() -> Path:
+    return banco.actual().proposal("efectos", ".csv")
+
+
+def review() -> Path:
+    return banco.actual().proposal("efectos", ".md")
+
+
 def preguntas_adoptadas() -> list[dict]:
-    qs = [tomllib.loads(p.read_text()) for p in sorted((CURATED / "preguntas").glob("*.toml"))]
-    return sorted(qs, key=lambda q: (q.get("orden", 0), q["id"]))
+    """Las preguntas del test, en su orden. Las adoptadas que no están en la selección
+    no se codifican."""
+    d = banco.actual().dir / "preguntas"
+    return [tomllib.loads((d / f"{q}.toml").read_text()) for q in leer_seleccion()]
 
 
 def _contexto(pack: dict) -> str:
-    return "Pack del tema (votaciones):\n" + json.dumps(
-        pack["votaciones"], ensure_ascii=False, sort_keys=True
+    b = banco.actual()
+    return f"Pack del tema ({b.nombre_pack}):\n" + json.dumps(
+        pack[b.evidencias], ensure_ascii=False, sort_keys=True
     )
+
+
+def _por_id(evidencias: list[dict]) -> dict[str, dict]:
+    return {v[banco.actual().id_evidencia]: v for v in evidencias}
 
 
 def _pack_de(entrada: dict) -> list[dict]:
@@ -52,7 +67,7 @@ def _pack_de(entrada: dict) -> list[dict]:
 
 
 def items() -> list[tuple[str, dict]]:
-    pks = packs.load("preguntas")
+    pks = packs.load(banco.actual().pack)
     out = []
     for q in preguntas_adoptadas():
         pack = pks[q["tema"]]
@@ -74,8 +89,8 @@ def _comprobar_pruebas(e: dict, pack: dict[str, dict]) -> str | None:
     for vid in e["pruebas"]:
         if vid not in pack:
             return f"{e['partido']}/{e['respuesta']}: prueba {vid} no está en el pack"
-        if pack[vid]["posiciones"].get(e["partido"]) is None:
-            return f"{e['partido']}/{e['respuesta']}: en {vid} no consta la posición del partido"
+        if not banco.actual().de_partido(pack[vid], e["partido"]):
+            return f"{e['partido']}/{e['respuesta']}: {vid} no dice nada de la postura del partido"
     if e["confianza"] == "documentada" and not e["pruebas"]:
         return f"{e['partido']}/{e['respuesta']}: documentada sin pruebas"
     return None
@@ -89,7 +104,7 @@ def validar_codificacion(entrada: dict, salida: dict) -> str | None:
     if set(devueltas) != esperadas or len(devueltas) != len(esperadas):
         faltan = sorted(esperadas - set(devueltas))[:5]
         return f"faltan o sobran casillas (faltan {faltan}…)"
-    pack = {v["votacion"]: v for v in _pack_de(entrada)}
+    pack = _por_id(_pack_de(entrada))
     for e in salida["efectos"]:
         if err := _comprobar_pruebas(e, pack):
             return err
@@ -126,7 +141,7 @@ def _por_casilla(record: dict | None) -> dict[tuple[str, str], dict]:
 
 
 def items_arbitro(cods: list[tuple[str, dict]]) -> list[tuple[str, dict]]:
-    ra, rb = llm.Proposals("efectos_a").records, llm.Proposals("efectos_b").records
+    ra, rb = _registros("efectos_a"), _registros("efectos_b")
     out = []
     for qid, entrada in cods:
         a, b = _por_casilla(ra.get(qid)), _por_casilla(rb.get(qid))
@@ -161,7 +176,7 @@ def validar_arbitraje(entrada: dict, salida: dict) -> str | None:
     devueltas = [(d["partido"], d["respuesta"]) for d in salida["decisiones"]]
     if set(devueltas) != esperadas or len(devueltas) != len(esperadas):
         return "decisiones distintas de los desacuerdos enviados"
-    pack = {v["votacion"]: v for v in _pack_de(entrada)}
+    pack = _por_id(_pack_de(entrada))
     for d in salida["decisiones"]:
         if err := _comprobar_pruebas(d, pack):
             return err
@@ -169,9 +184,9 @@ def validar_arbitraje(entrada: dict, salida: dict) -> str | None:
 
 
 def combinar(cods: list[tuple[str, dict]]) -> tuple[list[dict], dict[str, dict]]:
-    """Filas para curated/efectos.csv y un resumen por pregunta."""
-    ra, rb = llm.Proposals("efectos_a").records, llm.Proposals("efectos_b").records
-    rarb = llm.Proposals("efectos_arbitro").records
+    """Filas para el efectos.csv del test y un resumen por pregunta."""
+    ra, rb = _registros("efectos_a"), _registros("efectos_b")
+    rarb = _registros("efectos_arbitro")
     filas, resumen = [], {}
     for qid, entrada in cods:
         a, b = _por_casilla(ra.get(qid)), _por_casilla(rb.get(qid))
@@ -212,7 +227,7 @@ def combinar(cods: list[tuple[str, dict]]) -> tuple[list[dict], dict[str, dict]]
                         "partido": p,
                         "valor": ef["valor"],
                         "confianza": ef["confianza"],
-                        "pruebas": "|".join(f"congreso:{v}" for v in ef["pruebas"]),
+                        "pruebas": "|".join(f"{banco.actual().ref}:{v}" for v in ef["pruebas"]),
                         "nota": ef["nota"],
                     }
                 )
@@ -284,15 +299,20 @@ def render(cods: list[tuple[str, dict]], filas: list[dict], resumen: dict) -> st
     return "\n".join(lines) + "\n"
 
 
+def _registros(base: str) -> dict[str, dict]:
+    return llm.Proposals(banco.actual().etapa(base)).records
+
+
 def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int:
     """``model`` sustituye a los de modelos.toml para las tres subetapas."""
+    b = banco.actual()
     cods = items()
     fallidos = 0
     for etapa, clave_modelo in (("efectos_a", "efectos-a"), ("efectos_b", "efectos-b")):
         stage = llm.Stage.load(
-            etapa,
+            b.etapa(etapa),
             llm.modelo(clave_modelo, model),
-            prompt="efectos",
+            prompt=b.prompt("efectos"),
             effort=llm.esfuerzo(clave_modelo),
         )
         s = llm.run(
@@ -300,8 +320,9 @@ def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int
         )
         fallidos += s["lotes_fallidos"]
     arbitro = llm.Stage.load(
-        "efectos_arbitro",
+        b.etapa("efectos_arbitro"),
         llm.modelo("efectos-arbitro", model),
+        prompt=b.prompt("efectos_arbitro"),
         effort=llm.esfuerzo("efectos-arbitro"),
     )
     s = llm.run(
@@ -315,33 +336,32 @@ def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int
     fallidos += s["lotes_fallidos"]
 
     filas, resumen = combinar(cods)
-    PROPUESTA.write_text(_csv(filas))
-    REVIEW.write_text(render(cods, filas, resumen))
+    propuesta().write_text(_csv(filas))
+    review().write_text(render(cods, filas, resumen))
     dudosos = sum(r.get("dudoso", 0) for r in resumen.values())
-    print(
-        f"{len(filas)} efectos propuestos ({dudosos} dudosos) -> {REVIEW.relative_to(DATA.parent)}"
-    )
+    md = review().relative_to(DATA.parent)
+    print(f"{len(filas)} efectos propuestos ({dudosos} dudosos) -> {md}")
     return 1 if fallidos else 0
 
 
 def adopt() -> int:
-    """Añade a curated/efectos.csv las filas propuestas que aún no estén. Nunca cambia
+    """Añade al efectos.csv del test las filas propuestas que aún no estén. Nunca cambia
     una fila que ya exista: lo de curated lo ha decidido una persona."""
-    if not PROPUESTA.exists():
+    if not propuesta().exists():
         print("No hay propuesta: ejecuta `aqpv llm efectos`.")
         return 1
-    destino = CURATED / "efectos.csv"
+    destino = banco.actual().dir / "efectos.csv"
     with open(destino, newline="") as f:
         actuales = list(csv.DictReader(f))
     hay = {(r["pregunta"], r["respuesta"], r["partido"]) for r in actuales}
-    with open(PROPUESTA, newline="") as f:
+    with open(propuesta(), newline="") as f:
         nuevas = [
             r for r in csv.DictReader(f) if (r["pregunta"], r["respuesta"], r["partido"]) not in hay
         ]
     destino.write_text(_csv(actuales + nuevas))
     dudosas = sum(r["nota"].startswith("DUDOSO") for r in nuevas)
     print(
-        f"{len(nuevas)} efectos añadidos a curated/efectos.csv ({len(actuales)} ya estaban, "
-        f"sin tocar). {dudosas} marcados DUDOSO en la nota: revísalos."
+        f"{len(nuevas)} efectos añadidos a curated/tests/{banco.actual().test}/efectos.csv "
+        f"({len(actuales)} ya estaban, sin tocar). {dudosas} marcados DUDOSO en la nota: revísalos."
     )
     return 0

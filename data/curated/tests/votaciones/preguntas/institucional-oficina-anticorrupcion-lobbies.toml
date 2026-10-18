@@ -1,0 +1,25 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s131-20250916-v002, leg15-s198-20260916-v016
+# Por qué: La Oficina de prevención de la corrupción recibió el sí de PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG, y el no de PP, Vox y Junts. El decreto sobre grupos de interés tuvo el sí de PSOE, Sumar, ERC, Bildu y BNG, el no de PP, Vox y Junts y la abstención de PNV y Podemos. Así se distinguen los partidos que apoyan ambas medidas, los que se quedan a medias y los que rechazan las dos.
+
+id = "institucional-oficina-anticorrupcion-lobbies"
+tema = "institucional"
+texto = "¿Debería el Estado crear nuevos organismos y normas para prevenir la corrupción y controlar la actividad de los grupos de presión (lobbies)?"
+contexto = "Se han planteado una Oficina de prevención de la corrupción y un registro con reglas de transparencia para quienes intentan influir en las decisiones públicas. Hay quien lo ve como una garantía necesaria y quien lo ve como más burocracia o como una medida insuficiente o mal planteada."
+votaciones = ["leg15-s131-20250916-v002", "leg15-s198-20260916-v016"]
+
+[[respuestas]]
+id = "si-ambas"
+texto = "Sí, hace falta una oficina anticorrupción y regular a los lobbies"
+
+[[respuestas]]
+id = "solo-lobbies"
+texto = "Solo regular a los lobbies, sin crear otro organismo nuevo"
+
+[[respuestas]]
+id = "otra-forma"
+texto = "Hay que combatir la corrupción, pero con otras medidas distintas"
+
+[[respuestas]]
+id = "no-necesario"
+texto = "No, los controles y organismos actuales son suficientes"

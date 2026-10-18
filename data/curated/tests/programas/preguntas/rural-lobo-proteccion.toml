@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP propone restablecer la protección previa a 2021 y permitir su control al norte del Duero. Vox propone excluir al lobo del listado de especies protegidas. Sumar propone incluir al lobo ibérico en el Catálogo de Especies Amenazadas. Las respuestas recogen estas tres posturas, más la de mantener el régimen vigente.
+
+id = "rural-lobo-proteccion"
+tema = "rural"
+texto = "¿Qué régimen de protección legal debería tener el lobo en España?"
+contexto = "El lobo es una especie presente sobre todo en el norte peninsular, y su régimen legal determina si se puede cazar o controlar su población. La protección del lobo se debate en relación con los daños al ganado y con la conservación de la especie."
+propuestas = ["pp-rural-1", "vox-rural-3", "sumar-rural-11"]
+
+[[respuestas]]
+id = "proteccion-estricta"
+texto = "Protegerlo de forma estricta en todo el país, con la categoría legal de especie amenazada."
+
+[[respuestas]]
+id = "mantener-regimen"
+texto = "Mantener el régimen de protección que tiene ahora, sin cambiar su categoría legal."
+
+[[respuestas]]
+id = "control-norte"
+texto = "Permitir el control de su población al norte del Duero y mantener la protección en el resto del país."
+
+[[respuestas]]
+id = "sin-proteccion"
+texto = "Retirarle la protección especial en todo el país, sin distinguir zonas."

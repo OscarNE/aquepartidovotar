@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: ERC, Junts y BNG proponen bajar el IVA cultural al 4 % o al tipo superreducido; PP, PSOE y Vox plantean incentivos a la aportación privada (nueva ley de mecenazgo, deducciones para artes escénicas y música); Sumar propone elevar el presupuesto de cultura hasta el 1 % de los PGE y extender el Bono Cultural Joven.
+
+id = "tecnologia_cultura-apoyo-fiscal-cultura"
+tema = "tecnologia_cultura"
+texto = "Si el Estado apoya la cultura, ¿cuál debería ser su instrumento principal?"
+contexto = "Los programas electorales proponen distintas vías para apoyar la cultura: rebajar impuestos sobre bienes y servicios culturales, incentivar fiscalmente las aportaciones privadas o aumentar el gasto público directo."
+propuestas = ["erc-tecnologia_cultura-2", "junts-tecnologia_cultura-9", "bng-tecnologia_cultura-6", "psoe-tecnologia_cultura-6", "pp-tecnologia_cultura-5", "vox-tecnologia_cultura-8", "sumar-tecnologia_cultura-5", "sumar-tecnologia_cultura-6"]
+
+[[respuestas]]
+id = "iva-reducido"
+texto = "Bajar el IVA de los bienes y servicios culturales hasta el tipo mínimo."
+
+[[respuestas]]
+id = "incentivos-privados"
+texto = "Dar ventajas fiscales a quienes aportan dinero privado a la cultura."
+
+[[respuestas]]
+id = "gasto-directo"
+texto = "Subir el gasto público directo, con más presupuesto y ayudas a la cultura."

@@ -1,0 +1,535 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Violencia de género, paridad, brecha salarial",
+ "eleccion": "generales-2023",
+ "nombre": "Igualdad y feminismo",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "CUMPLIREMOS EL PACTO DE ESTADO CONTRA LA VIOLENCIA DE GÉNERO PROMOVIDO POR EL PARTIDO POPULAR, evaluando cada una de sus medidas y actualizando los contenidos para una mayor efectividad",
+   "eleccion": "generales-2023",
+   "id": "pp-igualdad-1",
+   "pagina": 62,
+   "partido": "pp",
+   "resumen": "Cumplir y actualizar el Pacto de Estado contra la violencia de género, evaluando cada una de sus medidas"
+  },
+  {
+   "cita": "Modificaremos la ley para tipificar la violencia digital y luchar contra la violencia de control, amenazas o violencia psicológica a través de los móviles y otros dispositivos digitales.",
+   "eleccion": "generales-2023",
+   "id": "pp-igualdad-2",
+   "pagina": 62,
+   "partido": "pp",
+   "resumen": "Tipificar la violencia digital y combatir la violencia de control y psicológica a través de móviles, especialmente entre menores"
+  },
+  {
+   "cita": "APROBAREMOS UNA LEY ORGÁNICA INTEGRAL DE LUCHA CONTRA LA TRATA CON FINES DE EXPLOTACIÓN SEXUAL",
+   "eleccion": "generales-2023",
+   "id": "pp-igualdad-3",
+   "pagina": 62,
+   "partido": "pp",
+   "resumen": "Aprobar una ley orgánica integral contra la trata con fines de explotación sexual, con estatuto de protección de las víctimas y persecución de proxenetas"
+  },
+  {
+   "cita": "REFORZAREMOS LAS UNIDADES DE ATENCIÓN DE LA FAMILIA Y DE LA MUJER (UFAM) de la Policía Nacional y los Equipos Mujer-Menor (EMUME) de la Guardia Civil.",
+   "eleccion": "generales-2023",
+   "id": "pp-igualdad-4",
+   "pagina": 62,
+   "partido": "pp",
+   "resumen": "Reforzar unidades policiales especializadas (UFAM, EMUME), oficinas de atención a víctimas y actualizar el sistema VIOGEN"
+  },
+  {
+   "cita": "REFORMAREMOS LA LEY ORGÁNICA DEL PODER JUDICIAL para atribuir la competencia a los Juzgados de Violencia Sobre la Mujer de todos los delitos comprendidos en el ámbito de aplicación del Convenio de Estambul.",
+   "eleccion": "generales-2023",
+   "id": "pp-igualdad-5",
+   "pagina": 63,
+   "partido": "pp",
+   "resumen": "Atribuir a los Juzgados de Violencia sobre la Mujer todos los delitos del Convenio de Estambul"
+  },
+  {
+   "cita": "DISEÑAREMOS UN PLAN CONTRA EL DESEMPLEO FEMENINO, QUE REDUZCA A LA MITAD EN ESTA LEGISLATURA LA BRECHA DE PARTICIPACIÓN EN EL MERCADO LABORAL",
+   "eleccion": "generales-2023",
+   "id": "pp-igualdad-6",
+   "pagina": 21,
+   "partido": "pp",
+   "resumen": "Plan contra el desempleo femenino para reducir a la mitad la brecha de participación laboral en la legislatura"
+  },
+  {
+   "cita": "IMPULSAREMOS PLANES DE IGUALDAD CON HORIZONTES TEMPORALES Y OBJETIVOS CONCRETOS Y EVALUABLES.",
+   "eleccion": "generales-2023",
+   "id": "pp-igualdad-7",
+   "pagina": 21,
+   "partido": "pp",
+   "resumen": "Planes de igualdad con objetivos evaluables contra la brecha salarial, directiva y de pensiones"
+  },
+  {
+   "cita": "Impulsaremos la aprobación de la Ley Orgánica de Representación Paritaria de Mujeres y Hombres en los Órganos de Decisión",
+   "eleccion": "generales-2023",
+   "id": "psoe-igualdad-1",
+   "pagina": 146,
+   "partido": "psoe",
+   "resumen": "Aprobar la Ley Orgánica de Representación Paritaria con objetivo del 40% de mujeres en órganos de dirección públicos y privados y listas electorales cremallera"
+  },
+  {
+   "cita": "Extenderemos la prestación por nacimiento y cuidado (antes paternidad y maternidad) hasta las 20 semanas",
+   "eleccion": "generales-2023",
+   "id": "psoe-igualdad-2",
+   "pagina": 143,
+   "partido": "psoe",
+   "resumen": "Ampliar la prestación por nacimiento y cuidado hasta 20 semanas"
+  },
+  {
+   "cita": "Seguiremos avanzando en políticas que permitan eliminar la brecha salarial, profundizando en materia de transparencia salarial",
+   "eleccion": "generales-2023",
+   "id": "psoe-igualdad-3",
+   "pagina": 140,
+   "partido": "psoe",
+   "resumen": "Eliminar la brecha salarial con más transparencia salarial, inspecciones y régimen sancionador"
+  },
+  {
+   "cita": "Creación de las Unidades de Valoración Forense y de Juzgados especializados en Violencia contra la Mujer en todo el territorio nacional",
+   "eleccion": "generales-2023",
+   "id": "psoe-igualdad-4",
+   "pagina": 152,
+   "partido": "psoe",
+   "resumen": "Renovar y blindar el Pacto de Estado contra la Violencia de Género, con juzgados especializados y cribado universal en atención primaria"
+  },
+  {
+   "cita": "Extenderemos el acceso a recursos socioeconómicos como víctimas directas de la violencia de género a efectos administrativos hasta los 2 6 años",
+   "eleccion": "generales-2023",
+   "id": "psoe-igualdad-5",
+   "pagina": 153,
+   "partido": "psoe",
+   "resumen": "Ampliar hasta los 26 años los recursos para huérfanos de violencia de género"
+  },
+  {
+   "cita": "Elaboraremos una iniciativa legislativa para impedir el acceso de los menores a la pornografía en internet",
+   "eleccion": "generales-2023",
+   "id": "psoe-igualdad-6",
+   "pagina": 157,
+   "partido": "psoe",
+   "resumen": "Aprobar una ley para impedir el acceso de menores a la pornografía en internet"
+  },
+  {
+   "cita": "Garantizaremos en el Estatuto de los trabajadores que el SMI se acompase al 60% del salario medio",
+   "eleccion": "generales-2023",
+   "id": "psoe-igualdad-7",
+   "pagina": 26,
+   "partido": "psoe",
+   "resumen": "Garantizar que el SMI sea el 60% del salario medio"
+  },
+  {
+   "cita": "Derogaremos la Ley Integral de Violencia de Género , que consagra la",
+   "eleccion": "generales-2023",
+   "id": "vox-igualdad-1",
+   "pagina": 10,
+   "partido": "vox",
+   "resumen": "Derogar la Ley Integral de Violencia de Género y proteger a todas las víctimas de violencia doméstica"
+  },
+  {
+   "cita": "Suprimiremos el Ministerio de Igualdad",
+   "eleccion": "generales-2023",
+   "id": "vox-igualdad-2",
+   "pagina": 11,
+   "partido": "vox",
+   "resumen": "Suprimir el Ministerio de Igualdad"
+  },
+  {
+   "cita": "implementando deducciones por la contratación de madres",
+   "eleccion": "generales-2023",
+   "id": "vox-igualdad-3",
+   "pagina": 24,
+   "partido": "vox",
+   "resumen": "Combatir la brecha maternal con deducciones por contratar madres"
+  },
+  {
+   "cita": "Eliminaremos los Juzgados de Violencia sobre la mujer.",
+   "eleccion": "generales-2023",
+   "id": "vox-igualdad-4",
+   "pagina": 128,
+   "partido": "vox",
+   "resumen": "Eliminar los Juzgados de Violencia sobre la Mujer"
+  },
+  {
+   "cita": "Derogaremos la ley del solo sí es sí , que solo ha servido para sembrar la inseguridad",
+   "eleccion": "generales-2023",
+   "id": "vox-igualdad-5",
+   "pagina": 174,
+   "partido": "vox",
+   "resumen": "Derogar la ley del solo sí es sí y aumentar penas a violadores"
+  },
+  {
+   "cita": "la medida de la custodia compartida como la regla general en caso de separaciones entre cónyuges",
+   "eleccion": "generales-2023",
+   "id": "vox-igualdad-6",
+   "pagina": 165,
+   "partido": "vox",
+   "resumen": "Custodia compartida como regla general"
+  },
+  {
+   "cita": "Eliminación de las diferencias salariales de género, aplicando con carácter general el principio de que al mismo trabajo debe corresponder igual salario.",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-1",
+   "pagina": 9,
+   "partido": "sumar",
+   "resumen": "Aplicar el principio de igual salario por igual trabajo con transparencia salarial, seguimiento de sectores feminizados y un observatorio de la brecha salarial de género"
+  },
+  {
+   "cita": "Todas las empresas deberán volcar la información de sus registros retributivos",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-2",
+   "pagina": 27,
+   "partido": "sumar",
+   "resumen": "Control de la brecha salarial con el algoritmo HER y un sistema centralizado de registros retributivos, con actuaciones de la Inspección de Trabajo"
+  },
+  {
+   "cita": "se propone hacer remunerado y ampliar a diez semanas hasta los doce años el recientemente creado permiso parental",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-3",
+   "pagina": 9,
+   "partido": "sumar",
+   "resumen": "Remunerar y ampliar a diez semanas el permiso parental hasta los 12 años y ampliar a 32 semanas la baja para familias monomarentales"
+  },
+  {
+   "cita": "Blindar el Pacto de Estado contra la Violencia de Género.",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-4",
+   "pagina": 111,
+   "partido": "sumar",
+   "resumen": "Blindar el Pacto de Estado contra la Violencia de Género con estabilidad presupuestaria y ampliar el marco normativo a todas las formas de violencia machista según el Convenio de Estambul"
+  },
+  {
+   "cita": "Se tramitará una ley integral contra la trata de personas que cubra todas y cada una de las distintas formas de trata",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-5",
+   "pagina": 110,
+   "partido": "sumar",
+   "resumen": "Tramitar una ley integral contra la trata de personas"
+  },
+  {
+   "cita": "Será una prioridad garantizar el acceso efectivo al derecho al aborto desde los servicios públicos de salud en todo el territorio y en condiciones de igualdad.",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-6",
+   "pagina": 111,
+   "partido": "sumar",
+   "resumen": "Garantizar el acceso efectivo al aborto en los servicios públicos de salud en todo el territorio"
+  },
+  {
+   "cita": "Se propondrá también crear una Vicepresidencia de Feminismos y Economía de los Cuidados",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-7",
+   "pagina": 112,
+   "partido": "sumar",
+   "resumen": "Crear una Vicepresidencia de Feminismos y Economía de los Cuidados y fortalecer el Ministerio de Igualdad"
+  },
+  {
+   "cita": "Se garantizará la paridad de hombres y mujeres en el Tribunal Constitucional, el Tribunal Supremo y otros órganos colegiados o técnicos",
+   "eleccion": "generales-2023",
+   "id": "sumar-igualdad-8",
+   "pagina": 127,
+   "partido": "sumar",
+   "resumen": "Garantizar la paridad en el Tribunal Constitucional, el Tribunal Supremo y otros órganos colegiados"
+  },
+  {
+   "cita": "Ampliar la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género , per tal que contempli la prevenció i la reparació per a totes les formes i àmbits de les violències contra les dones",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-1",
+   "pagina": 46,
+   "partido": "erc",
+   "resumen": "Ampliar la ley integral de violencia de género para cubrir prevención y reparación de todas las formas y ámbitos de violencia contra las mujeres, según el Convenio de Estambul"
+  },
+  {
+   "cita": "Ampliació dels Jutjats especialitzats, convertint els Jutjats de VIDO en jutjats de violències masclistes (incloent tots els àmbits i formes, per descomptat també les violències sexuals).",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-2",
+   "pagina": 46,
+   "partido": "erc",
+   "resumen": "Convertir los juzgados de violencia sobre la mujer en juzgados de violencias machistas, con formación especializada obligatoria"
+  },
+  {
+   "cita": "Incorporar en la legislació la violència econòmica, com aquella que suposa la privació dels recursos econòmics d’una dona (o els seus fills o filles), però també altres aspectes, com ara l’impagament reiterat de pensions alimentàries",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-3",
+   "pagina": 46,
+   "partido": "erc",
+   "resumen": "Incorporar la violencia económica en la legislación, incluido el impago reiterado de pensiones alimenticias"
+  },
+  {
+   "cita": "Crear un fons per a la indemnització de les víctimes de tràfic i explotació sexual com una de les eines clau per a la reparació de les víctimes",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-4",
+   "pagina": 47,
+   "partido": "erc",
+   "resumen": "Crear un fondo de indemnización para víctimas de trata y explotación sexual"
+  },
+  {
+   "cita": "Aplicar l’IVA del 4% als productes menstruals reutilitzables, per garantir el dret a l’equitat menstrual",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-5",
+   "pagina": 47,
+   "partido": "erc",
+   "resumen": "Aplicar el IVA del 4% a los productos menstruales reutilizables"
+  },
+  {
+   "cita": "Acabar amb el Règim Especial per a Empleats de la Llar i incorporar aquest col·lectiu al Règim General de la Seguretat Social.",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-6",
+   "pagina": 47,
+   "partido": "erc",
+   "resumen": "Eliminar el régimen especial de empleadas del hogar e integrarlas en el Régimen General de la Seguridad Social"
+  },
+  {
+   "cita": "Eliminar la bretxa salarial de gènere, promovent la transparència retributiva a les empreses, així com el reforç i el compliment de la igual remuneració en el treball",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-7",
+   "pagina": 90,
+   "partido": "erc",
+   "resumen": "Eliminar la brecha salarial de género con transparencia retributiva en las empresas"
+  },
+  {
+   "cita": "Paritat radical en tots els àmbits de representació i presa de decisions de la vida pública, atenent també a tota la diversitat de la societat",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-8",
+   "pagina": 47,
+   "partido": "erc",
+   "resumen": "Paridad radical en todos los ámbitos de representación y toma de decisiones"
+  },
+  {
+   "cita": "Aprovar una Llei d’Usos del Temps. La disposició de temps determina i influeix en el Benestar.",
+   "eleccion": "generales-2023",
+   "id": "erc-igualdad-9",
+   "pagina": 48,
+   "partido": "erc",
+   "resumen": "Aprobar una Ley de Usos del Tiempo"
+  },
+  {
+   "cita": "Impulsar polítiques de sensibilització i prevenció sobre les violències masclistes, que incloguin un acompanyament a la víctima en tot el procés",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-1",
+   "pagina": 111,
+   "partido": "junts",
+   "resumen": "Impulsar políticas de sensibilización y prevención de la violencia machista, con acompañamiento a la víctima y formación de operadores jurídicos para evitar la revictimización"
+  },
+  {
+   "cita": "Incloure en la legislació processal per tal que en casos de violència masclista la declaració de les dones i la dels menors sigui prova preconstituïda.",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-2",
+   "pagina": 111,
+   "partido": "junts",
+   "resumen": "Que en casos de violencia machista la declaración de las mujeres y de los menores sea prueba preconstituida"
+  },
+  {
+   "cita": "Treballar perquè el Govern de l’Estat impulsi polítiques per aconseguir igualtat retributiva per a treballs del mateix valor",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-3",
+   "pagina": 111,
+   "partido": "junts",
+   "resumen": "Impulsar una ley de igualdad salarial y transparencia entre mujeres y hombres, e igualdad retributiva por trabajos del mismo valor"
+  },
+  {
+   "cita": "Impulsar una llei de corresponsabilitat i conciliació entre dones i homes amb mesures per les empreses per fomentar també la flexibilitat horària.",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-4",
+   "pagina": 111,
+   "partido": "junts",
+   "resumen": "Ley de corresponsabilidad y conciliación con medidas para las empresas y flexibilidad horaria"
+  },
+  {
+   "cita": "Implementar bonificacions del 50 % a les quotes de cotització a la Seguretat Social de les empreses amb treballadors que s’acul lin a la guarda legal",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-5",
+   "pagina": 112,
+   "partido": "junts",
+   "resumen": "Reducciones de jornada como derecho intransferible de ambos progenitores y bonificación del 50 % en cotizaciones a empresas que lo faciliten"
+  },
+  {
+   "cita": "Fomentar la regulació de les treballadores de la llar perquè tinguin prestacions per atur i una regulació favorable.",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-6",
+   "pagina": 111,
+   "partido": "junts",
+   "resumen": "Regular el trabajo de las empleadas del hogar con prestación por desempleo"
+  },
+  {
+   "cita": "Equiparar les famílies monoparentals a les famílies nombroses a nivell de bonificacions, dintre de la llei de famílies.",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-7",
+   "pagina": 112,
+   "partido": "junts",
+   "resumen": "Equiparar las familias monoparentales a las numerosas en bonificaciones"
+  },
+  {
+   "cita": "Aprovar una llei que protegeixi als menors, limitant l’accés d’aquests a continguts de qualificats com a pornogràfic.",
+   "eleccion": "generales-2023",
+   "id": "junts-igualdad-8",
+   "pagina": 112,
+   "partido": "junts",
+   "resumen": "Ley para proteger a los menores del acceso a contenidos pornográficos, con el Consell Audiovisual de Catalunya como autoridad"
+  },
+  {
+   "cita": "Medidas específicas orientadas a mujeres y personas jóvenes que atajen la brecha salarial que hoy sufren esos sectores, así como la precariedad, temporalidad y parcialidad",
+   "eleccion": "generales-2023",
+   "id": "bildu-igualdad-1",
+   "pagina": 3,
+   "partido": "bildu",
+   "resumen": "Medidas específicas para mujeres y jóvenes contra la brecha salarial, la precariedad, la temporalidad y la parcialidad"
+  },
+  {
+   "cita": "Además de reforzar la lucha contra la violencia machista desde todos los ámbitos, trabajaremos por la igualdad real y efectiva desde los valores transformadores feministas",
+   "eleccion": "generales-2023",
+   "id": "bildu-igualdad-2",
+   "pagina": 10,
+   "partido": "bildu",
+   "resumen": "Reforzar la lucha contra la violencia machista y defender el derecho a decidir sobre el propio cuerpo y la sexualidad"
+  },
+  {
+   "cita": "haremos especial hincapié en acabar con las situaciones discriminatorias que aún sufren las mujeres en el acceso al empleo y condiciones laborales y salariales",
+   "eleccion": "generales-2023",
+   "id": "bildu-igualdad-3",
+   "pagina": 10,
+   "partido": "bildu",
+   "resumen": "Acabar con la discriminación de las mujeres en empleo, salarios, protección social, pensiones y cuidados"
+  },
+  {
+   "cita": "Cumplimiento en su integridad de las medias suscritas en el Pacto de Estado contra la Violencia de Género.",
+   "eleccion": "generales-2023",
+   "id": "pnv-igualdad-1",
+   "pagina": 8,
+   "partido": "pnv",
+   "resumen": "Garantizar recursos suficientes para combatir la violencia machista y cumplir íntegramente el Pacto de Estado contra la Violencia de Género"
+  },
+  {
+   "cita": "a través de la modifi cación y adaptación de la Ley 3/2007 , de/uni00A022 de marzo, sobre la Igualdad Efectiva de Mujeres y Hombres.",
+   "eleccion": "generales-2023",
+   "id": "pnv-igualdad-2",
+   "pagina": 26,
+   "partido": "pnv",
+   "resumen": "Modificar la Ley 3/2007 de Igualdad Efectiva para lograr presencia equilibrada de mujeres y hombres"
+  },
+  {
+   "cita": "Cumplir las medidas para la garantía de igualdad retributiva y la igualdad de trato y oportunidades entre mujeres y hombres en el empleo, para erradicar la brecha de genero salarial",
+   "eleccion": "generales-2023",
+   "id": "pnv-igualdad-3",
+   "pagina": 26,
+   "partido": "pnv",
+   "resumen": "Cumplir las medidas de igualdad retributiva para erradicar la brecha salarial y reducir la brecha de género en las pensiones"
+  },
+  {
+   "cita": "proponemos extender esta línea de actuación al conjunto de órganos de contratación de la Administración General del Estado, incorporando en los pliegos de contratación criterios de adjudicación para la igualdad de mujeres y hombres.",
+   "eleccion": "generales-2023",
+   "id": "pnv-igualdad-4",
+   "pagina": 29,
+   "partido": "pnv",
+   "resumen": "Extender a toda la contratación de la AGE criterios de adjudicación de igualdad y contra la brecha salarial"
+  },
+  {
+   "cita": "impulsaremos la adopción de medidas de carácter estructural para evitar las consecuencias derivadas de la interrupción de la carrera de cotización o de los vacíos de cotización involuntarios.",
+   "eleccion": "generales-2023",
+   "id": "pnv-igualdad-5",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Medidas estructurales contra la brecha de género en pensiones, ante interrupciones de carrera de cotización"
+  },
+  {
+   "cita": "Desde EAJ-PNV hemos defendido que debe ser el consentimiento el elemento que determine si hay o no delito sexual",
+   "eleccion": "generales-2023",
+   "id": "pnv-igualdad-6",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Definir el delito sexual por la falta de consentimiento y reforzar asistencia jurídica gratuita y especialización judicial para víctimas de violencias sexuales"
+  },
+  {
+   "cita": "Modifi car la legislación para la especialización en violencia sexual de la fi scalía y jueces que sirvan en los juzgados especializados de violencia sobre la mujer",
+   "eleccion": "generales-2023",
+   "id": "pnv-igualdad-7",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Especializar fiscalía y jueces en violencia sexual en los juzgados de violencia sobre la mujer"
+  },
+  {
+   "cita": "Creación de xulgados exclusivos de violencia machista, nos que tamén se inclúa o tratamento dos delitos sexuais, en Lugo, Ourense, Compostela, Ferrol e Pontevedra.",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-1",
+   "pagina": 22,
+   "partido": "bng",
+   "resumen": "Crear juzgados exclusivos de violencia machista, incluidos los delitos sexuales, en Lugo, Ourense, Compostela, Ferrol y Pontevedra"
+  },
+  {
+   "cita": "Revisar a lexislación en materia de violencia sexual, de forma que o consentimento sexa o elemento central, en liña coas exixencias e acordos do Convenio de Istambul",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-2",
+   "pagina": 22,
+   "partido": "bng",
+   "resumen": "Reformar la legislación sobre violencia sexual para que el consentimiento sea el elemento central"
+  },
+  {
+   "cita": "Introdución do termo feminicidio na lexislación española e impulso dun Estatuto de Vítima de Feminicidio para unha abordaxe integral da violencia machista.",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-3",
+   "pagina": 22,
+   "partido": "bng",
+   "resumen": "Introducir el término feminicidio en la legislación y un Estatuto de Víctima de Feminicidio"
+  },
+  {
+   "cita": "Impulso das mudanzas necesarias para estender os mecanismos de xeolocalización do agresor a partir daqueles casos con valoración de risco medio.",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-4",
+   "pagina": 22,
+   "partido": "bng",
+   "resumen": "Extender la geolocalización del agresor desde casos de riesgo medio, informes forenses de riesgo y revisión de VioGén"
+  },
+  {
+   "cita": "Oposición firme e contundente ante calquera intento de legalización, regulamentación e banalización dos ventres de alugueiro por se trataren dunha forma de explotación dos corpos das mulleres",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-5",
+   "pagina": 23,
+   "partido": "bng",
+   "resumen": "Oposición a la gestación subrogada, considerada explotación de las mujeres, e impedirla vía terceros países"
+  },
+  {
+   "cita": "Impulsar medidas estratéxicas conducentes á abolición da prostitución desde unha perspectiva que puna e persiga o proxeneta e prostituidor",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-6",
+   "pagina": 23,
+   "partido": "bng",
+   "resumen": "Abolición de la prostitución castigando al proxeneta y al prostituidor, sin criminalizar a las mujeres, con red de apoyo para salir"
+  },
+  {
+   "cita": "Recoñecemento legal das familias monoparentais en orixe, por decisión propia, e impulso dunha lexislación específica",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-7",
+   "pagina": 24,
+   "partido": "bng",
+   "resumen": "Reconocer legalmente las familias monoparentales y apoyar la conciliación con compensación de reducciones de jornada"
+  },
+  {
+   "cita": "promovendo un tratamento informativo adecuado da violencia machista entre as que se incluirá un código ético que deberá ser cumprido para a obtención de fondos públicos.",
+   "eleccion": "generales-2023",
+   "id": "bng-igualdad-8",
+   "pagina": 24,
+   "partido": "bng",
+   "resumen": "Código ético en medios para obtener fondos públicos y tratamiento adecuado de la violencia machista"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "igualdad"
+}

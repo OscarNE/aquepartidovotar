@@ -1,0 +1,25 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s095-20250226-v007, leg15-s166-20260318-v003, leg15-s131-20250916-v001, leg15-s056-20240723-v063
+# Por qué: En la regularización extraordinaria (s095) votaron sí Sumar, Podemos, ERC, Bildu y BNG; el PSOE se abstuvo y PP, Vox, Junts y PNV votaron no. Para pedir que se renuncie a la regularización (s166) votaron sí PP, Vox y Junts y el resto no. Para restringir el arraigo solo votaron sí PP y Vox. En la reforma de la ley de extranjería (s056) votaron sí PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG; PP, Vox y Junts votaron no.
+
+id = "inmigracion-regularizacion-situacion-irregular"
+tema = "inmigracion"
+texto = "¿Qué debería hacerse con las personas extranjeras que ya viven en España sin permiso de residencia?"
+contexto = "Una regularización da papeles a quienes ya están en el país y les permite trabajar legalmente. Restringirla reduce las vías para obtener permiso, pero deja a más personas fuera del sistema."
+votaciones = ["leg15-s095-20250226-v007", "leg15-s166-20260318-v003", "leg15-s131-20250916-v001", "leg15-s056-20240723-v063"]
+
+[[respuestas]]
+id = "regularizacion-amplia"
+texto = "Aprobar una regularización extraordinaria para todas las que ya están en España"
+
+[[respuestas]]
+id = "via-individual"
+texto = "Regularizarlas caso a caso si acreditan arraigo, como trabajo o años de residencia"
+
+[[respuestas]]
+id = "restringir-arraigo"
+texto = "Endurecer los requisitos de arraigo para que sea más difícil regularizarse"
+
+[[respuestas]]
+id = "sin-regularizacion"
+texto = "No regularizarlas y centrarse en que regresen a su país de origen"

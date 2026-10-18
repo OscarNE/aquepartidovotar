@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Las propuestas se dividen en cómo afrontar la escasez: PP y Vox plantean presas, canales e interconexión de cuencas; el PSOE, duplicar la desalación y la reutilización; ERC y Bildu, caudales ecológicos, uso eficiente, control y ahorro.
+
+id = "medio_ambiente-gestion-agua"
+tema = "medio_ambiente"
+texto = "¿Qué medida debería ser la principal en la política del agua en España?"
+contexto = "La disponibilidad de agua varía mucho entre zonas y épocas del año. Los programas electorales proponen medidas distintas para abordarlo."
+propuestas = ["pp-medio_ambiente-3", "vox-medio_ambiente-6", "psoe-medio_ambiente-5", "erc-medio_ambiente-9", "bildu-medio_ambiente-5"]
+
+[[respuestas]]
+id = "infraestructuras-conexion"
+texto = "Modernizar presas y canales y conectar cuencas para llevar agua de unas zonas a otras."
+
+[[respuestas]]
+id = "desalacion-reutilizacion"
+texto = "Aumentar el agua disponible con más plantas desaladoras y más reutilización de agua depurada."
+
+[[respuestas]]
+id = "ahorro-caudales"
+texto = "Reducir el consumo y fijar caudales mínimos en los ríos, adaptando los usos al agua disponible."

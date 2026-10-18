@@ -1,0 +1,479 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Sistema de pensiones, revalorización, cotizaciones",
+ "eleccion": "generales-2023",
+ "nombre": "Pensiones y Seguridad Social",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "ASEGURAREMOS LA SOSTENIBILIDAD Y SUFICIENCIA DEL SISTEMA DE PENSIONES PARA LAS GENERACIONES ACTUALES Y FUTURAS. GARANTIZAREMOS LA REVALORIZACIÓN DE LAS PENSIONES EN EL MARCO",
+   "eleccion": "generales-2023",
+   "id": "pp-pensiones-1",
+   "pagina": 19,
+   "partido": "pp",
+   "resumen": "Asegurar la sostenibilidad y suficiencia de las pensiones y garantizar su revalorización en el marco del Pacto de Toledo"
+  },
+  {
+   "cita": "Impulsaremos la contributividad del sistema y lo dotaremos de mayor transparencia y accesibilidad, de modo que todos los trabajadores puedan acceder con mayor sencillez a la estimación de la pensión futura.",
+   "eleccion": "generales-2023",
+   "id": "pp-pensiones-2",
+   "pagina": 20,
+   "partido": "pp",
+   "resumen": "Reforzar la contributividad y transparencia del sistema, con estimación sencilla de la pensión futura"
+  },
+  {
+   "cita": "Analizaremos la situación de los mutualistas alternativos en aras a promover junto a las mutualidades unas condiciones de jubilación dignas.",
+   "eleccion": "generales-2023",
+   "id": "pp-pensiones-3",
+   "pagina": 20,
+   "partido": "pp",
+   "resumen": "Analizar la situación de los mutualistas alternativos para promover jubilaciones dignas"
+  },
+  {
+   "cita": "Reformaremos la jubilación activa mejorada para especialistas en medicina de familia y pediatría de Atención Primaria, ampliándola hasta los 72 años.",
+   "eleccion": "generales-2023",
+   "id": "pp-pensiones-4",
+   "pagina": 45,
+   "partido": "pp",
+   "resumen": "Ampliar la jubilación activa de médicos de familia y pediatras de Atención Primaria hasta los 72 años"
+  },
+  {
+   "cita": "permitiendo, en los porcentajes que se determinen, la compatibilidad de las pensiones de discapacidad con el empleo.",
+   "eleccion": "generales-2023",
+   "id": "pp-pensiones-5",
+   "pagina": 60,
+   "partido": "pp",
+   "resumen": "Permitir compatibilizar pensiones de discapacidad con empleo"
+  },
+  {
+   "cita": "Nos comprometemos a recuperar la bonificación de hasta el 45% de las cuotas de la Seguridad Social para la contratación de trabajadores del hogar.",
+   "eleccion": "generales-2023",
+   "id": "pp-pensiones-6",
+   "pagina": 53,
+   "partido": "pp",
+   "resumen": "Recuperar la bonificación de hasta el 45 % en cuotas de Seguridad Social del trabajo doméstico"
+  },
+  {
+   "cita": "Blindaremos el poder adquisitivo de las pensiones con un cambio constitucional. Garantizaremos ante cualquier circunstancia el poder adquisitivo de todas las pensiones con arreglo al IPC.",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-1",
+   "pagina": 170,
+   "partido": "psoe",
+   "resumen": "Blindar constitucionalmente el poder adquisitivo de las pensiones según el IPC"
+  },
+  {
+   "cita": "Seguiremos revalorizando las pensiones mínimas y no contributivas durante la próxima legislatura, para reforzar su efectividad en la reducción de la pobreza.",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-2",
+   "pagina": 170,
+   "partido": "psoe",
+   "resumen": "Seguir revalorizando las pensiones mínimas y no contributivas"
+  },
+  {
+   "cita": "El incremento del 10% de la cuantía del complemento para la reducción de la brecha de género previsto para 2024-2025 se completará con otro 10% adicional durante el bienio 2026-2027.",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-3",
+   "pagina": 171,
+   "partido": "psoe",
+   "resumen": "Subir el complemento de brecha de género un 10% adicional en 2026-2027"
+  },
+  {
+   "cita": "Desarrollaremos nuevas modalidades de jubilación parcial y activa , para dar más flexibilidad y mejores oportunidades en una salida progresiva y voluntaria del mercado de trabajo.",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-4",
+   "pagina": 171,
+   "partido": "psoe",
+   "resumen": "Nuevas modalidades de jubilación parcial y activa, y jubilación anticipada para trabajos penosos"
+  },
+  {
+   "cita": "Por el nacimiento o adopción de cada hijo reconoceremos a cada uno de los progenitores un periodo de cotizació n de un año, que redundará en su futura pensión.",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-5",
+   "pagina": 171,
+   "partido": "psoe",
+   "resumen": "Reconocer un año cotizado por hijo a cada progenitor"
+  },
+  {
+   "cita": "vamos a reformar las pensiones de muerte y supervivencia con el objeto dignificar las pensiones de orfandad y mejorar las p ensiones de viudedad de aquellas viudas en situación de vulnerabilidad.",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-6",
+   "pagina": 171,
+   "partido": "psoe",
+   "resumen": "Reformar pensiones de viudedad y orfandad"
+  },
+  {
+   "cita": "Rellenaremos la hucha de las pensiones. El Fondo de Reserva de la Seguridad Social estará dotado con más de 20.000 millones de euros en 2027.",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-7",
+   "pagina": 172,
+   "partido": "psoe",
+   "resumen": "Rellenar el Fondo de Reserva con más de 20.000 millones en 2027 y el Estado asume gastos impropios"
+  },
+  {
+   "cita": "Profundizaremos en la creación de fondos de pensiones de empleo, desarrollando el segundo pilar de protección, en el ámbito laboral",
+   "eleccion": "generales-2023",
+   "id": "psoe-pensiones-8",
+   "pagina": 25,
+   "partido": "psoe",
+   "resumen": "Desarrollar fondos de pensiones de empleo (segundo pilar)"
+  },
+  {
+   "cita": "La solución estructural a largo plazo debe ser el incremento de la natalidad frente al invierno demográfico",
+   "eleccion": "generales-2023",
+   "id": "vox-pensiones-1",
+   "pagina": 25,
+   "partido": "vox",
+   "resumen": "Afrontar el futuro de las pensiones con más natalidad"
+  },
+  {
+   "cita": "estarán exentas de IRPF por justicia con quienes han tributado durante toda su vida laboral",
+   "eleccion": "generales-2023",
+   "id": "vox-pensiones-2",
+   "pagina": 75,
+   "partido": "vox",
+   "resumen": "Eximir de IRPF las pensiones contributivas"
+  },
+  {
+   "cita": "Programa de desgravaciones fiscales para los perceptores de rentas de jubilación y mayores de 65 años que incurran",
+   "eleccion": "generales-2023",
+   "id": "vox-pensiones-3",
+   "pagina": 65,
+   "partido": "vox",
+   "resumen": "Desgravaciones fiscales a jubilados y mayores de 65 que costeen gastos de familiares menores de 35"
+  },
+  {
+   "cita": "las ayudas para el cuidado en el hogar, el apoyo a familiares a cargo, aumentando las plazas en resi",
+   "eleccion": "generales-2023",
+   "id": "vox-pensiones-4",
+   "pagina": 64,
+   "partido": "vox",
+   "resumen": "Reforzar la dependencia, el cuidado en el hogar y las plazas en residencias"
+  },
+  {
+   "cita": "se subirán por encima del IPC las pensiones mínimas y las pensiones no contributivas, hasta que su cuantía alcance, al menos, el umbral de la pobreza.",
+   "eleccion": "generales-2023",
+   "id": "sumar-pensiones-1",
+   "pagina": 15,
+   "partido": "sumar",
+   "resumen": "Mantener la revalorización automática con el IPC y subir por encima las pensiones mínimas y no contributivas hasta el umbral de la pobreza."
+  },
+  {
+   "cita": "el sistema de la Seguridad Social es una función del Estado de la que está excluida toda operación de lucro privado",
+   "eleccion": "generales-2023",
+   "id": "sumar-pensiones-2",
+   "pagina": 34,
+   "partido": "sumar",
+   "resumen": "Reforma constitucional que blinde la Seguridad Social como función del Estado sin lucro privado, con reparto y caja única."
+  },
+  {
+   "cita": "También se seguirá reforzando el sistema público de pensiones con más ingresos, derivados tanto de los nuevos mecanismos de financiación como del aumento de cotizantes y de mayores bases de cotización.",
+   "eleccion": "generales-2023",
+   "id": "sumar-pensiones-3",
+   "pagina": 15,
+   "partido": "sumar",
+   "resumen": "Reforzar el sistema público de pensiones con más ingresos por nuevos mecanismos de financiación, más cotizantes y mayores bases."
+  },
+  {
+   "cita": "incluidas las personas residentes en situación de irregularidad desde el momento en que presten trabajo por cuenta ajena",
+   "eleccion": "generales-2023",
+   "id": "sumar-pensiones-4",
+   "pagina": 34,
+   "partido": "sumar",
+   "resumen": "Garantizar la protección de la Seguridad Social a todos los residentes, incluidos irregulares que trabajen por cuenta ajena."
+  },
+  {
+   "cita": "Se hace necesario seguir apostando por reforzar el complemento de las pensiones para la reducción de la brecha de género",
+   "eleccion": "generales-2023",
+   "id": "sumar-pensiones-5",
+   "pagina": 108,
+   "partido": "sumar",
+   "resumen": "Reforzar el complemento de brecha de género y subir pensiones mínimas y de viudedad."
+  },
+  {
+   "cita": "se valorará el incremento de la cuantía de la prestación por incapacidad común al 75% desde el primer día, y al 100% por contingencias profesionales.",
+   "eleccion": "generales-2023",
+   "id": "sumar-pensiones-6",
+   "pagina": 35,
+   "partido": "sumar",
+   "resumen": "Reformar las mutuas colaboradoras, devolver a la Seguridad Social la gestión de la IT por contingencias comunes y valorar subir la prestación al 75% desde el primer día."
+  },
+  {
+   "cita": "Rebaixa de l’edat ordinària de jubilació als 65 anys de manera no condicionada a cap cotització mínima.",
+   "eleccion": "generales-2023",
+   "id": "erc-pensiones-1",
+   "pagina": 96,
+   "partido": "erc",
+   "resumen": "Rebajar la edad ordinaria de jubilación a 65 años sin cotización mínima"
+  },
+  {
+   "cita": "Establir un pla de compensació i retorn de les quantitats sostretes de la caixa de la Seguretat Social per mitjà de despeses impròpies.",
+   "eleccion": "generales-2023",
+   "id": "erc-pensiones-2",
+   "pagina": 96,
+   "partido": "erc",
+   "resumen": "Compensar lo sustraído de la caja de la Seguridad Social"
+  },
+  {
+   "cita": "Incrementar les pensions mínimes i establir revalortizacions automàtiques",
+   "eleccion": "generales-2023",
+   "id": "erc-pensiones-3",
+   "pagina": 96,
+   "partido": "erc",
+   "resumen": "Subir pensiones mínimas y revalorizarlas automáticamente"
+  },
+  {
+   "cita": "ha de ser finançada per les aportacions dels pressupostos públics, no per les aportacions dels treballadors en actiu.",
+   "eleccion": "generales-2023",
+   "id": "erc-pensiones-4",
+   "pagina": 96,
+   "partido": "erc",
+   "resumen": "Pata universal de pensiones financiada con presupuestos públicos"
+  },
+  {
+   "cita": "Incrementar el complement contra la bretxa de gènere en les pensions per acabar amb la discriminació masclista del mercat de treball",
+   "eleccion": "generales-2023",
+   "id": "erc-pensiones-5",
+   "pagina": 96,
+   "partido": "erc",
+   "resumen": "Aumentar el complemento contra la brecha de género en pensiones"
+  },
+  {
+   "cita": "aquest increment ha de ser compatible amb una millora gradual de les pensions mínimes, de les d’orfenesa i de les de viduïtat",
+   "eleccion": "generales-2023",
+   "id": "junts-pensiones-1",
+   "pagina": 100,
+   "partido": "junts",
+   "resumen": "Mantener el poder adquisitivo de las pensiones y mejorar las mínimas, de orfandad y viudedad."
+  },
+  {
+   "cita": "introducció d’un factor de sostenibilitat que vinculi qualsevol retard en l’edat legal de jubilació a l’augment de l’esperança de vida",
+   "eleccion": "generales-2023",
+   "id": "junts-pensiones-2",
+   "pagina": 100,
+   "partido": "junts",
+   "resumen": "Vincular cualquier retraso de la edad legal de jubilación al aumento de la esperanza de vida."
+  },
+  {
+   "cita": "S’ha d’introduir un mecanisme que incorpori la variable “cost de la vida” a l’hora de calcular els imports de les prestacions",
+   "eleccion": "generales-2023",
+   "id": "junts-pensiones-3",
+   "pagina": 100,
+   "partido": "junts",
+   "resumen": "Incorporar el coste de la vida en el cálculo de prestaciones, pudiendo individualizar por territorio."
+  },
+  {
+   "cita": "Transferir les competències de la seguretat social al govern de Catalunya",
+   "eleccion": "generales-2023",
+   "id": "junts-pensiones-4",
+   "pagina": 103,
+   "partido": "junts",
+   "resumen": "Transferir las competencias de la Seguridad Social al Govern de Catalunya."
+  },
+  {
+   "cita": "Cal garantir el dret de tots els treballadors a una pensió complementària de capitalització acordada en el si de la negociació col·lectiva",
+   "eleccion": "generales-2023",
+   "id": "junts-pensiones-5",
+   "pagina": 100,
+   "partido": "junts",
+   "resumen": "Garantizar una pensión complementaria de capitalización pactada en negociación colectiva para asalariados y autónomos."
+  },
+  {
+   "cita": "Aturar les jubilacions obligatòries establertes per conveni col·lectiu que l’actual legislació impulsa.",
+   "eleccion": "generales-2023",
+   "id": "junts-pensiones-6",
+   "pagina": 101,
+   "partido": "junts",
+   "resumen": "Compatibilizar pensión y trabajo, y detener las jubilaciones obligatorias por convenio."
+  },
+  {
+   "cita": "Seguir avançant en la separació de les fonts de finançament de la Seguretat Social és una de les vies per reduir aquest dèficit.",
+   "eleccion": "generales-2023",
+   "id": "junts-pensiones-7",
+   "pagina": 100,
+   "partido": "junts",
+   "resumen": "Eliminar el déficit de la Seguridad Social separando fuentes de financiación e incluyendo natalidad e inmigración como factores de sostenibilidad."
+  },
+  {
+   "cita": "Aumento inmediato de las pensiones mínimas hasta los 1.080€, asumiendo también la capacidad propia para complementar estas pensiones",
+   "eleccion": "generales-2023",
+   "id": "bildu-pensiones-1",
+   "pagina": 5,
+   "partido": "bildu",
+   "resumen": "Subir de inmediato las pensiones mínimas a 1.080 € y poder complementarlas con recursos propios"
+  },
+  {
+   "cita": "Nuevo alza en las pensiones mínimas de viudedad y las no contributivas, alcanzando un objetivo de suficiencia",
+   "eleccion": "generales-2023",
+   "id": "bildu-pensiones-2",
+   "pagina": 5,
+   "partido": "bildu",
+   "resumen": "Nuevo aumento de las pensiones mínimas de viudedad y no contributivas"
+  },
+  {
+   "cita": "Rechazo a cualquier aumento de la edad de jubilación y/o del periodo de cómputo de las pensiones.",
+   "eleccion": "generales-2023",
+   "id": "bildu-pensiones-3",
+   "pagina": 5,
+   "partido": "bildu",
+   "resumen": "Rechazar el aumento de la edad de jubilación y del periodo de cómputo"
+  },
+  {
+   "cita": "Transferencia del Régimen Económico de la Seguridad Social a las instituciones vascas y navarras.",
+   "eleccion": "generales-2023",
+   "id": "bildu-pensiones-4",
+   "pagina": 5,
+   "partido": "bildu",
+   "resumen": "Transferir el Régimen Económico de la Seguridad Social a las instituciones vascas y navarras"
+  },
+  {
+   "cita": "exigimos la transferencia de las competencias de gestión del régimen económico de la Seguridad Social, dentro de su carácter unitario y del respeto al principio de solidaridad.",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-1",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Exigir la transferencia a Euskadi de la gestión del régimen económico de la Seguridad Social, según el Estatuto de Gernika."
+  },
+  {
+   "cita": "defenderemos la vinculación de las pensiones conforme al IPC para/uni00A0que esa revalorización sea irregresiva.",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-2",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Vincular la revalorización de las pensiones al IPC."
+  },
+  {
+   "cita": "las cotizaciones deben ser destinadas exclusivamente a fi nanciar prestaciones contributivas",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-3",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Destinar las cotizaciones solo a prestaciones contributivas, con aportaciones de los Presupuestos."
+  },
+  {
+   "cita": "recuperando el tope del 3% para que dicho mecanismo solo pueda seguir siendo utilizado en situaciones excepcionales",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-4",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Limitar el uso del Fondo de Reserva recuperando el tope del 3 %."
+  },
+  {
+   "cita": "Revisar y, en su caso, eliminar los gastos impropios del Sistema de Seguridad Social entre los que se encuentran las exenciones, bonifi caciones y reducciones de la cotización",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-5",
+   "pagina": 34,
+   "partido": "pnv",
+   "resumen": "Eliminar los gastos impropios de la Seguridad Social, que pasarían a los Presupuestos Generales."
+  },
+  {
+   "cita": "impulsaremos la adopción de medidas de carácter estructural para evitar las consecuencias derivadas de la interrupción de la carrera de cotización",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-6",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Adoptar medidas estructurales contra la brecha de género en pensiones."
+  },
+  {
+   "cita": "entiende la conveniencia de desarrollar e impulsar el llamado segundo pilar o de sistemas de empleo, basados en la negociación colectiva",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-7",
+   "pagina": 32,
+   "partido": "pnv",
+   "resumen": "Impulsar el segundo pilar (planes de empleo) y el tercero como complementos del sistema público."
+  },
+  {
+   "cita": "aquellas personas migrantes que cuenten con contrato de trabajo no necesiten pasar por el proceso de arraigo actualmente vigente.",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-8",
+   "pagina": 34,
+   "partido": "pnv",
+   "resumen": "Facilitar la inmigración legal para sostener el sistema; eximir del arraigo a quienes tengan contrato de trabajo."
+  },
+  {
+   "cita": "defenderemos el modelo de pensiones mixto de Lagun Aro que ha sido marginado por las reformas del Sistema de cotizaciones",
+   "eleccion": "generales-2023",
+   "id": "pnv-pensiones-9",
+   "pagina": 39,
+   "partido": "pnv",
+   "resumen": "Que la Seguridad Social reconozca la especificidad cooperativa y defender el modelo de pensiones Lagun Aro."
+  },
+  {
+   "cita": "transferencia das competencias en materia de Seguranza Social e pensións, co obxectivo de garantir un sistema sanitario e de atención social ben financiado e unhas pensións dignas",
+   "eleccion": "generales-2023",
+   "id": "bng-pensiones-1",
+   "pagina": 11,
+   "partido": "bng",
+   "resumen": "Transferir a Galicia las competencias de Seguridad Social y pensiones"
+  },
+  {
+   "cita": "Incremento das pensións mínimas até situalas no 60 % do salario medio.",
+   "eleccion": "generales-2023",
+   "id": "bng-pensiones-2",
+   "pagina": 17,
+   "partido": "bng",
+   "resumen": "Pensiones mínimas al 60 % del salario medio"
+  },
+  {
+   "cita": "Revalorización anual das pensións conforme ao IPC real.",
+   "eleccion": "generales-2023",
+   "id": "bng-pensiones-3",
+   "pagina": 18,
+   "partido": "bng",
+   "resumen": "Revalorización anual de las pensiones según el IPC real"
+  },
+  {
+   "cita": "Recuperar a xubilación ordinaria aos 65 anos e a parcial aos 61 anos.",
+   "eleccion": "generales-2023",
+   "id": "bng-pensiones-4",
+   "pagina": 18,
+   "partido": "bng",
+   "resumen": "Recuperar la jubilación ordinaria a los 65 años y la parcial a los 61"
+  },
+  {
+   "cita": "Garantía de sostemento do sistema público de pensións a través da supresión do veto ao financiamento público, con cargo aos orzamentos e aos impostos que gravan a riqueza.",
+   "eleccion": "generales-2023",
+   "id": "bng-pensiones-5",
+   "pagina": 18,
+   "partido": "bng",
+   "resumen": "Financiar las pensiones con cargo a presupuestos e impuestos sobre la riqueza"
+  },
+  {
+   "cita": "Mudar o período de cálculo da base reguladora, que deberá realizarse a partir dun período de 10 anos escollidos pola persoa beneficiaria.",
+   "eleccion": "generales-2023",
+   "id": "bng-pensiones-6",
+   "pagina": 18,
+   "partido": "bng",
+   "resumen": "Cálculo de la base reguladora sobre 10 años elegidos por el beneficiario"
+  },
+  {
+   "cita": "Fixar coeficientes redutores da idade de xubilación para as traballadoras e traballadores de profesións cuxo grao de penosidade aínda non foi recoñecido, como o naval",
+   "eleccion": "generales-2023",
+   "id": "bng-pensiones-7",
+   "pagina": 18,
+   "partido": "bng",
+   "resumen": "Coeficientes reductores de edad para profesiones penosas como naval, pesca y marisqueo"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "pensiones"
+}

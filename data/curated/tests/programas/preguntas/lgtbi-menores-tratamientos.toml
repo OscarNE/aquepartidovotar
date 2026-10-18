@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox propone garantizar la imposibilidad de tratamientos hormonales y cirugía de cambio de sexo en menores; el PP propone legislar con máxima prudencia, rechazando posiciones extremas y conciliando identidad personal con el cuidado de la infancia y las familias; ERC propone incluir los tratamientos de transición en la cartera común del Sistema Nacional de Salud y Sumar garantizar los tratamientos de identidad de género en el sistema público.
+
+id = "lgtbi-menores-tratamientos"
+tema = "lgtbi"
+texto = "¿Qué postura debería recoger la ley sobre el acceso de los menores de edad a tratamientos hormonales y cirugías de transición de género?"
+contexto = "Se debate cómo conciliar la protección de los menores ante decisiones de efectos duraderos con su autonomía y su acceso a la atención sanitaria. Esta pregunta se refiere solo a los tratamientos médicos, no al reconocimiento legal de la identidad."
+propuestas = ["vox-lgtbi-1", "pp-lgtbi-2", "erc-lgtbi-4", "sumar-lgtbi-3"]
+
+[[respuestas]]
+id = "prohibir"
+texto = "Prohibir por ley estos tratamientos y cirugías a todos los menores de edad"
+
+[[respuestas]]
+id = "legislar-limites"
+texto = "Regular el acceso a estos tratamientos con una ley nueva que fije condiciones y límites, sin prohibirlos ni garantizarlos"
+
+[[respuestas]]
+id = "acceso-sanidad-publica"
+texto = "Garantizar a los menores el acceso a estos tratamientos dentro de la cartera común de la sanidad pública"

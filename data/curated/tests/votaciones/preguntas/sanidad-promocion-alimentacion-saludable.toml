@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la proposición de ley de alimentos y bebidas saludables votaron sí Bildu, BNG, ERC, Podemos, PSOE y Sumar; votaron no Junts, PP y Vox, y el PNV se abstuvo. Captura la división entre legislar a nivel estatal y no hacerlo.
+
+id = "sanidad-promocion-alimentacion-saludable"
+tema = "sanidad"
+texto = "¿Qué papel debería tener el Estado para favorecer una alimentación saludable en la población?"
+contexto = "El Congreso votó en 2026 iniciar la tramitación de una proposición de ley para promover el consumo de alimentos y bebidas saludables. Las medidas posibles son de distinto tipo: información y campañas, etiquetado, regulación de la publicidad o de los menús en centros públicos, o incentivos fiscales."
+votaciones = ["leg15-s181-20260526-v001"]
+
+[[respuestas]]
+id = "ley-con-obligaciones"
+texto = "Aprobar una ley estatal que imponga obligaciones, por ejemplo sobre etiquetado, publicidad o impuestos."
+
+[[respuestas]]
+id = "ley-con-incentivos"
+texto = "Aprobar una ley estatal basada en incentivos y ayudas, sin nuevas obligaciones para las empresas."
+
+[[respuestas]]
+id = "solo-campanas"
+texto = "Limitarse a campañas informativas y educativas, sin ley específica."
+
+[[respuestas]]
+id = "sin-intervencion"
+texto = "No intervenir: la alimentación es una decisión personal y del mercado."

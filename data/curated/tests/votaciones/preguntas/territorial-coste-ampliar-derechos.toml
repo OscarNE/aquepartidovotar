@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Captura la división sobre que el Estado asuma íntegramente el coste de sus decisiones con impacto en Cataluña: votan sí Junts, ERC, Bildu, BNG y PNV; el PP se abstiene; PSOE, Sumar, Podemos y Vox votan no.
+
+id = "territorial-coste-ampliar-derechos"
+tema = "territorial"
+texto = "Cuando el Estado amplía un derecho social cuya gestión corresponde a las comunidades autónomas (por ejemplo, las ayudas a personas dependientes), ¿quién debería asumir el coste adicional?"
+contexto = "Algunas prestaciones sociales las decide el Estado, pero las gestiona cada comunidad autónoma. Cuando el Estado las amplía, hay que decidir de dónde sale el dinero adicional."
+votaciones = ["leg15-s169-20260326-v023"]
+
+[[respuestas]]
+id = "estado-todo"
+texto = "El Estado, que debería pagar todo el coste de la ampliación"
+
+[[respuestas]]
+id = "estado-mayoria"
+texto = "El Estado y las comunidades, con el Estado pagando más de la mitad"
+
+[[respuestas]]
+id = "mitad-y-mitad"
+texto = "El Estado y las comunidades, pagando cada uno la mitad"
+
+[[respuestas]]
+id = "comunidades"
+texto = "Las comunidades, que deberían pagarlo con sus propios ingresos"

@@ -1,0 +1,583 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Sistema sanitario, sanidad pública/privada, salud mental, farmacia",
+ "eleccion": "generales-2023",
+ "nombre": "Sanidad",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "Impulsaremos, en colaboración con las Comunidades Autónomas, la incorporación de 1.000 plazas formativas más de medicina familiar a la oferta de 2024.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-1",
+   "pagina": 45,
+   "partido": "pp",
+   "resumen": "Plan de choque en Atención Primaria para cubrir el déficit de especialistas, con incentivos y 1.000 plazas formativas más de medicina familiar en 2024"
+  },
+  {
+   "cita": "Reformaremos la jubilación activa mejorada para especialistas en medicina de familia y pediatría de Atención Primaria, ampliándola hasta los 72 años.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-2",
+   "pagina": 45,
+   "partido": "pp",
+   "resumen": "Ampliar la jubilación activa de médicos de familia y pediatras de Atención Primaria hasta los 72 años"
+  },
+  {
+   "cita": "APROBAREMOS UNA NUEVA LEY GENERAL DE SANIDAD que incorpore las mejores prácticas, elimine regulaciones obsoletas, actualice la gobernanza del SNS y aborde la integración entre los sistemas sanitario y sociosanitario.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-3",
+   "pagina": 46,
+   "partido": "pp",
+   "resumen": "Aprobar una nueva Ley General de Sanidad que actualice la gobernanza del SNS e integre lo sanitario y lo sociosanitario"
+  },
+  {
+   "cita": "RETOMAREMOS LA CREACIÓN DE LA AGENCIA ESTATAL DE SALUD PÚBLICA, garantizando la participación de las Comunidades Autónomas en la gobernanza de la misma y la fijación de sus prioridades.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-4",
+   "pagina": 47,
+   "partido": "pp",
+   "resumen": "Crear la Agencia Estatal de Salud Pública, una Ley de Pandemias y una reserva estratégica de medicamentos"
+  },
+  {
+   "cita": "Aprobaremos específicamente un Plan Nacional de Prevención del Suicidio, en el que se integren los diferentes agentes (sanidad, educación, prensa, sistema judicial, servicios sociales)",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-5",
+   "pagina": 49,
+   "partido": "pp",
+   "resumen": "Nueva Estrategia Nacional de Salud Mental centrada en la atención temprana y Plan Nacional de Prevención del Suicidio"
+  },
+  {
+   "cita": "INTRODUCIREMOS EN LA LEGISLACIÓN EN MATERIA DE INTERRUPCIÓN VOLUNTARIA DEL EMBARAZO EL CONSENTIMIENTO de los titulares de la patria potestad previo a la realización del aborto en las jóvenes menores de edad.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-6",
+   "pagina": 47,
+   "partido": "pp",
+   "resumen": "Garantizar la objeción de conciencia sanitaria y exigir consentimiento de los padres para el aborto de menores"
+  },
+  {
+   "cita": "revisaremos la Ley de Eutanasia tomando en consideración la opinión del Comité de Bioética.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-7",
+   "pagina": 48,
+   "partido": "pp",
+   "resumen": "Impulsar los cuidados paliativos y revisar la Ley de Eutanasia"
+  },
+  {
+   "cita": "PROCURAREMOS LA SOSTENIBILIDAD DE LA RED DE FARMACIAS, para su labor sanitaria, social y de cohesión territorial, en las zonas rurales y despobladas.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-8",
+   "pagina": 47,
+   "partido": "pp",
+   "resumen": "Garantizar la sostenibilidad de la red de farmacias, sobre todo en zonas rurales y despobladas"
+  },
+  {
+   "cita": "Crearemos un Centro Nacional de Investigación de la ELA. Promoveremos que la declaración de la dependencia se realice con el diagnóstico de la enfermedad para agilizar las prestaciones.",
+   "eleccion": "generales-2023",
+   "id": "pp-sanidad-9",
+   "pagina": 49,
+   "partido": "pp",
+   "resumen": "Crear un Centro Nacional de Investigación de la ELA y agilizar la dependencia desde el diagnóstico"
+  },
+  {
+   "cita": "estableciendo por ley unos tiempos máximos de espera en el SNS de 120 días para intervenciones quirúrgicas, 60 días para consultas externas especializadas, y 30 días para pruebas complementarias",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-1",
+   "pagina": 201,
+   "partido": "psoe",
+   "resumen": "Fijar por ley tiempos máximos de espera en el SNS: 120 días para cirugía, 60 para consultas especializadas y 30 para pruebas"
+  },
+  {
+   "cita": "establecer las garantías necesarias para que no puedan introducirse nuevos copagos sanitarios",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-2",
+   "pagina": 200,
+   "partido": "psoe",
+   "resumen": "Aprobar la Ley de Equidad para ampliar el acceso universal al SNS y garantizar que no se introduzcan nuevos copagos"
+  },
+  {
+   "cita": "Continuaremos impulsando la creación de la Agencia Estatal de Salud Pública, que concentrará los recursos técnicos y científicos",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-3",
+   "pagina": 200,
+   "partido": "psoe",
+   "resumen": "Crear la Agencia Estatal de Salud Pública"
+  },
+  {
+   "cita": "Estableceremos garantías de tiempo máximo de espera en la asistencia la salud mental que incluya un máximo de 15 días para menores de 21 años.",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-4",
+   "pagina": 203,
+   "partido": "psoe",
+   "resumen": "Garantizar tiempo máximo de espera en salud mental (15 días para menores de 21)"
+  },
+  {
+   "cita": "reformaremos la aportación del usuario al pago de medicamentos para beneficiar a las rentas menores de 18.000 euros",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-5",
+   "pagina": 204,
+   "partido": "psoe",
+   "resumen": "Reformar el copago farmacéutico en beneficio de rentas inferiores a 18.000 euros"
+  },
+  {
+   "cita": "haremos todo lo posible para defender una sanidad pública, gratuita y universal.",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-6",
+   "pagina": 196,
+   "partido": "psoe",
+   "resumen": "Rechazo frontal a la privatización y defensa de una sanidad pública, gratuita y universal"
+  },
+  {
+   "cita": "creación de una autoridad independiente de evaluación de la financiación y fijación de precio de los medicamentos y productos sanitarios",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-7",
+   "pagina": 204,
+   "partido": "psoe",
+   "resumen": "Crear una autoridad independiente de evaluación de financiación y precio de medicamentos"
+  },
+  {
+   "cita": "promoveremos la incorporación progresiva de servicios como las obturaciones (empastes) o los implantes dentales a más colectivos, comenzando por personas mayores de 75 años",
+   "eleccion": "generales-2023",
+   "id": "psoe-sanidad-8",
+   "pagina": 204,
+   "partido": "psoe",
+   "resumen": "Incluir empastes e implantes en la cartera de salud bucodental, empezando por mayores de 75 años"
+  },
+  {
+   "cita": "Implementaremos un verdadero Sistema Nacional de Salud mediante la recuperación de las competencias en materia sanitaria transferidas a las regiones",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-1",
+   "pagina": 56,
+   "partido": "vox",
+   "resumen": "Recuperar para el Estado las competencias sanitarias y crear un sistema nacional de salud único e igual en toda España"
+  },
+  {
+   "cita": "elaboraremos un Plan Nacional de Sanidad que subsane progresivamente el caos de gestión sanitaria",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-2",
+   "pagina": 56,
+   "partido": "vox",
+   "resumen": "Plan Nacional de Sanidad para corregir el caos de gestión, con tarjeta sanitaria única y cartera de servicios común"
+  },
+  {
+   "cita": "reforzando los conciertos con la sanidad privada",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-3",
+   "pagina": 57,
+   "partido": "vox",
+   "resumen": "Reducir listas de espera reforzando los conciertos con la sanidad privada"
+  },
+  {
+   "cita": "la libertad de elección de médico y centro",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-4",
+   "pagina": 56,
+   "partido": "vox",
+   "resumen": "Garantizar la libertad de elección de médico y centro"
+  },
+  {
+   "cita": "Ley de Cuidados Paliativos que asegure el cuidado de las personas en las fases críticas y terminales de la vida",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-5",
+   "pagina": 58,
+   "partido": "vox",
+   "resumen": "Aprobar una Ley de Cuidados Paliativos y derogar eutanasia y aborto"
+  },
+  {
+   "cita": "suprimiremos de la Sanidad Pública aquellas intervenciones quirúrgicas y hormonales ajenas a la salud (cambio de sexo, aborto, eutanasia, etc.)",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-6",
+   "pagina": 58,
+   "partido": "vox",
+   "resumen": "Excluir de la sanidad pública cambio de sexo, aborto y eutanasia, y proteger a los menores"
+  },
+  {
+   "cita": "Reforzaremos la Estrategia Nacional de Salud Mental",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-7",
+   "pagina": 58,
+   "partido": "vox",
+   "resumen": "Reforzar la Estrategia Nacional de Salud Mental con prioridad en prevención del suicidio y adicciones"
+  },
+  {
+   "cita": "Nos opondremos a la reintroducción del llamado",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-8",
+   "pagina": 59,
+   "partido": "vox",
+   "resumen": "Oponerse al pasaporte verde y al tratado de pandemias"
+  },
+  {
+   "cita": "Impulsaremos la reforma en profundidad de la OMS",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-9",
+   "pagina": 59,
+   "partido": "vox",
+   "resumen": "Reformar en profundidad la OMS"
+  },
+  {
+   "cita": "acabando con el infierno burocrático y el caos normativo autonómico",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-10",
+   "pagina": 59,
+   "partido": "vox",
+   "resumen": "Reforzar la AEMPS y reducir la burocracia y el caos normativo autonómico para la industria sanitaria"
+  },
+  {
+   "cita": "La Sanidad española debe dar preferencia sanitaria a todo español y residente legal",
+   "eleccion": "generales-2023",
+   "id": "vox-sanidad-11",
+   "pagina": 59,
+   "partido": "vox",
+   "resumen": "Preferencia sanitaria para españoles y residentes legales; a inmigrantes ilegales solo urgencias vitales y enfermedades infecto-contagiosas"
+  },
+  {
+   "cita": "El gasto sanitario público aumentará anualmente medio punto del PIB hasta igualar el porcentaje promedio de los diez países europeos con mayor participación de gasto sanitario público sobre el PIB.",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-1",
+   "pagina": 89,
+   "partido": "sumar",
+   "resumen": "Aumentar cada año medio punto del PIB el gasto sanitario público hasta igualar a los diez países europeos con mayor gasto, y blindar el carácter público del SNS con un plan de desprivatización"
+  },
+  {
+   "cita": "Proponemos incorporar a los servicios sanitarios públicos nuevas prestaciones, como la salud bucodental, la nutrición, la salud óptica, la audioprótesis, la psicoterapia, la terapia ocupacional y la fisioterapia.",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-2",
+   "pagina": 89,
+   "partido": "sumar",
+   "resumen": "Incorporar a la cartera pública salud bucodental, nutrición, óptica, audioprótesis, psicoterapia, terapia ocupacional y fisioterapia, y aprobar una ley de listas de espera con tiempos máximos"
+  },
+  {
+   "cita": "Se creará una empresa farmacéutica pública que investigue, fabrique y comercialice medicamentos, terapias esenciales y vacunas, guiándose por principios de interés público.",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-3",
+   "pagina": 91,
+   "partido": "sumar",
+   "resumen": "Crear una empresa farmacéutica pública y avanzar en la eliminación progresiva del copago farmacéutico"
+  },
+  {
+   "cita": "Pondremos en marcha un Plan de Choque en Salud Mental que aborde los problemas relacionados con el sufrimiento psíquico desde una perspectiva comunitaria, interdisciplinar y sensible a los determinantes sociales de la salud mental.",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-4",
+   "pagina": 90,
+   "partido": "sumar",
+   "resumen": "Plan de Choque en Salud Mental con enfoque comunitario, más profesionales y pacto de Estado por la salud mental"
+  },
+  {
+   "cita": "Nos comprometemos a acabar con la temporalidad y la precariedad del personal sanitario, lo que es necesario para impulsar la sostenibilidad del sistema de salud",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-5",
+   "pagina": 90,
+   "partido": "sumar",
+   "resumen": "Acabar con la temporalidad del personal sanitario, reformar el Estatuto Marco y avanzar hacia la semana de 32 horas en el sector público"
+  },
+  {
+   "cita": "Integraremos a dicha población, de forma paulatina, escalonada y programada, bajo la prestación sanitaria del sistema sanitario público.",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-6",
+   "pagina": 92,
+   "partido": "sumar",
+   "resumen": "Integrar gradualmente en el sistema sanitario público a los mutualistas de MUFACE, MUGEJU e ISFAS"
+  },
+  {
+   "cita": "Se establecerá un impuesto específico a las bebidas azucaradas y los alimentos ultraprocesados.",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-7",
+   "pagina": 91,
+   "partido": "sumar",
+   "resumen": "Impuesto a bebidas azucaradas y ultraprocesados y prohibición de su publicidad dirigida a menores"
+  },
+  {
+   "cita": "Legalizaremos el uso del cannabis con fines medicinales.",
+   "eleccion": "generales-2023",
+   "id": "sumar-sanidad-8",
+   "pagina": 92,
+   "partido": "sumar",
+   "resumen": "Regular el cannabis y despenalizar la producción y consumo propio sin ánimo de lucro; legalizar el uso medicinal"
+  },
+  {
+   "cita": "Resoldre la insuficiència del sistema de finançament autonòmic. Cal revertir aquesta situació injusta on no es reconeix el dèficit estructural del Sistema Nacional de Salut.",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-1",
+   "pagina": 61,
+   "partido": "erc",
+   "resumen": "Resolver la insuficiencia del sistema de financiación autonómico, reconociendo el déficit estructural del Sistema Nacional de Salud"
+  },
+  {
+   "cita": "Condonar el deute històric de la Seguretat Social, que es va originar amb la Llei de Pressupostos Generals de l’Estat al 1995",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-2",
+   "pagina": 61,
+   "partido": "erc",
+   "resumen": "Condonar la deuda histórica de la Seguridad Social originada en los Presupuestos de 1995 (472 M€)"
+  },
+  {
+   "cita": "Fiscalitat saludable: IVA reduït per a tots aquells productes de salut alimentària (celíacs, etc.) i penalitzar els que afectin a la salut (begudes ensucrades, etc.).",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-3",
+   "pagina": 61,
+   "partido": "erc",
+   "resumen": "Fiscalidad saludable: IVA reducido para productos de salud alimentaria y penalizar los perjudiciales (bebidas azucaradas)"
+  },
+  {
+   "cita": "Promoure les polítiques necessàries per fer front al dèficit de professionals especialistes.",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-4",
+   "pagina": 61,
+   "partido": "erc",
+   "resumen": "Políticas contra el déficit de profesionales especialistas, con flexibilización de la jubilación"
+  },
+  {
+   "cita": "Exigir el traspàs dels equipaments d’assistència sanitària",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-5",
+   "pagina": 61,
+   "partido": "erc",
+   "resumen": "Traspasar los equipamientos de asistencia sanitaria que gestionan las comunidades pero siguen en el patrimonio de la Seguridad Social"
+  },
+  {
+   "cita": "Modificar el Reial decret llei 7/2018 per a vincular el dret a l'atenció sanitària amb càrrec a fons públics a la residència efectiva a l’Estat espanyol, sense atendre un temps mínim d'estada",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-6",
+   "pagina": 44,
+   "partido": "erc",
+   "resumen": "Garantizar atención sanitaria pública a migrantes por residencia efectiva, sin mínimo de estancia"
+  },
+  {
+   "cita": "Un sistema públic, universal, de qualitat, sostenible i equitatiu, que sigui considerat una inversió de benestar i capaç de generar prosperitat.",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-7",
+   "pagina": 61,
+   "partido": "erc",
+   "resumen": "Sistema de salud público, universal y equitativo en la República Catalana"
+  },
+  {
+   "cita": "Reclamar la gratuïtat del 061, com una de les portes d’entrada al Sistema de Salut.",
+   "eleccion": "generales-2023",
+   "id": "erc-sanidad-8",
+   "pagina": 62,
+   "partido": "erc",
+   "resumen": "Garantizar la gratuidad del 061"
+  },
+  {
+   "cita": "Reclamar més recursos per a la sanitat catalana davant la situació d’infrafinançament crònic que aquesta pateix i tenint en compte el dèficit fiscal que hi ha amb l’estat.",
+   "eleccion": "generales-2023",
+   "id": "junts-sanidad-1",
+   "pagina": 109,
+   "partido": "junts",
+   "resumen": "Reclamar más recursos para la sanidad catalana ante la infrafinanciación crónica y garantizar el acceso universal"
+  },
+  {
+   "cita": "Poder ampliar el nombre de places MIR per poder abastir de metges especialitzats els sistema públic de salut a Catalunya.",
+   "eleccion": "generales-2023",
+   "id": "junts-sanidad-2",
+   "pagina": 110,
+   "partido": "junts",
+   "resumen": "Ampliar las plazas MIR para abastecer de médicos especialistas el sistema público"
+  },
+  {
+   "cita": "Reclamar la transferència a la Generalitat d’aquells immobles destinats a hospitals, ambulatoris o serveis socials, com ara els Hospitals de la Vall d’Hebron i de Bellvitge a Barcelona",
+   "eleccion": "generales-2023",
+   "id": "junts-sanidad-3",
+   "pagina": 109,
+   "partido": "junts",
+   "resumen": "Transferir a la Generalitat los hospitales que gestiona pero son patrimonio del INSS"
+  },
+  {
+   "cita": "Reformar la Llei d’Ordenació de les Professions Sanitàries (LOPS), que després de 20 anys ha quedat obsoleta",
+   "eleccion": "generales-2023",
+   "id": "junts-sanidad-4",
+   "pagina": 110,
+   "partido": "junts",
+   "resumen": "Reformar la Ley de Ordenación de las Profesiones Sanitarias, obsoleta"
+  },
+  {
+   "cita": "Mantenir la lluita per aconseguir que l’Estat retalli els terminis d’incorporació dels medicaments ja aprovats per la UE al sistema públic de salut",
+   "eleccion": "generales-2023",
+   "id": "junts-sanidad-5",
+   "pagina": 110,
+   "partido": "junts",
+   "resumen": "Acortar los plazos de incorporación de medicamentos aprobados por la UE al sistema público"
+  },
+  {
+   "cita": "Reactivar les iniciatives legislatives destinades a reclamar més prestacions pels malalts d’ELA i altres malalties amb un alt grau de dependència",
+   "eleccion": "generales-2023",
+   "id": "junts-sanidad-6",
+   "pagina": 110,
+   "partido": "junts",
+   "resumen": "Más prestaciones para enfermos de ELA"
+  },
+  {
+   "cita": "Derogar la Ley 15/1997 de Gestión del Sistema de Salud aprobada por el PP, que permite la privatización y externalización de los servicios sanitarios.",
+   "eleccion": "generales-2023",
+   "id": "bildu-sanidad-1",
+   "pagina": 6,
+   "partido": "bildu",
+   "resumen": "Derogar la Ley 15/1997 que permite la privatización y externalización de servicios sanitarios"
+  },
+  {
+   "cita": "Multiplicar el presupuesto dedicado a la Salud Mental y aumentar las plazas PIR, asegurando el acceso a los servicios psicológicos públicos y gratuitos",
+   "eleccion": "generales-2023",
+   "id": "bildu-sanidad-2",
+   "pagina": 6,
+   "partido": "bildu",
+   "resumen": "Multiplicar el presupuesto de Salud Mental, aumentar plazas PIR y garantizar psicología pública y gratuita"
+  },
+  {
+   "cita": "Ampliar y asegurar la adjudicación de plazas MIR para poder ocupar todas las plazas necesarias y reforzar especialmente la Atención Primaria.",
+   "eleccion": "generales-2023",
+   "id": "bildu-sanidad-3",
+   "pagina": 6,
+   "partido": "bildu",
+   "resumen": "Ampliar plazas MIR y reforzar la Atención Primaria"
+  },
+  {
+   "cita": "Incluir servicios oftalmológicos y dentales básicos en la cartera de servicios públicos sanitarios.",
+   "eleccion": "generales-2023",
+   "id": "bildu-sanidad-4",
+   "pagina": 6,
+   "partido": "bildu",
+   "resumen": "Incluir servicios oftalmológicos y dentales básicos en la cartera pública"
+  },
+  {
+   "cita": "Aprobar la gratuidad de productos de higiene menstrual para personas vulnerables mediante su distribución farmacéutica y aplicar el IVA superreducido",
+   "eleccion": "generales-2023",
+   "id": "bildu-sanidad-5",
+   "pagina": 6,
+   "partido": "bildu",
+   "resumen": "Gratuidad de productos de higiene menstrual para personas vulnerables e IVA superreducido"
+  },
+  {
+   "cita": "Transferencia de las competencias pendientes: formación/uni00A0sanitaria especializada, acreditación de plazas, control sanitario de incapacidades laborales y sanidad exterior.",
+   "eleccion": "generales-2023",
+   "id": "pnv-sanidad-1",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Transferir a Euskadi las competencias sanitarias pendientes: formación sanitaria especializada, acreditación de plazas, control de incapacidades laborales y sanidad exterior"
+  },
+  {
+   "cita": "proponemos cambios en el MIR de manera que se adecúen las plazas y que no queden vacantes, así como facilitar los trámites de acreditación de unidades docentes.",
+   "eleccion": "generales-2023",
+   "id": "pnv-sanidad-2",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Cambiar el MIR para adecuar plazas y evitar vacantes, y facilitar la acreditación de unidades docentes, ante la falta de profesionales sanitarios"
+  },
+  {
+   "cita": "Demandamos también la participación permanente de los Gobierno Vasco y Navarro en los órganos encargados de la autorización, registro y fi jación de precios de los medicamentos.",
+   "eleccion": "generales-2023",
+   "id": "pnv-sanidad-3",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Participación permanente de los Gobiernos Vasco y Navarro en la autorización, registro y fijación de precios de medicamentos"
+  },
+  {
+   "cita": "Impulso a la investigación y mejora en prestaciones y servicios en el caso de enfermedades raras y medicamentos huérfanos, así como en enfermedades neurodegenerativas como el Alzheimer.",
+   "eleccion": "generales-2023",
+   "id": "pnv-sanidad-4",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Impulsar la investigación y mejorar prestaciones en enfermedades raras, medicamentos huérfanos y enfermedades neurodegenerativas como el Alzheimer"
+  },
+  {
+   "cita": "insistiremos en que se cumpla el mandato de la Cámara de adaptar la normativa vigente para hacer realidad esta demanda social.",
+   "eleccion": "generales-2023",
+   "id": "pnv-sanidad-5",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Regular el uso medicinal del cannabis cumpliendo el mandato del Congreso"
+  },
+  {
+   "cita": "Impulsar la regulación del derecho al olvido oncológico para garantizar a las personas que han superado un cáncer que las entidades fi nancieras y aseguradoras no tengan su historial médico",
+   "eleccion": "generales-2023",
+   "id": "pnv-sanidad-6",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Regular el derecho al olvido oncológico en préstamos y seguros"
+  },
+  {
+   "cita": "También defendemos el acceso universal al sistema sanitario basado en los principios de equidad e igualdad.",
+   "eleccion": "generales-2023",
+   "id": "pnv-sanidad-7",
+   "pagina": 46,
+   "partido": "pnv",
+   "resumen": "Defender el acceso universal al sistema sanitario basado en equidad e igualdad"
+  },
+  {
+   "cita": "Garantir o carácter público da sanidade e reducir as súas posibilidades de privatización, mediante unha modificación da Lei 15/97",
+   "eleccion": "generales-2023",
+   "id": "bng-sanidad-1",
+   "pagina": 35,
+   "partido": "bng",
+   "resumen": "Garantizar que titularidad, financiación, gestión y provisión sanitaria sean exclusivamente públicas, modificando la Ley 15/97"
+  },
+  {
+   "cita": "Aumentar o financiamento da sanidade pública, até como mínimo a media de investimento por habitante da UE",
+   "eleccion": "generales-2023",
+   "id": "bng-sanidad-2",
+   "pagina": 35,
+   "partido": "bng",
+   "resumen": "Elevar la financiación de la sanidad pública al menos a la media de inversión por habitante de la UE"
+  },
+  {
+   "cita": "para pór fin ao modelo actual de copagamentos e repagamentos que se revela como un imposto á enfermidade",
+   "eleccion": "generales-2023",
+   "id": "bng-sanidad-3",
+   "pagina": 36,
+   "partido": "bng",
+   "resumen": "Acabar con copagos y repagos farmacéuticos, que califica de impuesto a la enfermedad"
+  },
+  {
+   "cita": "Ampliar a Carteira de Servizos comúns do sistema público de saúde, coa transferencia económica precisa ás CC. AA.",
+   "eleccion": "generales-2023",
+   "id": "bng-sanidad-4",
+   "pagina": 36,
+   "partido": "bng",
+   "resumen": "Ampliar la cartera común de servicios con financiación 100% pública (ortoprótesis, rehabilitación, odontología, podología, logopedia...)"
+  },
+  {
+   "cita": "Eliminar a taxa de reposición de persoal como norma básica de obrigado cumprimento en todo o Estado",
+   "eleccion": "generales-2023",
+   "id": "bng-sanidad-5",
+   "pagina": 36,
+   "partido": "bng",
+   "resumen": "Eliminar la tasa de reposición de personal sanitario y transferir a Galicia la formación MIR, EIR y PIR"
+  },
+  {
+   "cita": "Impulso dun plan de prevención e actuación para a saúde mental dirixido á mocidade, destinando recursos económicos e materiais suficientes",
+   "eleccion": "generales-2023",
+   "id": "bng-sanidad-6",
+   "pagina": 64,
+   "partido": "bng",
+   "resumen": "Impulsar un plan de salud mental dirigido a la juventud y regular el control de las casas de apuestas"
+  },
+  {
+   "cita": "Impulsar de maneira decidida a investigación das denominadas enfermidades raras, garantindo o seu financiamento público de forma adecuada.",
+   "eleccion": "generales-2023",
+   "id": "bng-sanidad-7",
+   "pagina": 37,
+   "partido": "bng",
+   "resumen": "Impulsar la investigación en enfermedades raras y en salud de la mujer"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "sanidad"
+}

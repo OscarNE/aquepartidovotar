@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la votación de abril de 2026 sobre incorporar a la Constitución la renuncia a la guerra, Sumar, Podemos, ERC y BNG votaron sí y Bildu se abstuvo. PP, PSOE, Vox, Junts y PNV votaron no, de modo que la división separa a quienes quieren la mención expresa de quienes la rechazan.
+
+id = "defensa-renuncia-guerra-constitucion"
+tema = "defensa"
+texto = "¿Debería la Constitución española mencionar expresamente la renuncia a la guerra como instrumento de política internacional?"
+contexto = "En abril de 2026 el Congreso rechazó una moción que pedía incorporar a la Constitución la renuncia expresa de España a la guerra como instrumento de política internacional. Esta votación se produjo en un debate más amplio sobre defensa y gasto militar."
+votaciones = ["leg15-s174-20260422-v012"]
+
+[[respuestas]]
+id = "si-incluir"
+texto = "Sí, la Constitución debería recoger esa renuncia de forma expresa"
+
+[[respuestas]]
+id = "no-ya-regulado"
+texto = "No, el marco constitucional e internacional vigente ya regula el uso de la fuerza"
+
+[[respuestas]]
+id = "no-sin-renuncia"
+texto = "No, la Constitución no debería renunciar expresamente a la guerra para no limitar la defensa"

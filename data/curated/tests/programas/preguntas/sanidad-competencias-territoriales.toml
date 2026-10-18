@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Según las propuestas, Vox quiere recuperar para el Estado las competencias sanitarias y crear un sistema único. El PP plantea una nueva ley que actualice la gobernanza del SNS con participación de las comunidades. ERC, Junts, PNV y BNG piden transferir a sus comunidades más competencias o equipamientos sanitarios.
+
+id = "sanidad-competencias-territoriales"
+tema = "sanidad"
+texto = "¿A quién debería corresponder la gestión y la decisión en materia de sanidad pública en España?"
+contexto = "Hoy las comunidades autónomas gestionan los servicios sanitarios dentro del Sistema Nacional de Salud. Los partidos difieren sobre si esa responsabilidad debe estar en el Estado, en las comunidades o repartirse entre ambos."
+propuestas = ["vox-sanidad-1", "pp-sanidad-3", "erc-sanidad-5", "junts-sanidad-3", "pnv-sanidad-1", "bng-sanidad-5"]
+
+[[respuestas]]
+id = "estado-todo"
+texto = "El Estado debería recuperar las competencias sanitarias y gestionar un único sistema para toda España."
+
+[[respuestas]]
+id = "estado-coordina"
+texto = "Las comunidades deberían seguir gestionando, pero el Estado debería fijar las normas comunes y coordinar el sistema."
+
+[[respuestas]]
+id = "mas-transferencias"
+texto = "Las comunidades deberían asumir más competencias sanitarias y los centros sanitarios que aún dependen del Estado."
+
+[[respuestas]]
+id = "mantener-reparto"
+texto = "Debería mantenerse el reparto actual de competencias entre el Estado y las comunidades sin cambios."

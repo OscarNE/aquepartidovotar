@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox propone derogar la Ley Integral y proteger a todas las víctimas de violencia doméstica; ERC y Sumar quieren ampliarla a todas las formas de violencia machista según el Convenio de Estambul; PP, PNV y PSOE apuestan por cumplir, actualizar o renovar el Pacto de Estado.
+
+id = "igualdad-ley-violencia-genero"
+tema = "igualdad"
+texto = "¿Qué debería hacerse con la actual ley integral contra la violencia de género, que se centra en la violencia ejercida contra las mujeres por sus parejas o exparejas?"
+contexto = "La ley vigente regula la violencia contra las mujeres en el ámbito de la pareja. Los partidos proponen mantenerla con el Pacto de Estado, ampliar su alcance o derogarla."
+propuestas = ["vox-igualdad-1", "erc-igualdad-1", "sumar-igualdad-4", "pp-igualdad-1", "pnv-igualdad-1", "psoe-igualdad-4"]
+
+[[respuestas]]
+id = "mantener-actualizar"
+texto = "Mantener la ley actual y desarrollarla con el Pacto de Estado, evaluando y actualizando sus medidas."
+
+[[respuestas]]
+id = "ampliar-todas-formas"
+texto = "Ampliar la ley para que cubra todas las formas de violencia contra las mujeres, dentro y fuera de la pareja."
+
+[[respuestas]]
+id = "derogar-norma-general"
+texto = "Derogar la ley y proteger a todas las víctimas de violencia en el hogar con una norma común, sin distinguir por sexo."
+
+[[respuestas]]
+id = "derogar-sin-sustituto"
+texto = "Derogar la ley y aplicar solo el Código Penal general, sin una norma específica para este tipo de violencia."

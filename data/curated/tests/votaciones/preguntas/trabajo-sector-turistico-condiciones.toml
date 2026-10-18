@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la votación sobre reformas laborales para el sector turístico (jubilación anticipada, prohibición de subcontratar actividades propias y más inspecciones), votaron sí Podemos, ERC, Bildu, BNG y Junts, y no PSOE, Sumar, PP, VOX y PNV, por lo que la división no sigue la línea entre partidos del Gobierno y de la oposición.
+
+id = "trabajo-sector-turistico-condiciones"
+tema = "trabajo"
+texto = "¿Qué medidas, si alguna, deberían aplicarse específicamente a las condiciones laborales del sector turístico?"
+contexto = "El Congreso votó una moción que proponía para el sector turístico tres medidas: permitir jubilarse antes de la edad ordinaria a quienes trabajan en él, prohibir que las empresas turísticas subcontraten a otras empresas actividades que forman parte de su propio negocio, y aumentar las inspecciones de trabajo. Sus defensores sostienen que son medidas adaptadas a las características del sector; sus detractores, que añaden obligaciones a las empresas o que bastan las normas laborales generales."
+votaciones = ["leg15-s049-20240620-v018"]
+
+[[respuestas]]
+id = "paquete-completo"
+texto = "Aplicar las tres: jubilación anticipada, prohibición de subcontratar actividades propias e inspecciones reforzadas"
+
+[[respuestas]]
+id = "subcontratacion-inspecciones"
+texto = "Limitar la subcontratación y reforzar las inspecciones, sin adelantar la jubilación"
+
+[[respuestas]]
+id = "solo-inspecciones"
+texto = "Reforzar las inspecciones de trabajo, sin crear normas laborales nuevas para el sector"
+
+[[respuestas]]
+id = "normas-generales"
+texto = "No aplicar medidas específicas: mantener para el sector las normas laborales generales"

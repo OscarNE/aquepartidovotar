@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: ERC, Junts y BNG proponen que la gestión del Ingreso Mínimo Vital pase a sus comunidades, integrándolo con las rentas autonómicas. PSOE plantea integrar las prestaciones no contributivas en torno al IMV y una cartera común de servicios sociales, y Sumar una ley estatal de acceso a los servicios sociales como derecho subjetivo.
+
+id = "social-gestion-prestaciones-territorio"
+tema = "social"
+texto = "¿Qué administración debería encargarse de gestionar el Ingreso Mínimo Vital, la ayuda económica para hogares con muy pocos recursos?"
+contexto = "El Ingreso Mínimo Vital es una ayuda mensual para hogares con pocos ingresos. Hoy lo gestiona la Administración del Estado, y varias comunidades autónomas tienen además sus propias rentas de inclusión."
+propuestas = ["erc-social-3", "junts-social-2", "bng-social-2", "psoe-social-2", "psoe-social-10", "sumar-social-4"]
+
+[[respuestas]]
+id = "estado"
+texto = "La gestión debería seguir en manos del Estado, que la llevaría para todo el país."
+
+[[respuestas]]
+id = "comunidades"
+texto = "La gestión debería pasar a las comunidades autónomas, que la unirían a sus propias rentas."
+
+[[respuestas]]
+id = "compartida"
+texto = "La gestión debería repartirse: el Estado fijaría las condiciones y las comunidades las aplicarían."

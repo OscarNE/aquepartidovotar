@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox propone cerrar los organismos de memoria histórica financiados con dinero público; el PP plantea derogar la ley y sustituirla por una norma consensuada; el PSOE quiere desarrollar íntegramente la ley, completando el plan de exhumaciones y creando un Centro de la Memoria Democrática; Sumar propone aumentar progresivamente la dotación presupuestaria y ERC promover una política activa de exhumaciones.
+
+id = "memoria-gasto-publico"
+tema = "memoria"
+texto = "¿Qué debería hacer el Estado con el dinero público que se destina a las políticas de memoria histórica (exhumaciones, centros y organismos)?"
+contexto = "Las administraciones públicas destinan fondos a actividades relacionadas con la memoria histórica de la Guerra Civil y la dictadura, como la localización de fosas o los centros de interpretación. Los partidos defienden posturas distintas sobre cuánto dinero público debe dedicarse a ello."
+propuestas = ["vox-memoria-5", "pp-memoria-1", "psoe-memoria-1", "psoe-memoria-4", "sumar-memoria-2", "erc-memoria-5"]
+
+[[respuestas]]
+id = "suprimir"
+texto = "Eliminar toda la financiación pública destinada a la memoria histórica."
+
+[[respuestas]]
+id = "reducir"
+texto = "Reducir la financiación pública y limitarla a las actuaciones que se consideren imprescindibles."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener la financiación pública al nivel actual, sin aumentarla ni reducirla."
+
+[[respuestas]]
+id = "aumentar"
+texto = "Aumentar la financiación pública para ampliar las actuaciones de memoria histórica."

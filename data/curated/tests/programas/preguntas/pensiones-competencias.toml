@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sumar propone una Seguridad Social como función del Estado, con caja única y sin lucro privado. PNV exige transferir a Euskadi la gestión del régimen económico, dentro del carácter unitario del sistema, y Bildu pide transferirlo a las instituciones vascas y navarras. Junts y BNG piden transferir a Cataluña y Galicia las competencias en Seguridad Social y pensiones.
+
+id = "pensiones-competencias"
+tema = "pensiones"
+texto = "¿Quién debería gestionar la Seguridad Social y las pensiones: el Estado, las comunidades autónomas o ambos con un reparto de funciones?"
+contexto = "Hoy la Seguridad Social se gestiona desde el Estado con una caja única: un fondo común donde se recogen las cotizaciones de todo el territorio y del que salen todas las pensiones. Hay partidos que defienden mantener ese modelo y otros que piden que algunas comunidades gestionen el sistema, en parte o por completo."
+propuestas = ["sumar-pensiones-2", "pnv-pensiones-1", "bildu-pensiones-4", "junts-pensiones-4", "bng-pensiones-1"]
+
+[[respuestas]]
+id = "estado-caja-unica"
+texto = "El Estado debe gestionar todo el sistema, con una única caja común para todo el territorio."
+
+[[respuestas]]
+id = "gestion-economica-autonomica"
+texto = "Las comunidades que lo pidan deben cobrar las cotizaciones y pagar las pensiones, con normas comunes del Estado."
+
+[[respuestas]]
+id = "competencias-autonomicas"
+texto = "Las comunidades que lo pidan deben tener todas las competencias, incluidas las normas y las prestaciones."

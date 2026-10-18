@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "propuestas": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "properties": {
+          "resumen": { "type": "string" },
+          "cita": { "type": "string", "minLength": 30, "maxLength": 400 },
+          "pagina": { "type": "integer", "minimum": 1 }
+        },
+        "required": ["resumen", "cita", "pagina"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["propuestas"],
+  "additionalProperties": false
+}

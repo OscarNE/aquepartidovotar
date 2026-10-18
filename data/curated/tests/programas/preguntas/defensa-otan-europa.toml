@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: BNG defiende salir de la OTAN y disolverla; Sumar propone desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea; Junts aboga por avanzar hacia un ejército europeo; PP plantea una Europa de la defensa complementaria de la Alianza Atlántica y cumplir con la OTAN; PSOE y PNV refuerzan las capacidades de defensa de la UE y su autonomía estratégica.
+
+id = "defensa-otan-europa"
+tema = "defensa"
+texto = "¿Qué papel deberían tener la OTAN y la Unión Europea en la defensa de España?"
+contexto = "España es miembro de la OTAN y de la Unión Europea. Los programas electorales plantean distintas combinaciones entre ambas organizaciones, desde salir de la OTAN hasta mantenerla como base de la defensa."
+propuestas = ["bng-defensa-1", "sumar-defensa-5", "junts-defensa-1", "pp-defensa-7", "pp-defensa-2", "psoe-defensa-3", "pnv-defensa-1"]
+
+[[respuestas]]
+id = "salir-otan"
+texto = "España debería salir de la OTAN y no integrarse en otra alianza militar."
+
+[[respuestas]]
+id = "sustituir-otan-ue"
+texto = "España debería sustituir gradualmente la protección de la OTAN por una defensa de la UE."
+
+[[respuestas]]
+id = "ejercito-ue-en-otan"
+texto = "España debería seguir en la OTAN y promover unas fuerzas armadas conjuntas de la UE."
+
+[[respuestas]]
+id = "otan-base-ue-apoyo"
+texto = "España debería mantener la OTAN como base de su defensa y reforzar la cooperación europea."

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la votación sobre instar a las comunidades autónomas a cumplir la Ley de Cadena Alimentaria (prohibición de venta a pérdidas, costes de producción, observatorios de precios) votaron sí PSOE, Sumar, Podemos, Bildu, BNG y Junts; votaron no PP y ERC; se abstuvieron PNV y Vox.
+
+id = "rural-precios-cadena-alimentaria"
+tema = "rural"
+texto = "¿Qué papel deberían tener las administraciones públicas en los precios que cobran los agricultores por sus productos?"
+contexto = "Los precios que reciben los productores agrarios dependen de lo que pagan la industria y la distribución. La Ley de la Cadena Alimentaria prohíbe la venta a pérdidas y exige que los contratos tengan en cuenta los costes de producción. Hay posturas distintas sobre cómo aplicarla y sobre si hacen falta más o menos medidas."
+votaciones = ["leg15-s029-20240314-v035"]
+
+[[respuestas]]
+id = "fijar-precios-margenes"
+texto = "Fijar por ley precios mínimos o márgenes máximos, con una regulación más estricta que la actual."
+
+[[respuestas]]
+id = "hacer-cumplir-ley"
+texto = "Hacer cumplir la normativa vigente sobre venta a pérdidas y costes de producción en los contratos."
+
+[[respuestas]]
+id = "observatorios-precios"
+texto = "Publicar índices de costes y precios mediante observatorios, sin nuevas obligaciones en los contratos."
+
+[[respuestas]]
+id = "mercado-sin-regular"
+texto = "No intervenir en los precios y dejar que los fije el mercado, sin regulación específica de la cadena."

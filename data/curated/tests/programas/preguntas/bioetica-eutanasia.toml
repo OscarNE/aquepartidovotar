@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Las propuestas dividen a los partidos en tres posturas sobre la ley de eutanasia: Vox plantea derogarla; el PP, revisarla tomando en consideración la opinión del Comité de Bioética; y el PSOE y Sumar, defenderla frente a su derogación y mantenerla en coherencia con la muerte digna.
+
+id = "bioetica-eutanasia"
+tema = "bioetica"
+texto = "¿Qué debería hacerse con la actual ley de eutanasia?"
+contexto = "En España hay una ley que regula la eutanasia en determinados supuestos. Los partidos difieren sobre si debe eliminarse, revisarse o conservarse en su forma actual."
+propuestas = ["vox-bioetica-1", "pp-bioetica-3", "psoe-bioetica-3", "sumar-bioetica-3"]
+
+[[respuestas]]
+id = "derogar"
+texto = "Derogarla, de modo que deje de existir una regulación de la eutanasia"
+
+[[respuestas]]
+id = "revisar"
+texto = "Revisar su contenido, consultando previamente al Comité de Bioética"
+
+[[respuestas]]
+id = "mantener"
+texto = "Conservarla en su forma actual, sin derogarla ni modificarla"

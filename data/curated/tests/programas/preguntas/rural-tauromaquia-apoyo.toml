@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox propone apoyar a la tauromaquia con medidas fiscales y crediticias. Sumar propone derogar la ley de protección cultural de la tauromaquia. ERC propone abolir las corridas de toros y derogar esa ley.
+
+id = "rural-tauromaquia-apoyo"
+tema = "rural"
+texto = "¿Qué trato deberían dar las administraciones públicas del Estado a la tauromaquia?"
+contexto = "La tauromaquia está regulada por una ley estatal de 2013 que la protege como patrimonio cultural. Los programas electorales plantean medidas distintas sobre esa ley, sobre su apoyo económico y sobre la propia práctica."
+propuestas = ["vox-rural-7", "sumar-rural-10", "erc-rural-8"]
+
+[[respuestas]]
+id = "abolir"
+texto = "Abolir las corridas de toros y derogar la ley que las protege como patrimonio cultural."
+
+[[respuestas]]
+id = "derogar-ley"
+texto = "Derogar la ley que las protege como patrimonio cultural, sin prohibir las corridas."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener la ley actual de protección cultural, sin añadir ventajas fiscales ni créditos específicos."
+
+[[respuestas]]
+id = "apoyar"
+texto = "Mantener la ley actual y añadir ventajas fiscales y créditos específicos para el sector taurino."

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación sobre la falta de profesionales en atención primaria, que priorizaba la homologación de títulos extracomunitarios y la atención de pacientes por MIR de cuarto año con supervisión, votaron sí PP, VOX y PNV; no PSOE, Sumar, Junts y Bildu; y se abstuvieron BNG, ERC y Podemos. En la votación de VOX que incluía mejorar condiciones laborales y salariales del personal sanitario, VOX votó sí, el PP se abstuvo y el resto votó no.
+
+id = "sanidad-falta-medicos-primaria"
+tema = "sanidad"
+texto = "Si faltan médicos y otros profesionales en los centros de salud, ¿qué medida debería priorizarse?"
+contexto = "Hay medidas que pueden cubrir plazas con rapidez y otras que tardan más en dar resultado. Unas cambian quién puede ejercer o atender pacientes, y otras afectan a la formación o a las condiciones de trabajo."
+votaciones = ["leg15-s052-20240627-v023", "leg15-s019-20240206-v006"]
+
+[[respuestas]]
+id = "homologar-titulos"
+texto = "Agilizar la homologación de los títulos sanitarios obtenidos fuera de la Unión Europea."
+
+[[respuestas]]
+id = "residentes-supervisados"
+texto = "Permitir que los residentes de último año atiendan pacientes en los centros de salud con supervisión."
+
+[[respuestas]]
+id = "mejorar-condiciones"
+texto = "Mejorar sueldos y condiciones laborales para atraer y retener a los profesionales."
+
+[[respuestas]]
+id = "mas-formacion"
+texto = "Aumentar las plazas de formación sanitaria para formar a más profesionales."

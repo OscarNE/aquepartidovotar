@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y PSOE apoyan una solución política en el marco de Naciones Unidas aceptable para las partes. Sumar, ERC, PNV, BNG y Junts piden revertir el cambio de 2022 o exigir el respeto a la autodeterminación saharaui.
+
+id = "ue_exterior-sahara"
+tema = "ue_exterior"
+texto = "¿Qué posición debería adoptar España sobre el futuro del Sáhara Occidental?"
+contexto = "En 2022 el Gobierno español modificó su posición sobre el Sáhara Occidental. Varios programas describen ese cambio como un acercamiento a la posición de Marruecos, y otros hablan de una solución bajo Naciones Unidas. El asunto afecta a la relación con Marruecos y a la autodeterminación del pueblo saharaui."
+propuestas = ["pp-ue_exterior-3", "psoe-ue_exterior-3", "sumar-ue_exterior-1", "erc-ue_exterior-3", "pnv-ue_exterior-1", "bng-ue_exterior-4", "junts-ue_exterior-6"]
+
+[[respuestas]]
+id = "mediacion-onu"
+texto = "Apoyar una solución política bajo Naciones Unidas, aceptable para las partes, sin fijar de antemano su resultado."
+
+[[respuestas]]
+id = "revertir-referendum"
+texto = "Revertir el cambio de 2022 y defender que el pueblo saharaui decida su futuro mediante autodeterminación."
+
+[[respuestas]]
+id = "mantener-giro"
+texto = "Mantener la posición adoptada en 2022 y dar prioridad a una relación estable con Marruecos."

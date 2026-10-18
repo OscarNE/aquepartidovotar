@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Captura la división sobre el traspaso íntegro de la gestión y los recursos del ingreso mínimo vital a la Generalitat: votan sí Junts, ERC, Bildu, BNG y PNV; votan no Sumar, Podemos, PSOE, PP y Vox.
+
+id = "territorial-gestion-prestaciones-vivienda"
+tema = "territorial"
+texto = "¿Quién debería gestionar el ingreso mínimo vital, la prestación económica para hogares con pocos recursos?"
+contexto = "Se debate si su gestión y sus recursos deben seguir en manos del Estado o pasar a las comunidades autónomas. Una gestión común permite aplicar los mismos criterios en todo el país; una gestión autonómica acerca la administración a los beneficiarios y permite adaptarla a cada territorio."
+votaciones = ["leg15-s169-20260326-v019"]
+
+[[respuestas]]
+id = "estado"
+texto = "El Estado, con los mismos criterios y recursos en todo el territorio"
+
+[[respuestas]]
+id = "compartida"
+texto = "Las comunidades, con criterios básicos fijados por el Estado y financiación estatal"
+
+[[respuestas]]
+id = "quien-lo-pida"
+texto = "Solo las comunidades que lo soliciten, con traspaso íntegro de recursos y gestión"
+
+[[respuestas]]
+id = "todas"
+texto = "Todas las comunidades, con traspaso íntegro de recursos y gestión"

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120).
+# Por qué: PP quiere cumplir el 2 % del PIB, PSOE reforzar el presupuesto y Vox aumentar la inversión; ERC propone recortar un 50 % las partidas armamentísticas y BNG anular el compromiso del 2 %. Sumar solo pide auditar los gastos.
+
+id = "defensa-gasto-militar"
+tema = "defensa"
+texto = "¿Qué debería hacer España con su gasto en defensa?"
+contexto = "Más gasto supone reforzar equipos y personal, pero tiene un coste presupuestario que podría destinarse a otras políticas."
+propuestas = ["pp-defensa-2", "psoe-defensa-1", "vox-defensa-1", "erc-defensa-1", "erc-defensa-3", "bng-defensa-2", "sumar-defensa-2"]
+
+[[respuestas]]
+id = "reducir-mucho"
+texto = "Reducirlo de forma notable y destinar ese dinero a otras políticas."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerlo en el nivel actual sin nuevos compromisos de aumento."
+
+[[respuestas]]
+id = "cumplir-2"
+texto = "Aumentarlo hasta cumplir el compromiso internacional del 2 % del PIB."
+
+[[respuestas]]
+id = "aumentar-mas"
+texto = "Aumentarlo de forma amplia para reforzar al máximo las Fuerzas Armadas."

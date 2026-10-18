@@ -1,0 +1,28 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sumar propone un procedimiento de regularización permanente y ERC una regularización extraordinaria según una iniciativa legislativa popular. El PNV propone que quien tenga contrato de trabajo no pase por el arraigo. El PP propone agilizar retornos y expulsiones de irregulares. Vox quiere suprimir el arraigo y expulsar de inmediato a quienes accedan ilegalmente.
+
+id = "inmigracion-regularizacion-irregulares"
+tema = "inmigracion"
+texto = "¿Qué debería hacer España con las personas extranjeras que ya viven en el país sin autorización de residencia?"
+contexto = "Las propuestas de los partidos difieren en si estas personas deben poder obtener un permiso de residencia, con qué condiciones, o si debe priorizarse su salida del país."
+propuestas = ["sumar-inmigracion-1", "erc-inmigracion-2", "pnv-inmigracion-6", "pp-inmigracion-1", "vox-inmigracion-3", "vox-inmigracion-2"]
+
+[[respuestas]]
+id = "regularizacion-permanente"
+texto = "Crear un procedimiento abierto de forma permanente para que cualquiera en esta situación pueda pedir el permiso de residencia."
+
+[[respuestas]]
+id = "regularizacion-extraordinaria"
+texto = "Hacer una regularización extraordinaria y única de las personas que ya están en España, sin mantener después un procedimiento permanente."
+
+[[respuestas]]
+id = "permiso-con-contrato"
+texto = "Dar el permiso de residencia a quienes tengan un contrato de trabajo, sin otros trámites previos."
+
+[[respuestas]]
+id = "retorno-agil"
+texto = "Mantener la exigencia de salir del país y agilizar los retornos, con expulsión de quienes hayan cometido un delito."
+
+[[respuestas]]
+id = "expulsion-general"
+texto = "Cerrar las vías para obtener permiso por vivir en el país y expulsar a todas las personas en situación irregular."

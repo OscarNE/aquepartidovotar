@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Las propuestas se dividen entre prorrogar o evaluar la prórroga de los gravámenes temporales (PSOE, Sumar, hasta la reforma de Sociedades), hacerlos permanentes (ERC, BNG, Bildu) y hacerlos permanentes aumentando la carga (Bildu). PNV propone tramitarlos como impuestos. La opción de dejarlos expirar cubre la alternativa a todas ellas: ninguna de las propuestas citadas la plantea.
+
+id = "economia-gravamen-banca-energeticas"
+tema = "economia"
+texto = "¿Qué debería hacerse con los impuestos extraordinarios a bancos y empresas energéticas, aprobados con carácter temporal?"
+contexto = "Estos gravámenes se aprobaron para un periodo limitado. Sus defensores destacan lo que recaudan; quienes dudan de ellos señalan que recaen solo sobre esos dos sectores."
+propuestas = ["psoe-economia-3", "sumar-economia-5", "erc-economia-1", "bildu-economia-1", "bng-economia-5", "pnv-economia-2"]
+
+[[respuestas]]
+id = "dejar-expirar"
+texto = "Dejar que terminen en la fecha prevista y no sustituirlos por otros."
+
+[[respuestas]]
+id = "prorroga-temporal"
+texto = "Prorrogarlos solo por un tiempo, con ajustes, hasta una reforma fiscal."
+
+[[respuestas]]
+id = "permanentes"
+texto = "Convertirlos en impuestos permanentes, con las mismas condiciones."
+
+[[respuestas]]
+id = "permanentes-mas-carga"
+texto = "Convertirlos en impuestos permanentes y aumentar lo que pagan."

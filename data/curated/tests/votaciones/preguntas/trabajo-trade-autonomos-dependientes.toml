@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la votación sobre regular a los TRADE con registro obligatorio de contratos, indemnización y prestación de desempleo, votaron sí Bildu, BNG, ERC, Junts, PNV y Podemos, y votaron no PP, PSOE, Sumar y Vox. La pregunta recoge la división entre establecer una regulación específica con derechos y no hacerlo.
+
+id = "trabajo-trade-autonomos-dependientes"
+tema = "trabajo"
+texto = "¿Qué regulación debería aplicarse a los autónomos que facturan casi todo a una sola empresa?"
+contexto = "En España, algunos autónomos obtienen la mayor parte de sus ingresos de un único cliente, y la ley los denomina TRADE (trabajadores autónomos económicamente dependientes). Quienes defienden regularlos de forma específica sostienen que su dependencia de una empresa justifica derechos propios, como indemnización o prestación por desempleo. Quienes se oponen sostienen que la normativa general de autónomos es suficiente o que conviene menos regulación para no encarecer ni limitar la contratación de autónomos."
+votaciones = ["leg15-s159-20260212-v016"]
+
+[[respuestas]]
+id = "estatuto-propio-derechos"
+texto = "Darles un estatuto propio, con registro de contratos, indemnización y prestación por desempleo"
+
+[[respuestas]]
+id = "solo-registro-contratos"
+texto = "Exigir un registro obligatorio de sus contratos, sin crear nuevas indemnizaciones ni prestaciones"
+
+[[respuestas]]
+id = "normas-generales-autonomos"
+texto = "Mantener sin cambios las normas generales que ya se aplican a todos los autónomos"
+
+[[respuestas]]
+id = "menos-regulacion"
+texto = "Flexibilizar las normas para que autónomo y empresa pacten las condiciones libremente"

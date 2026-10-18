@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En las votaciones sobre ajustar pensiones y otras prestaciones al coste de vida territorial votan sí Junts, ERC y PNV (Bildu también, salvo una abstención del PNV y un no del BNG en algunas), mientras PP, PSOE, Sumar, Podemos y Vox votan no en las tres.
+
+id = "pensiones-revalorizacion-territorial"
+tema = "pensiones"
+texto = "¿Cómo debería calcularse la revalorización anual de las pensiones: con un criterio único para todo el Estado o teniendo en cuenta el coste de la vida de cada territorio?"
+contexto = "Actualmente la revalorización de las pensiones públicas se aplica con un mismo criterio en todo el Estado. El coste de la vida, por ejemplo el de la vivienda, difiere entre comunidades autónomas. Se debate si la actualización debe seguir siendo uniforme o reflejar esas diferencias."
+votaciones = ["leg15-s169-20260326-v024", "leg15-s169-20260326-v026", "leg15-s169-20260326-v020"]
+
+[[respuestas]]
+id = "criterio-unico"
+texto = "Un único criterio de revalorización, igual para todos los pensionistas del Estado"
+
+[[respuestas]]
+id = "complemento-territorial"
+texto = "Un criterio común para todos, con un complemento adicional en los territorios de mayor coste"
+
+[[respuestas]]
+id = "revalorizacion-territorial"
+texto = "Una revalorización distinta en cada territorio, según su propio coste de vida"

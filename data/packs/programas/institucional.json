@@ -1,0 +1,615 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Corrupción, transparencia, monarquía, ley electoral, RTVE, reglamento del Congreso",
+ "eleccion": "generales-2023",
+ "nombre": "Instituciones y democracia",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "sean los jueces y magistrados los que elijan a los 12 vocales de procedencia judicial",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-1",
+   "pagina": 75,
+   "partido": "pp",
+   "resumen": "Reformar la ley del Poder Judicial para que los jueces elijan a los 12 vocales judiciales del CGPJ"
+  },
+  {
+   "cita": "no hayan ocupado puestos políticos como cargo electo, miembro del Gobierno del Estado o de las Comunidades Autónomas o cargo orgánico en un partido político",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-2",
+   "pagina": 71,
+   "partido": "pp",
+   "resumen": "Exigir cinco años sin cargo político a los dirigentes de organismos independientes (Airef, INE, CIS, Tribunal de Cuentas)"
+  },
+  {
+   "cita": "garantizar que no hayan estado vinculados políticamente durante los últimos cinco años",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-3",
+   "pagina": 71,
+   "partido": "pp",
+   "resumen": "Reformar la ley del Tribunal Constitucional: selección de magistrados sin vinculación política en cinco años y código ético"
+  },
+  {
+   "cita": "LIMITAREMOS EL USO DEL REAL DECRETO LEY , asumiendo la voluntad de no incorporar al mismo medidas que no van a entrar en vigor de forma inmediata",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-4",
+   "pagina": 73,
+   "partido": "pp",
+   "resumen": "Limitar el uso del real decreto-ley y del procedimiento legislativo de urgencia"
+  },
+  {
+   "cita": "MODIFICAREMOS LOS REGLAMENTOS DE LAS CORTES GENERALES a efectos de excluir expresa y claramente la posibilidad de introducir enmiendas “intrusas”",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-5",
+   "pagina": 74,
+   "partido": "pp",
+   "resumen": "Prohibir las enmiendas \"intrusas\" en los reglamentos de las Cortes"
+  },
+  {
+   "cita": "SE PROCEDERÁ A UNA REGULACIÓN DE LOS LOBBIES Y HUELLA LEGISLA TIV A, es decir, una ficha pública para cada proyecto o proposición de ley",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-6",
+   "pagina": 74,
+   "partido": "pp",
+   "resumen": "Regular los lobbies y crear una huella legislativa pública"
+  },
+  {
+   "cita": "Recuperaremos el delito de sedición en el Có digo Penal, mejorando y actualizando su tipificación",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-7",
+   "pagina": 72,
+   "partido": "pp",
+   "resumen": "Recuperar el delito de sedición y la malversación anterior a la reforma de 2022"
+  },
+  {
+   "cita": "IMPULSAREMOS, DEROGANDO LA MAL LLAMADA LEY DE MEMORIA DEMOCRÁ TICA, una nueva norma consensuada",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-8",
+   "pagina": 72,
+   "partido": "pp",
+   "resumen": "Derogar la Ley de Memoria Democrática y sustituirla por una norma consensuada"
+  },
+  {
+   "cita": "IMPULSAREMOS UN NUEVO RÉGIMEN JURÍDICO DEL FISCAL GENERAL DEL E STAD O que incluya mecanismos de mayor transparencia",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-9",
+   "pagina": 75,
+   "partido": "pp",
+   "resumen": "Nuevo régimen del Fiscal General con mandato de 5 años y mayor autonomía del Ministerio Fiscal"
+  },
+  {
+   "cita": "PROMOVEREMOS LAS ACTUACIONES NECESARIAS PARA ASEGURAR LA INDEPENDENCIA Y LA OBJETIVIDAD en los medios de comunicación públicos.",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-10",
+   "pagina": 71,
+   "partido": "pp",
+   "resumen": "Asegurar la independencia y objetividad de los medios de comunicación públicos"
+  },
+  {
+   "cita": "MEJORAREMOS LA LEY DE TRANSPARENCIA DE 2013, reforzando el derecho de acceso a la información pública",
+   "eleccion": "generales-2023",
+   "id": "pp-institucional-11",
+   "pagina": 88,
+   "partido": "pp",
+   "resumen": "Mejorar la Ley de Transparencia de 2013 y reforzar el Consejo de Transparencia"
+  },
+  {
+   "cita": "Aprobaremos las leyes de transparencia de grupos de interés y de prevención de conflictos de",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-1",
+   "pagina": 246,
+   "partido": "psoe",
+   "resumen": "Aprobar las leyes de transparencia de grupos de interés y de conflictos de intereses"
+  },
+  {
+   "cita": "Defenderemos la supresión de los aforamientos de los cargos públicos en los casos ajenos al ejercicio de la actividad propia de su cargo.",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-2",
+   "pagina": 246,
+   "partido": "psoe",
+   "resumen": "Suprimir los aforamientos ajenos al ejercicio del cargo"
+  },
+  {
+   "cita": "Reformaremos la legislación electoral para hacer obligatorios los debates electorales",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-3",
+   "pagina": 247,
+   "partido": "psoe",
+   "resumen": "Hacer obligatorios los debates electorales"
+  },
+  {
+   "cita": "seguiremos exigiendo la inmediata renovación del Consejo General del Poder Judicial con el sistema actual de doble legitimación en su elección",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-4",
+   "pagina": 248,
+   "partido": "psoe",
+   "resumen": "Exigir la renovación inmediata del CGPJ con el sistema actual"
+  },
+  {
+   "cita": "Reforzaremos el Pacto Antitransfuguismo , para impedir que las personas tránsfugas puedan alterar la voluntad popular",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-5",
+   "pagina": 247,
+   "partido": "psoe",
+   "resumen": "Reforzar el Pacto Antitransfuguismo"
+  },
+  {
+   "cita": "Impulsaremos la aprobación de la Ley Orgánica de Representación Paritaria de Mujeres y Hombres en los Órganos de Decisión",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-6",
+   "pagina": 146,
+   "partido": "psoe",
+   "resumen": "Aprobar una ley de representación paritaria en órganos de decisión"
+  },
+  {
+   "cita": "el PSOE ha defendido la reforma del Senado, que continúa hoy resultando necesaria para convertirlo en una verdadera cámara de representación territorial.",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-7",
+   "pagina": 232,
+   "partido": "psoe",
+   "resumen": "Reformar el Senado como cámara de representación territorial"
+  },
+  {
+   "cita": "Contribuiremos a la reforma del Reglamento del Congreso de los Diputados y del Senado",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-8",
+   "pagina": 247,
+   "partido": "psoe",
+   "resumen": "Reformar los Reglamentos del Congreso y Senado"
+  },
+  {
+   "cita": "Promover un Pacto de Estado contra el Fraude Fiscal. Consensuaremos con todas las fuerzas políticas",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-9",
+   "pagina": 38,
+   "partido": "psoe",
+   "resumen": "Pacto de Estado contra el Fraude Fiscal"
+  },
+  {
+   "cita": "Reforzaremos la entrada en funcionamiento de la Autoridad de Protección del Informante",
+   "eleccion": "generales-2023",
+   "id": "psoe-institucional-10",
+   "pagina": 246,
+   "partido": "psoe",
+   "resumen": "Poner en funcionamiento la Autoridad de Protección del Informante"
+  },
+  {
+   "cita": "Aprobaremos una Ley Orgánica para modificar el sistema de elección de los vocales del Consejo General del Poder Judicial",
+   "eleccion": "generales-2023",
+   "id": "vox-institucional-1",
+   "pagina": 127,
+   "partido": "vox",
+   "resumen": "Cambiar el sistema de elección del CGPJ para que todos sus miembros sean designados por los propios jueces"
+  },
+  {
+   "cita": "Crearemos una Oficina Nacional de lucha contra el Fraude y la Corrupción, que garantice la independencia en la fun - ción y la igualdad de los españoles",
+   "eleccion": "generales-2023",
+   "id": "vox-institucional-2",
+   "pagina": 84,
+   "partido": "vox",
+   "resumen": "Crear una Oficina Nacional de lucha contra el Fraude y la Corrupción"
+  },
+  {
+   "cita": "Prohibiremos los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial",
+   "eleccion": "generales-2023",
+   "id": "vox-institucional-3",
+   "pagina": 127,
+   "partido": "vox",
+   "resumen": "Prohibir los indultos por corrupción política, forma de Estado o integridad territorial"
+  },
+  {
+   "cita": "elaboraremos presupuestos de base 0, marcando como objetivo la eliminación progresiva del déficit y de la deuda pública",
+   "eleccion": "generales-2023",
+   "id": "vox-institucional-4",
+   "pagina": 74,
+   "partido": "vox",
+   "resumen": "Presupuestos de base cero y eliminación progresiva del déficit y la deuda"
+  },
+  {
+   "cita": "Cerraremos todos los chiringuitos públicos ideológicos regados con dinero público",
+   "eleccion": "generales-2023",
+   "id": "vox-institucional-5",
+   "pagina": 83,
+   "partido": "vox",
+   "resumen": "Cerrar chiringuitos públicos ideológicos"
+  },
+  {
+   "cita": "Con ello se dará el primer paso para el cierre de las televisiones autonómicas",
+   "eleccion": "generales-2023",
+   "id": "vox-institucional-6",
+   "pagina": 84,
+   "partido": "vox",
+   "resumen": "Avanzar hacia el cierre de las televisiones autonómicas"
+  },
+  {
+   "cita": "La primera semana tras la constitución de las Cortes, nuestro grupo parlamentario propondrá a las presidencias del Congreso y del Senado que convoquen sin demora un pleno para activar el proceso de renovación del Consejo General del Poder Judicial.",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-1",
+   "pagina": 129,
+   "partido": "sumar",
+   "resumen": "Reformar el sistema de elección del CGPJ reforzando el papel del Parlamento y renovarlo de inmediato"
+  },
+  {
+   "cita": "como una ley de participación ciudadana, la revisión de la ILP , la actualización de la LOREG o la ampliación del número de diputados y diputadas para mejorar su capacidad de representación",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-2",
+   "pagina": 117,
+   "partido": "sumar",
+   "resumen": "Crear una plataforma electrónica nacional de participación ciudadana y valorar una ley de participación, revisión de la ILP y de la LOREG y ampliar el número de diputados"
+  },
+  {
+   "cita": "También proponemos la creación de Observatorios Ciudadanos destinados a favorecer el seguimiento y el control de las actividades políticas por parte de la ciudadanía.",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-3",
+   "pagina": 117,
+   "partido": "sumar",
+   "resumen": "Crear observatorios ciudadanos para el seguimiento de la actividad política"
+  },
+  {
+   "cita": "incorporar mecanismos de prevención de la corrupción (buzón anónimo para las personas denunciantes)",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-4",
+   "pagina": 119,
+   "partido": "sumar",
+   "resumen": "Prevenir la corrupción con buzón anónimo para denunciantes y reforzar la autoridad de protección del denunciante"
+  },
+  {
+   "cita": "Promoveremos la regulación de los grupos de interés, limitando su influencia y estableciendo la difusión pública obligatoria de sus actividades.",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-5",
+   "pagina": 146,
+   "partido": "sumar",
+   "resumen": "Plan europeo contra la corrupción y regulación de los grupos de interés"
+  },
+  {
+   "cita": "Se pondrá en marcha del Consejo Estatal de Medios Audiovisuales (CEMA) como órgano regulador, supervisor y sancionador del sector.",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-6",
+   "pagina": 173,
+   "partido": "sumar",
+   "resumen": "Crear el Consejo Estatal de Medios Audiovisuales y un Estatuto de la Información"
+  },
+  {
+   "cita": "el nuevo pacto político entre Catalunya y el Estado debe pasar por las urnas.",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-7",
+   "pagina": 122,
+   "partido": "sumar",
+   "resumen": "Reconocer a España como plurinacional, con nuevo pacto territorial y consulta en Cataluña del acuerdo resultante"
+  },
+  {
+   "cita": "Reconocimiento del derecho de sufragio a partir de los 16 años.",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-8",
+   "pagina": 102,
+   "partido": "sumar",
+   "resumen": "Reconocer el derecho de sufragio a partir de los 16 años"
+  },
+  {
+   "cita": "Se regulará la figura del amicus curiae, de manera que permita a organizaciones sindicales, de derechos humanos, medioambientales, etcétera, intervenir en los procesos",
+   "eleccion": "generales-2023",
+   "id": "sumar-institucional-9",
+   "pagina": 130,
+   "partido": "sumar",
+   "resumen": "Renovar el Tribunal Constitucional evitando bloqueos y regular el amicus curiae"
+  },
+  {
+   "cita": "Donar suport a la convocatòria d’un referèndum sobre monarquia o república.",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-1",
+   "pagina": 12,
+   "partido": "erc",
+   "resumen": "Apoyar un referéndum sobre monarquía o república"
+  },
+  {
+   "cita": "Aprovar una llei orgànica de fiscalització parlamentària i econòmica de la monarquia de les seves activitats i del compliment de les seves obligacions fiscals.",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-2",
+   "pagina": 12,
+   "partido": "erc",
+   "resumen": "Aprobar una ley orgánica de fiscalización parlamentaria y económica de la monarquía"
+  },
+  {
+   "cita": "Despenalitzar les injúries a la corona.",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-3",
+   "pagina": 12,
+   "partido": "erc",
+   "resumen": "Despenalizar las injurias a la Corona"
+  },
+  {
+   "cita": "Suprimir el Senat en tant que no compleix les funcions de cambra territorial",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-4",
+   "pagina": 12,
+   "partido": "erc",
+   "resumen": "Suprimir el Senado por no cumplir como cámara territorial"
+  },
+  {
+   "cita": "Que les autonomies i els ens locals puguin convocar lliurement consultes sobre els temes que estimin sense la necessitat que l’Estat els hi autoritzi.",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-5",
+   "pagina": 12,
+   "partido": "erc",
+   "resumen": "Permitir consultas populares autonómicas y locales sin autorización estatal"
+  },
+  {
+   "cita": "Modificar el Reglament del Congrés dels Diputats per tal que el català, el basc, el gallec, l’aragonès, l’asturlleonès, l’occità i les llengües de signes siguin llengües d’ús i de treball de la seva activitat.",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-6",
+   "pagina": 121,
+   "partido": "erc",
+   "resumen": "Modificar el Reglamento del Congreso para que catalán, vasco, gallego y otras lenguas sean de uso y trabajo"
+  },
+  {
+   "cita": "amb l’establiment d’un òrgan de govern dels jutges, que han de ser elegits democràticament, de manera paritària i amb criteris de mèrit i capacitat",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-7",
+   "pagina": 20,
+   "partido": "erc",
+   "resumen": "Democratizar el poder judicial con un órgano de gobierno de jueces elegido democráticamente y paritario"
+  },
+  {
+   "cita": "Tornar a impulsar una Comissió d'Investigació sobre les clavegueres de l'Estat per tal de demostrar l'actuació antidemocràtica de l'Estat",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-8",
+   "pagina": 21,
+   "partido": "erc",
+   "resumen": "Reactivar la comisión de investigación sobre las cloacas del Estado"
+  },
+  {
+   "cita": "proposarem regular la funció informativa dels mitjans de comunicació públics per tal que",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-9",
+   "pagina": 17,
+   "partido": "erc",
+   "resumen": "Regular la función informativa de los medios públicos para que respeten la deontología"
+  },
+  {
+   "cita": "i de les províncies amb el traspàs de la competència i els recursos de l’organització territorial a les autonomies",
+   "eleccion": "generales-2023",
+   "id": "erc-institucional-10",
+   "pagina": 24,
+   "partido": "erc",
+   "resumen": "Suprimir diputaciones y provincias traspasando competencias y recursos"
+  },
+  {
+   "cita": "Cal tornar a plantejar la derogació d’aquest article i, davant la previsible negativa, portar la posició de l’estat espanyol davant dels organismes internacionals i europeus.",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-1",
+   "pagina": 25,
+   "partido": "junts",
+   "resumen": "Derogar el artículo 384 bis LECrim, que permite suspender a representantes por simple acusación"
+  },
+  {
+   "cita": "cal derogar els articles que permeten la inelegibilitat sobrevinguda de representants electes sense sentència ferma (articles 6.2 apartat b i 6.4 de la Llei reguladora del règim electoral)",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-2",
+   "pagina": 25,
+   "partido": "junts",
+   "resumen": "Derogar la inelegibilidad sobrevenida de cargos electos sin sentencia firme"
+  },
+  {
+   "cita": "Junts ja va presentar la passada legislatura una proposició de llei per eliminar les funcions judicials d’aquest òrgan de caràcter administratiu",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-3",
+   "pagina": 24,
+   "partido": "junts",
+   "resumen": "Eliminar las funciones judiciales del Tribunal de Cuentas"
+  },
+  {
+   "cita": "Junts ja ha presentat una iniciativa per modificar la LOPJ de forma que es forci la renovació del CGPJ destituint els seus membres quan finalitzin el seu mandat.",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-4",
+   "pagina": 24,
+   "partido": "junts",
+   "resumen": "Forzar la renovación del CGPJ destituyendo a sus miembros al acabar su mandato"
+  },
+  {
+   "cita": "Cal plantejar la reforma del reglament del Congrés per posar en evidència aquesta disfunció de la cambra que limita els drets polítics dels diputats i les diputades.",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-5",
+   "pagina": 26,
+   "partido": "junts",
+   "resumen": "Reformar el reglamento del Congreso para que la Mesa no ejerza control preventivo de constitucionalidad"
+  },
+  {
+   "cita": "Modificar el reglament intern del Congrés per permetre l'ús de les llengües oficials diferents del castellà en les sessions plenàries i a les comissions.",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-6",
+   "pagina": 138,
+   "partido": "junts",
+   "resumen": "Permitir el uso de las lenguas cooficiales en el Congreso"
+  },
+  {
+   "cita": "la resolució del conflicte amb Espanya passa per l’amnistia per a tots els represaliats i represaliades.",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-7",
+   "pagina": 24,
+   "partido": "junts",
+   "resumen": "Amnistía para todos los represaliados"
+  },
+  {
+   "cita": "Cal exigir una nova legislació que doni transparència a la corrupció i als crims d’Estat dels darrers decennis.",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-8",
+   "pagina": 23,
+   "partido": "junts",
+   "resumen": "Nueva ley de secretos oficiales que dé transparencia a la corrupción y crímenes de Estado"
+  },
+  {
+   "cita": "Cal plantejar la reversió de la reforma de la Llei orgànica del Tribunal Constitucional aprovada el 2015",
+   "eleccion": "generales-2023",
+   "id": "junts-institucional-9",
+   "pagina": 26,
+   "partido": "junts",
+   "resumen": "Revertir la reforma de 2015 del Tribunal Constitucional"
+  },
+  {
+   "cita": "Acabar con la Ley de Secretos Oficiales para asegurar una legislación que asegure claridad, accesibilidad, información y protección de los derechos individuales",
+   "eleccion": "generales-2023",
+   "id": "bildu-institucional-1",
+   "pagina": 13,
+   "partido": "bildu",
+   "resumen": "Acabar con la Ley de Secretos Oficiales para esclarecer episodios históricos como la muerte de Mikel Zabalza o la masacre del 3 de Marzo"
+  },
+  {
+   "cita": "Crear un mecanismo externo e independiente de supervisión e investigación de las actuaciones policiales como garantía de control sobre la actividad de los diferentes cuerpos",
+   "eleccion": "generales-2023",
+   "id": "bildu-institucional-2",
+   "pagina": 12,
+   "partido": "bildu",
+   "resumen": "Crear un mecanismo externo e independiente de supervisión e investigación de las actuaciones policiales"
+  },
+  {
+   "cita": "Derogar los artículos sobre las “faltas de respeto” y la “desobediencia” injustificadas, que suponen la mayor parte de las sanciones",
+   "eleccion": "generales-2023",
+   "id": "bildu-institucional-3",
+   "pagina": 12,
+   "partido": "bildu",
+   "resumen": "Derogar la Ley Mordaza, incluidos los artículos sobre faltas de respeto y desobediencia"
+  },
+  {
+   "cita": "El reconocimiento del derecho a decidir como mecanismo democrático para dicha solución, basada en la voluntad y decisión de la ciudadanía vasca.",
+   "eleccion": "generales-2023",
+   "id": "bildu-institucional-4",
+   "pagina": 14,
+   "partido": "bildu",
+   "resumen": "Reconocer el carácter plurinacional del Estado y el derecho a decidir de Euskal Herria como mecanismo de solución política"
+  },
+  {
+   "cita": "Por ello, propondremos una nueva Ley de Secretos Ofi ciales al igual",
+   "eleccion": "generales-2023",
+   "id": "pnv-institucional-1",
+   "pagina": 12,
+   "partido": "pnv",
+   "resumen": "Aprobar una nueva Ley de Secretos Oficiales con clasificación graduada y desclasificación automática por plazos."
+  },
+  {
+   "cita": "Para ahondar en el control político y judicial de las actuaciones del CNI",
+   "eleccion": "generales-2023",
+   "id": "pnv-institucional-2",
+   "pagina": 13,
+   "partido": "pnv",
+   "resumen": "Actualizar las leyes del CNI para reforzar el control político y judicial de sus actuaciones, y volver a presentar la proposición de ley sobre Pegasus."
+  },
+  {
+   "cita": "entendemos que deberían ser eliminados en su totalidad, tanto respecto a cargos públicos como al resto de servidores públicos",
+   "eleccion": "generales-2023",
+   "id": "pnv-institucional-3",
+   "pagina": 13,
+   "partido": "pnv",
+   "resumen": "Suprimir todos los aforamientos y la inviolabilidad del Rey en actos no institucionales."
+  },
+  {
+   "cita": "Regulación de los lobbies, estableciendo medidas/uni00A0efectivas para la máxima transparencia de su actividad",
+   "eleccion": "generales-2023",
+   "id": "pnv-institucional-4",
+   "pagina": 13,
+   "partido": "pnv",
+   "resumen": "Regular los lobbies con máxima transparencia de sus relaciones con cargos públicos."
+  },
+  {
+   "cita": "deben liderar la política de tolerancia cero ante la corrupción",
+   "eleccion": "generales-2023",
+   "id": "pnv-institucional-5",
+   "pagina": 13,
+   "partido": "pnv",
+   "resumen": "Tolerancia cero ante la corrupción, liderada por las propias organizaciones políticas."
+  },
+  {
+   "cita": "la necesidad de considerarlas como un derecho ciudadano y, por tanto, una obligación para las administraciones públicas",
+   "eleccion": "generales-2023",
+   "id": "pnv-institucional-6",
+   "pagina": 12,
+   "partido": "pnv",
+   "resumen": "Considerar transparencia y participación como derechos ciudadanos y reforzar la rendición de cuentas."
+  },
+  {
+   "cita": "implantación do método proporcional directo (cota hare); estabelecemento da Galiza como circunscrición electoral; eliminación das porcentaxes mínimas do 5 % para conseguir representación",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-1",
+   "pagina": 29,
+   "partido": "bng",
+   "resumen": "Reformar la ley electoral: método proporcional directo (cuota Hare), Galicia como circunscripción y eliminar el mínimo del 5 %"
+  },
+  {
+   "cita": "promoveremos e apoiaremos as mudanzas legais precisas que posibilitaren a convocatoria de referendos vinculantes en asuntos de interese, incluído o dereito de autodeterminación",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-2",
+   "pagina": 28,
+   "partido": "bng",
+   "resumen": "Permitir referendos vinculantes, incluido el de autodeterminación, y participación social en fondos públicos"
+  },
+  {
+   "cita": "denuncia e revogación do Concordato coa Igrexa Católica e, nomeadamente, dos Acordos vixentes coa Santa Sé, para avanzar nun Estado verdadeiramente laico.",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-3",
+   "pagina": 29,
+   "partido": "bng",
+   "resumen": "Denunciar el Concordato con la Iglesia Católica y avanzar hacia un Estado laico"
+  },
+  {
+   "cita": "Inhabilitación directa de cargos públicos e representativos que cometan fraude fiscal ou cando se detecten operacións económicas propias",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-4",
+   "pagina": 29,
+   "partido": "bng",
+   "resumen": "Inhabilitar a cargos públicos que cometan fraude fiscal o usen paraísos fiscales"
+  },
+  {
+   "cita": "Regulación estrita das portas xiratorias e das incompatibilidades; concretamente a supresión da posibilidade de acordar a compatibilidade profesional polas propias Cámaras",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-5",
+   "pagina": 29,
+   "partido": "bng",
+   "resumen": "Regular estrictamente las puertas giratorias e incompatibilidades de diputados y senadores"
+  },
+  {
+   "cita": "Impulso e apoio a reformas para lograr maior pluralidade informativa nos medios de comunicación de titularidade pública, especialmente durante as convocatorias de procesos electorais",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-6",
+   "pagina": 28,
+   "partido": "bng",
+   "resumen": "Mayor pluralidad informativa en los medios públicos, sobre todo en periodos electorales"
+  },
+  {
+   "cita": "Supresión das deputacións provinciais, co traspaso de competencias e funcións á Galiza e aos concellos, evitando a creación de estruturas institucionais substitutivas.",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-7",
+   "pagina": 30,
+   "partido": "bng",
+   "resumen": "Suprimir las diputaciones provinciales y la administración periférica del Estado"
+  },
+  {
+   "cita": "derrogación da Lei de Amnistía de 1977, que segue a impedir as reivindicacións e o amparo xudicial das vítimas de crimes contra a súa vida e dignidade",
+   "eleccion": "generales-2023",
+   "id": "bng-institucional-8",
+   "pagina": 28,
+   "partido": "bng",
+   "resumen": "Derogar la Ley de Amnistía de 1977"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "institucional"
+}

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Las propuestas dividen a los partidos sobre esta pena: el PP plantea ampliarla al asesinato con ocultación de cadáver, mientras que Sumar, ERC, Junts, PNV y BNG proponen eliminarla, derogarla o rechazarla.
+
+id = "seguridad_justicia-prision-permanente"
+tema = "seguridad_justicia"
+texto = "¿Qué debería hacerse con la prisión permanente revisable en el Código Penal?"
+contexto = "La prisión permanente revisable es una pena de cárcel de duración no fijada de antemano, que se revisa una vez cumplido un periodo mínimo. Los partidos discrepan sobre si debe mantenerse, ampliarse o suprimirse."
+propuestas = ["pp-seguridad_justicia-4", "sumar-seguridad_justicia-1", "erc-seguridad_justicia-3", "junts-seguridad_justicia-12", "pnv-seguridad_justicia-2", "bng-seguridad_justicia-2"]
+
+[[respuestas]]
+id = "suprimir"
+texto = "Suprimirla del Código Penal."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla para los delitos a los que se aplica ahora."
+
+[[respuestas]]
+id = "ampliar"
+texto = "Mantenerla y aplicarla también a más delitos."

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PSOE amplía la prestación por nacimiento y cuidado hasta 20 semanas y Sumar propone remunerar y ampliar el permiso parental, ambos con financiación pública. Junts plantea bonificaciones del 50% en cotizaciones a empresas con empleados en reducción de jornada y una ley de corresponsabilidad con flexibilidad horaria. Vox propone deducciones por contratar madres.
+
+id = "igualdad-conciliacion-permisos"
+tema = "igualdad"
+texto = "¿Qué medida debería tener prioridad para facilitar que se pueda compaginar el empleo con el cuidado de los hijos?"
+contexto = "Las propuestas de los partidos se apoyan en herramientas distintas: permisos pagados con dinero público, ayudas a las empresas que facilitan reducir la jornada, normas sobre horarios e incentivos fiscales para contratar. La pregunta pide elegir la que debería ser prioritaria."
+propuestas = ["psoe-igualdad-2", "sumar-igualdad-3", "junts-igualdad-5", "junts-igualdad-4", "vox-igualdad-3"]
+
+[[respuestas]]
+id = "permisos-remunerados"
+texto = "Ampliar los permisos por nacimiento y cuidado de hijos, pagados con fondos públicos."
+
+[[respuestas]]
+id = "ayudas-empresas-reduccion-jornada"
+texto = "Rebajar las cuotas a la Seguridad Social de las empresas cuyos empleados reduzcan jornada por cuidado."
+
+[[respuestas]]
+id = "ley-flexibilidad-horaria"
+texto = "Aprobar una ley que fije medidas de flexibilidad horaria y corresponsabilidad en las empresas."
+
+[[respuestas]]
+id = "incentivo-contratar-madres"
+texto = "Dar deducciones fiscales a las empresas que contraten a madres."

@@ -1,0 +1,29 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83) y reformulada tras la revisión.
+# Reescrita a mano (2026-10-11), antes bioetica-aborto-sanidad-publica-objecion: la candidata preguntaba por la objeción de conciencia
+# porque es lo único que se votó sobre el aborto en la XV legislatura, y la revisión la
+# suspendió por mezclar dos asuntos. Ahora pregunta por la regulación del aborto en sí.
+# Votaciones en que se apoyó: leg15-s079-20241121-v025 (cubre solo el acceso en la sanidad
+# pública; hacen falta los programas del 29-N para el resto de posturas).
+# Por qué: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a una propuesta que pedía completar el protocolo de objetores de conciencia para garantizar el aborto en el sistema público; el PP se abstuvo y Vox votó no.
+# Contexto revisado por el agente (2026-10-18): coincide con la LO 2/2010 (reformada en 2023).
+id = "bioetica-aborto-regulacion"
+tema = "bioetica"
+texto = "¿Qué debería pasar con la regulación del aborto en España?"
+contexto = "Hoy el aborto es legal a petición de la mujer durante las primeras 14 semanas de embarazo, y más adelante solo en algunos supuestos. Se debate si hay que facilitar el acceso, mantener la ley como está o limitarlo."
+votaciones = ["leg15-s079-20241121-v025"]
+
+[[respuestas]]
+id = "facilitar-acceso"
+texto = "Facilitar el acceso y garantizar que se pueda hacer en todos los hospitales públicos"
+
+[[respuestas]]
+id = "mantener-ley"
+texto = "Mantener la ley actual sin cambios"
+
+[[respuestas]]
+id = "limitar-supuestos"
+texto = "Limitarlo a menos semanas o a menos supuestos que ahora"
+
+[[respuestas]]
+id = "prohibir-salvo-riesgo"
+texto = "Prohibirlo salvo cuando haya riesgo grave para la vida de la mujer"

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sumar y ERC proponen una prestación universal por hijo y Junts apunta a ella con vocación universal; PSOE consolida el complemento de ayuda a la infancia y PP plantea ayudas contra la pobreza infantil, ambas orientadas a menores en situación de necesidad; PP y Sumar plantean educación 0-3 gratuita; PSOE, Sumar y ERC amplían permisos de nacimiento y cuidado.
+
+id = "social-ayuda-hijos"
+tema = "social"
+texto = "¿Cuál debería ser el instrumento principal del Estado para apoyar a las familias con hijos?"
+contexto = "Los programas plantean apoyar a las familias con hijos por vías distintas: pagos mensuales, servicios públicos o tiempo de permiso laboral. Cada vía tiene un coste y llega a un número distinto de hogares."
+propuestas = ["sumar-social-2", "erc-social-5", "junts-social-3", "psoe-social-5", "pp-social-5", "pp-social-3", "sumar-social-9", "psoe-social-9", "erc-social-9"]
+
+[[respuestas]]
+id = "universal"
+texto = "Una prestación mensual por hijo para todas las familias, con independencia de sus ingresos."
+
+[[respuestas]]
+id = "dirigida"
+texto = "Ayudas económicas por hijo solo para las familias con menos ingresos."
+
+[[respuestas]]
+id = "servicios"
+texto = "Servicios gratuitos para la infancia, como la educación de 0 a 3 años."
+
+[[respuestas]]
+id = "permisos"
+texto = "Permisos de nacimiento y cuidado más largos para madres y padres."

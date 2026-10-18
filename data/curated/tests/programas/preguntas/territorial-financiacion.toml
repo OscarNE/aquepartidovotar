@@ -1,0 +1,28 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP y PSOE proponen reformar el sistema de financiación autonómica con un modelo común (el PP negociándolo con todas las comunidades); Sumar plantea un mínimo estatal en sucesiones que las comunidades no puedan rebajar; Vox quiere que la Agencia Tributaria estatal gestione y recaude todos los tributos; Bildu, PNV y BNG defienden un modelo de concierto y negociación bilateral con el Estado, y Junts que la Generalitat sea titular de todos los impuestos.
+
+id = "territorial-financiacion"
+tema = "territorial"
+texto = "¿Cómo debería repartirse entre el Estado y las comunidades autónomas la recaudación y la decisión sobre los impuestos?"
+contexto = "Los programas difieren en quién recauda y gestiona los impuestos y en cuánta capacidad de decisión tiene cada comunidad sobre ellos."
+propuestas = ["pp-territorial-3", "psoe-territorial-1", "sumar-territorial-6", "vox-territorial-10", "junts-territorial-5", "bng-territorial-2", "bildu-territorial-5", "pnv-territorial-7"]
+
+[[respuestas]]
+id = "modelo-comun"
+texto = "Un mismo modelo de financiación para todas las comunidades, pactado con ellas, que respete su capacidad actual de decidir impuestos."
+
+[[respuestas]]
+id = "suelo-estatal"
+texto = "Un mismo modelo de financiación para todas, con un nivel mínimo de impuestos fijado por el Estado que ninguna pueda rebajar."
+
+[[respuestas]]
+id = "gestion-estatal"
+texto = "Una sola administración tributaria estatal que recaude y gestione todos los impuestos, también en las comunidades."
+
+[[respuestas]]
+id = "regimen-propio"
+texto = "Un régimen propio para ciertos territorios, que recauden sus impuestos y pacten bilateralmente con el Estado su aportación."
+
+[[respuestas]]
+id = "titularidad-total"
+texto = "Que cada comunidad que lo pida sea titular de todos los impuestos pagados en su territorio y negocie con el Estado."

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Recoge la división sobre quién y cómo amplía la oferta: Sumar (1% del PIB durante diez años), PSOE (20% de vivienda pública de alquiler) y PP (movilizar suelo público para alquiler asequible) apuestan por la promoción pública; Sumar (30% de reserva en suelo urbano consolidado) y BNG (más reservas de suelo protegido) por reservas obligatorias; Vox (nueva Ley del Suelo) y PP (ley de seguridad jurídica en urbanismo) por liberar suelo y dar seguridad al desarrollo urbanístico; Vox (más beneficios fiscales a las rentas de alquiler) por incentivar que los propietarios alquilen viviendas vacías.
+
+id = "vivienda-parque-publico"
+tema = "vivienda"
+texto = "¿Qué medida debería ser la principal para aumentar la oferta de vivienda asequible?"
+contexto = "La oferta de vivienda asequible puede ampliarse con distintos instrumentos, que implican de forma diferente a las administraciones públicas, a los propietarios y a los promotores privados."
+propuestas = ["sumar-vivienda-1", "psoe-vivienda-1", "pp-vivienda-3", "sumar-vivienda-6", "bng-vivienda-3", "vox-vivienda-4", "pp-vivienda-4", "vox-vivienda-10"]
+
+[[respuestas]]
+id = "promocion-publica"
+texto = "Que las administraciones promuevan directamente vivienda de alquiler con inversión y suelo públicos."
+
+[[respuestas]]
+id = "reserva-obligatoria"
+texto = "Que la norma obligue a reservar un porcentaje de las nuevas promociones para vivienda protegida."
+
+[[respuestas]]
+id = "liberar-suelo"
+texto = "Que se libere más suelo y se dé más seguridad jurídica al urbanismo para que construya el sector privado."
+
+[[respuestas]]
+id = "incentivos-alquiler"
+texto = "Que se den beneficios fiscales a los propietarios para que pongan en alquiler las viviendas vacías."

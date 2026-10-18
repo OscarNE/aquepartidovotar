@@ -1,0 +1,25 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
+# Votaciones en que se apoyó: leg15-s034-20240409-v004, leg15-s034-20240409-v005, leg15-s093-20250219-v008, leg15-s198-20260916-v003
+# Por qué: Aplicar a los alquileres de temporada y por habitaciones las mismas reglas que a la vivienda habitual (s034-v004 y v005) tuvo el sí de Sumar, Podemos, ERC, Bildu y BNG, y el no de PSOE, PP, Vox, Junts y PNV. En los contratos indefinidos (s093-v008) se repitió esa división, sin datos del BNG. La rebaja por ley del 40% de todos los alquileres (s198-v003) tuvo el sí de Podemos, ERC, Bildu y BNG, la abstención de PSOE y Sumar, y el no de PP, Vox, Junts y PNV. Así se distingue una izquierda más intervencionista, a Sumar algo más moderado, al PSOE partidario de no ampliar y a la derecha y los partidos nacionalistas de centro-derecha, que se oponen.
+
+id = "vivienda-regulacion-alquiler"
+tema = "vivienda"
+texto = "¿Hasta dónde debería intervenir la ley en los precios y las condiciones de los alquileres?"
+contexto = "Más regulación protege más al inquilino frente a subidas y a contratos cortos. Pero puede hacer que algunos propietarios dejen de alquilar o se pasen a otras modalidades."
+votaciones = ["leg15-s034-20240409-v004", "leg15-s034-20240409-v005", "leg15-s093-20250219-v008", "leg15-s198-20260916-v003"]
+
+[[respuestas]]
+id = "rebaja-obligatoria"
+texto = "Rebajar por ley el precio de todos los alquileres y hacer los contratos indefinidos."
+
+[[respuestas]]
+id = "ampliar-regulacion"
+texto = "Extender los límites actuales a los alquileres de temporada y por habitaciones."
+
+[[respuestas]]
+id = "mantener-regulacion"
+texto = "Mantener la regulación actual del alquiler sin ampliarla ni reducirla."
+
+[[respuestas]]
+id = "menos-regulacion"
+texto = "Reducir la regulación y dejar que propietario e inquilino pacten libremente."

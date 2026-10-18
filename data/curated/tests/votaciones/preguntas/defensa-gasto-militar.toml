@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Bildu, BNG, ERC, Podemos y Sumar votaron a favor de renunciar a cualquier aumento, de revocar el plan de rearme y de revertir el aumento del gasto militar. PP y Vox apoyaron llegar al 2% del PIB en 2030 y el plan plurianual de inversiones. PSOE y PNV apoyaron el 2% en 2030 pero votaron no a renunciar a los aumentos y a revertirlos; PSOE también votó no al plan plurianual.
+
+id = "defensa-gasto-militar"
+tema = "defensa"
+texto = "¿Qué debería ocurrir con el nivel de gasto en defensa de España en los próximos años?"
+contexto = "El gasto en defensa financia a las Fuerzas Armadas y su material. Modificar su nivel afecta al reparto del resto del presupuesto público. En el Congreso se han votado propuestas para reducirlo, para mantenerlo y para aumentarlo, con distintos criterios."
+votaciones = ["leg15-s040-20240523-v007", "leg15-s101-20250320-v009", "leg15-s103-20250326-v010", "leg15-s118-20250612-v007", "leg15-s174-20260422-v011"]
+
+[[respuestas]]
+id = "reducir"
+texto = "Reducirlo por debajo del nivel actual y destinar esos recursos a otras políticas públicas"
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerlo en el nivel actual, sin subidas ni recortes"
+
+[[respuestas]]
+id = "subir-gradual"
+texto = "Aumentarlo de forma gradual hasta el 2% del PIB, con un plan de inversiones aprobado por el Congreso"
+
+[[respuestas]]
+id = "subir-mas"
+texto = "Aumentarlo por encima del 2% del PIB, con un plan de inversiones más ambicioso"

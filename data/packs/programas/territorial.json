@@ -1,0 +1,671 @@
+{
+ "con_programa": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "descripcion": "Autonomías, financiación autonómica, Cataluña, País Vasco, amnistía, lenguas cooficiales",
+ "eleccion": "generales-2023",
+ "nombre": "Modelo territorial",
+ "partidos": [
+  "pp",
+  "psoe",
+  "vox",
+  "sumar",
+  "erc",
+  "junts",
+  "bildu",
+  "pnv",
+  "bng"
+ ],
+ "propuestas": [
+  {
+   "cita": "Recuperaremos el delito de sedición en el Có digo Penal, mejorando y actualizando su tipificación, para castigar las formas más graves de deslealtad constitucional.",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-1",
+   "pagina": 72,
+   "partido": "pp",
+   "resumen": "Recuperar el delito de sedición y regular la deslealtad constitucional, incluidos referendos no autorizados"
+  },
+  {
+   "cita": "RECUPERAREMOS LA MAL VERSACIÓN en su formulación anterior a la reforma de 2022",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-2",
+   "pagina": 72,
+   "partido": "pp",
+   "resumen": "Recuperar la malversación en su formulación anterior a la reforma de 2022"
+  },
+  {
+   "cita": "ACORDAREMOS UNA REFORMA DEL SISTEMA DE FINANCIACIÓN AUTONÓMICA que sustituya al vigente desde hace 15 años y lo negociaremos con todas las Comunidades Autónomas",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-3",
+   "pagina": 79,
+   "partido": "pp",
+   "resumen": "Reformar la financiación autonómica negociándola con todas las CCAA, preservando su autonomía fiscal"
+  },
+  {
+   "cita": "IMPULSAREMOS LA CONTINUIDAD Y FUNCIONAMIENTO DE LA CONFERENCIA DE PRESIDENTES institucionalizándola como cúspide de la cooperación",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-4",
+   "pagina": 78,
+   "partido": "pp",
+   "resumen": "Institucionalizar la Conferencia de Presidentes con carácter periódico"
+  },
+  {
+   "cita": "DELIMITAREMOS CON MA YOR PRECISIÓN EL MARCO COMPETENCIAL de cada una de las administraciones, evitando los solapamientos innecesarios",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-5",
+   "pagina": 79,
+   "partido": "pp",
+   "resumen": "Delimitar el marco competencial para evitar solapamientos y duplicidades"
+  },
+  {
+   "cita": "PROMOVEREMOS QUE DECISIONES DE CARÁCTER CLARAMENTE TERRITORIAL SEAN OBJETO DE DELIBERACIÓN Y APROBACIÓN POR PARTE DEL SENADO.",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-6",
+   "pagina": 74,
+   "partido": "pp",
+   "resumen": "Que el Senado delibere y apruebe decisiones de carácter territorial"
+  },
+  {
+   "cita": "GARANTIZAREMOS QUE, EN LAS COMUNIDADES AUTÓNOMAS CON MÁS DE UNA LENGUA OFICIAL, ambas tendrán la consideración de vehiculares",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-7",
+   "pagina": 51,
+   "partido": "pp",
+   "resumen": "Garantizar que ambas lenguas oficiales sean vehiculares en las CCAA bilingües"
+  },
+  {
+   "cita": "diseñaremos un nuevo modelo de financiación en atención a sus especificidades y necesidades singulares.",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-8",
+   "pagina": 79,
+   "partido": "pp",
+   "resumen": "Nuevo modelo de financiación para Ceuta y Melilla y atención a la insularidad"
+  },
+  {
+   "cita": "PROMOVEREMOS UNA REFORMA DEL SISTEMA DE FINANCIACIÓN LOCAL, en coordinación con el nuevo modelo de financiación autonómica",
+   "eleccion": "generales-2023",
+   "id": "pp-territorial-9",
+   "pagina": 79,
+   "partido": "pp",
+   "resumen": "Reformar la financiación local reforzando la autonomía tributaria"
+  },
+  {
+   "cita": "Impulsaremos la aprobación en el plazo máximo de un año de un nuevo sistema de financiación autonómica",
+   "eleccion": "generales-2023",
+   "id": "psoe-territorial-1",
+   "pagina": 234,
+   "partido": "psoe",
+   "resumen": "Aprobar en un año un nuevo sistema de financiación autonómica"
+  },
+  {
+   "cita": "Aprobaremos una Ley de Cohesión Territorial y fomento de la colaboración que permita poner en práctica las lecciones aprendidas durante la pandemia",
+   "eleccion": "generales-2023",
+   "id": "psoe-territorial-2",
+   "pagina": 231,
+   "partido": "psoe",
+   "resumen": "Ley de Cohesión Territorial y fomento de la colaboración (cogobernanza)"
+  },
+  {
+   "cita": "Reconoceremos a la Conferencia de Presidentes como el máximo órgano de cogobernanza política con el desarrollo del nuevo Reglamento",
+   "eleccion": "generales-2023",
+   "id": "psoe-territorial-3",
+   "pagina": 231,
+   "partido": "psoe",
+   "resumen": "Reconocer la Conferencia de Presidentes como máximo órgano de cogobernanza política"
+  },
+  {
+   "cita": "promoveremos un gran Pacto por la Política Local que sitúe las necesidades de las entidades locales en el centro del debate público",
+   "eleccion": "generales-2023",
+   "id": "psoe-territorial-4",
+   "pagina": 232,
+   "partido": "psoe",
+   "resumen": "Pacto por la Política Local que sitúe a las entidades locales en el centro"
+  },
+  {
+   "cita": "el PSOE ha defendido la reforma del Senado, que continúa hoy resultando necesaria para convertirlo en una verdadera cámara de representación territorial",
+   "eleccion": "generales-2023",
+   "id": "psoe-territorial-5",
+   "pagina": 232,
+   "partido": "psoe",
+   "resumen": "Reformar el Senado como cámara de representación territorial"
+  },
+  {
+   "cita": "Seguiremos impulsando el uso de la inteligencia artificial en español y en el resto de lenguas cooficiales",
+   "eleccion": "generales-2023",
+   "id": "psoe-territorial-6",
+   "pagina": 56,
+   "partido": "psoe",
+   "resumen": "Impulsar la IA en español y lenguas cooficiales"
+  },
+  {
+   "cita": "proponemos la devolución inmediata al Estado de las competencias en Educación, Sa - nidad, Seguridad y Justicia.",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-1",
+   "pagina": 8,
+   "partido": "vox",
+   "resumen": "Devolver al Estado las competencias en Educación, Sanidad, Seguridad y Justicia"
+  },
+  {
+   "cita": "Promoveremos un estado unitario administrativamente descentralizado que sea capaz de promover la igualdad y la solidaridad",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-2",
+   "pagina": 8,
+   "partido": "vox",
+   "resumen": "Estado unitario administrativamente descentralizado"
+  },
+  {
+   "cita": "Suprimiremos todos los privilegios legales y fiscales am - parados en supuestos “derechos históricos” que provocan",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-3",
+   "pagina": 8,
+   "partido": "vox",
+   "resumen": "Suprimir privilegios de los 'derechos históricos', manteniendo los Fueros civiles"
+  },
+  {
+   "cita": "Garantizaremos el uso del español en todo el territorio na - cional.",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-4",
+   "pagina": 9,
+   "partido": "vox",
+   "resumen": "Garantizar el uso del español en todo el territorio"
+  },
+  {
+   "cita": "Supresión progresiva – mediante reducción de competen - cias y efectivos – de las policías autonómicas e incorpora - ción de sus miembros a los cuerpos nacionales.",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-5",
+   "pagina": 10,
+   "partido": "vox",
+   "resumen": "Suprimir progresivamente las policías autonómicas"
+  },
+  {
+   "cita": "Reintroduciremos los delitos de referéndum ilegal, sedi - ción, traición y malversación de caudales públicos",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-6",
+   "pagina": 16,
+   "partido": "vox",
+   "resumen": "Reintroducir delitos de referéndum ilegal, sedición, traición y malversación"
+  },
+  {
+   "cita": "Suspenderemos inmediatamente la autonomía de aque - llas comunidades cuyos gobiernos utilicen recursos e ins - trumentos del autogobierno regional para atentar contra la unidad de España.",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-7",
+   "pagina": 16,
+   "partido": "vox",
+   "resumen": "Suspender la autonomía de comunidades que atenten contra la unidad de España"
+  },
+  {
+   "cita": "Fin de las subvenciones públicas e ilegalización de los par - tidos, asociaciones u ONGs que persigan la destrucción de la unidad territorial",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-8",
+   "pagina": 16,
+   "partido": "vox",
+   "resumen": "Ilegalizar partidos y asociaciones separatistas y retirar subvenciones"
+  },
+  {
+   "cita": "Prohibiremos los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-9",
+   "pagina": 127,
+   "partido": "vox",
+   "resumen": "Prohibir indultos por corrupción, forma de Estado o integridad territorial"
+  },
+  {
+   "cita": "la gestión y recaudación de todos los tributos estatales, cedidos o no, se realizará por la AEAT",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-10",
+   "pagina": 78,
+   "partido": "vox",
+   "resumen": "Gestión de todos los tributos por la AEAT, sin agencias regionales"
+  },
+  {
+   "cita": "Con ello se dará el primer paso para el cierre de las televisiones autonómicas",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-11",
+   "pagina": 84,
+   "partido": "vox",
+   "resumen": "Cerrar las televisiones autonómicas"
+  },
+  {
+   "cita": "Reduciremos el exceso de legislación de las actividades económicas",
+   "eleccion": "generales-2023",
+   "id": "vox-territorial-12",
+   "pagina": 85,
+   "partido": "vox",
+   "resumen": "Reducir el exceso de legislación económica autonómica"
+  },
+  {
+   "cita": "España es una realidad plurinacional, un país de países, en el que todas las naciones y comunidades políticas deben desarrollarse en un marco igualitario y solidario.",
+   "eleccion": "generales-2023",
+   "id": "sumar-territorial-1",
+   "pagina": 120,
+   "partido": "sumar",
+   "resumen": "Nuevo pacto territorial que reconozca España como realidad plurinacional"
+  },
+  {
+   "cita": "acordando un nuevo modelo que incluya un suelo fiscal para prestar unos servicios públicos de calidad, ya que el actual está caducado desde 2014.",
+   "eleccion": "generales-2023",
+   "id": "sumar-territorial-2",
+   "pagina": 121,
+   "partido": "sumar",
+   "resumen": "Reformar de inmediato la financiación autonómica con un suelo fiscal para servicios públicos"
+  },
+  {
+   "cita": "el nuevo pacto político entre Catalunya y el Estado debe pasar por las urnas.",
+   "eleccion": "generales-2023",
+   "id": "sumar-territorial-3",
+   "pagina": 122,
+   "partido": "sumar",
+   "resumen": "Mesa de diálogo con la Generalitat y votación en Cataluña del nuevo pacto resultante"
+  },
+  {
+   "cita": "Se propone, asimismo, una Ley de Lenguas que reconozca la realidad plurilingüe de España y su presencia en todos los ámbitos",
+   "eleccion": "generales-2023",
+   "id": "sumar-territorial-4",
+   "pagina": 171,
+   "partido": "sumar",
+   "resumen": "Garantizar el uso efectivo de las lenguas cooficiales y aprobar una Ley de Lenguas"
+  },
+  {
+   "cita": "aprobaremos de forma inmediata una ley de gobiernos locales y financiación local",
+   "eleccion": "generales-2023",
+   "id": "sumar-territorial-5",
+   "pagina": 121,
+   "partido": "sumar",
+   "resumen": "Aprobar una ley de gobiernos locales y financiación local"
+  },
+  {
+   "cita": "En el impuesto sobre sucesiones y donaciones se establecerá un mínimo en el conjunto de España que las comunidades autónomas no podrán rebajar.",
+   "eleccion": "generales-2023",
+   "id": "sumar-territorial-6",
+   "pagina": 16,
+   "partido": "sumar",
+   "resumen": "Fijar un mínimo estatal en sucesiones y donaciones que las comunidades no puedan rebajar"
+  },
+  {
+   "cita": "la Conferencia de Presidentes y Presidentas debe ser convocada al menos una vez al año",
+   "eleccion": "generales-2023",
+   "id": "sumar-territorial-7",
+   "pagina": 18,
+   "partido": "sumar",
+   "resumen": "Reformar el Consejo de Política Fiscal y Financiera y convocar anualmente la Conferencia de Presidentes"
+  },
+  {
+   "cita": "Negociar la convocatòria d’un referèndum d’autodeterminació a Catalunya amb acompanyament internacional.",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-1",
+   "pagina": 12,
+   "partido": "erc",
+   "resumen": "Negociar un referéndum de autodeterminación en Cataluña con acompañamiento internacional"
+  },
+  {
+   "cita": "Impuls d’una llei d’ Amnistia, per acabar amb tota la repressió política contra l’independentisme",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-2",
+   "pagina": 16,
+   "partido": "erc",
+   "resumen": "Impulsar una ley de amnistía para acabar con la represión contra el independentismo"
+  },
+  {
+   "cita": "Exigir un nou sistema de finançament que acabi amb l’arbitrarietat de l’actual sistema de finançament.",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-3",
+   "pagina": 65,
+   "partido": "erc",
+   "resumen": "Exigir un nuevo sistema de financiación que acabe con la arbitrariedad y revertir el déficit fiscal"
+  },
+  {
+   "cita": "de les províncies amb el traspàs de la competència i els recursos de l’organització territorial a les autonomies",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-4",
+   "pagina": 24,
+   "partido": "erc",
+   "resumen": "Suprimir diputaciones y provincias, traspasando competencias a autonomías y entes locales"
+  },
+  {
+   "cita": "Suprimir el Senat en tant que no compleix les funcions de cambra territorial",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-5",
+   "pagina": 12,
+   "partido": "erc",
+   "resumen": "Suprimir el Senado por no cumplir funciones de cámara territorial"
+  },
+  {
+   "cita": "Traspassar de forma integral el servei de Rodalies. Traspassant els recursos econòmics pertinents i transferir la titularitat de la infraestructura ferroviària",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-6",
+   "pagina": 112,
+   "partido": "erc",
+   "resumen": "Traspaso íntegro de Rodalies a la Generalitat y la Generalitat Valenciana"
+  },
+  {
+   "cita": "Modificar el Reglament del Congrés dels Diputats per tal que el català, el basc, el gallec, l’aragonès, l’asturlleonès, l’occità i les llengües de signes siguin llengües d’ús i de treball de la seva activitat.",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-7",
+   "pagina": 121,
+   "partido": "erc",
+   "resumen": "Que catalán, euskera, gallego y otras sean lenguas de trabajo del Congreso"
+  },
+  {
+   "cita": "Establir com a requisit que tot el funcionariat de l’Estat espanyol destinat a Catalunya, al País Valencià i a les Illes Balears i Pitiüses entengui i parli el català i/o l’occità.",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-8",
+   "pagina": 121,
+   "partido": "erc",
+   "resumen": "Exigir catalán como requisito para el funcionariado estatal destinado en territorios catalanohablantes"
+  },
+  {
+   "cita": "Instar l’Estat espanyol a fer la petició perquè el català, l’occità i la llengua de signes catalana siguin llengües oficials a la Unió Europea i al Parlament Europeu.",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-9",
+   "pagina": 121,
+   "partido": "erc",
+   "resumen": "Instar a que catalán, occitano y lengua de signos catalana sean oficiales en la UE"
+  },
+  {
+   "cita": "Traspassar la titularitat, els recursos i la gestió dels aeroports i ports dels Països Catalans a la Generalitat de Catalunya, a la Generalitat Valenciana i al Govern de les Illes Balears.",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-10",
+   "pagina": 111,
+   "partido": "erc",
+   "resumen": "Traspasar puertos y aeropuertos de los Países Catalanes a los gobiernos autonómicos"
+  },
+  {
+   "cita": "que superin el Salari Mínim estatal. Cal guanyar sobirania",
+   "eleccion": "generales-2023",
+   "id": "erc-territorial-11",
+   "pagina": 91,
+   "partido": "erc",
+   "resumen": "Poder fijar salarios mínimos propios por comunidad"
+  },
+  {
+   "cita": "la resolució del conflicte amb Espanya passa per l’amnistia per a tots els represaliats i represaliades.",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-1",
+   "pagina": 24,
+   "partido": "junts",
+   "resumen": "Amnistía para todos los represaliados"
+  },
+  {
+   "cita": "han d’arribar a reconèixer el dret d’autodeterminació de Catalunya i la seva voluntat d’esdevenir un estat",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-2",
+   "pagina": 27,
+   "partido": "junts",
+   "resumen": "Reconocimiento internacional del derecho de autodeterminación de Cataluña"
+  },
+  {
+   "cita": "Aplicar el principi d’ordinalitat per tal d’invertir la injusta discriminació que el sistema de finançament atorga a Catalunya",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-3",
+   "pagina": 34,
+   "partido": "junts",
+   "resumen": "Aplicar el principio de ordinalidad en la financiación"
+  },
+  {
+   "cita": "Proposem la condonació del FLA.",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-4",
+   "pagina": 36,
+   "partido": "junts",
+   "resumen": "Condonar la deuda del FLA"
+  },
+  {
+   "cita": "La Generalitat ha de tenir la titularitat de tots els impostos suportats a Catalunya",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-5",
+   "pagina": 57,
+   "partido": "junts",
+   "resumen": "La Generalitat debe tener la titularidad de todos los impuestos"
+  },
+  {
+   "cita": "L’Estat ha d’invertir a Catalunya en funció del pes del PIB català respecte del PIB estatal (al voltant del 19%), tal com estableix l’Estatut d’Autonomia de Catalunya.",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-6",
+   "pagina": 38,
+   "partido": "junts",
+   "resumen": "Inversión estatal según el peso del PIB catalán"
+  },
+  {
+   "cita": "Exigir al govern espanyol que reclami l’oficialitat del català a la Unió Europea, especialment ara que Espanya ocupa la Presidència del seu Consell.",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-7",
+   "pagina": 137,
+   "partido": "junts",
+   "resumen": "Catalán oficial en la UE"
+  },
+  {
+   "cita": "Cal derogar la Llei de Reforma i Sostenibilitat de l’Administració Local (LRSAL).",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-8",
+   "pagina": 119,
+   "partido": "junts",
+   "resumen": "Derogar la LRSAL"
+  },
+  {
+   "cita": "perquè Guàrdia Civil i Policia Nacional deixin d’exercir a Catalunya les competències que ara exerceixen, que seran assumides pels cossos de seguretat catalans.",
+   "eleccion": "generales-2023",
+   "id": "junts-territorial-9",
+   "pagina": 130,
+   "partido": "junts",
+   "resumen": "Guardia Civil y Policía Nacional dejan sus competencias en Cataluña, asumidas por cuerpos catalanes"
+  },
+  {
+   "cita": "El reconocimiento del derecho a decidir como mecanismo democrático para dicha solución, basada en la voluntad y decisión de la ciudadanía vasca.",
+   "eleccion": "generales-2023",
+   "id": "bildu-territorial-1",
+   "pagina": 14,
+   "partido": "bildu",
+   "resumen": "Reconocer el carácter plurinacional del Estado, Euskal Herria como nación y el derecho a decidir"
+  },
+  {
+   "cita": "El respeto tanto del Gobierno español como de sus instituciones a los acuerdos y propuestas políticas que alcancen las fuerzas políticas en los correspondientes parlamentos de Gasteiz e Iruñea",
+   "eleccion": "generales-2023",
+   "id": "bildu-territorial-2",
+   "pagina": 14,
+   "partido": "bildu",
+   "resumen": "Exigir el respeto a los acuerdos de los parlamentos de Gasteiz e Iruñea si son ratificados por la ciudadanía"
+  },
+  {
+   "cita": "Exigiremos la transferencia de todas las competencias pendientes contempladas en el Estatuto Vasco y el Amejoramiento Navarro, así como nuevos instrumentos",
+   "eleccion": "generales-2023",
+   "id": "bildu-territorial-3",
+   "pagina": 15,
+   "partido": "bildu",
+   "resumen": "Exigir la transferencia de todas las competencias pendientes del Estatuto Vasco y el Amejoramiento Navarro"
+  },
+  {
+   "cita": "Garantizar el uso del euskera en todas las administraciones públicas dependientes del Estado, impulsando el conocimiento de nuestra lengua",
+   "eleccion": "generales-2023",
+   "id": "bildu-territorial-4",
+   "pagina": 15,
+   "partido": "bildu",
+   "resumen": "Garantizar el uso del euskera en las administraciones dependientes del Estado y exigir respeto a las demás lenguas propias"
+  },
+  {
+   "cita": "trabajaremos para acordar una nueva forma de negociación de estas herramientas, de igual a igual, transparente y justa",
+   "eleccion": "generales-2023",
+   "id": "bildu-territorial-5",
+   "pagina": 16,
+   "partido": "bildu",
+   "resumen": "Renegociar el Concierto Económico y Convenio Navarro de igual a igual"
+  },
+  {
+   "cita": "defenderemos nuestro autogobierno y todas sus capacidades de cualquier invasión o intento de recentralización de nuestros instrumentos propios.",
+   "eleccion": "generales-2023",
+   "id": "bildu-territorial-6",
+   "pagina": 16,
+   "partido": "bildu",
+   "resumen": "Defender el autogobierno frente a la recentralización y transferir inmediatamente lo que afecte a sus competencias"
+  },
+  {
+   "cita": "EAJ-PNV defenderá el reconocimiento nacional de Euskadi y la bilateralidad en relación con el Estado a través de un ejercicio compartido de la soberanía.",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-1",
+   "pagina": 6,
+   "partido": "pnv",
+   "resumen": "Reconocimiento nacional de Euskadi y bilateralidad con el Estado mediante soberanía compartida"
+  },
+  {
+   "cita": "EAJ-PNV se seguirá oponiendo frontalmente a la visión y tentación recentralizadora existente que pueda afectar a Euskadi.",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-2",
+   "pagina": 6,
+   "partido": "pnv",
+   "resumen": "Defender el Estatuto, el Concierto Económico y oponerse a la recentralización"
+  },
+  {
+   "cita": "seguiremos reclamando la/uni00A0transferencia del régimen económico de la Seguridad Social/uni00A0en cumplimiento del vigente Estatuto de Gernika",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-3",
+   "pagina": 5,
+   "partido": "pnv",
+   "resumen": "Culminar las transferencias pendientes del Estatuto de Gernika, incluido el régimen económico de la Seguridad Social"
+  },
+  {
+   "cita": "debiendo reconocerse, para iniciar el camino de su solución, el derecho de su ciudadanía a pronunciarse sobre su situación y, en su caso, incorporación al Territorio Histórico",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-4",
+   "pagina": 6,
+   "partido": "pnv",
+   "resumen": "Permitir a la ciudadanía de los enclaves de Trebiño y Villaverde pronunciarse sobre su incorporación a Euskadi"
+  },
+  {
+   "cita": "la organización judicial culmine en Euskadi en el Tribunal Superior de Justicia del País Vasco",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-5",
+   "pagina": 9,
+   "partido": "pnv",
+   "resumen": "Que la organización judicial culmine en el Tribunal Superior de Justicia del País Vasco, con Consejo Vasco de Justicia y Ertzaintza como policía judicial"
+  },
+  {
+   "cita": "EAJ-PNV defenderá modifi car la Ley de Estabilidad Presupuestaria y Sostenibilidad Financiera para aplicarla, atendiendo a la situación de partida de las fi nanzas públicas de las CC.AA.",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-6",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Sendas de déficit diferenciadas por comunidad mediante negociación bilateral, reformando la Ley de Estabilidad Presupuestaria"
+  },
+  {
+   "cita": "es imprescindible que los Territorios Históricos del País Vasco y Navarra sean capaces de modular la mayor parte de las/uni00A0fi guras que integran sus sistemas tributarios.",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-7",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Respeto al Concierto: tributos nuevos concertables y capacidad normativa vasca"
+  },
+  {
+   "cita": "Defenderemos el/uni00A0derecho de las personas al uso de su lengua propia,/uni00A0la correcta aplicación de la coofi cialidad y su pleno/uni00A0uso en todos los ámbitos dependientes de la Administración del Estado.",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-8",
+   "pagina": 8,
+   "partido": "pnv",
+   "resumen": "Defender la cooficialidad y el uso del euskera en la Administración del Estado"
+  },
+  {
+   "cita": "Además de reclamar la ofi cialización de las lenguas ofi ciales del Estado distintas al castellano, impulsaremos la presencia y utilización del euskera, catalán y gallego en las instituciones comunitarias.",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-9",
+   "pagina": 36,
+   "partido": "pnv",
+   "resumen": "Oficialidad y uso de euskera, catalán y gallego en las instituciones europeas"
+  },
+  {
+   "cita": "debiendo, por tanto, refl ejarse la prevalencia de los convenios colectivos de Comunidad Autónoma sobre los estatales cuando resulten más favorables",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-10",
+   "pagina": 30,
+   "partido": "pnv",
+   "resumen": "Prevalencia de los convenios colectivos autonómicos y marco propio de relaciones laborales"
+  },
+  {
+   "cita": "insistiremos en las transferencias a Euskadi del conjunto de infraestructuras de transporte: puertos, aeropuertos y ferrocarriles",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-11",
+   "pagina": 50,
+   "partido": "pnv",
+   "resumen": "Transferir puertos, aeropuertos y ferrocarriles de cercanías a Euskadi"
+  },
+  {
+   "cita": "EAJ-PNV considera imprescindible y reclamará, asimismo, la participación directa de Euskadi en los ámbitos de decisión de la Unión Europea.",
+   "eleccion": "generales-2023",
+   "id": "pnv-territorial-12",
+   "pagina": 6,
+   "partido": "pnv",
+   "resumen": "Participación directa de Euskadi en las decisiones de la UE"
+  },
+  {
+   "cita": "a Galiza poida asumir a soberanía por medio dun proceso constituínte propio na perspectiva de creación dun estado galego soberano, a República da Galiza",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-1",
+   "pagina": 10,
+   "partido": "bng",
+   "resumen": "Derecho de autodeterminación y proceso constituyente hacia una República gallega soberana"
+  },
+  {
+   "cita": "Un novo modelo de financiamento baseado no concerto económico e na bilateralidade co Estado.",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-2",
+   "pagina": 11,
+   "partido": "bng",
+   "resumen": "Nuevo modelo de financiación basado en concierto económico y bilateralidad, con Hacienda Galega"
+  },
+  {
+   "cita": "traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito, para o que será despregado o corpo da Policía Galega.",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-3",
+   "pagina": 11,
+   "partido": "bng",
+   "resumen": "Transferir competencias laborales, Seguridad Social y pensiones, y seguridad pública con Policía Galega"
+  },
+  {
+   "cita": "Traspaso AP-9 (Ferrol-A Coruña-Vigo) e AP53 (Santiago-Lalín) e nacionalización destas infraestruturas",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-4",
+   "pagina": 12,
+   "partido": "bng",
+   "resumen": "Transferir AP-9 y AP-53, puertos, aeropuertos, costas y cuenca Miño-Sil"
+  },
+  {
+   "cita": "posibilitaren a convocatoria de referendos vinculantes en asuntos de interese, incluído o dereito de autodeterminación",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-5",
+   "pagina": 28,
+   "partido": "bng",
+   "resumen": "Convocar referendos vinculantes, incluido el de autodeterminación"
+  },
+  {
+   "cita": "Supresión das deputacións provinciais, co traspaso de competencias e funcións á Galiza e aos concellos",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-6",
+   "pagina": 30,
+   "partido": "bng",
+   "resumen": "Suprimir las diputaciones provinciales y la administración periférica del Estado"
+  },
+  {
+   "cita": "Asegurar a plena normalización do uso da lingua galega por parte da administración central",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-7",
+   "pagina": 61,
+   "partido": "bng",
+   "resumen": "Normalizar el gallego en la administración central, RTVE y justicia"
+  },
+  {
+   "cita": "estabelecemento da Galiza como circunscrición electoral; eliminación das porcentaxes mínimas do 5 % para conseguir representación",
+   "eleccion": "generales-2023",
+   "id": "bng-territorial-8",
+   "pagina": 29,
+   "partido": "bng",
+   "resumen": "Galicia como circunscripción electoral única y fin del umbral del 5 %"
+  }
+ ],
+ "sin_postura": [],
+ "tema": "territorial"
+}

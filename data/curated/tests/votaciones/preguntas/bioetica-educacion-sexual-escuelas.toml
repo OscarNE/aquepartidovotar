@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la PNL sobre educación sexual integral votaron sí PSOE, Sumar, Podemos, ERC, Bildu y BNG; votaron no PP, Vox, Junts y PNV. La pregunta separa a quienes respaldan garantizarla de forma efectiva de quienes no apoyaron esa exigencia.
+
+id = "bioetica-educacion-sexual-escuelas"
+tema = "bioetica"
+texto = "¿Qué papel debería tener la educación sexual en los centros educativos?"
+contexto = "La Ley Orgánica 1/2023 de salud sexual y reproductiva incluye la educación sexual entre sus materias. Existen posturas distintas sobre cuánto debe garantizarla el Estado de forma uniforme y cuánto deben decidir las comunidades, los centros o las familias."
+votaciones = ["leg15-s164-20260226-v001"]
+
+[[respuestas]]
+id = "garantia-comun"
+texto = "Que el Estado la garantice en todos los centros con contenidos comunes obligatorios para todo el alumnado"
+
+[[respuestas]]
+id = "comun-con-exencion"
+texto = "Que haya contenidos comunes en todos los centros, pero con posibilidad de que las familias eximan a sus hijos"
+
+[[respuestas]]
+id = "competencia-autonomica"
+texto = "Que cada comunidad o centro decida si la imparte y con qué contenidos, sin mínimos comunes estatales"
+
+[[respuestas]]
+id = "solo-familias"
+texto = "Que no forme parte de la enseñanza reglada y sea responsabilidad exclusiva de las familias"

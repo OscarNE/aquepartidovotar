@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Las propuestas se dividen según el grado de autogobierno y quién decide. Vox propone devolver competencias al Estado. PP y PSOE proponen reformar la financiación y la cooperación entre administraciones dentro del marco autonómico. Sumar propone un nuevo pacto con reconocimiento plurinacional y votación en Cataluña. ERC, Junts y BNG plantean un referéndum o el reconocimiento de la autodeterminación.
+
+id = "territorial-encaje-cataluna"
+tema = "territorial"
+texto = "¿Qué debería hacerse con el encaje de Cataluña en España?"
+contexto = "Los programas de los partidos proponen caminos distintos sobre el nivel de autogobierno de las comunidades autónomas y el modo de decidir el estatus de Cataluña."
+propuestas = ["vox-territorial-1", "pp-territorial-3", "psoe-territorial-2", "sumar-territorial-1", "sumar-territorial-3", "erc-territorial-1", "junts-territorial-2", "bng-territorial-5"]
+
+[[respuestas]]
+id = "menos-autogobierno"
+texto = "Reducir el autogobierno autonómico, devolviendo al Estado competencias como educación, sanidad, seguridad y justicia."
+
+[[respuestas]]
+id = "marco-actual-reformado"
+texto = "Mantener el autogobierno autonómico actual, mejorando la financiación y la coordinación entre administraciones."
+
+[[respuestas]]
+id = "nuevo-pacto-votado"
+texto = "Ampliar el autogobierno con un nuevo pacto con la Generalitat, que se votaría en Cataluña dentro de España."
+
+[[respuestas]]
+id = "referendum-independencia"
+texto = "Acordar con el Estado un referéndum en Cataluña en el que se decida si pasa a ser un Estado independiente."

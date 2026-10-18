@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP, Vox y Junts votan no a todas las medidas contra Israel. PSOE, PNV y ERC apoyan suspender el comercio de armas y promover sanciones en la UE, pero rechazan suspender las relaciones diplomáticas; PSOE y PNV también rechazan el embargo integral por real decreto, que sí apoyan ERC, Bildu, BNG, Podemos y Sumar. Bildu, BNG, Podemos y Sumar apoyan además suspender las relaciones diplomáticas.
+
+id = "ue_exterior-israel-medidas"
+tema = "ue_exterior"
+texto = "¿Qué medidas, si alguna, debería adoptar España respecto a Israel por su ofensiva militar en Gaza y Cisjordania?"
+contexto = "En 2024 y 2025 el Congreso votó varias propuestas sobre las relaciones de España con Israel: suspender la venta de armas, promover sanciones en la Unión Europea, prohibir todo el comercio de material militar y de bienes de uso civil y militar, y suspender las relaciones diplomáticas."
+votaciones = ["leg15-s026-20240229-v005", "leg15-s026-20240229-v006", "leg15-s026-20240229-v008", "leg15-s136-20251008-v100", "leg15-s136-20251008-v101", "leg15-s136-20251008-v104"]
+
+[[respuestas]]
+id = "sin-medidas"
+texto = "No adoptar medidas restrictivas contra Israel y mantener las relaciones diplomáticas y comerciales actuales"
+
+[[respuestas]]
+id = "armas-sanciones"
+texto = "Suspender solo la venta de armas a Israel y promover sanciones europeas, manteniendo las relaciones diplomáticas"
+
+[[respuestas]]
+id = "embargo-total"
+texto = "Prohibir todo comercio con Israel de material militar y de bienes de uso civil y militar, sin excepciones, manteniendo las relaciones diplomáticas"
+
+[[respuestas]]
+id = "ruptura"
+texto = "Prohibir todo ese comercio y además suspender las relaciones diplomáticas con Israel"
