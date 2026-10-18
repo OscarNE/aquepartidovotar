@@ -85,7 +85,7 @@ The validator checks this shape when present; the UI does not use it yet.
 Things the data now provides that the interface does not use yet:
 
 1. **Test metadata.** The landing page hardcodes each test's title and description
-   in `src/Quiz.tsx` (`TESTS`) so it does not download both files to show them;
+   in `webpage/Quiz.tsx` (`TESTS`) so it does not download both files to show them;
    keep them in step with `metadata.test`.
 2. **Evidence.** Each answer may carry `evidence[partyId]` with `confidence` and
    `sources` (see above). A "why does this party score like this?" view per
