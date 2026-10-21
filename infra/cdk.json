@@ -3,6 +3,8 @@
   "context": {
     "stage": "dev",
     "frontendRegion": "us-east-1",
-    "backendRegion": "eu-west-1"
+    "backendRegion": "eu-west-1",
+    "productionDomainName": "votamejor.es",
+    "productionHostedZoneId": "Z097036519MNOUJ2C5FNY"
   }
 }

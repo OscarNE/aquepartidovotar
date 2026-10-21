@@ -11,6 +11,7 @@ new BackendStack(app, `Aqpv-${config.stage}-Backend`, {
 new FrontendStack(app, `Aqpv-${config.stage}-Frontend`, {
   env: { account: config.account, region: config.frontendRegion },
   webAclArn: config.webAclArn,
+  domain: config.domain,
 })
 
 Tags.of(app).add('Project', 'aquepartidovotar')

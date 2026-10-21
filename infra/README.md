@@ -38,10 +38,24 @@ Las excepciones regionales son el certificado ACM de un **dominio propio** y una
 WAF ACL con scope **CloudFront**, que deben existir en `us-east-1`:
 [certificados](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-requirements.html),
 [WAF](https://docs.aws.amazon.com/waf/latest/developerguide/how-aws-waf-works-resources.html).
-Inicialmente se usa el dominio `*.cloudfront.net` y su certificado administrado.
-No se crean certificados, DNS ni WAF. Se puede asociar una ACL global existente con
+En `prod` se sirve **https://votamejor.es**, con `www.votamejor.es` redirigido al
+dominio principal. El stack importa la zona pública existente
+`Z097036519MNOUJ2C5FNY` por sus atributos, sin búsquedas AWS ni crear otra zona.
+CDK crea el certificado ACM con validación DNS y los registros alias A/AAAA de
+ambos nombres hacia la misma distribución. Una CloudFront Function redirige
+`www` conservando ruta y parámetros, también para `/assets/*`.
+
+Los valores de producción están en `infra/cdk.json` (`productionDomainName` y
+`productionHostedZoneId`); solo se aplican a `stage=prod`. Otros stages conservan
+el dominio `*.cloudfront.net`. Se puede configurar otro dominio con los contextos
+`domainName` y `hostedZoneId`, siempre juntos. Con dominio propio el frontend debe
+estar en `us-east-1`, donde se crea el certificado. La zona se referencia, no pasa
+a ser propiedad del stack: no se modifican sus registros NS/SOA ni se elimina al
+borrar el stack. Fuentes: [importar una zona existente](https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_route53.HostedZoneAttributes.html)
+y [HTTPS en CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-requirements.html).
+
+No se crea WAF. Se puede asociar una ACL global existente con
 `-c webAclArn=arn:aws:wafv2:us-east-1:123456789012:global/webacl/...`.
-El dominio propio y sus recursos quedan para una ampliación posterior.
 
 La cuenta se toma de `-c account=...` o de `CDK_DEFAULT_ACCOUNT` (resuelto por CDK
 según las credenciales). No hay cuentas ni roles de despliegue fijados en código.

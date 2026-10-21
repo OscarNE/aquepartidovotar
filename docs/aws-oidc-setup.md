@@ -7,7 +7,10 @@ The frontend stack will be in **N. Virginia (`us-east-1`)**. The future backend
 will be in **Ireland (`eu-west-1`)**. CloudFront itself is global; its custom ACM
 certificates and CloudFront-scoped WAF ACLs require `us-east-1`, but its S3 origin
 does not. We use N. Virginia for the frontend as requested. The initial deployment
-uses the default CloudFront hostname and needs no custom certificate or WAF.
+uses `votamejor.es` in production, with an ACM certificate validated through the
+existing Route 53 zone. Other stages use the default CloudFront hostname. No WAF
+is created. See [domain deployment](deployment.md#dominio-votamejores) before the
+first production deployment.
 
 The authentication chain is:
 

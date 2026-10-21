@@ -1,14 +1,16 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
+import { runInNewContext } from 'node:vm'
 import { App } from 'aws-cdk-lib'
 import { Match, Template } from 'aws-cdk-lib/assertions'
 import { BackendStack } from '../lib/backend-stack'
 import { readConfig } from '../lib/config'
 import { FrontendStack } from '../lib/frontend-stack'
+import { canonicalRedirectCode } from '../lib/canonical-redirect'
 
 test('configuration supports offline synthesis, account overrides and Spain', () => {
   assert.deepEqual(readConfig(() => undefined, {}), {
-    stage: 'dev', account: undefined, frontendRegion: 'us-east-1', backendRegion: 'eu-west-1', webAclArn: undefined,
+    stage: 'dev', account: undefined, frontendRegion: 'us-east-1', backendRegion: 'eu-west-1', webAclArn: undefined, domain: undefined,
   })
   const context: Record<string, unknown> = { account: '123456789012', backendRegion: 'eu-south-2', stage: 'prod' }
   const config = readConfig((key) => context[key], { CDK_DEFAULT_ACCOUNT: '999999999999' })
@@ -17,6 +19,82 @@ test('configuration supports offline synthesis, account overrides and Spain', ()
   assert.equal(config.backendRegion, 'eu-south-2')
   assert.equal(config.stage, 'prod')
   assert.equal(readConfig(() => undefined, { CDK_DEFAULT_ACCOUNT: '999999999999' }).account, '999999999999')
+})
+
+test('production domain defaults apply only to production and can be overridden as a pair', () => {
+  const defaults: Record<string, unknown> = {
+    productionDomainName: 'votamejor.es', productionHostedZoneId: 'Z097036519MNOUJ2C5FNY',
+  }
+  const config = (extra: Record<string, unknown>) => readConfig((key) => ({ ...defaults, ...extra })[key], {})
+  assert.equal(config({}).domain, undefined)
+  assert.deepEqual(config({ stage: 'prod' }).domain, { name: 'votamejor.es', hostedZoneId: 'Z097036519MNOUJ2C5FNY' })
+  assert.deepEqual(config({ domainName: 'test.example.com', hostedZoneId: 'Z123' }).domain,
+    { name: 'test.example.com', hostedZoneId: 'Z123' })
+  for (const extra of [
+    { domainName: 'example.com' }, { hostedZoneId: 'Z123' },
+    { domainName: 'https://example.com', hostedZoneId: 'Z123' },
+    { domainName: 'example.com', hostedZoneId: '/hostedzone/Z123' },
+    { stage: 'prod', frontendRegion: 'eu-west-1' },
+  ]) assert.throws(() => config(extra))
+})
+
+test('custom domain uses the existing zone, a DNS-validated certificate and dual-stack aliases', () => {
+  const template = Template.fromStack(new FrontendStack(new App(), 'Frontend', {
+    env: { region: 'us-east-1' },
+    domain: { name: 'votamejor.es', hostedZoneId: 'Z097036519MNOUJ2C5FNY' },
+  }))
+  template.resourceCountIs('AWS::Route53::HostedZone', 0)
+  template.resourceCountIs('AWS::CertificateManager::Certificate', 1)
+  template.hasResourceProperties('AWS::CertificateManager::Certificate', {
+    DomainName: 'votamejor.es', SubjectAlternativeNames: ['www.votamejor.es'], ValidationMethod: 'DNS',
+    DomainValidationOptions: Match.arrayWith([{
+      DomainName: 'votamejor.es', HostedZoneId: 'Z097036519MNOUJ2C5FNY',
+    }]),
+  })
+  template.resourceCountIs('AWS::CloudFront::Distribution', 1)
+  template.hasResourceProperties('AWS::CloudFront::Distribution', {
+    DistributionConfig: Match.objectLike({
+      Aliases: ['votamejor.es', 'www.votamejor.es'], IPV6Enabled: true,
+      ViewerCertificate: Match.objectLike({ AcmCertificateArn: Match.anyValue(), MinimumProtocolVersion: 'TLSv1.2_2021' }),
+      DefaultCacheBehavior: Match.objectLike({ FunctionAssociations: [{ EventType: 'viewer-request', FunctionARN: Match.anyValue() }] }),
+      CacheBehaviors: Match.arrayWith([Match.objectLike({ PathPattern: '/assets/*',
+        FunctionAssociations: [{ EventType: 'viewer-request', FunctionARN: Match.anyValue() }],
+      })]),
+    }),
+  })
+  template.resourceCountIs('AWS::Route53::RecordSet', 4)
+  for (const name of ['votamejor.es.', 'www.votamejor.es.']) {
+    for (const type of ['A', 'AAAA']) template.hasResourceProperties('AWS::Route53::RecordSet', {
+      HostedZoneId: 'Z097036519MNOUJ2C5FNY', Name: name, Type: type,
+      AliasTarget: Match.objectLike({ DNSName: Match.anyValue(), HostedZoneId: Match.anyValue() }),
+    })
+  }
+  template.hasOutput('SiteUrl', { Value: 'https://votamejor.es' })
+  template.resourceCountIs('AWS::Lambda::Function', 0)
+  assert.throws(() => new FrontendStack(new App(), 'WrongRegion', {
+    env: { region: 'eu-west-1' }, domain: { name: 'votamejor.es', hostedZoneId: 'Z123' },
+  }), /us-east-1/)
+})
+
+test('www redirects preserve paths and encoded, empty and repeated query values', () => {
+  const request: {
+    headers: { host: { value: string } }; uri: string
+    querystring: Record<string, { value: string; multiValue?: { value: string }[] }>
+  } = {
+    headers: { host: { value: 'www.votamejor.es' } }, uri: '/assets/file%20name.js',
+    querystring: { q: { value: 'a%26b' }, tag: { value: 'one', multiValue: [{ value: 'one' }, { value: 'two' }] }, empty: { value: '' } },
+  }
+  const invoke = () => runInNewContext(`${canonicalRedirectCode('votamejor.es')}; handler({ request })`, { request }) as {
+    statusCode: number; headers: { location: { value: string } }
+  }
+  assert.equal(invoke().statusCode, 301)
+  assert.equal(invoke().headers.location.value, 'https://votamejor.es/assets/file%20name.js?q=a%26b&tag=one&tag=two&empty=')
+  request.querystring = {}
+  assert.equal(invoke().headers.location.value, 'https://votamejor.es/assets/file%20name.js')
+  request.headers.host.value = 'votamejor.es'
+  assert.equal(invoke(), request)
+  request.headers.host.value = 'example.cloudfront.net'
+  assert.equal(invoke(), request)
 })
 
 test('configuration rejects invalid account, region, stage and regional WAF ACLs', () => {

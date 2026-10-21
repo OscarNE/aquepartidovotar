@@ -27,6 +27,39 @@ La publicación usa AWS CLI, sin una Lambda de `BucketDeployment`. CDK puede
 desplegarse sin contenido. El consumidor de respuestas sigue como TODO y la
 recogida permanece deshabilitada.
 
+## Dominio votamejor.es
+
+El despliegue de `prod` usa la zona pública existente `Z097036519MNOUJ2C5FNY`,
+configurada en `infra/cdk.json`. No requiere nuevas variables de GitHub. El
+registrador debe delegar el dominio a los cuatro nameservers de esa zona antes
+del despliegue, para que ACM pueda validar automáticamente el certificado.
+Si hay correo u otros servicios, sus registros DNS también deben existir en la
+zona antes de cambiar la delegación.
+
+El siguiente despliegue frontend crea el certificado ACM en `us-east-1`, añade
+`votamejor.es` y `www.votamejor.es` a la distribución existente y crea los cuatro
+alias A/AAAA. No hace falta crear manualmente el certificado ni sus registros de
+validación. Si ya se crearon alias para esos nombres, hay que reconciliarlos antes
+del despliegue: CloudFormation no adopta registros existentes automáticamente.
+El certificado debe quedar emitido antes de que CloudFront pueda usarlo; si el
+despliegue espera en ACM, comprobar primero la delegación DNS.
+
+`SiteUrl` pasa a ser `https://votamejor.es`; `CloudFrontUrl` conserva la dirección
+de AWS para comprobaciones. `www` devuelve una redirección permanente al dominio
+principal conservando ruta y parámetros. Tras desplegar y publicar, comprobar:
+
+```sh
+curl -I https://votamejor.es/
+curl -I 'https://www.votamejor.es/?source=check'
+```
+
+El primer comando debe responder con HTTP 200 y el segundo con HTTP 301 y
+`Location: https://votamejor.es/?source=check`. Comprobar también que el test carga
+sus JSON y assets. El rol de ejecución de CloudFormation necesita permisos para
+ACM, los registros de la zona Route 53 y CloudFront Functions; el bootstrap
+estándar ya los incluye. No se necesitan permisos directos adicionales para el
+rol OIDC si sigue asumiendo el rol de despliegue CDK del bootstrap.
+
 ## Acceso AWS con credenciales temporales
 
 Se usa **GitHub OIDC → STS AssumeRoleWithWebIdentity** mediante la acción oficial
