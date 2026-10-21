@@ -1,7 +1,9 @@
 import { StrictMode, useState } from 'react'
 import { createRoot } from 'react-dom/client'
+import { Cube } from './Cube'
 import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
+import './landing.css'
 
 function Brand() {
   return (
@@ -12,100 +14,84 @@ function Brand() {
   )
 }
 
-const LENGTH_COPY: Record<QuizLength, { title: string; description: string; action: string }> = {
-  10: { title: 'Test rápido', description: 'Una selección diversa de 10 preguntas.', action: 'Empezar' },
-  30: { title: 'Test medio', description: '30 preguntas: más temas y más matices.', action: 'Abrir' },
-  50: { title: 'Test completo', description: 'Las 50 preguntas del test.', action: 'Abrir' },
+const LENGTH_COPY: Record<QuizLength, { title: string; minutes: string }> = {
+  10: { title: 'Test rápido', minutes: 'unos 3 minutos' },
+  30: { title: 'Test medio', minutes: 'unos 9 minutos' },
+  50: { title: 'Test completo', minutes: 'unos 15 minutos' },
 }
 
 type QuizChoice = { test: TestId; length: QuizLength }
+type Theme = 'dark' | 'light'
+
+// The system's preference until the person picks one; the pick is remembered.
+function useTheme() {
+  const [theme, setTheme] = useState<Theme>(() => {
+    const saved = localStorage.getItem('theme')
+    if (saved === 'dark' || saved === 'light') return saved
+    return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  })
+  const toggle = () => {
+    const next = theme === 'dark' ? 'light' : 'dark'
+    localStorage.setItem('theme', next)
+    setTheme(next)
+  }
+  return [theme, toggle] as const
+}
 
 function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const [test, setTest] = useState<TestId>('programas')
+  const [theme, toggleTheme] = useTheme()
   const selectedTest = TESTS.find((item) => item.id === test) ?? TESTS[0]
 
   return (
-    <div className="landing-page">
-      <header className="site-header">
-        <Brand />
-        <span className="alpha-badge"><i /> Versión alfa</span>
+    <div className="landing" data-theme={theme}>
+      <header className="landing-header">
+        <b>¿A qué partido votar?</b>
+        <button className="theme-toggle" type="button" onClick={toggleTheme}>
+          {theme === 'dark' ? 'Fondo blanco' : 'Fondo negro'}
+        </button>
       </header>
 
       <main className="landing-main">
-        <section className="landing-hero">
-          <div className="hero-copy">
-            <p className="eyebrow"><span /> Decide con más contexto</p>
-            <h1>¿Qué partido está más cerca de tus ideas?</h1>
-            <p className="hero-lede">
-              Tus ideas, punto de partida. Compara lo que te importa con las propuestas
-              de los partidos, a tu ritmo.
-            </p>
-            <button className="primary-cta" type="button" onClick={() => onStart({ test, length: 10 })}>
-              <span>{test === 'programas' ? 'Comparar con los programas' : 'Comparar con las votaciones'}</span>
-              <small>10 preguntas · unos 3 minutos</small>
-              <b aria-hidden="true">→</b>
-            </button>
-            <div className="trust-line" aria-label="Características del test">
-              <span>Sin registro</span>
-              <span>Cálculo local</span>
-              <span>Datos en revisión</span>
-            </div>
-          </div>
+        <section className="landing-copy">
+          <h1>¿Qué partido está más cerca de tus ideas?</h1>
+          <p className="landing-lede">
+            Compara tus respuestas con lo que han votado los partidos en el Congreso
+            o con lo que proponen en sus programas.
+          </p>
 
-          <aside className="test-picker" aria-labelledby="test-picker-title">
-            <div className="picker-heading">
-              <div>
-                <p>Un momento para tus ideas</p>
-                <h2 id="test-picker-title">¿Por dónde empezamos?</h2>
-              </div>
-              <span className="picker-number" aria-hidden="true">↗</span>
-            </div>
-
-            <div className="source-switch" role="radiogroup" aria-label="Con qué comparar tus respuestas">
-              {TESTS.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  role="radio"
-                  aria-checked={item.id === test}
-                  className={`source-choice source-${item.id}`}
-                  onClick={() => setTest(item.id)}
-                >
-                  <span>{item.title}</span>
-                  <small>{item.id === 'programas' ? 'Lo que proponen' : 'Otra mirada · Congreso'}</small>
-                </button>
-              ))}
-            </div>
-            <p className="source-description" key={test}>{selectedTest.description}</p>
-
-            {QUIZ_LENGTHS.map((length, index) => (
+          <div className="source-toggle" role="radiogroup" aria-label="Con qué comparar tus respuestas">
+            {TESTS.map((item) => (
               <button
-                className={index === 0 ? 'test-option featured' : 'test-option'}
-                key={length}
+                key={item.id}
                 type="button"
-                onClick={() => onStart({ test, length })}
+                role="radio"
+                aria-checked={item.id === test}
+                onClick={() => setTest(item.id)}
               >
-                <span className="option-number">{String(index + 1).padStart(2, '0')}</span>
-                <span className="option-copy">
-                  <strong>{LENGTH_COPY[length].title}</strong>
-                  <small>{LENGTH_COPY[length].description}</small>
-                </span>
-                <span className="option-action">{LENGTH_COPY[length].action} <b aria-hidden="true">↗</b></span>
+                {item.title}
               </button>
             ))}
-          </aside>
+          </div>
+          <p className="source-note">{selectedTest.description}</p>
+
+          <div className="length-list">
+            {QUIZ_LENGTHS.map((length) => (
+              <button key={length} type="button" onClick={() => onStart({ test, length })}>
+                <span>{LENGTH_COPY[length].title}</span>
+                <small>{length} preguntas · {LENGTH_COPY[length].minutes}</small>
+                <b aria-hidden="true">→</b>
+              </button>
+            ))}
+          </div>
         </section>
 
-        <section className="compact-method" aria-label="Cómo funciona">
-          <div><b>01</b><span><strong>Responde</strong>Elige la política que prefieres.</span></div>
-          <div><b>02</b><span><strong>Comparamos</strong>Aplicamos una puntuación transparente.</span></div>
-          <div><b>03</b><span><strong>Interpreta</strong>El resultado orienta; tú decides.</span></div>
-        </section>
+        <Cube />
       </main>
 
-      <footer className="compact-footer">
-        <span>Metodología abierta · Privacidad desde el diseño</span>
-        <span>Proyecto en desarrollo · 2026</span>
+      <footer className="landing-footer">
+        <span>Versión alfa: los datos siguen en revisión.</span>
+        <span>Sin registro. El cálculo se hace en tu navegador.</span>
       </footer>
     </div>
   )
