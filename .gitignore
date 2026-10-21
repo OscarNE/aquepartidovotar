@@ -61,3 +61,7 @@ data/release/*/raw.tar.xz
 
 # Registro de ejecuciones de etapas LLM (aqpv runs)
 data/runs/
+.env.worktree
+.devenv*
+.direnv
+.services/

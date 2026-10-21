@@ -10,6 +10,14 @@
   paquetes autorizados a ejecutar código al instalar: no añadas nada sin preguntar
   y explicar por qué lo necesita.
 
+## Servidor de desarrollo
+
+- `scripts/services/{up,wait,status,stop}.sh` arrancan, esperan, informan y paran
+  vite en segundo plano. Sin argumentos arrancan todo; el puerto es `WEB_PORT`
+  (por defecto 5173, o el de `.env.worktree` si existe). No pongas puertos fijos en
+  otro sitio.
+- Varios worktrees en paralelo: cada uno recibe su puerto vía `worktree.toml`.
+
 ## Convenciones
 
 - TypeScript estricto (`tsconfig.json`); nada de `any` para salir del paso.
