@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Prototipo · cubo</title>
+<style>
+  :root { --bg: #000; --fg: #fff; --muted: #8a8a8a; --body: #0a0a0a; --s: 72px; }
+  :root.light { --bg: #fff; --fg: #000; --muted: #6b6b6b; --body: #fff; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); }
+  body {
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    display: grid; grid-template-rows: auto 1fr auto;
+    transition: background .4s, color .4s;
+  }
+  header, footer { display: flex; justify-content: space-between; align-items: center; padding: 24px clamp(20px, 4vw, 56px); font-size: 15px; }
+  header b { font-weight: 700; letter-spacing: -.01em; }
+  button.theme { font: inherit; color: var(--fg); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+  main { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 4vw; padding: 0 clamp(20px, 4vw, 56px); }
+  h1 { margin: 0 0 28px; font-size: clamp(44px, 7vw, 116px); line-height: .95; letter-spacing: -.045em; font-weight: 700; }
+  p.lede { max-width: 34ch; margin: 0 0 40px; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.4; color: var(--muted); }
+  a.cta { display: inline-block; padding: 18px 28px; color: var(--bg); background: var(--fg); font-size: 18px; font-weight: 700; text-decoration: none; }
+  .stage { display: grid; justify-items: center; gap: 48px; }
+  .scene { width: calc(var(--s) * 5); height: calc(var(--s) * 5); perspective: calc(var(--s) * 18); display: grid; place-items: center; cursor: pointer; }
+  .cube, .cubie { position: absolute; transform-style: preserve-3d; }
+  .face { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2); background: var(--body); padding: calc(var(--s) * .06); backface-visibility: hidden; }
+  .face i { display: block; width: 100%; height: 100%; border-radius: calc(var(--s) * .08); }
+  .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--muted); }
+  .legend li::before { content: ''; display: inline-block; width: 12px; height: 12px; margin-right: 8px; vertical-align: -1px; background: var(--c); }
+  footer { color: var(--muted); font-size: 13px; }
+  @media (max-width: 820px) {
+    :root { --s: 54px; }
+    main { grid-template-columns: 1fr; padding-top: 12px; }
+    .stage { order: -1; gap: 24px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <b>aquepartidovotar</b>
+  <button class="theme" type="button">Fondo blanco</button>
+</header>
+
+<main>
+  <section>
+    <h1>¿Qué partido está más cerca de tus ideas?</h1>
+    <p class="lede">Compara tus respuestas con lo que han votado los partidos en el Congreso y con lo que proponen en sus programas.</p>
+    <a class="cta" href="/">Empezar el test →</a>
+  </section>
+  <div class="stage">
+    <div class="scene" title="Pulsa para desordenar"><div class="cube"></div></div>
+    <ul class="legend"></ul>
+  </div>
+</main>
+
+<footer>
+  <span>Prototipo. Pulsa el cubo para repetir la animación.</span>
+  <span>Colores: los seis partidos con más escaños en la XV legislatura</span>
+</footer>
+
+<script>
+// Each side of the solved cube is one party. Similar colours sit on opposite
+// sides so they are never next to each other once the cube is solved.
+const SIDES = {
+  ny: { name: 'PP', color: '#1D84CE' },     // top
+  pz: { name: 'PSOE', color: '#E30613' },   // front
+  px: { name: 'Vox', color: '#63BE21' },    // right
+  nz: { name: 'Sumar', color: '#E51C55' },  // back
+  py: { name: 'Junts', color: '#00C3B2' },  // bottom
+  nx: { name: 'ERC', color: '#FFB232' },    // left
+}
+
+// CSS axes: x right, y down, z towards the viewer. Matrices are column-major,
+// like matrix3d(); translations are in cubie units and scaled when rendered.
+const FACES = [
+  { side: 'pz', transform: 'translateZ(calc(var(--s) / 2))', outward: (p) => p[2] === 1 },
+  { side: 'nz', transform: 'rotateY(180deg) translateZ(calc(var(--s) / 2))', outward: (p) => p[2] === -1 },
+  { side: 'px', transform: 'rotateY(90deg) translateZ(calc(var(--s) / 2))', outward: (p) => p[0] === 1 },
+  { side: 'nx', transform: 'rotateY(-90deg) translateZ(calc(var(--s) / 2))', outward: (p) => p[0] === -1 },
+  { side: 'ny', transform: 'rotateX(90deg) translateZ(calc(var(--s) / 2))', outward: (p) => p[1] === -1 },
+  { side: 'py', transform: 'rotateX(-90deg) translateZ(calc(var(--s) / 2))', outward: (p) => p[1] === 1 },
+]
+
+function multiply(a, b) {
+  const out = new Array(16).fill(0)
+  for (let c = 0; c < 4; c++)
+    for (let r = 0; r < 4; r++)
+      for (let k = 0; k < 4; k++) out[c * 4 + r] += a[k * 4 + r] * b[c * 4 + k]
+  return out
+}
+
+function rotation(axis, degrees) {
+  const t = degrees * Math.PI / 180, c = Math.cos(t), s = Math.sin(t)
+  if (axis === 0) return [1, 0, 0, 0, 0, c, s, 0, 0, -s, c, 0, 0, 0, 0, 1]
+  if (axis === 1) return [c, 0, -s, 0, 0, 1, 0, 0, s, 0, c, 0, 0, 0, 0, 1]
+  return [c, s, 0, 0, -s, c, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+}
+
+const cubeEl = document.querySelector('.cube')
+const cubies = []
+
+function buildCubie(x, y, z) {
+  const el = document.createElement('div')
+  el.className = 'cubie'
+  for (const face of FACES) {
+    const f = document.createElement('div')
+    f.className = 'face'
+    f.style.transform = face.transform
+    if (face.outward([x, y, z])) {
+      const sticker = document.createElement('i')
+      sticker.style.background = SIDES[face.side].color
+      f.append(sticker)
+    }
+    el.append(f)
+  }
+  return el
+}
+
+for (let x = -1; x <= 1; x++)
+  for (let y = -1; y <= 1; y++)
+    for (let z = -1; z <= 1; z++) {
+      const el = buildCubie(x, y, z)
+      cubeEl.append(el)
+      cubies.push({ el, matrix: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, x, y, z, 1] })
+    }
+
+document.querySelector('.legend').innerHTML = ['PP', 'PSOE', 'Vox', 'Sumar', 'ERC', 'Junts']
+  .map((name) => Object.values(SIDES).find((side) => side.name === name))
+  .map((side) => `<li style="--c:${side.color}">${side.name}</li>`).join('')
+
+function unitSize() {
+  return parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--s'))
+}
+
+function render(cubie, matrix) {
+  const s = unitSize()
+  const m = matrix.slice()
+  m[12] *= s; m[13] *= s; m[14] *= s
+  cubie.el.style.transform = `matrix3d(${m.join(',')})`
+}
+
+function inLayer(cubie, axis, layer) {
+  return Math.round(cubie.matrix[12 + axis]) === layer
+}
+
+function commit(move) {
+  const r = rotation(move.axis, move.dir * 90)
+  for (const cubie of cubies)
+    if (inLayer(cubie, move.axis, move.layer))
+      cubie.matrix = multiply(r, cubie.matrix).map(Math.round)
+}
+
+function randomMoves(count) {
+  const moves = []
+  while (moves.length < count) {
+    const move = { axis: Math.floor(Math.random() * 3), layer: Math.random() < .5 ? -1 : 1, dir: Math.random() < .5 ? -1 : 1 }
+    const last = moves[moves.length - 1]
+    if (last && last.axis === move.axis) continue
+    moves.push(move)
+  }
+  return moves
+}
+
+const ease = (p) => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches
+
+let queue = []
+let current = null
+let scramble = []
+
+// Solving is undoing the scramble. Moves are slow at both ends and quick in
+// the middle, so the cube seems to hesitate, find the way and settle.
+function solve(delay) {
+  const n = scramble.length
+  queue = scramble.slice().reverse().map((m, i) => ({
+    axis: m.axis, layer: m.layer, dir: -m.dir,
+    duration: 150 + 330 * (1 - Math.sin(Math.PI * i / (n - 1))),
+  }))
+  queue[0].delay = delay
+  scramble = []
+}
+
+function start() {
+  scramble = randomMoves(18)
+  if (reduceMotion) return
+  for (const move of scramble) commit(move)
+  solve(900)
+}
+
+function rescramble() {
+  if (current || queue.length || reduceMotion) return
+  scramble = randomMoves(18)
+  queue = scramble.map((m) => ({ ...m, duration: 90 }))
+  queue.push({ pause: 700 })
+}
+
+document.querySelector('.scene').addEventListener('click', rescramble)
+
+document.querySelector('.theme').addEventListener('click', (event) => {
+  const light = document.documentElement.classList.toggle('light')
+  event.target.textContent = light ? 'Fondo negro' : 'Fondo blanco'
+})
+
+function frame(now) {
+  const t = now / 1000
+  const float = reduceMotion ? 0 : 1
+  // The camera tilt is outermost, so the cube bobs vertically in the world.
+  const tilt = `rotateX(${-28 + float * Math.sin(t * .5) * 4}deg)`
+  const pose = `translateY(${float * (Math.sin(t * .9) - 1) * 10}px) rotateY(${-38 + float * Math.sin(t * .3) * 14}deg)`
+  cubeEl.style.transform = `${tilt} ${pose}`
+
+  if (!current && queue.length) {
+    const next = queue.shift()
+    if (next.pause !== undefined) {
+      current = { pause: true, start: now, duration: next.pause }
+    } else {
+      current = { ...next, start: now + (next.delay ?? 0) }
+      current.members = cubies.filter((c) => inLayer(c, next.axis, next.layer))
+    }
+  }
+
+  if (current) {
+    const p = Math.min(Math.max((now - current.start) / current.duration, 0), 1)
+    if (current.pause) {
+      if (p === 1) { current = null; solve(0) }
+    } else {
+      const r = rotation(current.axis, current.dir * 90 * ease(p))
+      for (const cubie of current.members) render(cubie, multiply(r, cubie.matrix))
+      if (p === 1) { commit(current); current = null }
+    }
+  }
+
+  for (const cubie of cubies) if (!current || !current.members?.includes(cubie)) render(cubie, cubie.matrix)
+  requestAnimationFrame(frame)
+}
+
+start()
+requestAnimationFrame(frame)
+</script>
+</body>
+</html>
