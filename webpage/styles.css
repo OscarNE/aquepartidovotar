@@ -149,3 +149,38 @@ code { padding: 2px 5px; background: #ecece7; border-radius: 3px; font-family: u
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Shared action sizes, including on narrow screens. */
+.text-button, .solid-button, .show-results {
+  min-height: 52px; padding: 14px 20px; border-radius: 12px;
+  font-size: 16px; line-height: 1.3; text-decoration: none;
+}
+.text-button, .show-results { color: var(--ink); border: 1px solid var(--line); background: var(--surface); }
+.solid-button { background: var(--ink); }
+.solid-button:hover:not(:disabled) { background: #121713; }
+.text-button:hover:not(:disabled), .show-results:hover { background: var(--accent-soft); }
+.back-button { min-height: 44px; padding: 10px 12px; border-radius: 10px; font-size: 14px; }
+.answer { min-height: 64px; padding: 16px; border-radius: 12px; }
+.answer > span:nth-child(2) { font-size: 16px; line-height: 1.5; }
+.quiz-debug-toggle { min-height: 44px; }
+@media (max-width: 760px) {
+  .quiz-controls, .result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .quiz-controls > button, .result-actions > button { width: 100%; padding-inline: 12px; }
+  .question-copy p { font-size: 15px; line-height: 1.55; }
+}
+
+/* Text-led actions, with comfortable invisible touch areas. */
+.text-button, .solid-button, .show-results {
+  border: 0; border-radius: 0; background: none; color: var(--ink);
+  font-size: 20px; font-weight: 750; padding: 14px 0; text-decoration: none;
+}
+.solid-button:hover:not(:disabled), .text-button:hover:not(:disabled), .show-results:hover { background: none; color: #121713; }
+.solid-button:disabled, .text-button:disabled { background: none; color: #adb3ae; }
+.answer { border: 0; border-radius: 0; background: none; padding: 16px 0; }
+.answer.selected { background: none; }
+.answer > span:nth-child(2) { font-size: 18px; font-weight: 600; }
+.answer.selected > span:nth-child(2) { font-weight: 800; }
+.back-button { border-radius: 0; font-weight: 700; }
+@media (max-width: 760px) {
+  .quiz-controls > button, .result-actions > button { padding-inline: 0; }
+}

@@ -1,0 +1,173 @@
+import { useEffect, useState } from 'react'
+import { Cube } from './Cube'
+import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
+import './styles.css'
+import './landing.css'
+
+function Brand() {
+  return (
+    <span className="brand">
+      <img className="brand-logo" src="/logo-vota-mejor.svg" width="36" height="36" alt="" />
+      <span>Vota Mejor</span>
+    </span>
+  )
+}
+
+const NAV_ITEMS = [
+  ['Test político', '/'],
+  ['Programas electorales', '/dist/boceto-seo/index.html#programas'],
+  ['Votaciones del Congreso', '/dist/boceto-seo/index.html#votaciones'],
+  ['Vivienda', '/dist/boceto-seo/index.html#vivienda'],
+  ['Inmigración', '/dist/boceto-seo/index.html#inmigracion'],
+  ['Metodología', '/dist/boceto-seo/index.html#metodologia'],
+] as const
+
+function Navigation() {
+  return <details className="site-navigation">
+    <summary aria-label="Menú principal"><span className="hamburger" aria-hidden="true"><i /><i /><i /></span></summary>
+    <nav aria-label="Navegación principal">
+      {NAV_ITEMS.map(([label, href], index) =>
+        <a key={label} href={href.replace('/dist/', !import.meta.env.SSR && import.meta.env.DEV ? '/dist/' : '/')}>
+          <small>{String(index + 1).padStart(2, '0')}</small> {label}
+        </a>,
+      )}
+    </nav>
+  </details>
+}
+
+const LENGTH_COPY: Record<QuizLength, { title: string; minutes: string }> = {
+  10: { title: 'Test rápido', minutes: 'unos 3 minutos' },
+  30: { title: 'Test medio', minutes: 'unos 9 minutos' },
+  50: { title: 'Test completo', minutes: 'unos 15 minutos' },
+}
+
+type QuizChoice = { test: TestId; length: QuizLength }
+type Theme = 'dark' | 'light'
+
+// The system's preference until the person picks one; the pick is remembered.
+function useTheme() {
+  // Keep the build render and the first browser render identical.
+  const [theme, setTheme] = useState<Theme>('light')
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem('theme')
+      setTheme(saved === 'dark' || saved === 'light'
+        ? saved
+        : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+    } catch {
+      setTheme(matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+    }
+  }, [])
+  const toggle = () => {
+    const next = theme === 'dark' ? 'light' : 'dark'
+    try { localStorage.setItem('theme', next) } catch { /* Storage may be disabled. */ }
+    setTheme(next)
+  }
+  return [theme, toggle] as const
+}
+
+function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
+  const [test, setTest] = useState<TestId>('programas')
+  const [theme, toggleTheme] = useTheme()
+  const selectedTest = TESTS.find((item) => item.id === test) ?? TESTS[0]
+
+  return (
+    <div className="landing" data-theme={theme}>
+      <header className="landing-header">
+        <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
+        <div className="header-actions">
+          <button className="theme-toggle" type="button" onClick={toggleTheme}
+            aria-label={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}
+            title={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
+                : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
+            </svg>
+          </button>
+          <Navigation />
+        </div>
+      </header>
+
+      <main className="landing-main">
+        <div className="landing-intro">
+          <div className="landing-headline">
+            <p className="landing-kicker">Vota mejor.</p>
+            <h1 className="landing-title">Descubre qué partido está más cerca de tus ideas.</h1>
+          </div>
+
+        </div>
+        <section id="elige-test" className="landing-copy" aria-label="Elige tu test">
+
+          <div className="source-toggle" role="radiogroup" aria-label="Con qué comparar tus respuestas">
+            {TESTS.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                role="radio"
+                aria-checked={item.id === test}
+                onClick={() => setTest(item.id)}
+              >
+                {item.title}
+              </button>
+            ))}
+          </div>
+          <p className="source-note">{selectedTest.description}</p>
+
+          <div className="length-list">
+            {QUIZ_LENGTHS.map((length) => (
+              <button key={length} type="button" onClick={() => onStart({ test, length })}>
+                <span>{LENGTH_COPY[length].title}</span>
+                <small>{length} preguntas · {LENGTH_COPY[length].minutes}</small>
+                <b aria-hidden="true">→</b>
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <div className="landing-visual">
+          <Cube />
+          <a className="start-test-link" href="#elige-test">Realizar test político</a>
+          <p className="landing-lede">
+            Compara tus respuestas con lo que los partidos prometen y lo que votan en el Congreso.
+          </p>
+        </div>
+      </main>
+
+      <footer className="landing-footer">
+        <span>Versión alfa: los datos siguen en revisión.</span>
+        <span>Sin registro. El cálculo se hace en tu navegador.</span>
+      </footer>
+    </div>
+  )
+}
+
+export function App() {
+  const [choice, setChoice] = useState<QuizChoice | null>(null)
+
+  if (choice) {
+    const test = TESTS.find((item) => item.id === choice.test) ?? TESTS[0]
+
+    return (
+      <div className="quiz-page">
+        <header className="quiz-header">
+          <button type="button" className="back-button" onClick={() => setChoice(null)}>
+            <span aria-hidden="true">←</span> Salir del test
+          </button>
+          <Brand />
+          <span className="mode-badge">{test.shortTitle} · {choice.length}</span>
+        </header>
+        <main className="quiz-main">
+          <QuizExperience
+            key={`${choice.test}-${choice.length}`}
+            test={choice.test}
+            length={choice.length}
+            onExit={() => setChoice(null)}
+          />
+        </main>
+      </div>
+    )
+  }
+
+  return <Landing onStart={setChoice} />
+}
+

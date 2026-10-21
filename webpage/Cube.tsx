@@ -1,4 +1,4 @@
-import { useEffect, useRef, type CSSProperties } from 'react'
+import { useEffect, useRef } from 'react'
 
 // One party per side of the solved cube. Similar colours sit on opposite sides
 // so they never touch once the cube is solved. Same colours as public/data.
@@ -215,13 +215,7 @@ export function Cube() {
       >
         <div ref={cubeRef} className="cube" />
       </button>
-      <figcaption>
-        <ul className="cube-legend">
-          {CUBE_PARTIES.map((party) => (
-            <li key={party.name} style={{ '--c': party.color } as CSSProperties}>{party.name}</li>
-          ))}
-        </ul>
-      </figcaption>
+
     </figure>
   )
 }

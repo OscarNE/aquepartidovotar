@@ -15,7 +15,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "pnpm run validate:data && tsc --noEmit && vite build",
+    "build": "pnpm run validate:data && tsc --noEmit && vite build && node scripts/prerender.mjs",
     "validate:data": "node scripts/validate-quiz-data.mjs",
     "typecheck": "tsc --noEmit",
     "check": "pnpm build",
