@@ -1,0 +1,13 @@
+# What every copy of this project needs to run side by side.
+# Full reference: wt project --help
+
+[ports]
+# NAME = <offset from this worktree's port base>. The fallback for a plain clone
+# lives in the run script itself (scripts/services/_common.sh), not here.
+WEB_PORT = 0
+
+[services]
+supervisor = "script"
+# The services shared by every worktree. THE ONLY place this split is declared —
+# never write it into up.sh, or a plain clone starts half the project.
+commons = []

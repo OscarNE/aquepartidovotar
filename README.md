@@ -13,6 +13,17 @@ pnpm dev
 
 Vite indica en consola la URL (por defecto http://localhost:5173).
 
+También en segundo plano, sin ocupar una terminal:
+
+```sh
+./scripts/services/up.sh      # instala si hace falta y arranca vite (log: .services/web.log)
+./scripts/services/status.sh
+./scripts/services/stop.sh
+```
+
+El puerto sale de `WEB_PORT` (por defecto 5173). Para tener varias copias en
+paralelo (una por worktree), `worktree.toml` declara qué puertos varían.
+
 En desarrollo (`pnpm dev`), activa «Depuración: mostrar puntuaciones por partido»
 en el cuestionario para ver el efecto de cada respuesta sobre todos los partidos.
 Los valores positivos llevan signo `+`; los efectos ausentes cuentan como `0`, igual
