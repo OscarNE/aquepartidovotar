@@ -4,12 +4,22 @@ Quiz político hecho con React, TypeScript y Vite.
 
 ## Arrancar
 
-Requisitos: Node 24 (ver `.nvmrc`) y pnpm 11 o superior.
+Requisitos: Node 24.22.1 o superior dentro de la rama 24 LTS (ver `.nvmrc`)
+y pnpm 11 o superior.
 
 ```sh
+nvm install
+nvm use
 pnpm install --frozen-lockfile
 pnpm dev
 ```
+
+Las dos `.nvmrc` siguen la rama 24: `nvm install` descarga la última versión
+disponible de esa rama; `nvm use` solo selecciona una versión ya instalada.
+Ejecuta `nvm install` para actualizar tu entorno local. En CI, `check-latest: true`
+selecciona la última versión de Node 24 en cada ejecución. Los `engines` de ambos
+proyectos (`^24.22.1`) establecen la versión mínima y permiten futuras versiones
+24.x.
 
 Vite indica en consola la URL (por defecto http://localhost:5173).
 
