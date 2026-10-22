@@ -49,6 +49,14 @@ Besides the shape above, each file has:
   The order already spreads topics evenly, so do not reorder or shuffle before
   cutting. A draft may have fewer than 50.
 
+> **Pending in the pipeline:** the web now offers 20 or 50 questions
+> (`QUIZ_LENGTHS` in `webpage/Quiz.tsx`), not 10, 30 or 50. Twenty is exactly one
+> question per topic: the selection's first round over the 20 topics. Still to
+> align: `NIVELES` in `pipeline/src/aqpv/release.py` (and the 10/30/50 it feeds into
+> `levels` and `level` in these files) and the lengths in
+> [`docs/data-architecture.md`](../../docs/data-architecture.md). Meanwhile the UI
+> ignores `level` and cuts by position, so nothing breaks.
+
 ## Optional evidence
 
 An answer may carry an `evidence` object, keyed like `effects`, saying why each

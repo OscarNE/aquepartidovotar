@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 
 export type TestId = 'votaciones' | 'programas'
-export type QuizLength = 10 | 30 | 50
+export type QuizLength = 20 | 50
 
 // How the landing presents each test, in this order. Kept here so the landing does
 // not download both quiz files just to show them.
@@ -29,7 +29,8 @@ export const TESTS: {
   },
 ]
 
-export const QUIZ_LENGTHS: QuizLength[] = [10, 30, 50]
+// 20 is one question per topic: the selection takes one from each of the 20 topics per round.
+export const QUIZ_LENGTHS: QuizLength[] = [20, 50]
 
 type Party = {
   id: string

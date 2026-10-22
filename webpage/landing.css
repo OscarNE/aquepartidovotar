@@ -348,7 +348,7 @@
    cube in the middle, button at the bottom. On mobile the button's centre sits at
    about 83% of the height, where the thumb reaches without stretching.
    svh: measured with the browser bars shown, so they never cover the button. */
-.landing { --header-h: 61px; --notice-h: 32px; --page-x: clamp(32px, 6vw, 96px); } /* side margin of every block */
+.landing { --header-h: 61px; --notice-h: 32px; --page-x: clamp(36px, 6.5vw, 104px); } /* side margin of every block */
 .landing-header { height: var(--header-h); padding-block: 0; }
 .landing-main { display: block; padding: 0; }
 .landing-hero {
@@ -376,7 +376,7 @@
 }
 .test-sources-lede {
   margin-block: 0 clamp(48px, 7vw, 88px); max-width: 24ch;
-  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(28px, 4.2vw, 52px);
+  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 3.6vw, 44px);
   line-height: 1.15; letter-spacing: -.03em;
   /* Justified with hyphens (Spanish, from lang="es"); words may break from 5 letters,
      so the few words per line do not leave wide gaps. */
@@ -386,7 +386,7 @@
 .test-sources-lede p + p { margin-top: .5em; }
 .test-sources-lede p:first-child { font-size: 1.12em; } /* the statement, a touch above the rest */
 .test-sources-lede strong { font-weight: 700; }
-.test-source > p:not(.test-source-period) { max-width: 38ch; }
+.test-source > p:not(.test-source-period) { max-width: 38ch; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
 .test-source-list {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
   gap: 0 clamp(32px, 6vw, 96px); padding: 0; list-style: none; counter-reset: test-source;
@@ -400,13 +400,14 @@
   content: counter(test-source, decimal-leading-zero); display: block; margin-bottom: 20px;
   font-family: Georgia, 'Times New Roman', serif; font-size: clamp(48px, 6vw, 72px); line-height: 1; letter-spacing: -.04em;
 }
-.test-source h2 { margin: 0 0 14px; font-size: clamp(26px, 3vw, 34px); font-weight: 750; line-height: 1.1; letter-spacing: -.03em; }
-.test-source > p { margin: 0 0 14px; font-size: 18px; line-height: 1.5; }
-.test-source .test-source-period { margin-bottom: 32px; color: var(--muted); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; }
-.test-source-start { margin-top: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.test-source-start span { grid-column: 1 / -1; margin-bottom: 4px; font-size: 15px; font-weight: 750; }
+.test-source h2 { margin: 0 0 14px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(25px, 3vw, 34px); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; } /* same type as the statement above */
+.test-source > p { margin: 0 0 14px; font-size: 16px; line-height: 1.5; }
+.test-source .test-source-period { margin-bottom: 32px; color: var(--muted); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; }
+/* As many equal buttons as lengths offered. */
+.test-source-start { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.test-source-start span { flex-basis: 100%; margin-bottom: 4px; font-size: 15px; font-weight: 750; }
 .test-source-start button {
-  display: grid; justify-items: center; gap: 2px; min-height: 72px; padding: 10px 4px;
+  flex: 1; display: grid; justify-items: center; gap: 2px; min-height: 72px; padding: 10px 4px;
   border: 1.5px solid var(--fg); font-size: 13px; color: var(--muted);
   transition: background-color 180ms ease, color 180ms ease;
 }
@@ -434,3 +435,11 @@
 ::view-transition-old(theme-icon) { animation: none; opacity: 0; }
 ::view-transition-new(theme-icon) { animation: theme-icon-in .35s ease-out; }
 @keyframes theme-icon-in { from { opacity: 0; transform: rotate(-60deg) scale(.7); } }
+
+/* The header stays at the top of the screen, slides away while scrolling down and
+   comes back on scroll up (see useHeaderHidden). */
+.landing-header {
+  position: sticky; top: 0; background: var(--bg);
+  transition: transform .25s ease;
+}
+.landing-header[data-hidden] { transform: translateY(-100%); }

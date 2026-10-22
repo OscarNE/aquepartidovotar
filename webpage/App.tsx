@@ -87,13 +87,35 @@ function useTheme() {
   return [theme, toggle] as const
 }
 
+// Hides the header while scrolling down and brings it back on any scroll up, so it
+// never covers the content but is always one flick away. Not while the menu is open.
+function useHeaderHidden() {
+  const [hidden, setHidden] = useState(false)
+  useEffect(() => {
+    let last = scrollY
+    const onScroll = () => {
+      const y = scrollY
+      if (Math.abs(y - last) < 8) return // ignore jitter
+      const header = document.querySelector<HTMLElement>('.landing-header')
+      const menuOpen = !!header?.querySelector('details[open]')
+      // Past its own height it is already stuck to the top, so sliding it away uncovers nothing odd.
+      setHidden(y > last && y > (header?.offsetHeight ?? 0) && !menuOpen)
+      last = y
+    }
+    addEventListener('scroll', onScroll, { passive: true })
+    return () => removeEventListener('scroll', onScroll)
+  }, [])
+  return hidden
+}
+
 function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const [theme, toggleTheme] = useTheme()
+  const headerHidden = useHeaderHidden()
 
   return (
     <div className="landing" data-theme={theme}>
       <ElectionNotice />
-      <header className="landing-header">
+      <header className="landing-header" data-hidden={headerHidden || undefined}>
         <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
         <div className="header-actions">
           <button className="theme-toggle" type="button" onClick={toggleTheme}
