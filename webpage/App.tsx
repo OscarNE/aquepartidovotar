@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { Cube } from './Cube'
+import { StickerCloud, StickerSlots } from './Stickers'
 import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
 import './landing.css'
@@ -149,22 +150,30 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
         {/* Second screen: what each test compares against. Inverted, so it reads as a new chapter. */}
         <section id="elige-test" className="test-sources inverted" aria-label="Los tests">
           <div className="test-sources-lede">
-            <p><strong>Informarse no debería ser complicado.</strong></p>
-            <p>Organizamos los datos de fuentes oficiales para que puedas comparar y sacar tus propias conclusiones.</p>
+            <p data-reveal><strong>Informarse no debería ser complicado.</strong></p>
+            <p data-reveal>Organizamos los datos de fuentes oficiales para que puedas comparar y sacar tus propias conclusiones.</p>
           </div>
+          <StickerCloud />
           <ol className="test-source-list">
-            {TESTS.map((item) => (
+            {TESTS.map((item, index) => (
               <li key={item.id} className="test-source">
+                {/* The number (CSS counter) and the parties' stickers, on one line. */}
+                <div className="test-source-head"><StickerSlots test={index} /></div>
                 <h2>{item.heading}</h2>
-                <p>{item.pitch}</p>
-                <p className="test-source-period">{item.period}</p>
-                <div className="test-source-start" role="group" aria-labelledby={`start-${item.id}`}>
-                  <span id={`start-${item.id}`}>Hacer test de {item.shortTitle.toLowerCase()}</span>
-                  {QUIZ_LENGTHS.map((length) => (
-                    <button key={length} type="button" onClick={() => onStart({ test: item.id, length })}>
-                      <strong>{length}</strong> preguntas
-                    </button>
-                  ))}
+                {/* Unfolds as the test scrolls in (Stickers.tsx); the inner box is what clips. */}
+                <div className="test-source-details">
+                  <div>
+                    <p>{item.pitch}</p>
+                    <div className="test-source-start" role="group" aria-labelledby={`start-${item.id}`}>
+                      <span id={`start-${item.id}`}>Hacer test de {item.shortTitle.toLowerCase()}</span>
+                      {QUIZ_LENGTHS.map((length) => (
+                        <button key={length} type="button" onClick={() => onStart({ test: item.id, length })}>
+                          <strong>{length}</strong> preguntas
+                        </button>
+                      ))}
+                    </div>
+                    <p className="test-source-period">{item.period}</p>
+                  </div>
                 </div>
               </li>
             ))}

@@ -371,7 +371,7 @@
 /* Second screen: the two tests, on the inverted palette, as an editorial spread. */
 .test-sources {
   /* Content at most 1100px wide, left-aligned within it. */
-  padding: clamp(64px, 10vw, 128px) max(var(--page-x), (100% - 1100px) / 2);
+  padding: clamp(96px, 14vw, 176px) max(var(--page-x), (100% - 1100px) / 2) clamp(64px, 10vw, 128px);
   color: var(--fg); background: var(--bg);
 }
 .test-sources-lede {
@@ -386,29 +386,31 @@
 .test-sources-lede p + p { margin-top: .5em; }
 .test-sources-lede p:first-child { font-size: 1.12em; } /* the statement, a touch above the rest */
 .test-sources-lede strong { font-weight: 700; }
-.test-source > p:not(.test-source-period) { max-width: 38ch; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+.test-source-details p:not(.test-source-period) { max-width: 38ch; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
 .test-source-list {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
   gap: 0 clamp(32px, 6vw, 96px); padding: 0; list-style: none; counter-reset: test-source;
+  align-content: start; /* any room reserved below (Stickers.tsx) stays below, not between */
 }
 /* Numbered by the list itself: 01, 02… */
 .test-source {
   display: flex; flex-direction: column; /* the buttons line up at the bottom of both columns */
-  counter-increment: test-source; padding-block: 28px 48px; border-top: 1px solid var(--fg);
+  counter-increment: test-source; padding-block: clamp(32px, 5vw, 48px) 16px;
 }
-.test-source::before {
-  content: counter(test-source, decimal-leading-zero); display: block; margin-bottom: 20px;
-  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(48px, 6vw, 72px); line-height: 1; letter-spacing: -.04em;
-}
+.test-source-head { display: flex; margin-bottom: 16px; }
 .test-source h2 { margin: 0 0 14px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(25px, 3vw, 34px); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; } /* same type as the statement above */
-.test-source > p { margin: 0 0 14px; font-size: 16px; line-height: 1.5; }
-.test-source .test-source-period { margin-bottom: 32px; color: var(--muted); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; }
+.test-source h2::before { content: counter(test-source, decimal-leading-zero); margin-right: .35em; font-weight: 400; }
+.test-source-details p { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
+/* The details fill the rest of the column, so the buttons line up at the bottom. */
+.test-source-details { flex: 1; display: grid; grid-template-rows: 1fr; }
+.test-source-details > div { display: flex; flex-direction: column; min-height: 0; }
+.test-source .test-source-period { margin: 12px 0 0; text-align: center; /* under the buttons, centred on them */ color: var(--muted); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; }
 /* As many equal buttons as lengths offered. */
-.test-source-start { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.test-source-start { margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
 .test-source-start span { flex-basis: 100%; margin-bottom: 4px; font-size: 15px; font-weight: 750; }
 .test-source-start button {
-  flex: 1; display: grid; justify-items: center; gap: 2px; min-height: 72px; padding: 10px 4px;
-  border: 1.5px solid var(--fg); font-size: 13px; color: var(--muted);
+  flex: 1; display: grid; justify-items: center; gap: 2px; min-height: 60px; padding: 8px 4px;
+  border: 1.5px solid var(--fg); font-size: 13px; font-weight: 700; color: color-mix(in srgb, var(--fg) 80%, var(--bg));
   transition: background-color 180ms ease, color 180ms ease;
 }
 .test-source-start strong { font-family: Georgia, 'Times New Roman', serif; font-size: 28px; line-height: 1; color: var(--fg); }
@@ -416,6 +418,12 @@
   .test-source-start button:hover, .test-source-start button:hover strong { color: var(--bg); background: var(--fg); }
 }
 .test-source-start button:active, .test-source-start button:active strong { color: var(--bg); background: var(--fg); }
+/* The shortest test, first, is the invitation to start: filled, the colours inverted. */
+.test-source-start button:first-of-type, .test-source-start button:first-of-type strong { color: var(--bg); background: var(--fg); }
+.test-source-start button:first-of-type { color: color-mix(in srgb, var(--bg) 80%, var(--fg)); }
+@media (hover: hover) {
+  .test-source-start button:first-of-type:hover, .test-source-start button:first-of-type:hover strong { color: var(--fg); background: var(--bg); }
+}
 
 /* Election notice: an inverted strip above the header, small enough not to compete with the hero. */
 .election-notice {
@@ -443,3 +451,36 @@
   transition: transform .25s ease;
 }
 .landing-header[data-hidden] { transform: translateY(-100%); }
+
+/* The parties' stickers: a row beside each test's number, where they land, and the
+   cloud under the statement where they float mixed up first (Stickers.tsx). The cloud
+   only takes room when the animation runs. */
+.sticker-slots { --sz: clamp(14px, 1.6vw, 20px); position: relative; /* the stickers measure from it */ display: flex; gap: calc(var(--sz) * .3); }
+.sticker-slots i { width: var(--sz); height: var(--sz); border-radius: calc(var(--sz) * .14); will-change: transform; }
+.test-sources[data-sorting] .test-sources-lede { margin-bottom: clamp(22px, 3.5vw, 38px); } /* the cloud a little under it, not touching */
+.test-sources[data-sorting] .sticker-cloud { --sz: clamp(14px, 1.6vw, 20px); width: 100%; height: clamp(100px, 12vw, 140px); border: 2px solid color-mix(in srgb, var(--fg) 40%, var(--bg)); /* framed, apart from the tests */ margin-bottom: clamp(32px, 5vw, 48px); }
+/* While sorting, the tests come folded, stickers and title only (data-open unset on
+   the list), then unfold; rows 0fr to 1fr animate the height. */
+.test-sources[data-sorting] .test-source h2 { transition: opacity .8s ease, transform .8s ease, margin .7s ease; }
+/* Folded, the tests sit close together; unfolding opens the room between them. */
+.test-sources[data-sorting] .test-source-list:not([data-open]) .test-source { padding-block: 24px 20px; }
+.test-sources[data-sorting] .test-source-list:not([data-open]) .test-source h2 { margin-bottom: 0; }
+.test-sources[data-sorting] .test-source-details { transition: grid-template-rows .7s ease, opacity .7s ease; }
+.test-sources[data-sorting] .test-source-list:not([data-open]) .test-source-details { grid-template-rows: 0fr; opacity: 0; }
+.test-sources[data-sorting] .test-source-details > div { overflow: clip; overflow-clip-margin: 8px; /* room for focus rings */ }
+/* Nothing of the tests shows until the list scrolls well in (data-shown on the list);
+   their stickers come with the cloud. */
+.test-sources[data-sorting] .test-source-list:not([data-shown]) .test-source h2 { opacity: 0; transform: translateY(24px); }
+.test-sources[data-sorting] .test-source { transition: padding .7s ease; }
+.test-sources:not([data-sorting]) .sticker-cloud { display: none; }
+.sticker-cloud { position: relative; }
+.sticker-cloud i { position: absolute; top: 0; left: 0; width: var(--sz); height: var(--sz); border-radius: calc(var(--sz) * .14); }
+
+/* While sorting, the statement and the cloud fade in as they come on screen
+   (data-shown, Stickers.tsx), one after another. */
+.test-sources[data-sorting] [data-reveal] { transition: opacity .8s ease, transform .8s ease; }
+.test-sources[data-sorting] [data-reveal]:not([data-shown]) { opacity: 0; transform: translateY(24px); }
+.test-sources[data-sorting] .test-sources-lede p + p { transition-delay: .2s; }
+.test-sources[data-sorting] .sticker-cloud[data-reveal] { transition-delay: .4s; }
+.test-sources[data-sorting] .sticker-slots i { transition: opacity .8s ease .4s; } /* with the cloud */
+.test-source-list[data-measuring], .test-source-list[data-measuring] * { transition: none !important; } /* measuring the unfolded size (Stickers.tsx) */
