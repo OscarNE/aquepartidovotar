@@ -120,8 +120,9 @@ La marca de cabecera sigue siendo «Vota Mejor». Logo y favicon usan las cuatro
 piezas escalonadas (verde encima del azul, rosa debajo del rojo). Cabecera compacta,
 marca a la izquierda y tema sol/luna + hamburguesa animada a la derecha.
 
-La intro tiene «¿A quién voto?» en negrita y la frase «Descubre qué partido está
-más cerca de tus ideas.». Ambas van centradas y su tamaño sale del ancho de la
+La intro es un `<hgroup>`: el `<h1>` es «¿A quién voto?» (la pregunta que se busca)
+y el subtítulo, un `<p>`, «Descubre qué partido está más cerca de tus ideas.».
+`scripts/prerender.mjs` exige un único h1 con ese texto. Ambas van centradas y su tamaño sale del ancho de la
 columna (`cqw`): la frase siempre en dos líneas equilibradas, el titular un poco
 mayor y sin partirse. Son ajustes visuales iterados con la persona propietaria,
 aún sujetos a revisión en distintos tamaños de pantalla. Hay reglas sucesivas de prueba en
@@ -129,9 +130,9 @@ landing.css: al consolidarlas, preservar el resultado de la cascada actual.
 
 Se retiró la leyenda de partidos debajo del cubo. En su lugar está el enlace
 «Realizar test político», con borde redondeado, hover y pulsación animada; lleva
-al selector mediante #elige-test. Encima, centrado entre los márgenes de la página,
-va el párrafo «Compara tus ideas con los programas de los partidos y sus votaciones
-en el Congreso.»; el botón queda abajo, al alcance del pulgar en móvil. Los controles
+al selector mediante #elige-test. Sin párrafo intermedio: en móvil la primera
+pantalla ocupa el alto visible, el cubo se centra en el hueco libre y el botón
+queda con su centro hacia el 83 % de la altura, al alcance del pulgar. Los controles
 restantes usan texto de mayor tamaño sin cajas. No se incorporó analítica.
 
 Validación antes del commit: `pnpm check` pasa. Las comprobaciones de render

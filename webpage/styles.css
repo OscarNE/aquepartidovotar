@@ -184,3 +184,6 @@ code { padding: 2px 5px; background: #ecece7; border-radius: 3px; font-family: u
 @media (max-width: 760px) {
   .quiz-controls > button, .result-actions > button { padding-inline: 0; }
 }
+
+/* Rounded corners belong to the coloured stickers (cube, logo); the interface is square. */
+.quiz-card, .mode-badge, .progress-track, .answer-score, code { border-radius: 0; }

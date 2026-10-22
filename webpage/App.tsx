@@ -89,13 +89,21 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
       </header>
 
       <main className="landing-main">
-        <div className="landing-intro">
-          <div className="landing-headline">
-            <p className="landing-kicker">¿A quién voto?</p>
-            <h1 className="landing-title">Descubre qué partido está más cerca de tus ideas.</h1>
+        {/* The first screen: on mobile it fills the viewport and leaves the button in the thumb zone. */}
+        <div className="landing-hero">
+          <div className="landing-intro">
+            {/* The h1 is the question people search for; the subtitle belongs to it. */}
+            <hgroup className="landing-headline">
+              <h1 className="landing-kicker">¿A quién voto?</h1>
+              <p className="landing-title">Descubre qué partido está más cerca de tus ideas.</p>
+            </hgroup>
           </div>
-
+          <div className="landing-visual">
+            <Cube />
+            <a className="start-test-link" href="#elige-test">Realizar test político</a>
+          </div>
         </div>
+
         <section id="elige-test" className="landing-copy" aria-label="Elige tu test">
 
           <div className="source-toggle" role="radiogroup" aria-label="Con qué comparar tus respuestas">
@@ -123,14 +131,6 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
             ))}
           </div>
         </section>
-
-        <div className="landing-visual">
-          <Cube />
-          <p className="landing-lede">
-            Compara tus ideas con los programas de los partidos y sus votaciones en el Congreso.
-          </p>
-          <a className="start-test-link" href="#elige-test">Realizar test político</a>
-        </div>
       </main>
 
       <footer className="landing-footer">

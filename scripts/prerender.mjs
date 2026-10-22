@@ -17,6 +17,9 @@ try {
   const html = template.replace(placeholder, () => `<div id="root">${markup}</div>`)
   // Fail the release if the landing content disappears from the initial HTML.
   assert.match(markup.replace(/<[^>]+>/g, ''), /Descubre qué partido está más cerca de tus ideas/)
+  const h1s = markup.match(/<h1[\s>][\s\S]*?<\/h1>/g) ?? []
+  assert.equal(h1s.length, 1, 'Expected exactly one h1')
+  assert.match(h1s[0].replace(/<[^>]+>/g, ''), /¿A quién voto\?/)
   assert.match(markup, /programas/)
   assert.match(markup, /Congreso/)
   const text = markup.replace(/<!--.*?-->/g, '')

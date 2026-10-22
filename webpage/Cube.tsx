@@ -159,7 +159,7 @@ export function Cube() {
       // The camera tilt is outermost, so the cube bobs vertically in the world.
       cubeEl.style.transform =
         `rotateX(${-28 + float * Math.sin(t * 0.5) * 4}deg) ` +
-        `translateY(${float * (Math.sin(t * 0.9) - 1) * 10}px) ` +
+        `translateY(${float * Math.sin(t * 0.9) * 10}px) ` + // bobs around its rest position, not above it
         `rotateY(${-38 + float * Math.sin(t * 0.3) * 14}deg)`
 
       if (!current && queue.length) {
