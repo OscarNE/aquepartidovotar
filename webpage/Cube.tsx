@@ -154,7 +154,8 @@ export function Cube() {
     const frame = (now: number) => {
       const t = now / 1000
       const float = reduceMotion ? 0 : 1
-      const unit = parseFloat(getComputedStyle(scene).getPropertyValue('--s'))
+      // The scene is 5 × --s wide; --s itself may be a min() the browser never resolves to px.
+      const unit = scene.clientWidth / 5
       // The camera tilt is outermost, so the cube bobs vertically in the world.
       cubeEl.style.transform =
         `rotateX(${-28 + float * Math.sin(t * 0.5) * 4}deg) ` +
