@@ -41,6 +41,30 @@ const LENGTH_COPY: Record<QuizLength, { title: string; minutes: string }> = {
   50: { title: 'Test completo', minutes: 'unos 15 minutos' },
 }
 
+// Real Decreto 806/2026 (BOE, 6 de octubre de 2026). TODO: retire the notice after the election.
+const ELECTION_DAY = new Date(Date.UTC(2026, 10, 29))
+const inSpanish = (options: Intl.DateTimeFormatOptions) =>
+  new Intl.DateTimeFormat('es', { ...options, timeZone: 'UTC' }).format(ELECTION_DAY)
+
+function ElectionNotice() {
+  return (
+    <p className="election-notice">
+      {/* Material Icons "event" (Apache 2.0), inlined: no request to Google's servers. */}
+      <svg className="calendar-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z" />
+      </svg>
+      <strong className="notice-label">Próximamente</strong>
+      <span>
+        Programas electorales{' '}
+        <time dateTime={ELECTION_DAY.toISOString().slice(0, 10)}>
+          {/* Spanish shorthand for election days: 23J, 29N. */}
+          {inSpanish({ day: 'numeric' })}{inSpanish({ month: 'long' })[0].toUpperCase()}
+        </time>
+      </span>
+    </p>
+  )
+}
+
 type QuizChoice = { test: TestId; length: QuizLength }
 type Theme = 'dark' | 'light'
 
@@ -73,6 +97,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
 
   return (
     <div className="landing" data-theme={theme}>
+      <ElectionNotice />
       <header className="landing-header">
         <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
         <div className="header-actions">
