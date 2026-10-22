@@ -3,18 +3,29 @@ import { useEffect, useMemo, useState } from 'react'
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 10 | 30 | 50
 
-export const TESTS: { id: TestId; title: string; shortTitle: string; description: string }[] = [
+// How the landing presents each test, in this order. Kept here so the landing does
+// not download both quiz files just to show them.
+export const TESTS: {
+  id: TestId
+  shortTitle: string
+  heading: string
+  pitch: string
+  // TODO: should come from metadata.test, so updating the data updates the landing.
+  period: string
+}[] = [
   {
     id: 'programas',
-    title: 'Según sus programas',
     shortTitle: 'Programas',
-    description: 'Lo que propone cada partido en su programa para las generales de 2023. Podemos no aparece: no tuvo programa propio.',
+    heading: 'Programas electorales',
+    pitch: 'Compara tus elecciones con las propuestas recogidas en los programas de cada partido.',
+    period: 'Programas de las generales de 2023',
   },
   {
     id: 'votaciones',
-    title: 'Según lo que han votado',
     shortTitle: 'Votaciones',
-    description: 'Lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).',
+    heading: 'Votaciones del Congreso',
+    pitch: 'Contrasta tus preferencias con las posiciones registradas en las votaciones parlamentarias.',
+    period: 'XV legislatura · 2023–2026',
   },
 ]
 

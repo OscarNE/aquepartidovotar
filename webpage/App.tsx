@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { Cube } from './Cube'
 import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
@@ -33,12 +34,6 @@ function Navigation() {
       )}
     </nav>
   </details>
-}
-
-const LENGTH_COPY: Record<QuizLength, { title: string; minutes: string }> = {
-  10: { title: 'Test rápido', minutes: 'unos 3 minutos' },
-  30: { title: 'Test medio', minutes: 'unos 9 minutos' },
-  50: { title: 'Test completo', minutes: 'unos 15 minutos' },
 }
 
 // Real Decreto 806/2026 (BOE, 6 de octubre de 2026). TODO: retire the notice after the election.
@@ -85,15 +80,15 @@ function useTheme() {
   const toggle = () => {
     const next = theme === 'dark' ? 'light' : 'dark'
     try { localStorage.setItem('theme', next) } catch { /* Storage may be disabled. */ }
-    setTheme(next)
+    // A brief cross-fade between themes where the browser supports it; instant otherwise.
+    if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) setTheme(next)
+    else document.startViewTransition(() => flushSync(() => setTheme(next)))
   }
   return [theme, toggle] as const
 }
 
 function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
-  const [test, setTest] = useState<TestId>('programas')
   const [theme, toggleTheme] = useTheme()
-  const selectedTest = TESTS.find((item) => item.id === test) ?? TESTS[0]
 
   return (
     <div className="landing" data-theme={theme}>
@@ -104,7 +99,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           <button className="theme-toggle" type="button" onClick={toggleTheme}
             aria-label={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}
             title={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <svg className="theme-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
                 : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
             </svg>
@@ -129,32 +124,29 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           </div>
         </div>
 
-        <section id="elige-test" className="landing-copy" aria-label="Elige tu test">
-
-          <div className="source-toggle" role="radiogroup" aria-label="Con qué comparar tus respuestas">
+        {/* Second screen: what each test compares against. Inverted, so it reads as a new chapter. */}
+        <section id="elige-test" className="test-sources inverted" aria-label="Los tests">
+          <div className="test-sources-lede">
+            <p><strong>Informarse no debería ser complicado.</strong></p>
+            <p>Organizamos los datos de fuentes oficiales para que puedas comparar y sacar tus propias conclusiones.</p>
+          </div>
+          <ol className="test-source-list">
             {TESTS.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                role="radio"
-                aria-checked={item.id === test}
-                onClick={() => setTest(item.id)}
-              >
-                {item.title}
-              </button>
+              <li key={item.id} className="test-source">
+                <h2>{item.heading}</h2>
+                <p>{item.pitch}</p>
+                <p className="test-source-period">{item.period}</p>
+                <div className="test-source-start" role="group" aria-labelledby={`start-${item.id}`}>
+                  <span id={`start-${item.id}`}>Hacer test de {item.shortTitle.toLowerCase()}</span>
+                  {QUIZ_LENGTHS.map((length) => (
+                    <button key={length} type="button" onClick={() => onStart({ test: item.id, length })}>
+                      <strong>{length}</strong> preguntas
+                    </button>
+                  ))}
+                </div>
+              </li>
             ))}
-          </div>
-          <p className="source-note">{selectedTest.description}</p>
-
-          <div className="length-list">
-            {QUIZ_LENGTHS.map((length) => (
-              <button key={length} type="button" onClick={() => onStart({ test, length })}>
-                <span>{LENGTH_COPY[length].title}</span>
-                <small>{length} preguntas · {LENGTH_COPY[length].minutes}</small>
-                <b aria-hidden="true">→</b>
-              </button>
-            ))}
-          </div>
+          </ol>
         </section>
       </main>
 
