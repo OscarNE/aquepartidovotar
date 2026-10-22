@@ -91,7 +91,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
       <main className="landing-main">
         <div className="landing-intro">
           <div className="landing-headline">
-            <p className="landing-kicker">Vota mejor.</p>
+            <p className="landing-kicker">¿A quién voto?</p>
             <h1 className="landing-title">Descubre qué partido está más cerca de tus ideas.</h1>
           </div>
 
@@ -126,10 +126,10 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
 
         <div className="landing-visual">
           <Cube />
-          <a className="start-test-link" href="#elige-test">Realizar test político</a>
           <p className="landing-lede">
-            Compara tus respuestas con lo que los partidos prometen y lo que votan en el Congreso.
+            Compara tus ideas con los programas de los partidos y sus votaciones en el Congreso.
           </p>
+          <a className="start-test-link" href="#elige-test">Realizar test político</a>
         </div>
       </main>
 

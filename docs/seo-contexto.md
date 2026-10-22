@@ -120,17 +120,18 @@ La marca de cabecera sigue siendo «Vota Mejor». Logo y favicon usan las cuatro
 piezas escalonadas (verde encima del azul, rosa debajo del rojo). Cabecera compacta,
 marca a la izquierda y tema sol/luna + hamburguesa animada a la derecha.
 
-La intro tiene «Vota mejor.» en negrita y la frase «Descubre qué partido está más
-cerca de tus ideas.». El bloque está centrado; la frase fluye sin saltos manuales,
-con justificación a ambos márgenes incluida la última línea, ancho del 72 % y
-máximo 19ch. Son ajustes visuales iterados con la persona propietaria, aún sujetos
-a revisión en distintos tamaños de pantalla. Hay reglas sucesivas de prueba en
+La intro tiene «¿A quién voto?» en negrita y la frase «Descubre qué partido está
+más cerca de tus ideas.». Ambas van centradas y su tamaño sale del ancho de la
+columna (`cqw`): la frase siempre en dos líneas equilibradas, el titular un poco
+mayor y sin partirse. Son ajustes visuales iterados con la persona propietaria,
+aún sujetos a revisión en distintos tamaños de pantalla. Hay reglas sucesivas de prueba en
 landing.css: al consolidarlas, preservar el resultado de la cascada actual.
 
 Se retiró la leyenda de partidos debajo del cubo. En su lugar está el enlace
 «Realizar test político», con borde redondeado, hover y pulsación animada; lleva
-al selector mediante #elige-test. El párrafo «Compara tus respuestas con lo que
-los partidos prometen y lo que votan en el Congreso.» está debajo. Los controles
+al selector mediante #elige-test. Encima, centrado entre los márgenes de la página,
+va el párrafo «Compara tus ideas con los programas de los partidos y sus votaciones
+en el Congreso.»; el botón queda abajo, al alcance del pulgar en móvil. Los controles
 restantes usan texto de mayor tamaño sin cajas. No se incorporó analítica.
 
 Validación antes del commit: `pnpm check` pasa. Las comprobaciones de render

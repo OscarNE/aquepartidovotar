@@ -358,18 +358,37 @@
   text-wrap: balance;
 }
 
+/* Centred and balanced in two lines: the longer one measures 9.48em, so 11em
+   per column leaves it at ~85% width, and 13em of width rules out one line.
+   Capped below the kicker so it stays the larger of the two.
+   TODO: 9.48em is measured from this exact sentence; rewording it means
+   re-measuring here and in .landing-visual .landing-lede (or deriving both). */
+.landing-headline { container-type: inline-size; }
 .landing-intro .landing-headline .landing-title {
-  text-align: justify;
-  text-align-last: justify;
-}
-
-.landing-intro .landing-headline .landing-title {
+  font-size: min(52px, 100cqw / 11);
   width: 100%;
-  max-width: none;
+  max-width: 13em;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
 }
 
-.landing-intro .landing-headline .landing-title {
-  width: 72%;
-  max-width: 19ch;
-  margin-inline: auto;
+/* The kicker never wraps (5.76em): sized from the column like the subtitle, a touch larger. */
+.landing-headline .landing-kicker {
+  font-size: min(54px, 100cqw / 10.5);
+  margin-bottom: .4em; /* room before the subtitle, scaled with the type */
+}
+
+/* A little more room between the header and the headline. */
+.landing-intro { padding-top: clamp(42px, 4vw, 50px); }
+
+/* The note above the button: centred under the subtitle, and closer to the text colour. */
+.landing-visual .landing-lede {
+  /* As wide as the subtitle above: its longer line is 9.48em in 11em of column.
+     TODO: copied from the subtitle's measurement, not derived from it. */
+  width: calc(100% * 9.48 / 11); max-width: none;
+  text-align: justify; text-align-last: center;
+  hyphens: auto; /* Spanish breaks from lang="es"; Chrome downloads the dictionary on first use */
+  color: color-mix(in srgb, var(--fg) 80%, var(--bg));
+  font-size: clamp(20px, 1.8vw, 22px);
 }
