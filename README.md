@@ -55,6 +55,8 @@ Detalle en [docs/data-architecture.md](docs/data-architecture.md).
 La arquitectura propuesta, la recogida opcional de respuestas y las prioridades de
 privacidad y metodología se resumen en
 [Investigación de infraestructura](docs/infrastructure-research.md).
+Antes de activar la recogida, leer [protección de datos](docs/proteccion-datos.md):
+el consentimiento no basta para tratar datos de ideología en España.
 
 La aplicación AWS CDK en TypeScript está en [`infra/`](infra/README.md), con stacks
 separados de frontend y backend, cuenta y región configurables. El consumidor
