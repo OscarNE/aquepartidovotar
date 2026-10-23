@@ -1,7 +1,9 @@
 /* The landing: black or white, and the only colour is the parties'. */
-/* .inverted takes the other theme's palette. */
+/* .inverted takes the other theme's palette with the light theme. With the dark one it
+   stays dark, never white: another black, a little lifted, sets it apart. */
 .landing, .landing[data-theme="light"] .inverted { --bg: #000; --fg: #fff; --muted: #9a9a9a; --line: #333; --cube-body: #0a0a0a; }
-.landing[data-theme="light"], .landing[data-theme="dark"] .inverted { --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4; --cube-body: #fff; }
+.landing[data-theme="light"] { --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4; --cube-body: #fff; }
+.landing[data-theme="dark"] .inverted { --bg: #161616; --fg: #fff; --muted: #a3a3a3; --line: #383838; --cube-body: #0a0a0a; }
 .landing {
   min-height: 100vh; min-height: 100dvh;
   display: grid; grid-template-rows: auto 1fr auto;
@@ -435,6 +437,9 @@
 }
 .calendar-icon { width: 1.5em; height: 1.5em; flex-shrink: 0; fill: currentColor; }
 .notice-label { font-size: .8em; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; color: var(--bg); }
+/* With the dark theme, the lifted black of .inverted instead of white. */
+.landing[data-theme="dark"] .election-notice { background: #161616; color: color-mix(in srgb, var(--fg) 75%, var(--bg)); }
+.landing[data-theme="dark"] .notice-label { color: var(--fg); }
 
 /* Theme switch: the page cross-fades (view transition) and the new icon turns in. */
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
