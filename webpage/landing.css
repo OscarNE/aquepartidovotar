@@ -625,3 +625,68 @@
 .method-sources small { display: block; color: var(--muted); font-size: 14px; }
 .method-more summary { cursor: pointer; font-weight: 700; padding: 8px 0 12px; }
 .method a { color: var(--fg); text-underline-offset: 3px; }
+
+/* Under the methodology, party cubes roll by on a floor seen in perspective, with the
+   brand written on it, faintly (RollingCubes.tsx). Each lane crosses the floor; inside
+   it the cube rises as it tips over an edge and comes down as it lands, once per quarter
+   turn, while it turns about the axis that rolls it forward. --w (the floor's width) and
+   --trip come from JS, so a cube moves one side per quarter turn and never slides. */
+.rolling-cubes {
+  --w: 1400px;
+  position: relative; height: clamp(220px, 34vw, 380px); margin-top: clamp(40px, 8vw, 96px);
+  /* Clipped only at the sides, where the floor runs on: a cube at the back may rise above the band. */
+  overflow-x: clip; overflow-y: visible;
+  perspective: 900px; perspective-origin: 50% -30%;
+}
+.rolling-floor {
+  position: absolute; left: -25%; right: -25%; bottom: 0; height: clamp(520px, 70vw, 900px);
+  transform-origin: 50% 100%; transform: rotateX(74deg); transform-style: preserve-3d;
+  container-type: inline-size;
+}
+.rolling-word {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: .25em; margin: 0;
+  color: color-mix(in srgb, var(--fg) 20%, var(--bg)); font-size: max(8cqw, 52px);
+  font-weight: 800; letter-spacing: -.05em; line-height: 1; white-space: nowrap; user-select: none;
+}
+/* The logo as faint as the words: drawn on the floor, not shown off. */
+.rolling-word img { width: 1.1em; height: 1.1em; filter: grayscale(1); opacity: .3; }
+.rolling-lane {
+  --trip: 20s;
+  position: absolute; left: 0; top: calc(var(--depth) * 100%);
+  width: var(--s); height: var(--s);
+  transform: translateX(calc(var(--at) * var(--w))); transform-style: preserve-3d;
+}
+.rolling-shadow {
+  position: absolute; inset: -12%; border-radius: 30%; transform: translateZ(1px);
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--fg) 16%, transparent), transparent);
+}
+.rolling-lift { width: 100%; height: 100%; transform: translateZ(calc(var(--s) / 2)); transform-style: preserve-3d; }
+.rolling-cube { width: 100%; height: 100%; transform-style: preserve-3d; }
+/* Only the faces turned towards you: through the gaps at the rounded edges, the back
+   faces would show as slivers of colour. */
+.rolling-cube i { position: absolute; inset: 0; background: var(--cube-body); backface-visibility: hidden; }
+/* Proportioned like a piece of the hero's cube (.face): the colour 12% in from the edge. */
+.rolling-cube i::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--s) * .08); background: var(--c); }
+.rolling-cube i:nth-child(1) { transform: translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+@media (prefers-reduced-motion: no-preference) {
+  .rolling-lane { animation: rolling-trip var(--trip) linear infinite; animation-delay: calc(var(--trip) * var(--at) * -1); }
+  .rolling-lift { animation: rolling-lift var(--turn) infinite; animation-delay: calc(var(--trip) * var(--at) * -1); }
+  .rolling-cube { animation: rolling-turn calc(var(--turn) * 4) linear infinite; animation-delay: calc(var(--trip) * var(--at) * -1); }
+}
+@keyframes rolling-trip {
+  from { transform: translateX(calc(var(--s) * -2)); }
+  to { transform: translateX(calc(var(--w) + var(--s))); }
+}
+/* Tipping over an edge, the centre rises (√2 − 1) / 2 of a side, then comes down. */
+@keyframes rolling-lift {
+  0% { transform: translateZ(calc(var(--s) / 2)); animation-timing-function: cubic-bezier(.3, .6, .6, 1); }
+  50% { transform: translateZ(calc(var(--s) * .707)); animation-timing-function: cubic-bezier(.4, 0, .7, .4); }
+  100% { transform: translateZ(calc(var(--s) / 2)); }
+}
+/* Rolling towards +x on a floor whose up is +z: a turn about y. */
+@keyframes rolling-turn { to { transform: rotateY(360deg); } }

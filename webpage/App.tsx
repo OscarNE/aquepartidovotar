@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { Cube } from './Cube'
 import { DESIGNER, LEGAL } from './legal'
+import { RollingCubes } from './RollingCubes'
 import { StickerCloud, StickerSlots } from './Stickers'
 import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
@@ -309,6 +310,8 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
             <a className="start-test-link landing-method-link" href={pageHref('/dist/metodologia/index.html')}>Metodología<Arrow /></a>
           </div>
         </section>
+
+        <RollingCubes />
       </main>
 
       <SiteFooter />
