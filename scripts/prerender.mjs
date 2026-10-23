@@ -28,6 +28,15 @@ try {
   assert.match(text, /50 preguntas/)
   assert.match(html, /rel="canonical" href="https:\/\/aquepartidovotar.es\/"/)
   await writeFile('dist/index.html', html)
+  // The test page: the same template and bundle, prerendered as the test page.
+  const testMarkup = render('test')
+  assert.match(testMarkup.replace(/<[^>]+>/g, ''), /¿Cuánto tiempo tienes?/)
+  assert.equal((testMarkup.match(/<h1[\s>]/g) ?? []).length, 1, 'Expected one h1 in the test page')
+  await mkdir('dist/test', { recursive: true })
+  await writeFile('dist/test/index.html', template
+    .replace(placeholder, () => `<div id="root">${testMarkup}</div>`)
+    .replace(/<title>[^<]*<\/title>/, '<title>Haz el test | ¿A qué partido votar?</title>')
+    .replaceAll('https://aquepartidovotar.es/"', 'https://aquepartidovotar.es/test/"'))
   const sketch = await renderSketch()
   const css = await readFile('webpage/seo-sketch.css', 'utf8')
   await mkdir('dist/boceto-seo', { recursive: true })

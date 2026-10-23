@@ -18,7 +18,8 @@ export function Brand() {
 }
 
 const NAV_ITEMS = [
-  ['Test político', '/'],
+  ['Inicio', '/'],
+  ['Test político', '/test/index.html'],
   ['Programas electorales', '/dist/boceto-seo/index.html#programas'],
   ['Votaciones del Congreso', '/dist/boceto-seo/index.html#votaciones'],
   ['Vivienda', '/dist/boceto-seo/index.html#vivienda'],
@@ -225,6 +226,107 @@ function useReveal() {
   return ref
 }
 
+// The header of the pages with the app (landing, test): brand, theme switch and menu.
+// Hidden while scrolling down where `hidden` says so.
+function SiteHeader({ current, theme, onToggleTheme, hidden }: {
+  current: string
+  theme: Theme
+  onToggleTheme: () => void
+  hidden?: boolean
+}) {
+  return (
+    <header className="landing-header" data-hidden={hidden || undefined}>
+      <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
+      <div className="header-actions">
+        <button className="theme-toggle" type="button" onClick={onToggleTheme}
+          aria-label={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}
+          title={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}>
+          <svg className="theme-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
+              : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
+          </svg>
+        </button>
+        <Navigation current={current} />
+      </div>
+    </header>
+  )
+}
+
+// The two tests, each with its stickers, pitch, lengths and period: on the landing
+// (where the stickers sort themselves into the rows) and on the test page.
+function TestList({ onStart }: { onStart: (choice: QuizChoice) => void }) {
+  return (
+    <ol className="test-source-list">
+      {TESTS.map((item, index) => (
+        <li key={item.id} className="test-source">
+          {/* The number (CSS counter) and the parties' stickers, on one line. */}
+          <div className="test-source-head"><StickerSlots test={index} /></div>
+          <h2>{item.heading}</h2>
+          {/* Unfolds as the test scrolls in (Stickers.tsx); the inner box is what clips. */}
+          <div className="test-source-details">
+            <div>
+              <p>{item.pitch}</p>
+              <div className="test-source-start" role="group" aria-labelledby={`start-${item.id}`}>
+                <span id={`start-${item.id}`}>Hacer test de {item.shortTitle.toLowerCase()}</span>
+                {QUIZ_LENGTHS.map((length) => (
+                  <button key={length} type="button" onClick={() => onStart({ test: item.id, length })}>
+                    <strong>{length}</strong> preguntas
+                  </button>
+                ))}
+              </div>
+              <p className="test-source-period">{item.period}</p>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+// The test page, where «Realizar test político» leads: one test (the programs) in two
+// lengths. What each length is goes up top, in the room there is; the two buttons, only
+// the length in them, side by side down where the thumb reaches. Then the test itself,
+// on the same page.
+const MODES: { length: QuizLength; title: string; time: string; text: string }[] = [
+  // The times are a rough estimate: about half a minute a question.
+  { length: 20, title: 'Rápido', time: '~10 min', text: 'Una pregunta de cada tema: lo esencial para un primer resultado.' },
+  { length: 50, title: 'Completo', time: '~25 min', text: 'Más preguntas de cada tema, para afinar el resultado.' },
+]
+
+function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
+  const [theme, toggleTheme] = useTheme()
+  const test = TESTS.find((item) => item.id === 'programas')!
+  return (
+    <div className="landing test-page" data-theme={theme}>
+      <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />
+      <main className="test-modes">
+        <hgroup>
+          <h1>¿Cuánto tiempo tienes?</h1>
+          <p>Dos modos, las mismas fuentes. Tú eliges la profundidad.</p>
+        </hgroup>
+        <dl className="test-modes-info">
+          {MODES.map((mode) => (
+            <div key={mode.length}>
+              <dt><strong>{mode.title}</strong> · {mode.length} preguntas · {mode.time}</dt>
+              <dd>{mode.text}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="test-modes-source">{test.period}</p>
+        <div className="test-modes-start" role="group" aria-label="Elige cuántas preguntas">
+          {MODES.map((mode) => (
+            <button key={mode.length} type="button" onClick={() => onStart({ test: test.id, length: mode.length })}>
+              {/* The key's top, on its base (landing.css): a computer key. */}
+              <span className="keycap"><strong>{mode.length}</strong> preguntas</span>
+            </button>
+          ))}
+        </div>
+      </main>
+      <SiteFooter />
+    </div>
+  )
+}
+
 function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const [theme, toggleTheme] = useTheme()
   const headerHidden = useHeaderHidden()
@@ -233,20 +335,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   return (
     <div ref={revealRef} className="landing" data-theme={theme}>
       <ElectionNotice />
-      <header className="landing-header" data-hidden={headerHidden || undefined}>
-        <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
-        <div className="header-actions">
-          <button className="theme-toggle" type="button" onClick={toggleTheme}
-            aria-label={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}
-            title={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}>
-            <svg className="theme-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
-                : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
-            </svg>
-          </button>
-          <Navigation current="/" />
-        </div>
-      </header>
+      <SiteHeader current="/" theme={theme} onToggleTheme={toggleTheme} hidden={headerHidden} />
 
       <main className="landing-main">
         {/* The first screen: on mobile it fills the viewport and leaves the button in the thumb zone. */}
@@ -262,7 +351,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           <div className="landing-visual">
             <Cube />
             {/* Wrapped: the fade-in must not take over the button's own animations. */}
-            <div className="landing-cta"><a className="start-test-link" href="#elige-test">Realizar test político</a></div>
+            <div className="landing-cta"><a className="start-test-link" href={TEST_PAGE}>Realizar test político</a></div>
           </div>
         </div>
 
@@ -273,30 +362,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
             <p data-reveal>Organizamos los datos de fuentes oficiales para que puedas comparar y sacar tus propias conclusiones.</p>
           </div>
           <StickerCloud />
-          <ol className="test-source-list">
-            {TESTS.map((item, index) => (
-              <li key={item.id} className="test-source">
-                {/* The number (CSS counter) and the parties' stickers, on one line. */}
-                <div className="test-source-head"><StickerSlots test={index} /></div>
-                <h2>{item.heading}</h2>
-                {/* Unfolds as the test scrolls in (Stickers.tsx); the inner box is what clips. */}
-                <div className="test-source-details">
-                  <div>
-                    <p>{item.pitch}</p>
-                    <div className="test-source-start" role="group" aria-labelledby={`start-${item.id}`}>
-                      <span id={`start-${item.id}`}>Hacer test de {item.shortTitle.toLowerCase()}</span>
-                      {QUIZ_LENGTHS.map((length) => (
-                        <button key={length} type="button" onClick={() => onStart({ test: item.id, length })}>
-                          <strong>{length}</strong> preguntas
-                        </button>
-                      ))}
-                    </div>
-                    <p className="test-source-period">{item.period}</p>
-                  </div>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <TestList onStart={onStart} />
         </section>
 
         {/* A glimpse of the method, pointing to the page that explains it in full. */}
@@ -319,8 +385,42 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   )
 }
 
-export function App() {
+// The test page's address. Not a clean route yet (see pageHref): the dev server falls
+// back to index.html for it, the published site has the file at that path.
+export const TEST_PAGE = '/test/index.html'
+export type Page = 'landing' | 'test'
+
+// Pressing a button should feel like pressing a key (landing.css): it stays down at
+// least PRESS_MS, even on a quick tap where :active would barely show, and phones that
+// can give the lightest buzz. The test starts once the button is back up.
+const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button'
+const PRESS_MS = 110
+function usePressFeel() {
+  useEffect(() => {
+    const down = (event: PointerEvent) => {
+      const button = (event.target as Element).closest<HTMLElement>(PRESS_SELECTOR)
+      if (!button) return
+      const at = performance.now()
+      button.setAttribute('data-pressed', '')
+      if (event.pointerType === 'touch') navigator.vibrate?.(8)
+      const up = () => {
+        removeEventListener('pointerup', up)
+        removeEventListener('pointercancel', up)
+        setTimeout(() => button.removeAttribute('data-pressed'), Math.max(0, PRESS_MS - (performance.now() - at)))
+      }
+      addEventListener('pointerup', up)
+      addEventListener('pointercancel', up)
+    }
+    addEventListener('pointerdown', down)
+    return () => removeEventListener('pointerdown', down)
+  }, [])
+}
+
+export function App({ page = 'landing' }: { page?: Page }) {
   const [choice, setChoice] = useState<QuizChoice | null>(null)
+  // The test starts when the pressed button has come back up, so the press is felt.
+  const startTest = (next: QuizChoice) => setTimeout(() => setChoice(next), PRESS_MS + 60)
+  usePressFeel()
 
   if (choice) {
     const test = TESTS.find((item) => item.id === choice.test) ?? TESTS[0]
@@ -346,6 +446,6 @@ export function App() {
     )
   }
 
-  return <Landing onStart={setChoice} />
+  return page === 'test' ? <TestPage onStart={startTest} /> : <Landing onStart={startTest} />
 }
 

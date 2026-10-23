@@ -175,6 +175,10 @@ claro y gris oscuro con el oscuro; nunca blanco.
   especial del RGPD, y la información debe darse antes de la recogida.
 - **Indexación.** Las seis páginas llevan `noindex, nofollow`. Quitarlo cuando estén
   revisadas, y añadirlas a un sitemap.
+- **Página del test.** `/test/index.html` (`TEST_PAGE` en App.tsx): el mismo bundle que la
+  portada, prerenderizado como `TestPage` (`render('test')` en prerender.mjs); `main.tsx`
+  elige la página por la ruta. Allí se elige test y longitud y el test se hace en la misma
+  página. En desarrollo la sirve el fallback de Vite a `index.html`.
 - **Rutas limpias.** `/metodologia/` etc. necesitan reescritura en CloudFront a
   `index.html` (`defaultRootObject` solo resuelve la raíz). Los enlaces usan `pageHref`
   (`/dist/…` en desarrollo, `/…` en producción).

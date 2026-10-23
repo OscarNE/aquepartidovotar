@@ -1,11 +1,11 @@
 import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
-import { App } from './App'
+import { App, type Page } from './App'
 import type { TestStats } from './Methodology'
 import type { SourceList } from './Pages'
 
-export function render() {
-  return renderToString(<StrictMode><App /></StrictMode>)
+export function render(page: Page = 'landing') {
+  return renderToString(<StrictMode><App page={page} /></StrictMode>)
 }
 
 export async function renderSketch() {
