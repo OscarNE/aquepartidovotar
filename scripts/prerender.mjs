@@ -9,7 +9,7 @@ const server = await createServer({
   appType: 'custom',
 })
 try {
-  const { render, renderSketch } = await server.ssrLoadModule('/webpage/prerender.tsx')
+  const { render, renderSketch, renderPages } = await server.ssrLoadModule('/webpage/prerender.tsx')
   const markup = render()
   const template = await readFile('dist/index.html', 'utf8')
   const placeholder = '<div id="root"></div>'
@@ -35,6 +35,25 @@ try {
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>Boceto SEO | ¿A qué partido votar?</title>
 <style>${css}</style></head><body>${sketch}</body></html>`)
+  // The other pages: static HTML with the site's stylesheet and no script. Drafts until
+  // reviewed (the legal ones still carry placeholder data), so not indexed yet.
+  // Relative, so it also works from dist/ on the dev server.
+  const styles = (template.match(/<link rel="stylesheet"[^>]*>/g) ?? []).map((link) => link.replace('href="/assets/', 'href="../assets/'))
+  assert.ok(styles.length, 'Expected the stylesheet link in the template')
+  for (const page of await renderPages()) {
+    assert.equal((page.markup.match(/<h1[\s>]/g) ?? []).length, 1, `Expected one h1 in ${page.dir}`)
+    await mkdir(`dist/${page.dir}`, { recursive: true })
+    await writeFile(`dist/${page.dir}/index.html`, `<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>${page.title} | ¿A qué partido votar?</title>
+<meta name="description" content="${page.description}">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+${styles.join('\n')}</head><body>${page.markup}</body></html>`)
+  }
+  // The legal data are placeholders until someone fills them in: say so on every build.
+  const { LEGAL, PLACEHOLDER } = await server.ssrLoadModule('/webpage/legal.ts')
+  const pending = Object.entries(LEGAL).filter(([, value]) => PLACEHOLDER.test(value)).map(([key]) => key)
+  if (pending.length) console.warn(`Aviso: datos legales de prueba sin sustituir (webpage/legal.ts): ${pending.join(', ')}.`)
   console.log('Prerendered landing content and verified initial HTML.')
 } finally {
   await server.close()

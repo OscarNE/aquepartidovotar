@@ -13,9 +13,8 @@
 .landing button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 .landing button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
 
-.landing-header, .landing-footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px var(--page-x); font-size: 15px; }
+.landing-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px var(--page-x); font-size: 15px; }
 .theme-toggle { text-decoration: none; }
-.landing-footer { color: var(--muted); font-size: 14px; }
 
 .landing-main { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 4vw; padding: 0 var(--page-x); }
 .landing-title { margin: 0 0 22px; font-size: clamp(32px, min(4.5vw, 7vh), 72px); line-height: .95; letter-spacing: -.045em; font-weight: 700; }
@@ -38,7 +37,6 @@
   .landing-main { grid-template-columns: 1fr; gap: 0; }
   /* The scene is 5 × --s: never wider than the column nor taller than the screen allows. */
   .cube-figure { --s: min(48px, (100vw - 2 * var(--page-x)) / 5, 6.5dvh); order: -1; gap: 20px; padding-top: 8px; }
-  .landing-footer { flex-direction: column; align-items: start; gap: 6px; }
 }
 
 /* The small cube uses white seams on both backgrounds. */
@@ -97,7 +95,7 @@
 
 /* Large, quiet sans-serif navigation, following the visual reference. */
 .site-navigation nav a { display: flex; align-items: baseline; gap: 10px; padding: 10px 0; color: var(--muted); }
-.site-navigation nav a:first-child { color: var(--fg); }
+.site-navigation nav a[aria-current="page"] { color: var(--fg); }
 .site-navigation nav small { flex-shrink: 0; letter-spacing: 0; }
 @media (hover: hover) { .site-navigation nav a:hover { color: var(--fg); } }
 
@@ -371,7 +369,7 @@
 /* Second screen: the two tests, on the inverted palette, as an editorial spread. */
 .test-sources {
   /* Content at most 1100px wide, left-aligned within it. */
-  padding: clamp(96px, 14vw, 176px) max(var(--page-x), (100% - 1100px) / 2) clamp(64px, 10vw, 128px);
+  padding: var(--section-top) max(var(--page-x), (100% - 1100px) / 2) clamp(64px, 10vw, 128px);
   color: var(--fg); background: var(--bg);
 }
 .test-sources-lede {
@@ -384,7 +382,9 @@
 }
 .test-sources-lede p { margin: 0; }
 .test-sources-lede p + p { margin-top: .5em; }
-.test-sources-lede p:first-child { font-size: 1.12em; } /* the statement, a touch above the rest */
+/* The size of the section statements: this one and the method's title share it. */
+.landing { --statement: calc(1.25 * clamp(24px, 3.6vw, 44px)); --section-top: clamp(96px, 14vw, 176px); /* room above each section */ }
+.test-sources-lede p:first-child { font-size: var(--statement); } /* 1.25 times the paragraph under it */
 .test-sources-lede strong { font-weight: 700; }
 .test-source-details p:not(.test-source-period) { max-width: 38ch; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
 .test-source-list {
@@ -476,11 +476,152 @@
 .sticker-cloud { position: relative; }
 .sticker-cloud i { position: absolute; top: 0; left: 0; width: var(--sz); height: var(--sz); border-radius: calc(var(--sz) * .14); }
 
-/* While sorting, the statement and the cloud fade in as they come on screen
-   (data-shown, Stickers.tsx), one after another. */
-.test-sources[data-sorting] [data-reveal] { transition: opacity .8s ease, transform .8s ease; }
-.test-sources[data-sorting] [data-reveal]:not([data-shown]) { opacity: 0; transform: translateY(24px); }
-.test-sources[data-sorting] .test-sources-lede p + p { transition-delay: .2s; }
-.test-sources[data-sorting] .sticker-cloud[data-reveal] { transition-delay: .4s; }
+/* The first screen fades in on load, as the rest does on scroll: the question, the
+   subtitle, then the button; the cube is there from the start. Pure CSS, so it needs no
+   JavaScript and the prerendered text never flashes. */
+@keyframes landing-in { from { opacity: 0; transform: translateY(24px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .landing-headline > *, .landing-cta { animation: landing-in 1s cubic-bezier(.2, .6, .2, 1) both; }
+  .landing-headline > :first-child { animation-delay: .1s; }
+  .landing-headline > :nth-child(2) { animation-delay: .45s; }
+  .landing-cta { animation-delay: .8s; }
+}
+
+/* Fading in as they come on screen (data-reveal; useReveal in App.tsx), one after
+   another within each section. */
+.landing[data-reveals] [data-reveal] { transition: opacity .8s ease, transform .8s ease; }
+.landing[data-reveals] [data-reveal]:not([data-shown]) { opacity: 0; transform: translateY(24px); }
+.landing[data-reveals] [data-reveal] + [data-reveal] { transition-delay: .2s; }
+.landing[data-reveals] [data-reveal] + [data-reveal] + [data-reveal] { transition-delay: .4s; }
+.landing[data-reveals] .test-sources-lede + .sticker-cloud[data-reveal] { transition-delay: .4s; }
 .test-sources[data-sorting] .sticker-slots i { transition: opacity .8s ease .4s; } /* with the cloud */
 .test-source-list[data-measuring], .test-source-list[data-measuring] * { transition: none !important; } /* measuring the unfolded size (Stickers.tsx) */
+
+/* A glimpse of the method after the tests, linking to the methodology page.
+   Mobile first: one column; wider screens only get more room. */
+.landing-method { padding: var(--section-top) max(var(--page-x), (100% - 1100px) / 2) clamp(56px, 10vw, 112px); }
+.landing-method h2 {
+  margin: 0 0 16px; max-width: 18ch; font-family: Georgia, 'Times New Roman', serif;
+  font-size: var(--statement); font-weight: 700; line-height: 1.15; letter-spacing: -.03em;
+}
+.landing-method p { margin: 0 0 24px; max-width: 38ch; font-size: 17px; line-height: 1.55; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+/* The link is a .start-test-link, like the hero's button: same box and same response
+   to hover and press; only the arrow is its own. */
+/* The arrow pulls away from the words when the link is pressed (or hovered). */
+.arrow { width: 1.15em; height: 1.15em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: square; transition: transform .25s cubic-bezier(.3, 0, .2, 1); }
+.landing-method-link:active .arrow { transform: translateX(8px); }
+@media (hover: hover) { .landing-method-link:hover .arrow { transform: translateX(8px); } }
+
+/* The methodology page: static HTML (prerender.mjs), with the landing's header and footer.
+   Mobile first: a single readable column. */
+.method-page { grid-template-rows: auto 1fr auto; }
+.method { padding: 40px var(--page-x) 72px; max-width: calc(68ch + 2 * var(--page-x)); }
+.method-kicker { margin: 0 0 12px; color: var(--muted); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; }
+.method h1 {
+  margin: 0 0 16px; font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(34px, 6vw, 56px); font-weight: 700; line-height: 1.08; letter-spacing: -.035em;
+}
+.method-lede { margin: 0 0 8px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(20px, 2.6vw, 26px); line-height: 1.35; }
+.method section { padding-top: clamp(36px, 6vw, 56px); }
+.method h2 {
+  margin: 0 0 14px; font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(25px, 3.4vw, 34px); font-weight: 700; line-height: 1.15; letter-spacing: -.03em;
+}
+.method h3 { margin: 24px 0 8px; font-size: 18px; font-weight: 750; }
+.method p, .method li { font-size: 17px; line-height: 1.6; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+.method p { margin: 0 0 14px; }
+.method ul { margin: 0 0 14px; padding-left: 1.2em; }
+.method-table { border-collapse: collapse; margin: 4px 0 18px; font-size: 16px; }
+.method-table th { padding: 6px 16px 6px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 20px; text-align: right; white-space: nowrap; }
+.method-table td { padding: 6px 0; line-height: 1.4; }
+.method-table tr + tr { border-top: 1px solid var(--line); }
+.method > .landing-method-link { margin-top: 40px; }
+
+/* The footer. Never white: black with the light theme, a dark grey with the dark one,
+   so it still stands apart from the page. Mobile first: everything stacked; from 1000px
+   the top part in three columns split by lines, and the bar and small print side by side. */
+.site-footer {
+  --bg: #000; --fg: #fff; --muted: #9a9a9a; --line: #2e2e2e; --card: #121212;
+  padding: clamp(56px, 8vw, 96px) var(--page-x) 32px;
+  background: var(--bg); color: var(--fg); font-size: 15px;
+}
+.landing[data-theme="dark"] .site-footer { --bg: #1a1a1a; --muted: #a3a3a3; --line: #383838; --card: #242424; }
+.site-footer p { margin: 0; }
+.site-footer a { color: var(--fg); }
+.site-footer a:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+.site-footer h2 { margin: 0 0 20px; font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+
+.site-footer-main { display: grid; gap: 40px; }
+/* Stacked, each part is split from the next by a line; side by side, by a vertical one. */
+.site-footer-main > * + * { padding-top: 40px; border-top: 1px solid var(--line); }
+.site-footer-about { display: grid; gap: 12px; justify-items: start; align-content: start; }
+.site-footer-brand { text-decoration: none; }
+.site-footer-brand .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; letter-spacing: -.03em; }
+.site-footer-brand .brand-logo { width: 30px; height: 30px; }
+.site-footer-about { max-width: 34ch; }
+.site-footer-about .site-footer-brand { margin-bottom: 4px; }
+.site-footer-about p { color: var(--muted); font-size: 18px; line-height: 1.55; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+
+.site-footer-explore ul, .site-footer-contact ul { margin: 0; padding: 0; list-style: none; }
+.site-footer-explore a {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 17px; text-decoration: none;
+}
+.site-footer-explore li:last-child a { border-bottom: 0; } /* the section line follows */
+.site-footer-explore .arrow { width: 16px; height: 16px; color: var(--muted); }
+@media (hover: hover) { .site-footer-explore a:hover .arrow { color: var(--fg); transform: translateX(6px); } }
+.site-footer-explore a:active .arrow { transform: translateX(6px); }
+
+.site-footer-contact ul { display: grid; gap: 10px; }
+.site-footer-contact li {
+  display: flex; align-items: center; gap: 14px; padding: 16px 18px;
+  border-radius: 14px; background: var(--card); font-size: 16px; overflow-wrap: anywhere;
+}
+.site-footer-contact li a { text-decoration: none; }
+.site-footer-contact li a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.site-footer-icon { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.site-footer-bar {
+  display: grid; gap: 16px; margin-top: clamp(56px, 8vw, 88px); padding: 28px 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--muted);
+}
+.site-footer-bar strong { color: var(--fg); }
+.site-footer-bar nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.site-footer-bar nav a { color: var(--muted); font-weight: 600; text-decoration: none; }
+.site-footer-bar nav a:hover { color: var(--fg); }
+
+.site-footer-fine { display: grid; grid-template-columns: auto 1fr; gap: 20px; padding-top: 28px; align-items: start; }
+.site-footer-fine img { width: 96px; height: 96px; }
+.site-footer-fine > div { display: grid; gap: 8px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.site-footer-fine strong { color: var(--fg); }
+.site-footer-author { grid-column: 1 / -1; display: grid; gap: 12px; }
+.site-footer-author nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; font-size: 15px; font-weight: 700; }
+.site-footer-author nav > a { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+.site-footer-author nav > a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.site-footer-out { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; }
+.site-footer-copy { color: var(--muted); font-size: 13px; }
+
+@media (min-width: 1000px) {
+  .site-footer-main { grid-template-columns: 1.15fr 1fr 1fr; gap: 0; }
+  .site-footer-main > * { padding: 0 clamp(32px, 4vw, 64px); }
+  .site-footer-main > :first-child { padding-left: 0; }
+  .site-footer-main > :last-child { padding-right: 0; }
+  .site-footer-main > * + * { padding-top: 0; border-top: 0; border-left: 1px solid var(--line); }
+  .site-footer-explore a:first-child { padding-top: 4px; }
+  .site-footer-bar { grid-template-columns: 1fr auto; align-items: center; border-bottom: 0; }
+  .site-footer-fine { grid-template-columns: auto 1fr auto; padding-top: 32px; align-items: center; }
+  .site-footer-fine img { width: 132px; height: 132px; }
+  .site-footer-fine > div { max-width: 62ch; }
+  .site-footer-author { grid-column: auto; justify-items: end; }
+}
+
+/* The other static pages share the methodology's column. */
+.method-facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; margin: 0 0 14px; font-size: 17px; line-height: 1.5; }
+.method-facts dt { font-weight: 700; }
+.method-facts dd { margin: 0; }
+.method .method-sources { margin: 0 0 14px; padding-left: 0; list-style: none; }
+.method .method-sources li { padding: 10px 0; border-top: 1px solid var(--line); text-align: left; hyphens: manual; line-height: 1.45; overflow-wrap: anywhere; }
+.method-sources li strong { display: block; }
+.method-sources small { display: block; color: var(--muted); font-size: 14px; }
+.method-more summary { cursor: pointer; font-weight: 700; padding: 8px 0 12px; }
+.method a { color: var(--fg); text-underline-offset: 3px; }

@@ -38,7 +38,7 @@ const randomSpot = (): Spot => ({
 })
 
 // The room under the statement where the stickers of every test float about, mixed up,
-// fading in after the statement (which this also fades in as it comes on screen),
+// fading in after the statement (data-reveal, see useReveal in App.tsx),
 // with one more of each colour that stays there for good, so the room never empties.
 // As the tests scroll in they show up folded (title only); then their stickers fly home
 // to their rows, one after another, at a fixed pace that no longer depends on the
@@ -157,16 +157,6 @@ export function StickerCloud() {
       landed = allHome
     }
 
-    // The statement and the cloud fade in as they come on screen, and stay.
-    const reveal = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue
-        entry.target.setAttribute('data-shown', '')
-        reveal.unobserve(entry.target)
-      }
-    }, { rootMargin: '0px 0px -15% 0px' })
-    section.querySelectorAll('[data-reveal]').forEach((el) => reveal.observe(el))
-
     // Only animate while the section is on screen.
     const observer = new IntersectionObserver(([entry]) => {
       cancelAnimationFrame(frame)
@@ -181,8 +171,6 @@ export function StickerCloud() {
       clearTimeout(release)
       list.style.minHeight = ''
       observer.disconnect()
-      reveal.disconnect()
-      section.querySelectorAll('[data-shown]').forEach((el) => el.removeAttribute('data-shown'))
       delete section.dataset.sorting
       stickers.forEach((sticker) => { sticker.style.transform = ''; sticker.style.opacity = '' })
       list.removeAttribute('data-open')

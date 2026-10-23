@@ -1,12 +1,13 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { Cube } from './Cube'
+import { DESIGNER, LEGAL } from './legal'
 import { StickerCloud, StickerSlots } from './Stickers'
 import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
 import './landing.css'
 
-function Brand() {
+export function Brand() {
   return (
     <span className="brand">
       <img className="brand-logo" src="/logo-vota-mejor.svg" width="36" height="36" alt="" />
@@ -21,15 +22,104 @@ const NAV_ITEMS = [
   ['Votaciones del Congreso', '/dist/boceto-seo/index.html#votaciones'],
   ['Vivienda', '/dist/boceto-seo/index.html#vivienda'],
   ['Inmigración', '/dist/boceto-seo/index.html#inmigracion'],
-  ['Metodología', '/dist/boceto-seo/index.html#metodologia'],
+  ['Metodología', '/dist/metodologia/index.html'],
+  ['Fuentes', '/dist/fuentes/index.html'],
 ] as const
 
-function Navigation() {
+// A drawn arrow for links that lead on: square ends and the stroke of the buttons.
+export function Arrow() {
+  return (
+    <svg className="arrow" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3 12h17M13 5l7 7-7 7" />
+    </svg>
+  )
+}
+
+// The site's footer, the same on every page. Above: what the project is, every page of
+// the site and how to reach us. Below: the legal pages (aviso legal: LSSI; privacidad:
+// RGPD) and the small print. No social networks or newsletter, on purpose.
+export function SiteFooter() {
+  return (
+    <footer className="site-footer">
+      <div className="site-footer-main">
+        <div className="site-footer-about">
+          <a className="site-footer-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
+          <p>
+            Proyecto independiente de información política. Gratis y sin registrarse, poniendo los datos al alcance de
+            todos.
+          </p>
+        </div>
+        <nav className="site-footer-explore" aria-labelledby="footer-explore">
+          <h2 id="footer-explore">Explorar</h2>
+          <ul>
+            {NAV_ITEMS.map(([label, href]) => (
+              <li key={label}><a href={pageHref(href)}>{label}<Arrow /></a></li>
+            ))}
+          </ul>
+        </nav>
+        <div className="site-footer-contact">
+          <h2>Contacto</h2>
+          <ul>
+            <li><PinIcon />{LEGAL.address}</li>
+            <li><MailIcon /><a href={`mailto:${LEGAL.email}`}>{LEGAL.email}</a></li>
+            <li><AlertIcon /><a href={pageHref('/dist/contacto/index.html')}>Avísanos de un error en los datos</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="site-footer-bar">
+        <p><strong>Vota Mejor</strong> · Proyecto independiente de información política.</p>
+        <nav aria-label="Información legal">
+          <a href={pageHref('/dist/aviso-legal/index.html')}>Aviso legal</a>
+          <a href={pageHref('/dist/privacidad/index.html')}>Privacidad</a>
+          <a href={pageHref('/dist/cookies/index.html')}>Cookies</a>
+          <a href={pageHref('/dist/contacto/index.html')}>Contacto</a>
+        </nav>
+      </div>
+
+      <div className="site-footer-fine">
+        {/* The designer's mark: the visual design was commissioned; the project is led by its holder (legal.ts). */}
+        <img src="/cayi-logo.svg" width="132" height="132" alt="" />
+        <div>
+          <p>Diseño visual por <strong>{DESIGNER.name}</strong>, por encargo.</p>
+        </div>
+        <div className="site-footer-author">
+          <nav aria-label="Diseño visual">
+            <a href={DESIGNER.linkedin}>LinkedIn<OutIcon /></a>
+            <a href={DESIGNER.github}>GitHub<OutIcon /></a>
+            <a href={`mailto:${DESIGNER.email}`}>{DESIGNER.email}</a>
+          </nav>
+          <p className="site-footer-copy">© {new Date().getFullYear()} Vota Mejor</p>
+        </div>
+      </div>
+    </footer>
+  )
+}
+
+const PinIcon = () => (
+  <svg className="site-footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
+)
+const MailIcon = () => (
+  <svg className="site-footer-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+)
+const OutIcon = () => (
+  <svg className="site-footer-out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+)
+const AlertIcon = () => (
+  <svg className="site-footer-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7.5v5.5M12 16v.5" /></svg>
+)
+
+// Static pages are generated into dist/ at build time: the dev server serves them from
+// there, the published site from the root.
+export const pageHref = (href: string) => href.replace('/dist/', !import.meta.env.SSR && import.meta.env.DEV ? '/dist/' : '/')
+
+// `current` is the href of the page being shown, marked as such in the menu.
+export function Navigation({ current }: { current: string }) {
   return <details className="site-navigation">
     <summary aria-label="Menú principal"><span className="hamburger" aria-hidden="true"><i /><i /><i /></span></summary>
     <nav aria-label="Navegación principal">
       {NAV_ITEMS.map(([label, href], index) =>
-        <a key={label} href={href.replace('/dist/', !import.meta.env.SSR && import.meta.env.DEV ? '/dist/' : '/')}>
+        <a key={label} href={pageHref(href)} aria-current={href === current ? 'page' : undefined}>
           <small>{String(index + 1).padStart(2, '0')}</small> {label}
         </a>,
       )}
@@ -109,12 +199,38 @@ function useHeaderHidden() {
   return hidden
 }
 
+// Elements marked data-reveal fade in as they come on screen (CSS), once. Only armed
+// (data-reveals on the root) with JavaScript and motion allowed: otherwise all shows.
+function useReveal() {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const root = ref.current
+    if (!root || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    root.dataset.reveals = ''
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue
+        entry.target.setAttribute('data-shown', '')
+        observer.unobserve(entry.target)
+      }
+    }, { rootMargin: '0px 0px -15% 0px' })
+    root.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el))
+    return () => {
+      observer.disconnect()
+      delete root.dataset.reveals
+      root.querySelectorAll('[data-reveal]').forEach((el) => el.removeAttribute('data-shown'))
+    }
+  }, [])
+  return ref
+}
+
 function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const [theme, toggleTheme] = useTheme()
   const headerHidden = useHeaderHidden()
+  const revealRef = useReveal()
 
   return (
-    <div className="landing" data-theme={theme}>
+    <div ref={revealRef} className="landing" data-theme={theme}>
       <ElectionNotice />
       <header className="landing-header" data-hidden={headerHidden || undefined}>
         <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
@@ -127,7 +243,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
                 : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
             </svg>
           </button>
-          <Navigation />
+          <Navigation current="/" />
         </div>
       </header>
 
@@ -137,13 +253,15 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           <div className="landing-intro">
             {/* The h1 is the question people search for; the subtitle belongs to it. */}
             <hgroup className="landing-headline">
+              {/* These, the subtitle and the button fade in on load, like the rest of the page (CSS); the cube does not. */}
               <h1 className="landing-kicker">¿A quién voto?</h1>
               <p className="landing-title">Descubre qué partido está más cerca de tus ideas.</p>
             </hgroup>
           </div>
           <div className="landing-visual">
             <Cube />
-            <a className="start-test-link" href="#elige-test">Realizar test político</a>
+            {/* Wrapped: the fade-in must not take over the button's own animations. */}
+            <div className="landing-cta"><a className="start-test-link" href="#elige-test">Realizar test político</a></div>
           </div>
         </div>
 
@@ -179,12 +297,21 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
             ))}
           </ol>
         </section>
+
+        {/* A glimpse of the method, pointing to the page that explains it in full. */}
+        <section className="landing-method" aria-labelledby="landing-method-title">
+          <h2 id="landing-method-title" data-reveal>¿Qué hay detrás de cada resultado?</h2>
+          <p data-reveal>
+            Te mostramos cómo seleccionamos las preguntas, analizamos los datos y calculamos tus resultados.
+          </p>
+          {/* Wrapped: the reveal must not take over the button's own transitions. */}
+          <div data-reveal>
+            <a className="start-test-link landing-method-link" href={pageHref('/dist/metodologia/index.html')}>Metodología<Arrow /></a>
+          </div>
+        </section>
       </main>
 
-      <footer className="landing-footer">
-        <span>Versión alfa: los datos siguen en revisión.</span>
-        <span>Sin registro. El cálculo se hace en tu navegador.</span>
-      </footer>
+      <SiteFooter />
     </div>
   )
 }

@@ -137,3 +137,58 @@ restantes usan texto de mayor tamaño sin cajas. No se incorporó analítica.
 
 Validación antes del commit: `pnpm check` pasa. Las comprobaciones de render
 verifican el contenido de la portada generado durante el build.
+
+## Estado al cerrar la portada y el pie (23 de octubre de 2026)
+
+Hecho (rama `cayi`): portada con franja de aviso, hero, sección «Informarse…» con
+los dos tests (20 y 50 preguntas) y los cuadraditos de partidos que se ordenan al
+hacer scroll (`webpage/Stickers.tsx`), mini sección que enlaza a la metodología y pie.
+Páginas estáticas generadas por `renderPages()` (`webpage/prerender.tsx`) y escritas
+por `scripts/prerender.mjs` en `dist/<carpeta>/index.html`: `metodologia`, `fuentes`,
+`contacto`, `aviso-legal` y `privacidad`. Comparten el layout `InfoPage`
+(`webpage/Pages.tsx`), más `cookies`. El pie (`SiteFooter` en `webpage/App.tsx`) combina
+la lista de JT con un esquema de referencia de la persona propietaria: arriba tres
+columnas (marca y «Proyecto independiente de información política.»; «Explorar» con todas las páginas del menú; «Contacto» con dirección, correo y aviso de
+errores), después una barra con Aviso legal · Privacidad · Cookies · Contacto y
+la letra pequeña (crédito de diseño visual con el logo, nombre, LinkedIn,
+GitHub y correo reales de Cayi, en `DESIGNER` de `legal.ts`, y ©). Cayi hace solo el diseño visual, por encargo: no lidera el
+proyecto. Quien lo lidera es la persona titular (`holder` en `legal.ts`), que es quien
+figura en el aviso legal y la privacidad; no confundir ambos papeles en los textos. Sin redes sociales ni newsletter.
+En móvil se apila; desde 1000px, columnas separadas por líneas. Es negro con el tema
+claro y gris oscuro con el oscuro; nunca blanco.
+
+### Pendiente
+
+- **Datos legales de prueba.** Titular, NIF, domicilio y correo del proyecto son valores de
+  prueba en `webpage/legal.ts` («example», «????»,
+  «11111»), sin resaltar en la página. El prerender avisa («Aviso: datos legales de
+  prueba sin sustituir…») mientras alguno coincida con `PLACEHOLDER`.
+  Para cerrarlo: poner los reales y `pending: false`.
+- **Privacidad · alojamiento.** Falta confirmar si CloudFront/WAF
+  guardan registros de acceso y durante cuánto tiempo (`infra/lib/frontend-stack.ts`
+  no configura logging hoy, pero hay que comprobarlo en la cuenta).
+- **Cookies.** La página `cookies` dice que no se usan: solo se guarda el tema en
+  `localStorage`, a petición del visitante (en principio exento). Confirmarlo
+  jurídicamente; si se añade analítica o similar, hace falta consentimiento.
+- **Validación jurídica** de aviso legal y privacidad (borradores). Imprescindible
+  antes de recoger respuestas para estadísticas: son opiniones políticas, categoría
+  especial del RGPD, y la información debe darse antes de la recogida.
+- **Indexación.** Las seis páginas llevan `noindex, nofollow`. Quitarlo cuando estén
+  revisadas, y añadirlas a un sitemap.
+- **Rutas limpias.** `/metodologia/` etc. necesitan reescritura en CloudFront a
+  `index.html` (`defaultRootObject` solo resuelve la raíz). Los enlaces usan `pageHref`
+  (`/dist/…` en desarrollo, `/…` en producción).
+- **Páginas por hacer.** Menú y pie comparten `NAV_ITEMS` (App.tsx). Programas,
+  Votaciones, Vivienda e Inmigración aún apuntan a anclas del boceto SEO: al crear cada
+  página, cambiar su ruta ahí. Contacto y las legales solo están en el pie.
+- **Datos de los tests.** Los periodos de cada test están escritos a mano en
+  `TESTS` de `webpage/Quiz.tsx` (TODO: sacarlos de `metadata.test`, lo que exige tocar
+  `curated/` con permiso). `metadata.test.levels` y el pipeline siguen en 10/30/50
+  mientras la web usa 20/50 (ver `public/data/README.md`).
+- **Metodología.** Promete «Pronto podrás ver, para cada respuesta, la votación o la
+  cita en la que se apoya»: falta implementarlo o quitar la frase. La sección «Qué ha
+  revisado una persona» debe confirmarla la persona propietaria. Falta revisión visual en
+  escritorio.
+- **Fuentes.** Se genera de los datos (programas agrupados por documento, con número de
+  citas; 154 votaciones en un desplegable). PSOE y Junts enlazan a copias en prensa;
+  se explica en la metodología, no en Fuentes.

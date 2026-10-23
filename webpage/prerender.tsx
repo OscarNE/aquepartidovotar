@@ -1,6 +1,8 @@
 import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import { App } from './App'
+import type { TestStats } from './Methodology'
+import type { SourceList } from './Pages'
 
 export function render() {
   return renderToString(<StrictMode><App /></StrictMode>)
@@ -9,4 +11,80 @@ export function render() {
 export async function renderSketch() {
   const { SeoSketch } = await import('./SeoSketch')
   return renderToString(<SeoSketch />)
+}
+
+type Source = { type: string; title: string; url: string; date?: string }
+type QuizFile = {
+  parties: { id: string; name: string; shortName: string }[]
+  questions: {
+    topic: string
+    answers: { evidence?: Record<string, { confidence: string; sources?: Source[] }> }[]
+  }[]
+}
+
+// The figures the methodology states, read from the released quiz file. Build time
+// only: the landing's bundle never includes these files.
+function stats(quiz: QuizFile): TestStats {
+  const evidence = quiz.questions.flatMap((q) => q.answers.flatMap((a) => Object.values(a.evidence ?? {})))
+  const dates = evidence.flatMap((e) => (e.sources ?? []).flatMap((s) => (s.date ? [s.date] : []))).sort()
+  return {
+    questions: quiz.questions.length,
+    parties: quiz.parties.map((p) => p.shortName),
+    documented: evidence.filter((e) => e.confidence === 'documented').length,
+    estimated: evidence.filter((e) => e.confidence === 'estimated').length,
+    topics: new Set(quiz.questions.map((q) => q.topic)).size,
+    firstDate: dates[0],
+    lastDate: dates.at(-1),
+  }
+}
+
+// Every document the quiz files cite: each program once (its pages are one document), with
+// how often it is cited, and each vote once, the latest first.
+function sources(programas: QuizFile, votaciones: QuizFile): SourceList {
+  const cited = (quiz: QuizFile) => quiz.questions.flatMap((q) => q.answers.flatMap((a) =>
+    Object.entries(a.evidence ?? {}).flatMap(([party, e]) => (e.sources ?? []).map((source) => ({ party, source })))))
+  const programs = new Map<string, SourceList['programs'][number]>()
+  for (const { party, source } of cited(programas)) {
+    if (source.type !== 'program') continue
+    const url = source.url.replace(/#.*$/, '')
+    const known = programs.get(url)
+    if (known) { known.citations++; continue }
+    programs.set(url, {
+      party: programas.parties.find((p) => p.id === party)?.name ?? party,
+      title: source.title.replace(/, p\. \d+(-\d+)?$/, ''),
+      url, host: new URL(url).hostname.replace(/^www\./, ''), citations: 1,
+    })
+  }
+  const votes = new Map<string, SourceList['votes'][number]>()
+  for (const { source } of cited(votaciones)) {
+    if (source.type === 'vote' && source.date) votes.set(source.url, { date: source.date, title: source.title, url: source.url })
+  }
+  return {
+    programs: [...programs.values()].sort((a, b) => b.citations - a.citations),
+    votes: [...votes.values()].sort((a, b) => b.date.localeCompare(a.date)),
+  }
+}
+
+// The site's static pages: where each goes, its title and description, and its markup.
+export async function renderPages() {
+  const { Methodology } = await import('./Methodology')
+  const { Contact, Cookies, LegalNotice, Privacy, Sources } = await import('./Pages')
+  const votaciones = (await import('../public/data/quiz-votaciones.json')).default as QuizFile
+  const programas = (await import('../public/data/quiz-programas.json')).default as QuizFile
+  return [
+    {
+      dir: 'metodologia', title: 'Metodología',
+      description: 'Cómo se eligen las preguntas, cómo se decide qué respuesta encaja con cada partido y cómo se calcula tu afinidad.',
+      markup: renderToString(<Methodology votaciones={stats(votaciones)} programas={stats(programas)} />),
+    },
+    {
+      dir: 'fuentes', title: 'Fuentes',
+      description: 'Los programas electorales y las votaciones del Congreso en los que se apoya cada test.',
+      markup: renderToString(<Sources {...sources(programas, votaciones)} />),
+    },
+    { dir: 'contacto', title: 'Contacto', description: 'Cómo escribirnos.', markup: renderToString(<Contact />) },
+    { dir: 'aviso-legal', title: 'Aviso legal', description: 'Titular del proyecto e información legal.', markup: renderToString(<LegalNotice />) },
+    { dir: 'cookies', title: 'Política de cookies', description: 'Esta web no usa cookies.', markup: renderToString(<Cookies />) },
+    { dir: 'privacidad', title: 'Política de privacidad', description: 'Qué datos tratamos: hoy, ninguno tuyo.', markup: renderToString(<Privacy />) },
+  ]
 }
