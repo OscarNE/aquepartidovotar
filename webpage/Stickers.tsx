@@ -23,9 +23,10 @@ export function StickerSlots({ test }: { test: number }) {
 // How far up the screen the top of the tests must come for each step.
 const SHOW_AT = 0.5 // the tests show up, folded
 const SET_OFF_AT = 0.45 // their stickers set off from the cloud
+const HURRY_AT = 0.1 // scrolled on this far before they are done: no waiting, all at once
 const FLIGHT_MS = 800 // each sticker's flight home, at its own steady pace
 const STAGGER_MS = 70 // between one sticker setting off and the next
-const SETTLE_MS = 150 // after the last sticker lands, the tests unfold
+const SETTLE_MS = 150 // after the last sticker lands, the rows are done
 const UNFOLD_MS = 800 // how long unfolding takes (CSS transitions, .7s)
 const DRIFT = 8 // how far a floating sticker wanders, in px
 const ease = (p: number) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2)
@@ -41,7 +42,7 @@ const randomSpot = (): Spot => ({
 // with one more of each colour that stays there for good, so the room never empties.
 // As the tests scroll in they show up folded (title only); then their stickers fly home
 // to their rows, one after another, at a fixed pace that no longer depends on the
-// scroll; once they are home, the tests unfold. Always the whole set of colours, in every
+// scroll, while the tests unfold. Always the whole set of colours, in every
 // row and in the cloud.
 export function StickerCloud() {
   const ref = useRef<HTMLDivElement>(null)
@@ -114,11 +115,14 @@ export function StickerCloud() {
       const cloudShown = cloud.hasAttribute('data-shown')
 
       const reached = (at: number) => top < at * innerHeight || atBottom
+      const sorting = FLIGHT_MS + (rows[0].children.length - 1) * STAGGER_MS + SETTLE_MS
       if (reached(SHOW_AT)) list.setAttribute('data-shown', '')
       if (setOff === null && reached(SET_OFF_AT)) setOff = now
-      // Once every sticker is home, the tests unfold.
-      const allHome = setOff !== null && now - setOff > FLIGHT_MS + (rows[0].children.length - 1) * STAGGER_MS + SETTLE_MS
-      if (allHome) open()
+      // Scrolling fast, the tests would unfold above you, cut off: skip ahead instead.
+      if (top < HURRY_AT * innerHeight && (setOff === null || now - setOff < sorting)) setOff = now - sorting
+      // The tests unfold as the stickers set off, while they find their places.
+      if (setOff !== null) open()
+      const allHome = setOff !== null && now - setOff >= sorting
 
       // Where a sticker floats in the cloud, relative to the cloud, and its tilt.
       const float = (el: HTMLElement) => {
