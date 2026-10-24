@@ -196,3 +196,8 @@ claro y gris oscuro con el oscuro; nunca blanco.
 - **Fuentes.** Se genera de los datos (programas agrupados por documento, con número de
   citas; 154 votaciones en un desplegable). PSOE y Junts enlazan a copias en prensa;
   se explica en la metodología, no en Fuentes.
+- **Herramienta de depuración del test.** Oculta, pero sigue ahí: la casilla
+  «Depuración» muestra bajo cada respuesta los puntos que da a cada partido, para revisar
+  las puntuaciones. Solo aparece en desarrollo y añadiendo `?debug` a la dirección
+  (`/test/index.html?debug`); en la web publicada no existe (`DEBUG_TOOL` en
+  `webpage/Quiz.tsx`). Su estilo es provisional.

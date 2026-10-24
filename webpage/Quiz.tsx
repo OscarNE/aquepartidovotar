@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 20 | 50
@@ -104,11 +104,99 @@ function datasetLabel(data: QuizData) {
   return 'Datos alfa en revisión'
 }
 
-export function QuizExperience({ test, length, onExit }: {
+// A question must fit on the screen, never scrolled: the text's size and whether the
+// context shows are tried in this order, from the most comfortable, until it fits
+// (landing.css reads --fit and data-context). If nothing fits, only the answers scroll,
+// in their own box (.quiz-scroll, data-overflow); the question and the arrows stay put.
+// Reading comes first: the text never goes below 88 % (answers at 14px, the context at
+// 13px), and the context folds before the text shrinks much.
+const FIT_STEPS: [context: boolean, scale: number][] = [
+  [true, 1], [true, 0.94],
+  [false, 1], [false, 0.94], [false, 0.88],
+]
+
+const ADVANCE_MS = 380
+
+// A tool for whoever reviews the data: each answer's points per party. Hidden: only in
+// development and with ?debug in the address (docs/seo-contexto.md).
+const DEBUG_TOOL = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug')
+
+// The question and the answers are justified, but not where it would leave holes: a text with a line
+// whose spaces would each have to grow by more than this (in em) to fill it, set ragged,
+// is left ragged (data-ragged).
+const JUSTIFY_MAX_GAP = 0.45
+
+function justifyWhereItReads(root: HTMLElement) {
+  for (const text of root.querySelectorAll<HTMLElement>('.quiz-copy h1, .quiz-answer > span')) {
+    text.dataset.ragged = ''
+    const style = getComputedStyle(text)
+    const textRight = text.getBoundingClientRect().right - parseFloat(style.paddingRight)
+    const em = parseFloat(style.fontSize)
+    // Each line's words, from where each one is drawn.
+    const lines = new Map<number, { left: number, right: number, words: number }>()
+    const walker = document.createTreeWalker(text, NodeFilter.SHOW_TEXT)
+    const range = document.createRange()
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      for (const word of (node.textContent ?? '').matchAll(/\S+/g)) {
+        range.setStart(node, word.index)
+        range.setEnd(node, word.index + word[0].length)
+        for (const rect of range.getClientRects()) {
+          // The bigger letter starts a little higher: same line within half an em.
+          const top = [...lines.keys()].find((key) => Math.abs(key - rect.top) < em / 2) ?? rect.top
+          const line = lines.get(top)
+          if (line) Object.assign(line, { left: Math.min(line.left, rect.left), right: Math.max(line.right, rect.right), words: line.words + 1 })
+          else lines.set(top, { left: rect.left, right: rect.right, words: 1 })
+        }
+      }
+    }
+    const holes = [...lines.values()].slice(0, -1).some(({ right, words }) =>
+      (textRight - right) / Math.max(words - 1, 1) > JUSTIFY_MAX_GAP * em)
+    if (!holes) delete text.dataset.ragged
+  }
+}
+
+function useFit(key: string | undefined) {
+  const ref = useRef<HTMLElement>(null)
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    // From the layout (the answers' bottom in the scroll box), not scrollHeight: their
+    // entrance moves them (a transform), which would count as overflow.
+    const fits = () => {
+      const box = el.querySelector<HTMLElement>('.quiz-scroll')
+      const lastChild = box?.querySelector<HTMLElement>('.quiz-answers')
+      if (!box || !lastChild) return true
+      return lastChild.offsetTop + lastChild.offsetHeight <= box.clientHeight + 0.5
+    }
+    const fit = () => {
+      delete el.dataset.overflow
+      el.querySelector('.quiz-scroll')?.scrollTo(0, 0)
+      for (const [context, scale] of FIT_STEPS) {
+        el.dataset.context = context ? 'shown' : 'folded'
+        el.style.setProperty('--fit', String(scale))
+        if (fits()) return justifyWhereItReads(el)
+      }
+      el.dataset.overflow = ''
+      justifyWhereItReads(el)
+    }
+    fit()
+    document.fonts?.ready.then(fit)
+    addEventListener('resize', fit)
+    return () => removeEventListener('resize', fit)
+  }, [key])
+  return ref
+}
+
+// `notice` and `header` are the site's (App.tsx), on every screen of the quiz: the data
+// predate the election, and a screenshot must say where the test is.
+export function QuizExperience({ test, length, onExit, notice, header }: {
   test: TestId
   length: QuizLength
   onExit: () => void
+  notice: ReactNode
+  header: ReactNode
 }) {
+  const chrome = <>{notice}{header}</>
   const [data, setData] = useState<QuizData | null>(null)
   const [loadError, setLoadError] = useState(false)
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -116,6 +204,9 @@ export function QuizExperience({ test, length, onExit }: {
   const [finished, setFinished] = useState(false)
   const [showAllResults, setShowAllResults] = useState(false)
   const [debugEnabled, setDebugEnabled] = useState(false)
+  const [contextOpen, setContextOpen] = useState(false)
+  const advance = useRef<ReturnType<typeof setTimeout>>(undefined)
+  useEffect(() => () => clearTimeout(advance.current), [])
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/quiz-${test}.json`)
@@ -130,6 +221,10 @@ export function QuizExperience({ test, length, onExit }: {
   // The file order already spreads topics, so a length N is the first N questions.
   const questions = useMemo(() => (data ? data.questions.slice(0, length) : []), [data, length])
 
+  const questionId = finished ? undefined : questions[currentIndex]?.id
+  const fit = useFit(`${questionId}-${debugEnabled}`)
+  useEffect(() => setContextOpen(false), [questionId])
+
   const results = useMemo(
     () => (data ? calculateResults(data, questions, answers) : []),
     [data, questions, answers],
@@ -137,16 +232,28 @@ export function QuizExperience({ test, length, onExit }: {
 
   if (loadError) {
     return (
-      <div className="quiz-card quiz-state" role="alert">
-        <strong>No se ha podido cargar el cuestionario.</strong>
-        <span>Vuelve al inicio e inténtalo de nuevo en unos momentos.</span>
-        <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
-      </div>
+      <>
+        {chrome}
+        <main className="quiz-stage">
+          <div className="quiz-card quiz-state" role="alert">
+            <strong>No se ha podido cargar el cuestionario.</strong>
+            <span>Vuelve al inicio e inténtalo de nuevo en unos momentos.</span>
+            <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
+          </div>
+        </main>
+      </>
     )
   }
 
   if (!data || questions.length === 0) {
-    return <div className="quiz-card quiz-state" aria-live="polite">Cargando cuestionario…</div>
+    return (
+      <>
+        {chrome}
+        <main className="quiz-stage">
+          <div className="quiz-card quiz-state" aria-live="polite">Cargando cuestionario…</div>
+        </main>
+      </>
+    )
   }
 
   const question = questions[currentIndex]
@@ -164,6 +271,9 @@ export function QuizExperience({ test, length, onExit }: {
     const visibleResults = showAllResults ? results : results.slice(0, 5)
 
     return (
+      <>
+      {chrome}
+      <main className="quiz-stage">
       <section className="quiz-card result-card" aria-live="polite">
         <div className="quiz-meta">
           <span>Resultado orientativo · {data.metadata.test?.title ?? test}</span>
@@ -210,49 +320,72 @@ export function QuizExperience({ test, length, onExit }: {
           <button className="solid-button" type="button" onClick={restart}>Repetir el test</button>
         </div>
       </section>
+      </main>
+      </>
     )
   }
 
+  // Choosing an answer moves on by itself, once the choice has been seen; the arrows at
+  // the bottom go back and forth.
+  const last = currentIndex === questions.length - 1
+  const choose = (answerId: string) => {
+    setAnswers((current) => ({ ...current, [question.id]: answerId }))
+    clearTimeout(advance.current)
+    advance.current = setTimeout(() => {
+      if (currentIndex === questions.length - 1) setFinished(true)
+      else setCurrentIndex(currentIndex + 1)
+    }, ADVANCE_MS)
+  }
   return (
-    <section className="quiz-card">
-      <div className="quiz-meta">
-        <span>{question.topic}</span>
-        <span>Pregunta {currentIndex + 1} de {questions.length}</span>
-      </div>
-      <div className="progress-track" aria-label={`Progreso: ${Math.round(progress)}%`}>
-        <span style={{ width: `${progress}%` }} />
+    <>
+    {notice}
+    {header}
+    {/* The progress, the header's bottom edge. */}
+    <i className="quiz-progress" aria-hidden="true"><b style={{ width: `${progress}%` }} /></i>
+    <main className="quiz-stage">
+    <section ref={fit} className="quiz-question" aria-labelledby="quiz-prompt">
+      <p className="quiz-topic">{question.topic}</p>
+
+      <div className="quiz-copy" key={`question-${question.id}`}>
+        <h1 id="quiz-prompt">{question.prompt}</h1>
+        {/* The folded context (useFit): a small key under the question, discreet. */}
+        {question.context && (
+          <button type="button" className="quiz-context-open" onClick={() => setContextOpen(true)} aria-label="Ver el contexto" title="Contexto">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+          </button>
+        )}
+        {/* When it does not fit (useFit), it folds into the key on the topic's line. */}
+        {question.context && <p className="quiz-context">{question.context}</p>}
       </div>
 
-      <div className="question-copy" key={`question-${question.id}`}>
-        <h1>{question.prompt}</h1>
-        {question.context && <p>{question.context}</p>}
-      </div>
-
-      {import.meta.env.DEV && (
+      {DEBUG_TOOL && (
         <label className="quiz-debug-toggle">
           <input
             type="checkbox"
             checked={debugEnabled}
             onChange={(event) => setDebugEnabled(event.target.checked)}
           />
-          Depuración: mostrar puntuaciones por partido
+          Depuración
         </label>
       )}
 
-      <div className="answer-list" key={`answers-${question.id}`} role="radiogroup" aria-label="Elige una respuesta">
+      {/* The answers; they scroll here, under the finger, when they do not fit (useFit). */}
+      <div className="quiz-scroll">
+      <div className="quiz-answers" key={`answers-${question.id}`} role="radiogroup" aria-labelledby="quiz-prompt">
         {question.answers.map((answer, index) => (
           <button
-            className={selectedAnswer === answer.id ? 'answer selected' : 'answer'}
+            className="quiz-answer"
             key={answer.id}
             type="button"
             role="radio"
             aria-checked={selectedAnswer === answer.id}
-            onClick={() => setAnswers((current) => ({ ...current, [question.id]: answer.id }))}
+            onClick={() => choose(answer.id)}
           >
-            <span className="answer-key" aria-hidden="true">{String.fromCharCode(65 + index)}</span>
-            <span className="answer-content">
-              <span>{answer.label}</span>
-              {import.meta.env.DEV && debugEnabled && (
+            <span>
+              {/* The letter inside the text, not in a column of its own: the room goes to the text. */}
+              <b className="quiz-answer-key" aria-hidden="true">{String.fromCharCode(65 + index)}</b>
+              {answer.label}
+              {DEBUG_TOOL && debugEnabled && (
                 <span className="answer-scores">
                   {data.parties.map((party) => {
                     const score = answer.effects[party.id] ?? 0
@@ -265,32 +398,43 @@ export function QuizExperience({ test, length, onExit }: {
                 </span>
               )}
             </span>
-            <i aria-hidden="true" />
           </button>
         ))}
       </div>
+      </div>
 
-      <div className="quiz-controls">
+      {/* Back and forth by the thumb, the count between. Forward only to a question
+          already answered (after going back): choosing an answer moves on by itself. */}
+      <nav className="quiz-nav" aria-label="Preguntas">
         <button
-          className="text-button"
           type="button"
           disabled={currentIndex === 0}
           onClick={() => setCurrentIndex((index) => index - 1)}
+          aria-label="Pregunta anterior"
         >
-          ← Anterior
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
         </button>
+        <span className="quiz-count" aria-live="polite">
+          <span className="sr-only">Pregunta </span>{currentIndex + 1}<span aria-hidden="true"> / </span><span className="sr-only"> de </span>{questions.length}
+        </span>
         <button
-          className="solid-button"
           type="button"
           disabled={!selectedAnswer}
-          onClick={() => {
-            if (currentIndex === questions.length - 1) setFinished(true)
-            else setCurrentIndex((index) => index + 1)
-          }}
+          onClick={() => (last ? setFinished(true) : setCurrentIndex((index) => index + 1))}
+          aria-label={last ? 'Ver resultado' : 'Pregunta siguiente'}
         >
-          {currentIndex === questions.length - 1 ? 'Ver resultado' : 'Siguiente'} →
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
         </button>
-      </div>
+      </nav>
+
+      {contextOpen && question.context && (
+        <div className="quiz-context-sheet" role="dialog" aria-label="Contexto de la pregunta">
+          <p>{question.context}</p>
+          <button type="button" onClick={() => setContextOpen(false)}>Cerrar</button>
+        </div>
+      )}
     </section>
+    </main>
+    </>
   )
 }

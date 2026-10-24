@@ -228,6 +228,18 @@ function useReveal() {
 
 // The header of the pages with the app (landing, test): brand, theme switch and menu.
 // Hidden while scrolling down where `hidden` says so.
+function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
+  const label = theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'
+  return (
+    <button className="theme-toggle" type="button" onClick={onToggle} aria-label={label} title={label}>
+      <svg className="theme-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
+          : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
+      </svg>
+    </button>
+  )
+}
+
 function SiteHeader({ current, theme, onToggleTheme, hidden }: {
   current: string
   theme: Theme
@@ -238,14 +250,7 @@ function SiteHeader({ current, theme, onToggleTheme, hidden }: {
     <header className="landing-header" data-hidden={hidden || undefined}>
       <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
       <div className="header-actions">
-        <button className="theme-toggle" type="button" onClick={onToggleTheme}
-          aria-label={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}
-          title={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}>
-          <svg className="theme-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
-              : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
-          </svg>
-        </button>
+        <ThemeToggle theme={theme} onToggle={onToggleTheme} />
         <Navigation current={current} />
       </div>
     </header>
@@ -439,7 +444,7 @@ export type Page = 'landing' | 'test'
 // Pressing a button should feel like pressing a key (landing.css): it stays down at
 // least PRESS_MS, even on a quick tap where :active would barely show, and phones that
 // can give the lightest buzz. The test starts once the button is back up.
-const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button'
+const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .quiz-nav button, .quiz-context-open'
 const PRESS_MS = 110
 function usePressFeel() {
   useEffect(() => {
@@ -467,28 +472,33 @@ export function App({ page = 'landing' }: { page?: Page }) {
   // The test starts when the pressed button has come back up, so the press is felt.
   const startTest = (next: QuizChoice) => setTimeout(() => setChoice(next), PRESS_MS + 60)
   usePressFeel()
+  const [theme, toggleTheme] = useTheme()
 
   if (choice) {
-    const test = TESTS.find((item) => item.id === choice.test) ?? TESTS[0]
-
-    return (
-      <div className="quiz-page">
-        <ElectionNotice />
-        <header className="quiz-header">
-          <button type="button" className="back-button" onClick={() => setChoice(null)}>
-            <span aria-hidden="true">←</span> Salir del test
+    // The quiz: the notice and the site's header on every screen, the brand where it
+    // always is; on the right the theme and, instead of the menu, the way out (the menu
+    // would lose the answers), in the menu's place so nothing moves.
+    const header = (
+      <header className="landing-header">
+        <span className="landing-brand"><Brand /></span>
+        <div className="header-actions">
+          <ThemeToggle theme={theme} onToggle={toggleTheme} />
+          <button type="button" className="quiz-exit" onClick={() => setChoice(null)} aria-label="Salir del test" title="Salir del test">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
           </button>
-          <Brand />
-          <span className="mode-badge">{test.shortTitle} · {choice.length}</span>
-        </header>
-        <main className="quiz-main">
-          <QuizExperience
-            key={`${choice.test}-${choice.length}`}
-            test={choice.test}
-            length={choice.length}
-            onExit={() => setChoice(null)}
-          />
-        </main>
+        </div>
+      </header>
+    )
+    return (
+      <div className="landing quiz-page" data-theme={theme}>
+        <QuizExperience
+          key={`${choice.test}-${choice.length}`}
+          test={choice.test}
+          length={choice.length}
+          onExit={() => setChoice(null)}
+          notice={<ElectionNotice />}
+          header={header}
+        />
       </div>
     )
   }
