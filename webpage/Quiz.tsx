@@ -98,22 +98,46 @@ function calculateResults(data: QuizData, questions: Question[], answers: Answer
     .sort((a, b) => b.rawScore - a.rawScore)
 }
 
+function shuffled<T>(items: T[]): T[] {
+  const copy = [...items]
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[copy[i], copy[j]] = [copy[j], copy[i]]
+  }
+  return copy
+}
+
+// The first N questions of the file (seleccion.csv decides which), in an order of their
+// own each time, and each one's answers too: no position favours an answer or a topic.
+// The file's order takes one question per topic per round, so the shuffle stays within
+// each round, and a round never starts with the topic the previous one ended with:
+// the topics stay spread.
+function shuffledQuiz(all: Question[], length: number): Question[] {
+  const picked = all.slice(0, length)
+  const round = new Set(all.map((question) => question.topic)).size || picked.length
+  const order: Question[] = []
+  for (let start = 0; start < picked.length; start += round) {
+    const next = shuffled(picked.slice(start, start + round))
+    const clash = next.findIndex((question) => question.topic !== order.at(-1)?.topic)
+    if (clash > 0) [next[0], next[clash]] = [next[clash], next[0]]
+    order.push(...next)
+  }
+  return order.map((question) => ({ ...question, answers: shuffled(question.answers) }))
+}
+
 function datasetLabel(data: QuizData) {
   if (data.metadata.status === 'published') return `Versión ${data.metadata.version}`
   if (data.metadata.status === 'dummy-data') return 'Datos de demostración'
   return 'Datos alfa en revisión'
 }
 
-// A question must fit on the screen, never scrolled: the text's size and whether the
-// context shows are tried in this order, from the most comfortable, until it fits
-// (landing.css reads --fit and data-context). If nothing fits, only the answers scroll,
-// in their own box (.quiz-scroll, data-overflow); the question and the arrows stay put.
-// Reading comes first: the text never goes below 88 % (answers at 14px, the context at
-// 13px), and the context folds before the text shrinks much.
-const FIT_STEPS: [context: boolean, scale: number][] = [
-  [true, 1], [true, 0.94],
-  [false, 1], [false, 0.94], [false, 0.88],
-]
+// A question must fit on the screen, never scrolled: the text's sizes are tried in this
+// order, from the most comfortable, until it fits (landing.css reads --fit). If nothing
+// fits, only the answers scroll, in their own box (.quiz-scroll, data-overflow); the
+// question and the arrows stay put. Reading comes first: the text never goes below 88 %
+// (answers at 14px). The context is always folded into the + on the topic's line, so
+// every question looks the same.
+const FIT_STEPS = [1, 0.94, 0.88]
 
 const ADVANCE_MS = 380
 
@@ -121,13 +145,13 @@ const ADVANCE_MS = 380
 // development and with ?debug in the address (docs/seo-contexto.md).
 const DEBUG_TOOL = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug')
 
-// The question and the answers are justified, but not where it would leave holes: a text with a line
+// The question, the answers and the context are justified, but not where it would leave holes: a text with a line
 // whose spaces would each have to grow by more than this (in em) to fill it, set ragged,
 // is left ragged (data-ragged).
 const JUSTIFY_MAX_GAP = 0.45
 
 function justifyWhereItReads(root: HTMLElement) {
-  for (const text of root.querySelectorAll<HTMLElement>('.quiz-copy h1, .quiz-answer > span')) {
+  for (const text of root.querySelectorAll<HTMLElement>('.quiz-copy h1, .quiz-answer > span, .quiz-context-sheet p')) {
     text.dataset.ragged = ''
     const style = getComputedStyle(text)
     const textRight = text.getBoundingClientRect().right - parseFloat(style.paddingRight)
@@ -155,6 +179,68 @@ function justifyWhereItReads(root: HTMLElement) {
   }
 }
 
+// The context's sheet is the + key itself growing: from the key's box, edge and shadow
+// to the sheet's, the text fading in once there is room for it; closing, the other way.
+// null when there is nothing to animate (reduced motion, no key).
+function morphFromKey(sheet: HTMLElement): Keyframe[] | null {
+  const key = sheet.parentElement?.querySelector<HTMLElement>('.quiz-context-open')
+  const parent = sheet.offsetParent
+  if (!key || !parent || matchMedia('(prefers-reduced-motion: reduce)').matches) return null
+  const origin = parent.getBoundingClientRect()
+  const frame = (el: HTMLElement): Keyframe => {
+    const box = el.getBoundingClientRect()
+    const style = getComputedStyle(el)
+    return {
+      top: `${box.top - origin.top}px`, left: `${box.left - origin.left}px`, right: 'auto',
+      width: `${box.width}px`, height: `${box.height}px`, overflow: 'hidden',
+      borderRadius: style.borderTopLeftRadius, borderColor: style.borderTopColor, boxShadow: style.boxShadow,
+    }
+  }
+  return [frame(key), frame(sheet)]
+}
+
+const fadeIn: Keyframe[] = [{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }]
+
+// Its top right corner is the key's, and the key's + stays in that corner, turning into
+// the sheet's ×: the key does not move, it stretches.
+const turnIntoClose: Keyframe[] = [{ rotate: '0deg' }, { rotate: '45deg' }]
+
+function useContextSheet(open: boolean, onClosed: () => void) {
+  const ref = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    const sheet = ref.current
+    if (!open || !sheet) return
+    const key = sheet.parentElement?.querySelector<HTMLElement>('.quiz-context-open')
+    const parent = sheet.offsetParent
+    if (key && parent) {
+      const [box, origin] = [key.getBoundingClientRect(), parent.getBoundingClientRect()]
+      sheet.style.top = `${box.top - origin.top}px`
+      sheet.style.right = `${origin.right - box.right}px`
+    }
+    justifyWhereItReads(sheet)
+    const frames = morphFromKey(sheet)
+    if (!frames) return
+    const timing = { duration: 380, easing: 'cubic-bezier(.2, .8, .2, 1)' }
+    sheet.animate(frames, timing)
+    for (const child of sheet.children) {
+      if (child.matches('.quiz-context-close')) child.querySelector('svg')?.animate(turnIntoClose, timing)
+      else child.animate(fadeIn, timing)
+    }
+  }, [open])
+  const close = () => {
+    const sheet = ref.current
+    const frames = sheet && morphFromKey(sheet)
+    if (!sheet || !frames) return onClosed()
+    const timing = { duration: 260, easing: 'cubic-bezier(.5, 0, .7, .3)', fill: 'forwards' as const }
+    for (const child of sheet.children) {
+      if (child.matches('.quiz-context-close')) child.querySelector('svg')?.animate([...turnIntoClose].reverse(), timing)
+      else child.animate([...fadeIn].reverse(), { ...timing, duration: 200 })
+    }
+    sheet.animate([...frames].reverse(), timing).finished.then(onClosed, onClosed)
+  }
+  return [ref, close] as const
+}
+
 function useFit(key: string | undefined) {
   const ref = useRef<HTMLElement>(null)
   useLayoutEffect(() => {
@@ -171,8 +257,7 @@ function useFit(key: string | undefined) {
     const fit = () => {
       delete el.dataset.overflow
       el.querySelector('.quiz-scroll')?.scrollTo(0, 0)
-      for (const [context, scale] of FIT_STEPS) {
-        el.dataset.context = context ? 'shown' : 'folded'
+      for (const scale of FIT_STEPS) {
         el.style.setProperty('--fit', String(scale))
         if (fits()) return justifyWhereItReads(el)
       }
@@ -205,6 +290,8 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
   const [showAllResults, setShowAllResults] = useState(false)
   const [debugEnabled, setDebugEnabled] = useState(false)
   const [contextOpen, setContextOpen] = useState(false)
+  const [contextSheet, closeContext] = useContextSheet(contextOpen, () => setContextOpen(false))
+  const [contextHint, setContextHint] = useState(true)
   const advance = useRef<ReturnType<typeof setTimeout>>(undefined)
   useEffect(() => () => clearTimeout(advance.current), [])
 
@@ -218,12 +305,12 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
       .catch(() => setLoadError(true))
   }, [test])
 
-  // The file order already spreads topics, so a length N is the first N questions.
-  const questions = useMemo(() => (data ? data.questions.slice(0, length) : []), [data, length])
+  const questions = useMemo(() => (data ? shuffledQuiz(data.questions, length) : []), [data, length])
 
   const questionId = finished ? undefined : questions[currentIndex]?.id
   const fit = useFit(`${questionId}-${debugEnabled}`)
   useEffect(() => setContextOpen(false), [questionId])
+  useEffect(() => { if (currentIndex > 0) setContextHint(false) }, [currentIndex])
 
   const results = useMemo(
     () => (data ? calculateResults(data, questions, answers) : []),
@@ -344,18 +431,31 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
     <i className="quiz-progress" aria-hidden="true"><b style={{ width: `${progress}%` }} /></i>
     <main className="quiz-stage">
     <section ref={fit} className="quiz-question" aria-labelledby="quiz-prompt">
-      <p className="quiz-topic">{question.topic}</p>
-
-      <div className="quiz-copy" key={`question-${question.id}`}>
-        <h1 id="quiz-prompt">{question.prompt}</h1>
-        {/* The folded context (useFit): a small key under the question, discreet. */}
+      {/* The topic, and at the other end of its line the context's key: always in the
+          same place. On the first question, a note points at it until it is used or the
+          question is answered. */}
+      <div className="quiz-topic-row">
+        <p className="quiz-topic">{question.topic}</p>
         {question.context && (
-          <button type="button" className="quiz-context-open" onClick={() => setContextOpen(true)} aria-label="Ver el contexto" title="Contexto">
+          <button
+            type="button"
+            className="quiz-context-open"
+            onClick={() => { setContextOpen(true); setContextHint(false) }}
+            aria-label="Ver el contexto"
+            title="Contexto"
+          >
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
           </button>
         )}
-        {/* When it does not fit (useFit), it folds into the key on the topic's line. */}
-        {question.context && <p className="quiz-context">{question.context}</p>}
+        {contextHint && currentIndex === 0 && question.context && (
+          <p className="quiz-context-hint" onClick={() => setContextHint(false)}>
+            Toca <b>+</b> para leer el contexto de cada pregunta
+          </p>
+        )}
+      </div>
+
+      <div className="quiz-copy" key={`question-${question.id}`}>
+        <h1 id="quiz-prompt">{question.prompt}</h1>
       </div>
 
       {DEBUG_TOOL && (
@@ -428,9 +528,17 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
       </nav>
 
       {contextOpen && question.context && (
-        <div className="quiz-context-sheet" role="dialog" aria-label="Contexto de la pregunta">
+        <div
+          className="quiz-context-sheet"
+          role="dialog"
+          aria-label="Contexto de la pregunta"
+          ref={contextSheet}
+        >
+          <button type="button" className="quiz-context-close" onClick={closeContext} aria-label="Cerrar el contexto">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+          </button>
           <p>{question.context}</p>
-          <button type="button" onClick={() => setContextOpen(false)}>Cerrar</button>
+          <button type="button" className="quiz-context-done" onClick={closeContext}>Cerrar</button>
         </div>
       )}
     </section>

@@ -110,7 +110,9 @@ La web ofrece **dos tests** con preguntas propias, cada uno en `tests/<test>/`
 
 En cada test el usuario elige 10, 30 o 50 preguntas: son las N primeras de
 `seleccion.csv`, que ordena las preguntas repartiendo los temas por igual (ver
-[la selección](#de-candidata-a-pregunta-del-test)).
+[la selección](#de-candidata-a-pregunta-del-test)). La web las muestra en un orden
+aleatorio cada vez, barajando dentro de cada ronda de temas para que sigan repartidos,
+y baraja también las respuestas de cada pregunta (`shuffledQuiz` en `webpage/Quiz.tsx`).
 
 | Fichero | Qué decide |
 |---|---|
