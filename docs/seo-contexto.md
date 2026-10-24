@@ -201,3 +201,7 @@ claro y gris oscuro con el oscuro; nunca blanco.
   las puntuaciones. Solo aparece en desarrollo y añadiendo `?debug` a la dirección
   (`/test/index.html?debug`); en la web publicada no existe (`DEBUG_TOOL` en
   `webpage/Quiz.tsx`). Su estilo es provisional.
+- **Saltar al resultado.** Para editar la pantalla final sin responder el test: en
+  desarrollo, `/test/index.html?final` abre directamente el resultado del test de
+  programas (20 preguntas respondidas al azar; `?final#votaciones` para el de votaciones).
+  En la web publicada no existe (`JUMP_TO_RESULT` en `webpage/Quiz.tsx`).

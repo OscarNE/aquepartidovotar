@@ -1,10 +1,11 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
+import { Arrow } from './Arrow'
 import { Cube } from './Cube'
 import { DESIGNER, LEGAL } from './legal'
 import { RollingCubes } from './RollingCubes'
 import { StickerCloud, StickerSlots } from './Stickers'
-import { QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
+import { JUMP_TO_RESULT, QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
 import './landing.css'
 
@@ -28,14 +29,6 @@ const NAV_ITEMS = [
   ['Fuentes', '/dist/fuentes/index.html'],
 ] as const
 
-// A drawn arrow for links that lead on: square ends and the stroke of the buttons.
-export function Arrow() {
-  return (
-    <svg className="arrow" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M3 12h17M13 5l7 7-7 7" />
-    </svg>
-  )
-}
 
 // The site's footer, the same on every page. Above: what the project is, every page of
 // the site and how to reach us. Below: the legal pages (aviso legal: LSSI; privacidad:
@@ -157,6 +150,9 @@ type QuizChoice = { test: TestId; length: QuizLength }
 type Theme = 'dark' | 'light'
 
 // The system's preference until the person picks one; the pick is remembered.
+// The theme is already on the page before React (the scripts in index.html, so the dark
+// theme never flashes white): the build render says light, the root's data-theme may
+// already say dark (suppressHydrationWarning), and this catches up after.
 function useTheme() {
   // Keep the build render and the first browser render identical.
   const [theme, setTheme] = useState<Theme>('light')
@@ -173,6 +169,8 @@ function useTheme() {
   const toggle = () => {
     const next = theme === 'dark' ? 'light' : 'dark'
     try { localStorage.setItem('theme', next) } catch { /* Storage may be disabled. */ }
+    document.documentElement.dataset.theme = next
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', next === 'dark' ? '#000000' : '#f7f7f2')
     // A brief cross-fade between themes where the browser supports it; instant otherwise.
     if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) setTheme(next)
     else document.startViewTransition(() => flushSync(() => setTheme(next)))
@@ -335,7 +333,7 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   }
   const intro = useMeetIntro()
   return (
-    <div className="landing test-page" data-theme={theme}>
+    <div className="landing test-page" data-theme={theme} suppressHydrationWarning>
       <ElectionNotice />
       <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />
       <main ref={intro} className="test-modes">
@@ -384,7 +382,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const revealRef = useReveal()
 
   return (
-    <div ref={revealRef} className="landing" data-theme={theme}>
+    <div ref={revealRef} className="landing" data-theme={theme} suppressHydrationWarning>
       <ElectionNotice />
       <SiteHeader current="/" theme={theme} onToggleTheme={toggleTheme} hidden={headerHidden} />
 
@@ -468,7 +466,9 @@ function usePressFeel() {
 }
 
 export function App({ page = 'landing' }: { page?: Page }) {
-  const [choice, setChoice] = useState<QuizChoice | null>(null)
+  const [choice, setChoice] = useState<QuizChoice | null>(() => JUMP_TO_RESULT
+    ? { test: location.hash === '#votaciones' ? 'votaciones' : 'programas', length: 20 }
+    : null)
   // The test starts when the pressed button has come back up, so the press is felt.
   const startTest = (next: QuizChoice) => setTimeout(() => setChoice(next), PRESS_MS + 60)
   usePressFeel()
@@ -490,7 +490,7 @@ export function App({ page = 'landing' }: { page?: Page }) {
       </header>
     )
     return (
-      <div className="landing quiz-page" data-theme={theme}>
+      <div className="landing quiz-page" data-theme={theme} suppressHydrationWarning>
         <QuizExperience
           key={`${choice.test}-${choice.length}`}
           test={choice.test}

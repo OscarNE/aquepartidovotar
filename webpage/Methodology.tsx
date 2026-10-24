@@ -1,4 +1,4 @@
-import { Arrow } from './App'
+import { Arrow } from './Arrow'
 import { InfoPage } from './Pages'
 
 // What the page states about each test, computed from its quiz file at build time

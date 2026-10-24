@@ -13,6 +13,8 @@
 }
 /* The scrollbar's room always kept: pages with and without one line up (the header doesn't shift). */
 html { scrollbar-gutter: stable; }
+/* Set before the first paint (index.html), so the dark theme never flashes white. */
+html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .landing ::selection { color: var(--bg); background: var(--fg); }
 .landing button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 .landing button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
@@ -975,11 +977,15 @@ html { scrollbar-gutter: stable; }
    corners and colour (the key's grey), and the key's + turned into the × in that corner.
    The key hides meanwhile. */
 .quiz-context-sheet {
-  position: absolute; inset: 12px var(--quiz-x) auto; max-height: calc(100% - 24px); overflow: hidden auto; z-index: 2;
+  position: absolute; inset: 12px var(--quiz-x) auto; max-height: calc(100% - 24px); overflow: hidden auto; z-index: 7;
   display: grid; gap: 14px; padding: 20px; border: 1.5px solid var(--muted); border-radius: 7px; background: var(--bg);
   box-shadow: 0 4px 0 var(--muted);
 }
 .quiz-question:has(.quiz-context-sheet) .quiz-context-open { visibility: hidden; }
+/* Behind it the whole screen dims a little (the notice and header too), so the eye goes
+   to the sheet; a tap there closes it. Over the header (z-index 5). */
+.quiz-context-scrim { position: fixed; inset: 0; z-index: 6; background: rgb(0 0 0 / .22); }
+.landing[data-theme="dark"] .quiz-context-scrim { background: rgb(0 0 0 / .6); }
 .quiz-context-sheet p { margin: 0; font-size: 16px; line-height: 1.5; text-align: justify; hyphens: auto; }
 .quiz-context-sheet p[data-ragged] { text-align: left; }
 /* Closing, a key like the arrows: edge, hard shadow, the press. */
@@ -1011,5 +1017,95 @@ html { scrollbar-gutter: stable; }
   .quiz-question { padding-top: 12px; }
   .landing .quiz-nav button { height: 44px; }
 }
-/* The result is still on the old design (styles.css), its own colours, until it is redone. */
-.quiz-stage > .result-card, .quiz-stage > .quiz-state { width: min(900px, calc(100% - 32px)); margin: 16px auto; color: var(--ink); }
+/* Loading and errors are still on the old design (styles.css), its own colours. */
+.quiz-stage > .quiz-state { width: min(900px, calc(100% - 32px)); margin: 16px auto; color: var(--ink); }
+
+/* The result: the closest party as the headline (its colour, name and score), the ranking
+   below, one line per party with its bar, and the main key, Repetir, at --thumb-bottom
+   like on every page. With every party shown it grows and the page scrolls: a page to
+   read, not to answer. */
+.quiz-result {
+  position: relative; display: flex; flex-direction: column; width: 100%; max-width: calc(720px + 2 * var(--page-x)); margin: 0 auto;
+  min-height: calc(100svh - var(--notice-h) - var(--header-h));
+  padding: 28px var(--page-x) calc(var(--thumb-bottom) + env(safe-area-inset-bottom, 0px));
+}
+.quiz-result-eyebrow { margin: 0; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.quiz-result-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-top: 10px; }
+.quiz-result-head h1 {
+  min-width: 0; margin: 0; text-wrap: balance;
+  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 8vw, 48px); line-height: 1.08; letter-spacing: -.03em;
+}
+/* The party's colour opens the name, on its first line. */
+.quiz-result-head .quiz-result-swatch { display: inline-block; width: .62em; height: .62em; margin-right: .28em; border-radius: 6px; vertical-align: -.02em; transform-origin: 50% 100%; }
+/* The winner's square hops now and then, with a little squash on landing: alive, not busy. */
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-result-head .quiz-result-swatch { animation: winner-hop 2.6s cubic-bezier(.3, 0, .3, 1) calc(var(--after-wall) + 1.2s) infinite; }
+}
+@keyframes winner-hop {
+  0%, 62%, 100% { transform: none; }
+  66% { transform: scale(1.12, .86); }
+  74% { transform: translateY(-38%) scale(.94, 1.08); }
+  82% { transform: translateY(-46%) rotate(8deg); }
+  90% { transform: none; }
+  93% { transform: scale(1.1, .88); }
+  97% { transform: scale(.98, 1.03); }
+}
+.quiz-result-score { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
+.quiz-result-score strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 10vw, 56px); line-height: 1; }
+.quiz-result-score span { margin-left: 2px; color: var(--muted); font-size: 15px; font-weight: 700; }
+.quiz-result-meta { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+.quiz-result-swatch { flex-shrink: 0; display: block; width: 12px; height: 12px; border-radius: 3px; }
+
+.quiz-ranking { display: grid; gap: 14px; margin: 24px 0 0; padding: 20px 0 0; border-top: 1.5px solid var(--line); list-style: none; }
+.quiz-ranking li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 10px; }
+.quiz-ranking-name { min-width: 0; overflow: hidden; font-size: 15px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.quiz-ranking b { font-size: 16px; font-variant-numeric: tabular-nums; }
+.quiz-ranking-bar { grid-column: 1 / -1; display: block; height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--fg) 8%, var(--bg)); overflow: hidden; }
+.quiz-ranking-bar i { display: block; height: 100%; border-radius: 4px; transform-origin: left; }
+
+/* The parties by their short names (PSOE, PP…) where the full one has no room: the
+   headline on phones, a ranking line it overflows (data-short, Quiz.tsx). The full one
+   is kept for screen readers. */
+.party-name-short { display: none; }
+.quiz-ranking-name[data-short] .party-name-short { display: inline; }
+.quiz-ranking-name[data-short] .party-name-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 820px) {
+  .quiz-result-head .party-name-short { display: inline; }
+  .quiz-result-head .party-name-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+/* The way to the rest: words and the arrow, like Otros tests. */
+.landing .quiz-result-more {
+  display: inline-flex; align-self: flex-start; align-items: center; gap: 6px; margin-top: 16px; padding: 4px 0;
+  font-size: 15px; font-weight: 700; -webkit-tap-highlight-color: transparent;
+}
+.quiz-result-more:active .arrow { transform: translateX(8px); }
+@media (hover: hover) { .quiz-result-more:hover .arrow { transform: translateX(8px); } }
+.quiz-result-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+
+.quiz-result-actions { display: grid; justify-items: center; gap: 8px; margin-top: auto; padding-top: 24px; }
+.landing .quiz-result-actions .start-test-link { width: 100%; max-width: 360px; border: 1.5px solid var(--fg); background: var(--bg); font-weight: 750; }
+.landing .quiz-result-home { padding: 6px 12px; color: var(--muted); font-size: 15px; font-weight: 700; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-result-eyebrow, .quiz-result-head, .quiz-result-meta { animation: landing-in .6s cubic-bezier(.2, .6, .2, 1) var(--after-wall) both; }
+  .quiz-result-head { animation-delay: calc(var(--after-wall) + .08s); }
+  .quiz-result-meta { animation-delay: calc(var(--after-wall) + .16s); }
+  .quiz-ranking li { animation: landing-in .5s cubic-bezier(.2, .6, .2, 1) calc(var(--after-wall) + .3s + var(--i) * .08s) both; }
+  .quiz-ranking-bar i { animation: result-bar .8s cubic-bezier(.2, .7, .2, 1) calc(var(--after-wall) + .4s + var(--i) * .08s) both; }
+}
+@keyframes result-bar { from { transform: scaleX(0); } }
+/* The wall of party colours over the result, crumbling corner to corner (ResultWall in
+   Quiz.tsx): each square shrinks, turns and drops away. The result's own entrance starts
+   as it goes (--after-wall). */
+.quiz-result { --after-wall: 0s; }
+@media (prefers-reduced-motion: no-preference) { .quiz-result { --after-wall: .35s; } }
+.result-wall {
+  position: fixed; inset: calc(var(--notice-h) + var(--header-h)) 0 0; z-index: 4; display: grid; grid-template-columns: repeat(var(--cols), 1fr);
+  align-content: start; overflow: hidden; pointer-events: none;
+}
+/* Each tile is the page's background with a rounded square of colour inside, like the
+   site's squares: the tiles hide the result, the gaps between the squares never show it. */
+/* The 1px spread covers the hairline seams between fractional tiles. */
+.result-wall i { display: grid; aspect-ratio: 1; padding: 2px; background: var(--bg); box-shadow: 0 0 0 1px var(--bg); animation: wall-out .38s cubic-bezier(.5, 0, .75, .4) both; }
+.result-wall i::before { content: ''; border-radius: 26%; background: currentColor; }
+@keyframes wall-out { to { transform: translateY(40%) rotate(25deg) scale(0); opacity: .4; } }

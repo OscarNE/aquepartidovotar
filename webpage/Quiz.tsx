@@ -1,4 +1,5 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { Arrow } from './Arrow'
 
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 20 | 50
@@ -125,6 +126,18 @@ function shuffledQuiz(all: Question[], length: number): Question[] {
   return order.map((question) => ({ ...question, answers: shuffled(question.answers) }))
 }
 
+// The party's full name, or its short one (PSOE, PP…) where there is no room for it:
+// the headline on phones, a ranking line it does not fit (landing.css). Screen readers
+// always get the full one.
+function PartyName({ party }: { party: Party }) {
+  return (
+    <>
+      <span className="party-name-long">{party.name}</span>
+      <span className="party-name-short" aria-hidden="true">{party.shortName}</span>
+    </>
+  )
+}
+
 function datasetLabel(data: QuizData) {
   if (data.metadata.status === 'published') return `Versión ${data.metadata.version}`
   if (data.metadata.status === 'dummy-data') return 'Datos de demostración'
@@ -143,6 +156,11 @@ const ADVANCE_MS = 380
 
 // A tool for whoever reviews the data: each answer's points per party. Hidden: only in
 // development and with ?debug in the address (docs/seo-contexto.md).
+// For whoever edits the result screen: with ?final in the address, in development only,
+// the test opens straight on the result, answered at random (App.tsx picks the test from
+// the page: #votaciones or programas, 20 questions). See docs/seo-contexto.md.
+export const JUMP_TO_RESULT = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('final')
+
 const DEBUG_TOOL = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug')
 
 // The question, the answers and the context are justified, but not where it would leave holes: a text with a line
@@ -205,6 +223,10 @@ const fadeIn: Keyframe[] = [{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opac
 // the sheet's ×: the key does not move, it stretches.
 const turnIntoClose: Keyframe[] = [{ rotate: '0deg' }, { rotate: '45deg' }]
 
+// The page dims behind the sheet, so the eye goes to it.
+const scrimOf = (sheet: HTMLElement) =>
+  sheet.previousElementSibling?.matches('.quiz-context-scrim') ? sheet.previousElementSibling : null
+
 function useContextSheet(open: boolean, onClosed: () => void) {
   const ref = useRef<HTMLDivElement>(null)
   useLayoutEffect(() => {
@@ -221,6 +243,7 @@ function useContextSheet(open: boolean, onClosed: () => void) {
     const frames = morphFromKey(sheet)
     if (!frames) return
     const timing = { duration: 380, easing: 'cubic-bezier(.2, .8, .2, 1)' }
+    scrimOf(sheet)?.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: 'ease-out' })
     sheet.animate(frames, timing)
     for (const child of sheet.children) {
       if (child.matches('.quiz-context-close')) child.querySelector('svg')?.animate(turnIntoClose, timing)
@@ -232,6 +255,7 @@ function useContextSheet(open: boolean, onClosed: () => void) {
     const frames = sheet && morphFromKey(sheet)
     if (!sheet || !frames) return onClosed()
     const timing = { duration: 260, easing: 'cubic-bezier(.5, 0, .7, .3)', fill: 'forwards' as const }
+    scrimOf(sheet)?.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-in', fill: 'forwards' })
     for (const child of sheet.children) {
       if (child.matches('.quiz-context-close')) child.querySelector('svg')?.animate([...turnIntoClose].reverse(), timing)
       else child.animate([...fadeIn].reverse(), { ...timing, duration: 200 })
@@ -239,6 +263,40 @@ function useContextSheet(open: boolean, onClosed: () => void) {
     sheet.animate([...frames].reverse(), timing).finished.then(onClosed, onClosed)
   }
   return [ref, close] as const
+}
+
+// The result is uncovered by a wall of squares in the parties' colours that crumbles
+// away, corner to corner, in under a second; then it is gone from the page. Nothing
+// with reduced motion.
+const WALL_MS = 950
+
+function ResultWall({ colors }: { colors: string[] }) {
+  const [gone, setGone] = useState(false)
+  const { cols, cells } = useMemo(() => {
+    if (typeof window === 'undefined') return { cols: 0, cells: [] }
+    const cols = Math.max(10, Math.round(innerWidth / 36))
+    const rows = Math.ceil(innerHeight / (innerWidth / cols))
+    const cells = Array.from({ length: cols * rows }, (_, index) => {
+      const [col, row] = [index % cols, Math.floor(index / cols)]
+      return {
+        color: colors[Math.floor(Math.random() * colors.length)],
+        delay: ((col + row) / (cols + rows)) * 520 + Math.random() * 90,
+      }
+    })
+    return { cols, cells }
+  }, [colors])
+  useEffect(() => {
+    const timer = setTimeout(() => setGone(true), WALL_MS)
+    return () => clearTimeout(timer)
+  }, [])
+  if (gone || cells.length === 0 || matchMedia('(prefers-reduced-motion: reduce)').matches) return null
+  return (
+    <div className="result-wall" style={{ '--cols': cols } as CSSProperties} aria-hidden="true">
+      {cells.map((cell, index) => (
+        <i key={index} style={{ color: cell.color, animationDelay: `${cell.delay}ms` }} />
+      ))}
+    </div>
+  )
 }
 
 function useFit(key: string | undefined) {
@@ -312,6 +370,29 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
   useEffect(() => setContextOpen(false), [questionId])
   useEffect(() => { if (currentIndex > 0) setContextHint(false) }, [currentIndex])
 
+  useEffect(() => {
+    if (!JUMP_TO_RESULT || questions.length === 0) return
+    setAnswers(Object.fromEntries(questions.map((question) =>
+      [question.id, question.answers[Math.floor(Math.random() * question.answers.length)].id])))
+    setFinished(true)
+  }, [questions])
+
+  // In the ranking, each party's full name when it fits on its line, its short one when
+  // not (data-short, landing.css); the headline is short on phones regardless.
+  useLayoutEffect(() => {
+    if (!finished) return
+    const fit = () => {
+      for (const name of document.querySelectorAll<HTMLElement>('.quiz-ranking-name')) {
+        delete name.dataset.short
+        if (name.scrollWidth > name.clientWidth) name.dataset.short = ''
+      }
+    }
+    fit()
+    document.fonts?.ready.then(fit)
+    addEventListener('resize', fit)
+    return () => removeEventListener('resize', fit)
+  }, [finished, showAllResults])
+
   const results = useMemo(
     () => (data ? calculateResults(data, questions, answers) : []),
     [data, questions, answers],
@@ -356,55 +437,54 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
 
   if (finished) {
     const visibleResults = showAllResults ? results : results.slice(0, 5)
+    const best = results[0]
+    const wallColors = results.map((party) => party.color)
 
+    // The result, in the site's language: the closest party as the headline, then the
+    // ranking, each party with its colour, bar and score on its own line; the bars grow
+    // one after the other. Repeating is the main key, by the thumb.
     return (
       <>
       {chrome}
       <main className="quiz-stage">
-      <section className="quiz-card result-card" aria-live="polite">
-        <div className="quiz-meta">
-          <span>Resultado orientativo · {data.metadata.test?.title ?? test}</span>
-          <span>{datasetLabel(data)}</span>
+      <section className="quiz-result" aria-live="polite" aria-labelledby="quiz-result-title">
+        <ResultWall colors={wallColors} />
+        <p className="quiz-result-eyebrow">Tu coincidencia más cercana</p>
+        <div className="quiz-result-head">
+          <h1 id="quiz-result-title">
+            <i className="quiz-result-swatch" style={{ backgroundColor: best?.color }} aria-hidden="true" />
+            {best && <PartyName party={best} />}
+          </h1>
+          <p className="quiz-result-score"><strong>{best?.similarity}</strong><span>/100</span></p>
         </div>
-        <div className="result-heading">
-          <div>
-            <p>Tu coincidencia más cercana</p>
-            <h1>{results[0]?.name}</h1>
-            <span>{results[0]?.description}</span>
-          </div>
-          <div className="result-score">
-            <strong>{results[0]?.similarity}</strong>
-            <span>sobre 100</span>
-          </div>
-        </div>
+        <p className="quiz-result-meta">{data.metadata.test?.title ?? test} · {datasetLabel(data)}</p>
 
-        <div className="ranking" aria-label="Clasificación de afinidad">
+        <ol className="quiz-ranking" aria-label="Afinidad con cada partido">
           {visibleResults.map((party, index) => (
-            <div className="ranking-row" key={party.id}>
-              <span className="rank">{index + 1}</span>
-              <span className="party-dot" style={{ backgroundColor: party.color }} aria-hidden="true" />
-              <strong>{party.name}</strong>
-              <span className="ranking-bar" aria-hidden="true">
+            <li key={party.id} style={{ '--i': index } as CSSProperties}>
+              <i className="quiz-result-swatch" style={{ backgroundColor: party.color }} aria-hidden="true" />
+              <span className="quiz-ranking-name"><PartyName party={party} /></span>
+              <b>{party.similarity}</b>
+              <span className="quiz-ranking-bar" aria-hidden="true">
                 <i style={{ width: `${party.similarity}%`, backgroundColor: party.color }} />
               </span>
-              <b>{party.similarity}</b>
-            </div>
+            </li>
           ))}
-        </div>
+        </ol>
 
         {results.length > 5 && (
-          <button className="show-results" type="button" onClick={() => setShowAllResults((value) => !value)}>
-            {showAllResults ? 'Mostrar solo los primeros' : `Ver los ${results.length} partidos`}
+          <button className="quiz-result-more" type="button" onClick={() => setShowAllResults((value) => !value)}>
+            {showAllResults ? 'Ver solo los primeros' : `Ver los ${results.length} partidos`}<Arrow />
           </button>
         )}
 
-        <p className="result-note">
+        <p className="quiz-result-note">
           Este resultado compara afinidad política; no predice qué partido deberías votar.
           {data.metadata.status !== 'published' && ' La metodología y los datos siguen en revisión.'}
         </p>
-        <div className="result-actions">
-          <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
-          <button className="solid-button" type="button" onClick={restart}>Repetir el test</button>
+        <div className="quiz-result-actions">
+          <button className="start-test-link" type="button" onClick={restart}>Repetir el test</button>
+          <button className="quiz-result-home" type="button" onClick={onExit}>Volver al inicio</button>
         </div>
       </section>
       </main>
@@ -527,6 +607,7 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
         </button>
       </nav>
 
+      {contextOpen && question.context && <div className="quiz-context-scrim" onClick={closeContext} aria-hidden="true" />}
       {contextOpen && question.context && (
         <div
           className="quiz-context-sheet"

@@ -51,7 +51,7 @@ try {
   assert.ok(styles.length, 'Expected the stylesheet link in the template')
   // The theme the visitor chose on the landing (or their system's), applied before the
   // page is painted, so a static page is never white with the dark theme.
-  const THEME = `<script>try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelector('.landing').dataset.theme=t}catch(e){}</script>`
+  const THEME = `<script>try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelector('.landing').dataset.theme=t;document.documentElement.dataset.theme=t}catch(e){}</script>`
   for (const page of await renderPages()) {
     assert.equal((page.markup.match(/<h1[\s>]/g) ?? []).length, 1, `Expected one h1 in ${page.dir}`)
     await mkdir(`dist/${page.dir}`, { recursive: true })
