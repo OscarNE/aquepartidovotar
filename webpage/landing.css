@@ -498,16 +498,32 @@
   .landing-headline > :first-child { animation-delay: .1s; }
   .landing-headline > :nth-child(2) { animation-delay: .45s; }
   .landing-cta { animation-delay: .8s; }
-  /* The test page reveals the same way, top to bottom, the keys last. */
-  .test-modes hgroup > *, .test-modes > :not(hgroup) { animation: landing-in 1s cubic-bezier(.2, .6, .2, 1) both; }
-  .test-modes hgroup > :first-child { animation-delay: .1s; }
-  .test-modes hgroup > :nth-child(2) { animation-delay: .35s; }
-  .test-modes hgroup > :nth-child(3) { animation-delay: .5s; }
-  .test-modes > .test-modes-info { animation-delay: .6s; }
-  .test-modes > .test-modes-motto { animation-delay: .85s; }
-  .test-modes > .test-modes-start { animation-delay: 1.1s; }
-  .test-modes > .test-modes-source { animation-delay: 1.35s; }
+  /* The test page: the title and what goes with it, then the keys, both together in the
+     middle of the screen (--meet-*, useMeetIntro in App.tsx); then they part, to their
+     places, and the modes appear in the blank left between them; the line last. Paused
+     until the distances are measured. */
+  .test-modes hgroup > *, .test-modes > :not(hgroup) { animation: landing-in .8s cubic-bezier(.2, .6, .2, 1) both; }
+  .test-modes hgroup > :first-child { animation-delay: 0s; }
+  .test-modes hgroup > :nth-child(2) { animation-delay: .12s; }
+  .test-modes hgroup > :nth-child(3) { animation-delay: .24s; }
+  .test-modes > .test-modes-start {
+    animation: landing-in .8s cubic-bezier(.2, .6, .2, 1) .36s both, test-meet-up .7s var(--meet-ease) .95s both;
+  }
+  .test-modes > .test-modes-source {
+    animation: landing-in .8s cubic-bezier(.2, .6, .2, 1) .44s both, test-meet-up-note .7s var(--meet-ease) .95s both;
+  }
+  .test-modes hgroup { animation: test-meet-down .7s var(--meet-ease) .95s both; }
+  .test-modes > .test-modes-info { animation: test-modes-in .6s cubic-bezier(.2, .6, .2, 1) 1.55s both; }
+  .test-modes > .test-modes-motto { animation-delay: 1.8s; }
+  .test-modes { --meet-ease: cubic-bezier(.45, 0, .2, 1); }
+  .test-modes:not([data-ready]), .test-modes:not([data-ready]) * { animation-play-state: paused; }
 }
+@keyframes test-meet-down { from { translate: 0 var(--meet-top, 0px); } }
+@keyframes test-meet-up { from { translate: 0 calc(-1 * var(--meet-bottom, 0px)); } }
+/* The note under the keys has its own translate (its place under them): kept. */
+@keyframes test-meet-up-note { from { translate: 0 calc(100% - var(--meet-bottom, 0px)); } to { translate: 0 100%; } }
+/* Into the blank left between them once they have parted. */
+@keyframes test-modes-in { from { opacity: 0; transform: scale(.96); } }
 
 /* Fading in as they come on screen (data-reveal; useReveal in App.tsx), one after
    another within each section. */

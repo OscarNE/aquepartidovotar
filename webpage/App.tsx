@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { Cube } from './Cube'
 import { DESIGNER, LEGAL } from './legal'
@@ -293,6 +293,27 @@ const MODES: { length: QuizLength; title: string; time: string; text: string }[]
   { length: 50, title: 'Completo', time: '~25 min', text: 'Más preguntas por tema para afinar el resultado.' },
 ]
 
+// The test page's entrance (landing.css): the title and the keys first appear together in
+// the middle, then they part to their places and the modes appear between them. Where that
+// middle is depends on the screen, so it is measured here, from the final layout: each
+// moves half the room between them, less a little gap. The animations wait for this
+// (data-ready), paused on their first frame.
+function useMeetIntro() {
+  const ref = useRef<HTMLElement>(null)
+  useLayoutEffect(() => {
+    const main = ref.current
+    const title = main?.querySelector('hgroup')
+    const keys = main?.querySelector<HTMLElement>('.test-modes-start')
+    if (!main || !title || !keys) return
+    const room = keys.offsetTop - (title.offsetTop + title.offsetHeight)
+    const meet = `${Math.max(0, room / 2 - 18)}px`
+    main.style.setProperty('--meet-top', meet)
+    main.style.setProperty('--meet-bottom', meet)
+    main.dataset.ready = ''
+  }, [])
+  return ref
+}
+
 function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const [theme, toggleTheme] = useTheme()
   // The programs' test by default; the link under the intro swaps to the other one, kept in
@@ -307,11 +328,12 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
     setTestId(other.id)
     history.replaceState(null, '', other.id === 'programas' ? location.pathname : '#votaciones')
   }
+  const intro = useMeetIntro()
   return (
     <div className="landing test-page" data-theme={theme}>
       <ElectionNotice />
       <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />
-      <main className="test-modes">
+      <main ref={intro} className="test-modes">
         {/* Copy after JT's proposal: a clearer intro, the modes between rules, a line in
             the middle of the spare room, and the two keys grouped as one selector. */}
         <hgroup>
