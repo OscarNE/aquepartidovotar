@@ -289,8 +289,8 @@ function TestList({ onStart }: { onStart: (choice: QuizChoice) => void }) {
 // on the same page.
 const MODES: { length: QuizLength; title: string; time: string; text: string }[] = [
   // The times are a rough estimate: about half a minute a question.
-  { length: 20, title: 'Rápido', time: '~10 min', text: 'Una pregunta de cada tema: lo esencial para un primer resultado.' },
-  { length: 50, title: 'Completo', time: '~25 min', text: 'Más preguntas de cada tema, para afinar el resultado.' },
+  { length: 20, title: 'Rápido', time: '~10 min', text: 'Una pregunta por tema para obtener un primer resultado.' },
+  { length: 50, title: 'Completo', time: '~25 min', text: 'Más preguntas por tema para afinar el resultado.' },
 ]
 
 function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
@@ -300,9 +300,11 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
     <div className="landing test-page" data-theme={theme}>
       <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />
       <main className="test-modes">
+        {/* Copy after JT's proposal: a clearer intro, the modes between rules, a line in
+            the middle of the spare room, and the two keys grouped as one selector. */}
         <hgroup>
           <h1>¿Cuánto tiempo tienes?</h1>
-          <p>Dos modos, las mismas fuentes. Tú eliges la profundidad.</p>
+          <p>Elige cuánto quieres profundizar. Ambos modos se basan en los mismos programas electorales.</p>
         </hgroup>
         <dl className="test-modes-info">
           {MODES.map((mode) => (
@@ -313,6 +315,7 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           ))}
         </dl>
         <p className="test-modes-source">{test.period}</p>
+        <p className="test-modes-motto">Mismo criterio, distinta profundidad.</p>
         <div className="test-modes-start" role="group" aria-label="Elige cuántas preguntas">
           {MODES.map((mode) => (
             <button key={mode.length} type="button" onClick={() => onStart({ test: test.id, length: mode.length })}>

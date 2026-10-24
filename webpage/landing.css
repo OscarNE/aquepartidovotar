@@ -706,26 +706,43 @@
    and what each length is up top, the two buttons side by side at the bottom, where the
    thumb reaches. The page's own background: white with the light theme. */
 .test-modes {
-  display: flex; flex-direction: column; gap: 28px; width: 100%; max-width: calc(640px + 2 * var(--page-x)); margin: 0 auto;
-  min-height: calc(100svh - var(--header-h)); padding: var(--page-top) var(--page-x) var(--thumb-bottom);
+  display: flex; flex-direction: column; gap: 18px; width: 100%; max-width: calc(640px + 2 * var(--page-x)); margin: 0 auto;
+  /* The keys' bottom, not the tray's, at --thumb-bottom: the tray's own padding is taken off. */
+  min-height: calc(100svh - var(--header-h)); padding: var(--page-top) var(--page-x) calc(var(--thumb-bottom) - 12px);
 }
 .test-modes hgroup { text-align: center; }
 .test-modes h1 {
-  margin: 0 0 14px; font-family: Georgia, 'Times New Roman', serif;
+  margin: 0 0 10px; font-family: Georgia, 'Times New Roman', serif;
   font-size: var(--statement); font-weight: 700; line-height: 1.1; letter-spacing: -.035em;
 }
-.test-modes hgroup p { max-width: 34ch; margin: 0 auto; color: var(--muted); font-size: 18px; line-height: 1.5; }
-.test-modes-info { display: grid; gap: 18px; margin: 0; }
-.test-modes-info dt { font-size: 16px; }
-.test-modes-info dd { margin: 4px 0 0; color: var(--muted); font-size: 16px; line-height: 1.5; }
-.test-modes-source { margin: 0; color: var(--muted); font-size: 13px; letter-spacing: .06em; text-align: center; text-transform: uppercase; }
+.test-modes hgroup p { max-width: 36ch; margin: 0 auto; color: var(--muted); font-size: 16px; line-height: 1.45; }
+.test-modes-info { display: grid; gap: 10px; margin: 0; padding-block: 14px; border-block: 1px solid var(--line); }
+.test-modes-info dt { font-size: 15px; }
+.test-modes-info dd { margin: 2px 0 0; color: var(--muted); font-size: 15px; line-height: 1.4; }
+.test-modes-source { margin: 0; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-align: center; text-transform: uppercase; }
+/* A single line, in the middle of the room left between the note and the keys. */
+.test-modes-motto {
+  margin: auto 0; text-align: center;
+  font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-style: italic; line-height: 1.3;
+}
+/* Everything must fit on the screen, the keys where the thumb is: on short screens the
+   line goes, it is only filling. */
+@media (max-height: 720px) and (max-width: 820px) {
+  .test-modes-motto { display: none; }
+  .test-modes-source { margin-bottom: auto; }
+  .test-modes { gap: 14px; }
+  .test-modes-info { gap: 6px; padding-block: 10px; }
+  .test-modes-start button { min-height: 80px; }
+}
 /* The two buttons: the protagonists, only the length in them, pushed to the bottom.
    Each is a computer key: a base of another shade and, on it, the key's top, a smaller
    rounded square, not quite centred (more base shows below, like a keycap's slope). */
-.test-modes-start { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: auto; }
+.test-modes-start { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+/* Both keys on one light tray, like a piece of keyboard: one selector, not two loose buttons. */
+.test-modes-start { padding: 8px 8px 12px; border-radius: 20px; /* 12px: see .test-modes */ background: color-mix(in srgb, var(--fg) 5%, var(--bg)); }
 .test-modes-start button {
   --base: color-mix(in srgb, var(--fg) 14%, var(--bg));
-  display: grid; min-height: clamp(120px, 34vw, 160px); padding: 4px 5px 10px;
+  display: grid; min-height: clamp(104px, 28vw, 150px); padding: 4px 5px 10px;
   border: 2px solid var(--fg); border-radius: 16px; background: var(--base); color: var(--fg);
   font: inherit; font-size: 16px; font-weight: 700; cursor: pointer;
 }
@@ -733,7 +750,7 @@
   display: grid; place-content: center; gap: 4px; border-radius: 10px; background: var(--bg);
   box-shadow: 0 1px 0 color-mix(in srgb, var(--fg) 25%, transparent);
 }
-.keycap strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(48px, 14vw, 64px); font-weight: 700; line-height: 1; }
+.keycap strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(42px, 12vw, 60px); font-weight: 700; line-height: 1; }
 /* The recommended length: a black key (white with the dark theme). */
 .test-modes-start button:first-child { --base: color-mix(in srgb, var(--fg) 62%, var(--bg)); }
 .test-modes-start button:first-child .keycap { background: var(--fg); color: var(--bg); }
