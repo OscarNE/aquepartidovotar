@@ -444,6 +444,7 @@ export type Page = 'landing' | 'test'
 // can give the lightest buzz. The test starts once the button is back up.
 const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .quiz-nav button, .quiz-context-open, .quiz-context-done'
 const PRESS_MS = 110
+const EXIT_MS = 300
 function usePressFeel() {
   useEffect(() => {
     const down = (event: PointerEvent) => {
@@ -473,6 +474,15 @@ export function App({ page = 'landing' }: { page?: Page }) {
   const startTest = (next: QuizChoice) => setTimeout(() => setChoice(next), PRESS_MS + 60)
   usePressFeel()
   const [theme, toggleTheme] = useTheme()
+  // Leaving the test is not a cut: the × turns away and the question fades and sinks,
+  // then the page it came from comes in with its own entrance (landing.css).
+  const [leaving, setLeaving] = useState(false)
+  const exitTest = () => {
+    if (leaving) return
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return setChoice(null)
+    setLeaving(true)
+    setTimeout(() => { setChoice(null); setLeaving(false) }, EXIT_MS)
+  }
 
   if (choice) {
     // The quiz: the notice and the site's header on every screen, the brand where it
@@ -483,19 +493,19 @@ export function App({ page = 'landing' }: { page?: Page }) {
         <span className="landing-brand"><Brand /></span>
         <div className="header-actions">
           <ThemeToggle theme={theme} onToggle={toggleTheme} />
-          <button type="button" className="quiz-exit" onClick={() => setChoice(null)} aria-label="Salir del test" title="Salir del test">
+          <button type="button" className="quiz-exit" onClick={exitTest} aria-label="Salir del test" title="Salir del test">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
           </button>
         </div>
       </header>
     )
     return (
-      <div className="landing quiz-page" data-theme={theme} suppressHydrationWarning>
+      <div className="landing quiz-page" data-theme={theme} data-leaving={leaving || undefined} suppressHydrationWarning>
         <QuizExperience
           key={`${choice.test}-${choice.length}`}
           test={choice.test}
           length={choice.length}
-          onExit={() => setChoice(null)}
+          onExit={exitTest}
           notice={<ElectionNotice />}
           header={header}
         />

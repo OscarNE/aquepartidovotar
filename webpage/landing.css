@@ -857,7 +857,16 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-page { display: block; }
 /* In the menu button's place and box (.site-navigation summary), so the theme switch stays put. */
 .header-actions .quiz-exit { display: grid; place-items: center; width: 44px; height: 44px; }
-.quiz-exit svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.quiz-exit svg {
+  width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round;
+  transition: rotate 300ms cubic-bezier(.3, 1.5, .5, 1), scale 300ms cubic-bezier(.3, 1.5, .5, 1);
+}
+/* Leaving (exitTest in App.tsx): the × gives a quarter turn and shrinks, pressed it
+   already gives a little; the question and the progress fade and sink. */
+.quiz-exit:active svg { scale: .82; transition-duration: 80ms; }
+.quiz-page[data-leaving] .quiz-exit svg { rotate: 90deg; scale: .7; }
+.quiz-page .quiz-stage, .quiz-page .quiz-progress { transition: opacity 260ms ease-in, translate 260ms ease-in; }
+.quiz-page[data-leaving] .quiz-stage, .quiz-page[data-leaving] .quiz-progress { opacity: 0; translate: 0 10px; }
 .quiz-question {
   --fit: 1; --quiz-x: var(--page-x);
   position: relative; display: flex; flex-direction: column;
