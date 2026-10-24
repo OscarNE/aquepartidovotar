@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Brand, Navigation, SiteFooter } from './App'
+import { Brand, ElectionNotice, Navigation, SiteFooter } from './App'
 import { LEGAL } from './legal'
 
 // The layout of the site's static pages (prerender.mjs): the landing's header and
@@ -7,6 +7,7 @@ import { LEGAL } from './legal'
 export function InfoPage({ path, children }: { path: string; children: ReactNode }) {
   return (
     <div className="landing method-page" data-theme="light">
+      <ElectionNotice />
       <header className="landing-header">
         <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
         <div className="header-actions"><Navigation current={path} /></div>

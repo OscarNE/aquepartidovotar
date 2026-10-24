@@ -134,7 +134,7 @@ const ELECTION_DAY = new Date(Date.UTC(2026, 10, 29))
 const inSpanish = (options: Intl.DateTimeFormatOptions) =>
   new Intl.DateTimeFormat('es', { ...options, timeZone: 'UTC' }).format(ELECTION_DAY)
 
-function ElectionNotice() {
+export function ElectionNotice() {
   return (
     <p className="election-notice">
       {/* Material Icons "event" (Apache 2.0), inlined: no request to Google's servers. */}
@@ -295,26 +295,45 @@ const MODES: { length: QuizLength; title: string; time: string; text: string }[]
 
 function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const [theme, toggleTheme] = useTheme()
-  const test = TESTS.find((item) => item.id === 'programas')!
+  // The programs' test by default; the link under the intro swaps to the other one, kept in
+  // the hash (#votaciones) so it survives a reload. After mount: the prerender has no hash.
+  const [testId, setTestId] = useState<TestId>('programas')
+  useEffect(() => {
+    if (location.hash === '#votaciones') setTestId('votaciones')
+  }, [])
+  const test = TESTS.find((item) => item.id === testId)!
+  const other = TESTS.find((item) => item.id !== testId)!
+  const switchTest = () => {
+    setTestId(other.id)
+    history.replaceState(null, '', other.id === 'programas' ? location.pathname : '#votaciones')
+  }
   return (
     <div className="landing test-page" data-theme={theme}>
+      <ElectionNotice />
       <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />
       <main className="test-modes">
         {/* Copy after JT's proposal: a clearer intro, the modes between rules, a line in
             the middle of the spare room, and the two keys grouped as one selector. */}
         <hgroup>
-          <h1>¿Cuánto tiempo tienes?</h1>
-          <p>Elige cuánto quieres profundizar. Ambos modos se basan en los mismos programas electorales.</p>
+          <h1>Elige tu recorrido</h1>
+          <p>Una primera aproximación o un análisis más completo.</p>
+          {/* Which test the keys start, and the way to the other one. */}
+          <p className="test-modes-current">
+            {test.heading}<span aria-hidden="true">·</span>
+            <button type="button" className="test-modes-switch" onClick={switchTest}>Otros tests<Arrow /></button>
+          </p>
         </hgroup>
         <dl className="test-modes-info">
           {MODES.map((mode) => (
             <div key={mode.length}>
-              <dt><strong>{mode.title}</strong> · {mode.length} preguntas · {mode.time}</dt>
+              <dt>
+                <strong>{mode.title}</strong>
+                <span className="test-modes-chips"><span>{mode.length} preguntas</span><span>{mode.time}</span></span>
+              </dt>
               <dd>{mode.text}</dd>
             </div>
           ))}
         </dl>
-        <p className="test-modes-source">{test.period}</p>
         <p className="test-modes-motto">Mismo criterio, distinta profundidad.</p>
         <div className="test-modes-start" role="group" aria-label="Elige cuántas preguntas">
           {MODES.map((mode) => (
@@ -324,6 +343,8 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
             </button>
           ))}
         </div>
+        {/* In the room under the keys (landing.css), not above them. */}
+        <p className="test-modes-source">{test.period}</p>
       </main>
       <SiteFooter />
     </div>
@@ -430,6 +451,7 @@ export function App({ page = 'landing' }: { page?: Page }) {
 
     return (
       <div className="quiz-page">
+        <ElectionNotice />
         <header className="quiz-header">
           <button type="button" className="back-button" onClick={() => setChoice(null)}>
             <span aria-hidden="true">←</span> Salir del test

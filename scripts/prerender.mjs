@@ -30,7 +30,7 @@ try {
   await writeFile('dist/index.html', html)
   // The test page: the same template and bundle, prerendered as the test page.
   const testMarkup = render('test')
-  assert.match(testMarkup.replace(/<[^>]+>/g, ''), /¿Cuánto tiempo tienes?/)
+  assert.match(testMarkup.replace(/<[^>]+>/g, ''), /Elige tu recorrido/)
   assert.equal((testMarkup.match(/<h1[\s>]/g) ?? []).length, 1, 'Expected one h1 in the test page')
   await mkdir('dist/test', { recursive: true })
   await writeFile('dist/test/index.html', template

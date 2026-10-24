@@ -446,6 +446,8 @@
 /* With the dark theme, the lifted black of .inverted instead of white. */
 .landing[data-theme="dark"] .election-notice { background: #161616; color: color-mix(in srgb, var(--fg) 75%, var(--bg)); }
 .landing[data-theme="dark"] .notice-label { color: var(--fg); }
+/* The quiz is still on the old design (styles.css), without this palette: black on white. */
+.quiz-page .election-notice { --fg: #000; --bg: #fff; --notice-h: 32px; }
 
 /* Theme switch: the page cross-fades (view transition) and the new icon turns in. */
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
@@ -496,6 +498,15 @@
   .landing-headline > :first-child { animation-delay: .1s; }
   .landing-headline > :nth-child(2) { animation-delay: .45s; }
   .landing-cta { animation-delay: .8s; }
+  /* The test page reveals the same way, top to bottom, the keys last. */
+  .test-modes hgroup > *, .test-modes > :not(hgroup) { animation: landing-in 1s cubic-bezier(.2, .6, .2, 1) both; }
+  .test-modes hgroup > :first-child { animation-delay: .1s; }
+  .test-modes hgroup > :nth-child(2) { animation-delay: .35s; }
+  .test-modes hgroup > :nth-child(3) { animation-delay: .5s; }
+  .test-modes > .test-modes-info { animation-delay: .6s; }
+  .test-modes > .test-modes-motto { animation-delay: .85s; }
+  .test-modes > .test-modes-start { animation-delay: 1.1s; }
+  .test-modes > .test-modes-source { animation-delay: 1.35s; }
 }
 
 /* Fading in as they come on screen (data-reveal; useReveal in App.tsx), one after
@@ -706,33 +717,78 @@
    and what each length is up top, the two buttons side by side at the bottom, where the
    thumb reaches. The page's own background: white with the light theme. */
 .test-modes {
-  display: flex; flex-direction: column; gap: 18px; width: 100%; max-width: calc(640px + 2 * var(--page-x)); margin: 0 auto;
+  display: flex; flex-direction: column; gap: 36px; width: 100%; max-width: calc(640px + 2 * var(--page-x)); margin: 0 auto;
   /* The keys' bottom, not the tray's, at --thumb-bottom: the tray's own padding is taken off. */
-  min-height: calc(100svh - var(--header-h)); padding: var(--page-top) var(--page-x) calc(var(--thumb-bottom) - 12px);
+  min-height: calc(100svh - var(--header-h) - var(--notice-h)); padding: var(--page-top) var(--page-x) calc(var(--thumb-bottom) - 12px);
 }
 .test-modes hgroup { text-align: center; }
 .test-modes h1 {
   margin: 0 0 10px; font-family: Georgia, 'Times New Roman', serif;
   font-size: var(--statement); font-weight: 700; line-height: 1.1; letter-spacing: -.035em;
 }
-.test-modes hgroup p { max-width: 36ch; margin: 0 auto; color: var(--muted); font-size: 16px; line-height: 1.45; }
-.test-modes-info { display: grid; gap: 10px; margin: 0; padding-block: 14px; border-block: 1px solid var(--line); }
-.test-modes-info dt { font-size: 15px; }
-.test-modes-info dd { margin: 2px 0 0; color: var(--muted); font-size: 15px; line-height: 1.4; }
-.test-modes-source { margin: 0; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-align: center; text-transform: uppercase; }
-/* A single line, in the middle of the room left between the note and the keys. */
+/* The type of the landing's «Organizamos los datos…» (.test-sources-lede), capped so it
+   stays under the title on wide screens. */
+.test-modes hgroup p {
+  margin: 0 auto; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 3.6vw, 28px);
+  line-height: 1.15; letter-spacing: -.03em; text-wrap: balance;
+}
+/* Each mode a card, on the same light shade as the keys' tray, its length and time in chips.
+   The room left on tall screens is shared evenly above the cards, the line and the keys
+   (their auto margins), on top of the flex gap: the same space on every side of them. */
+.test-modes-info { display: grid; gap: 22px; margin: auto 0 0; }
+/* A stroke too, the light shade alone fades on poor screens; much softer than the keys'
+   so the cards don't look like buttons. */
+.test-modes-info > div { padding: 14px 16px; border: 1.5px solid color-mix(in srgb, var(--fg) 28%, var(--bg)); border-radius: 14px; background: color-mix(in srgb, var(--fg) 5%, var(--bg)); }
+.test-modes-info dt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 8px; font-size: 17px; }
+/* Title and chips on one line, down to the narrowest phones. */
+.test-modes-chips { display: flex; gap: 4px; }
+.test-modes-chips span {
+  /* Tags, not buttons: a soft fill and no stroke. */
+  padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--fg) 10%, var(--bg));
+  font-size: clamp(12px, 3.4vw, 13px); font-weight: 600; white-space: nowrap;
+}
+.test-modes-info dd { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.4; }
+/* Just under the keys' tray, in the room left down to --thumb-bottom: out of the flow,
+   so it never moves them. One line down to the narrowest phones. */
+.test-modes { position: relative; }
+.test-modes-source {
+  position: absolute; inset-inline: 0; bottom: calc(var(--thumb-bottom) - 12px - 12px); translate: 0 100%; margin: 0;
+  text-align: center; color: var(--muted); font-size: clamp(12px, 3.4vw, 13px); font-weight: 700; letter-spacing: .04em;
+  text-transform: uppercase; white-space: nowrap;
+}
+/* Under the intro: the test the keys start and the way to the other one, only words and
+   the arrow, which slides on as in the landing's links. */
+.test-modes hgroup .test-modes-current {
+  display: flex; justify-content: center; align-items: center; gap: 8px; margin: 14px 0 0; white-space: nowrap;
+  color: var(--muted); font: 600 clamp(13px, 3.9vw, 15px)/1.3 Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0;
+}
+.test-modes .test-modes-switch {
+  display: inline-flex; align-items: center; gap: 6px; padding: 2px 0; border: 0; background: none; color: var(--fg); white-space: nowrap;
+  font: inherit; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.test-modes-switch:active .arrow { transform: translateX(8px); }
+@media (hover: hover) { .test-modes-switch:hover .arrow { transform: translateX(8px); } }
+
+.test-modes-start { margin-top: auto; }
+/* A single line, between the cards and the keys. */
 .test-modes-motto {
-  margin: auto 0; text-align: center;
+  margin: auto 0 0; text-align: center;
   font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-style: italic; line-height: 1.3;
 }
-/* Everything must fit on the screen, the keys where the thumb is: on short screens the
+/* Everything must fit on the screen, the keys where the thumb is: below 860px high the
    line goes, it is only filling. */
-@media (max-height: 720px) and (max-width: 820px) {
-  .test-modes-motto { display: none; }
-  .test-modes-source { margin-bottom: auto; }
-  .test-modes { gap: 14px; }
-  .test-modes-info { gap: 6px; padding-block: 10px; }
-  .test-modes-start button { min-height: 80px; }
+@media (max-height: 860px) { .test-modes-motto { display: none; } }
+@media (max-height: 760px) and (max-width: 820px) {
+  .test-modes { gap: 26px; }
+  .test-modes h1 { margin-bottom: 6px; }
+  .test-modes-info { gap: 16px; }
+  .test-modes-info > div { padding: 10px 14px; }
+  .test-modes-info dd { margin-top: 4px; }
+  .test-modes-start button { min-height: 72px; }
+}
+/* The shortest screens: each mode only its name and chips, the descriptions go. */
+@media (max-height: 680px) and (max-width: 820px) {
+  .test-modes-info dd { display: none; }
 }
 /* The two buttons: the protagonists, only the length in them, pushed to the bottom.
    Each is a computer key: a base of another shade and, on it, the key's top, a smaller
