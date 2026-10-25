@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 
 type Ranked = { id: string, name: string, shortName: string, color: string, similarity: number }
 
@@ -105,7 +105,8 @@ async function drawCard(results: Ranked[], testTitle: string): Promise<Blob | nu
   return new Promise((resolve) => canvas.toBlob(resolve, 'image/png'))
 }
 
-export function ShareResult({ results, testTitle }: { results: Ranked[], testTitle: string }) {
+// `children`: what goes above the keys (the result's disclaimer, Quiz.tsx).
+export function ShareResult({ results, testTitle, children }: { results: Ranked[], testTitle: string, children?: ReactNode }) {
   const best = results[0]
   const card = useRef<Promise<Blob | null> | null>(null)
   const [note, setNote] = useState('')
@@ -155,9 +156,10 @@ export function ShareResult({ results, testTitle }: { results: Ranked[], testTit
 
   return (
     <div className="quiz-share">
-      <button className="start-test-link quiz-share-main" type="button" onClick={share}>Compartir mi resultado</button>
-      {/* The other ways: a key with its icon, its name for screen readers and as a tooltip. */}
-      <ul className="quiz-share-links" aria-label="Otras formas de compartir">
+      {children}
+      {/* The ways to share: a key each, its icon, its name for screen readers and as a
+          tooltip; in the middle the phone's own share sheet (with the card). */}
+      <ul className="quiz-share-links" aria-label="Compartir mi resultado">
         <li>
           <a title="WhatsApp" href={`https://wa.me/?text=${encoded}`} target="_blank" rel="noopener noreferrer">
             <span className="quiz-share-key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1z" /><path d="M9.2 8.6c.2 2.9 3.2 5.9 6.2 6.2l.9-1.6-1.9-.9-.9.8a5 5 0 0 1-2.6-2.6l.8-.9-.9-1.9z" /></svg></span>
@@ -171,10 +173,10 @@ export function ShareResult({ results, testTitle }: { results: Ranked[], testTit
           </a>
         </li>
         <li>
-          <a title="Telegram" href={`https://t.me/share/url?url=${encodeURIComponent(TEST_URL)}&text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
-            <span className="quiz-share-key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11.2l5.8 2.1L11 19l3-3.8 4.6 3.4z" /><path d="m8.8 13.3 9-6.3-6.8 8.2" /></svg></span>
-            <span className="sr-only">Telegram</span>
-          </a>
+          <button type="button" title="Compartir" onClick={share}>
+            <span className="quiz-share-key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" /><path d="M6 11v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-8" /></svg></span>
+            <span className="sr-only">Compartir</span>
+          </button>
         </li>
         <li>
           <button type="button" title="Copiar enlace" onClick={() => copy(TEST_URL, 'Enlace copiado')}>

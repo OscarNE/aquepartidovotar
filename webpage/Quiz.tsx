@@ -5,6 +5,7 @@ import { fitWidth } from './fitWidth'
 import { GatherSquares } from './GatherSquares'
 import { PartyName, fitPartyNames } from './PartyName'
 import { ResultReview } from './ResultReview'
+import { RollingCubes } from './RollingCubes'
 import { ShareResult } from './ShareResult'
 
 export type TestId = 'votaciones' | 'programas'
@@ -733,7 +734,13 @@ export function QuizExperience({ test, length, onExit, notice, header, resultHea
         )}
 
         {/* Sharing first, by the thumb: the result as a card with the brand. */}
-        <ShareResult results={results} testTitle={data.metadata.test?.title ?? test} />
+        {/* The disclaimer where it is needed, by the result, above the ways to share it. */}
+        <ShareResult results={results} testTitle={data.metadata.test?.title ?? test}>
+          <p className="quiz-result-note">
+            Este resultado compara afinidad política; no predice qué partido deberías votar.
+            {data.metadata.status !== 'published' && ' La metodología y los datos siguen en revisión.'}
+          </p>
+        </ShareResult>
         {/* The hook to what is below, on the first screen: the question everyone asks. */}
         <button
           className="quiz-why"
@@ -743,15 +750,15 @@ export function QuizExperience({ test, length, onExit, notice, header, resultHea
           ¿Por qué te ha salido {best?.shortName}?<Arrow />
         </button>
         {/* Why: each answer, what it added to each party and the original behind it. */}
-        <ResultReview questions={questions} answers={answers} parties={results} sources={data.sources} />
-        <p className="quiz-result-note">
-          Este resultado compara afinidad política; no predice qué partido deberías votar.
-          {data.metadata.status !== 'published' && ' La metodología y los datos siguen en revisión.'}
-        </p>
-        <div className="quiz-result-actions">
-          <button className="quiz-result-home" type="button" onClick={restart}>Repetir el test</button>
-          <button className="quiz-result-home" type="button" onClick={onExit}>Volver al inicio</button>
-        </div>
+        <ResultReview questions={questions} answers={answers} parties={results} sources={data.sources}>
+          {/* At the foot of the band, right before the footer: the two ways on, as keys. */}
+          <div className="quiz-result-actions">
+            <button className="start-test-link" type="button" onClick={restart}>Repetir el test</button>
+            <button className="start-test-link" type="button" onClick={onExit}>Volver al inicio</button>
+          </div>
+          {/* And the landing's party cubes rolling across the brand, to close. */}
+          <RollingCubes />
+        </ResultReview>
       </section>
       </main>
       {footer}

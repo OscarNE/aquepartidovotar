@@ -1,6 +1,7 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import type { Party, QuizAnswer } from './Quiz'
 import { PartyName } from './PartyName'
+import { ReviewCoach } from './ReviewCoach'
 import { SourceNote, type Source } from './SourceNote'
 
 type Question = { id: string, topic?: string, prompt: string, answers: QuizAnswer[] }
@@ -13,13 +14,57 @@ const signed = (effect: number) => (effect > 0 ? `+${effect}` : `−${-effect}`)
 // The result explained: each question with the answer chosen, what it added to or took
 // from each party (the ranking's order) and, under each party, the original it rests
 // on. Built from the evidence the pipeline releases with every answer.
-export function ResultReview({ questions, answers, parties, sources }: {
+// `children`: what closes the band, at its foot (the result's last keys, Quiz.tsx).
+export function ResultReview({ questions, answers, parties, sources, children }: {
   questions: Question[]
   answers: Record<string, string>
   parties: Party[]
   sources: Record<string, Source>
+  children?: ReactNode
 }) {
   const [query, setQuery] = useState('')
+  const list = useRef<HTMLOListElement>(null)
+  // Whatever opens (a question, a party's sources) is brought into view, the list and the
+  // page scrolling as little as needed, and never past its top: a panel taller than the
+  // room shows from its top, the rest read by scrolling on (the rule for every panel
+  // that opens).
+  useEffect(() => {
+    const box = list.current
+    if (!box) return
+    const air = 12
+    // How far to scroll a view [top, bottom] so [from, to] is in it, its top first.
+    const shift = (from: number, to: number, top: number, bottom: number) => {
+      if (from < top + air) return from - top - air
+      if (to > bottom - air) return Math.min(to - bottom + air, from - top - air)
+      return 0
+    }
+    const reveal = (event: Event) => {
+      const opened = event.target as HTMLDetailsElement
+      // Closing one closes what was open inside it: opened again, it starts folded.
+      if (!opened.open) {
+        opened.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((inner) => { inner.open = false })
+        return
+      }
+      requestAnimationFrame(() => {
+        const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+        const rect = opened.getBoundingClientRect()
+        const area = box.getBoundingClientRect()
+        // The list first, only as far as it can go (what it cannot do, the page does).
+        const wanted = shift(rect.top, rect.bottom, area.top, area.bottom)
+        const inList = Math.max(-box.scrollTop, Math.min(wanted, box.scrollHeight - box.clientHeight - box.scrollTop))
+        if (inList) box.scrollBy({ top: inList, behavior })
+        // Then the page, for where it will be once the list has moved, clipped to the
+        // list's box: under the header (it stays on screen), above the screen's bottom.
+        const header = Math.max(document.querySelector('.landing-header')?.getBoundingClientRect().bottom ?? 0, 0)
+        const from = Math.max(rect.top - inList, area.top)
+        const to = Math.min(rect.bottom - inList, area.bottom)
+        const onPage = shift(from, to, header, innerHeight)
+        if (onPage) window.scrollBy({ top: onPage, behavior })
+      })
+    }
+    box.addEventListener('toggle', reveal, true)
+    return () => box.removeEventListener('toggle', reveal, true)
+  }, [])
   const words = plain(query).split(/\s+/).filter(Boolean)
   // A question shows if every word is in its topic, its prompt or the answer chosen.
   const shown = (question: Question) => {
@@ -31,6 +76,7 @@ export function ResultReview({ questions, answers, parties, sources }: {
   const found = questions.filter(shown).length
   return (
     <section id="quiz-review" className="quiz-review inverted" aria-labelledby="quiz-review-title">
+      <ReviewCoach list={list} />
       {/* Edge to edge, as the lede under it, justified (data-fit). */}
       <h2 id="quiz-review-title" data-fit><span>Tus respuestas, una a una</span></h2>
       <p className="quiz-review-lede">Qué sumó o restó cada respuesta a cada partido, y en qué se basa. Toca un partido para ver la fuente original.</p>
@@ -46,7 +92,7 @@ export function ResultReview({ questions, answers, parties, sources }: {
         {words.length ? (found ? `${found} de ${questions.length} preguntas` : 'Ninguna pregunta con esas palabras') : `${questions.length} preguntas`}
       </p>
       </div>
-      <ol className="quiz-review-list">
+      <ol ref={list} className="quiz-review-list">
         {questions.map((question, number) => {
           if (!shown(question)) return null
           const index = question.answers.findIndex((answer) => answer.id === answers[question.id])
@@ -59,7 +105,16 @@ export function ResultReview({ questions, answers, parties, sources }: {
               <details>
                 {/* Its number on a line of its own, the question and the answer chosen, then
                     a key to open it, on its own line too. */}
-                <summary>
+                {/* Only the key opens it (the text can be read and selected); the keyboard
+                    still opens it from the summary (a key press's click has no detail). */}
+                <summary onClick={(event) => {
+                  if (!event.detail) return
+                  event.preventDefault()
+                  if ((event.target as Element).closest('.quiz-review-open')) {
+                    const details = event.currentTarget.parentElement as HTMLDetailsElement
+                    details.open = !details.open
+                  }
+                }}>
                   <span className="quiz-review-number">{String(number + 1).padStart(2, '0')}</span>
                   <strong>{question.prompt}</strong>
                   <span className="quiz-review-answer"><b>{String.fromCharCode(65 + index)}</b> {chosen.label}</span>
@@ -100,6 +155,7 @@ export function ResultReview({ questions, answers, parties, sources }: {
         })}
       </ol>
       <p className="quiz-review-note">«Estimada»: ninguna fuente lo dice de forma explícita; es una deducción a partir de lo que el partido sí ha votado o escrito. A los partidos que no aparecen, esa respuesta no les suma ni les resta.</p>
+      {children}
     </section>
   )
 }

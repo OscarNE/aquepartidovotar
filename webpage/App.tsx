@@ -450,7 +450,8 @@ export type Page = 'landing' | 'test'
 // Pressing a button should feel like pressing a key (landing.css): it stays down at
 // least PRESS_MS, even on a quick tap where :active would barely show, and phones that
 // can give the lightest buzz. The test starts once the button is back up.
-const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .quiz-nav button, .quiz-context-open, .quiz-context-done, .quiz-share-links a, .quiz-share-links button'
+const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .quiz-nav button, .quiz-context-open, .quiz-context-done, .quiz-share-links a, .quiz-share-links button, '
+  + '.quiz-result-more, .quiz-why, .quiz-review-sources a, .topic-sources a'
 const PRESS_MS = 110
 const EXIT_MS = 300
 function usePressFeel() {
