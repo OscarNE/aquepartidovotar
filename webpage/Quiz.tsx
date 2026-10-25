@@ -252,8 +252,8 @@ function morphFromKey(sheet: HTMLElement): Keyframe[] | null {
 
 const fadeIn: Keyframe[] = [{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }]
 
-// Its top right corner is the key's, and the key's + stays in that corner, turning into
-// the sheet's ×: the key does not move, it stretches.
+// Its bottom middle is the key's, and the key's + stays there, turning into the sheet's
+// ×: the key does not move, it stretches up.
 const turnIntoClose: Keyframe[] = [{ rotate: '0deg' }, { rotate: '45deg' }]
 
 // The page dims behind the sheet, so the eye goes to it.
@@ -267,10 +267,11 @@ function useContextSheet(open: boolean, onClosed: () => void) {
     if (!open || !sheet) return
     const key = sheet.parentElement?.querySelector<HTMLElement>('.quiz-context-open')
     const parent = sheet.offsetParent
+    // Its bottom on the key's (the key under the arrows), growing up from it.
     if (key && parent) {
       const [box, origin] = [key.getBoundingClientRect(), parent.getBoundingClientRect()]
-      sheet.style.top = `${box.top - origin.top}px`
-      sheet.style.right = `${origin.right - box.right}px`
+      sheet.style.top = 'auto'
+      sheet.style.bottom = `${origin.bottom - box.bottom}px`
     }
     justifyWhereItReads(sheet)
     const frames = morphFromKey(sheet)
@@ -785,27 +786,8 @@ export function QuizExperience({ test, length, onExit, notice, header, resultHea
     <i className="quiz-progress" aria-hidden="true"><b style={{ width: `${progress}%` }} /></i>
     <main className="quiz-stage">
     <section ref={fit} className="quiz-question" aria-labelledby="quiz-prompt">
-      {/* The topic, and at the other end of its line the context's key: always in the
-          same place. On the first question, a note points at it until it is used or the
-          question is answered. */}
       <div className="quiz-topic-row">
         <p className="quiz-topic">{question.topic}</p>
-        {question.context && (
-          <button
-            type="button"
-            className="quiz-context-open"
-            onClick={() => { setContextOpen(true); setContextHint(false) }}
-            aria-label="Ver el contexto"
-            title="Contexto"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
-          </button>
-        )}
-        {contextHint && currentIndex === 0 && question.context && (
-          <p className="quiz-context-hint" onClick={() => setContextHint(false)}>
-            Toca <b>+</b> para leer el contexto de cada pregunta
-          </p>
-        )}
       </div>
 
       <div className="quiz-copy" key={`question-${question.id}`}>
@@ -872,6 +854,28 @@ export function QuizExperience({ test, length, onExit, notice, header, resultHea
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
         </button>
       </nav>
+
+      {/* The context's key under the arrows, by the thumb, in the room left below them;
+          on the first question a note over it points at it until it is used or the
+          question is answered. */}
+      <div className="quiz-context-dock">
+        {question.context && (
+          <button
+            type="button"
+            className="quiz-context-open"
+            onClick={() => { setContextOpen(true); setContextHint(false) }}
+            aria-label="Ver el contexto"
+            title="Contexto"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+          </button>
+        )}
+        {contextHint && currentIndex === 0 && question.context && (
+          <p className="quiz-context-hint" onClick={() => setContextHint(false)}>
+            El contexto de cada pregunta, aquí
+          </p>
+        )}
+      </div>
 
       {contextOpen && question.context && <div className="quiz-context-scrim" onClick={closeContext} aria-hidden="true" />}
       {contextOpen && question.context && (

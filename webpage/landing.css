@@ -944,7 +944,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
      the question needs the room. Never closer than 32px to the bottom edge, plus the
      phone's own (home bar, rounded corners: safe-area), so they never clash with it;
      svh already leaves out the browser's bars. */
-  padding: 16px 0 calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
+  --quiz-bottom: calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
+  padding: 16px 0 var(--quiz-bottom);
   overflow: hidden;
 }
 .quiz-question > * { flex-shrink: 0; }
@@ -977,13 +978,15 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   margin: calc(14px * var(--fit)) 0 0; font-family: Georgia, 'Times New Roman', serif;
   font-size: calc(clamp(25px, 3.4vw, 36px) * var(--fit)); font-weight: 700; line-height: 1.25; letter-spacing: -.03em;
 }
-/* The context: a small square key with a +, like the arrows, at the other end of the
-   topic's line: always in the same place. Muted like the topic; the negative margins
-   keep the line as tall as the topic's text. */
+/* The context: a small square key with a +, like the arrows, under them in the room left
+   at the bottom (--quiz-bottom), centred, by the thumb: always in the same place. */
+.quiz-context-dock {
+  position: absolute; left: 50%; bottom: calc(var(--quiz-bottom) - 27px - 6px); translate: -50% 0; z-index: 2; /* 6px under the arrows */
+}
 .quiz-topic-row { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 var(--quiz-x); }
 .quiz-topic-row .quiz-topic { min-width: 0; padding: 0; }
 .landing .quiz-context-open {
-  flex-shrink: 0; display: grid; place-items: center; width: 24px; height: 22px; margin: -3px 0;
+  flex-shrink: 0; display: grid; place-items: center; width: 30px; height: 27px;
   border: 1.5px solid currentColor; border-radius: 7px; box-shadow: 0 2px 0 currentColor; color: var(--muted);
   transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
   touch-action: manipulation; -webkit-tap-highlight-color: transparent;
@@ -991,21 +994,22 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 /* A bigger target than it looks. */
 .landing .quiz-context-open::after { content: ''; position: absolute; inset: -11px; }
 .landing .quiz-context-open { position: relative; }
-.quiz-context-open svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
+.quiz-context-open svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.8; stroke-linecap: round; }
 .landing .quiz-context-open:active, .landing .quiz-context-open[data-pressed] {
   transform: translateY(2px); box-shadow: 0 0 0 currentColor; transition-duration: 70ms; transition-timing-function: ease-out;
 }
-/* The first question's note: a small inverted bubble under the +, pointing at it, over
-   the question's corner; it goes once the + is used or the question answered. */
+/* The first question's note: a small inverted bubble beside the +, to its right, pointing
+   at it (over it, it would hide the arrows); it goes once the + is used or the question
+   answered. */
 .quiz-context-hint {
-  position: absolute; top: calc(100% + 12px); right: calc(var(--quiz-x) - 6px); z-index: 2; max-width: 200px;
+  position: absolute; top: 50%; left: calc(100% + 14px); translate: 0 -50%; z-index: 2; width: max-content; max-width: min(170px, 40vw); text-align: left;
   margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--fg); color: var(--bg);
   font-size: 14px; font-weight: 600; line-height: 1.35; cursor: pointer;
 }
 /* No white with the dark theme: the lifted black of .inverted. */
 .landing[data-theme="dark"] .quiz-context-hint { background: #3d3d3d; color: var(--fg); }
 .quiz-context-hint::before {
-  content: ''; position: absolute; top: -6px; right: 14px; width: 12px; height: 12px;
+  content: ''; position: absolute; top: calc(50% - 6px); left: -5px; width: 12px; height: 12px;
   background: inherit; transform: rotate(45deg); border-radius: 2px;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -1050,9 +1054,9 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-count { min-width: 64px; text-align: center; font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* The context, opened over the question: the + key itself grown (useContextSheet in
-   Quiz.tsx), its top right corner on the key's (top and right set there), the same
-   corners and colour (the key's grey), and the key's + turned into the × in that corner.
-   The key hides meanwhile. */
+   Quiz.tsx), up from it, its bottom on the key's (bottom set there), the same corners and
+   colour (the key's grey), and the key's + turned into the × at its bottom middle. The
+   key hides meanwhile. */
 .quiz-context-sheet {
   position: absolute; inset: 12px var(--quiz-x) auto; max-height: calc(100% - 24px); overflow: hidden auto; z-index: 7;
   display: grid; gap: 14px; padding: 20px; border: 1.5px solid var(--muted); border-radius: 7px; background: var(--bg);
@@ -1075,14 +1079,14 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .landing .quiz-context-done:active, .landing .quiz-context-done[data-pressed] {
   transform: translateY(3px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; transition-timing-function: ease-out;
 }
-/* Exactly where the key's + was (inside the same border). */
+/* Exactly where the key's + was (inside the same border): the bottom middle. */
 .landing .quiz-context-sheet .quiz-context-close {
-  position: absolute; top: 0; right: 0; display: grid; place-items: center;
-  width: calc(24px - 3px); height: calc(22px - 3px); min-height: 0; padding: 0; color: var(--muted);
+  position: absolute; bottom: 0; left: 50%; translate: -50% 0; display: grid; place-items: center;
+  width: calc(30px - 3px); height: calc(27px - 3px); min-height: 0; padding: 0; color: var(--muted);
 }
 /* A bigger target, inwards only: outwards it would make the sheet scroll sideways. */
-.landing .quiz-context-close::after { content: ''; position: absolute; inset: 0 0 -12px -12px; }
-.quiz-context-close svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; rotate: 45deg; }
+.landing .quiz-context-close::after { content: ''; position: absolute; inset: -12px -12px 0; }
+.quiz-context-close svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; rotate: 45deg; }
 /* Development only: over the corner, out of the layout the fit measures. */
 .quiz-question .quiz-debug-toggle { position: absolute; bottom: 4px; left: var(--quiz-x); min-height: 0; margin: 0; color: var(--muted); font-size: 11px; }
 @media (prefers-reduced-motion: no-preference) {
