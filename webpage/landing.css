@@ -1026,8 +1026,16 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-question { padding-top: 12px; }
   .landing .quiz-nav button { height: 44px; }
 }
-/* Loading and errors are still on the old design (styles.css), its own colours. */
-.quiz-stage > .quiz-state { width: min(900px, calc(100% - 32px)); margin: 16px auto; color: var(--ink); }
+/* Loading and errors: words in the middle of the page, in the page's colours (no card:
+   with the dark theme it would flash white). The loading note only shows if loading
+   takes a moment. */
+.landing .quiz-state {
+  display: grid; place-content: center; justify-items: center; gap: 12px; min-height: calc(100svh - var(--notice-h) - var(--header-h));
+  margin: 0; padding: 0 var(--page-x) var(--thumb-bottom); color: var(--muted); font-size: 15px; text-align: center;
+}
+.landing .quiz-state strong { color: var(--fg); font-size: 18px; }
+.landing .quiz-state .start-test-link { margin-top: 12px; border: 1.5px solid var(--fg); background: var(--bg); font-weight: 750; }
+.quiz-loading { animation: landing-in .4s ease-out .4s both; }
 
 /* The result: the closest party as the headline (its colour, name and score), the ranking
    below, one line per party with its bar, and the main key, Repetir, at --thumb-bottom

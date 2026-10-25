@@ -153,10 +153,17 @@ type Theme = 'dark' | 'light'
 // The theme is already on the page before React (the scripts in index.html, so the dark
 // theme never flashes white): the build render says light, the root's data-theme may
 // already say dark (suppressHydrationWarning), and this catches up after.
+let hydrated = false
+
 function useTheme() {
-  // Keep the build render and the first browser render identical.
-  const [theme, setTheme] = useState<Theme>('light')
+  // Keep the build render and the first browser render identical: light while hydrating
+  // the built page. Otherwise (the dev server, or a page mounted later, as on leaving the
+  // test) the theme already on <html>, kept in step by toggle, or it would paint light.
+  const [theme, setTheme] = useState<Theme>(() =>
+    typeof document !== 'undefined' && (hydrated || !document.getElementById('root')?.hasChildNodes())
+      && document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light')
   useEffect(() => {
+    hydrated = true
     try {
       const saved = localStorage.getItem('theme')
       setTheme(saved === 'dark' || saved === 'light'
@@ -170,7 +177,7 @@ function useTheme() {
     const next = theme === 'dark' ? 'light' : 'dark'
     try { localStorage.setItem('theme', next) } catch { /* Storage may be disabled. */ }
     document.documentElement.dataset.theme = next
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', next === 'dark' ? '#000000' : '#f7f7f2')
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', next === 'dark' ? '#000000' : '#ffffff')
     // A brief cross-fade between themes where the browser supports it; instant otherwise.
     if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) setTheme(next)
     else document.startViewTransition(() => flushSync(() => setTheme(next)))

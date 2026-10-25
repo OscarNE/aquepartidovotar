@@ -403,10 +403,10 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
       <>
         {chrome}
         <main className="quiz-stage">
-          <div className="quiz-card quiz-state" role="alert">
+          <div className="quiz-state" role="alert">
             <strong>No se ha podido cargar el cuestionario.</strong>
             <span>Vuelve al inicio e inténtalo de nuevo en unos momentos.</span>
-            <button className="text-button" type="button" onClick={onExit}>Volver al inicio</button>
+            <button className="start-test-link" type="button" onClick={onExit}>Volver al inicio</button>
           </div>
         </main>
       </>
@@ -418,7 +418,7 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
       <>
         {chrome}
         <main className="quiz-stage">
-          <div className="quiz-card quiz-state" aria-live="polite">Cargando cuestionario…</div>
+          <div className="quiz-state quiz-loading" aria-live="polite">Cargando cuestionario…</div>
         </main>
       </>
     )

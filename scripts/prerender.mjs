@@ -51,7 +51,14 @@ try {
   assert.ok(styles.length, 'Expected the stylesheet link in the template')
   // The theme the visitor chose on the landing (or their system's), applied before the
   // page is painted, so a static page is never white with the dark theme.
-  const THEME = `<script>try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.querySelector('.landing').dataset.theme=t;document.documentElement.dataset.theme=t}catch(e){}</script>`
+  // The page's background from the head (the template's own snippet, index.html), the
+  // page's root once it is parsed.
+  const HEAD_THEME = template.match(/<style>html\[data-theme="dark"\][\s\S]*?<\/script>/)?.[0]
+  assert.ok(HEAD_THEME, 'Expected the theme snippet in the template head')
+  // The root's theme from its very first child, before anything inside it is parsed
+  // (these pages are not hydrated, so the extra script costs nothing).
+  const THEME = `<script>document.currentScript.parentElement.dataset.theme=document.documentElement.dataset.theme||'light'</script>`
+  const withTheme = (markup) => markup.replace(/<div class="landing[^"]*"[^>]*>/, (open) => open + THEME)
   for (const page of await renderPages()) {
     assert.equal((page.markup.match(/<h1[\s>]/g) ?? []).length, 1, `Expected one h1 in ${page.dir}`)
     await mkdir(`dist/${page.dir}`, { recursive: true })
@@ -60,7 +67,9 @@ try {
 <meta name="robots" content="noindex, nofollow"><title>${page.title} | ¿A qué partido votar?</title>
 <meta name="description" content="${page.description}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-${styles.join('\n')}</head><body>${page.markup}${THEME}</body></html>`)
+<meta name="theme-color" content="#ffffff">
+${HEAD_THEME}
+${styles.join('\n')}</head><body>${withTheme(page.markup)}</body></html>`)
   }
   // The legal data are placeholders until someone fills them in: say so on every build.
   const { LEGAL, PLACEHOLDER } = await server.ssrLoadModule('/webpage/legal.ts')
