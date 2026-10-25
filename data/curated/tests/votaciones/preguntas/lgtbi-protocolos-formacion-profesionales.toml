@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756).
+# Por qué: La misma moción incluye protocolos de detección y formación de profesionales; apoyaron PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG, PNV se abstuvo y PP y Vox votaron en contra.
+
+id = "lgtbi-protocolos-formacion-profesionales"
+tema = "lgtbi"
+texto = "¿Deberían los profesionales de la sanidad, la educación y los servicios sociales recibir formación y protocolos para detectar casos de terapias de conversión?"
+contexto = "Esto supondría obligaciones de formación y coordinación entre administraciones, con el fin de identificar antes los casos."
+votaciones = ["leg15-s191-20260625-v015"]
+
+[[respuestas]]
+id = "formacion-obligatoria"
+texto = "Sí, con protocolos de detección y formación específica para estos profesionales."
+
+[[respuestas]]
+id = "formacion-voluntaria"
+texto = "Ofrecer formación voluntaria, sin protocolos obligatorios de detección."
+
+[[respuestas]]
+id = "sin-medidas-nuevas"
+texto = "No añadir protocolos ni formación; basta con la deontología profesional actual."

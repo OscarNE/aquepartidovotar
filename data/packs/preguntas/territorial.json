@@ -1,5 +1,5 @@
 {
- "candidatas": 149,
+ "candidatas": 126,
  "descripcion": "Autonomías, financiación autonómica, Cataluña, País Vasco, amnistía, lenguas cooficiales",
  "nombre": "Modelo territorial",
  "partidos": [
@@ -37,26 +37,6 @@
    "votacion": "leg15-s018-20240130-v009"
   },
   {
-   "aprobada": false,
-   "fecha": "2024-02-22",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre cómo piensa el Gobierno hacer compatible la continuidad de su legislatura con la prevalencia de la Constitución Española y del Derecho europeo.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí implica instar al Gobierno a renunciar a la amnistía por el 'procés', frenar las presiones sobre jueces y fiscales, exigir al Fiscal General el cumplimiento de sus obligaciones, y recuperar o endurecer mediante proyecto de ley los delitos de sedición y malversación que fueron modificados por la Ley Orgánica 14/2022.",
-   "texto_votado": "1. Que desista de su pretensión de amnistiar a quienes cometieron delitos y otras infracciones en el marco del denominado 'procés'. 2. Que cese la campaña de presiones contra jueces, magistrados y fiscales... 4. Que impulse las modificaciones legales por la vía de Proyecto de Ley para volver a tipificar conductas que quedaron despenalizadas por la derogación del delito de Sedición... 5. Que impulse las modificaciones legales... para recuperar la redacción del delito de malversación con anterioridad a la reforma operada por la Ley Orgánica 14/2022.",
-   "votacion": "leg15-s023-20240222-v016"
-  },
-  {
    "aprobada": true,
    "fecha": "2024-03-14",
    "iniciativa": "Proposición de Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña.",
@@ -78,6 +58,66 @@
   },
   {
    "aprobada": false,
+   "fecha": "2024-04-09",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el impacto de las políticas del Gobierno sobre la fortaleza del Estado y la convivencia constitucional.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a solicitar la retirada inmediata de la proposición de ley de amnistía por ser contraria a la Constitución y al Derecho Europeo.",
+   "texto_votado": "1. Solicitar la retirada, de manera inmediata, de la Proposición de Ley de Amnistía por manifiestamente contraria a la Constitución y al Derecho Europeo.",
+   "votacion": "leg15-s034-20240409-v015"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-04-09",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el impacto de las políticas del Gobierno sobre la fortaleza del Estado y la convivencia constitucional.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a cumplir y exigir a la Generalitat el cumplimiento del dictamen del Parlamento Europeo sobre el modelo lingüístico en Cataluña.",
+   "texto_votado": "2. Cumplir y exigir a la Generalitat de Cataluña el cumplimiento del dictamen aprobado por el Parlamento Europeo el pasado 19 de marzo de 2024 sobre el modelo lingüístico en Cataluña.",
+   "votacion": "leg15-s034-20240409-v016"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-04-09",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el impacto de las políticas del Gobierno sobre la fortaleza del Estado y la convivencia constitucional.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a rechazar la propuesta de autonomía fiscal y financiera de los independentistas y toda iniciativa contraria a la solidaridad entre comunidades.",
+   "texto_votado": "5. Rechazar la propuesta de autonomía fiscal y financiera planteada por los independentistas, así como cualquier iniciativa que vaya en contra de los principios de solidaridad, lealtad institucional y",
+   "votacion": "leg15-s034-20240409-v019"
+  },
+  {
+   "aprobada": false,
    "fecha": "2024-04-23",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la necesidad de acordar una financiación singular para Cataluña a fin de que la ciudadanía catalana disponga de servicios públicos a la altura de su esfuerzo fiscal.",
    "posiciones": {
@@ -92,89 +132,49 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que sea la Generalitat de Cataluña quien recaude y gestione todos los impuestos pagados en Cataluña, transfiriendo después al Estado lo correspondiente a los servicios comunes y al reequilibrio territorial (un modelo de 'cupo' o financiación singular catalana).",
+   "significado_si": "Se pide al Gobierno que Cataluña tenga un sistema de financiación en el que la Generalitat recaude y gestione todos los impuestos y luego transfiera al Estado por los servicios prestados y el reequilibrio territorial.",
    "texto_votado": "El Congreso de los Diputados insta al Gobierno español a impulsar las modificaciones legales oportunas para que Catalunya tenga un sistema de financiación en que la Generalitat de Catalunya recaude y gestione todos los impuestos que pagan los catalanes y catalanas y, posteriormente, efectúe al Estado las trasferencias oportunas por los servicios prestados en Catalunya y en concepto de reequilibrio territorial.",
    "votacion": "leg15-s036-20240423-v024"
   },
   {
-   "aprobada": false,
-   "fecha": "2024-05-30",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre la lucha contra la corrupción, las cloacas del Estado y la guerra judicial en el Estado español.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": null,
-    "podemos": "si",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica reconocer que ha habido casos de 'guerra judicial' (lawfare) del Estado contra el independentismo catalán.",
-   "texto_votado": "El Congreso de los Diputados reconoce la existencia de casos en el Estado español de guerra judicial contra el independentismo catalán.",
-   "votacion": "leg15-s043-20240530-v001"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2024-05-30",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre la lucha contra la corrupción, las cloacas del Estado y la guerra judicial en el Estado español.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": null,
-    "podemos": "si",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica reconocer que ha habido casos de 'guerra judicial' (lawfare) del Estado contra el independentismo vasco.",
-   "texto_votado": "El Congreso de los Diputados reconoce la existencia de casos en el Estado español de guerra judicial contra el independentismo vasco.",
-   "votacion": "leg15-s043-20240530-v002"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2024-10-10",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno en materia de educación.",
+   "aprobada": true,
+   "fecha": "2024-11-21",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las responsabilidades y actuaciones del Ministerio del Interior durante la crisis provocada por la DANA.",
    "posiciones": {
     "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas.",
-   "texto_votado": "Promover la devolución inmediata al Estado de las competencias asumidas por las comunidades autónomas en educación.",
-   "votacion": "leg15-s066-20241010-v008"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2024-10-10",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno en materia de educación.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
     "podemos": "no",
     "pp": "si",
-    "psoe": "no",
+    "psoe": "abstencion",
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar currículos comunes para todas las regiones, contenidos unificados sobre la historia y los símbolos nacionales, garantizar la enseñanza del español en todo el territorio, una prueba única de acceso a la universidad y un sistema estatal de becas.",
-   "texto_votado": "Garantizar la igualdad de todos los españoles a través de: - El establecimiento de currículos comunes a todas las regiones. - La unificación de los contenidos sobre la historia de España, los símbolos nacionales y las manifestaciones culturales propias de nuestra Nación. - La enseñanza del español en todo el territorio nacional. - La implantación de una prueba única de acceso a la Universidad en todo el territorio nacional. - Un sistema de becas en las etapas universitaria y preuniversitaria...",
-   "votacion": "leg15-s066-20241010-v012"
+   "significado_si": "Pide ayudas para cubrir el 100 % de los gastos de emergencia y el 50 % de las obras de las Comunidades Autónomas afectadas.",
+   "texto_votado": "10. Aprobar, para paliar los gastos directos que están siendo asumidos por las Comunidades Autónomas afectadas;",
+   "votacion": "leg15-s079-20241121-v055"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-11-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la necesidad de implementar de manera urgente las ayudas que necesitan los afectados por la DANA.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Pide una línea de ayudas que cubra el 50 % de las obras en instalaciones afectadas de las Comunidades Autónomas.",
+   "texto_votado": "2. Aprobar una línea de ayudas del Gobierno para la cobertura del 50 % de los gastos de las obras en las instalaciones afectadas de las Comunidades Autónomas: Centros de Salud, carreteras, equipamientos deportivos, residencias, centros de",
+   "votacion": "leg15-s082-20241128-v004"
   },
   {
    "aprobada": true,
@@ -192,9 +192,29 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica crear un fondo específico, transitorio y complementario para compensar a la Comunidad Autónoma de Aragón con al menos 87 millones de euros por la pérdida de ingresos que sufrirá en 2025 derivada del cálculo de la población ajustada.",
-   "texto_votado": "1) Crear un fondo específico de carácter complementario y transitorio, que compense en 2025 la merma de ingresos que va a sufrir en ese ejercicio la Comunidad Autónoma de Aragón, al menos en 87 millones de euros, a consecuencia de la disminución en las variables que sirven para calcular la población ajustada en el actual sistema.",
+   "significado_si": "Apoya que el Gobierno cree un fondo específico, complementario y transitorio que compense en 2025 la merma de ingresos de Aragón, al menos en 87 millones de euros.",
+   "texto_votado": "1) Crear un fondo específico de carácter complementario y transitorio, que compense en 2025 la merma de ingresos que va a sufrir en ese ejercicio la Comunidad Autónoma de Aragón, al menos en 87 millones de euros, a consecuencia de la\ndisminución en las variables que sirven para calcular la población ajustada en el actual sistema.",
    "votacion": "leg15-s093-20250219-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-03-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las cesiones que acaba de realizar el Gobierno en materia de inmigración y fronteras.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Se insta al Gobierno a rechazar el acuerdo entre PSOE y Junts para delegar en Cataluña las competencias estatales de inmigración.",
+   "texto_votado": "Rechazar el acuerdo entre PSOE y Junts per Catalunya para delegar las competencias estatales en materia de inmigración en Cataluña en los términos expresados en la proposición de ley registrada por ambos grupos",
+   "votacion": "leg15-s101-20250320-v014"
   },
   {
    "aprobada": false,
@@ -212,8 +232,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Significa apoyar un amplio paquete de medidas para 'recuperar soberanía': recuperar competencias cedidas a las comunidades autónomas en seguridad, educación, sanidad y justicia, cerrar fronteras a la inmigración irregular, derogar el Acuerdo de París y la Ley de cambio climático, mantener y potenciar la energía nuclear, rechazar el acuerdo UE-Mercosur y el acuerdo UE-Marruecos, endurecer penas por delitos contra la unidad nacional e ilegalizar partidos separatistas, y reducir el número de administraciones autonómicas.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: Defender la soberanía nacional... Defender la soberanía energética... Defender la soberanía alimentaria... Defender la soberanía judicial... Defender la soberanía fiscal y económica...",
+   "significado_si": "Apoya instar al Gobierno a devolver competencias al Estado, endurecer la política migratoria, denunciar el Acuerdo de París, derogar la ley de cambio climático, mantener la energía nuclear, subir el gasto en Defensa al menos al 2 % del PIB y desmontar el sistema autonómico.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: Defender la soberanía nacional: a. Poner fin a las políticas de cesión al separatismo, las cuales están conculcando la igualdad entre todos los españoles y suponen la ruptura de la unidad de España.",
    "votacion": "leg15-s103-20250326-v003"
   },
   {
@@ -232,8 +252,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que se acelere el traspaso integral de la gestión de los servicios ferroviarios en Cataluña a la Generalitat de Catalunya.",
-   "texto_votado": "Acelerar la implementación del acuerdo de traspaso integral de los servicios ferroviarios a la Generalitat de Catalunya.",
+   "significado_si": "Insta a acelerar el traspaso integral de los servicios ferroviarios a la Generalitat de Catalunya.",
+   "texto_votado": "4. Acelerar la implementación del acuerdo de traspaso integral de los servicios ferroviarios a la Generalitat de Catalunya.",
    "votacion": "leg15-s103-20250326-v007"
   },
   {
@@ -377,6 +397,26 @@
    "votacion": "leg15-s152-20251209-v003"
   },
   {
+   "aprobada": true,
+   "fecha": "2025-12-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la mejora de la financiación en Galicia.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Instar al Gobierno a cambiar cuanto antes el sistema de financiación autonómica, por injusto para Galicia y por no ponderar dispersión y envejecimiento.",
+   "texto_votado": "1. Cambiar lo antes posible un Sistema de Financiación autonómica caducado e ineficaz",
+   "votacion": "leg15-s154-20251211-v005"
+  },
+  {
    "aprobada": false,
    "fecha": "2025-12-11",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la mejora de la financiación en Galicia.",
@@ -392,29 +432,9 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica instar al Gobierno a negociar bilateralmente con la Xunta de Galicia un nuevo modelo de financiación que otorgue a Galicia plena capacidad para recaudar sus impuestos y gestionar una hacienda propia, en línea con un modelo de concierto económico.",
-   "texto_votado": "Negociar con el Gobierno gallego, de forma bilateral, las bases para el establecimiento de un nuevo modelo de financiación que permita a la Administración gallega recaudar todos sus impuestos, tener plena capacidad de decisión en materia fiscal y dotarse de una hacienda propia...",
+   "significado_si": "Instar al Gobierno a negociar bilateralmente con la Xunta un modelo en que Galicia recaude todos sus impuestos y tenga hacienda propia.",
+   "texto_votado": "2. Negociar con el Gobierno gallego, de forma bilateral, las bases para el establecimiento de un nuevo modelo de financiación",
    "votacion": "leg15-s154-20251211-v006"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-02-26",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el impacto de la falta de Presupuestos Generales del Estado en la financiación de infraestructuras y servicios de las Comunidades Autónomas.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "abstencion",
-    "vox": "si"
-   },
-   "significado_si": "Vota sí implica pedir al Gobierno que atienda una serie de reclamaciones específicas de Castilla y León en infraestructuras eléctricas, digitalización, ejes ferroviarios estratégicos, autovías estatales y bonificación de peajes.",
-   "texto_votado": "Atender las legítimas reclamaciones del Gobierno autonómico de Castilla y León, incluyendo, entre otros, los siguientes ámbitos y propuestas: a) Infraestructuras eléctricas... b) Digitalización... c) Ejes Ferroviarios Estratégicos... d) Autovías estatales... e) Cumplir la Proposición no de Ley relativa a la urgente necesidad de reactivar los proyectos estatales estratégicos paralizados en la provincia de León... f) Establecer de manera inmediata un sistema único de bonificación al peaje de las autopistas nacionales en todo el territorio, incluyendo todas las autopistas de peaje en Castilla y L",
-   "votacion": "leg15-s164-20260226-v010"
   },
   {
    "aprobada": false,
@@ -432,69 +452,9 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Apoyar que se inicie el procedimiento de transferencia a la Generalitat Valenciana de las competencias de gestión de Cercanías, con dotación económica equivalente al coste real, cesión de infraestructuras y subrogación del personal.",
-   "texto_votado": "Iniciar el procedimiento formal de transferencia a la Generalitat Valenciana de las competencias de Cercanías del País Valenciano, con la formalización de un calendario cerrado de la transferencia. Garantizar que la transferencia de competencias incluya: Dotación económica equivalente al 100 % del coste real del servicio... Cesión de infraestructuras ferroviarias vinculadas a Cercanías... Subrogación del personal adscrito al servicio...",
+   "significado_si": "Apoya iniciar la transferencia a la Generalitat Valenciana de las competencias de Cercanías, con calendario cerrado, financiación del 100 % del coste, cesión de infraestructuras y subrogación del personal.",
+   "texto_votado": "1. Iniciar el procedimiento formal de transferencia a la Generalitat Valenciana de las competencias de Cercanías del País Valenciano, con la formalización de un calendario cerrado de la transferencia.",
    "votacion": "leg15-s164-20260226-v011"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "abstencion",
-    "psoe": "no",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de ceder de inmediato a la Generalitat, municipios y consejos comarcales catalanes todo el suelo y vivienda de la SAREB en Cataluña, con financiación para su rehabilitación.",
-   "texto_votado": "Proceder a la cesión inmediata a la Generalitat de Cataluña, a los municipios y a los consejos comarcales de la totalidad de los suelos residenciales, solares y viviendas situados en Cataluña titularidad de la SAREB...",
-   "votacion": "leg15-s169-20260326-v011"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de transferir íntegramente a la Generalitat de Cataluña la gestión y los recursos del ingreso mínimo vital.",
-   "texto_votado": "Culminar el traspaso efectivo y operativo de la gestión y recursos del ingreso mínimo vital a la Generalitat de Cataluña, con transferencia íntegra de recursos económicos y plena capacidad de gestión...",
-   "votacion": "leg15-s169-20260326-v019"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "abstencion",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de que el Estado financie íntegramente en Cataluña el coste de sus decisiones en materia fiscal, energética, de Seguridad Social y dependencia, garantizando una aportación estatal superior al 50% del coste del sistema de dependencia.",
-   "texto_votado": "Asumir íntegramente el coste real de todas las decisiones adoptadas en ejercicio de sus competencias exclusivas en materia civil y procesal, fiscal, energética, de Seguridad Social y de dependencia con impacto en Cataluña, garantizando que cualquier ampliación de derechos sociales incorpore financiación suficiente...",
-   "votacion": "leg15-s169-20260326-v023"
   },
   {
    "aprobada": true,
@@ -538,6 +498,26 @@
   },
   {
    "aprobada": false,
+   "fecha": "2026-04-22",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el infierno fiscal al que ha condenado el Gobierno a todos los españoles.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoya instar al Gobierno a aprobar con urgencia un Fondo Transitorio de Financiación previo a la reforma de la financiación autonómica y local.",
+   "texto_votado": "Aprobar, de forma urgente, un Fondo Transitorio de Financiación como paso previo a la reforma del sistema de financiación autonómica y local, y como muestra de compromiso.",
+   "votacion": "leg15-s174-20260422-v016"
+  },
+  {
+   "aprobada": false,
    "fecha": "2026-04-28",
    "iniciativa": "Proposición de Ley del Grupo Parlamentario Republicano, para la constitución de un consorcio de inversiones entre la Administración General del Estado y la Generalitat de Cataluña.",
    "posiciones": {
@@ -555,6 +535,26 @@
    "significado_si": "Votar sí implica apoyar la creación de un consorcio de inversiones entre el Estado y la Generalitat de Cataluña.",
    "texto_votado": "",
    "votacion": "leg15-s175-20260428-v001"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-04-30",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Valido García), sobre el impacto de la crisis generada por la guerra de Irán en Canarias y medidas urgentes a poner en marcha para enfrentar sus consecuencias en nuestra Región Ultraperiférica.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Apoya instar al Gobierno a adoptar medidas específicas para Canarias y Baleares ante la crisis de la guerra de Irán: informe, compensación económica, plan de abastecimiento, ayudas sectoriales y mesas de seguimiento.",
+   "texto_votado": "1. Elaborar y remitir al Congreso, en el plazo más breve posible, un informe específico sobre el impacto del conflicto en Oriente Medio en Canarias y las Balears, con escenarios previsibles de evolución en materia de energía, inflación,\nabastecimiento, conectividad, turismo, actividad económica y cohesión territorial.",
+   "votacion": "leg15-s177-20260430-v004"
   },
   {
    "aprobada": true,

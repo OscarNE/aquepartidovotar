@@ -170,8 +170,14 @@ def enlazar_votaciones(votaciones: pl.DataFrame, enl: Enlazador, manual: dict[st
     return pl.DataFrame(rows, infer_schema_length=None).sort("votacion")
 
 
-def textos(store: RawStore, ids: list[str]) -> pl.DataFrame:
-    boletines: dict[str, list[str]] = {}
+def textos(store: RawStore, ids: list[str]) -> tuple[pl.DataFrame, pl.DataFrame]:
+    """(textos de cada iniciativa y la URL de su ficha, boletines usados con su texto
+    entero y su PDF).
+
+    El texto de una iniciativa son sus bloques de cada boletín, cada uno precedido por
+    ``[BOCG-…]`` y con las marcas ``[Página N]``: con eso una cita se sitúa en su página
+    del PDF (``aqpv.citas``)."""
+    boletines: dict[str, dict] = {}
     rows = []
     for id_ in ids:
         key = src.ficha_key(LEG, id_)
@@ -183,15 +189,28 @@ def textos(store: RawStore, ids: list[str]) -> pl.DataFrame:
             if not store.is_present(bkey):
                 continue
             if bocg not in boletines:
-                boletines[bocg] = src.texto_boletin(store.read(bkey).decode())
-            for s in src.secciones(boletines[bocg], id_):
+                html = store.read(bkey).decode()
+                boletines[bocg] = {
+                    "bocg": bocg,
+                    "pdf": src.pdf_boletin(html, bocg),
+                    "lineas": src.texto_boletin(html),
+                }
+            for s in src.secciones(boletines[bocg]["lineas"], id_):
                 partes.append(f"[{bocg}]\n{s}")
                 usados.append(bocg)
-        rows.append(
-            {"iniciativa": id_, "boletines": sorted(set(usados)), "texto": "\n\n".join(partes)}
-        )
-    return pl.DataFrame(rows, schema={"iniciativa": pl.String, "boletines": pl.List(pl.String),
-                                      "texto": pl.String}).sort("iniciativa")  # fmt: skip
+        rows.append({"iniciativa": id_, "ficha": store.latest(key).url,
+                     "boletines": sorted(set(usados)), "texto": "\n\n".join(partes)})  # fmt: skip
+    tx = pl.DataFrame(rows, schema={"iniciativa": pl.String, "ficha": pl.String,
+                                    "boletines": pl.List(pl.String), "texto": pl.String}
+                      ).sort("iniciativa")  # fmt: skip
+    bs = pl.DataFrame(
+        [
+            {"bocg": b["bocg"], "pdf": b["pdf"], "texto": "\n".join(b["lineas"])}
+            for b in boletines.values()
+        ],  # fmt: skip
+        schema={"bocg": pl.String, "pdf": pl.String, "texto": pl.String},
+    ).sort("bocg")
+    return tx, bs
 
 
 def run() -> int:
@@ -203,10 +222,11 @@ def run() -> int:
     inis = load_iniciativas(store)
     enlaces = enlazar_votaciones(pl.read_parquet(vpath), Enlazador(inis), load_manual())
     ids = sorted(set(enlaces["iniciativa"].drop_nulls()))
-    tx = textos(store, ids)
+    tx, bs = textos(store, ids)
     out = CLEAN / "iniciativas"
     out.mkdir(parents=True, exist_ok=True)
-    for name, df in {"iniciativas": inis, "votacion_iniciativa": enlaces, "textos": tx}.items():
+    tablas = {"iniciativas": inis, "votacion_iniciativa": enlaces, "textos": tx, "boletines": bs}
+    for name, df in tablas.items():
         df.write_parquet(out / f"{name}.parquet")
         print(f"{name}: {len(df)} filas")
     print(enlaces.group_by("metodo").len().sort("metodo"))
@@ -216,6 +236,8 @@ def run() -> int:
         print(f"{len(faltan_fichas)} iniciativas sin ficha descargada: `aqpv fetch iniciativas`.")
     if sin_texto:
         print(f"{len(sin_texto)} iniciativas sin texto en el BOCG: {', '.join(sin_texto[:10])}")
+    if sin_pdf := bs.filter(pl.col("pdf").is_null())["bocg"].to_list():
+        print(f"{len(sin_pdf)} boletines sin enlace a su PDF: {', '.join(sin_pdf[:10])}")
     sin = enlaces.filter(pl.col("iniciativa").is_null())
     if len(sin):
         v = pl.read_parquet(vpath).select("votacion", "texto_expediente")

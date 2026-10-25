@@ -1,5 +1,5 @@
 {
- "candidatas": 30,
+ "candidatas": 39,
  "descripcion": "Sistema educativo, universidades, becas, concertada",
  "nombre": "Educación",
  "partidos": [
@@ -17,66 +17,6 @@
  "tema": "educacion",
  "votaciones": [
   {
-   "aprobada": true,
-   "fecha": "2024-03-14",
-   "iniciativa": "Votación del Dictamen del Proyecto de Ley por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "abstencion",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "abstencion",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Apoyar la aprobación de la ley que regula las enseñanzas artísticas superiores y establece la organización y equivalencias de las enseñanzas artísticas profesionales.",
-   "texto_votado": "",
-   "votacion": "leg15-s029-20240314-v051"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2024-05-30",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las medidas que piensa adoptar el Gobierno para favorecer las condiciones de vida de los jóvenes en España.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "si",
-    "pnv": "abstencion",
-    "podemos": "abstencion",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "abstencion",
-    "vox": "si"
-   },
-   "significado_si": "Significa pedir al Gobierno que implemente de inmediato las medidas de prevencion y atencion del suicidio y la salud mental en el ambito educativo, y que aumente los recursos destinados a la salud mental.",
-   "texto_votado": "Implementar de inmediato las iniciativas aprobadas para la prevencion, deteccion y atencion a problemas de salud mental y conducta suicida en el ambito educativo como consecuencia de la mocion de interpelacion urgente del Grupo Popular, del dia 23 de marzo de 2023, debatida en el Congreso de los Diputados. Asi como aumentar los recursos destinados a la salud mental.",
-   "votacion": "leg15-s043-20240530-v025"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2024-06-13",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital.",
-   "posiciones": {
-    "bildu": "abstencion",
-    "bng": "si",
-    "erc": "abstencion",
-    "junts": "si",
-    "pnv": "abstencion",
-    "podemos": "si",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "abstencion",
-    "vox": "si"
-   },
-   "significado_si": "Vota sí implica apoyar el desarrollo de programas educativos y campañas de concienciación para padres, tutores y menores sobre los riesgos de internet.",
-   "texto_votado": "9. Desarrollar programas educativos y campañas de concienciación dirigidas a padres, tutores y menores sobre los riesgos de internet y el uso responsable de las tecnologías digitales.",
-   "votacion": "leg15-s046-20240613-v009"
-  },
-  {
    "aprobada": false,
    "fecha": "2024-10-10",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno en materia de educación.",
@@ -92,7 +32,7 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar que el Estado recupere de forma inmediata las competencias en educación que actualmente tienen las comunidades autónomas.",
+   "significado_si": "Instar al Gobierno a promover que las comunidades autónomas devuelvan al Estado sus competencias en educación.",
    "texto_votado": "Promover la devolución inmediata al Estado de las competencias asumidas por las comunidades autónomas en educación.",
    "votacion": "leg15-s066-20241010-v008"
   },
@@ -112,7 +52,7 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar que el Gobierno promueva la derogación de la ley educativa vigente (LOMLOE, conocida como 'Ley Celaá').",
+   "significado_si": "Instar al Gobierno a promover la derogación de la Ley Orgánica 3/2020 (LOMLOE) que modifica la Ley Orgánica de Educación.",
    "texto_votado": "Promover la derogación de la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
    "votacion": "leg15-s066-20241010-v009"
   },
@@ -132,8 +72,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar un modelo educativo basado en el esfuerzo y la exigencia académica (impidiendo pasar de curso con asignaturas suspensas), un acceso docente de ámbito nacional, la recuperación de las Humanidades y el impulso de la Formación Profesional dual.",
-   "texto_votado": "Garantizar un modelo educativo basado en: - El esfuerzo, la transmisión de conocimiento, la excelencia académica y la exigencia al alumnado. En particular, impedir que los alumnos puedan pasar de curso y conseguir titulaciones con asignaturas suspensas. - La recuperación del prestigio y la autoridad del profesorado... - La recuperación y promoción de las Humanidades... - Dignificar los oficios y las artes mediante el impulso a la formación profesional dual.",
+   "significado_si": "Instar al Gobierno a garantizar un modelo educativo basado en esfuerzo, excelencia, no pasar de curso con suspensas, autoridad del profesorado, Humanidades y FP dual.",
+   "texto_votado": "Garantizar un modelo educativo basado en:",
    "votacion": "leg15-s066-20241010-v010"
   },
   {
@@ -152,8 +92,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar que existan las mismas deducciones fiscales por gastos educativos en todo el territorio nacional y la gratuidad de la etapa escolar de 0 a 3 años.",
-   "texto_votado": "Garantizar la solidaridad en el sistema educativo español a través de un sistema de deducciones fiscales iguales en todo el territorio nacional que comprenda entre otras: - Gratuidad en la etapa escolar de 0-3 años. - Deducciones por inversión en educación reglada. - Deducciones por gastos en material escolar y educativo. - Deducciones por gastos en comedor y transporte escolar. - Deducciones por gastos en servicios extraescolares y de apoyo a la conciliación.",
+   "significado_si": "Instar al Gobierno a establecer deducciones fiscales iguales en toda España por gastos educativos, incluida la gratuidad de 0-3 años.",
+   "texto_votado": "Garantizar la solidaridad en el sistema educativo español a través de un sistema de deducciones fiscales iguales en todo el territorio nacional",
    "votacion": "leg15-s066-20241010-v011"
   },
   {
@@ -172,8 +112,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar currículos comunes para todas las regiones, contenidos unificados sobre la historia y los símbolos nacionales, garantizar la enseñanza del español en todo el territorio, una prueba única de acceso a la universidad y un sistema estatal de becas.",
-   "texto_votado": "Garantizar la igualdad de todos los españoles a través de: - El establecimiento de currículos comunes a todas las regiones. - La unificación de los contenidos sobre la historia de España, los símbolos nacionales y las manifestaciones culturales propias de nuestra Nación. - La enseñanza del español en todo el territorio nacional. - La implantación de una prueba única de acceso a la Universidad en todo el territorio nacional. - Un sistema de becas en las etapas universitaria y preuniversitaria...",
+   "significado_si": "Instar al Gobierno a garantizar currículos comunes, enseñanza del español, prueba única de acceso a la universidad y un sistema de becas.",
+   "texto_votado": "Garantizar la igualdad de todos los españoles a través de:",
    "votacion": "leg15-s066-20241010-v012"
   },
   {
@@ -192,8 +132,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar el derecho de los padres a elegir la educación de sus hijos, evitando el adoctrinamiento ideológico, lingüístico o afectivo-sexual, garantizando el acceso a la educación diferenciada y la enseñanza en español.",
-   "texto_votado": "Garantizar el derecho de los padres a elegir la educación de sus hijos adoptando las medidas necesarias para evitar: - Imposiciones y adoctrinamientos de ningún tipo: ideológicos, lingüísticos o afectivo-sexuales. - Limitaciones en el acceso a centros de educación diferenciada o educación especial. - La exclusión del español en el sistema educativo.",
+   "significado_si": "Instar al Gobierno a garantizar el derecho de los padres a elegir la educación de sus hijos, evitando adoctrinamientos, limitaciones a la educación diferenciada o especial y la exclusión del español.",
+   "texto_votado": "Garantizar el derecho de los padres a elegir la educación de sus hijos adoptando las medidas necesarias para evitar:",
    "votacion": "leg15-s066-20241010-v013"
   },
   {
@@ -212,9 +152,29 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar la creación de un Fondo EDUCAMOS para financiar la recuperación de la actividad educativa en los centros de las zonas afectadas por la DANA.",
-   "texto_votado": "Crear por parte del Ministerio de Educación, Formación Profesional y Deportes un Fondo EDUCAMOS para la financiación de todas las actuaciones necesarias para recuperar la actividad educativa de los centros de todas las zonas afectadas.",
+   "significado_si": "Pide crear un Fondo EDUCAMOS para recuperar los centros educativos afectados, con el 50 % a cargo de las comunidades.",
+   "texto_votado": "7. Crear por parte del Ministerio de Educación, Formación Profesional y Deportes de un Fondo EDUCAMOS para la financiación de todas las actuaciones necesarias para recuperar la actividad educativa de los centros de todas las zonas",
    "votacion": "leg15-s079-20241121-v052"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-11-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la necesidad de implementar de manera urgente las ayudas que necesitan los afectados por la DANA.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Pide que el Estado aporte el 50 % de la financiación para recuperar la actividad educativa de los centros (Fondo EDUCAMOS).",
+   "texto_votado": "6. Contribuir con el 50 % de la financiación necesaria para llevar a cabo todas las inversiones que sean necesarias para para recuperar la actividad educativa de los Centros (Fondo EDUCAMOS).",
+   "votacion": "leg15-s082-20241128-v008"
   },
   {
    "aprobada": true,
@@ -252,8 +212,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Apoyar suprimir el programa de enseñanza de lengua árabe y cultura marroquí en las escuelas, prohibir el velo islámico en centros educativos y universidades, retirar financiación pública a entidades islámicas y prohibir la celebración pública de la 'Fiesta del Cordero'.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: 1. a) Suprimir de forma inmediata la aplicación del Programa para la Enseñanza de Lengua Árabe y Cultura Marroquí... 2. Promover la prohibición del velo islámico; así como cualquier otro atuendo o vestimenta islámica, en los centros educativos y universidades... 4. Retirar toda financiación pública, directa o indirecta, a entidades islámicas que promuevan visiones del mundo o enseñanzas contrarias a los valores identitarios de España... 6. Prohibir la celebración pública de la denominada ''Fiesta del Cordero''...",
+   "significado_si": "Apoya instar al Gobierno a suprimir el programa de lengua árabe y cultura marroquí, prohibir el velo islámico en centros educativos, retirar financiación a ciertas entidades islámicas y prohibir la Fiesta del Cordero, entre otras medidas.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: ... 2. Promover la prohibición del velo islámico; así como cualquier otro atuendo o vestimenta islámica, en los centros educativos y universidades por ser contrarios a los derechos fundamentales de las mujeres e incompatibles con nuestra identidad, cultura, usos, modos y costumbres.",
    "votacion": "leg15-s121-20250619-v005"
   },
   {
@@ -292,8 +252,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que aumente hasta al menos 100 millones de euros la financiación a las Comunidades Autónomas para libros de texto y material didáctico.",
-   "texto_votado": "Incrementar la dotación del programa de cobertura de libros de texto y material didáctico a Comunidades Autónomas hasta al menos 100 millones de euros, conforme a los criterios que se acuerden en la Conferencia Sectorial de Educación.",
+   "significado_si": "Aumentar hasta al menos 100 millones de euros la dotación para libros de texto y material didáctico a las Comunidades Autónomas.",
+   "texto_votado": "1. Incrementar la dotación del programa de cobertura de libros de texto y material didáctico a Comunidades Autónomas hasta al menos 100 millones de euros, conforme a los criterios que se acuerden en la Conferencia Sectorial de Educación.",
    "votacion": "leg15-s130-20250910-v001"
   },
   {
@@ -312,8 +272,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir un programa urgente de cooperación territorial para reforzar ayudas educativas como comedores y transporte escolar.",
-   "texto_votado": "Aprobar con carácter urgente un programa de cooperación territorial para reforzar las ayudas de las Comunidades Autónomas en el ámbito educativo (comedores escolares, transporte escolar, etc.).",
+   "significado_si": "Aprobar con urgencia un programa de cooperación territorial para reforzar ayudas autonómicas educativas como comedores y transporte escolar.",
+   "texto_votado": "2. Aprobar con carácter urgente un programa de cooperación territorial para reforzar las ayudas de las Comunidades Autónomas en el ámbito educativo (comedores escolares, transporte escolar, etc.).",
    "votacion": "leg15-s130-20250910-v002"
   },
   {
@@ -332,8 +292,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir que el primer ciclo de Educación Infantil (0-3 años) sea gratuito en todos los centros, cofinanciado al 50% entre Estado y Comunidades Autónomas.",
-   "texto_votado": "Garantizar en el primer ciclo de la Educación Infantil, de cero a tres años, la gratuidad en todos los centros educativos como medida de equidad, que será cofinanciado entre el Estado y las Comunidades Autónomas, aportando cada una el 50 %.",
+   "significado_si": "Garantizar la gratuidad del primer ciclo de Educación Infantil (0-3 años), cofinanciada al 50 % por el Estado y las Comunidades Autónomas.",
+   "texto_votado": "3. Garantizar en el primer ciclo de la Educación Infantil, de cero a tres años, la gratuidad en todos los centros educativos como medida de equidad",
    "votacion": "leg15-s130-20250910-v003"
   },
   {
@@ -352,8 +312,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir que el Estado asuma desde el curso 2025/2026 el 5% de las cuotas de la Seguridad Social de los alumnos en prácticas formativas no universitarias, para que estén totalmente bonificadas.",
-   "texto_votado": "Asumir desde el curso 2025/2026 el 5 % del importe de las cuotas de la Seguridad Social de los alumnos de las prácticas formativas no universitarias para alcanzar la totalidad de su bonificación.",
+   "significado_si": "Que el Estado asuma el 5 % de las cuotas de Seguridad Social de los alumnos en prácticas formativas no universitarias, hasta bonificarlas del todo.",
+   "texto_votado": "4. Asumir desde el curso 2025/2026 el 5 % del importe de las cuotas de la Seguridad Social de los alumnos de las prácticas formativas no universitarias para alcanzar la totalidad de su bonificación.",
    "votacion": "leg15-s130-20250910-v004"
   },
   {
@@ -372,8 +332,8 @@
     "sumar": "no",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica pedir que el Estado financie el sobrecoste que supone para las administraciones educativas escolarizar a alumnos migrantes en la educación obligatoria.",
-   "texto_votado": "Financiar el sobrecoste que supone para las administraciones educativas incrementar los recursos humanos y materiales necesarios para la escolarización de los alumnos migrantes en la educación obligatoria.",
+   "significado_si": "Financiar el sobrecoste para las administraciones educativas de escolarizar a alumnos migrantes en la educación obligatoria.",
+   "texto_votado": "5. Financiar el sobrecoste que supone para las administraciones educativas incrementar los recursos humanos y materiales necesarios para la escolarización de los alumnos migrantes en la educación obligatoria'.",
    "votacion": "leg15-s130-20250910-v005"
   },
   {
@@ -392,29 +352,9 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Vale a favor de devolver al Estado las competencias educativas de las comunidades autónomas, garantizar la enseñanza en español en todo el territorio, derogar la ley que eliminó el español como lengua vehicular, crear un sistema de inspección sancionador y un plan estatal contra el 'adoctrinamiento' en las aulas.",
-   "texto_votado": "El Congreso de los Diputados, insta al Gobierno a promover las siguientes medidas: 1. Devolver al Estado las competencias educativas transferidas a las comunidades autónomas... 2. Garantizar de forma clara, inmediata y sin excepciones el derecho de todos los alumnos a ser escolarizados y educados en español en todo el territorio nacional... 3. Impulsar la derogación de la Ley Orgánica 3/2020... por haber eliminado el español como lengua vehicular...",
+   "significado_si": "Apoya la moción de VOX: garantizar la educación en español en todo el territorio, devolver al Estado las competencias educativas, derogar la LOE-LOMLOE de 2020 y otras medidas contra el adoctrinamiento y el abandono escolar.",
+   "texto_votado": "1. Devolver al Estado las competencias educativas transferidas a las comunidades autónomas, en tanto afectan a la igualdad de derechos de todos los españoles.",
    "votacion": "leg15-s136-20251008-v099"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2025-11-13",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la política fiscal del Gobierno y su falta de coherencia con los intereses y necesidades de los españoles.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "abstencion",
-    "pnv": "abstencion",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí significa pedir al Gobierno que presente unos Presupuestos Generales del Estado para 2026 que incluyan: gratuidad efectiva de la educación de 0 a 3 años, medidas para facilitar el ahorro y el acceso a la vivienda a los jóvenes, una ayuda anual de 600 euros a personas celíacas, y el ajuste a la inflación de los primeros tramos del IRPF y de deducciones por maternidad, familia numerosa o discapacidad.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno de España a presentar unos Presupuestos Generales del Estado para 2026 que incorporen medidas para ayudar a las familias y contribuir a la recuperación de las clases medias, entre ellas: a) Financiar la gratuidad efectiva de la educación de 0 a 3 años en todos los centros educativos como medida de equidad. b) Implantar medidas específicas para facilitar el ahorro y el acceso a la vivienda, especialmente para los jóvenes. c) Desarrollar una ayuda anual de 600 euros a las personas diagnosticadas con la enfermedad celíaca... d) Ajustar a la inflación",
-   "votacion": "leg15-s146-20251113-v062"
   },
   {
    "aprobada": false,
@@ -438,6 +378,26 @@
   },
   {
    "aprobada": false,
+   "fecha": "2026-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Junts per Catalunya, sobre las dificultades fiscales y económicas de la clase media y trabajadora.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "abstencion",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar las medidas para los maestros: más presupuesto educativo hasta el 6 % del PIB, MIR docente, defensa de la inmersión lingüística y reducción de ratios.",
+   "texto_votado": "2. Para los maestros:",
+   "votacion": "leg15-s169-20260326-v038"
+  },
+  {
+   "aprobada": false,
    "fecha": "2026-05-20",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), referida a la política del Gobierno en materia educativa.",
    "posiciones": {
@@ -452,8 +412,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Vota a favor de instar al Gobierno a reducir las ratios de alumnado por educador en el ciclo 0-3 años, incorporar esta etapa a la legislación educativa básica, mejorar las condiciones laborales y salariales del personal educativo, impulsar la gestión pública de las escuelas infantiles frente a la externalización y reforzar los equipos de atención temprana, siempre sin perjuicio de las competencias autonómicas.",
-   "texto_votado": "1. Establecer ratios máximas de alumnos y alumnas por unidad en el primer ciclo de educación a la primera infancia (0-3), tomando como referencia los modelos que tienen ratios entre 3 y 6 menores por educadora dependiendo del rango de edad, las recomendaciones del Consejo de Europa, promoviendo modelos organizativos que permitan la presencia de parejas educativas estables... Todo ello, sin perjuicio de que las CCAA, en el uso de sus competencias exclusivas en la materia, puedan hacer las mejoras que consideren oportunas.",
+   "significado_si": "Probablemente apoya la transaccional que insta al Gobierno a fijar ratios máximas en la educación 0-3 años, impulsar la gestión pública de las escuelas infantiles y mejorar las condiciones laborales del personal, respetando las competencias autonómicas.",
+   "texto_votado": "1. Establecer ratios máximas de alumnos y alumnas por unidad en el primer ciclo de educación a la primera infancia (0-3), tomando como referencia los modelos que tienen ratios entre 3 y 6 menores por educadora dependiendo del",
    "votacion": "leg15-s180-20260520-v006"
   },
   {
@@ -472,8 +432,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar el conjunto de medidas propuestas por VOX en materia educativa: proteger y financiar los Centros de Educación Especial frente a su desaparición progresiva, reducir ratios y burocracia para el alumnado con necesidades especiales, poner fin al Programa de Enseñanza de Lengua Árabe y Cultura Marroquí, implantar un plan contra el 'adoctrinamiento ideológico' en las aulas y desarrollar planes contra el abandono escolar y el acoso a alumnado con TEA.",
-   "texto_votado": "El Congreso de los Diputados, insta al Gobierno a promover las siguientes medidas: 1. Garantizar la protección jurídica, financiación, modernización y la accesibilidad de las familias a la red de Centros de Educación Especial... 2. Promover la supresión de la disposición adicional cuarta de la Ley Orgánica 3/2020... 7. Poner fin a la aplicación del Programa para la Enseñanza de Lengua Árabe y Cultura Marroquí, de diciembre de 2012... 9. Implantar un plan estatal contra el adoctrinamiento ideológico en las aulas...",
+   "significado_si": "Se insta al Gobierno a mantener los centros de Educación Especial, reforzar recursos y profesorado, reducir ratios y burocracia, combatir el acoso escolar, poner fin al programa de lengua árabe y cultura marroquí e implantar un plan contra el adoctrinamiento ideológico.",
+   "texto_votado": "1. Garantizar la protección jurídica, financiación, modernización y la accesibilidad de las familias a la red de Centros de Educación Especial en todo el territorio español",
    "votacion": "leg15-s185-20260611-v037"
   },
   {
@@ -517,46 +477,6 @@
    "votacion": "leg15-s191-20260625-v014"
   },
   {
-   "aprobada": true,
-   "fecha": "2026-06-25",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Micó Micó), sobre el apoyo a las víctimas de las pseudoterapias de conversión contra las personas LGTBIQ+.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "abstencion",
-    "podemos": "si",
-    "pp": "no",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí significa respaldar una estrategia estatal integral contra las pseudoterapias de conversión dirigidas a personas LGTBIQ+, incluyendo reparación y ayudas a las víctimas, protocolos de detección en los ámbitos sanitario, educativo y social, formación de profesionales, refuerzo de la inspección sobre centros educativos y entidades que reciben financiación pública, y prohibición de la promoción y difusión de estas prácticas, también en internet.",
-   "texto_votado": "1. Garantizar a las víctimas y supervivientes el derecho a una reparación integral, incluyendo asistencia psicológica especializada, asesoramiento jurídico gratuito, acompañamiento social, medidas de apoyo a la autonomía personal y recursos específicos de protección. (...) 7. Reforzar los mecanismos de inspección, supervisión y control sobre centros educativos, entidades sociales, organizaciones religiosas, fundaciones y cualquier otra entidad que reciba financiación pública...",
-   "votacion": "leg15-s191-20260625-v015"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-09-10",
-   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, sobre el reconocimiento de la profesión de biólogo y trabajador social como profesión sanitaria.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "abstencion",
-    "pnv": "abstencion",
-    "podemos": "si",
-    "pp": "abstencion",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica apoyar que se tramite el reconocimiento de las profesiones de biólogo y trabajador social como profesión sanitaria.",
-   "texto_votado": "",
-   "votacion": "leg15-s196-20260910-v016"
-  },
-  {
    "aprobada": false,
    "fecha": "2026-09-16",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno sobre el encarecimiento de la vida.",
@@ -572,8 +492,8 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar un Plan Estatal que garantice gratuitamente a todo el alumnado, sin importar renta familiar o comunidad autónoma, los libros de texto y materiales escolares mediante préstamo y reutilización.",
-   "texto_votado": "Poner en marcha un Plan Estatal de Gratuidad y Reutilización de Material Escolar, que garantice gratuitamente a todo el alumnado, con independencia de la renta familiar o de la comunidad autónoma de residencia, los libros de texto y materiales escolares necesarios, mediante un sistema público de préstamo, intercambio y reutilización y la creación de bancos públicos de material escolar en los centros educativos.",
+   "significado_si": "Se insta al Gobierno a poner en marcha un Plan Estatal de Gratuidad y Reutilización de Material Escolar para todo el alumnado.",
+   "texto_votado": "6. Poner en marcha un Plan Estatal de Gratuidad y Reutilización de Material Escolar, que garantice gratuitamente a todo el alumnado, con independencia de la renta familiar o de la comunidad autónoma de residencia, los libros de texto y",
    "votacion": "leg15-s198-20260916-v008"
   },
   {
@@ -592,8 +512,8 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que los centros públicos garanticen a todo el alumnado el acceso universal a materiales pedagógicos diversos y reutilizables, sin que dependa de la capacidad económica familiar.",
-   "texto_votado": "Garantizar en los centros públicos el acceso universal a materiales pedagógicos diversos, duraderos, reutilizables y sostenibles, incluidos materiales manipulativos y recursos para metodologías activas y alternativas, así como impulsar medidas de conciliación durante el inicio del curso escolar, evitando que estos recursos y servicios dependan de la capacidad económica de las familias.",
+   "significado_si": "Se insta al Gobierno a garantizar en centros públicos el acceso universal a materiales pedagógicos diversos y reutilizables e impulsar medidas de conciliación al inicio del curso.",
+   "texto_votado": "7. Garantizar en los centros públicos el acceso universal a materiales pedagógicos diversos, duraderos, reutilizables y sostenibles, incluidos materiales manipulativos y recursos para metodologías activas y alternativas",
    "votacion": "leg15-s198-20260916-v009"
   },
   {
@@ -612,9 +532,89 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa pedir derogar la LOMLOE, restablecer un modelo educativo basado en el mérito y el esfuerzo (impidiendo pasar de curso con asignaturas suspensas), combatir el 'adoctrinamiento ideológico' en las aulas, garantizar el español como lengua vehicular en todo el territorio, implantar currículos, evaluaciones y una prueba de acceso a la universidad comunes a nivel nacional, devolver al Estado competencias educativas cedidas a las comunidades autónomas y recuperar oposiciones docentes comunes, entre otras medidas.",
-   "texto_votado": "«El Congreso de los Diputados: ... Insta al Gobierno a: ... 2. Derogar la Ley Orgánica 3/2020... 3. Restablecer un modelo educativo basado en el esfuerzo, el mérito y la excelencia académica, impidiendo que los alumnos puedan pasar de curso y conseguir titulaciones con asignaturas suspensas. 4. Implementar un plan estatal dirigido a prevenir y erradicar el adoctrinamiento ideológico en las aulas... 11. Garantizar el español como lengua vehicular de la enseñanza en todo el territorio nacional... 12. Establecer currículos comunes a todas las regiones... impulsando inmediatamente la devolución al",
+   "significado_si": "Se apoya la moción de VOX: expresar alarma por los resultados PISA 2025 e instar al Gobierno a derogar la LOMLOE, imponer evaluaciones y prueba de acceso únicas, garantizar el español como lengua vehicular y devolver al Estado las competencias educativas.",
+   "texto_votado": "2. Derogar la Ley Orgánica 3/2020, de 29 de diciembre, de modificación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, por haber profundizado el deterioro de la calidad del sistema educativo español, debilitado la cultura del esfuerzo y la exigencia",
    "votacion": "leg15-s200-20260923-v004"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nefasta política educativa de su Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Reprobar a la ministra de Educación por los resultados de PISA 2025 y la gestión del inicio de curso, e instar al presidente del Gobierno a cesarla.",
+   "texto_votado": "Reprobar a la ministra de Educación, Formación Profesional ante los nefastos resultados obtenidos por España en el informe PISA 2025 a causa de las políticas educativas del Gobierno y no asumir responsabilidad alguna ... insta al presidente del Gobierno a proceder a su cese para que la educación sea una verdadera prioridad de la agenda política del Gobierno.",
+   "votacion": "leg15-s200-20260923-v005"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-09-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nefasta política educativa de su Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a garantizar la seguridad y el bienestar emocional del alumnado de Ceuta y a retirar las directrices que perjudiquen su rendimiento.",
+   "texto_votado": "Garantizar la seguridad y el bienestar emocional de los alumnos de Ceuta, retirando las directrices que perjudiquen el rendimiento de los alumnos, garantizando la igualdad de oportunidades de todos los alumnos.",
+   "votacion": "leg15-s200-20260923-v007"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nefasta política educativa de su Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a restituir al Ministerio de Educación 309.840.377,20 euros transferidos al Ministerio de la Presidencia para gastos de personal.",
+   "texto_votado": "Restituir la transferencia de 309.840.377,20 euros, detraída del Ministerio de Educación, Formación Profesional y Deportes, al Ministerio de la Presidencia, Justicia y Relaciones con las Cortes para financiar el capítulo 1, Gastos de\npersonal, autorizada por el Consejo de Ministros de 14 de julio de 2026, para reforzar las debilidades del sistema educativo.",
+   "votacion": "leg15-s200-20260923-v008"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nefasta política educativa de su Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno, con las comunidades autónomas, a aplicar medidas educativas: fomento del mérito y la excelencia, refuerzo de lectura y matemáticas, gratuidad de 0 a 3 años, plan de inclusión y evaluación externa.",
+   "texto_votado": "Asimismo, insta al Gobierno, en colaboración con las Comunidades Autónomas, con la finalidad de garantizar la igualdad de oportunidades y alcanzar los objetivos de rendimiento establecidos por la UE, a: ... Promover el mérito y el esfuerzo, en el marco de un sistema educativo exigente, basado en la excelencia.",
+   "votacion": "leg15-s200-20260923-v009"
   }
  ]
 }

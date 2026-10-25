@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Captura la división sobre enviar ayuda militar a Ucrania: votaron sí PP, PSOE, PNV y Vox; votaron no Sumar, Podemos, ERC, Bildu y BNG; Junts se abstuvo.
+
+id = "ue_exterior-ucrania-ayuda-militar"
+tema = "ue_exterior"
+texto = "¿Qué tipo de apoyo, si alguno, debería prestar España a Ucrania en la guerra con Rusia?"
+contexto = "Los países europeos han adoptado respuestas distintas ante la guerra en Ucrania: envío de armamento, ayuda financiera y humanitaria, y participación en iniciativas diplomáticas."
+votaciones = ["leg15-s040-20240523-v008"]
+
+[[respuestas]]
+id = "ayuda-militar"
+texto = "Enviar ayuda militar a Ucrania, además de ayuda financiera y humanitaria."
+
+[[respuestas]]
+id = "ayuda-sin-armas"
+texto = "Prestar ayuda financiera y humanitaria a Ucrania, pero no enviar armamento."
+
+[[respuestas]]
+id = "sin-ayuda"
+texto = "No prestar ayuda militar ni financiera a Ucrania y limitarse a facilitar una negociación de paz."

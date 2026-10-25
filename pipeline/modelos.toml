@@ -17,6 +17,9 @@ efectos-a = "sonnet"
 efectos-b = "haiku"
 efectos-arbitro = "sonnet"
 posiciones-programas = "sonnet"
+efectos-corrientes-a = "sonnet"
+efectos-corrientes-b = "haiku"   # el segundo codificador, de otro modelo (como efectos-b)
+efectos-corrientes-arbitro = "sonnet"
 
 # Esfuerzo de razonamiento (--effort: low | medium | high | xhigh | max) donde no
 # hace falta el que trae el modelo por defecto. Cambiarlo también regenera la etapa.

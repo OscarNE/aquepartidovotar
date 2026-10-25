@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Separa a PSOE, Sumar, Podemos, ERC, Bildu y BNG, que votan sí a instar al Gobierno a aumentar la indemnización por despido improcedente (PNV sí en una y abstención en otra), de PP y Vox, que votan no en ambas. Junts se abstiene en las dos.
+
+id = "trabajo-indemnizacion-despido"
+tema = "trabajo"
+texto = "¿Qué debería hacerse con la indemnización que cobra un trabajador cuando su despido se declara improcedente?"
+contexto = "Cuando un despido se declara improcedente, la empresa debe pagar una indemnización al trabajador. Las iniciativas votadas en el Congreso plantearon modificar su cuantía; modificarla afecta tanto a la protección del trabajador despedido como al coste del despido para la empresa."
+votaciones = ["leg15-s088-20241219-v056", "leg15-s132-20250917-v003"]
+
+[[respuestas]]
+id = "aumentar"
+texto = "Aumentarla, para que repare el perjuicio del trabajador y el coste disuada a la empresa de despedir."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla como está, sin modificar la cuantía que fija ahora la legislación."
+
+[[respuestas]]
+id = "reducir"
+texto = "Reducirla, para que el despido improcedente suponga un coste menor para la empresa."

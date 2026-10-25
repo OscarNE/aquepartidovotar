@@ -1,5 +1,5 @@
 {
- "candidatas": 12,
+ "candidatas": 10,
  "descripcion": "Memoria democrática, franquismo, víctimas",
  "nombre": "Memoria histórica",
  "partidos": [
@@ -52,14 +52,14 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Significa instar al Gobierno a que, antes de acabar el periodo de sesiones, presente al Congreso el catálogo de símbolos franquistas a retirar, informes sobre la retirada de dichos símbolos y sobre la auditoría de bienes expoliados durante la Guerra y la Dictadura, designe en dos meses una comisión técnica para estudiar las vulneraciones de derechos humanos entre 1978 y 1983, informe sobre el reglamento de restitución de bienes a partidos políticos, informe sobre reparación a víctimas de trabajos forzados y dé cuenta del estado del Banco Estatal de ADN de víctimas de la Guerra y la Dictadura, en desarrollo de la Ley de Memoria Democrática.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Presentar en el Congreso de los Diputados desde la aprobación de la presente moción y antes de finalizar el actual periodo de sesiones, el catálogo de símbolos y elementos contrarios a la memoria democrática contemplados en el artículo 36 de la Ley 20/2022, de Memoria Democrática. 2. [...] informe sobre el estado actual del cumplimiento del artículo 37 [...]. 3. [...] informe sobre [...] la realización de la auditoría de bienes inmuebles expoliados [...]. 4. Designar en el plazo de dos meses la comisión técnica para el estudio sobre los supu",
+   "significado_si": "Apoya instar al Gobierno a presentar antes de fin del periodo de sesiones el catálogo de símbolos franquistas y varios informes sobre el cumplimiento de la Ley de Memoria Democrática, según la enmienda del PSOE y ERC.",
+   "texto_votado": "1. Presentar en el Congreso de los Diputados desde la aprobación de la presente moción y antes de finalizar el actual período de sesiones, el catálogo de símbolos y elementos contrarios a la memoria democrática contemplados en el artículo\n36 de la ley 20/2022, de Memoria Democrática.",
    "votacion": "leg15-s019-20240206-v005"
   },
   {
    "aprobada": false,
-   "fecha": "2024-03-14",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las políticas que va a desarrollar el Ministro de Cultura para defender el legado cultural y civilizador de España.",
+   "fecha": "2024-02-29",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Catalán), sobre las medidas que va a adoptar el Ministro del Interior para acabar con los actos de apoyo, enaltecimiento y homenaje a los terroristas.",
    "posiciones": {
     "bildu": "no",
     "bng": "no",
@@ -72,9 +72,9 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa instar al Gobierno a impulsar políticas culturales que resalten la aportación histórica de España a la civilización e Iberoamérica, proteger monumentos y patrimonio frente a ataques, reformar el currículo de Historia conforme a criterios de la Real Academia de la Historia, y reforzar la acción diplomática y de difusión cultural (Instituto Cervantes, Reales Academias) en defensa del legado español.",
-   "texto_votado": "1. Llevar a cabo políticas culturales que rememoren, divulguen y reconozcan la contribución de España a la civilización occidental, difundiendo y promoviendo las efemérides más significativas que nos une con Iberoamérica... 4. Elaborar un nuevo currículo educativo de la materia de Historia, como la disciplina científica que busca el conocimiento objetivo y general del pasado... 5. Llevar a cabo una firme labor diplomática de defensa del legado español, en colaboración con las Reales Academias, asociaciones de Hispanistas, el Instituto Cervantes, Acción Exterior, Universidades españolas e ibero",
-   "votacion": "leg15-s029-20240314-v033"
+   "significado_si": "Apoya expresar solidaridad con las víctimas de ETA, condenar los homenajes a etarras e instar al Gobierno a poner fin a esos actos con sanciones administrativas y reformas legales.",
+   "texto_votado": "Manifiesta su solidaridad y reconocimiento a las víctimas de ETA, rechaza y condena los actos de homenaje y apoyo de los miembros de la banda terrorista ETA",
+   "votacion": "leg15-s026-20240229-v012"
   },
   {
    "aprobada": true,
@@ -92,29 +92,9 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Vota sí implica rechazar la derogación de normativas de memoria democrática (incluidas las llamadas leyes de 'concordia'), instar al Gobierno a preservar la memoria democrática en todo el territorio frente a esas derogaciones autonómicas, y reiterar el compromiso del Estado español con los mandatos de la ONU y la Ley de Memoria Democrática en materia de verdad, justicia, reparación y garantía de no repetición.",
-   "texto_votado": "1. Muestra su absoluto rechazo a la derogación de toda normativa en nuestro país conducente a la aplicabilidad de los principios de verdad, justicia, reparación y garantía de no repetición, oponiéndose frontalmente al empleo del término 'concordia' como eufemismo... 2. Insta al Gobierno de España a la preservación de la memoria democrática en todo el territorio del Estado ante las iniciativas autonómicas conocidas como leyes de 'concordia' que la pretenden derogar. 3. Reitera el compromiso de España con los mandatos otorgados por el Consejo de Derechos Humanos de la ONU y la Ley de Memoria Dem",
+   "significado_si": "Aprobar la PNL con la enmienda PSOE-SUMAR: rechazar la derogación de normativa de memoria democrática y las leyes de 'concordia', e instar al Gobierno a preservar la memoria democrática en todo el territorio.",
+   "texto_votado": "1. Muestra su absoluto rechazo a la derogación de toda normativa en nuestro país conducente a la aplicabilidad de los principios de verdad, justicia, reparación y garantía de no repetición, oponiéndose frontalmente al empleo del término\n'concordia' como eufemismo para que desaparezca la condena del golpe de Estado de 1936, se equipare un régimen democrático con el dictatorial franquista o se eliminen los mapas de fosas en territorios de nuestro país.\n2. Insta al Gobierno de España a la preservación de la memoria democrática en todo el territorio del Estado ante las iniciativas autonómicas cono",
    "votacion": "leg15-s040-20240523-v004"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2024-05-23",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la presión fiscal que está ejerciendo el Gobierno sobre los españoles.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Significa pedir al Gobierno que elimine las subvenciones concedidas al amparo de la ley de igualdad y de la ley de Memoria Democratica, las que colaboren con la inmigracion ilegal y las vinculadas al colectivo LGTBI+.",
-   "texto_votado": "Revisar la politica de subvenciones de la AGE, eliminando aquellas que se conceden bajo el paraguas de la Ley Organica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, la Ley 20/2022, de 19 de octubre, de Memoria Democratica, aquellas que colaboren con la inmigracion ilegal y las que se amparen en la defensa del denominado 'colectivo LGTBI+'.",
-   "votacion": "leg15-s040-20240523-v015"
   },
   {
    "aprobada": true,
@@ -132,8 +112,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar reformas legislativas para prohibir el enaltecimiento del fascismo y el nazismo.",
-   "texto_votado": "Impulsar las modificaciones legislativas oportunas para prohibir el enaltecimiento del fascismo y el nazismo.",
+   "significado_si": "Instar al Gobierno a impulsar la prohibición legal del enaltecimiento del fascismo y el nazismo.",
+   "texto_votado": "13. Impulsar las modificaciones legislativas oportunas para prohibir el enaltecimiento del fascismo y el nazismo.",
    "votacion": "leg15-s043-20240530-v013"
   },
   {
@@ -152,7 +132,7 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que el Gobierno desclasifique y haga pública toda la documentación en su poder sobre el intento de Golpe de Estado del 23 de febrero de 1981.",
+   "significado_si": "Apoya instar al Gobierno a desclasificar y hacer pública toda la documentación en su poder sobre el intento de golpe de Estado del 23-F.",
    "texto_votado": "El Congreso de los Diputados insta al Gobierno de España a desclasificar y hacer pública toda la documentación obrante en su poder sobre el intento de Golpe de Estado del 23-F.",
    "votacion": "leg15-s079-20241121-v027"
   },
@@ -172,29 +152,9 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica que el Congreso reconoce a las mujeres que participaron en las Cortes Constituyentes e insta al Gobierno a difundir su historia mediante seminarios, material educativo, campañas institucionales y un archivo digital con exposición itinerante.",
-   "texto_votado": "El Congreso de los Diputados manifiesta su reconocimiento hacia las mujeres que formaron parte de las Cortes Constituyentes e insta al Gobierno a: 1. Difundir la historia y el legado de las mujeres constituyentes en los ámbitos político, educativo y cultural [...] 3. Lanzar una campaña institucional en redes sociales y medios de comunicación para visibilizar el homenaje y la historia de las mujeres constituyentes. 4. Crear un archivo digital con un fondo documental [...] y organizar una exposición itinerante que recorra diferentes ciudades de España.",
+   "significado_si": "Apoya reconocer a las mujeres de las Cortes Constituyentes e instar al Gobierno a difundir su legado con actos, material pedagógico, una campaña y un archivo digital con exposición itinerante.",
+   "texto_votado": "El Congreso de los Diputados manifiesta su reconocimiento hacia las mujeres que formaron parte de las Cortes Constituyentes e insta al Gobierno a:",
    "votacion": "leg15-s085-20241212-v001"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2025-06-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Euskal Herria Bildu, relativa a la recuperación de la memoria histórica en relación a los sucesos de sanfermines de 1978.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "no",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Apoyar el reconocimiento institucional a Germán Rodríguez y las víctimas de los sucesos de Sanfermines de 1978, impulsar el esclarecimiento de la verdad, la colaboración del Gobierno con la Justicia, un acto oficial de reconocimiento a las víctimas y la desclasificación de documentación oficial relacionada con estos hechos y con los del 3 de marzo de 1976 en Vitoria-Gasteiz.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Acompañar y coadyuvar desde las capacidades del Gobierno a avanzar en el esclarecimiento y conocimiento de la verdad sobre los sucesos de San Fermín del 78. 2. Trabajar conjuntamente con el Gobierno y el Parlamento de Navarra para responder favorablemente a la solicitud realizada por el Parlamento de Navarra en 2018... 3. Realizar... la declaración de reconocimiento institucional a Germán Rodríguez y las víctimas... 5. Mostrar su disposición a colaborar con la Justicia en eventuales procedimientos que se pueden abrir o reabrir... 8. Impulsar",
-   "votacion": "leg15-s124-20250626-v001"
   },
   {
    "aprobada": true,
@@ -212,8 +172,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí supone apoyar el reconocimiento institucional del 40 aniversario de la Ley General de Sanidad y de la figura de Ernest Lluch como su impulsor, destacar el papel de los profesionales sanitarios desde su entrada en vigor, y reafirmar el compromiso con la sanidad pública, gratuita y universal.",
-   "texto_votado": "El Congreso insta al Gobierno a: 1. Promover el reconocimiento institucional del 40 aniversario de la aprobación de la Ley General de Sanidad... 2. Reconocer la figura de Ernest Lluch, Ministro de Sanidad impulsor de la Ley General de Sanidad... 3. Defender el papel de los profesionales sanitarios... 4. Asimismo, el Congreso reafirma su compromiso con la defensa de la sanidad pública, gratuita y universal, y con el reconocimiento de quienes, como Ernest Lluch, la hicieron posible.",
+   "significado_si": "Apoya instar al Gobierno a conmemorar el 40 aniversario de la Ley General de Sanidad, reconocer a Ernest Lluch, defender a los profesionales sanitarios y reafirmar el compromiso con la sanidad pública, gratuita y universal.",
+   "texto_votado": "4. Asimismo, el Congreso reafirma su compromiso con la defensa de la sanidad pública, gratuita y universal, y con el reconocimiento de quienes, como Ernest Lluch, la hicieron posible.",
    "votacion": "leg15-s146-20251113-v058"
   },
   {
@@ -252,8 +212,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Reconocer oficialmente como víctimas de la represión franquista a las mujeres internadas en el Patronato de Protección a la Mujer entre 1941 y 1985, modificar la Ley de Memoria Democrática para incluirlas, estudiar una indemnización, elaborar inventarios de documentación y crear un grupo de trabajo con las comunidades autónomas para la verdad, justicia y reparación.",
-   "texto_votado": "1. Reconocer oficialmente, en el ámbito jurídico y administrativo, como víctimas de la represión ejercida durante la dictadura franquista y sus estructuras institucionales, a las mujeres que fueron internadas en centros dependientes del Patronato de Protección a la Mujer desde su creación el 6 de noviembre de 1941 hasta su disolución definitiva el 1 de agosto de 1985, reconociendo expresamente que dicho Patronato constituyó un instrumento de represión de género y una estructura propia del nacionalcatolicismo...",
+   "significado_si": "Aprobar la PNL con modificaciones: reconocer como víctimas del franquismo a las mujeres internadas en el Patronato de Protección a la Mujer, impulsar su inclusión en la Ley de Memoria Democrática, estudiar una indemnización y localizar la documentación en colaboración con las comunidades autónomas.",
+   "texto_votado": "1. Reconocer oficialmente, en el ámbito jurídico y administrativo, como víctimas de la represión ejercida durante la dictadura franquista y sus estructuras institucionales, a las mujeres que fueron internadas en centros dependientes del\nPatronato de Protección a la Mujer desde su creación el 6 de noviembre de 1941 hasta su disolución definitiva el 1 de agosto de 1985, reconociendo expresamente que dicho Patronato constituyó un instrumento de represión de género",
    "votacion": "leg15-s172-20260415-v001"
   }
  ]

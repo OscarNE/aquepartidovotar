@@ -5,8 +5,9 @@ cada uno es UNA iniciativa con:
 - `tipo`, `titulo` y `autor` de la iniciativa;
 - `texto`: los fragmentos del Boletín Oficial de las Cortes Generales (BOCG) sobre
   ella, cada uno precedido por `[BOCG-…]`: el texto presentado, las enmiendas de los
-  grupos y, si se aprobó con modificaciones, el texto aprobado. Puede incluir
-  traducciones a lenguas cooficiales del mismo texto: ignóralas;
+  grupos y, si se aprobó con modificaciones, el texto aprobado. `[Página N]` marca
+  dónde empieza cada página del boletín. Puede incluir traducciones a lenguas
+  cooficiales del mismo texto: ignóralas;
 - `votaciones`: las votaciones del Pleno sobre ella. `expediente` dice en qué términos
   se votó (p. ej. "Se vota en los términos de la enmienda transaccional…") y
   `subgrupo` qué parte se votó (p. ej. "Punto 3."), si fue por partes.
@@ -20,8 +21,16 @@ Para CADA votación de la iniciativa devuelve, con su mismo `votacion`:
   ciudadano; `media` si la deja clara solo con contexto; `baja` si es técnica.
 - `significado_si`: una frase llana sobre qué implica votar SÍ a esa votación (a ese
   punto, si es por puntos), basada en el texto recibido.
-- `texto_votado`: el texto del punto o de la iniciativa que se votó, citado
-  literalmente del `texto` (recórtalo si es largo). Vacío si no está en el texto.
+- `texto_votado`: el texto del punto o de la iniciativa que se votó, copiado
+  LITERALMENTE del `texto`: mismas palabras, mayúsculas y puntuación (las comillas,
+  los saltos de línea y las marcas `[Página N]` dan igual). Si es largo, recórtalo
+  marcando con `...` cada parte que te saltes; cada parte tiene que estar tal cual en
+  el texto, en orden y dentro del mismo bloque `[BOCG-…]`. No resumas ni cambies
+  nada: la web lo muestra como cita y enlaza a su página del boletín. Vacío si lo que
+  se votó no está en el texto.
+- `ocurrencia`: solo si `entregar` te dice que tu cita aparece varias veces (las
+  enmiendas suelen repetir los puntos): el número de la que se votó, según la lista
+  que te da. Si no, no lo pongas.
 - `fiable`: true si el texto recibido permite saber qué se votó; false si se votó una
   enmienda transaccional u otro texto que no aparece, si la numeración de puntos es
   ambigua o si falta el texto. Si es false, `significado_si` lo dice ("Probablemente…",

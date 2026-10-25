@@ -1,5 +1,5 @@
 {
- "candidatas": 8,
+ "candidatas": 7,
  "descripcion": "Ley trans, matrimonio, discriminación",
  "nombre": "Derechos LGTBI",
  "partidos": [
@@ -32,29 +32,9 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Apoyar que el Gobierno impulse, con el mayor consenso posible, un Acuerdo de País contra los discursos de odio, con medidas educativas, campañas de sensibilización, apoyo al tejido asociativo y formación a funcionarios, orientadas a proteger a colectivos como el LGTBI, las personas migrantes y otras minorías.",
-   "texto_votado": "Impulsar, con el mayor consenso posible, junto a las fuerzas políticas con representación parlamentaria, las administraciones públicas y las organizaciones de la sociedad civil, la adopción de un Acuerdo de País contra los Discursos de Odio, con el objetivo de erradicar la discriminación que sufren las minorías y colectivos vulnerables.",
+   "significado_si": "Se insta al Gobierno a impulsar un Acuerdo de País contra los Discursos de Odio, con medidas educativas, campañas, estudios y formación.",
+   "texto_votado": "1. Impulsar, con el mayor consenso posible, junto a las fuerzas políticas con representación parlamentaria, las administraciones públicas y las organizaciones de la sociedad civil, la adopción de un Acuerdo de País contra los Discursos de Odio",
    "votacion": "leg15-s049-20240620-v008"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2024-10-10",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno en materia de educación.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí implica apoyar el derecho de los padres a elegir la educación de sus hijos, evitando el adoctrinamiento ideológico, lingüístico o afectivo-sexual, garantizando el acceso a la educación diferenciada y la enseñanza en español.",
-   "texto_votado": "Garantizar el derecho de los padres a elegir la educación de sus hijos adoptando las medidas necesarias para evitar: - Imposiciones y adoctrinamientos de ningún tipo: ideológicos, lingüísticos o afectivo-sexuales. - Limitaciones en el acceso a centros de educación diferenciada o educación especial. - La exclusión del español en el sistema educativo.",
-   "votacion": "leg15-s066-20241010-v013"
   },
   {
    "aprobada": true,
@@ -72,8 +52,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa condenar la prohibición de la marcha del Orgullo LGTBI en Hungría, exigir al Gobierno húngaro que respete los derechos de reunión y expresión de las personas LGTBI, instar a la UE a activar mecanismos de sanción por vulneración del Estado de Derecho, reforzar el apoyo a organizaciones LGTBI amenazadas y defender el liderazgo de España en la promoción de estos derechos a nivel internacional.",
-   "texto_votado": "1. Condenar firmemente la prohibición de la marcha del Orgullo LGTBI en Hungría y cualquier otra medida que limite los derechos fundamentales y libertades públicas. 2. Exigir al Gobierno de Hungría que respete los derechos de reunión, manifestación y expresión de las personas LGTBI... 3. Instar a las instituciones europeas a adoptar medidas contundentes contra el Gobierno húngaro, incluyendo la activación de mecanismos de sanción... 4. Reforzar el apoyo a las organizaciones de la sociedad civil que defienden los derechos LGTBI... 5. Promover iniciativas en el seno de la UE... 6. Continuar defe",
+   "significado_si": "Condena la prohibición de la marcha del Orgullo LGTBI en Hungría, exige a Hungría respetar los derechos de las personas LGTBI e insta a las instituciones europeas a adoptar medidas contundentes, incluidas sanciones.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a:\n1. Condenar firmemente la prohibición de la marcha del Orgullo LGTBI en Hungría y cualquier otra medida que limite los derechos fundamentales y libertades públicas.\n2. Exigir al Gobierno de Hungría que respete los derechos de reunión, manifestación y expresión de las personas LGTBI, en conformidad con los valores y principios de la Unión Europea y los tratados internacionales.",
    "votacion": "leg15-s121-20250619-v003"
   },
   {
@@ -132,8 +112,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa respaldar una estrategia estatal integral contra las pseudoterapias de conversión dirigidas a personas LGTBIQ+, incluyendo reparación y ayudas a las víctimas, protocolos de detección en los ámbitos sanitario, educativo y social, formación de profesionales, refuerzo de la inspección sobre centros educativos y entidades que reciben financiación pública, y prohibición de la promoción y difusión de estas prácticas, también en internet.",
-   "texto_votado": "1. Garantizar a las víctimas y supervivientes el derecho a una reparación integral, incluyendo asistencia psicológica especializada, asesoramiento jurídico gratuito, acompañamiento social, medidas de apoyo a la autonomía personal y recursos específicos de protección. (...) 7. Reforzar los mecanismos de inspección, supervisión y control sobre centros educativos, entidades sociales, organizaciones religiosas, fundaciones y cualquier otra entidad que reciba financiación pública...",
+   "significado_si": "Apoya instar al Gobierno a impulsar una estrategia estatal integral contra las pseudoterapias de conversión, con reparación a las víctimas, protocolos, control de entidades con fondos públicos y prohibición de su promoción.",
+   "texto_votado": "Impulsar, en el marco de la tramitación de la futura regulación penal de las pseudoterapias de conversión y de sus competencias en materia de derechos de las personas LGTBI, una estrategia estatal integral para la erradicación de las\npseudoterapias de conversión basada en la prevención, la detección precoz, la protección, la asistencia, la reparación integral de las víctimas y las garantías de no repetición:",
    "votacion": "leg15-s191-20260625-v015"
   },
   {

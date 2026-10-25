@@ -124,6 +124,7 @@ En cada test el usuario elige 10, 30 o 50 preguntas: son las N primeras de
 | `tests/<test>/efectos.csv` | Cuánto encaja cada respuesta con cada partido, con confianza y pruebas |
 | `tests/<test>/test.toml` | Título y descripción del test en la web |
 | `pruebas.csv` | Pruebas que no son votaciones del Congreso: programas, declaraciones |
+| `corrientes.csv` | Corrientes ideológicas del perfil paralelo y la declaración de principios de cada una (ver [Corrientes](#corrientes-ideológicas)) |
 
 `partidos.csv` decide también qué partidos salen en el test (`en_test`) y cómo se
 muestran (`siglas`, `color`, `descripcion`).
@@ -149,6 +150,7 @@ valor. Estado a 2026-10-17:
 | `programas.csv` | El agente: URLs de los programas de 2023 buscadas por él (PSOE y Junts, copias en prensa) | No |
 | `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline (2026-10-18): posiciones con cita verificada, 80 candidatas, 50 elegidas, 1.710 efectos por doble codificación (24 `DUDOSO`, revisadas por el agente) | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
+| `corrientes.csv` | El agente (2026-10-25), aplicando la regla de inclusión a una búsqueda web de organizaciones y sus declaraciones | La regla, sí; la lista y las URLs, no |
 
 **Revisión del agente (2026-10-18)**, a petición de una persona: las casillas `DUDOSO`
 de los dos tests (65: 61 confirmadas y 4 cambiadas, con el motivo en la `nota`, que
@@ -226,14 +228,19 @@ incluyen PNL ni mociones, así que se usa la web:
    (mutable: se vuelve a pedir).
 2. **Ficha** de cada iniciativa, que enlaza los boletines donde se publicó (inmutable).
 3. **Texto íntegro** en HTML de cada boletín citado (inmutable): de ahí se extrae el
-   bloque de cada expediente (texto presentado, enmiendas, texto aprobado).
+   bloque de cada expediente (texto presentado, enmiendas, texto aprobado). El HTML
+   marca dónde empieza cada página impresa, que es la página del PDF del boletín
+   (comprobado), y enlaza ese PDF.
 
 `aqpv clean iniciativas` (después de `clean congreso`) enlaza cada votación con su
 iniciativa por tipo, grupo autor y título: exacto, por similitud (≥ 0,9, sin empate) o
 a mano en `curated/votacion_iniciativa.csv` (una votación basta para todos los puntos
 del mismo expediente y día). Lista al final lo que no pudo enlazar.
 
-Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`) y `textos`.
+Tablas: `iniciativas`, `votacion_iniciativa` (con `metodo` y `ratio`), `textos` (los
+bloques de cada iniciativa, cada uno tras `[BOCG-…]` y con marcas `[Página N]`, y la URL
+de su ficha) y `boletines` (el texto entero de cada boletín, con las mismas marcas, y la
+URL de su PDF).
 
 ### Programas electorales (`aqpv fetch programas`)
 
@@ -263,6 +270,56 @@ cada cita contra el texto de esa página (o de la siguiente): si no está litera
 modelo la corrige o la quita. `aqpv packs programas` las reparte en un pack por tema
 (`packs/programas/<tema>.json`), con un id estable por propuesta
 (`<partido>-<tema>-<n>`).
+
+### Corrientes ideológicas
+
+Además del resultado por partidos, la web puede dar un **perfil ideológico**: cuánto se
+alinea el visitante con cada corriente, sobre las mismas preguntas. Las preguntas no
+salen de las corrientes ni cambian por ellas.
+
+**Fuente: cómo se describe cada corriente a sí misma**, su declaración de principios,
+para que la interpretación sea nuestra lo menos posible. **Regla de inclusión** (la lista
+no se elige a mano: entra lo que la cumpla, sea cual sea su peso electoral): una
+organización transnacional, activa, de partidos o de militantes, con una declaración de
+principios propia publicada en su web oficial. Una organización es un perfil: no se
+agrupan (agrupar sería interpretar), aunque una corriente tenga varias. De cada una,
+el texto que ella designa como sus principios, no sus manifiestos electorales; en
+castellano si hay versión oficial.
+
+Fuera, con su motivo (2026-10-25):
+
+| Organización | Motivo |
+|---|---|
+| IDC-CDI, PDE (PNV, Junts), Pirate Parties International, Encuentro de Partidos Comunistas y Obreros, Volt | Sin declaración de principios (estatutos, manifiestos electorales o comunicados) |
+| LIT-CI, CRP-CI | Lo que publican son resoluciones de coyuntura de su congreso |
+| Now the People, Interlibertarians, EPIL, APF | Inactivas |
+| ICOR, UIT-CI, CIT/ICL, Animal Politics EU, Internacional Humanista | No se pudo verificar que estén activas o que tengan declaración |
+| Foro Madrid | La firman personas, no es una organización de partidos ni de militantes |
+
+Ninguna publica sus textos con licencia abierta: como con los programas, la web solo
+muestra citas breves con enlace al original.
+
+- `aqpv fetch corrientes`: cada declaración (PDF o página web), una vez; una URL nueva en
+  el CSV se vuelve a descargar.
+- `aqpv clean corrientes`: el texto por páginas (`clean/corrientes/paginas.parquet`); una
+  web es una página, sin scripts, menús, cabecera ni pie. Avisa de las capturas casi
+  vacías (una web que se pinta con JavaScript).
+- `aqpv llm efectos-corrientes` (`pipeline/src/aqpv/stages/corrientes.py`): para cada
+  corriente y cada respuesta de las preguntas de los dos tests, un valor de -2 a +2 con
+  un **nivel**: `explicita` (la declaración trata el asunto), `deducida` (la pregunta es
+  un caso particular evidente de un principio general suyo; el codificador explica el
+  paso) o `no_consta` (0). Siempre con cita literal, que la entrega comprueba. Doble
+  codificación como en los efectos de partidos, con una diferencia: **una deducción
+  solo cuenta si los dos codificadores la hacen y llegan al mismo valor**; si no, no
+  consta, y el árbitro solo decide sobre lo explícito.
+- **Caché**: la etapa va por corriente y no por test. La declaración es el contexto
+  compartido y las preguntas de los dos tests, los elementos, así que cada declaración
+  se escribe en caché una vez por modelo y el resto de llamadas la leen.
+
+En la web, dos métricas por corriente sobre las preguntas respondidas (las mismas que
+se proponen para los partidos, ver `public/data/README.md`): **alineamiento**, dónde cae
+la puntuación del visitante entre la peor y la mejor posible con esa corriente, y
+**cobertura**, en cuántas de sus respuestas la corriente distingue entre respuestas.
 
 ## Etapas LLM
 
@@ -311,17 +368,37 @@ aprobar su propio estilo); un juez de otro modelo queda para más adelante.
 | `efectos-b` | Haiku | El segundo codificador tiene que ser OTRO modelo para que el acuerdo signifique algo; Haiku basta para la tarea y sus errores salen como desacuerdos que ve el árbitro |
 | `efectos-arbitro` | Sonnet | Solo ve los conflictos, con las dos razones y el pack delante |
 | `posiciones-programas` | Sonnet | Leer un programa entero (hasta ~175.000 tokens) y elegir lo concreto; las citas las verifica la entrega |
+| `efectos-corrientes-a`, `-b`, `-arbitro` | Sonnet, Haiku, Sonnet | Como los efectos de partidos: dos modelos distintos para que el acuerdo signifique algo, más aquí, donde una deducción solo cuenta si coinciden |
 
 ## Lista de etapas
 
 | Etapa | Entrada | Salida |
 |---|---|---|
 | `temas-votaciones` | `clean/congreso/votaciones` + `curated/temas.csv` | Temas, relevancia, si es procedimental y qué significa votar sí |
-| `puntos-iniciativas` | `clean/iniciativas/*` + votaciones + `curated/temas.csv` | Lo mismo para cada votación de una PNL o moción, con el texto del BOCG; más el texto votado y si es `fiable` |
+| `puntos-iniciativas` | `clean/iniciativas/*` + votaciones + `curated/temas.csv` | Lo mismo para cada votación de una PNL o moción, con el texto del BOCG; más el texto votado (cita literal comprobada, con `ocurrencia` si se repite) y si es `fiable` |
 
 `puntos-iniciativas` va por iniciativa (todas sus votaciones en un elemento) para no
 repetir un texto largo en cada punto. Para una votación que esté en las dos etapas,
 manda la de `puntos-iniciativas`: vio el texto.
+
+**El texto votado es una cita literal** (`pipeline/src/aqpv/citas.py`), porque la web
+lo muestra como cita y enlaza a su página del boletín. La entrega comprueba cada
+`texto_votado` contra el texto que recibió el modelo: cada trozo (el modelo marca con
+`...` lo que se salta) tal cual, en orden y en un mismo bloque, sin contar saltos de
+línea, marcas de página ni el estilo de comillas y guiones. Lo que contesta depende
+de lo que encuentre, para no gastar contexto:
+
+| La cita | Respuesta al modelo |
+|---|---|
+| No aparece | Hasta dónde coincide y cómo sigue el texto ahí |
+| Aparece una vez | Aceptada |
+| Aparece 2–5 veces (las enmiendas repiten los puntos) | Las ocurrencias numeradas, con boletín, página y 80 caracteres de contexto a cada lado: el modelo dice cuál se votó en `ocurrencia` |
+| Aparece más de 5 veces | Cuántas y en qué páginas (hasta 10), sin contexto: que la alargue |
+
+Los errores de una iniciativa se cortan a 6.000 caracteres; los que no caben se
+anuncian y salen en la siguiente entrega. El modelo solo elige entre lo que ha visto;
+que el navegador resalte la ocurrencia buena entre todas las del boletín (incluidas
+las de otras iniciativas) lo resuelve `release` (ver abajo).
 
 | `preguntas` | `packs/preguntas/<tema>.json` + lo que ya hay del tema | Candidatas por tema, por rondas hasta tener 50 aptas repartidas (con respuestas, las votaciones en que se apoyan y la división que capturan); en cada ronda, la mejora |
 | `mejorar-preguntas` | candidatas, adoptadas y packs | Una nota por versión de cada pregunta, reformulaciones de las candidatas mejorables, y grupos de duplicados y asuntos (`agrupar`) |
@@ -522,6 +599,21 @@ añade a cada una su `level` y a cada respuesta un campo opcional `evidence` (co
 y fuentes por partido). También avisa de las respuestas que puntúan casi igual a todos
 los partidos (para el resultado da lo mismo cuál se elija): son para reformular. Un
 test sin preguntas no genera fichero.
+
+Las fuentes van una vez, en `sources`, con la referencia de `efectos.csv` como id; la
+evidencia las cita por id (antes cada votación se repetía unas 23 veces). Una votación
+lleva qué votó cada partido, la ficha de su iniciativa y, de `aqpv.significado`, qué
+significaba votar sí. Si es de una PNL o moción, además el texto votado y un enlace al
+PDF del boletín en su página, con un *text fragment* que Chrome resalta (Firefox solo
+abre la página). El navegador resalta la PRIMERA coincidencia del documento, así que
+la release añade palabras de la cita y, si hace falta, contexto delante o detrás (sin
+comillas ni rayas: el PDF no pone las mismas que el HTML) hasta que la primera sea la
+buena; si no lo consigue, el enlace se queda en la página. Las citas de programas llevan el
+mismo enlace: se buscan en el texto del programa (`clean/programas`) como se
+comprobaron, sin distinguir mayúsculas, comillas ni espacios, en su página o la
+siguiente. La cita sale del registro de
+`puntos-iniciativas` solo si su entrada sigue siendo la misma (mismo `input_sha`); si
+no, la release la deja fuera y avisa de que hay que relanzar la etapa.
 
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
 proposals (qué dice ahora el LLM) y, tras adoptar, curated. Una release congela los

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sobre rebajar el IVA de los alimentos básicos votan a favor PP, Vox y Junts (en 2024 también BNG y Podemos, que en diciembre de 2025 se abstienen), mientras PSOE, Sumar, ERC y Bildu votan en contra. Sobre limitar márgenes de las distribuidoras y crear un supermercado público votan a favor Podemos, Bildu, ERC y BNG; votan en contra PP, Vox, Junts, PNV y PSOE, y Sumar se abstiene.
+
+id = "economia-rebaja-iva-alimentos"
+tema = "economia"
+texto = "Ante la evolución de los precios de los alimentos, ¿qué actuación pública, si alguna, te parece más adecuada?"
+contexto = "En el Congreso se han votado distintas propuestas sobre los precios de los alimentos: rebajar el IVA, limitar los márgenes de las grandes distribuidoras o crear un supermercado público. También hay posiciones que no apoyan ninguna de ellas."
+votaciones = ["leg15-s040-20240523-v003", "leg15-s154-20251211-v001", "leg15-s198-20260916-v006", "leg15-s198-20260916-v007"]
+
+[[respuestas]]
+id = "rebajar-iva"
+texto = "Rebajar temporalmente el IVA de los alimentos básicos."
+
+[[respuestas]]
+id = "limitar-margenes"
+texto = "Limitar por ley los márgenes de beneficio de las grandes distribuidoras."
+
+[[respuestas]]
+id = "empresa-publica"
+texto = "Crear una empresa pública de distribución de alimentos básicos."
+
+[[respuestas]]
+id = "mercado"
+texto = "Dejar que el mercado fije los precios, sin rebajas de IVA ni límites a márgenes."

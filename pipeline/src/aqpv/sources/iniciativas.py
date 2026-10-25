@@ -107,12 +107,20 @@ def fetch_fichas_y_boletines(
 
 
 _TEXTO_RE = re.compile(r'<p class="textoCompleto">(.*?)</p>\s*</div>', re.S)
-_PAGINA_RE = re.compile(r"^Página \d+$")
+_PAGINA_RE = re.compile(r"^Página (\d+)$")
 _EXPEDIENTE_RE = re.compile(r"^\d{3}/\d{6}$")
+# Marca de página en el texto que se guarda: el boletín HTML la lleva al empezar cada
+# página impresa, y la página impresa es la del PDF (comprobado en BOCG-15-D-291).
+MARCA_PAGINA = re.compile(r"^\[Página (\d+)\]$")
+
+
+def marca_pagina(n: int) -> str:
+    return f"[Página {n}]"
 
 
 def texto_boletin(html: str) -> list[str]:
-    """Líneas de texto del boletín (sin marcas de página)."""
+    """Líneas de texto del boletín, empezando por ``[Página 1]`` y con una marca
+    ``[Página N]`` donde empieza cada página."""
     from html import unescape
 
     m = _TEXTO_RE.search(html)
@@ -123,24 +131,50 @@ def texto_boletin(html: str) -> list[str]:
     body = re.sub(r"<br\s*/?>", "\n", m.group(1))
     body = unescape(re.sub(r"<[^>]+>", "", body))
     lines = [" ".join(line.split()) for line in body.split("\n")]
-    return [line for line in lines if line and not _PAGINA_RE.match(line)]
+    out = [marca_pagina(1)]
+    for line in lines:
+        if p := _PAGINA_RE.match(line):
+            out.append(marca_pagina(int(p.group(1))))
+        elif line:
+            out.append(line)
+    return out
+
+
+def pdf_boletin(html: str, bocg: str) -> str | None:
+    """URL del PDF del boletín, tal como la enlaza su página (que puede citar otros)."""
+    m = re.search(r"""["'](/public_oficiales/[^"']*/""" + re.escape(bocg) + r"""\.PDF)["']""", html)
+    return BASE + m.group(1) if m else None
 
 
 def secciones(lines: list[str], expediente: str) -> list[str]:
     """Los bloques del cuerpo del boletín que empiezan por ``expediente`` en una línea sola.
-    El índice no cuenta: allí el número va seguido del título en la misma línea."""
-    out, current = [], None
+    El índice no cuenta: allí el número va seguido del título en la misma línea.
+
+    Cada bloque empieza por la marca de la página en que empieza y conserva las de las
+    páginas que cruza; las que queden al final del bloque se quitan."""
+    out, current, pagina = [], None, marca_pagina(1)
+
+    def cerrar():
+        while current and MARCA_PAGINA.match(current[-1]):
+            current.pop()
+        if len(current) > 1:
+            out.append("\n".join(current))
+
     for line in lines:
-        if _EXPEDIENTE_RE.match(line):
+        if MARCA_PAGINA.match(line):
+            pagina = line
             if current is not None:
-                out.append("\n".join(current))
-            current = [] if line == expediente else None
+                current.append(line)
+        elif _EXPEDIENTE_RE.match(line):
+            if current is not None:
+                cerrar()
+            current = [pagina] if line == expediente else None
         elif current is not None:
             if line.isupper() and len(line) > 3:  # cabecera de apartado: fin de bloque
-                out.append("\n".join(current))
+                cerrar()
                 current = None
             else:
                 current.append(line)
     if current is not None:
-        out.append("\n".join(current))
-    return [s for s in out if s]
+        cerrar()
+    return out

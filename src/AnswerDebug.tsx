@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import type { Evidence, Party, QuizAnswer } from './Quiz'
+import type { Evidence, EvidenceSource, Party, QuizAnswer, Vote } from './Quiz'
 
-const VOTE_LABEL: Record<string, string> = { yes: 'votó sí', no: 'votó no', abstain: 'se abstuvo' }
+const VOTE_LABEL: Record<Vote, string> = { yes: 'votó sí', no: 'votó no', abstain: 'se abstuvo' }
 
 const SOURCE_LABEL: Record<string, string> = {
   vote: 'votación',
@@ -15,13 +15,23 @@ const CONFIDENCE_LABEL: Record<Evidence['confidence'], string> = {
   estimated: 'Estimada: ninguna fuente lo dice explícitamente',
 }
 
+// "#page=15" (possibly followed by ":~:text=…") -> ", p. 15".
+function pageLabel(url: string) {
+  const page = /#page=(\d+)/.exec(url)?.[1]
+  return page ? `, p. ${page}` : ''
+}
+
 function formatScore(score: number) {
   return score > 0 ? `+${score}` : String(score)
 }
 
 // Development-only view of one answer: its score per party, and on click the
 // evidence the pipeline released for that cell.
-export function AnswerDebug({ answer, parties }: { answer: QuizAnswer; parties: Party[] }) {
+export function AnswerDebug({ answer, parties, sources }: {
+  answer: QuizAnswer
+  parties: Party[]
+  sources: Record<string, EvidenceSource>
+}) {
   const [openParty, setOpenParty] = useState<string | null>(null)
   const party = parties.find((item) => item.id === openParty)
 
@@ -52,13 +62,19 @@ export function AnswerDebug({ answer, parties }: { answer: QuizAnswer; parties: 
           party={party}
           score={answer.effects[party.id] ?? 0}
           evidence={answer.evidence?.[party.id]}
+          sources={sources}
         />
       )}
     </div>
   )
 }
 
-function EvidencePanel({ party, score, evidence }: { party: Party; score: number; evidence?: Evidence }) {
+function EvidencePanel({ party, score, evidence, sources }: {
+  party: Party
+  score: number
+  evidence?: Evidence
+  sources: Record<string, EvidenceSource>
+}) {
   return (
     <div className="evidence-panel">
       <div className="evidence-heading">
@@ -72,17 +88,27 @@ function EvidencePanel({ party, score, evidence }: { party: Party; score: number
       {evidence && evidence.sources.length === 0 && <p className="evidence-empty">No hay fuentes.</p>}
       {evidence && evidence.sources.length > 0 && (
         <ol className="evidence-sources">
-          {evidence.sources.map((source, index) => (
-            <li key={`${source.url}-${index}`}>
-              <a href={source.url} target="_blank" rel="noreferrer">{source.title}</a>
-              <span className="evidence-meta">
-                {[SOURCE_LABEL[source.type] ?? source.type, source.date, source.vote && `${party.shortName} ${VOTE_LABEL[source.vote] ?? source.vote}`]
-                  .filter(Boolean)
-                  .join(' · ')}
-              </span>
-              {source.quote && <blockquote>{source.quote}</blockquote>}
-            </li>
-          ))}
+          {evidence.sources.map((id) => {
+            const source = sources[id]
+            const vote = source.votes?.[party.id]
+            return (
+              <li key={id}>
+                <a href={source.url} target="_blank" rel="noreferrer">{source.title}</a>
+                <span className="evidence-meta">
+                  {[SOURCE_LABEL[source.type] ?? source.type, source.date, vote && `${party.shortName} ${VOTE_LABEL[vote]}`]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </span>
+                {source.meaning && <span className="evidence-meaning">{source.meaning}</span>}
+                {source.quote && <blockquote>{source.quote}</blockquote>}
+                {source.quoteUrl && (
+                  <a className="evidence-original" href={source.quoteUrl} target="_blank" rel="noreferrer">
+                    Ver en el original{pageLabel(source.quoteUrl)}
+                  </a>
+                )}
+              </li>
+            )
+          })}
         </ol>
       )}
     </div>

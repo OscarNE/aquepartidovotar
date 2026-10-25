@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox votó sí a la prioridad nacional en ayudas y vivienda en ambas votaciones; el PP se abstuvo en 2024 y votó sí en 2026. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no en las dos.
+
+id = "social-acceso-ayudas-extranjeros"
+tema = "social"
+texto = "¿Con qué criterio debería darse acceso a las ayudas sociales y a la vivienda protegida?"
+contexto = "En 2024 y 2026 el Congreso votó propuestas de Vox para dar prioridad nacional en ayudas sociales y vivienda protegida; la de 2026, con enmienda del PP, incluía un arraigo mínimo y limitar el acceso de las personas en situación irregular a casos de urgencia vital. Las propuestas fueron rechazadas por el resto de grupos, salvo la abstención del PP en 2024."
+votaciones = ["leg15-s034-20240409-v013", "leg15-s191-20260625-v013"]
+
+[[respuestas]]
+id = "prioridad-nacionalidad"
+texto = "Debe darse prioridad a las personas de nacionalidad española sobre las extranjeras."
+
+[[respuestas]]
+id = "arraigo-minimo"
+texto = "Debe exigirse un tiempo mínimo de residencia a todos los solicitantes, sea cual sea su nacionalidad."
+
+[[respuestas]]
+id = "necesidad-residentes-legales"
+texto = "Debe decidir la situación de necesidad, sin exigir antigüedad, a quien tenga residencia legal."
+
+[[respuestas]]
+id = "necesidad-todos"
+texto = "Debe decidir la situación de necesidad, sin exigir antigüedad, a toda persona que viva en España."

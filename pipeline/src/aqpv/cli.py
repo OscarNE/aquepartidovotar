@@ -17,6 +17,8 @@ def cmd_fetch(args: argparse.Namespace) -> int:
         return fetch_iniciativas(args)
     if args.source == "programas":
         return fetch_programas()
+    if args.source == "corrientes":
+        return fetch_corrientes()
     http = Http()
     try:
         with RawStore("congreso") as store:
@@ -47,6 +49,20 @@ def fetch_programas() -> int:
     return 0
 
 
+def fetch_corrientes() -> int:
+    from aqpv.sources import corrientes
+
+    http = Http(min_interval=1.0)
+    try:
+        with RawStore("corrientes") as store:
+            estados = corrientes.fetch(store, http)
+    finally:
+        http.close()
+    for k, estado in estados.items():
+        print(f"  {k}: {estado}")
+    return 1 if any(e.startswith("error") for e in estados.values()) else 0
+
+
 def fetch_iniciativas(args: argparse.Namespace) -> int:
     from aqpv.sources import congreso, iniciativas
 
@@ -69,9 +85,10 @@ def fetch_iniciativas(args: argparse.Namespace) -> int:
 
 
 def cmd_clean(args: argparse.Namespace) -> int:
-    from aqpv.clean import congreso, iniciativas, programas
+    from aqpv.clean import congreso, corrientes, iniciativas, programas
 
-    runs = {"congreso": congreso.run, "iniciativas": iniciativas.run, "programas": programas.run}
+    runs = {"congreso": congreso.run, "iniciativas": iniciativas.run, "programas": programas.run,
+            "corrientes": corrientes.run}  # fmt: skip
     return runs[args.source]()
 
 
@@ -88,6 +105,7 @@ def cmd_status(args: argparse.Namespace) -> int:
 
 def cmd_llm(args: argparse.Namespace) -> int:
     from aqpv.stages import (
+        corrientes,
         efectos,
         mejora,
         posiciones,
@@ -103,17 +121,19 @@ def cmd_llm(args: argparse.Namespace) -> int:
         "mejorar-preguntas": mejora.run,
         "efectos": efectos.run,
         "posiciones-programas": posiciones.run,
+        "efectos-corrientes": corrientes.run,
     }
     batch = args.batch_size or {
         "temas-votaciones": 20,
         "puntos-iniciativas": 3,
         "mejorar-preguntas": 10,
         "posiciones-programas": posiciones.TEMAS_POR_LLAMADA,
+        "efectos-corrientes": corrientes.PREGUNTAS_POR_LLAMADA,
     }.get(args.stage, 1)
     from aqpv import llm
 
     # Las etapas compuestas eligen el modelo de cada subetapa en modelos.toml.
-    compuestas = {"mejorar-preguntas", "efectos"}
+    compuestas = {"mejorar-preguntas", "efectos", "efectos-corrientes"}
     model = args.model if args.stage in compuestas else llm.modelo(args.stage, args.model)
     # preguntas genera con su modelo y mejora con los de modelos.toml.
     return stages[args.stage](model, args.limit, args.jobs, batch)
@@ -126,6 +146,10 @@ def cmd_adopt(args: argparse.Namespace) -> int:
         from aqpv.stages import efectos
 
         return efectos.adopt()
+    if args.efectos_corrientes:
+        from aqpv.stages import corrientes
+
+        return corrientes.adopt()
     if args.seleccion:
         return preguntas.adopt_seleccion()
     if not args.id:
@@ -187,12 +211,12 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     f = sub.add_parser("fetch", help="descarga a data/raw (idempotente)")
-    f.add_argument("source", choices=["congreso", "iniciativas", "programas"])
+    f.add_argument("source", choices=["congreso", "iniciativas", "programas", "corrientes"])
     f.add_argument("--leg", default="XV", help="legislatura en romanos (por defecto XV)")
     f.set_defaults(func=cmd_fetch)
 
     c = sub.add_parser("clean", help="data/raw -> data/clean (determinista)")
-    c.add_argument("source", choices=["congreso", "iniciativas", "programas"])
+    c.add_argument("source", choices=["congreso", "iniciativas", "programas", "corrientes"])
     c.set_defaults(func=cmd_clean)
 
     k = sub.add_parser("packs", help="contexto para el LLM -> data/packs (determinista)")
@@ -209,6 +233,7 @@ def main(argv: list[str] | None = None) -> int:
             "mejorar-preguntas",
             "efectos",
             "posiciones-programas",
+            "efectos-corrientes",
         ],
     )
     m.add_argument("--model", help="sustituye al de pipeline/modelos.toml en esta ejecución")
@@ -231,6 +256,8 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("--seleccion", action="store_true",
                    help="adopta las nuevas de la selección y fija el orden del test")  # fmt: skip
     a.add_argument("--efectos", action="store_true", help="añade los efectos propuestos")
+    a.add_argument("--efectos-corrientes", action="store_true",
+                   help="añade los efectos de las corrientes propuestos")  # fmt: skip
     a.set_defaults(func=cmd_adopt)
 
     se = sub.add_parser("select", help="selección determinista -> data/proposals/seleccion_*")

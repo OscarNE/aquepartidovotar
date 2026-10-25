@@ -29,18 +29,40 @@ export type Party = {
   description: string
 }
 
+export type Vote = 'yes' | 'no' | 'abstain'
+
 export type EvidenceSource = {
-  type: 'vote' | 'program' | 'statement' | 'other'
+  type: 'vote' | 'program' | 'principles' | 'statement' | 'other'
   title: string
   url: string
   date?: string
-  vote?: 'yes' | 'no' | 'abstain'
+  // Votes only: what voting yes meant, and how each party voted.
+  meaning?: string
+  votes?: Record<string, Vote>
+  // Literal text; quoteUrl opens the original at that page (highlighted where supported).
   quote?: string
+  quoteUrl?: string
 }
 
 export type Evidence = {
   confidence: 'documented' | 'estimated'
-  sources: EvidenceSource[]
+  // Ids in QuizData.sources.
+  sources: string[]
+}
+
+// Ideological currents: a parallel profile on the same answers (see public/data/README.md).
+export type Current = {
+  id: string
+  name: string
+  shortName: string
+  document: { title: string; url: string }
+}
+
+export type CurrentEvidence = {
+  level: 'explicit' | 'deduced'
+  // Ids in QuizData.sources.
+  sources: string[]
+  reasoning: string
 }
 
 export type QuizAnswer = {
@@ -48,6 +70,8 @@ export type QuizAnswer = {
   label: string
   effects: Record<string, number>
   evidence?: Record<string, Evidence>
+  currentEffects?: Record<string, number>
+  currentEvidence?: Record<string, CurrentEvidence>
 }
 
 type Question = {
@@ -77,6 +101,8 @@ type QuizData = {
   }
   parties: Party[]
   questions: Question[]
+  sources: Record<string, EvidenceSource>
+  currents?: Current[]
 }
 
 type AnswerMap = Record<string, string>
@@ -259,7 +285,7 @@ export function QuizExperience({ test, length, onExit }: {
               <span>{answer.label}</span>
               <i aria-hidden="true" />
             </button>
-            {debugOn && <AnswerDebug key={`${question.id}:${answer.id}`} answer={answer} parties={data.parties} />}
+            {debugOn && <AnswerDebug key={`${question.id}:${answer.id}`} answer={answer} parties={data.parties} sources={data.sources} />}
           </div>
         ))}
       </div>
