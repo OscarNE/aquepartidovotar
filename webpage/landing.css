@@ -662,8 +662,58 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .method .topic-updated { margin: 0 0 8px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 17px; text-align: left; }
 .method .topic-basis { text-align: justify; text-align-last: left; hyphens: auto; }
 .method .topic-basis { margin: 0 0 18px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; font-weight: 600; line-height: 1.4; }
-.method .topic-test h2 { margin-bottom: 6px; }
-.method .topic-test > p { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
+/* Each test's announcement ends in its key, like the test page's: how many questions, then
+   «Comenzar test», which opens the site's test on them (main.tsx). */
+/* The tests' band: the other colour, edge to edge, the room of the landing's sections;
+   the lifted black with the light theme (as the result's review), the deep one with the
+   dark. Its keys white inside with the light theme, as the result's last keys. */
+.topic-tests {
+  margin-top: 72px; /* the room every page leaves at its end (.method), before the band */
+  padding: var(--section-top) 0 clamp(64px, 10vw, 128px);
+  background: var(--bg); color: var(--fg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax);
+}
+.landing[data-theme="light"] .topic-tests.inverted { --bg: #161616; --line: #383838; }
+.landing[data-theme="dark"] .topic-tests.inverted { --bg: #000; }
+/* «Haz el test completo», set apart from the topic's tests: black, a white edge and
+   shadow, the inverted keys' way. */
+.landing .topic-tests .topic-cta { border-color: #fff; background: #000; color: #fff; box-shadow: 0 4px 0 #fff; }
+.landing .topic-tests .topic-cta:is(:active, [data-pressed]) { box-shadow: 0 0 0 #fff; }
+.method .topic-tests .topic-tests-intro { padding-top: 0; }
+/* The tests in the band, as on the landing (.test-source…): the method column's own
+   type for headings and list items set back to the landing's. */
+.method .topic-sources-list { margin: 8px 0 0; }
+.method .test-source { font-size: inherit; text-align: left; hyphens: manual; }
+.method .test-source h2 { margin: 0 0 14px; padding: 0; font-size: clamp(25px, 3vw, 34px); }
+/* Their party squares: waiting off the right edge (--from, main.tsx) until the test is in
+   view, then each falls sideways into its place, tumbling, one after another (--at),
+   landing with a small bounce. The page clips what is off the screen meanwhile. */
+.method-page { overflow-x: clip; }
+@media (prefers-reduced-motion: no-preference) {
+  .topic-sources-list .sticker-slots:not([data-in]) i { opacity: 0; }
+  .topic-sources-list .sticker-slots[data-in] i { animation: square-fall .8s cubic-bezier(.3, .6, .3, 1) var(--at) both; }
+}
+@keyframes square-fall {
+  0% { opacity: 1; translate: var(--from) -18px; rotate: 200deg; }
+  70% { translate: -5px 0; rotate: -10deg; }
+  85% { translate: 2px 0; rotate: 4deg; }
+  100% { translate: 0 0; rotate: 0deg; }
+}
+/* A topic's test key: the number and the word on one line, a little bigger. */
+.topic-sources-list .test-source-start button { display: flex; align-items: baseline; justify-content: center; gap: .3em; font-size: 18px; }
+.topic-sources-list .test-source-start strong { font-size: 34px; }
+.landing .topic-tests .topic-cta { display: flex; width: fit-content; margin: 72px auto 0; }
+/* Under «Otros temas»: what the project is, and the way to its method. */
+.method .topic-method-link { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; font-weight: 700; text-decoration: none; }
+/* Topics not open yet: their name, and a black chip saying so instead of the arrow. */
+.topic-soon { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; color: var(--muted); font-weight: 700; }
+.topic-soon b {
+  flex-shrink: 0; padding: 4px 10px; border-radius: 999px; background: #000; color: #fff;
+  font-size: 13px; font-weight: 700; letter-spacing: .02em;
+}
+.landing[data-theme="dark"] .topic-soon b { background: #262626; color: var(--fg); }
+/* The tests' introduction: the section's title and a short paragraph; the tests under it
+   as its parts, closer together. */
+.method .topic-tests-intro h2 { margin-top: 0; }
 .topic-question { padding: 22px 0 8px; border-top: 1.5px solid var(--line); margin-top: 22px; }
 .method .topic-question h3 { margin: 0 0 8px; font-family: Georgia, 'Times New Roman', serif; font-size: 22px; line-height: 1.25; letter-spacing: -.02em; }
 .method .topic-context { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
@@ -691,7 +741,9 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .method .topic-sources li { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
 .topic-sources small { font-size: 13px; }
 .topic-sources blockquote { margin: 2px 0; padding-left: 10px; border-left: 2px solid var(--line); font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
-.topic-end { padding-top: 40px; }
+/* After the band, a section like the landing's: --section-top above it (the page's own end
+   below it, .method). */
+.topic-end { padding-top: var(--section-top); }
 .method .topic-note { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
 .topic-cta { margin: 18px 0 8px; }
 .method .topic-list { display: grid; margin: 0; padding: 0; list-style: none; }
@@ -1615,7 +1667,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .method .topic-question h3 { font-size: calc(var(--hero-u) * .36); }
   .method p, .method li, .method-table, .method-facts, .method .topic-answers li, .method .topic-stances > li { font-size: var(--t-body); }
   .method-table th { font-size: var(--t-h3); }
-  .method-sources small, .method .topic-test > p, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
+  .method-sources small, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
 
   /* Footer: the column, and its reading texts at the body size. */
   .site-footer-about { max-width: none; }

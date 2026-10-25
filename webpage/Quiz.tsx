@@ -474,9 +474,11 @@ function useFit(key: string | undefined) {
 // predate the election, and a screenshot must say where the test is.
 // The result, the test over, has the site's own header (the menu in the ✕'s place,
 // on to the topics, the method, the sources) and footer: `resultHeader`, `footer`.
-export function QuizExperience({ test, length, onExit, notice, header, resultHeader, footer }: {
+export function QuizExperience({ test, length, only, onExit, notice, header, resultHeader, footer }: {
   test: TestId
   length: QuizLength
+  // A topic page's test: just these questions (ids), in an order of their own.
+  only?: string[]
   onExit: () => void
   notice: ReactNode
   header: ReactNode
@@ -537,7 +539,12 @@ export function QuizExperience({ test, length, onExit, notice, header, resultHea
       .catch(() => setLoadError(true))
   }, [test])
 
-  const questions = useMemo(() => (data ? shuffledQuiz(data.questions, length) : []), [data, length])
+  const questions = useMemo(() => {
+    if (!data) return []
+    if (!only) return shuffledQuiz(data.questions, length)
+    return shuffled(data.questions.filter((question) => only.includes(question.id)))
+      .map((question) => ({ ...question, answers: shuffled(question.answers) }))
+  }, [data, length, only])
   // The present's squares: the parties' colours at random, one per question, chosen once.
   const giftColors = useMemo(() => {
     const colors = data?.parties.map((party) => party.color) ?? []

@@ -61,6 +61,9 @@ try {
   const withTheme = (markup) => markup.replace(/<div class="landing[^"]*"[^>]*>/, (open) => open + THEME)
   // Topic pages (from the pipeline's release): indexable only where the data says so,
   // with their canonical. The stylesheet's path goes up as many folders as they are deep.
+  // The app's module script, for the pages that need it (a topic page's tests).
+  const SCRIPT = template.match(/<script type="module"[^>]*><\/script>/)?.[0]
+  assert.ok(SCRIPT, 'Expected the app script in the template')
   const escape = (text) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
   for (const page of [...await renderPages(), ...await renderTopicPages()]) {
     assert.equal((page.markup.match(/<h1[\s>]/g) ?? []).length, 1, `Expected one h1 in ${page.dir}`)
@@ -73,7 +76,7 @@ try {
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="theme-color" content="#ffffff">
 ${HEAD_THEME}
-${styles.map((link) => link.replace('href="../assets/', `href="${up}assets/`)).join('\n')}</head><body>${withTheme(page.markup)}</body></html>`)
+${styles.map((link) => link.replace('href="../assets/', `href="${up}assets/`)).join('\n')}${page.script ? `\n${SCRIPT.replace('src="/assets/', `src="${up}assets/`)}` : ''}</head><body>${withTheme(page.markup)}</body></html>`)
   }
   // The legal data are placeholders until someone fills them in: say so on every build.
   const { LEGAL, PLACEHOLDER } = await server.ssrLoadModule('/webpage/legal.ts')

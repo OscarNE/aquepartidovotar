@@ -147,7 +147,8 @@ export function ElectionNotice() {
   )
 }
 
-type QuizChoice = { test: TestId; length: QuizLength }
+// `only`: the questions to ask, by id (a topic page's test), instead of the first `length`.
+type QuizChoice = { test: TestId; length: QuizLength; only?: string[] }
 type Theme = 'dark' | 'light'
 
 // The system's preference until the person picks one; the pick is remembered.
@@ -475,10 +476,13 @@ function usePressFeel() {
   }, [])
 }
 
-export function App({ page = 'landing' }: { page?: Page }) {
-  const [choice, setChoice] = useState<QuizChoice | null>(() => JUMP_TO_RESULT || JUMP_TO_END
+// `start` and `onLeave`: the app opened on a test from a static page (a topic page,
+// main.tsx), handed back to it when the test is left.
+export function App({ page = 'landing', start, onLeave }: { page?: Page, start?: QuizChoice, onLeave?: () => void }) {
+  const [choice, setChoice] = useState<QuizChoice | null>(() => start ?? (JUMP_TO_RESULT || JUMP_TO_END
     ? { test: location.hash === '#votaciones' ? 'votaciones' : 'programas', length: 20 }
-    : null)
+    : null))
+  useEffect(() => { if (start && !choice) onLeave?.() }, [choice]) // eslint-disable-line react-hooks/exhaustive-deps
   // The test starts when the pressed button has come back up, so the press is felt.
   const startTest = (next: QuizChoice) => setTimeout(() => setChoice(next), PRESS_MS + 60)
   usePressFeel()
@@ -514,6 +518,7 @@ export function App({ page = 'landing' }: { page?: Page }) {
           key={`${choice.test}-${choice.length}`}
           test={choice.test}
           length={choice.length}
+          only={choice.only}
           onExit={exitTest}
           notice={<ElectionNotice />}
           header={header}
@@ -524,6 +529,7 @@ export function App({ page = 'landing' }: { page?: Page }) {
     )
   }
 
+  if (start) return null
   return page === 'test' ? <TestPage onStart={startTest} /> : <Landing onStart={startTest} />
 }
 

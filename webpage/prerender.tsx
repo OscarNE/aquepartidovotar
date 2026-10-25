@@ -114,6 +114,8 @@ export async function renderTopicPages() {
     for (const topic of index.topics.filter((item) => item.page)) {
       const data = await read<import('./Topics').TopicData>(`${election}/temas/${topic.id}.json`)
       const page = {
+        // The site's bundle too: its «Comenzar test» keys open the test (main.tsx).
+        script: true,
         title: `${data.topic.name}: qué han votado y qué proponen los partidos`,
         description: data.intro?.summary ?? data.topic.description,
         // Not indexed in the v0.1 (the pages are not finished nor linked; docs/seo-contexto.md):

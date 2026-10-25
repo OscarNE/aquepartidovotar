@@ -1,7 +1,9 @@
 import { Arrow } from './Arrow'
 import { pageHref } from './App'
 import { InfoPage } from './Pages'
-import { SourceNote, longDate as date, type Source } from './SourceNote'
+import { TESTS as QUIZ_TESTS } from './Quiz'
+import { longDate as date, type Source } from './SourceNote'
+import { StickerSlots } from './Stickers'
 
 // The topic pages, generated from what the pipeline releases (public/data/README.md,
 // "Topic pages"): one template, every topic. Static, read without JavaScript.
@@ -28,54 +30,33 @@ export type TopicIndexData = {
 
 // The order the tests are shown in: what was voted, then what was promised.
 const TESTS = ['votaciones', 'programas'] as const
-const letter = (index: number) => String.fromCharCode(65 + index)
 // What the pages rest on, said plainly at the top: not the coming election's manifestos
 // (the data's election is the one being prepared for, see eleccion.toml), but what the
 // tests cover today. TODO: from the data (metadata.test), like TESTS in Quiz.tsx; until
 // then, change it with them when the 29N manifestos come in.
 const BASIS = 'Programas de las generales de 2023 y votaciones del Congreso de la XV legislatura (2023–2026)'
 
+// The topics already reviewed and open (the same two as the menu, NAV_ITEMS in App.tsx);
+// the rest show as coming.
+const READY = ['vivienda', 'inmigracion']
+
+// A topic's name inside a sentence: its first letter in lower case, unless the first word
+// is an acronym («UE y política exterior», «LGTBI…» stay as they are).
+const inSentence = (name: string) => {
+  const first = name.split(' ')[0]
+  return first.length > 1 && first === first.toUpperCase() ? name : name.charAt(0).toLowerCase() + name.slice(1)
+}
+
 export const topicHref = (id: string) => pageHref(`/dist/temas/${id}/index.html`)
 
 
-// Where each party stands on a question: the answer (or answers) it scores highest, if
-// that is above zero; its sources open below.
-function Stances({ question, test, parties, sources }: { question: Question, test: Test, parties: Party[], sources: Record<string, Source> }) {
-  return (
-    <ul className="topic-stances">
-      {parties.filter((party) => test.parties.includes(party.id)).map((party) => {
-        const positions = question.answers.map((answer) => answer.positions[party.id])
-        const best = Math.max(...positions.map((position) => position?.effect ?? 0))
-        const chosen = question.answers.flatMap((answer, index) =>
-          answer.positions[party.id]?.effect === best && best > 0 ? [{ answer, index }] : [])
-        const cited = [...new Set(chosen.flatMap(({ answer }) => answer.positions[party.id].sources))]
-          .flatMap((id) => (sources[id] ? [sources[id]] : []))
-        const estimated = chosen.some(({ answer }) => answer.positions[party.id].confidence !== 'documented')
-        const row = (
-          <>
-            <i className="topic-swatch" style={{ background: party.color }} aria-hidden="true" />
-            {/* Initials first, the full name under them, small: static, always room. */}
-            <span className="topic-party"><b>{party.shortName}</b>{party.name !== party.shortName && <small>{party.name}</small>}</span>
-            {chosen.length
-              ? <span className="topic-choice">{chosen.map(({ index }) => <b key={index}>{letter(index)}</b>)}{estimated && <em>estimada</em>}</span>
-              : <span className="topic-choice topic-none">Sin postura clara</span>}
-          </>
-        )
-        return (
-          <li key={party.id}>
-            {cited.length
-              ? <details><summary>{row}</summary><ul className="topic-sources">{cited.map((source, index) => <SourceNote key={index} source={source} party={party.id} />)}</ul></details>
-              : <div className="topic-row">{row}</div>}
-          </li>
-        )
-      })}
-    </ul>
-  )
-}
-
 export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexData }) {
   const { topic, intro } = data
-  const others = index.topics.filter((other) => other.page && other.id !== topic.id)
+  // The other topics: the open ones first (they lead somewhere), then the coming ones,
+  // each group in the index's own order.
+  const others = index.topics
+    .filter((other) => other.page && other.id !== topic.id)
+    .sort((a, b) => Number(READY.includes(b.id)) - Number(READY.includes(a.id)))
   return (
     <InfoPage path={`/dist/temas/${topic.id}/index.html`}>
       {/* Before anything, where the reader stands: under the name, when it was last
@@ -84,39 +65,68 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
       <p className="topic-updated">Actualizado el {date(data.updated)}</p>
       <p className="topic-basis">{BASIS}.</p>
       <p className="method-lede">{intro?.text ?? topic.description}</p>
-      {TESTS.filter((test) => data.tests[test].questions.length).map((id) => {
-        const test = data.tests[id]
-        return (
-          <section key={id} className="topic-test">
-            <h2>{test.title}</h2>
-            <p>{test.description}</p>
-            {test.questions.map((question) => (
-              <article key={question.id} className="topic-question">
-                <h3>{question.prompt}</h3>
-                {question.context && <p className="topic-context">{question.context}</p>}
-                <ol className="topic-answers">
-                  {question.answers.map((answer, index) => <li key={answer.id}><b>{letter(index)}</b>{answer.label}</li>)}
-                </ol>
-                <p className="topic-stances-title">Dónde está cada partido</p>
-                <Stances question={question} test={test} parties={data.parties} sources={data.sources} />
-              </article>
-            ))}
-          </section>
-        )
-      })}
-      <section className="topic-end">
-        <p className="topic-note">
-          Cada partido aparece junto a la respuesta que más encaja con lo que votó o propuso; «estimada» quiere
-          decir que ninguna fuente lo dice de forma explícita. Toca un partido para ver en qué se basa.
+      {/* The tests, a band of the other colour, like the result's review: what they are and
+          what they give, then each with its key. */}
+      <div className="topic-tests inverted">
+      <section className="topic-tests-intro">
+        <h2>Ponte a prueba en este tema</h2>
+        <p>
+          Dos tests cortos con las preguntas de {inSentence(topic.name)}. Al terminar verás con qué partido
+          coincides más y en qué se basa.
         </p>
-        <a className="start-test-link topic-cta" href={pageHref('/test/index.html')}>Haz el test completo</a>
-        {others.length > 0 && (
-          <>
-            <h2>Otros temas</h2>
-            <ul className="topic-list">{others.map((other) => <li key={other.id}><a href={topicHref(other.id)}>{other.name}<Arrow /></a></li>)}</ul>
-          </>
-        )}
       </section>
+      {/* The tests as on the landing (its classes, its look): the parties' squares, the
+          number and name, what it compares, the key with how many questions, the period.
+          The key opens the site's test on this topic's questions (main.tsx reads
+          data-topic-test and data-questions). */}
+      <ol className="test-source-list topic-sources-list">
+        {QUIZ_TESTS.filter((item) => data.tests[item.id].questions.length).map((item, index) => {
+          const questions = data.tests[item.id].questions
+          return (
+            <li key={item.id} className="test-source">
+              <div className="test-source-head"><StickerSlots test={index} /></div>
+              <h2>{item.heading}</h2>
+              <div className="test-source-details">
+                <div>
+                  <p>{item.pitch}</p>
+                  <div className="test-source-start" role="group" aria-labelledby={`start-${item.id}`}>
+                    <span id={`start-${item.id}`}>Hacer test de {item.shortTitle.toLowerCase()}</span>
+                    <button type="button" data-topic-test={item.id} data-questions={questions.map((question) => question.id).join(',')}>
+                      <strong>{questions.length}</strong> {questions.length === 1 ? 'pregunta' : 'preguntas'}
+                    </button>
+                  </div>
+                  <p className="test-source-period">{item.period}</p>
+                </div>
+              </div>
+            </li>
+          )
+        })}
+      </ol>
+      {/* And the whole test, closing the band. */}
+      <a className="start-test-link topic-cta" href={pageHref('/test/index.html')}>Haz el test completo</a>
+      </div>
+      {others.length > 0 && (
+        <section className="topic-end">
+          <h2>Otros temas</h2>
+          {/* What the project is and where it is going, plainly: no promise of where or when. */}
+          <p className="topic-note">
+            <strong>Vota Mejor</strong> es una iniciativa en marcha. Estamos preparando el resto de temas con el mismo método que
+            este: preguntas concretas y, detrás de cada postura, la votación del Congreso o la cita del programa en
+            la que se apoya.
+          </p>
+          <a className="topic-method-link" href={pageHref('/dist/metodologia/index.html')}>Cómo lo hacemos<Arrow /></a>
+          {/* The reviewed ones lead on; the others say so, with no link. */}
+          <ul className="topic-list">
+            {others.map((other) => (
+              <li key={other.id}>
+                {READY.includes(other.id)
+                  ? <a href={topicHref(other.id)}>{other.name}<Arrow /></a>
+                  : <span className="topic-soon">{other.name}<b>Próximamente</b></span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </InfoPage>
   )
 }

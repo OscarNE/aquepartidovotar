@@ -30,7 +30,8 @@ export function GatherSquares({ colors, settled, opening = false }: { colors: st
     // of the width, or a fifth of the height (shorter phones, a smaller present), airy:
     // the gap is 45 % of a square.
     const room = typeof window === 'undefined' ? 210 : Math.min(210, innerWidth * 0.55, (innerHeight * 0.2 * cols) / rows)
-    const size = Math.floor(room / (cols + (cols - 1) * 0.45))
+    // Never bigger than the 20-question present's squares: a short test, a small present.
+    const size = Math.min(34, Math.floor(room / (cols + (cols - 1) * 0.45)))
     const gap = Math.round(size * 0.45)
     const width = cols * (size + gap) - gap
     const height = rows * (size + gap) - gap
