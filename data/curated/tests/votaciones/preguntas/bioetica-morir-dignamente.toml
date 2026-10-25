@@ -1,24 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
 # Por qué: Recoge la división sobre iniciar la tramitación de la reforma procesal del derecho a morir dignamente: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí, mientras que PP y Vox votaron no.
+# Revisión final (bioetica-morir-dignamente@1aa1074151a9378c): reescribir. La única votación del pack (leg15-s185-20260611-v042) solo separa apoyar o no la reforma procesal: PP y Vox votaron no, el resto sí. «Mantener», «endurecer» y «prohibir» no se distinguen; además, «menos requisitos» no consta en el pack.
 
 id = "bioetica-morir-dignamente"
 tema = "bioetica"
-texto = "¿Cuál de estas posturas se acerca más a la tuya sobre la regulación de la ayuda para morir (eutanasia) en España?"
-contexto = "La ayuda para morir está regulada por ley en España. El Congreso votó iniciar la tramitación de una reforma de aspectos procesales de esta materia, propuesta por el Parlamento de Cataluña."
+texto = "¿Qué debería hacerse con la regulación de la ayuda para morir (eutanasia) en España?"
+contexto = "La ayuda para morir está regulada por ley en España. El Congreso votó si empezaba a tramitar una reforma de aspectos procesales de esta materia, propuesta por el Parlamento de Cataluña."
 votaciones = ["leg15-s185-20260611-v042"]
 
 [[respuestas]]
-id = "facilitar"
-texto = "Debería regularse de forma más flexible, con menos requisitos de acceso."
+id = "reformar"
+texto = "Debería reformarse en sus aspectos procesales para reforzar este derecho."
 
 [[respuestas]]
-id = "mantener"
-texto = "Debería mantenerse la regulación tal como está ahora."
-
-[[respuestas]]
-id = "endurecer"
-texto = "Debería regularse de forma más estricta, con más requisitos de acceso."
-
-[[respuestas]]
-id = "prohibir"
-texto = "Debería dejar de estar permitida por la ley."
+id = "no-reformar"
+texto = "No debería reformarse así: mejor mantenerla como está o restringirla."

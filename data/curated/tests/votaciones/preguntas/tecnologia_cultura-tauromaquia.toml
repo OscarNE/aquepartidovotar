@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Votaron sí a tramitar la derogación Sumar, Podemos, ERC, Junts, Bildu, BNG y PNV; PP y Vox votaron no; el PSOE se abstuvo.
+
+id = "tecnologia_cultura-tauromaquia"
+tema = "tecnologia_cultura"
+texto = "¿Qué debería hacerse con la ley que regula la tauromaquia como patrimonio cultural?"
+contexto = "Una ley vigente regula la tauromaquia como patrimonio cultural. El Congreso votó si tramitar una proposición de ley para derogarla, es decir, para dejarla sin efecto."
+votaciones = ["leg15-s135-20251007-v001"]
+
+[[respuestas]]
+id = "derogar"
+texto = "Derogarla: la ley debería dejar de estar vigente."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla: la ley debería seguir vigente tal como está."
+
+[[respuestas]]
+id = "abrir-debate"
+texto = "Abrir el debate sobre ella sin decidir aún si derogarla o mantenerla."

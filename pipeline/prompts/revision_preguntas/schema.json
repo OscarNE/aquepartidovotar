@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "decision": { "type": "string", "enum": ["mantener", "reescribir", "excluir"] },
+    "razon": { "type": "string" },
+    "texto": { "type": "string" },
+    "contexto": { "type": "string" },
+    "respuestas": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "properties": { "id": { "type": "string" }, "texto": { "type": "string" } },
+        "required": ["id", "texto"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["decision", "razon", "texto", "contexto", "respuestas"],
+  "additionalProperties": false
+}

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP, Junts y PSOE proponen avales hipotecarios para jóvenes y el PSOE una cuenta de ahorro bonificada; Vox prefiere eliminar el IVA, bonificar el ITP y recuperar la deducción por vivienda habitual para los compradores en general; PSOE y Sumar plantean ampliar el parque público de alquiler (20 % de vivienda pública; 1 % del PIB durante diez años).
+
+id = "vivienda-ayudas-compra"
+tema = "vivienda"
+texto = "¿Cómo debería apoyar el Estado el acceso a la primera vivienda, si debe hacerlo?"
+contexto = "Los programas electorales plantean distintas vías para facilitar el acceso a la primera vivienda: ayudas económicas o fiscales a quien compra, o actuaciones sobre la oferta de vivienda pública."
+propuestas = ["pp-vivienda-2", "psoe-vivienda-5", "psoe-vivienda-6", "junts-vivienda-8", "vox-vivienda-5", "vox-vivienda-11", "vox-vivienda-6", "psoe-vivienda-1", "sumar-vivienda-1"]
+
+[[respuestas]]
+id = "ayudas-jovenes"
+texto = "Ayudas dirigidas a jóvenes, como avales públicos para la hipoteca o incentivos al ahorro previo"
+
+[[respuestas]]
+id = "rebaja-impuestos"
+texto = "Rebajas fiscales en la compra de la vivienda habitual para cualquier comprador"
+
+[[respuestas]]
+id = "vivienda-publica"
+texto = "Más vivienda pública de alquiler, en lugar de ayudas a la compra"

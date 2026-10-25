@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la votación sobre igualdad y derechos sexuales y reproductivos (con protocolo de objeción de conciencia), PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí, el PP se abstuvo y Vox votó no. En la de educación sexual integral votaron sí PSOE, Sumar, Podemos, ERC, Bildu y BNG, y no Junts, PNV, PP y Vox; así se separa el apoyo a la garantía sanitaria del apoyo a la educación sexual.
+
+id = "bioetica-politicas-igualdad-salud-reproductiva"
+tema = "bioetica"
+texto = "¿Qué papel deberían tener los poderes públicos para garantizar el acceso a la interrupción voluntaria del embarazo y a la educación sexual en los centros educativos?"
+contexto = "La Ley Orgánica 1/2023 regula la salud sexual y reproductiva y la interrupción voluntaria del embarazo, incluida la objeción de conciencia del personal sanitario. El Congreso ha votado una iniciativa que pedía completar el protocolo de objeción de conciencia para garantizar el acceso en la sanidad pública y otra sobre garantizar la educación sexual integral en los centros educativos."
+votaciones = ["leg15-s079-20241121-v025", "leg15-s164-20260226-v001"]
+
+[[respuestas]]
+id = "garantizar-ambos"
+texto = "Garantizar activamente ambos: el acceso en la sanidad pública y la educación sexual en todos los centros."
+
+[[respuestas]]
+id = "garantizar-sanidad"
+texto = "Garantizar el acceso en la sanidad pública, pero sin imponer la educación sexual en todos los centros."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener la regulación actual, sin nuevas medidas de garantía ni cambios en la ley."
+
+[[respuestas]]
+id = "reducir"
+texto = "Reducir la intervención pública en ambos ámbitos, con menos garantías de acceso y de contenidos obligatorios."

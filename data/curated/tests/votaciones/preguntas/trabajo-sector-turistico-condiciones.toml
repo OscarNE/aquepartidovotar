@@ -1,24 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
 # Por qué: En la votación sobre reformas laborales para el sector turístico (jubilación anticipada, prohibición de subcontratar actividades propias y más inspecciones), votaron sí Podemos, ERC, Bildu, BNG y Junts, y no PSOE, Sumar, PP, VOX y PNV, por lo que la división no sigue la línea entre partidos del Gobierno y de la oposición.
+# Revisión final (trabajo-sector-turistico-condiciones@2ba9a1c9bab48b12): reescribir. Solo la votación leg15-s049-20240620-v018 trata este tema, y en ella las tres medidas se votaron juntas. Ninguna votación separa la subcontratación ni las inspecciones por su cuenta. Quedan dos posturas: aplicar el paquete o mantener las normas generales.
 
 id = "trabajo-sector-turistico-condiciones"
 tema = "trabajo"
-texto = "¿Qué medidas, si alguna, deberían aplicarse específicamente a las condiciones laborales del sector turístico?"
-contexto = "El Congreso votó una moción que proponía para el sector turístico tres medidas: permitir jubilarse antes de la edad ordinaria a quienes trabajan en él, prohibir que las empresas turísticas subcontraten a otras empresas actividades que forman parte de su propio negocio, y aumentar las inspecciones de trabajo. Sus defensores sostienen que son medidas adaptadas a las características del sector; sus detractores, que añaden obligaciones a las empresas o que bastan las normas laborales generales."
+texto = "¿Debería haber normas laborales específicas para quienes trabajan en el sector turístico?"
+contexto = "El Congreso votó una moción que proponía para el sector turístico tres medidas a la vez: permitir jubilarse antes de la edad ordinaria con coeficientes reductores, prohibir que las empresas subcontraten actividades de su propio negocio y aumentar las inspecciones de trabajo. Sus defensores sostienen que son medidas adaptadas al sector. Sus detractores sostienen que añaden obligaciones a las empresas o que bastan las normas laborales generales."
 votaciones = ["leg15-s049-20240620-v018"]
 
 [[respuestas]]
 id = "paquete-completo"
-texto = "Aplicar las tres: jubilación anticipada, prohibición de subcontratar actividades propias e inspecciones reforzadas"
-
-[[respuestas]]
-id = "subcontratacion-inspecciones"
-texto = "Limitar la subcontratación y reforzar las inspecciones, sin adelantar la jubilación"
-
-[[respuestas]]
-id = "solo-inspecciones"
-texto = "Reforzar las inspecciones de trabajo, sin crear normas laborales nuevas para el sector"
+texto = "Sí: aplicar al sector la jubilación anticipada, límites a la subcontratación y más inspecciones"
 
 [[respuestas]]
 id = "normas-generales"
-texto = "No aplicar medidas específicas: mantener para el sector las normas laborales generales"
+texto = "No: mantener para el sector turístico las mismas normas laborales que para los demás"

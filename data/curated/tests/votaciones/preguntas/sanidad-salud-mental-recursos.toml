@@ -1,0 +1,17 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Revisión final (sanidad-salud-mental-recursos@72a0c00cf23d91e0): reescribir. Ninguna votación compara salud mental con otras áreas. s043-v025 y s079-v054 solo separan pedir más recursos para salud mental (PP, Vox, Junts sí) de no pedirlo. Quito «aumentar-igual», que vale 0, y uno «aumentar-menos» con «mantener».
+# Por qué: Recoge la división sobre aumentar los recursos de salud mental: PP y Vox votaron sí en ambas mociones; Junts sí en la educativa; Bildu, Podemos y Sumar votaron no en la de la DANA, y PSOE, PNV, BNG y ERC se repartieron entre abstención y no según la moción.
+
+id = "sanidad-salud-mental-recursos"
+tema = "sanidad"
+texto = "¿Debería aumentarse ya el dinero para salud mental en la sanidad pública, por ejemplo para atención en colegios o para afectados por catástrofes?"
+contexto = "En 2024 el Congreso votó dos mociones que pedían más recursos para salud mental: una para prevenir y atender problemas de salud mental y suicidio en el ámbito educativo, y otra para ejecutar un fondo de 15 millones para los afectados por la DANA. Las dos incluían además otras medidas. El presupuesto sanitario es limitado, de modo que lo que se dé a un área influye en lo que reciben otras."
+votaciones = ["leg15-s043-20240530-v025", "leg15-s079-20241121-v054"]
+
+[[respuestas]]
+id = "aumentar"
+texto = "Sí, hay que aumentar ya los recursos para salud mental."
+
+[[respuestas]]
+id = "mantener"
+texto = "No, ahora no hace falta aumentar los recursos para salud mental."

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Aumentar a 100 millones la dotación a las comunidades recibió el sí de PP, Vox, Podemos, BNG y Junts, con PSOE, Sumar, Bildu y PNV en contra y ERC abstenida. El plan estatal de gratuidad recibió el sí de Bildu, ERC y Podemos, con PP y Vox en contra y BNG, Junts, PNV, PSOE y Sumar abstenidos.
+
+id = "educacion-libros-material"
+tema = "educacion"
+texto = "¿Qué papel debería tener el Estado en la financiación de libros de texto y material escolar?"
+contexto = "En el Congreso se han votado propuestas distintas: ampliar la dotación que el Estado transfiere a las comunidades autónomas o crear un plan estatal de gratuidad."
+votaciones = ["leg15-s130-20250910-v001", "leg15-s198-20260916-v008"]
+
+[[respuestas]]
+id = "mas-fondos-ccaa"
+texto = "Aumentar el dinero que el Estado transfiere a las comunidades para libros y material."
+
+[[respuestas]]
+id = "plan-estatal-gratuito"
+texto = "Crear un plan estatal que garantice libros y material gratuitos a todo el alumnado."
+
+[[respuestas]]
+id = "sin-cambios"
+texto = "Mantener la financiación estatal actual sin ampliarla ni crear un plan nuevo."

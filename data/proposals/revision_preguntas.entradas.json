@@ -1,0 +1,3099 @@
+{
+ "bioetica-educacion-sexual-escuelas@cee852762d7b71b5": {
+  "defectos": [
+   "las respuestas «comun-con-exencion» y «competencia-autonomica» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "competencia-autonomica": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 0
+   },
+   "comun-con-exencion": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 0
+   },
+   "garantia-comun": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "solo-familias": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   }
+  },
+  "pregunta": {
+   "contexto": "La Ley Orgánica 1/2023 de salud sexual y reproductiva incluye la educación sexual entre sus materias. Existen posturas distintas sobre cuánto debe garantizarla el Estado de forma uniforme y cuánto deben decidir las comunidades, los centros o las familias.",
+   "respuestas": [
+    {
+     "id": "garantia-comun",
+     "texto": "Que el Estado la garantice en todos los centros con contenidos comunes obligatorios para todo el alumnado"
+    },
+    {
+     "id": "comun-con-exencion",
+     "texto": "Que haya contenidos comunes en todos los centros, pero con posibilidad de que las familias eximan a sus hijos"
+    },
+    {
+     "id": "competencia-autonomica",
+     "texto": "Que cada comunidad o centro decida si la imparte y con qué contenidos, sin mínimos comunes estatales"
+    },
+    {
+     "id": "solo-familias",
+     "texto": "Que no forme parte de la enseñanza reglada y sea responsabilidad exclusiva de las familias"
+    }
+   ],
+   "texto": "¿Qué papel debería tener la educación sexual en los centros educativos?"
+  },
+  "puede_reescribir": true,
+  "tema": "bioetica"
+ },
+ "bioetica-morir-dignamente@1aa1074151a9378c": {
+  "defectos": [
+   "las respuestas «endurecer» y «prohibir» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "endurecer": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 0
+   },
+   "facilitar": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "mantener": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "prohibir": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "La ayuda para morir está regulada por ley en España. El Congreso votó iniciar la tramitación de una reforma de aspectos procesales de esta materia, propuesta por el Parlamento de Cataluña.",
+   "respuestas": [
+    {
+     "id": "facilitar",
+     "texto": "Debería regularse de forma más flexible, con menos requisitos de acceso."
+    },
+    {
+     "id": "mantener",
+     "texto": "Debería mantenerse la regulación tal como está ahora."
+    },
+    {
+     "id": "endurecer",
+     "texto": "Debería regularse de forma más estricta, con más requisitos de acceso."
+    },
+    {
+     "id": "prohibir",
+     "texto": "Debería dejar de estar permitida por la ley."
+    }
+   ],
+   "texto": "¿Cuál de estas posturas se acerca más a la tuya sobre la regulación de la ayuda para morir (eutanasia) en España?"
+  },
+  "puede_reescribir": true,
+  "tema": "bioetica"
+ },
+ "economia-empresa-publica-supermercado@a30c9c1f6093ad72": {
+  "defectos": [
+   "las respuestas «empresa-y-precios» y «solo-precios» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "empresa-y-precios": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "ninguna": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "solo-empresa": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 0
+   },
+   "solo-precios": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "En septiembre de 2026 el Congreso votó dos propuestas sobre energía: constituir una empresa pública de generación con control público de todo el proceso hasta el consumidor, y establecer mecanismos de intervención y limitación de los precios de carburantes y electricidad. Ninguna salió adelante.",
+   "respuestas": [
+    {
+     "id": "empresa-y-precios",
+     "texto": "Crear una empresa pública de generación y, además, limitar los precios de carburantes y electricidad"
+    },
+    {
+     "id": "solo-empresa",
+     "texto": "Crear una empresa pública de generación, pero sin limitar los precios de carburantes y electricidad"
+    },
+    {
+     "id": "solo-precios",
+     "texto": "No crear una empresa pública de generación, pero sí limitar los precios de carburantes y electricidad"
+    },
+    {
+     "id": "ninguna",
+     "texto": "No crear una empresa pública de generación ni limitar los precios de carburantes y electricidad"
+    }
+   ],
+   "texto": "¿Qué papel debería tener el Estado en el sector de la energía: operar con una empresa propia, limitar precios, ambas cosas o ninguna?"
+  },
+  "puede_reescribir": true,
+  "tema": "economia"
+ },
+ "economia-rebaja-iva-alimentos@e102b5581cad083b": {
+  "defectos": [
+   "las respuestas «limitar-margenes» y «empresa-publica» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "empresa-publica": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": 0,
+    "vox": -2
+   },
+   "limitar-margenes": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": 0,
+    "vox": -2
+   },
+   "mercado": {
+    "bildu": -1,
+    "bng": -2,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 1,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 0,
+    "vox": 0
+   },
+   "rebajar-iva": {
+    "bildu": -1,
+    "bng": 1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "En el Congreso se han votado distintas propuestas sobre los precios de los alimentos: rebajar el IVA, limitar los márgenes de las grandes distribuidoras o crear un supermercado público. También hay posiciones que no apoyan ninguna de ellas.",
+   "respuestas": [
+    {
+     "id": "rebajar-iva",
+     "texto": "Rebajar temporalmente el IVA de los alimentos básicos."
+    },
+    {
+     "id": "limitar-margenes",
+     "texto": "Limitar por ley los márgenes de beneficio de las grandes distribuidoras."
+    },
+    {
+     "id": "empresa-publica",
+     "texto": "Crear una empresa pública de distribución de alimentos básicos."
+    },
+    {
+     "id": "mercado",
+     "texto": "Dejar que el mercado fije los precios, sin rebajas de IVA ni límites a márgenes."
+    }
+   ],
+   "texto": "Ante la evolución de los precios de los alimentos, ¿qué actuación pública, si alguna, te parece más adecuada?"
+  },
+  "puede_reescribir": true,
+  "tema": "economia"
+ },
+ "educacion-educacion-afectivo-sexual@73112b36b54eef29": {
+  "defectos": [
+   "las respuestas «opcional-familias» y «fuera-escuela» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "fuera-escuela": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   },
+   "garantizada-todos": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "impulsar-flexible": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 2,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "opcional-familias": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   }
+  },
+  "pregunta": {
+   "contexto": "Está en juego si los centros deben garantizar esta formación a todo el alumnado o si debe depender más de las familias y de cada centro.",
+   "respuestas": [
+    {
+     "id": "garantizada-todos",
+     "texto": "Debe garantizarse a todo el alumnado en todos los centros, como parte obligatoria de la enseñanza."
+    },
+    {
+     "id": "impulsar-flexible",
+     "texto": "Debe impulsarse desde las administraciones, pero cada comunidad o centro decide cómo y con qué contenidos."
+    },
+    {
+     "id": "opcional-familias",
+     "texto": "Debe ofrecerse solo como actividad opcional, con permiso previo de las familias."
+    },
+    {
+     "id": "fuera-escuela",
+     "texto": "Debe quedar fuera de la escuela y ser asunto exclusivo de las familias."
+    }
+   ],
+   "texto": "¿Qué papel debería tener la educación afectivo-sexual en los colegios e institutos?"
+  },
+  "puede_reescribir": true,
+  "tema": "educacion"
+ },
+ "educacion-pasar-curso-suspensos@79ae15a095835cfc": {
+  "defectos": [
+   "las respuestas «excepcional» y «decide-equipo-docente» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «excepcional» y «regla-general» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «decide-equipo-docente» y «regla-general» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "decide-equipo-docente": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "excepcional": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "nunca": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   },
+   "regla-general": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -2,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "Quienes defienden exigir aprobarlo todo lo ven como una forma de reforzar la exigencia académica; quienes defienden permitir excepciones buscan evitar repeticiones y el abandono escolar.",
+   "respuestas": [
+    {
+     "id": "nunca",
+     "texto": "No, para pasar de curso u obtener el título hay que aprobar todas las asignaturas."
+    },
+    {
+     "id": "excepcional",
+     "texto": "Solo de forma excepcional, con un límite fijo de muy pocas asignaturas suspensas."
+    },
+    {
+     "id": "decide-equipo-docente",
+     "texto": "Sí, cuando el equipo docente lo decida según la evolución global de cada alumno."
+    },
+    {
+     "id": "regla-general",
+     "texto": "Sí, como regla general, recuperando los suspensos con refuerzo y sin repetir curso."
+    }
+   ],
+   "texto": "¿Debería poder un alumno pasar de curso u obtener el título con asignaturas suspensas?"
+  },
+  "puede_reescribir": true,
+  "tema": "educacion"
+ },
+ "igualdad-conciliacion-ley@6a9fb1329d22a1e6": {
+  "defectos": [
+   "la respuesta «reformar-normas-actuales» vale 0 para todos los partidos: no aporta nada al resultado",
+   "la respuesta «pacto-empresa-trabajador» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "ley-especifica": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   },
+   "mantener-actual": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "pacto-empresa-trabajador": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "reformar-normas-actuales": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "Se pueden facilitar la conciliación y el reparto de responsabilidades familiares por distintas vías: una ley específica, cambios en las normas y ayudas que ya existen, o acuerdos entre empresas y trabajadores. En octubre de 2025 el Congreso votó si tramitar una proposición de ley de conciliación y corresponsabilidad familiar.",
+   "respuestas": [
+    {
+     "id": "ley-especifica",
+     "texto": "Aprobar una ley específica que fije derechos de conciliación comunes para todos los trabajadores."
+    },
+    {
+     "id": "reformar-normas-actuales",
+     "texto": "Modificar las normas y ayudas ya vigentes, sin crear una ley específica nueva."
+    },
+    {
+     "id": "pacto-empresa-trabajador",
+     "texto": "Dejar que empresas y trabajadores pacten las condiciones, con una regulación mínima."
+    },
+    {
+     "id": "mantener-actual",
+     "texto": "Mantener sin cambios los permisos y ayudas que existen actualmente."
+    }
+   ],
+   "texto": "¿Por qué vía debería facilitarse la conciliación entre la vida laboral y la familiar?"
+  },
+  "puede_reescribir": true,
+  "tema": "igualdad"
+ },
+ "igualdad-justicia-especializada-violencia@d2bf8cee752305f2": {
+  "defectos": [
+   "las respuestas «reforzar-sin-ley» y «mantener-actual» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «reforzar-sin-ley» y «juzgados-ordinarios» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «mantener-actual» y «juzgados-ordinarios» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "juzgados-ordinarios": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 0,
+    "pp": -2,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "ley-especializacion": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 2,
+    "pnv": 2,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -1
+   },
+   "mantener-actual": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "reforzar-sin-ley": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "El Congreso rechazó una proposición de ley del PP para garantizar el funcionamiento de secciones judiciales dedicadas en exclusiva a la violencia sobre la mujer y la especialización de los jueces que las integran. La pregunta es qué modelo debería seguirse para estos casos.",
+   "respuestas": [
+    {
+     "id": "ley-especializacion",
+     "texto": "Aprobar una ley que garantice secciones judiciales específicas y jueces especializados."
+    },
+    {
+     "id": "reforzar-sin-ley",
+     "texto": "Reforzar con más medios y formación las secciones actuales, sin aprobar una ley."
+    },
+    {
+     "id": "mantener-actual",
+     "texto": "Mantener la organización actual de estos casos, sin cambios ni nuevos recursos."
+    },
+    {
+     "id": "juzgados-ordinarios",
+     "texto": "Que estos casos los traten los juzgados ordinarios, sin secciones específicas."
+    }
+   ],
+   "texto": "¿Cómo debería organizarse la atención judicial de los casos de violencia sobre la mujer?"
+  },
+  "puede_reescribir": true,
+  "tema": "igualdad"
+ },
+ "inmigracion-competencias-autonomicas@848360b98947fa63": {
+  "defectos": [
+   "las respuestas «delegar-parcial» y «delegar-amplia» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "delegar-amplia": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 0,
+    "pp": -2,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "delegar-parcial": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "solo-estado": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 0,
+    "pp": 2,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "En 2025 el Congreso votó una ley para delegar en Cataluña competencias estatales en materia de inmigración y también una iniciativa para que permisos de trabajo y residencia, asilo y pasos fronterizos sigan siendo exclusivamente del Estado.",
+   "respuestas": [
+    {
+     "id": "solo-estado",
+     "texto": "Todas deben seguir en manos del Estado, sin delegar ninguna en las comunidades autónomas."
+    },
+    {
+     "id": "delegar-parcial",
+     "texto": "El Estado puede delegar algunas, como los permisos, en una comunidad que lo pida, y conservar el asilo y las fronteras."
+    },
+    {
+     "id": "delegar-amplia",
+     "texto": "El Estado puede delegar en una comunidad que lo pida cualquiera de ellas, incluidos el asilo y las fronteras."
+    }
+   ],
+   "texto": "¿Qué nivel de administración debería gestionar las competencias de inmigración, como los permisos de trabajo y residencia, el asilo y los pasos fronterizos?"
+  },
+  "puede_reescribir": true,
+  "tema": "inmigracion"
+ },
+ "inmigracion-migracion-laboral-puntos@aa332cde1545a397": {
+  "defectos": [
+   "la respuesta «necesidad-sectores» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "limitar-entrada": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": -1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "mantener-reglas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "necesidad-sectores": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "puntos-perfil": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 2,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "Hoy se conceden permisos de trabajo y residencia a quienes vienen de fuera de la UE. En el Congreso se ha debatido si cambiar el criterio de selección, por ejemplo con un sistema de puntos que valore formación, experiencia, idioma e integración, y con contratación en el país de origen.",
+   "respuestas": [
+    {
+     "id": "puntos-perfil",
+     "texto": "Por el perfil de cada persona: puntos según formación, experiencia, idioma e integración."
+    },
+    {
+     "id": "necesidad-sectores",
+     "texto": "Por las necesidades de empleo: contratar solo donde falte mano de obra."
+    },
+    {
+     "id": "mantener-reglas",
+     "texto": "Con las reglas actuales de permisos de trabajo y residencia, sin cambiarlas."
+    },
+    {
+     "id": "limitar-entrada",
+     "texto": "Limitando la entrada para trabajar a casos muy excepcionales."
+    }
+   ],
+   "texto": "¿Con qué criterio debería decidirse qué personas extranjeras pueden venir a España a trabajar?"
+  },
+  "puede_reescribir": true,
+  "tema": "inmigracion"
+ },
+ "institucional-control-ayudas-contratos-publicos@fe527f3a2762e9c0": {
+  "defectos": [
+   "la respuesta «tribunales-controles» vale 0 para todos los partidos: no aporta nada al resultado",
+   "las respuestas «revision-gobierno» y «control-parlamentario» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "auditoria-externa": {
+    "bildu": 0,
+    "bng": 1,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 1
+   },
+   "control-parlamentario": {
+    "bildu": -1,
+    "bng": 2,
+    "erc": -1,
+    "junts": 1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   },
+   "revision-gobierno": {
+    "bildu": -1,
+    "bng": 1,
+    "erc": -1,
+    "junts": 1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "tribunales-controles": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "En el Congreso se han votado iniciativas sobre contratos de mascarillas y el rescate de una aerolínea que pedían auditorías externas, revisar acuerdos del Gobierno y dar acceso a los expedientes. Quienes las apoyan buscan más control y transparencia; quienes las rechazan señalan que ya existen tribunales y controles administrativos y que no corresponde al Congreso sustituirlos.",
+   "respuestas": [
+    {
+     "id": "auditoria-externa",
+     "texto": "Un organismo independiente ajeno al Gobierno, mediante auditoría con informe público"
+    },
+    {
+     "id": "revision-gobierno",
+     "texto": "El propio Gobierno, revisando sus decisiones y rindiendo cuentas ante el Congreso"
+    },
+    {
+     "id": "control-parlamentario",
+     "texto": "El Congreso, con acceso directo a los expedientes completos"
+    },
+    {
+     "id": "tribunales-controles",
+     "texto": "Los tribunales y los controles administrativos ordinarios ya existentes"
+    }
+   ],
+   "texto": "Cuando hay sospechas sobre contratos o ayudas públicas concedidas por el Gobierno, ¿quién debería investigarlas?"
+  },
+  "puede_reescribir": true,
+  "tema": "institucional"
+ },
+ "institucional-presupuestos-estado-nacion@4ca6c39fc3e2a506": {
+  "defectos": [
+   "la respuesta «prorrogar» vale 0 para todos los partidos: no aporta nada al resultado",
+   "la respuesta «negociar-antes» vale 0 para todos los partidos: no aporta nada al resultado",
+   "la respuesta «presentar-igualmente» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "convocar-elecciones": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "cuestion-confianza": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 2,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   },
+   "negociar-antes": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "presentar-igualmente": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "prorrogar": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "Los Presupuestos Generales del Estado necesitan mayoría en el Congreso. Si no se aprueban unos nuevos, siguen vigentes los del año anterior (Presupuestos prorrogados). El Gobierno también puede negociar apoyos, presentar el proyecto aunque pueda ser rechazado, plantear una cuestión de confianza ante el Congreso o convocar elecciones anticipadas.",
+   "respuestas": [
+    {
+     "id": "prorrogar",
+     "texto": "Mantener los Presupuestos prorrogados y no presentar unos nuevos"
+    },
+    {
+     "id": "negociar-antes",
+     "texto": "Seguir negociando y presentar el proyecto solo cuando tenga la mayoría asegurada"
+    },
+    {
+     "id": "presentar-igualmente",
+     "texto": "Presentar el proyecto en el Congreso aunque pueda ser rechazado"
+    },
+    {
+     "id": "cuestion-confianza",
+     "texto": "Plantear una cuestión de confianza ante el Congreso"
+    },
+    {
+     "id": "convocar-elecciones",
+     "texto": "Convocar elecciones anticipadas"
+    }
+   ],
+   "texto": "Cuando un Gobierno no cuenta con apoyos suficientes en el Congreso para aprobar sus Presupuestos, ¿qué le parece más adecuado que haga?"
+  },
+  "puede_reescribir": true,
+  "tema": "institucional"
+ },
+ "institucional-responsabilidad-gobierno-corrupcion@e4d67f321a995959": {
+  "defectos": [
+   "las respuestas «dimision» y «cuestion-confianza» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "cuestion-confianza": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   },
+   "dimision": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   },
+   "esperar-justicia": {
+    "bildu": 1,
+    "bng": 0,
+    "erc": 1,
+    "junts": -2,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": -2,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "responsabilidad-sin-dimision": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": 1,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "En el Congreso se votaron mociones que pedían al Gobierno o a su presidente asumir responsabilidades políticas, dimitir o plantear una cuestión de confianza. Los grupos discrepan sobre cuándo y de qué forma deben exigirse esas responsabilidades, y si deben esperar a decisiones judiciales.",
+   "respuestas": [
+    {
+     "id": "dimision",
+     "texto": "El presidente debería dimitir, sin esperar a decisiones judiciales."
+    },
+    {
+     "id": "cuestion-confianza",
+     "texto": "El presidente debería plantear una cuestión de confianza ante el Congreso."
+    },
+    {
+     "id": "responsabilidad-sin-dimision",
+     "texto": "El Gobierno debería asumir responsabilidades políticas, pero sin dimitir ni plantear una cuestión de confianza."
+    },
+    {
+     "id": "esperar-justicia",
+     "texto": "El Gobierno no debería afrontar consecuencias políticas hasta que haya decisiones judiciales."
+    }
+   ],
+   "texto": "Cuando hay investigaciones judiciales sobre presunta corrupción que afectan a cargos o personas vinculadas a un Gobierno, ¿qué consecuencias políticas, si las hay, debería asumir ese Gobierno?"
+  },
+  "puede_reescribir": true,
+  "tema": "institucional"
+ },
+ "lgtbi-difusion-terapias-internet@f8fd622106a059eb": {
+  "defectos": [
+   "la respuesta «solo-publicidad» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "prohibir-todo": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "sin-prohibicion": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   },
+   "solo-publicidad": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "Se denomina «terapias de conversión» a las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona. Quienes defienden prohibir su promoción y difusión señalan el posible daño a quienes las reciben. Quienes se oponen señalan que prohibirlas limitaría contenidos y mensajes protegidos por la libertad de expresión. El Congreso votó una moción que incluía prohibir esa promoción y difusión, también en internet.",
+   "respuestas": [
+    {
+     "id": "prohibir-todo",
+     "texto": "Prohibir toda su promoción y difusión, también en internet."
+    },
+    {
+     "id": "solo-publicidad",
+     "texto": "Prohibir solo su publicidad comercial y permitir otros mensajes."
+    },
+    {
+     "id": "sin-prohibicion",
+     "texto": "No prohibir su difusión y permitirla como cualquier otra opinión."
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado respecto a la promoción y difusión de las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona, también en internet?"
+  },
+  "puede_reescribir": true,
+  "tema": "lgtbi"
+ },
+ "medio_ambiente-lobo-ganaderia@5d9eda02e090dbc7": {
+  "defectos": [
+   "las respuestas «flexibilizar-zonas» y «prioridad-ganaderia» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "flexibilizar-zonas": {
+    "bildu": 0,
+    "bng": -1,
+    "erc": -1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "prioridad-ganaderia": {
+    "bildu": 0,
+    "bng": -1,
+    "erc": -1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "proteccion-estricta": {
+    "bildu": 0,
+    "bng": 1,
+    "erc": 1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "proteger-compensar": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 0,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "El lobo es una especie protegida, pero sus ataques causan pérdidas a los ganaderos que crían animales en el campo abierto, sobre todo en zonas rurales que pierden población.",
+   "respuestas": [
+    {
+     "id": "proteccion-estricta",
+     "texto": "Mantener una protección estricta del lobo en todo el país"
+    },
+    {
+     "id": "proteger-compensar",
+     "texto": "Protegerlo y compensar mejor a los ganaderos afectados"
+    },
+    {
+     "id": "flexibilizar-zonas",
+     "texto": "Dar más margen para controlar su población donde haya más daños"
+    },
+    {
+     "id": "prioridad-ganaderia",
+     "texto": "Dar prioridad a la ganadería y al medio rural sobre la protección del lobo"
+    }
+   ],
+   "texto": "¿Cómo se debería equilibrar la protección del lobo con la ganadería?"
+  },
+  "puede_reescribir": true,
+  "tema": "medio_ambiente"
+ },
+ "medio_ambiente-pacto-verde-clima@995093e3e8df1a28": {
+  "defectos": [
+   "las respuestas «acelerar» y «mantener» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "abandonar": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": -1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   },
+   "acelerar": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -2,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "mantener": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "suavizar": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": -1,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "El Pacto Verde Europeo y el Acuerdo de París fijan objetivos para reducir emisiones hasta alcanzar la neutralidad climática en 2050. Suponen inversiones y cambios en la industria, el transporte y el campo, y algunos sectores se quejan de que les cuestan caros.",
+   "respuestas": [
+    {
+     "id": "acelerar",
+     "texto": "Cumplirlos e ir incluso más rápido en la transición energética"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantenerlos y seguir aplicándolos como hasta ahora"
+    },
+    {
+     "id": "suavizar",
+     "texto": "Mantener el objetivo, pero suavizar las normas que afectan al campo y la industria"
+    },
+    {
+     "id": "abandonar",
+     "texto": "Rechazarlos y revertir las políticas que se han derivado de ellos"
+    }
+   ],
+   "texto": "¿Qué debería hacer España con los compromisos europeos e internacionales contra el cambio climático?"
+  },
+  "puede_reescribir": true,
+  "tema": "medio_ambiente"
+ },
+ "memoria-ley-memoria-democratica-alcance@f9cd587faa81050b": {
+  "defectos": [
+   "las respuestas «ampliar» y «mantener» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ampliar": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 1,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "mantener": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "reducir": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -1,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   },
+   "suprimir": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   }
+  },
+  "pregunta": {
+   "contexto": "La Ley de Memoria Democrática de 2022 regula medidas como la retirada de símbolos franquistas, el reconocimiento y la reparación de víctimas, la devolución de bienes incautados y un banco estatal de ADN de desaparecidos. Algunas comunidades autónomas han aprobado leyes propias que la sustituyen en su territorio. En el Congreso se ha propuesto tanto ampliarla a nuevos colectivos e indemnizaciones como retirar las subvenciones vinculadas a ella.",
+   "respuestas": [
+    {
+     "id": "ampliar",
+     "texto": "Ampliarlas a más colectivos de víctimas y estudiar nuevas indemnizaciones"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantenerlas como están y garantizar que se apliquen plenamente"
+    },
+    {
+     "id": "reducir",
+     "texto": "Reducir su alcance y la financiación pública que reciben"
+    },
+    {
+     "id": "suprimir",
+     "texto": "Suprimirlas y retirar todas las subvenciones públicas vinculadas"
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado con las políticas de memoria sobre la Guerra Civil y la dictadura franquista?"
+  },
+  "puede_reescribir": true,
+  "tema": "memoria"
+ },
+ "memoria-leyes-memoria-democratica@af9d35e57b5f1821": {
+  "defectos": [
+   "las respuestas «ampliar» y «mantener» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «sustituir» y «derogar» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ampliar": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 1,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "derogar": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   },
+   "mantener": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "sustituir": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -1,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   }
+  },
+  "pregunta": {
+   "contexto": "La ley de memoria democrática de 2022 regula, entre otras cosas, el reconocimiento de víctimas de la guerra civil y la dictadura, la retirada de símbolos y la localización de fosas. Sus defensores destacan la reparación a las víctimas; sus críticos sostienen que reabre divisiones del pasado. En el Congreso se han votado iniciativas sobre su desarrollo, su derogación y su ampliación.",
+   "respuestas": [
+    {
+     "id": "ampliar",
+     "texto": "Mantener la ley y ampliarla con nuevas medidas y reconocimientos."
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener la ley tal como está y aplicarla sin ampliarla."
+    },
+    {
+     "id": "sustituir",
+     "texto": "Sustituir la ley por otra que trate el pasado de forma distinta."
+    },
+    {
+     "id": "derogar",
+     "texto": "Derogar la ley y no sustituirla por ninguna otra."
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado con la ley de memoria democrática aprobada en 2022?"
+  },
+  "puede_reescribir": true,
+  "tema": "memoria"
+ },
+ "memoria-politicas-memoria-democratica@05c938897520a3db": {
+  "defectos": [
+   "las respuestas «ampliar» y «mantener» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ampliar": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 1,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "derogar": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   },
+   "mantener": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "reducir": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -1,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "La Ley de Memoria Democrática, de 2022, regula la retirada de símbolos franquistas, la reparación a víctimas de la Guerra Civil y la dictadura y otras actuaciones públicas. Algunas comunidades autónomas tienen normas propias de memoria, y otras han impulsado normas llamadas de «concordia» que sustituyen a las anteriores.",
+   "respuestas": [
+    {
+     "id": "ampliar",
+     "texto": "Ampliar la ley con nuevas medidas de reconocimiento y reparación a víctimas."
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener la ley tal como está y cumplir las medidas que ya prevé."
+    },
+    {
+     "id": "reducir",
+     "texto": "Reformar la ley para limitar sus medidas y centrarla en la reparación a víctimas."
+    },
+    {
+     "id": "derogar",
+     "texto": "Derogar la ley y dejar de financiar con dinero público sus programas."
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado con la actual Ley de Memoria Democrática?"
+  },
+  "puede_reescribir": true,
+  "tema": "memoria"
+ },
+ "memoria-simbolos-franquistas-retirada@087a91bbf15fa766": {
+  "defectos": [
+   "la respuesta «contextualizar» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "contextualizar": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "mantener-sin-actuar": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   },
+   "retirar-salvo-valor": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "retirar-todos": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": -2,
+    "psoe": 0,
+    "sumar": 1,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "La Ley de Memoria Democrática de 2022 prevé un catálogo de símbolos y elementos vinculados a la dictadura. Existen posturas distintas sobre si deben retirarse, conservarse o mantenerse con explicación, y sobre qué criterios aplicar en cada caso.",
+   "respuestas": [
+    {
+     "id": "retirar-todos",
+     "texto": "Retirarlos todos de los espacios públicos, sin excepciones por su valor artístico"
+    },
+    {
+     "id": "retirar-salvo-valor",
+     "texto": "Retirarlos de los espacios públicos, salvo los de valor artístico, que irían a museos"
+    },
+    {
+     "id": "contextualizar",
+     "texto": "Mantenerlos en su lugar, con una explicación histórica sobre su origen"
+    },
+    {
+     "id": "mantener-sin-actuar",
+     "texto": "Mantenerlos en su lugar, sin ninguna actuación del Estado"
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado con los símbolos y monumentos vinculados a la dictadura franquista que siguen en espacios públicos?"
+  },
+  "puede_reescribir": true,
+  "tema": "memoria"
+ },
+ "rural-agua-regadio@d8c831e0c86de460": {
+  "defectos": [
+   "la respuesta «usos-por-zona» vale 0 para todos los partidos: no aporta nada al resultado",
+   "la respuesta «recorte-proporcional» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "compensar-perdidas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": -1,
+    "vox": 1
+   },
+   "prioridad-familiares": {
+    "bildu": 2,
+    "bng": 0,
+    "erc": 1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": -1,
+    "sumar": 2,
+    "vox": -1
+   },
+   "recorte-proporcional": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "usos-por-zona": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "En una emergencia por sequía, el agua disponible para riego puede ser insuficiente. Se han planteado fórmulas distintas: repartirla según el tipo de explotación, según el uso de la tierra en cada zona, o mantener los derechos actuales y compensar las pérdidas.",
+   "respuestas": [
+    {
+     "id": "prioridad-familiares",
+     "texto": "Dar prioridad de riego a las explotaciones familiares y recortar el agua de las grandes explotaciones intensivas."
+    },
+    {
+     "id": "usos-por-zona",
+     "texto": "Ajustar qué cultivos se riegan en cada zona a su disponibilidad de agua, con independencia del tamaño."
+    },
+    {
+     "id": "recorte-proporcional",
+     "texto": "Recortar el agua de riego en la misma proporción a todas las explotaciones, según sus derechos actuales."
+    },
+    {
+     "id": "compensar-perdidas",
+     "texto": "No recortar derechos de riego y compensar con ayudas públicas a quienes pierdan producción."
+    }
+   ],
+   "texto": "Cuando hay sequía y el agua no basta para todo el riego agrario, ¿qué debería hacer la administración?"
+  },
+  "puede_reescribir": true,
+  "tema": "rural"
+ },
+ "rural-catastrofes-seguros-ayudas@040b7b55e372ce26": {
+  "defectos": [
+   "la respuesta «ayuda-general» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "ayuda-general": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "ayudas-extraordinarias": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": 0,
+    "sumar": -1,
+    "vox": 2
+   },
+   "seguros-renta": {
+    "bildu": -1,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 2,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "Tras una catástrofe, el Estado puede dar ayudas y medidas fiscales para compensar las pérdidas ya ocurridas. También puede apoyar seguros agrarios que cubran los ingresos del agricultor, contratados antes del daño. Otra opción es atender a los afectados con ayudas generales, sin medidas propias del sector.",
+   "respuestas": [
+    {
+     "id": "ayudas-extraordinarias",
+     "texto": "Dar ayudas extraordinarias al sector, con avales y medidas fiscales, después del daño."
+    },
+    {
+     "id": "seguros-renta",
+     "texto": "Apoyar seguros agrarios que cubran los ingresos, contratados antes del daño."
+    },
+    {
+     "id": "ayuda-general",
+     "texto": "Dar ayudas generales a los afectados, sin medidas específicas para el sector agrario."
+    }
+   ],
+   "texto": "Cuando una catástrofe (incendio, inundación) daña explotaciones agrarias, ¿qué debería hacer principalmente el Estado para responder?"
+  },
+  "puede_reescribir": true,
+  "tema": "rural"
+ },
+ "sanidad-agencia-salud-publica@e6f3fda4bbab2514": {
+  "defectos": [
+   "la respuesta «coordinacion-estatal» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "agencia-estatal-ejecutiva": {
+    "bildu": 2,
+    "bng": 0,
+    "erc": 2,
+    "junts": -2,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "competencia-autonomica": {
+    "bildu": -2,
+    "bng": 0,
+    "erc": -2,
+    "junts": 1,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 0
+   },
+   "coordinacion-estatal": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "estructuras-actuales": {
+    "bildu": -2,
+    "bng": 0,
+    "erc": -2,
+    "junts": 1,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 1
+   }
+  },
+  "pregunta": {
+   "contexto": "El Congreso votó en marzo de 2025 el dictamen del proyecto de ley que crea la Agencia Estatal de Salud Pública y modifica la Ley General de Salud Pública. La salud pública es una materia en la que intervienen el Estado y las comunidades autónomas.",
+   "respuestas": [
+    {
+     "id": "agencia-estatal-ejecutiva",
+     "texto": "Una agencia estatal con funciones propias de vigilancia y gestión de la salud pública."
+    },
+    {
+     "id": "coordinacion-estatal",
+     "texto": "Un órgano estatal que solo coordine a las comunidades, sin funciones propias de gestión."
+    },
+    {
+     "id": "estructuras-actuales",
+     "texto": "Los organismos y mecanismos de coordinación que ya existen, sin crear ninguno nuevo."
+    },
+    {
+     "id": "competencia-autonomica",
+     "texto": "Cada comunidad autónoma, con sus propios servicios y sin organismo estatal."
+    }
+   ],
+   "texto": "¿Qué organismo debería encargarse de las funciones de vigilancia y coordinación de la salud pública en España?"
+  },
+  "puede_reescribir": true,
+  "tema": "sanidad"
+ },
+ "sanidad-agresiones-personal-sanitario@277c17ea1ecca324": {
+  "defectos": [
+   "las respuestas «medidas-sin-ley» y «normas-generales» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ley-especifica": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   },
+   "medidas-sin-ley": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "normas-generales": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -2,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "En 2025 el Congreso votó la tramitación de una proposición de ley sobre la violencia en el ámbito sanitario. Existen distintos enfoques: una norma propia, medidas de protección en los centros sin cambiar las leyes, o aplicar las normas generales.",
+   "respuestas": [
+    {
+     "id": "ley-especifica",
+     "texto": "Aprobar una ley estatal propia que regule la violencia contra el personal sanitario."
+    },
+    {
+     "id": "medidas-sin-ley",
+     "texto": "Reforzar protocolos y medios de protección en los centros, sin aprobar una ley nueva."
+    },
+    {
+     "id": "normas-generales",
+     "texto": "Aplicar a estas agresiones las normas generales, sin medidas propias del ámbito sanitario."
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado, en su caso, respecto a las agresiones al personal sanitario?"
+  },
+  "puede_reescribir": true,
+  "tema": "sanidad"
+ },
+ "sanidad-profesionales-atencion-primaria@a682efc27eb12bb8": {
+  "defectos": [
+   "la respuesta «condiciones-laborales» vale 0 para todos los partidos: no aporta nada al resultado",
+   "la respuesta «planificacion-formacion» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "competencia-autonomica": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 1,
+    "podemos": 0,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "condiciones-laborales": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "medidas-urgentes": {
+    "bildu": -1,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": 2,
+    "podemos": 0,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   },
+   "planificacion-formacion": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "El Congreso votó una proposición no de ley que pedía al Gobierno medidas urgentes para cubrir las necesidades de profesionales en atención primaria durante el verano, entre ellas priorizar la homologación de títulos extracomunitarios y permitir que los residentes de cuarto año atiendan pacientes con supervisión. Fue aprobada, con posiciones diversas entre los partidos.",
+   "respuestas": [
+    {
+     "id": "medidas-urgentes",
+     "texto": "Adoptar medidas urgentes de incorporación, como agilizar la homologación de títulos extracomunitarios o que residentes supervisados atiendan pacientes."
+    },
+    {
+     "id": "condiciones-laborales",
+     "texto": "Mejorar sueldos, contratos y condiciones de trabajo en primaria para atraer y retener a los profesionales ya formados."
+    },
+    {
+     "id": "planificacion-formacion",
+     "texto": "Planificar a largo plazo las necesidades y ampliar las plazas de formación sanitaria, sin cambiar los requisitos de acceso a la profesión."
+    },
+    {
+     "id": "competencia-autonomica",
+     "texto": "Dejar la respuesta a las comunidades autónomas, con la coordinación del Ministerio dentro del reparto competencial vigente."
+    }
+   ],
+   "texto": "¿Cómo crees que debería afrontarse la falta de profesionales sanitarios en atención primaria en periodos de alta demanda, como el verano?"
+  },
+  "puede_reescribir": true,
+  "tema": "sanidad"
+ },
+ "sanidad-promocion-alimentacion-saludable@972435cfdaa2882e": {
+  "defectos": [
+   "las respuestas «ley-con-obligaciones» y «ley-con-incentivos» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ley-con-incentivos": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "ley-con-obligaciones": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "sin-intervencion": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 0
+   },
+   "solo-campanas": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   }
+  },
+  "pregunta": {
+   "contexto": "El Congreso votó en 2026 iniciar la tramitación de una proposición de ley para promover el consumo de alimentos y bebidas saludables. Las medidas posibles son de distinto tipo: información y campañas, etiquetado, regulación de la publicidad o de los menús en centros públicos, o incentivos fiscales.",
+   "respuestas": [
+    {
+     "id": "ley-con-obligaciones",
+     "texto": "Aprobar una ley estatal que imponga obligaciones, por ejemplo sobre etiquetado, publicidad o impuestos."
+    },
+    {
+     "id": "ley-con-incentivos",
+     "texto": "Aprobar una ley estatal basada en incentivos y ayudas, sin nuevas obligaciones para las empresas."
+    },
+    {
+     "id": "solo-campanas",
+     "texto": "Limitarse a campañas informativas y educativas, sin ley específica."
+    },
+    {
+     "id": "sin-intervencion",
+     "texto": "No intervenir: la alimentación es una decisión personal y del mercado."
+    }
+   ],
+   "texto": "¿Qué papel debería tener el Estado para favorecer una alimentación saludable en la población?"
+  },
+  "puede_reescribir": true,
+  "tema": "sanidad"
+ },
+ "sanidad-salud-mental-recursos@72a0c00cf23d91e0": {
+  "defectos": [
+   "la respuesta «aumentar-igual» vale 0 para todos los partidos: no aporta nada al resultado",
+   "las respuestas «aumentar-menos» y «mantener» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "aumentar-igual": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "aumentar-mas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 1
+   },
+   "aumentar-menos": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "mantener": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -2,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "En 2024 el Congreso votó dos mociones que incluían pedir más recursos para salud mental, una sobre el ámbito educativo y otra sobre los afectados por la DANA. Las dos incluían además otras medidas. El presupuesto sanitario es limitado, de modo que la prioridad que se dé a un área influye en lo que reciben otras.",
+   "respuestas": [
+    {
+     "id": "aumentar-mas",
+     "texto": "Deben crecer más que los de otras áreas sanitarias."
+    },
+    {
+     "id": "aumentar-igual",
+     "texto": "Deben crecer al mismo ritmo que los del conjunto de la sanidad."
+    },
+    {
+     "id": "aumentar-menos",
+     "texto": "Deben crecer, pero menos que los de otras áreas sanitarias."
+    },
+    {
+     "id": "mantener",
+     "texto": "Deben quedarse como están, sin aumento."
+    }
+   ],
+   "texto": "¿Qué debería pasar con los recursos que se destinan a salud mental dentro de la sanidad pública?"
+  },
+  "puede_reescribir": true,
+  "tema": "sanidad"
+ },
+ "seguridad_justicia-actitud-poder-politico-justicia@04882980bc71fd4e": {
+  "defectos": [
+   "la respuesta «criticar-resoluciones» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "criticar-resoluciones": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "denunciar-persecucion": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": -1,
+    "sumar": 2,
+    "vox": -2
+   },
+   "no-pronunciarse": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 2
+   },
+   "sin-limites-especiales": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "Las declaraciones de miembros del Gobierno sobre investigaciones judiciales y policiales que afectan a personas del ámbito político han sido objeto de debate en el Congreso. Se discute hasta dónde pueden llegar esas declaraciones.",
+   "respuestas": [
+    {
+     "id": "no-pronunciarse",
+     "texto": "Debería abstenerse de opinar sobre casos concretos en curso y limitarse a respetar el trabajo de jueces, fiscales y agentes."
+    },
+    {
+     "id": "criticar-resoluciones",
+     "texto": "Debería poder criticar resoluciones judiciales concretas, siempre sin cuestionar la profesionalidad de las personas ni de las instituciones."
+    },
+    {
+     "id": "denunciar-persecucion",
+     "texto": "Debería poder denunciar abiertamente cuando considere que se están usando los tribunales contra partidos o políticos determinados."
+    },
+    {
+     "id": "sin-limites-especiales",
+     "texto": "Debería tener la misma libertad de expresión que cualquier otro actor político, sin pautas específicas sobre estas investigaciones."
+    }
+   ],
+   "texto": "Cuando jueces, fiscales o policías investigan a personas del ámbito político, ¿cómo debería comportarse el Gobierno en sus declaraciones públicas sobre esas actuaciones?"
+  },
+  "puede_reescribir": true,
+  "tema": "seguridad_justicia"
+ },
+ "seguridad_justicia-multirreincidencia@5acdb1991ecce50a": {
+  "defectos": [
+   "las respuestas «alternativas-carcel» y «mantener-ley» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "alternativas-carcel": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 0,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 1,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": 1,
+    "vox": -2
+   },
+   "juicios-rapidos": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": -1,
+    "sumar": 0,
+    "vox": -1
+   },
+   "mantener-ley": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 0,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 1,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": 1,
+    "vox": -2
+   },
+   "penas-mayores": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -1,
+    "junts": 2,
+    "pnv": 2,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": 2,
+    "sumar": -2,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "En España se debate si la reiteración de delitos de menor gravedad debe tener una respuesta legal específica. Quienes defienden cambiar la ley sostienen que la reiteración merece una respuesta más firme; quienes se oponen sostienen que las normas actuales bastan o que conviene priorizar otras vías distintas a la cárcel.",
+   "respuestas": [
+    {
+     "id": "penas-mayores",
+     "texto": "Reformar el Código Penal para que reiterar delitos conlleve penas más largas."
+    },
+    {
+     "id": "juicios-rapidos",
+     "texto": "Agilizar los juicios por delitos reiterados, sin cambiar las penas actuales."
+    },
+    {
+     "id": "alternativas-carcel",
+     "texto": "Evitar penas mayores y reforzar medidas como el tratamiento o los trabajos comunitarios."
+    },
+    {
+     "id": "mantener-ley",
+     "texto": "Mantener la legislación vigente tal y como está, sin reformas."
+    }
+   ],
+   "texto": "¿Cómo debería tratar la ley a quienes cometen de forma reiterada delitos como hurtos o estafas?"
+  },
+  "puede_reescribir": true,
+  "tema": "seguridad_justicia"
+ },
+ "social-acceso-ayudas-extranjeros@33fd953201da27e9": {
+  "defectos": [
+   "las respuestas «prioridad-nacionalidad» y «arraigo-minimo» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "arraigo-minimo": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "necesidad-residentes-legales": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "necesidad-todos": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "prioridad-nacionalidad": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "En 2024 y 2026 el Congreso votó propuestas de Vox para dar prioridad nacional en ayudas sociales y vivienda protegida; la de 2026, con enmienda del PP, incluía un arraigo mínimo y limitar el acceso de las personas en situación irregular a casos de urgencia vital. Las propuestas fueron rechazadas por el resto de grupos, salvo la abstención del PP en 2024.",
+   "respuestas": [
+    {
+     "id": "prioridad-nacionalidad",
+     "texto": "Debe darse prioridad a las personas de nacionalidad española sobre las extranjeras."
+    },
+    {
+     "id": "arraigo-minimo",
+     "texto": "Debe exigirse un tiempo mínimo de residencia a todos los solicitantes, sea cual sea su nacionalidad."
+    },
+    {
+     "id": "necesidad-residentes-legales",
+     "texto": "Debe decidir la situación de necesidad, sin exigir antigüedad, a quien tenga residencia legal."
+    },
+    {
+     "id": "necesidad-todos",
+     "texto": "Debe decidir la situación de necesidad, sin exigir antigüedad, a toda persona que viva en España."
+    }
+   ],
+   "texto": "¿Con qué criterio debería darse acceso a las ayudas sociales y a la vivienda protegida?"
+  },
+  "puede_reescribir": true,
+  "tema": "social"
+ },
+ "social-cuidadoras-familiares-prestacion@85b5e0d450e9c9fb": {
+  "defectos": [
+   "las respuestas «si-ayuda-menor» y «servicios-publicos» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «si-ayuda-menor» y «no-cambiar» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «servicios-publicos» y «no-cambiar» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "no-cambiar": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "servicios-publicos": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "si-ayuda-menor": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "si-smi-grado": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "Hoy esas prestaciones para cuidados en el entorno familiar son limitadas. Subirlas hasta un porcentaje del salario mínimo según el grado de dependencia supondría un gasto público considerable.",
+   "respuestas": [
+    {
+     "id": "si-smi-grado",
+     "texto": "Sí, una prestación ligada al salario mínimo según el grado de dependencia."
+    },
+    {
+     "id": "si-ayuda-menor",
+     "texto": "Sí, pero una ayuda más moderada que no se ligue al salario mínimo."
+    },
+    {
+     "id": "servicios-publicos",
+     "texto": "No, priorizar servicios públicos de cuidado como residencias y ayuda a domicilio."
+    },
+    {
+     "id": "no-cambiar",
+     "texto": "No ampliar el gasto: mantener las prestaciones tal como están."
+    }
+   ],
+   "texto": "Si una persona cuida en casa a un familiar dependiente, ¿debería cobrar una prestación equivalente a una parte del salario mínimo?"
+  },
+  "puede_reescribir": true,
+  "tema": "social"
+ },
+ "social-cuidadoras-familiares@46ebba23ec068b53": {
+  "defectos": [
+   "la respuesta «prestacion-otra-formula» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "prestacion-otra-formula": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "prestacion-smi": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -1,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "sin-prestacion-cuidadora": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "La ley de dependencia prevé una prestación económica para cuidados en el entorno familiar. Una iniciativa votada en el Congreso proponía vincular su cuantía al salario mínimo según el grado de dependencia.",
+   "respuestas": [
+    {
+     "id": "prestacion-smi",
+     "texto": "Dar a la persona cuidadora una prestación con cuantía ligada al salario mínimo según el grado."
+    },
+    {
+     "id": "prestacion-otra-formula",
+     "texto": "Dar a la persona cuidadora una prestación con cuantía fijada por otro criterio distinto del salario mínimo."
+    },
+    {
+     "id": "sin-prestacion-cuidadora",
+     "texto": "No dar a la persona cuidadora una prestación económica por este motivo."
+    }
+   ],
+   "texto": "¿Debería el Estado dar una prestación económica a quien cuida en casa a un familiar dependiente y, en su caso, con qué criterio debería fijarse su cuantía?"
+  },
+  "puede_reescribir": true,
+  "tema": "social"
+ },
+ "social-vivienda-ayuda-familias-vulnerables@0e51fa558fd0a96e": {
+  "defectos": [
+   "la respuesta «solo-ayudas-publicas» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "ayudas-y-obligaciones": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": -1,
+    "pnv": 1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -1
+   },
+   "solo-ayudas-publicas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "solo-obligaciones": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 0,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "Las administraciones pueden actuar con ayudas económicas financiadas con presupuestos públicos, con normas que afectan a los propietarios (por ejemplo, prórrogas de contratos o suspensión de desahucios), o con una combinación de ambas.",
+   "respuestas": [
+    {
+     "id": "solo-ayudas-publicas",
+     "texto": "El Estado, mediante ayudas públicas, sin imponer nuevas obligaciones a los propietarios."
+    },
+    {
+     "id": "ayudas-y-obligaciones",
+     "texto": "El Estado mediante ayudas públicas y, además, los propietarios mediante obligaciones temporales."
+    },
+    {
+     "id": "solo-obligaciones",
+     "texto": "Los propietarios, mediante obligaciones legales como prórrogas o límites a los desahucios, sin ayudas públicas adicionales."
+    }
+   ],
+   "texto": "Cuando una familia con pocos recursos tiene problemas para pagar su vivienda, ¿quién debería asumir principalmente el apoyo y de qué forma?"
+  },
+  "puede_reescribir": true,
+  "tema": "social"
+ },
+ "tecnologia_cultura-deporte-federaciones-deportistas@4605131811c7bedd": {
+  "defectos": [
+   "la respuesta «administracion» vale 0 para todos los partidos: no aporta nada al resultado",
+   "la respuesta «segun-modalidad» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "administracion": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "deportista": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "federacion": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   },
+   "segun-modalidad": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "El Congreso votó iniciar la tramitación de dos leyes relacionadas: una para garantizar la libertad de decisión de los deportistas (aprobada) y otra para garantizar que las federaciones deportivas españolas representen a España en las competiciones internacionales (rechazada).",
+   "respuestas": [
+    {
+     "id": "deportista",
+     "texto": "El deportista, que decide por sí mismo si participa."
+    },
+    {
+     "id": "federacion",
+     "texto": "La federación española, que decide quién representa a España."
+    },
+    {
+     "id": "administracion",
+     "texto": "La Administración pública, que decide por encima de ambos."
+    },
+    {
+     "id": "segun-modalidad",
+     "texto": "El deportista en pruebas individuales y la federación en las de selección."
+    }
+   ],
+   "texto": "Si un deportista y su federación no coinciden sobre si debe participar en una competición internacional representando a España, ¿quién debería tener la última palabra?"
+  },
+  "puede_reescribir": true,
+  "tema": "tecnologia_cultura"
+ },
+ "tecnologia_cultura-ia-economia-administracion@e1033da55b21669b": {
+  "defectos": [
+   "las respuestas «impulso-publico» y «impulso-y-regulacion» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «solo-regular» y «limitar-uso» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "impulso-publico": {
+    "bildu": -1,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": 1
+   },
+   "impulso-y-regulacion": {
+    "bildu": -1,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": 1
+   },
+   "limitar-uso": {
+    "bildu": 1,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": -2,
+    "podemos": 1,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": -2
+   },
+   "mercado-decide": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": -1,
+    "podemos": 0,
+    "pp": -1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -1
+   },
+   "solo-regular": {
+    "bildu": 1,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": -1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "El Congreso votó una moción que incluía pedir que se integre la inteligencia artificial en las administraciones públicas y en las pymes. Hay posturas distintas sobre cuánto debe intervenir el sector público, con argumentos sobre la eficiencia, los riesgos para el empleo y la protección de derechos.",
+   "respuestas": [
+    {
+     "id": "impulso-publico",
+     "texto": "Debe fomentar su adopción con financiación e iniciativas propias, con una regulación ligera."
+    },
+    {
+     "id": "impulso-y-regulacion",
+     "texto": "Debe fomentar su adopción y a la vez fijar normas estrictas de supervisión y protección de derechos."
+    },
+    {
+     "id": "solo-regular",
+     "texto": "Debe fijar normas de supervisión y protección de derechos, sin financiar ni promover su adopción."
+    },
+    {
+     "id": "mercado-decide",
+     "texto": "Debe abstenerse de intervenir: ni normas específicas ni ayudas, y dejar la adopción al mercado."
+    },
+    {
+     "id": "limitar-uso",
+     "texto": "Debe restringir su extensión en la economía y la Administración."
+    }
+   ],
+   "texto": "¿Qué papel debería tener el Gobierno en el uso de la inteligencia artificial en la economía y la Administración?"
+  },
+  "puede_reescribir": true,
+  "tema": "tecnologia_cultura"
+ },
+ "territorial-competencias-estado@d0721ba9df56eaf1": {
+  "defectos": [
+   "la respuesta «normas-comunes» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "mantener-actual": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": 0,
+    "sumar": -2,
+    "vox": 0
+   },
+   "mas-traspasos": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 1,
+    "sumar": 2,
+    "vox": -2
+   },
+   "normas-comunes": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "recentralizar": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "En el Congreso se han votado propuestas en sentidos distintos: que el Estado recupere competencias hoy autonómicas, que fije contenidos comunes en ámbitos como la educación, y que se traspasen a las comunidades nuevas competencias, como la gestión de Cercanías ferroviarias.",
+   "respuestas": [
+    {
+     "id": "recentralizar",
+     "texto": "El Estado debería recuperar competencias que hoy ejercen las comunidades autónomas."
+    },
+    {
+     "id": "normas-comunes",
+     "texto": "Las comunidades deberían conservar sus competencias, pero con normas estatales comunes que se apliquen en todo el territorio."
+    },
+    {
+     "id": "mantener-actual",
+     "texto": "El reparto actual debería mantenerse tal como está, sin recuperar ni traspasar competencias."
+    },
+    {
+     "id": "mas-traspasos",
+     "texto": "El Estado debería traspasar nuevas competencias a las comunidades autónomas que las soliciten."
+    }
+   ],
+   "texto": "¿Cómo debería evolucionar el reparto de competencias entre el Estado y las comunidades autónomas?"
+  },
+  "puede_reescribir": true,
+  "tema": "territorial"
+ },
+ "trabajo-sector-turistico-condiciones@2ba9a1c9bab48b12": {
+  "defectos": [
+   "la respuesta «solo-inspecciones» vale 0 para todos los partidos: no aporta nada al resultado",
+   "las respuestas «paquete-completo» y «subcontratacion-inspecciones» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "normas-generales": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": 1,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": 1
+   },
+   "paquete-completo": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": -1,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -2
+   },
+   "solo-inspecciones": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "subcontratacion-inspecciones": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 1,
+    "junts": 1,
+    "pnv": -1,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "El Congreso votó una moción que proponía para el sector turístico tres medidas: permitir jubilarse antes de la edad ordinaria a quienes trabajan en él, prohibir que las empresas turísticas subcontraten a otras empresas actividades que forman parte de su propio negocio, y aumentar las inspecciones de trabajo. Sus defensores sostienen que son medidas adaptadas a las características del sector; sus detractores, que añaden obligaciones a las empresas o que bastan las normas laborales generales.",
+   "respuestas": [
+    {
+     "id": "paquete-completo",
+     "texto": "Aplicar las tres: jubilación anticipada, prohibición de subcontratar actividades propias e inspecciones reforzadas"
+    },
+    {
+     "id": "subcontratacion-inspecciones",
+     "texto": "Limitar la subcontratación y reforzar las inspecciones, sin adelantar la jubilación"
+    },
+    {
+     "id": "solo-inspecciones",
+     "texto": "Reforzar las inspecciones de trabajo, sin crear normas laborales nuevas para el sector"
+    },
+    {
+     "id": "normas-generales",
+     "texto": "No aplicar medidas específicas: mantener para el sector las normas laborales generales"
+    }
+   ],
+   "texto": "¿Qué medidas, si alguna, deberían aplicarse específicamente a las condiciones laborales del sector turístico?"
+  },
+  "puede_reescribir": true,
+  "tema": "trabajo"
+ },
+ "ue_exterior-justicia-internacional-crimenes@32ebaddc3daf8277": {
+  "defectos": [
+   "las respuestas «apoyar-tribunal» y «tribunal-y-sanciones» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "apoyar-tribunal": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -1,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -1
+   },
+   "no-intervenir": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": -2,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 0
+   },
+   "solo-diplomacia": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": 1,
+    "pnv": -1,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": 1
+   },
+   "tribunal-y-sanciones": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": -2,
+    "pnv": 2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "Respaldar a tribunales internacionales y sanciones busca exigir responsabilidades, pero puede tensar las relaciones diplomáticas con los países implicados.",
+   "respuestas": [
+    {
+     "id": "no-intervenir",
+     "texto": "No tomar medidas y dejar el asunto a las partes y a la diplomacia"
+    },
+    {
+     "id": "solo-diplomacia",
+     "texto": "Pedir investigaciones por vías diplomáticas, sin apoyar procesos judiciales ni sanciones"
+    },
+    {
+     "id": "apoyar-tribunal",
+     "texto": "Apoyar las investigaciones de la Corte Penal Internacional y los procesos contra los responsables"
+    },
+    {
+     "id": "tribunal-y-sanciones",
+     "texto": "Apoyar a la Corte Penal Internacional y promover sanciones económicas europeas contra los responsables"
+    }
+   ],
+   "texto": "Cuando se denuncian crímenes graves cometidos en un conflicto armado, ¿cómo debería actuar España?"
+  },
+  "puede_reescribir": true,
+  "tema": "ue_exterior"
+ },
+ "ue_exterior-kosovo-reconocimiento@b6279a061bf80928": {
+  "defectos": [
+   "las respuestas «con-acuerdo» y «no-reconocer» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "con-acuerdo": {
+    "bildu": -1,
+    "bng": 0,
+    "erc": -1,
+    "junts": -1,
+    "pnv": -1,
+    "podemos": 1,
+    "pp": 1,
+    "psoe": 1,
+    "sumar": 0,
+    "vox": 1
+   },
+   "no-reconocer": {
+    "bildu": -2,
+    "bng": 0,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 1,
+    "pp": 1,
+    "psoe": 1,
+    "sumar": 0,
+    "vox": 1
+   },
+   "reconocer": {
+    "bildu": 2,
+    "bng": 0,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 2,
+    "podemos": -2,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": 0,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "Kosovo se declaró independiente de Serbia en 2008. Reconocer o no a un Estado es una decisión del Gobierno en política exterior, y el Congreso votó en 2024 una proposición que le instaba a reconocer a Kosovo.",
+   "respuestas": [
+    {
+     "id": "reconocer",
+     "texto": "España debería reconocer a Kosovo como Estado soberano ya"
+    },
+    {
+     "id": "con-acuerdo",
+     "texto": "España debería reconocerlo solo cuando Serbia y Kosovo lo acuerden"
+    },
+    {
+     "id": "no-reconocer",
+     "texto": "España no debería reconocerlo, ni siquiera con acuerdo entre ambos"
+    }
+   ],
+   "texto": "¿Qué postura debería adoptar España sobre el reconocimiento de Kosovo como Estado soberano?"
+  },
+  "puede_reescribir": true,
+  "tema": "ue_exterior"
+ },
+ "vivienda-impuestos-acumulacion-grandes-tenedores@9245a82d96bd802c": {
+  "defectos": [
+   "la respuesta «recargos-municipales» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "impuesto-acumulacion": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "prohibir-compra-inversion": {
+    "bildu": 2,
+    "bng": 0,
+    "erc": 2,
+    "junts": -2,
+    "pnv": -2,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": -2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "recargos-municipales": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "sin-nuevos-impuestos": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": 1,
+    "sumar": -2,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "Se han planteado recargos o impuestos a quien acumula muchas viviendas, y el fin de ventajas fiscales a ciertas sociedades inmobiliarias. Sus defensores buscan frenar la especulación; sus críticos temen que desincentive la inversión y la oferta.",
+   "respuestas": [
+    {
+     "id": "impuesto-acumulacion",
+     "texto": "Crear un impuesto a partir del tercer inmueble y eliminar las ventajas fiscales de las sociedades inmobiliarias."
+    },
+    {
+     "id": "recargos-municipales",
+     "texto": "Permitir a los ayuntamientos aplicar recargos a grandes propietarios y a viviendas turísticas, sin un impuesto estatal nuevo."
+    },
+    {
+     "id": "prohibir-compra-inversion",
+     "texto": "Prohibir comprar vivienda salvo para residir en ella uno mismo o su familia directa."
+    },
+    {
+     "id": "sin-nuevos-impuestos",
+     "texto": "No crear nuevos impuestos ni recargos y mantener la fiscalidad actual de los propietarios."
+    }
+   ],
+   "texto": "¿Qué papel deberían tener los impuestos para frenar la compra de viviendas por parte de grandes propietarios e inversores?"
+  },
+  "puede_reescribir": true,
+  "tema": "vivienda"
+ }
+}

@@ -1,0 +1,28 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: ERC, Bildu y BNG quieren recuperar los 45 días; PSOE defiende mantener la reforma; Sumar refuerza garantías frente al despido; Junts propone la mochila austríaca; Vox deroga la reforma actual por otras vías.
+
+id = "trabajo-despido-reforma"
+tema = "trabajo"
+texto = "¿Qué haría con las reformas laborales y las indemnizaciones por despido?"
+contexto = "Los cambios en la normativa laboral afectan a la facilidad de despedir, al coste del despido y a la estabilidad del empleo."
+propuestas = ["erc-trabajo-1", "bildu-trabajo-1", "bng-trabajo-1", "psoe-trabajo-2", "sumar-trabajo-4", "junts-trabajo-2", "vox-trabajo-1", "pp-trabajo-3"]
+
+[[respuestas]]
+id = "derogar-45"
+texto = "Derogar las reformas y recuperar la indemnización de 45 días por año trabajado"
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener la reforma laboral actual sin nuevos cambios de fondo"
+
+[[respuestas]]
+id = "reforzar-garantias"
+texto = "Mantener la base actual pero reforzar las garantías frente al despido"
+
+[[respuestas]]
+id = "mochila"
+texto = "Sustituir parte de la indemnización por un fondo de capitalización individual para cada trabajador"
+
+[[respuestas]]
+id = "derogar-actual"
+texto = "Derogar la reforma actual para aplicar otra orientada a reducir cargas a las empresas"

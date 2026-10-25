@@ -1,24 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
 # Por qué: Recortar el agua de explotaciones hiperintensivas y priorizar las familiares contó con el sí de Bildu, Podemos y Sumar, con PP, PSOE y Vox en contra. En el mapa agronómico votaron sí Bildu, ERC, Podemos y Sumar, y no PP, PSOE y Vox. En el fondo de ayudas por sequía votaron sí Bildu, BNG, Junts, Podemos y Sumar, y no PSOE y Vox, con PP, ERC y PNV abstenidos.
+# Revisión final (rural-agua-regadio@d8c831e0c86de460): reescribir. Solo v034 trata el riego: priorizar concesiones a explotaciones familiares (sí Sumar, Podemos, ERC, Bildu; no PP, PSOE, Vox, Junts, PNV). Zonas y recorte proporcional valen 0 y no se votaron. Compensar se apoya en ayudas por DANA o incendios, no en el riego.
 
 id = "rural-agua-regadio"
 tema = "rural"
-texto = "Cuando hay sequía y el agua no basta para todo el riego agrario, ¿qué debería hacer la administración?"
-contexto = "En una emergencia por sequía, el agua disponible para riego puede ser insuficiente. Se han planteado fórmulas distintas: repartirla según el tipo de explotación, según el uso de la tierra en cada zona, o mantener los derechos actuales y compensar las pérdidas."
+texto = "¿Cómo debería repartirse el agua de riego entre las explotaciones agrarias?"
+contexto = "El agua para regar es limitada y la administración la reparte mediante concesiones. Se ha planteado dar prioridad a la agricultura y ganadería familiar o mantener los mismos criterios para todas las explotaciones."
 votaciones = ["leg15-s029-20240314-v034", "leg15-s029-20240314-v048", "leg15-s029-20240314-v039"]
 
 [[respuestas]]
 id = "prioridad-familiares"
-texto = "Dar prioridad de riego a las explotaciones familiares y recortar el agua de las grandes explotaciones intensivas."
+texto = "Dar prioridad en las concesiones de riego a las explotaciones familiares frente a las de fondos de inversión."
 
 [[respuestas]]
-id = "usos-por-zona"
-texto = "Ajustar qué cultivos se riegan en cada zona a su disponibilidad de agua, con independencia del tamaño."
-
-[[respuestas]]
-id = "recorte-proporcional"
-texto = "Recortar el agua de riego en la misma proporción a todas las explotaciones, según sus derechos actuales."
-
-[[respuestas]]
-id = "compensar-perdidas"
-texto = "No recortar derechos de riego y compensar con ayudas públicas a quienes pierdan producción."
+id = "mismo-criterio"
+texto = "Repartir las concesiones de riego con los mismos criterios para todas las explotaciones, sea cual sea su propietario."

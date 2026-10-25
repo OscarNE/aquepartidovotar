@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Separa a PP, Vox, Junts, PNV y ERC, que votaron sí tanto a suprimir el gravamen del 7% con carácter general como a fijarlo en 0% para reducir el precio de la electricidad industrial, de PSOE, Sumar, Podemos y Bildu, que votaron no en ambas. El BNG se abstuvo en la supresión general y votó no en la de la industria.
+
+id = "economia-impuesto-generacion-electrica"
+tema = "economia"
+texto = "España aplica un impuesto del 7% sobre los ingresos de las empresas que generan electricidad. ¿Qué debería hacerse con este impuesto?"
+contexto = "Es un impuesto estatal que pagan las empresas que producen electricidad, con un tipo del 7% sobre el valor de su producción. Quienes defienden suprimirlo sostienen que podría reducir el coste de la electricidad; quienes defienden mantenerlo señalan que aporta ingresos al Estado y que su efecto en la factura es discutible."
+votaciones = ["leg15-s169-20260326-v015", "leg15-s169-20260326-v032"]
+
+[[respuestas]]
+id = "suprimir-general"
+texto = "Suprimirlo para todas las empresas que generan electricidad"
+
+[[respuestas]]
+id = "suprimir-industria"
+texto = "Suprimirlo solo para la electricidad que consume la industria"
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerlo tal como está para todas las empresas generadoras"

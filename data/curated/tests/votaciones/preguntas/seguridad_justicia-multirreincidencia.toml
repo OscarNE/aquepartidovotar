@@ -1,24 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
 # Por qué: En las tres votaciones sobre multirreincidencia, PP, PSOE, Junts, PNV y Vox votaron sí a endurecer el tratamiento penal, mientras Sumar, Podemos, Bildu y BNG votaron no. ERC votó no en junio de 2024 y se abstuvo en las de septiembre de 2024 y febrero de 2026.
+# Revisión final (seguridad_justicia-multirreincidencia@5acdb1991ecce50a): reescribir. Las votaciones de multirreincidencia (s044-v002, s059-v002, s159-v022/v023) solo separan endurecer o no las penas. «alternativas-carcel» y «mantener-ley» tienen los mismos signos, así que se unen. Ninguna votación trata los juicios rápidos, por lo que esa respuesta se quita.
 
 id = "seguridad_justicia-multirreincidencia"
 tema = "seguridad_justicia"
-texto = "¿Cómo debería tratar la ley a quienes cometen de forma reiterada delitos como hurtos o estafas?"
-contexto = "En España se debate si la reiteración de delitos de menor gravedad debe tener una respuesta legal específica. Quienes defienden cambiar la ley sostienen que la reiteración merece una respuesta más firme; quienes se oponen sostienen que las normas actuales bastan o que conviene priorizar otras vías distintas a la cárcel."
+texto = "¿Debería la ley castigar con más dureza a quienes cometen de forma reiterada delitos como hurtos o estafas?"
+contexto = "En España se debate si repetir delitos de menor gravedad debe tener penas más duras. Quienes defienden cambiar la ley creen que la reiteración merece una respuesta más firme. Quienes se oponen creen que las penas actuales son suficientes."
 votaciones = ["leg15-s044-20240611-v002", "leg15-s059-20240917-v002", "leg15-s159-20260212-v023"]
 
 [[respuestas]]
 id = "penas-mayores"
-texto = "Reformar el Código Penal para que reiterar delitos conlleve penas más largas."
-
-[[respuestas]]
-id = "juicios-rapidos"
-texto = "Agilizar los juicios por delitos reiterados, sin cambiar las penas actuales."
-
-[[respuestas]]
-id = "alternativas-carcel"
-texto = "Evitar penas mayores y reforzar medidas como el tratamiento o los trabajos comunitarios."
+texto = "Reformar el Código Penal para que reiterar delitos conlleve penas más duras."
 
 [[respuestas]]
 id = "mantener-ley"
-texto = "Mantener la legislación vigente tal y como está, sin reformas."
+texto = "Mantener las penas actuales, sin endurecerlas por el hecho de reiterar delitos."

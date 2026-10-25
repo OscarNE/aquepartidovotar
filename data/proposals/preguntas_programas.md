@@ -4,68 +4,44 @@ Generado por `aqpv llm preguntas`; no editar. Para usar una: `aqpv adopt <id>`.
 
 ## Bioética
 
-### `bioetica-aborto-regimen` ✅ adoptada
+### `bioetica-eutanasia` ✅ adoptada
 
-**¿Qué regulación del aborto te parece más adecuada?**
+**¿Qué debería hacerse con la ley de eutanasia?**
 
-_Hoy existe una ley que permite abortar en determinados plazos. Está en juego cuánto se protege la decisión de la mujer frente a la protección del feto._
+_La ley permite que ciertas personas con sufrimiento grave soliciten ayuda para morir. Se debate su continuidad y el papel de los cuidados paliativos._
 
-- `derogar-prohibir`: Derogar la ley actual y restringir el aborto, ofreciendo alternativas a la mujer embarazada
-- `limitar-condiciones`: Mantener el aborto pero con más requisitos, como el consentimiento de los padres en menores
-- `mantener`: Mantener la regulación actual tal como está
-- `ampliar-garantias`: Mantener el aborto y reforzar su acceso real y su protección como derecho en toda España
+- `derogar`: Derogarla y apostar por una ley de cuidados paliativos
+- `revisar`: Revisarla con el asesoramiento de un comité de bioética y reforzar los cuidados paliativos
+- `mantener`: Mantenerla y defenderla como derecho a una muerte digna
 
-Por qué: Vox propone derogar la ley del aborto y promover la adopción como alternativa; el PP plantea exigir el consentimiento de los padres a menores; PSOE lo quiere blindar como derecho; ERC y Sumar buscan garantizar el acceso efectivo.
+Por qué: Vox quiere derogar la ley y aprobar una de cuidados paliativos; el PP la revisaría oyendo al Comité de Bioética; PSOE la defiende frente a su derogación y Sumar la vincula a la muerte digna.
 
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas mal. Respuestas asimétricas: la primera añade 'ofreciendo alternativas' y la última 'derecho' y 'acceso real' (vocabulario de bando); 'derogar-prohibir' mezcla derogar con restringir sin aclarar si prohíbe del todo; 'limitar-condiciones' ejemplifica solo con consentimiento paterno; el contexto 'decisión de la mujer frente a protección del feto' es marco discutible; mantener y ampliar se parecen para quien no conozca el estado actual de la ley.
-
-- `vox-bioetica-1` (vox): Derogar las leyes de eutanasia y aborto
-- `vox-bioetica-3` (vox): Promover la adopción y el acogimiento como alternativa al aborto
-- `pp-bioetica-1` (pp): Exigir consentimiento de quienes ostentan la patria potestad para el aborto de menores de edad
-- `psoe-bioetica-2` (psoe): Blindar el aborto y la muerte digna como derechos fundamentales
-- `erc-bioetica-1` (erc): Garantizar la aplicación efectiva de la ley del aborto y el acceso universal, con atención a mujeres migrantes irregulares
-- `sumar-bioetica-1` (sumar): Garantizar el acceso al aborto en la sanidad pública y poner en marcha los registros de objetores en las comunidades autónomas
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `bioetica-eutanasia` ✅ adoptada ✏️ reformulada (2)
-
-**¿Qué debería hacerse con la actual ley de eutanasia?**
-
-_En España hay una ley que regula la eutanasia en determinados supuestos. Los partidos difieren sobre si debe eliminarse, revisarse o conservarse en su forma actual._
-
-- `derogar`: Derogarla, de modo que deje de existir una regulación de la eutanasia
-- `revisar`: Revisar su contenido, consultando previamente al Comité de Bioética
-- `mantener`: Conservarla en su forma actual, sin derogarla ni modificarla
-
-Por qué: Las propuestas dividen a los partidos en tres posturas sobre la ley de eutanasia: Vox plantea derogarla; el PP, revisarla tomando en consideración la opinión del Comité de Bioética; y el PSOE y Sumar, defenderla frente a su derogación y mantenerla en coherencia con la muerte digna.
-
-Cambios tras la revisión: Reformulo las tres respuestas con estructura y extensión paralelas, concretando que 'revisar' implica cambiar el contenido tras consultar al Comité y que 'conservar' es sin cambios, y retiro la carga defensiva ('evitar que se derogue'); no añado opción de ampliar la ley porque ninguna propuesta del pack la plantea.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. La opción «revisar» es vaga (no dice en qué sentido: ampliar o restringir) y añade un detalle procedimental (Comité de Bioética) que otras no tienen; falta distinguir entre ampliar y restringir la ley. «Derogarla» y «mantenerla» están formuladas con más aclaraciones que reflejan posturas distintas en longitud y matiz.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `vox-bioetica-1` (vox): Derogar las leyes de eutanasia y aborto
+- `vox-bioetica-4` (vox): Aprobar una Ley de Cuidados Paliativos
 - `pp-bioetica-3` (pp): Impulsar los cuidados paliativos con normativa específica y revisar la Ley de Eutanasia oyendo al Comité de Bioética
 - `psoe-bioetica-3` (psoe): Defender la ley de eutanasia frente a quienes quieren derogarla
+- `psoe-bioetica-2` (psoe): Blindar el aborto y la muerte digna como derechos fundamentales
 - `sumar-bioetica-3` (sumar): Garantizar cuidados paliativos en domicilio y muerte digna en coherencia con la Ley de Regulación de la Eutanasia
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `bioetica-gestacion-subrogada` ✏️ reformulada (2)
+### `bioetica-gestacion-subrogada` ✏️ reformulada (1)
 
-**¿Qué postura debería adoptar la ley española ante la gestación subrogada?**
+**¿Cómo debería tratar la ley la gestación subrogada?**
 
-_La gestación subrogada (también llamada maternidad subrogada o vientres de alquiler) consiste en que una mujer gestante da a luz a un bebé para otras personas. Los programas de los partidos difieren en si debe rechazarse o debatirse su regulación, y en qué medidas adoptar sobre las agencias y sobre los menores nacidos así en el extranjero._
+_Consiste en que una mujer gesta un bebé para otras personas. Las posturas van desde prohibirla hasta regularla._
 
-- `prohibir-y-perseguir`: Prohibirla y actuar contra las agencias que la promocionan, también cuando se contrata en otros países
-- `rechazar-sin-nuevas-medidas`: Rechazarla como práctica, sin añadir medidas contra las agencias ni contra lo contratado en otros países
-- `debatir-regulacion`: Debatir su posible regulación y aclarar la situación jurídica de los menores nacidos así en otros países
+- `delito-extraterritorial`: Considerarla delito y actuar contra ella, también cuando se hace en otros países
+- `prohibir-espana`: Prohibirla en España, sin extender la persecución a lo que ocurra en otros países
+- `regular`: Regularla con condiciones legales y aclarar la situación jurídica de los menores nacidos así
 
-Por qué: Las propuestas dividen a los partidos en tres posturas: PSOE propone actuar contra las agencias y apoyar a nivel europeo que sea delito, y BNG, cambios legales para impedirla a través de terceros países; Vox rechaza los vientres de alquiler sin detallar medidas de ese tipo; Junts propone avanzar en el debate sobre su posible regulación y clarificar la situación jurídica de los menores nacidos en el extranjero.
+Por qué: PSOE y BNG proponen medidas contra la gestación subrogada, incluida su consideración como delito a nivel europeo y el impedirla a través de terceros países; Vox dice que rechazará los vientres de alquiler; Junts propone avanzar en el debate sobre su regulación y clarificar la situación jurídica de los menores nacidos así en el extranjero.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta, igualo longitud y tono de las tres respuestas y separo con claridad el eje (prohibir y perseguir, rechazar sin nuevas medidas, debatir regulación); no añado una opción de permitirla sin restricciones porque ninguna propuesta del pack la plantea.
+Cambios tras la revisión: Separo la oposición con persecución extraterritorial de la prohibición solo en España, quito 'cosifica' y 'adopción', y sustituyo 'abrir un debate' por una postura de regulación con condiciones.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Faltan posturas (permitirla/regularla abiertamente, altruista o comercial) y las respuestas son asimétricas y mezclan asuntos (postura sobre la práctica, agencias y menores); 'Rechazarla sin nuevas medidas' y 'Prohibirla y actuar...' se parecen, y 'Debatir' no es una postura sino un aplazamiento; 'vientres de alquiler' en el contexto es vocabulario cargado.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Contexto algo escueto; la opción 'delito' usa 'actuar contra ella' vago.
 
 - `psoe-bioetica-4` (psoe): Oponerse a la gestación subrogada y actuar contra las agencias que la promocionan
 - `psoe-bioetica-5` (psoe): Apoyar a nivel europeo considerar delito la gestación subrogada y fomentar la adopción
@@ -73,48 +49,73 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Faltan posturas (
 - `vox-bioetica-6` (vox): Rechazar los vientres de alquiler
 - `junts-bioetica-1` (junts): Avanzar en el debate sobre regular la gestación subrogada y clarificar la situación jurídica de los menores nacidos así en el extranjero
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `bioetica-objecion-conciencia` ✏️ reformulada (2)
+### `bioetica-ley-aborto` ✏️ reformulada (1)
 
-**¿Qué alcance y qué condiciones debería tener la objeción de conciencia ante el aborto en el ámbito sanitario?**
+**¿Qué cambios, si alguno, haría en la regulación actual del aborto?**
 
-_La normativa reconoce que parte del personal pueda negarse por motivos de conciencia a participar en abortos. Los programas difieren en a quién alcanza ese derecho (personal sanitario o también administrativo) y en si las comunidades autónomas deben contar con un registro de quienes lo ejercen._
+_La ley vigente permite la interrupción voluntaria del embarazo en la sanidad pública dentro de unos plazos. Los programas electorales proponen posturas distintas sobre su futuro._
 
-- `sanitario-sin-registro`: Reconocerla solo al personal sanitario que interviene, sin registro de objetores
-- `sanitario-admin-sin-registro`: Reconocerla al personal sanitario y al administrativo, sin registro de objetores
-- `sanitario-con-registro`: Reconocerla solo al personal sanitario que interviene, con registro de objetores en cada comunidad
-- `sanitario-admin-con-registro`: Reconocerla al personal sanitario y al administrativo, con registro de objetores en cada comunidad
+- `derogar`: Derogar la ley y promover la adopción y la información a la embarazada como alternativas
+- `restringir`: Mantener la ley, pero añadir requisitos, como el consentimiento de los padres en menores
+- `aplicar`: Mantener la ley y reforzar su aplicación efectiva y equitativa en todas las comunidades
+- `derecho`: Blindar el aborto como derecho fundamental frente a futuros cambios legales
 
-Por qué: PP garantiza la objeción de conciencia de los profesionales sanitarios; Vox la garantiza al personal médico o administrativo; Sumar prioriza poner en marcha en las comunidades los registros de objetores que recoge la ley. La división está en a quién alcanza la objeción y si se acompaña de registro.
+Por qué: Vox propone derogar la ley del aborto y promover la adopción y el acogimiento como alternativa; el PP plantea exigir el consentimiento de quienes ostentan la patria potestad en menores; ERC y Sumar buscan garantizar el acceso con equidad territorial y registros de objetores; el PSOE propone blindar el aborto como derecho.
 
-Cambios tras la revisión: Cada respuesta combina ahora de forma paralela los dos aspectos (quién objeta y si hay registro), con redacción uniforme, cubriendo todas las combinaciones y eliminando la ambigüedad de 'listado oficial'.
+Cambios tras la revisión: Contexto neutral sin 'reforzar' ni 'eliminar', pregunta abierta, y respuestas separadas por una diferencia concreta (derogar, añadir requisitos, mejorar la aplicación, blindar como derecho).
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Mezcla dos ejes (quién puede objetar y registro) en cuatro combinaciones, lo que resulta farragoso; faltan posturas extremas (suprimir la objeción o ampliarla sin límites/a instituciones) y 'personal administrativo' y 'que interviene' son vagos; el registro se presenta solo como control, sin opción de alternativa. Mejor separar en dos preguntas o añadir opción de no reconocerla/limitarla más.
+Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. 'Restringir' y 'aplicar' pueden combinarse; la opción de derogar incluye añadidos (adopción) y la de derecho es más matizada; 'equitativa' es vocabulario de un bando.
+
+- `vox-bioetica-1` (vox): Derogar las leyes de eutanasia y aborto
+- `vox-bioetica-3` (vox): Promover la adopción y el acogimiento como alternativa al aborto
+- `vox-bioetica-2` (vox): Ofrecer a la embarazada información, atención psicosocial, latido fetal y ecografía 4D
+- `pp-bioetica-1` (pp): Exigir consentimiento de quienes ostentan la patria potestad para el aborto de menores de edad
+- `psoe-bioetica-2` (psoe): Blindar el aborto y la muerte digna como derechos fundamentales
+- `erc-bioetica-2` (erc): Garantizar el acceso a la interrupción voluntaria del embarazo con equidad territorial
+- `sumar-bioetica-1` (sumar): Garantizar el acceso al aborto en la sanidad pública y poner en marcha los registros de objetores en las comunidades autónomas
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `bioetica-objecion-conciencia` ✏️ reformulada (1)
+
+**¿Qué debería establecer la ley sobre la objeción de conciencia del personal sanitario en la interrupción voluntaria del embarazo?**
+
+_La objeción de conciencia del personal sanitario en la interrupción voluntaria del embarazo es una cuestión que los programas electorales abordan de forma distinta._
+
+- `garantizar`: Garantizar el derecho a objetar, sin otros requisitos añadidos
+- `registro`: Mantener el derecho a objetar, con registros públicos de objetores
+
+Por qué: PP y Vox proponen garantizar el ejercicio de la objeción de conciencia del personal sanitario; Sumar prioriza poner en marcha en las comunidades los registros de objetores que recoge la ley.
+
+Cambios tras la revisión: Igualé la extensión y el tono de las dos respuestas y reformulé pregunta y contexto para no contraponer la objeción al acceso de las mujeres.
+
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Falta la postura de limitar la objeción; 'sin otros requisitos' frente a 'registros' es asimétrico, aunque corresponde a propuestas.
 
 - `pp-bioetica-2` (pp): Garantizar el derecho a la objeción de conciencia de los profesionales sanitarios
 - `vox-bioetica-5` (vox): Garantizar la objeción de conciencia del personal sanitario
 - `sumar-bioetica-1` (sumar): Garantizar el acceso al aborto en la sanidad pública y poner en marcha los registros de objetores en las comunidades autónomas
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Defensa
 
-### `defensa-exportacion-armas` ✏️ reformulada (2)
+### `defensa-exportacion-armas` ✅ adoptada ✏️ reformulada (2)
 
-**¿Qué límites, si alguno, debería tener la exportación de armamento español?**
+**¿Qué criterio debería aplicarse a la exportación de armamento desde España?**
 
-_La exportación de material de defensa requiere licencias del Estado. Los partidos difieren en qué países, si alguno, deberían quedar excluidos como destino._
+_España fabrica material de defensa y parte de él se vende a otros países. Los partidos difieren en si deben fijarse límites a esas ventas y, en su caso, cuáles._
 
-- `suspender-todas`: Suspender las licencias de exportación de armamento a cualquier otro Estado.
-- `prohibir-paises-ddhh`: Prohibir la venta de armamento a países que vulneren los derechos humanos o sean regímenes autoritarios.
-- `mantener-sistema-actual`: Mantener las reglas actuales de concesión de licencias, sin añadir nuevas prohibiciones por país.
+- `suspender-todas`: Suspender las exportaciones de armamento a cualquier país
+- `prohibir-segun-pais`: Prohibir las exportaciones de armamento a países que vulneren los derechos humanos o sean regímenes autoritarios
+- `sin-nuevas-restricciones`: Mantener las exportaciones de armamento sin añadir nuevas restricciones a las actuales
 
-Por qué: ERC propone suspender las licencias de exportación de armamento a cualquier Estado tercero. Sumar y Junts proponen no vender a países que vulneren los derechos humanos, y BNG eliminar las ventas a regímenes dictatoriales y autoritarios. El PP habla de priorizar la industria de defensa nacional y no propone nuevos límites a la exportación.
+Por qué: ERC propone suspender las licencias de exportación de armamento a cualquier Estado tercero. Sumar y Junts proponen prohibir la venta a países que vulneren los derechos humanos, y BNG eliminarla a regímenes dictatoriales y autoritarios; ERC también plantea detener las transacciones con países que vulneran los derechos humanos. PP y PSOE proponen impulsar la industria de defensa nacional y no plantean restringir las exportaciones.
 
-Cambios tras la revisión: Reduzco a tres opciones sobre un mismo eje (a qué destinos se limita la venta), fusiono las de derechos humanos y regímenes autoritarios porque se solapaban, quito el control parlamentario y el «doble uso», y dejo la opción permisiva como mantener las reglas actuales sin añadir la justificación de apoyo a la industria.
+Cambios tras la revisión: Elimino la mención al empleo del contexto, fusiono las opciones de derechos humanos y dictaduras (se solapaban) en una sola basada en el país de destino, y reformulo la última como mantenimiento sin nuevas restricciones, sin mezclar el fomento de la industria.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Faltan posturas (p. ej. prohibir solo a países en conflicto armado/zona concreta, o liberalizar); la opción de DDHH es más larga y matizada con 'o regímenes autoritarios' (criterio vago y cargado), y la primera dice 'cualquier otro Estado' sin contemplar aliados; el contexto 'si alguno' en la pregunta es algo sesgado hacia límites.
+Nota: claridad 5, neutralidad 4, relevancia 3, respuestas bien
 
 - `erc-defensa-2` (erc): Suspender inmediatamente las licencias de exportación de armamento a cualquier Estado tercero
 - `erc-defensa-4` (erc): Detener las transacciones de armamento con países que vulneran los derechos humanos
@@ -122,126 +123,124 @@ Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Faltan posturas (
 - `junts-defensa-3` (junts): No exportar material de defensa ni tecnologías de doble uso a países que violan los derechos humanos
 - `bng-defensa-4` (bng): Eliminar la venta de armas a regímenes dictatoriales y reforzar el control parlamentario de las exportaciones de defensa
 - `pp-defensa-5` (pp): Incentivar la industria de defensa nacional con compromisos de inversión plurianuales y priorizando suministro nacional o de aliados
+- `psoe-defensa-2` (psoe): Liderar una política industrial de defensa que asegure la autonomía estratégica, con programas como fragatas F-110, submarinos S-80 y FCAS
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ### `defensa-gasto-militar` ✅ adoptada
 
-**¿Qué debería hacer España con su gasto en defensa?**
+**¿Qué debería hacer España con el gasto en defensa?**
 
-_Más gasto supone reforzar equipos y personal, pero tiene un coste presupuestario que podría destinarse a otras políticas._
+_Aumentar el gasto militar supone destinar más recursos a las Fuerzas Armadas y menos a otras áreas; reducirlo libera fondos para otros fines pero implica menos capacidad militar._
 
-- `reducir-mucho`: Reducirlo de forma notable y destinar ese dinero a otras políticas.
-- `mantener`: Mantenerlo en el nivel actual sin nuevos compromisos de aumento.
-- `cumplir-2`: Aumentarlo hasta cumplir el compromiso internacional del 2 % del PIB.
-- `aumentar-mas`: Aumentarlo de forma amplia para reforzar al máximo las Fuerzas Armadas.
+- `aumentar`: Aumentarlo de forma sostenida, hasta alcanzar al menos el 2 % del PIB acordado con los aliados
+- `mantener-refuerzo-moderado`: Reforzar el presupuesto de forma moderada, cumpliendo los compromisos internacionales ya adquiridos
+- `auditar`: Mantener el nivel actual y auditar los programas de armamento para que sean más transparentes
+- `reducir`: Reducirlo y destinar el dinero liberado a gasto social u otros fines civiles
 
-Por qué: PP quiere cumplir el 2 % del PIB, PSOE reforzar el presupuesto y Vox aumentar la inversión; ERC propone recortar un 50 % las partidas armamentísticas y BNG anular el compromiso del 2 %. Sumar solo pide auditar los gastos.
+Por qué: PP propone cumplir el 2 % del PIB, PSOE reforzar el presupuesto y Vox aumentar la inversión. Sumar plantea auditar los programas de armamento. ERC propone recortar un 50 % las partidas armamentísticas y BNG anular el compromiso del 2 % para dedicarlo a gasto social.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto es asimétrico (solo menciona el coste de aumentar, no los argumentos de seguridad); las opciones extremas tienen valoraciones implícitas ("al máximo", "destinar a otras políticas"); el 2 % del PIB es un dato desactualizado y podría necesitar mencionar objetivos mayores de la OTAN (p. ej. 3,5-5 %).
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `pp-defensa-2` (pp): Cumplir el compromiso OTAN de destinar el 2 % del PIB a seguridad y defensa y tener un papel activo en la Alianza
 - `psoe-defensa-1` (psoe): Reforzar el presupuesto de Defensa y cumplir el incremento de inversiones acordado en compromisos internacionales
 - `vox-defensa-1` (vox): Aumentar la inversión en Defensa, con sueldos dignos y ayudas a movilidad y vivienda para militares
+- `sumar-defensa-2` (sumar): Revisar y auditar los Programas Especiales de Armamento y otros gastos de defensa para dotarlos de transparencia
 - `erc-defensa-1` (erc): Reducir un 50% el presupuesto anual de Defensa destinado a partidas y programas armamentísticos
 - `erc-defensa-3` (erc): Reducir el gasto militar español en efectivos y capacidad armamentística
 - `bng-defensa-2` (bng): Anular el compromiso de elevar el gasto militar al 2 % del PIB y destinar esos fondos a gasto social
-- `sumar-defensa-2` (sumar): Revisar y auditar los Programas Especiales de Armamento y otros gastos de defensa para dotarlos de transparencia
+- `junts-defensa-2` (junts): Revisar el modelo de Defensa y sus programas especiales de armamento, con cumplimiento de la ley presupuestaria y fin de la opacidad
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `defensa-otan-europa` ✅ adoptada ✏️ reformulada (1)
+### `defensa-otan-europa` ✅ adoptada
 
-**¿Qué papel deberían tener la OTAN y la Unión Europea en la defensa de España?**
+**¿Cómo debería situarse España en su alianza de seguridad con otros países?**
 
-_España es miembro de la OTAN y de la Unión Europea. Los programas electorales plantean distintas combinaciones entre ambas organizaciones, desde salir de la OTAN hasta mantenerla como base de la defensa._
+_España pertenece a la OTAN. Algunas opciones plantean mantenerla, otras construir una defensa propia de la UE y otras salir de ella._
 
-- `salir-otan`: España debería salir de la OTAN y no integrarse en otra alianza militar.
-- `sustituir-otan-ue`: España debería sustituir gradualmente la protección de la OTAN por una defensa de la UE.
-- `ejercito-ue-en-otan`: España debería seguir en la OTAN y promover unas fuerzas armadas conjuntas de la UE.
-- `otan-base-ue-apoyo`: España debería mantener la OTAN como base de su defensa y reforzar la cooperación europea.
+- `otan-activa`: Mantener un papel activo en la OTAN, con una defensa europea que la complemente
+- `ue-ejercito`: Avanzar hacia un ejército europeo común y una política de defensa de la UE más integrada
+- `ue-sustituir`: Sustituir progresivamente las garantías de la OTAN por una autonomía estratégica europea
+- `salir-otan`: Salir de la OTAN y apoyar su disolución
 
-Por qué: BNG defiende salir de la OTAN y disolverla; Sumar propone desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea; Junts aboga por avanzar hacia un ejército europeo; PP plantea una Europa de la defensa complementaria de la Alianza Atlántica y cumplir con la OTAN; PSOE y PNV refuerzan las capacidades de defensa de la UE y su autonomía estratégica.
+Por qué: PP quiere una Europa de la defensa complementaria de la Alianza Atlántica y PSOE reforzar la defensa europea y PESCO. Junts propone avanzar hacia un ejército europeo. Sumar plantea desplazar progresivamente las garantías de la OTAN hacia una autonomía europea. BNG defiende salir de la OTAN.
 
-Cambios tras la revisión: Reduzco las respuestas a un solo eje (relación entre OTAN y UE), con igual longitud y sin jerga, separo 'sustituir' de 'ejército común' y de 'OTAN con cooperación europea', y hago la pregunta abierta citando también a la UE.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Las respuestas 3 y 4 se parecen (seguir en OTAN y reforzar lo europeo; difieren en ejército conjunto UE vs. cooperación) y la 2 y 3 también en matiz; las opciones 2-4 son más largas/matizadas que la 1 y hay más opciones pro-integración europea que otras; falta opción de mantener el statu quo sin cambios y la opción 1 añade 'no integrarse en otra alianza'. Contexto menciona 'salir de la OTAN' como único extremo concreto.
-
-- `bng-defensa-1` (bng): Defender la salida de la OTAN y la disolución de esta alianza militar
-- `sumar-defensa-5` (sumar): Desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea con control democrático
-- `junts-defensa-1` (junts): Avanzar hacia un ejército europeo y reforzar la política común de seguridad y defensa de la UE
 - `pp-defensa-7` (pp): Impulsar la autonomía estratégica abierta y una Europa de la defensa complementaria de la Alianza Atlántica
 - `pp-defensa-2` (pp): Cumplir el compromiso OTAN de destinar el 2 % del PIB a seguridad y defensa y tener un papel activo en la Alianza
 - `psoe-defensa-3` (psoe): Reforzar la defensa europea y los proyectos PESCO
+- `junts-defensa-1` (junts): Avanzar hacia un ejército europeo y reforzar la política común de seguridad y defensa de la UE
+- `sumar-defensa-5` (sumar): Desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea con control democrático
+- `bng-defensa-1` (bng): Defender la salida de la OTAN y la disolución de esta alianza militar
 - `pnv-defensa-1` (pnv): Apoyar la autonomía estratégica de la UE y avanzar en la Política Exterior y de Seguridad Común, adaptando la Brújula Estratégica a la nueva realidad geopolítica.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `defensa-ucrania-armas`
+### `defensa-ucrania` ✏️ reformulada (1)
 
-**¿Debería España seguir enviando ayuda militar a Ucrania?**
+**¿Qué postura debería adoptar España sobre el envío de armamento a Ucrania?**
 
-_El conflicto continúa. Hay quien defiende ayudar con armas y quien prefiere limitarse a ayuda humanitaria y a la negociación._
+_España ha prestado apoyo a Ucrania tras la invasión rusa de su territorio. Los programas de los partidos difieren sobre si ese apoyo debe incluir el envío de armamento._
 
-- `solo-humanitaria`: Dejar de enviar armas y enviar solo ayuda humanitaria.
-- `mantener-apoyo`: Mantener el apoyo actual a Ucrania, también el militar.
-- `mas-apoyo`: Aumentar el apoyo militar, económico y humanitario mientras sea necesario.
+- `mantener-apoyo-militar`: Mantener el apoyo a Ucrania, incluido el militar, mientras sea necesario
+- `cesar-armas`: Dejar de enviar armamento y limitar la ayuda a la humanitaria
 
-Por qué: BNG propone cesar el envío de armas y reforzar el material humanitario; PP, PSOE y Junts piden mantener o reforzar el apoyo a Ucrania.
+Por qué: PP propone apoyo militar, económico y humanitario a Ucrania mientras sea necesario; PSOE propone mantener el apoyo a los aliados afectados por el conflicto y Junts exige que España cumpla sus compromisos como miembro de la OTAN ayudando a Ucrania. BNG propone cesar el envío de armamento y reforzar el material humanitario.
 
-Nota: claridad 5, neutralidad 3, relevancia 4, respuestas mal. Falta la opción de cesar toda ayuda (también humanitaria) o priorizar presión por un acuerdo; la opción 'mas-apoyo' es más larga y añade 'mientras sea necesario', y el contexto describe la postura de ayuda militar con más detalle que la opuesta ('limitarse'); 'Mantener el apoyo actual' y 'Aumentar' son graduales pero distinguibles.
+Cambios tras la revisión: Reformulo la pregunta de forma abierta, quito del contexto la opinión de que el apoyo prolonga el conflicto y fusiono las dos respuestas parecidas (la intermedia no figura en ninguna propuesta) en dos posturas de igual extensión.
 
-- `bng-defensa-3` (bng): Cesar el envío de armamento a Ucrania y reforzar el material humanitario, con neutralidad activa y salida negociada
+Nota: claridad 5, neutralidad 3, relevancia 4, respuestas bien. Contexto dice 'invasión rusa', premisa aceptada pero encuadra; 'mientras sea necesario' es más favorable que la otra opción.
+
 - `pp-defensa-6` (pp): Apoyar a Ucrania militar, económica y humanitariamente y mantener las sanciones a Rusia
 - `psoe-defensa-4` (psoe): Mantener el apoyo a Ucrania y las misiones internacionales de las Fuerzas Armadas
 - `junts-defensa-4` (junts): Exigir que España cumpla como miembro de la OTAN ayudando a Ucrania frente a la invasión rusa
+- `bng-defensa-3` (bng): Cesar el envío de armamento a Ucrania y reforzar el material humanitario, con neutralidad activa y salida negociada
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Economía y fiscalidad
 
-### `economia-gravamen-banca-energeticas` ✅ adoptada ✏️ reformulada (1)
+### `economia-banca-energeticas` ✏️ reformulada (2)
 
-**¿Qué debería hacerse con los impuestos extraordinarios a bancos y empresas energéticas, aprobados con carácter temporal?**
+**¿Qué debería pasar con los impuestos extraordinarios que pagan la banca y las empresas energéticas?**
 
-_Estos gravámenes se aprobaron para un periodo limitado. Sus defensores destacan lo que recaudan; quienes dudan de ellos señalan que recaen solo sobre esos dos sectores._
+_Estos impuestos se crearon con carácter temporal en un contexto de inflación alta. Los partidos proponen soluciones distintas sobre su futuro: unos quieren que se queden de forma indefinida, otros que duren solo hasta que se cambie el impuesto que pagan las empresas por sus beneficios (el impuesto de sociedades), y otros que se estudie más adelante si se prorrogan._
 
-- `dejar-expirar`: Dejar que terminen en la fecha prevista y no sustituirlos por otros.
-- `prorroga-temporal`: Prorrogarlos solo por un tiempo, con ajustes, hasta una reforma fiscal.
-- `permanentes`: Convertirlos en impuestos permanentes, con las mismas condiciones.
-- `permanentes-mas-carga`: Convertirlos en impuestos permanentes y aumentar lo que pagan.
+- `permanentes`: Hacerlos permanentes, sin fecha de fin
+- `hasta-reforma`: Mantenerlos solo hasta que se apruebe una reforma del impuesto de sociedades
+- `evaluar-prorroga`: Analizar más adelante si se prorrogan o se modifican, sin decidirlo ahora
 
-Por qué: Las propuestas se dividen entre prorrogar o evaluar la prórroga de los gravámenes temporales (PSOE, Sumar, hasta la reforma de Sociedades), hacerlos permanentes (ERC, BNG, Bildu) y hacerlos permanentes aumentando la carga (Bildu). PNV propone tramitarlos como impuestos. La opción de dejarlos expirar cubre la alternativa a todas ellas: ninguna de las propuestas citadas la plantea.
+Por qué: ERC, Bildu y BNG proponen mantener de forma permanente los impuestos a banca y energéticas. Sumar los mantendría mientras se aprueba e implementa la reforma del impuesto de sociedades. El PSOE solo plantea evaluar su prórroga y ajustes.
 
-Cambios tras la revisión: Contexto neutral con ambos puntos de vista, respuestas de igual longitud y lenguaje llano, fusionadas las dos prórrogas en una y añadida la opción de permanentes con mayor carga para separar claramente las posturas.
+Cambios tras la revisión: Explico en el contexto qué es el impuesto de sociedades, quito el término técnico 'reforma de Sociedades' y reformulo la tercera opción como un análisis posterior sin decisión ahora, para distinguirla de las otras dos.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. El contexto es asimétrico (defensores: recaudación; críticos: solo dos sectores) y el abanico tiene tres opciones de mantener o aumentar frente a una de eliminar; 'prórroga con ajustes' es vaga.
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Contexto largo y algo técnico (impuesto de sociedades); la opción de analizar más adelante es poco comprometida.
 
 - `psoe-economia-3` (psoe): Evaluar la prórroga de los gravámenes temporales a banca y energéticas y del impuesto a las grandes fortunas
 - `sumar-economia-5` (sumar): Mantener los impuestos extraordinarios a empresas energéticas y financieras hasta completar la reforma del impuesto de sociedades.
 - `erc-economia-1` (erc): Convertir en permanentes los impuestos extraordinarios a banca y energéticas, transfiriendo el 50% a las comunidades autónomas
 - `bildu-economia-1` (bildu): Aumentar la carga impositiva y hacer permanentes los impuestos a la banca, energéticas y grandes fortunas, respetando la gestión de las haciendas forales
 - `bng-economia-5` (bng): Mantener los impuestos a banca, grandes energéticas y grandes fortunas, aumentando su progresividad y traspasando su gestión
-- `pnv-economia-2` (pnv): Tramitar como impuestos, y no como prestaciones patrimoniales no tributarias, los gravámenes extraordinarios a energéticas y banca, para poder concertarlos.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `economia-impuestos-grandes-fortunas` ✅ adoptada ✏️ reformulada (2)
+### `economia-impuesto-grandes-fortunas` ✅ adoptada ✏️ reformulada (2)
 
-**¿Qué cambios, si alguno, deberían hacerse en los impuestos que gravan el patrimonio y las herencias, incluido el de las grandes fortunas?**
+**¿Qué debería hacerse con el impuesto estatal a las grandes fortunas?**
 
-_En España existen impuestos sobre el patrimonio, sobre sucesiones y donaciones, y un impuesto específico a las grandes fortunas. Los partidos proponen tratamientos muy distintos para este conjunto de impuestos._
+_Es un impuesto que grava los patrimonios de mayor valor. Los programas plantean opciones distintas sobre su continuidad: eliminarlo, revisar caso por caso su prórroga o convertirlo en un impuesto estable._
 
-- `suprimir-todos`: Suprimir el impuesto a las grandes fortunas y también los de patrimonio, sucesiones y donaciones.
-- `suprimir-grandes-fortunas`: Suprimir solo el impuesto a las grandes fortunas y mantener los demás impuestos como están.
-- `mantener-con-ajustes`: Mantener el impuesto a las grandes fortunas con los ajustes que resulten de revisar su funcionamiento.
-- `permanente-tipos-altos`: Hacer permanente el impuesto a las grandes fortunas y subir sus tipos para los patrimonios más elevados.
+- `suprimir`: Suprimirlo y no sustituirlo por otro impuesto equivalente
+- `temporal`: Mantenerlo por un plazo limitado y decidir después si se prorroga
+- `permanente`: Convertirlo en un impuesto estable, sin fecha de finalización
 
-Por qué: PP propone eliminar el impuesto a las grandes fortunas, y Vox suprimir además Patrimonio, Sucesiones y Donaciones. PSOE plantea evaluar la prórroga y ajustes de los gravámenes, incluido el de grandes fortunas. Sumar, Bildu y BNG quieren el impuesto permanente; Sumar y BNG con mayor progresividad y tipos más altos.
+Por qué: PP propone eliminar el impuesto a las grandes fortunas y Vox suprimir Patrimonio, Sucesiones y Donaciones. PSOE solo plantea evaluar la prórroga de los gravámenes temporales. Sumar, Bildu y BNG lo quieren permanente.
 
-Cambios tras la revisión: Reformulo la pregunta de forma abierta, quito la premisa de que el impuesto sea temporal, elimino la jerga 'prórroga' y el mínimo estatal en sucesiones, y igualo la extensión de las respuestas manteniendo un solo eje.
+Cambios tras la revisión: Fusiono las dos opciones de supresión, que solo diferían en un añadido, y quito de la opción permanente el matiz de tipos más altos para que las tres respuestas tengan igual extensión y eje; reformulo el contexto sin afirmar el carácter temporal actual.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Mezcla tres impuestos en una pregunta y las respuestas solo cubren bien el de grandes fortunas; faltan posturas como suprimir sucesiones pero mantener patrimonio, o armonizar/subir patrimonio y sucesiones. 'Ajustes que resulten de revisar su funcionamiento' es vago y 'mantener' y 'permanente con tipos altos' no son simétricos (la última añade dos medidas); el abanico está sesgado hacia suprimir. Separar en preguntas distintas.
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. 'Grandes fortunas' ya es un término algo cargado; 'temporal' y 'permanente' son claras pero la temporal es poco nítida.
 
 - `pp-economia-2` (pp): Eliminar el impuesto a las grandes fortunas y simplificar el IRPF y el Impuesto sobre Sociedades para las pymes
 - `vox-economia-3` (vox): Suprimir los impuestos de Patrimonio, Sucesiones y Donaciones y plusvalías municipales
@@ -250,24 +249,22 @@ Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Mezcla tres impue
 - `bildu-economia-1` (bildu): Aumentar la carga impositiva y hacer permanentes los impuestos a la banca, energéticas y grandes fortunas, respetando la gestión de las haciendas forales
 - `bng-economia-5` (bng): Mantener los impuestos a banca, grandes energéticas y grandes fortunas, aumentando su progresividad y traspasando su gestión
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `economia-irpf-modelo` ✅ adoptada ✏️ reformulada (2)
+### `economia-irpf-modelo` ✅ adoptada
 
-**¿Cuál de estos cambios en el IRPF, el impuesto que pagan las personas según sus ingresos, debería tener prioridad?**
+**¿Cómo debería ser el IRPF (impuesto sobre la renta)?**
 
-_El IRPF se calcula sobre los ingresos anuales de cada persona. El porcentaje que se paga aumenta por escalones de renta y puede ser distinto si los ingresos vienen del trabajo o de inversiones y ahorros. Los partidos plantean cambios distintos._
+_Cambiar el IRPF afecta a cuánto paga cada contribuyente según sus ingresos y a la recaudación disponible para servicios públicos._
 
-- `porcentaje-unico`: Aplicar a casi todas las rentas un mismo porcentaje, en lugar de escalones de renta.
-- `actualizar-inflacion`: Actualizar los escalones de renta con la inflación, para que la subida de precios no eleve el pago.
-- `ayudas-familia`: Aumentar las deducciones para quienes tienen hijos o personas dependientes a su cargo.
-- `mas-rentas-altas`: Aumentar el porcentaje que pagan las rentas más altas y las procedentes de inversiones.
+- `tipo-unico`: Un tipo único bajo con tramos muy reducidos
+- `corregir-inflacion`: Mantener la estructura y corregir el efecto de la inflación en la tarifa
+- `incentivos-familias`: Mantener la estructura y mejorar las deducciones por hijos y dependencia
+- `mas-progresivo`: Subir los tipos a las rentas altas y del capital, y bajar la carga sobre el trabajo
 
-Por qué: Recoge cuatro enfoques sobre el IRPF: Vox propone un tipo único reducido (15% hasta 70.000 euros); el PP corrige el efecto de la inflación en la tarifa; el PSOE mejora los incentivos por hijo y dependencia; Sumar y ERC suben la tributación de las rentas altas y del capital, y el BNG grava más el capital y menos el trabajo.
+Por qué: Vox propone un tipo único del 15% hasta 70.000 euros. PP corrige la inflación en la tarifa. PSOE mejora incentivos familiares. Sumar, ERC y BNG proponen aumentar la tributación de rentas altas y del capital.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta y sin marco favorable (quito «sin subir impuestos» y «bajo»), dejo una sola medida por respuesta con extensión similar, separo inflación y familia con eje claro y simplifico términos técnicos.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan opciones evidentes (bajar el IRPF en general, dejarlo igual); las respuestas no son simétricas: 'actualizar con inflación' lleva justificación y 'mas-rentas-altas' mezcla rentas altas e inversiones; 'ayudas-familia' es de otro tipo (deducciones) que las demás, y la opción de porcentaje único sin matiz sobre quién gana o paga.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `vox-economia-1` (vox): Fijar el IRPF en un tipo único del 15% hasta 70.000 euros y del 25% por encima, con exención de 22.000 euros de rentas del trabajo
 - `pp-economia-1` (pp): Aprobar un alivio fiscal inmediato: corregir el efecto de la inflación en la tarifa del IRPF y reducir temporalmente el IVA de carne, pescados y conservas
@@ -276,75 +273,52 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan opciones e
 - `erc-economia-3` (erc): Subir los tipos a las rentas del capital y crear nuevos tramos para las rentas más altas
 - `bng-economia-2` (bng): Mayor progresividad del IRPF, gravando menos el trabajo y más el capital
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `economia-reglas-fiscales-deficit` ✏️ reformulada (2)
+### `economia-reglas-fiscales-deficit` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué límites, si alguno, debería tener el Estado al déficit y a la deuda públicos?**
+**¿Qué criterio debería seguir la política de déficit y deuda pública?**
 
-_El déficit es la diferencia entre lo que las administraciones gastan y lo que ingresan en un año; la deuda es el total acumulado que deben. En España existen reglas fiscales que fijan límites a ambos, y los partidos discrepan sobre su rigor y su diseño._
+_Los partidos discrepan sobre cuánto deben limitarse el déficit y la deuda y sobre qué margen debe quedar para la inversión pública._
 
-- `eliminar-deficit-deuda`: Fijar el objetivo de eliminar el déficit y la deuda, con presupuestos que lo persigan cada año.
-- `consolidar-deficit`: Mantener las reglas fiscales y reducir el déficit estructural sin subir los impuestos en general.
-- `reformar-reglas`: Reformar las reglas fiscales para que el límite de déficit varíe según cada administración y las inversiones previstas.
-- `sin-limites`: Eliminar las reglas fiscales y derogar la reforma constitucional que prioriza el pago de la deuda.
+- `eliminar-deficit`: Eliminar de forma progresiva el déficit y la deuda públicos, revisando todo el gasto
+- `consolidar`: Reducir el déficit estructural sin subir impuestos en general, aumentando los ingresos con la lucha contra el fraude
+- `flexibilizar`: Mantener los límites de déficit, pero con flexibilidad para la inversión pública, por ejemplo en transición ecológica
+- `rechazar-reglas`: Suprimir los límites de déficit y derogar la prioridad constitucional del pago de la deuda
 
-Por qué: Las propuestas se dividen según el papel de los límites: Vox plantea eliminar progresivamente déficit y deuda; el PSOE seguir reduciendo el déficit estructural sin subir impuestos en general; PNV y Sumar reformar la Ley de Estabilidad Presupuestaria (PNV, con sendas diferenciadas por administración y compatibles con la inversión); Bildu rechazar las reglas fiscales y derogar la reforma del artículo 135.
+Por qué: Vox plantea eliminar progresivamente déficit y deuda con presupuestos de base cero. PSOE propone reducir el déficit estructural y luchar contra el fraude sin subir impuestos en general. Sumar y PNV piden reformar o flexibilizar las reglas para permitir inversión. Bildu rechaza las reglas fiscales y propone derogar la reforma del artículo 135 de la Constitución.
 
-Cambios tras la revisión: Reescribo las respuestas para que cada una sea una postura distinta (eliminar deuda, consolidar déficit, reformar reglas, suprimirlas) con extensión y tono parejos, quitando formulaciones con carga y la jerga.
+Cambios tras la revisión: Pregunta abierta sin premisas, contexto neutral, y respuestas sin jerga ni vocabulario de bando, con un único eje (grado de límite al déficit) y diferencias concretas entre ellas.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Términos técnicos (déficit estructural, reglas fiscales, reforma constitucional) y respuestas desiguales: 'consolidar' añade 'sin subir impuestos' y 'reformar' añade 'inversiones'; las posturas extremas mezclan dos cosas (eliminar déficit y deuda / eliminar reglas y derogar reforma). Falta una opción de reducir déficit con subidas de impuestos o mantener reglas sin más; 'eliminar la deuda' es poco realista frente a otras.
+Nota: claridad 3, neutralidad 3, relevancia 4, respuestas bien. Jerga ('déficit estructural', 'prioridad constitucional'); respuestas largas y heterogéneas con varios asuntos; consolidar y eliminar se solapan.
 
 - `vox-economia-5` (vox): Elaborar presupuestos de base cero con eliminación progresiva del déficit y la deuda
 - `psoe-economia-2` (psoe): Consolidación fiscal reduciendo el déficit estructural y luchando contra el fraude, sin subir impuestos con carácter general
-- `pnv-economia-4` (pnv): Defender en Europa que el ajuste fiscal desde 2024 sea compatible con la inversión en transición ecológica y digital, excluyéndola del cómputo del gasto o dándole flexibilidad.
-- `pnv-economia-5` (pnv): Modificar la Ley de Estabilidad Presupuestaria para fijar sendas de déficit diferenciadas por administración, negociadas bilateralmente.
 - `sumar-economia-6` (sumar): Reformar la Ley de Estabilidad Presupuestaria, que consideran diseñada para institucionalizar la austeridad, para permitir inversión pública.
+- `pnv-economia-4` (pnv): Defender en Europa que el ajuste fiscal desde 2024 sea compatible con la inversión en transición ecológica y digital, excluyéndola del cómputo del gasto o dándole flexibilidad.
 - `bildu-economia-3` (bildu): Rechazar la vuelta de las reglas fiscales y cualquier austeridad que recorte servicios públicos
 - `bildu-economia-4` (bildu): Derogar la reforma del artículo 135 de la Constitución que prioriza el pago de la deuda
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Educación
 
-### `educacion-acceso-universidad` ✅ adoptada ✏️ reformulada (1)
-
-**¿Quién debería establecer y organizar la prueba de acceso a la universidad?**
-
-_La prueba de acceso a la universidad se organiza actualmente en cada comunidad autónoma. Los programas de los partidos proponen mantener esa organización, unificarla o combinar ambas._
-
-- `unica-estatal`: Una prueba única, con el mismo contenido y organización estatal en todo el territorio.
-- `comun-con-parte-autonomica`: Una prueba común en lo esencial, con una parte propia que fije cada comunidad.
-- `autonomica`: Una prueba que diseñe y organice cada comunidad con sus propias competencias.
-
-Por qué: PP y Vox proponen una prueba de acceso común o única para todo el territorio nacional; PNV defiende que se respete su modelo propio de EBAU y las competencias autonómicas en estas pruebas.
-
-Cambios tras la revisión: Pregunta y contexto reformulados en términos neutrales, eliminada la opción vacía de mantener el sistema, añadida una postura intermedia y hechas las tres respuestas distintas, excluyentes y de igual extensión.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Menor: el contexto dice 'mantener, unificar o combinar' pero la respuesta autonómica no menciona 'mantener'; 'competencias' es algo técnico. La opción intermedia es algo más larga/matizada. Tema de relevancia media.
-
-- `pp-educacion-5` (pp): Prueba de acceso a la universidad (EBAU) común para todo el territorio nacional
-- `vox-educacion-3` (vox): Prueba única de acceso a la Universidad y evaluaciones nacionales
-- `pnv-educacion-2` (pnv): Respetar el modelo vasco de EBAU y las competencias autonómicas en las pruebas de acceso a la universidad
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `educacion-competencias-contenidos` ✅ adoptada ✏️ reformulada (1)
+### `educacion-competencias-curriculo` ✅ adoptada ✏️ reformulada (1)
 
 **¿Cómo debería repartirse entre el Estado y las comunidades autónomas la decisión sobre los contenidos y el modelo educativo?**
 
-_Hoy las comunidades autónomas gestionan la educación y el Estado fija unas enseñanzas mínimas. Los partidos difieren en cuánto debe decidir cada nivel de gobierno._
+_Hoy las competencias en educación se reparten entre el Estado y las comunidades autónomas, y algunas comunidades tienen lengua propia además del castellano._
 
-- `estado-todo`: El Estado debería asumir todas las competencias educativas, con una única ley nacional.
-- `estado-comun`: El Estado debería fijar contenidos y evaluaciones comunes, y las comunidades gestionar el resto.
-- `ccaa-actual`: Se debería mantener el reparto actual, con las comunidades adaptando el modelo educativo.
-- `ccaa-exclusivas`: Las comunidades deberían tener competencias exclusivas para definir sus propios currículos.
+- `estado-todo`: El Estado debería recuperar las competencias y fijar una única ley y unos mismos contenidos para todo el país
+- `estado-comun`: El Estado debería fijar contenidos y evaluaciones comunes, y las comunidades limitarse a gestionar los centros
+- `ccaa-adaptar`: Las comunidades deberían poder adaptar el currículo estatal a su realidad dentro del reparto competencial actual
+- `ccaa-exclusivas`: Las comunidades con lengua propia deberían tener competencias exclusivas sobre su currículo y su modelo educativo
 
-Por qué: Vox propone devolver al Estado las competencias y aprobar una ley nacional con contenidos comunes; el PP plantea estándares nacionales de evaluación al final de cada etapa; el PNV pide respetar el reparto competencial y el modelo propio; ERC reclama competencias exclusivas sobre currículos y Bildu blindar su modelo curricular.
+Por qué: Vox plantea devolver al Estado las competencias y aprobar una ley nacional con contenidos comunes; PP propone estándares nacionales de evaluación al final de cada etapa; PNV pide respetar el reparto competencial y poder adaptar el perfil de salida; ERC reclama competencias exclusivas sobre currículos, Bildu blindar sus modelos curriculares y BNG leyes gallegas propias.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre el reparto, equilibro el contexto y unifico la redacción de las respuestas, quitando 'recuperando' y 'singularidad' y separando 'mantener el reparto actual' de 'competencias exclusivas' sin el criterio de lengua propia.
+Cambios tras la revisión: Reformulo la pregunta como abierta, añado contexto neutral y diferencio 'estado-comun' (comunidades solo gestionan) de 'ccaa-adaptar' (comunidades adaptan el currículo), igualando la extensión de las respuestas.
 
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. «ccaa-actual» y «estado-comun» se parecen (hoy ya hay enseñanzas mínimas comunes y evaluaciones), y «ccaa-actual» y «ccaa-exclusivas» también se pueden confundir; conviene precisar qué cambia en cada una. «Currículos» es algo técnico y el contexto es algo vago sobre el reparto actual.
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. 'Estado-todo' y 'estado-comun' se parecen algo; la última es más específica.
 
 - `vox-educacion-2` (vox): Devolver al Estado las competencias en Educación, previa consulta por el art. 92 CE
 - `vox-educacion-1` (vox): Aprobar una Ley Nacional de Educación con contenidos comunes
@@ -352,25 +326,26 @@ Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. «ccaa-actual» 
 - `pnv-educacion-1` (pnv): Respetar el reparto competencial en educación y el modelo educativo propio, incluido adaptar el perfil de salida del alumnado
 - `erc-educacion-2` (erc): Competencias exclusivas sobre currículos para Cataluña, País Valenciano y Baleares
 - `bildu-educacion-1` (bildu): Blindar los modelos educativos y curriculares propios y su carácter lingüístico frente a intromisiones
+- `bng-educacion-6` (bng): Leyes gallegas de educación, FP, enseñanzas artísticas y sistema universitario
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `educacion-concertada-papel` ✅ adoptada ✏️ reformulada (1)
+### `educacion-concertada` ✏️ reformulada (2)
 
-**¿Qué papel debería tener la financiación pública de los centros concertados en el sistema educativo?**
+**¿Qué papel debería tener la escuela concertada (privada con financiación pública) en el sistema educativo?**
 
-_Los centros concertados son de titularidad privada y reciben fondos públicos mediante conciertos con las administraciones educativas. Los partidos difieren en si esos conciertos deben suprimirse, limitarse, mantenerse o sustituirse por otras fórmulas de financiación._
+_Los centros concertados son de titularidad privada y reciben fondos públicos. Los partidos proponen soluciones distintas sobre su futuro y sobre cómo se financian y se elige centro._
 
-- `suprimir`: Suprimir gradualmente los conciertos, de modo que la financiación pública se dedique solo a centros públicos.
-- `complementaria`: Limitar los conciertos a lo necesario para completar la oferta pública y retirarlos a los centros que seleccionen al alumnado.
-- `mantener-actualizar`: Mantener los conciertos existentes y actualizar la financiación que reciben los centros concertados.
-- `cheque-eleccion`: Ampliar la elección de centro de las familias, con financiación pública vinculada al alumno, por ejemplo mediante cheque escolar.
+- `suprimir`: Suprimir progresivamente los conciertos y concentrar la financiación pública en una única red de centros públicos
+- `subsidiaria`: Limitar la concertada a un papel complementario de la pública y retirar conciertos a centros que seleccionen alumnado
+- `actualizar`: Mantener los conciertos como están y actualizar los fondos que reciben los centros concertados para sus costes
+- `libre-eleccion`: Ampliar la elección de centro de las familias con ayudas públicas, como un cheque escolar, para cualquier centro
 
-Por qué: BNG propone suprimir progresivamente los conciertos; Sumar, revisarlos para que la concertada sea subsidiaria de la pública y suprimir los que discriminen o seleccionen; PSOE, actualizar los módulos de los centros concertados para combatir la segregación; PP defiende la libertad de elegir entre centros públicos, privados o concertados, y Vox propone un cheque escolar para la libre elección de centro.
+Por qué: BNG propone suprimir progresivamente los conciertos; Sumar revisarlos para que la concertada sea subsidiaria de la pública y suprimir los que seleccionen al alumnado; PSOE actualizar los módulos y costes de los centros concertados; PP defiende la libertad de elección entre centros públicos, privados o concertados y Vox la blinda mediante un cheque escolar.
 
-Cambios tras la revisión: Reformulo la pregunta y el contexto sin premisas, fusiono la solapada 'subsidiaria'/'mantener-regular' en respuestas distintas (limitar vs. mantener), quito 'evitar la segregación' y 'oferta plural', y igualo longitud y tono.
+Cambios tras la revisión: Igualé la longitud y el tono de las cuatro respuestas, simplifiqué la de 'subsidiaria', separé 'actualizar' (mantener y actualizar fondos) de 'libre-eleccion' (elección familiar con ayudas como el cheque escolar) y neutralicé el contexto.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas bien. Las respuestas tienen longitud y matiz desiguales (la 2ª y la 4ª más largas, 'seleccionen al alumnado' es una premisa cargada; 'cheque escolar' es jerga); 'complementaria' y 'mantener-actualizar' podrían confundirse en parte; la respuesta 3 no recoge reducir o dejar la financiación como está sin actualizar.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las respuestas tienen longitudes y matices desiguales; 'subsidiaria' y 'actualizar' pueden confundirse en parte.
 
 - `bng-educacion-2` (bng): Suprimir progresivamente los conciertos educativos y vigilar la eliminación de los de centros que segregan por sexo
 - `sumar-educacion-2` (sumar): Revisar los conciertos para que la concertada sea subsidiaria de la pública, y suprimir los que discriminen o seleccionen al alumnado
@@ -378,302 +353,287 @@ Nota: claridad 3, neutralidad 3, relevancia 4, respuestas bien. Las respuestas t
 - `pp-educacion-3` (pp): Defender la libertad de los padres para elegir centro público, privado o concertado, ordinario o especial
 - `vox-educacion-5` (vox): Cheque escolar para libre elección de centro
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `educacion-religion-escuela` ✏️ reformulada (2)
+### `educacion-lengua-vehicular` ✏️ reformulada (2)
 
-**¿Qué lugar debería ocupar la enseñanza de la religión en los centros escolares?**
+**¿Qué criterio debería seguirse para el uso de las lenguas en la enseñanza en los territorios con lengua cooficial?**
 
-_Los programas difieren sobre si la religión debe formar parte de la enseñanza reglada. Algunos proponen sacarla del currículo y del horario lectivo obligatorios, y uno plantea anular los acuerdos que obligan a ofrecer religión católica._
+_En los territorios con lengua cooficial se debate qué lengua o lenguas se usan para enseñar y qué administración fija el modelo lingüístico de los centros._
 
-- `fuera-de-la-ensenanza-reglada`: No debería formar parte de la enseñanza reglada; su enseñanza correspondería a las familias y confesiones fuera del centro.
-- `actividad-aparte-en-el-centro`: Los centros podrían ofrecerla solo como actividad aparte, fuera del currículo y del horario lectivo obligatorios.
-- `oferta-obligatoria-en-reglada`: Los centros deberían seguir obligados a ofrecer religión católica dentro de la enseñanza reglada.
+- `lengua-propia`: Cada territorio debe fijar su propio modelo lingüístico, con la lengua cooficial como lengua principal de enseñanza.
+- `castellano-garantizado`: El Estado debe fijar un criterio común que garantice en todo el país la enseñanza en castellano.
 
-Por qué: Sumar propone que ninguna religión ni simbología religiosa forme parte del currículo ni del horario lectivo obligatorios; el BNG, que la religión no forme parte del currículo escolar; ERC, eliminar la religión confesional de la enseñanza reglada y anular los acuerdos que obligan a ofrecer religión católica. La división es entre sacar la religión de la enseñanza reglada y mantener la obligación de ofrecerla.
+Por qué: ERC y Junts defienden la inmersión lingüística y Bildu blindar los modelos educativos y lingüísticos propios frente a intromisiones; Vox propone que la inspección estatal actúe contra las autoridades educativas que impidan a los alumnos formarse en español.
 
-Cambios tras la revisión: Se concreta la pregunta, se retira del contexto la afirmación sobre la norma actual y se reformulan las respuestas para que sean más distintas entre sí, sin apoyar la opción de mantener la obligación en «la norma actual».
+Cambios tras la revisión: Se han reformulado ambas respuestas con la misma estructura y un vocabulario neutral, centradas en quién fija el modelo (territorio o Estado), y se ha quitado el lenguaje de castigo y control.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Falta la postura intermedia de religión optativa dentro del horario lectivo (situación actual) y otras confesiones; la opción 3 solo menciona la católica y mezcla 'obligados a ofrecer' con enseñanza reglada; el contexto destaca solo la anulación de acuerdos; las opciones 1 y 2 se solapan (ambas fuera del currículo).
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Redacción ligeramente favorable a cada lado con distinta formulación; la primera opción es más detallada.
+
+- `erc-educacion-1` (erc): Defender el modelo de inmersión lingüística y combatir la ofensiva contra el catalán en las escuelas
+- `junts-educacion-1` (junts): Defender la inmersión lingüística con el catalán como lengua vehicular
+- `bildu-educacion-1` (bildu): Blindar los modelos educativos y curriculares propios y su carácter lingüístico frente a intromisiones
+- `vox-educacion-4` (vox): Sancionar a las autoridades que impidan educar en español mediante inspección estatal
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `educacion-religion` ✏️ reformulada (1)
+
+**¿Qué lugar debería ocupar la religión confesional en la escuela?**
+
+_Hoy la religión confesional se ofrece en la enseñanza reglada en virtud de acuerdos con la Santa Sede. Cualquier cambio afectaría al currículo y al horario lectivo._
+
+- `fuera`: Sacar la religión confesional del currículo y del horario lectivo de la enseñanza reglada
+- `mantener`: Mantener la religión confesional en el currículo y el horario de la enseñanza reglada
+
+Por qué: Sumar, BNG y ERC proponen sacar la religión confesional del currículo, del horario obligatorio o de la enseñanza reglada, y BNG y ERC plantean además renegociar o anular los acuerdos con la Santa Sede. La alternativa es mantener la oferta actual.
+
+Cambios tras la revisión: Igualé la extensión y la estructura de las dos respuestas, quitando de la primera el añadido sobre los acuerdos con la Santa Sede, y precisé en la pregunta que se trata de religión confesional.
+
+Nota: claridad 5, neutralidad 4, relevancia 3, respuestas bien. El contexto menciona los acuerdos con la Santa Sede, dato que algo inclina hacia el cambio.
 
 - `sumar-educacion-4` (sumar): Educación laica: ninguna religión formará parte del currículo ni del horario obligatorios
 - `bng-educacion-3` (bng): Sacar la religión del currículo escolar y renegociar el concordato
 - `erc-educacion-8` (erc): Eliminar la religión confesional de la enseñanza reglada anulando los acuerdos con la Santa Sede
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Igualdad y feminismo
 
-### `igualdad-conciliacion-permisos` ✅ adoptada ✏️ reformulada (2)
+### `igualdad-delito-sexual-consentimiento` ✏️ reformulada (2) ❌ no apta
 
-**¿Qué medida debería tener prioridad para facilitar que se pueda compaginar el empleo con el cuidado de los hijos?**
+**¿Qué debería hacer el legislador con la ley conocida como «solo sí es sí», que regula los delitos sexuales?**
 
-_Las propuestas de los partidos se apoyan en herramientas distintas: permisos pagados con dinero público, ayudas a las empresas que facilitan reducir la jornada, normas sobre horarios e incentivos fiscales para contratar. La pregunta pide elegir la que debería ser prioritaria._
+_Los partidos discrepan sobre si esa norma debe seguir como base de la regulación de los delitos sexuales o ser sustituida, y sobre el papel del consentimiento y de las penas._
 
-- `permisos-remunerados`: Ampliar los permisos por nacimiento y cuidado de hijos, pagados con fondos públicos.
-- `ayudas-empresas-reduccion-jornada`: Rebajar las cuotas a la Seguridad Social de las empresas cuyos empleados reduzcan jornada por cuidado.
-- `ley-flexibilidad-horaria`: Aprobar una ley que fije medidas de flexibilidad horaria y corresponsabilidad en las empresas.
-- `incentivo-contratar-madres`: Dar deducciones fiscales a las empresas que contraten a madres.
+- `derogar-y-endurecer`: Derogarla y aumentar las penas a los condenados por violación y otros delitos sexuales
+- `consentimiento-central`: Mantener la falta de consentimiento como elemento que define el delito sexual y reforzar la asistencia jurídica gratuita y la especialización judicial
 
-Por qué: PSOE amplía la prestación por nacimiento y cuidado hasta 20 semanas y Sumar propone remunerar y ampliar el permiso parental, ambos con financiación pública. Junts plantea bonificaciones del 50% en cotizaciones a empresas con empleados en reducción de jornada y una ley de corresponsabilidad con flexibilidad horaria. Vox propone deducciones por contratar madres.
+Por qué: Vox propone derogar la ley del solo sí es sí y aumentar las penas a violadores; PNV y BNG defienden que el consentimiento sea el elemento central que determine el delito sexual (PNV añade asistencia jurídica gratuita y especialización judicial).
 
-Cambios tras la revisión: Pregunta abierta sobre la medida prioritaria, contexto alineado con las respuestas, lenguaje técnico simplificado y la opción de la ley limitada a una sola postura (fijar flexibilidad), sin la mezcla «obligue o impulse».
+Cambios tras la revisión: Reformulo la pregunta en torno a una única decisión (qué hacer con la ley), explico el nombre coloquial y convierto las respuestas en alternativas excluyentes con la misma estructura y extensión.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Las respuestas no cubren posturas como no intervenir/dejarlo al mercado o ayudas directas a familias (guarderías, cheques); la última (deducciones por contratar madres) es más específica y se aparta de la medida de conciliación, y el contexto menciona 'incentivos fiscales para contratar' que encaja solo con ella; la formulación de las opciones difiere en longitud y detalle (la 2 es mucho más técnica, 'cuotas a la Seguridad Social'); falta opción de corresponsabilidad de padres (permisos iguales e intransferibles) como diferenciada de la ley genérica.
+Nota: claridad 3, neutralidad 2, relevancia 4, respuestas mal. Las respuestas mezclan dos asuntos (derogar y endurecer penas vs. consentimiento y asistencia jurídica); no son simétricas ni excluyentes y la segunda es mucho más larga y matizada.
 
-- `psoe-igualdad-2` (psoe): Ampliar la prestación por nacimiento y cuidado hasta 20 semanas
-- `sumar-igualdad-3` (sumar): Remunerar y ampliar a diez semanas el permiso parental hasta los 12 años y ampliar a 32 semanas la baja para familias monomarentales
-- `junts-igualdad-5` (junts): Reducciones de jornada como derecho intransferible de ambos progenitores y bonificación del 50 % en cotizaciones a empresas que lo faciliten
-- `junts-igualdad-4` (junts): Ley de corresponsabilidad y conciliación con medidas para las empresas y flexibilidad horaria
-- `vox-igualdad-3` (vox): Combatir la brecha maternal con deducciones por contratar madres
+- `vox-igualdad-5` (vox): Derogar la ley del solo sí es sí y aumentar penas a violadores
+- `pnv-igualdad-6` (pnv): Definir el delito sexual por la falta de consentimiento y reforzar asistencia jurídica gratuita y especialización judicial para víctimas de violencias sexuales
+- `bng-igualdad-2` (bng): Reformar la legislación sobre violencia sexual para que el consentimiento sea el elemento central
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `igualdad-juzgados-violencia` ✅ adoptada ✏️ reformulada (2)
+### `igualdad-juzgados-violencia` ✅ adoptada
 
-**¿Qué debería hacerse con los juzgados de violencia sobre la mujer?**
+**¿Qué debería pasar con los juzgados especializados en violencia sobre la mujer?**
 
-_En España existen juzgados especializados en violencia sobre la mujer. Los programas electorales proponen desde suprimirlos hasta extender su presencia por el territorio o ampliar los delitos que juzgan._
+_Existen juzgados especializados que tratan los casos de violencia sobre la mujer. Se plantea ampliarlos, extender sus competencias o suprimirlos._
 
-- `suprimir`: Suprimirlos, de modo que los juzgados ordinarios se encarguen de estos casos.
-- `mantener`: Mantenerlos como están, con las competencias y la implantación territorial actuales.
-- `extender-territorio`: Extender su implantación a más lugares del territorio, sin cambiar los delitos que juzgan.
-- `ampliar-competencias`: Ampliar los delitos que juzgan, como los sexuales, y especializar a sus jueces y fiscales.
+- `eliminar`: Eliminarlos y que los casos los vean los juzgados ordinarios
+- `mantener-competencias`: Mantenerlos con las competencias actuales
+- `ampliar-competencias`: Ampliar sus competencias a otros delitos, como los sexuales
+- `ampliar-territorio`: Crear más juzgados exclusivos repartidos por el territorio
 
-Por qué: Vox propone eliminar los Juzgados de Violencia sobre la Mujer. PSOE propone juzgados especializados en todo el territorio y BNG crear juzgados exclusivos en varias ciudades gallegas. PP quiere atribuirles los delitos del Convenio de Estambul, ERC convertirlos en juzgados de violencias machistas en todos los ámbitos y PNV especializar a fiscales y jueces en violencia sexual dentro de ellos.
+Por qué: Vox propone eliminar los juzgados; PP, ERC y PNV quieren ampliar sus competencias (Convenio de Estambul, violencias sexuales); BNG y PSOE proponen más juzgados especializados en el territorio.
 
-Cambios tras la revisión: Añado la opción de mantener el sistema actual, separo extender el territorio de ampliar competencias con una diferencia concreta y igualo la extensión y el tono de las cuatro respuestas.
-
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Las dos últimas respuestas se pueden combinar (extender territorio y ampliar delitos) y la última es más larga y detallada (añade 'como los sexuales' y 'especializar jueces y fiscales'); conviene igualar longitud y aclarar que son opciones alternativas.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `vox-igualdad-4` (vox): Eliminar los Juzgados de Violencia sobre la Mujer
-- `psoe-igualdad-4` (psoe): Renovar y blindar el Pacto de Estado contra la Violencia de Género, con juzgados especializados y cribado universal en atención primaria
-- `bng-igualdad-1` (bng): Crear juzgados exclusivos de violencia machista, incluidos los delitos sexuales, en Lugo, Ourense, Compostela, Ferrol y Pontevedra
 - `pp-igualdad-5` (pp): Atribuir a los Juzgados de Violencia sobre la Mujer todos los delitos del Convenio de Estambul
 - `erc-igualdad-2` (erc): Convertir los juzgados de violencia sobre la mujer en juzgados de violencias machistas, con formación especializada obligatoria
 - `pnv-igualdad-7` (pnv): Especializar fiscalía y jueces en violencia sexual en los juzgados de violencia sobre la mujer
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `igualdad-ley-violencia-genero` ✅ adoptada ✏️ reformulada (1)
-
-**¿Qué debería hacerse con la actual ley integral contra la violencia de género, que se centra en la violencia ejercida contra las mujeres por sus parejas o exparejas?**
-
-_La ley vigente regula la violencia contra las mujeres en el ámbito de la pareja. Los partidos proponen mantenerla con el Pacto de Estado, ampliar su alcance o derogarla._
-
-- `mantener-actualizar`: Mantener la ley actual y desarrollarla con el Pacto de Estado, evaluando y actualizando sus medidas.
-- `ampliar-todas-formas`: Ampliar la ley para que cubra todas las formas de violencia contra las mujeres, dentro y fuera de la pareja.
-- `derogar-norma-general`: Derogar la ley y proteger a todas las víctimas de violencia en el hogar con una norma común, sin distinguir por sexo.
-- `derogar-sin-sustituto`: Derogar la ley y aplicar solo el Código Penal general, sin una norma específica para este tipo de violencia.
-
-Por qué: Vox propone derogar la Ley Integral y proteger a todas las víctimas de violencia doméstica; ERC y Sumar quieren ampliarla a todas las formas de violencia machista según el Convenio de Estambul; PP, PNV y PSOE apuestan por cumplir, actualizar o renovar el Pacto de Estado.
-
-Cambios tras la revisión: Elimino la respuesta que no era postura sobre la ley, separo mantener de ampliar, añado derogar sin sustituto, igualo la extensión y uso un vocabulario más neutral en pregunta y contexto.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La primera respuesta es más larga y matizada (Pacto de Estado, evaluar y actualizar) y 'sin distinguir por sexo' / 'sin norma específica' tienen carga; falta opción de mantener sin cambios o de ampliar a otros supuestos distintos. 'Pacto de Estado' puede no ser claro para todos. Equilibrar longitud y formulación.
-
-- `vox-igualdad-1` (vox): Derogar la Ley Integral de Violencia de Género y proteger a todas las víctimas de violencia doméstica
-- `erc-igualdad-1` (erc): Ampliar la ley integral de violencia de género para cubrir prevención y reparación de todas las formas y ámbitos de violencia contra las mujeres, según el Convenio de Estambul
-- `sumar-igualdad-4` (sumar): Blindar el Pacto de Estado contra la Violencia de Género con estabilidad presupuestaria y ampliar el marco normativo a todas las formas de violencia machista según el Convenio de Estambul
-- `pp-igualdad-1` (pp): Cumplir y actualizar el Pacto de Estado contra la violencia de género, evaluando cada una de sus medidas
-- `pnv-igualdad-1` (pnv): Garantizar recursos suficientes para combatir la violencia machista y cumplir íntegramente el Pacto de Estado contra la Violencia de Género
+- `bng-igualdad-1` (bng): Crear juzgados exclusivos de violencia machista, incluidos los delitos sexuales, en Lugo, Ourense, Compostela, Ferrol y Pontevedra
 - `psoe-igualdad-4` (psoe): Renovar y blindar el Pacto de Estado contra la Violencia de Género, con juzgados especializados y cribado universal en atención primaria
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `igualdad-prostitucion-gestacion` ✏️ reformulada (2)
+### `igualdad-ley-violencia-genero` ✅ adoptada
 
-**¿Sobre qué debería centrar el Estado su actuación en materia de prostitución y trata con fines de explotación sexual?**
+**¿Qué haría con la ley que regula específicamente la violencia de género?**
 
-_Los programas electorales proponen centrar la actuación en ámbitos distintos: la prostitución en su conjunto, la trata con fines de explotación sexual o la trata de personas en cualquiera de sus formas._
+_Actualmente la ley protege específicamente a las mujeres víctimas de violencia por parte de sus parejas. Hay quien propone ampliarla a otras violencias y quien propone sustituirla por un marco general._
 
-- `prostitucion-conjunto`: En la prostitución en su conjunto: sancionar a proxenetas y a quienes pagan, sin castigar a las mujeres, y ofrecerles apoyo para salir.
-- `trata-sexual`: En la trata con fines sexuales: una ley específica que persiga a los proxenetas y dé a las víctimas un estatuto de protección.
-- `trata-todas-formas`: En la trata de personas en todas sus formas: una ley integral que las aborde por igual, sin limitarse a la explotación sexual.
+- `mantener`: Mantenerla y cumplir las medidas del Pacto de Estado vigente
+- `ampliar`: Ampliarla para cubrir todas las formas de violencia contra las mujeres
+- `derogar`: Derogarla y proteger por igual a todas las víctimas de violencia doméstica
 
-Por qué: Las propuestas difieren en el ámbito de actuación: BNG plantea abolir la prostitución castigando al proxeneta y al prostituidor, sin criminalizar a las mujeres y con una red de apoyo para salir; PP propone una ley orgánica contra la trata con fines de explotación sexual, con estatuto de protección de las víctimas y persecución de proxenetas; Sumar propone una ley integral que cubra todas y cada una de las formas de trata.
+Por qué: Vox propone derogar la ley integral y proteger a todas las víctimas de violencia doméstica; ERC y Sumar quieren ampliarla a todas las violencias machistas; PP, PSOE y PNV apuestan por cumplir o renovar el Pacto de Estado.
 
-Cambios tras la revisión: Reformulé la pregunta y el contexto con un único eje (dónde centrar la actuación), igualé la extensión de las respuestas y separé la opción de trata sexual de la de trata en todas sus formas para que no se solapen; no añadí posturas de regulación o no intervención porque ninguna propuesta del pack las recoge.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. La pregunta mezcla prostitución y trata, y las opciones no son mutuamente excluyentes ni cubren el abanico: falta la regulación/legalización de la prostitución voluntaria como trabajo, y la primera opción (modelo abolicionista) incluye detalles (sancionar a quienes pagan, apoyo) que la hacen más larga y concreta que las demás; faltan también 'no cambiar nada'. Jerga como 'estatuto de protección' y 'ley integral' poco clara; la 2 y la 3 se parecen (ambas ley contra la trata) y se confunden por el alcance.
+- `pp-igualdad-1` (pp): Cumplir y actualizar el Pacto de Estado contra la violencia de género, evaluando cada una de sus medidas
+- `psoe-igualdad-4` (psoe): Renovar y blindar el Pacto de Estado contra la Violencia de Género, con juzgados especializados y cribado universal en atención primaria
+- `sumar-igualdad-4` (sumar): Blindar el Pacto de Estado contra la Violencia de Género con estabilidad presupuestaria y ampliar el marco normativo a todas las formas de violencia machista según el Convenio de Estambul
+- `erc-igualdad-1` (erc): Ampliar la ley integral de violencia de género para cubrir prevención y reparación de todas las formas y ámbitos de violencia contra las mujeres, según el Convenio de Estambul
+- `vox-igualdad-1` (vox): Derogar la Ley Integral de Violencia de Género y proteger a todas las víctimas de violencia doméstica
+- `pnv-igualdad-1` (pnv): Garantizar recursos suficientes para combatir la violencia machista y cumplir íntegramente el Pacto de Estado contra la Violencia de Género
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `igualdad-prostitucion-subrogada` ✅ adoptada ✏️ reformulada (2)
+
+**¿Qué enfoque debería adoptar el Estado ante la prostitución y la trata con fines de explotación sexual?**
+
+_Las propuestas de los partidos difieren en si la actuación pública debe dirigirse a toda la prostitución o centrarse en la trata y la explotación sexual._
+
+- `abolir`: Prohibir la prostitución en su conjunto, sancionando a quienes la organizan y a los clientes, pero no a las mujeres que la ejercen
+- `trata`: Limitar la actuación a la trata y la explotación sexual, con leyes específicas y apoyo a las víctimas, sin prohibir la prostitución en su conjunto
+
+Por qué: El BNG propone abolir la prostitución castigando al proxeneta y al prostituidor, sin criminalizar a las mujeres. PP y Sumar plantean leyes integrales contra la trata (con fines de explotación sexual en el caso del PP) y ERC un fondo de indemnización para víctimas de trata y explotación sexual. Ninguna propuesta del pack aborda regularizar la prostitución.
+
+Cambios tras la revisión: Igualo la extensión y el tono de las dos respuestas, sustituyo 'proxenetas' y 'quienes pagan' por términos descriptivos y aclaro que la segunda opción no prohíbe ni regula la prostitución en su conjunto.
+
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La opción abolicionista incluye matiz (no sancionar a las mujeres) más largo que la otra; falta la postura regulacionista, aunque se respalde solo en propuestas existentes.
 
 - `bng-igualdad-6` (bng): Abolición de la prostitución castigando al proxeneta y al prostituidor, sin criminalizar a las mujeres, con red de apoyo para salir
 - `pp-igualdad-3` (pp): Aprobar una ley orgánica integral contra la trata con fines de explotación sexual, con estatuto de protección de las víctimas y persecución de proxenetas
 - `sumar-igualdad-5` (sumar): Tramitar una ley integral contra la trata de personas
+- `erc-igualdad-4` (erc): Crear un fondo de indemnización para víctimas de trata y explotación sexual
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Inmigración
 
-### `inmigracion-cie-internamiento` ✅ adoptada ✏️ reformulada (2)
+### `inmigracion-ayudas-empadronamiento` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué debería hacerse con los centros de internamiento de extranjeros (CIE), donde se aloja a personas extranjeras sin permiso de residencia mientras se tramita su expulsión?**
+**¿Qué papel debería tener la situación administrativa de una persona migrante para acceder a las ayudas sociales y a los servicios públicos?**
 
-_Los CIE son centros donde, por decisión judicial, se retiene a personas extranjeras sin permiso de residencia durante un máximo de tiempo fijado por ley, mientras se tramita su expulsión de España._
+_Los programas discrepan sobre si el acceso a ayudas y servicios públicos, como la sanidad, debe depender de la residencia legal o debe garantizarse también a quienes están en situación irregular, y sobre qué papel debe tener el empadronamiento._
 
-- `cerrar-cie`: Cerrarlos todos y no crear otros centros que los sustituyan.
-- `reformar-cie`: Mantenerlos, pero reformando sus normas y evitando el internamiento cuando exista otra opción.
-- `mantener-cie`: Mantenerlos como parte del sistema de retorno y acelerar la ejecución de las expulsiones.
+- `residencia-legal`: El acceso debe depender de la residencia legal, y el empadronamiento por sí solo no debe darlo
+- `sin-condicion-administrativa`: El acceso debe garantizarse a todas las personas migrantes, con independencia de su situación administrativa
 
-Por qué: Sumar, ERC y el BNG proponen cerrar los CIE, y el BNG añade acabar con las deportaciones. El PNV propone alternativas a la privación de libertad en los CIE y reformar su reglamento. El PP propone agilizar el cumplimiento de retornos y expulsiones, lo que apunta a mantener el sistema de retorno.
+Por qué: Vox vincula las ayudas a la residencia legal y propone impedir el empadronamiento de inmigrantes ilegales. Sumar propone acceso universal a la sanidad eliminando barreras para personas en situación irregular. BNG y Bildu proponen reformas legales para garantizar derechos y acceso a servicios públicos a la población migrante.
 
-Cambios tras la revisión: Centrado todas las respuestas en qué hacer con los CIE (cerrar, reformar o mantener), eliminando la opción de expulsión inmediata que cambiaba de asunto, igualando su extensión, simplificando el vocabulario y retirando de la introducción la referencia a posturas de partidos.
+Cambios tras la revisión: Reformulo la pregunta y el contexto de forma neutral y abierta, me ciño al eje de la situación administrativa y fusiono las opciones solapadas en dos posturas excluyentes que recogen las propuestas.
 
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La respuesta de reformar es más larga y matizada que las otras; la de mantener añade 'acelerar expulsiones' (doble propuesta). Las siglas CIE y 'internamiento' son algo técnicas.
+Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. El contexto y la pregunta mezclan ayudas sociales y sanidad; la opción de residencia legal añade la cláusula sobre el empadronamiento, asimétrica.
 
-- `sumar-inmigracion-2` (sumar): Cerrar los Centros de Internamiento de Extranjeros
-- `erc-inmigracion-3` (erc): Cerrar los Centros de Internamiento de Extranjeros (CIE)
-- `bng-inmigracion-2` (bng): Cerrar los CIE y acabar con las deportaciones
-- `pnv-inmigracion-4` (pnv): Alternativas a la privación de libertad en los CIE y reforma de su reglamento
-- `pp-inmigracion-1` (pp): Agilizar retornos y expulsiones de inmigrantes irregulares mediante acuerdos con países de origen o tránsito
+- `vox-inmigracion-4` (vox): Ayudas sociales vinculadas a la residencia legal
+- `vox-inmigracion-11` (vox): Impedir el empadronamiento de inmigrantes ilegales
+- `sumar-inmigracion-7` (sumar): Acceso universal a la sanidad para migrantes en situación irregular y solicitantes de asilo
+- `bng-inmigracion-1` (bng): Reformas legales para garantizar derechos de la población migrante y facilitar la regularización
+- `bildu-inmigracion-1` (bildu): Derogar la Ley de Extranjería y sustituirla por una que garantice derechos y acceso a servicios públicos
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `inmigracion-control-fronteras` ✅ adoptada ✏️ reformulada (2)
+### `inmigracion-control-fronteras` ✅ adoptada
 
-**¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?**
+**¿Cómo debería actuar España ante las entradas irregulares por la frontera?**
 
-_Los programas de los partidos difieren en cómo gestionar la frontera: unos proponen reforzar el control y las expulsiones, otros reformar el rechazo en frontera y otros cambiar los acuerdos con terceros países._
+_Las medidas de control más duras buscan disuadir las llegadas, pero plantean dudas sobre derechos y rescates. Otras opciones priorizan la protección de quien llega._
 
-- `control-militar`: Reforzar la frontera con medios militares y navales, y expulsar de inmediato a quienes hayan entrado de forma irregular.
-- `control-y-retornos`: Reforzar la inspección y los sistemas de control fronterizo europeos, y agilizar los retornos mediante acuerdos con países de origen o tránsito.
-- `rechazo-con-registro`: Mantener el control y los acuerdos con otros países, y reformar la ley para que cada rechazo en frontera quede registrado y se pueda comprobar que respeta los tratados.
-- `fin-rechazos-sumarios`: Prohibir los rechazos inmediatos en frontera sin examinar cada caso, y poner fin a los acuerdos para que otros países contengan la migración.
+- `militarizar`: Desplegar al ejército y hacer un bloqueo naval para impedir las llegadas
+- `reforzar-inspeccion`: Reforzar la inspección fronteriza con más personal y sistemas europeos de registro
+- `prohibir-devoluciones`: Prohibir las devoluciones en caliente y cumplir siempre el deber de rescate y desembarco
+- `fin-externalizacion`: Acabar con los acuerdos que trasladan el control fronterizo a países vecinos y abrir vías seguras de llegada
 
-Por qué: Vox propone un bloqueo naval, despliegue militar y expulsión inmediata. El PP plantea potenciar la inspección fronteriza, aplicar sistemas europeos y agilizar retornos mediante acuerdos. El PNV propone reformar la legislación de extranjería para dar trazabilidad al cumplimiento de los tratados en el rechazo en frontera. Sumar, ERC y Bildu piden acabar con las devoluciones en caliente, y ERC añade poner fin a los acuerdos de externalización de fronteras.
+Por qué: Vox propone bloqueo naval y despliegue militar; PP, reforzar la inspección fronteriza; Sumar, ERC, Junts, Bildu y BNG piden acabar con las devoluciones en caliente; ERC pide acabar con la externalización.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta y reescribo las cuatro respuestas con el mismo formato y extensión, sin jerga ('devoluciones en caliente') y con la opción del PNV explicada con claridad y distinta de la del PP.
-
-Nota: claridad 3, neutralidad 3, relevancia 5, respuestas mal. Respuestas con formulaciones técnicas (rechazo en frontera, tratados, terceros países) y desiguales: las dos intermedias son más largas y matizadas que los extremos; 'medios militares' y 'expulsar de inmediato' suenan más duros y 'fin de acuerdos' es una postura combinada. Faltan posturas como regularización/vías legales o más acogida, y las respuestas mezclan varias medidas (control y retornos vs. registro y acuerdos) que se solapan, por lo que control-y-retornos y rechazo-con-registro se confunden (ambos mantienen control y acuerdos).
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `vox-inmigracion-5` (vox): Bloqueo naval contra la llegada masiva
 - `vox-inmigracion-7` (vox): Despliegue militar en Ceuta, Melilla y Canarias
-- `vox-inmigracion-2` (vox): Expulsión inmediata de quienes accedan ilegalmente
 - `pp-inmigracion-2` (pp): Potenciar la inspección fronteriza, aplicar los sistemas europeos EES y ETIAS y coordinarse con Frontex
-- `pp-inmigracion-1` (pp): Agilizar retornos y expulsiones de inmigrantes irregulares mediante acuerdos con países de origen o tránsito
-- `pnv-inmigracion-3` (pnv): Reformar la legislación de extranjería para dar trazabilidad al cumplimiento de tratados en el rechazo en frontera
 - `sumar-inmigracion-3` (sumar): Tipificar la devolución sumaria en frontera y eliminar la disposición de la Ley de Extranjería que la legitima
 - `erc-inmigracion-4` (erc): Acabar con las devoluciones en caliente y las expulsiones colectivas en Ceuta y Melilla
+- `junts-inmigracion-2` (junts): Eliminar las devoluciones en caliente
+- `junts-inmigracion-5` (junts): Cumplir el derecho del mar en los rescates
 - `erc-inmigracion-5` (erc): Poner fin a los acuerdos de externalización de fronteras
 - `bildu-inmigracion-3` (bildu): Poner fin a las devoluciones en caliente
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `inmigracion-irregulares-situacion` ✅ adoptada ✏️ reformulada (1)
+
+**¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?**
+
+_Las propuestas de los partidos difieren en si debe abrirse algún camino para obtener la residencia legal, a quién se aplicaría y qué papel deben tener los retornos y las expulsiones._
+
+- `regularizar-todas`: Crear un procedimiento de regularización abierto a todas, sin exigir contrato de trabajo
+- `regularizar-contrato`: Regularizar a quienes tengan contrato de trabajo, sin otros trámites previos
+- `retornos-delitos`: Agilizar las órdenes de retorno ya dictadas y la expulsión de quienes hayan delinquido
+- `expulsar-todas`: Expulsar a todas y suprimir las vías de regularización por permanencia en España
+
+Por qué: Sumar propone una regularización permanente, ERC una extraordinaria y BNG facilitar la regularización; el PNV plantea que quien tenga contrato de trabajo no pase por el arraigo; el PP quiere agilizar retornos y expulsiones de quienes delincan; Vox propone expulsar a quienes accedan ilegalmente y suprimir el arraigo.
+
+Cambios tras la revisión: Formulé contexto y pregunta de forma neutral, expliqué el arraigo sin tecnicismos y separé las respuestas por alcance (todas, con contrato, retorno y expulsión por delito, expulsión total) para que no se solapen.
+
+Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. Regularizar a todas y a quienes tengan contrato se parecen un poco; 'retornos-delitos' y 'expulsar-todas' difieren en alcance pero el votante puede dudar. Formulación 'a todas' ambigua en género y alcance.
+
+- `sumar-inmigracion-1` (sumar): Reformar la LOEX para introducir un procedimiento de regularización permanente
+- `erc-inmigracion-2` (erc): Regularización extraordinaria de personas en situación irregular según la ILP Regularització Ja
+- `bng-inmigracion-1` (bng): Reformas legales para garantizar derechos de la población migrante y facilitar la regularización
+- `pnv-inmigracion-6` (pnv): Migración legal, segura y ordenada; sin arraigo para quienes tengan contrato de trabajo
+- `pp-inmigracion-1` (pp): Agilizar retornos y expulsiones de inmigrantes irregulares mediante acuerdos con países de origen o tránsito
+- `vox-inmigracion-2` (vox): Expulsión inmediata de quienes accedan ilegalmente
+- `vox-inmigracion-3` (vox): Suprimir el arraigo y las pasarelas rápidas de nacionalidad
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ### `inmigracion-menores-no-acompanados` ✏️ reformulada (2)
 
-**¿Qué debería ocurrir con los menores extranjeros que llegan solos a España?**
+**¿Qué debería ocurrir con los menores extranjeros que llegan a España sin familia?**
 
-_Estos menores quedan bajo la tutela de las administraciones públicas. Las posturas difieren en si deben volver a su país o permanecer en España y, en ese caso, en qué situación quedan al cumplir 18 años._
+_Los menores extranjeros no acompañados quedan bajo la tutela de las administraciones públicas. Los partidos proponen soluciones distintas sobre si deben permanecer en España y sobre qué ocurre con ellos después._
 
-- `retorno`: Que regresen a sus países de origen con sus familias, sin excepciones.
-- `permanencia-inclusion`: Que permanezcan en España con protección pública e inclusión social, sin una vía específica a la residencia al cumplir 18.
-- `permanencia-residencia`: Que permanezcan en España con protección pública y reciban permiso de residencia y de trabajo al cumplir 18.
+- `repatriar`: Deben volver de inmediato a sus países de origen con sus familias
+- `acoger-proteccion`: Deben quedarse en España con un plan estatal de protección e inclusión
+- `acoger-residencia`: Deben quedarse en España con acceso a residencia y trabajo al cumplir 18 años
 
-Por qué: Vox propone repatriar a todos los menores extranjeros no acompañados con sus padres de forma inmediata. El PP propone una estrategia nacional de protección e inclusión social de estos menores. Sumar propone un pacto de Estado que impulse su acceso al permiso de residencia y de trabajo.
+Por qué: Vox propone repatriar de forma inmediata a todos los menores extranjeros no acompañados con sus padres. El PP plantea una estrategia nacional de protección e inclusión social de estos menores. Sumar propone un pacto de Estado para su acogida que impulse el acceso al permiso de residencia y de trabajo.
 
-Cambios tras la revisión: Acorto el contexto y lo hago neutral, igualo la extensión y el tono de las respuestas, y separo las dos de permanencia por un criterio concreto y excluyente (si hay o no vía específica a la residencia al cumplir 18).
+Cambios tras la revisión: He centrado la pregunta en un solo eje (qué ocurre con los menores), he quitado la determinación de edad de las respuestas para evitar mezclar asuntos y he igualado la extensión y el tono de las tres opciones, separando la protección durante la minoría de edad del acceso a residencia y trabajo a los 18 años.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan posturas intermedias (retorno caso por caso según interés del menor, o reparto entre CCAA); 'sin excepciones' endurece la primera opción mientras las otras dos son más largas y matizadas; las dos de permanencia mezclan el asunto con la situación a los 18 años.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. 'acoger-proteccion' y 'acoger-residencia' son parecidas (ambas quedarse); 'volver de inmediato con sus familias' es redacción cargada y presupone familia localizable.
 
 - `vox-inmigracion-6` (vox): Repatriar a los menores extranjeros no acompañados y cerrar los centros de MENA
 - `pp-inmigracion-5` (pp): Estrategia nacional de protección e inclusión de menores migrantes no acompañados y reforma de la determinación de edad
 - `sumar-inmigracion-5` (sumar): Pacto de Estado para menores migrantes no acompañados, con acceso a residencia y trabajo al alcanzar la mayoría de edad, y revisión de las pruebas de determinación de edad
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `inmigracion-regularizacion-irregulares` ✅ adoptada ✏️ reformulada (2)
-
-**¿Qué debería hacer España con las personas extranjeras que ya viven en el país sin autorización de residencia?**
-
-_Las propuestas de los partidos difieren en si estas personas deben poder obtener un permiso de residencia, con qué condiciones, o si debe priorizarse su salida del país._
-
-- `regularizacion-permanente`: Crear un procedimiento abierto de forma permanente para que cualquiera en esta situación pueda pedir el permiso de residencia.
-- `regularizacion-extraordinaria`: Hacer una regularización extraordinaria y única de las personas que ya están en España, sin mantener después un procedimiento permanente.
-- `permiso-con-contrato`: Dar el permiso de residencia a quienes tengan un contrato de trabajo, sin otros trámites previos.
-- `retorno-agil`: Mantener la exigencia de salir del país y agilizar los retornos, con expulsión de quienes hayan cometido un delito.
-- `expulsion-general`: Cerrar las vías para obtener permiso por vivir en el país y expulsar a todas las personas en situación irregular.
-
-Por qué: Sumar propone un procedimiento de regularización permanente y ERC una regularización extraordinaria según una iniciativa legislativa popular. El PNV propone que quien tenga contrato de trabajo no pase por el arraigo. El PP propone agilizar retornos y expulsiones de irregulares. Vox quiere suprimir el arraigo y expulsar de inmediato a quienes accedan ilegalmente.
-
-Cambios tras la revisión: Elimino la jerga (arraigo), separo regularización permanente y extraordinaria, quito la opción de mera gestión sin propuesta clara y equilibro la longitud y el tono de las cinco respuestas.
-
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. Las opciones de retorno-agil y expulsion-general están formuladas con más detalle que otras y 'cerrar las vías para obtener permiso por vivir en el país' es jerga (arraigo); 'permiso-con-contrato' se solapa parcialmente con las regularizaciones y la opción de expulsión total usa 'todas' (más extrema) mientras la regularización permanente dice 'cualquiera'. Falta una opción intermedia de regularización por arraigo/condiciones individuales.
-
-- `sumar-inmigracion-1` (sumar): Reformar la LOEX para introducir un procedimiento de regularización permanente
-- `erc-inmigracion-2` (erc): Regularización extraordinaria de personas en situación irregular según la ILP Regularització Ja
-- `pnv-inmigracion-6` (pnv): Migración legal, segura y ordenada; sin arraigo para quienes tengan contrato de trabajo
-- `pp-inmigracion-1` (pp): Agilizar retornos y expulsiones de inmigrantes irregulares mediante acuerdos con países de origen o tránsito
-- `vox-inmigracion-3` (vox): Suprimir el arraigo y las pasarelas rápidas de nacionalidad
-- `vox-inmigracion-2` (vox): Expulsión inmediata de quienes accedan ilegalmente
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Instituciones y democracia
 
-### `institucional-consultas-territoriales` ✅ adoptada ✏️ reformulada (2)
+### `institucional-consultas-autodeterminacion` ✏️ reformulada (1)
 
-**¿Quién debería poder convocar una consulta sobre el futuro político de un territorio, como una comunidad autónoma?**
+**¿Deberían poder las comunidades autónomas convocar consultas o referendos sobre su futuro político?**
 
-_Algunos partidos proponen que los territorios puedan votar sobre su relación con el Estado, y discrepan sobre quién tiene la capacidad de convocar esas consultas._
+_Actualmente las consultas de este tipo requieren autorización del Estado. Algunos partidos proponen mantener ese marco y otros cambiarlo, con fórmulas distintas._
 
-- `territorio-propio`: El propio territorio, por decisión de sus instituciones y sin necesitar autorización del Estado.
-- `acuerdo-territorio-estado`: El territorio y el Estado de común acuerdo, tras una negociación previa entre ambos.
-- `solo-instituciones-estatales`: Solo las instituciones del Estado, que decidirían si se convoca o no una consulta.
-- `solo-ciudadania-estatal`: Solo el conjunto de la ciudadanía española, mediante una votación en todo el Estado.
+- `no`: No, esas consultas no deberían convocarse en las comunidades autónomas
+- `pacto`: Solo para votar un nuevo acuerdo territorial negociado antes con el Estado
+- `consultas`: Sí, convocadas libremente por comunidades y entes locales sin autorización estatal
+- `autodeterminacion`: Sí, mediante referendos vinculantes, incluido el de autodeterminación
 
-Por qué: BNG y Bildu plantean referendos vinculantes o el derecho a decidir, y ERC que autonomías y entes locales convoquen consultas sin autorización estatal. Sumar propone un nuevo pacto territorial entre Cataluña y el Estado que se someta a votación en Cataluña. Vox prohíbe los indultos por delitos contra la integridad territorial, lo que apunta a una posición más restrictiva sobre este asunto.
+Por qué: Sumar propone un nuevo pacto territorial con consulta en Cataluña del acuerdo resultante; ERC, que las autonomías y entes locales convoquen consultas sin autorización estatal; BNG y Bildu, referendos vinculantes y derecho a decidir, incluida la autodeterminación; Vox prohíbe los indultos por delitos contra la integridad territorial, lo que se asocia a la postura contraria.
 
-Cambios tras la revisión: Unifico las respuestas en un solo eje (quién puede convocar), elimino la mezcla con el carácter vinculante, las igualo en extensión y separo con claridad las opciones que se solapaban; la pregunta pasa a ser neutral y abierta.
+Cambios tras la revisión: Se neutraliza el contexto, se quita la justificación de la primera respuesta y se reformula 'pacto' para eliminar la redundancia y separarla de las consultas sin autorización, igualando la extensión de las respuestas.
 
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Las dos últimas (solo instituciones estatales vs. toda la ciudadanía española) se parecen algo en la práctica; la primera es algo más larga. Falta la opción de que no se convoquen en ningún caso, y 'por decisión de sus instituciones' es algo ambiguo.
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. 'consultas' y 'autodeterminacion' se parecen para un votante (ambas sí, sin autorización): hay que aclarar la diferencia entre consulta no vinculante y referéndum vinculante.
 
-- `bng-institucional-2` (bng): Permitir referendos vinculantes, incluido el de autodeterminación, y participación social en fondos públicos
-- `erc-institucional-5` (erc): Permitir consultas populares autonómicas y locales sin autorización estatal
 - `sumar-institucional-7` (sumar): Reconocer a España como plurinacional, con nuevo pacto territorial y consulta en Cataluña del acuerdo resultante
+- `erc-institucional-5` (erc): Permitir consultas populares autonómicas y locales sin autorización estatal
+- `bng-institucional-2` (bng): Permitir referendos vinculantes, incluido el de autodeterminación, y participación social en fondos públicos
 - `bildu-institucional-4` (bildu): Reconocer el carácter plurinacional del Estado y el derecho a decidir de Euskal Herria como mecanismo de solución política
 - `vox-institucional-3` (vox): Prohibir los indultos por corrupción política, forma de Estado o integridad territorial
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `institucional-delito-sedicion` ✅ adoptada ✏️ reformulada (1)
+### `institucional-eleccion-cgpj` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué debería hacer el Estado respecto al Código Penal y a las personas procesadas o condenadas por los hechos de otoño de 2017 en Cataluña?**
+**¿Quién debería elegir a los vocales del Consejo General del Poder Judicial (el órgano de gobierno de los jueces)?**
 
-_Tras esos hechos hubo condenas, indultos y en 2022 una reforma del Código Penal que modificó los delitos de sedición y malversación. Los partidos proponen soluciones distintas._
+_Hoy intervienen tanto el Parlamento como los jueces en el sistema de elección. Los partidos discrepan sobre quién debe tener el peso en esa elección._
 
-- `endurecer-codigo`: Restablecer el delito de sedición y la malversación tal como estaban antes de la reforma de 2022.
-- `limitar-indultos`: Mantener el Código Penal actual y prohibir por ley los indultos en delitos contra la integridad territorial.
-- `mantener-actual`: Mantener el Código Penal actual y la situación de los condenados, sin nuevas leyes ni limitaciones a los indultos.
-- `amnistia`: Aprobar una ley de amnistía para todas las personas procesadas o condenadas por esos hechos.
+- `jueces`: Los jueces y magistrados, que elegirían a los vocales de origen judicial
+- `sistema-actual`: Se mantendría el sistema actual, con intervención compartida del Parlamento y de los jueces
+- `parlamento`: El Parlamento, con más peso que en el sistema actual en la elección de los vocales
+- `nuevo-organo`: Un nuevo órgano de gobierno judicial, con miembros elegidos democráticamente en vez del Consejo actual
 
-Por qué: El PP propone recuperar el delito de sedición y la malversación anteriores a la reforma de 2022; Vox propone prohibir los indultos por delitos contra la integridad territorial; Junts plantea la amnistía para todos los represaliados como solución al conflicto.
+Por qué: PP y Vox proponen que los jueces elijan a los vocales judiciales; el PSOE defiende mantener el sistema actual de doble legitimación; Sumar plantea reforzar el papel del Parlamento; ERC propone un órgano de gobierno de los jueces elegido democráticamente.
 
-Cambios tras la revisión: Simplifico el lenguaje, quito términos de bando, dejo cuatro respuestas excluyentes de la misma extensión sobre un solo eje (qué hacer con el Código Penal y los condenados), añado la opción de mantener la situación actual y quito la de cargos electos, que era otro asunto.
+Cambios tras la revisión: Elimino la mezcla con la renovación inmediata (y la propuesta de Junts, centrada en ella), me limito a quién elige, y diferencio las respuestas «actual» y «parlamento» y concreto la de ERC.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Pregunta mezcla Código Penal, indultos y amnistía; "hechos de otoño de 2017" es eufemístico y el contexto omite que la amnistía ya se aprobó en 2024, así que la opción amnistía queda desfasada. Faltan posturas (p. ej. indultos/amnistía solo parcial, o endurecer sin tocar malversación) y la opción 'mantener' es más larga y matizada que las demás; opciones 1-2 y 3 mezclan varias medidas.
-
-- `pp-institucional-7` (pp): Recuperar el delito de sedición y la malversación anterior a la reforma de 2022
-- `vox-institucional-3` (vox): Prohibir los indultos por corrupción política, forma de Estado o integridad territorial
-- `junts-institucional-7` (junts): Amnistía para todos los represaliados
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `institucional-eleccion-cgpj` ✏️ reformulada (2)
-
-**¿Quién debería elegir a los vocales del Consejo General del Poder Judicial?**
-
-_El Consejo General del Poder Judicial es el órgano que gobierna el sistema judicial. Sus vocales los eligen actualmente los jueces y el Parlamento. Los partidos discrepan sobre quién debe tener más peso en esa elección._
-
-- `jueces-eligen`: Que los jueces y magistrados elijan a todos los vocales, sin intervención del Parlamento.
-- `jueces-y-parlamento`: Que los jueces elijan a los vocales judiciales y el Parlamento al resto, como en el sistema actual.
-- `mas-parlamento`: Que el Parlamento tenga más peso que ahora en la elección de los vocales.
-- `organo-nuevo`: Que se cree un órgano de gobierno distinto del actual, con un sistema de elección nuevo.
-
-Por qué: PP propone que los jueces elijan a los 12 vocales judiciales y Vox que los jueces designen a todos los miembros; el PSOE defiende mantener el sistema actual de doble legitimación; Sumar plantea reforzar el papel del Parlamento; ERC propone un órgano de gobierno judicial distinto, de elección democrática y paritaria.
-
-Cambios tras la revisión: Separo las posturas solapadas (jueces eligen solo a todos, sistema actual, más Parlamento, órgano nuevo), igualo extensión y tono, quito vocabulario con carga y simplifico el contexto técnico.
-
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. El contexto es inexacto: los 20 vocales los elige el Parlamento (12 judiciales a propuesta/elegidos entre jueces y 8 juristas), no 'los jueces y el Parlamento'. Por eso 'como en el sistema actual' es una premisa discutible. 'Más peso del Parlamento' y 'jueces eligen todo' no cubren bien posturas como sorteo o mixto con más peso judicial. 'Órgano nuevo' es vaga y mezcla otra cuestión. Respuesta 'mas-parlamento' es más corta y vaga que las demás; 'jueces y parlamento' se solapa con 'mas-parlamento'.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. 'parlamento' y 'sistema-actual' se confunden pues el actual ya implica al Parlamento; 'nuevo-organo' dice 'elegidos democráticamente', expresión que inclina.
 
 - `pp-institucional-1` (pp): Reformar la ley del Poder Judicial para que los jueces elijan a los 12 vocales judiciales del CGPJ
 - `vox-institucional-1` (vox): Cambiar el sistema de elección del CGPJ para que todos sus miembros sean designados por los propios jueces
@@ -681,626 +641,602 @@ Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. El contexto es in
 - `sumar-institucional-1` (sumar): Reformar el sistema de elección del CGPJ reforzando el papel del Parlamento y renovarlo de inmediato
 - `erc-institucional-7` (erc): Democratizar el poder judicial con un órgano de gobierno de jueces elegido democráticamente y paritario
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `institucional-monarquia` ✏️ reformulada (2)
+### `institucional-monarquia-republica` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué debería hacerse, en su caso, con la monarquía como forma de Estado?**
+**¿Qué debería hacerse respecto a la monarquía como forma de Estado?**
 
-_Los programas electorales plantean opciones distintas sobre la monarquía: consultar a la ciudadanía sobre la forma de Estado, modificar el régimen jurídico de la Corona o mantenerlo tal como está._
+_Las posturas van desde mantener la institución con su régimen actual hasta reformar su estatuto jurídico o someter la forma de Estado a consulta._
 
-- `referendum`: Convocar un referéndum en el que la ciudadanía decida entre monarquía y república.
-- `reformar`: Mantener la monarquía y reformar su régimen: fiscalización parlamentaria y económica, y fin de la inviolabilidad en actos no institucionales.
-- `sin-cambios`: Mantener la monarquía con su régimen jurídico actual, sin reformarlo ni someterlo a votación.
+- `mantener`: Mantener la monarquía con su régimen jurídico actual, sin cambios
+- `reformar-estatuto`: Mantener la monarquía y reformar su estatuto: control de cuentas y límites a la inviolabilidad
+- `referendum`: Convocar un referéndum para elegir entre monarquía y república
 
-Por qué: ERC propone apoyar un referéndum sobre monarquía o república y una ley de fiscalización parlamentaria y económica de la monarquía; el PNV propone suprimir la inviolabilidad del Rey en actos no institucionales. Las tres respuestas separan consultar sobre la forma de Estado, reformar el régimen de la Corona y no modificarlo.
+Por qué: ERC propone apoyar un referéndum sobre monarquía o república, además de fiscalizar a la Corona y despenalizar las injurias; PNV plantea suprimir la inviolabilidad del Rey en actos no institucionales; Vox prohíbe los indultos por delitos contra la forma política del Estado, lo que apunta a preservar el marco actual.
 
-Cambios tras la revisión: Acorto y equilibro la respuesta de reforma, concreto qué reformas incluye (sin la expresión jurídica ambigua), aclaro que el referéndum decide entre monarquía y república y que la tercera opción excluye reforma y votación; no añado abolición directa porque no figura en las propuestas.
+Cambios tras la revisión: Fusiono las dos respuestas parciales solapadas (más control y sin inviolabilidad) en una sola de reforma del estatuto, para que las tres posturas sean claramente distintas.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Falta la opción de abolir la monarquía sin referéndum o pasar a república por vía parlamentaria; la respuesta 'reformar' es mucho más larga y detallada que las otras (sesgo de matiz) y el referéndum es una vía, no un resultado.
+Nota: claridad 5, neutralidad 4, relevancia 4, respuestas bien. La opción de reforma es más larga y matizada que las demás.
 
 - `erc-institucional-1` (erc): Apoyar un referéndum sobre monarquía o república
 - `erc-institucional-2` (erc): Aprobar una ley orgánica de fiscalización parlamentaria y económica de la monarquía
+- `erc-institucional-3` (erc): Despenalizar las injurias a la Corona
 - `pnv-institucional-3` (pnv): Suprimir todos los aforamientos y la inviolabilidad del Rey en actos no institucionales.
+- `vox-institucional-3` (vox): Prohibir los indultos por corrupción política, forma de Estado o integridad territorial
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `institucional-senado-diputaciones` ✏️ reformulada (2)
+
+**¿Qué debería hacerse con el Senado y con las diputaciones provinciales?**
+
+_El Senado es la cámara alta de las Cortes Generales y las diputaciones son los órganos de gobierno de las provincias. Los partidos proponen soluciones distintas para ambas instituciones, lo que afectaría al reparto de competencias entre Estado, autonomías y municipios._
+
+- `reformar-senado`: Reformar el Senado como cámara territorial y mantener las diputaciones
+- `suprimir-ambos`: Suprimir el Senado y las diputaciones y traspasar sus competencias
+- `suprimir-diputaciones`: Suprimir las diputaciones, traspasar sus competencias y mantener el Senado
+
+Por qué: El PSOE propone reformar el Senado para convertirlo en una verdadera cámara de representación territorial; ERC plantea suprimir el Senado por no cumplir esa función y suprimir también las diputaciones traspasando competencias y recursos a las autonomías; el BNG propone suprimir las diputaciones traspasando competencias a Galicia y a los concellos, sin plantear suprimir el Senado.
+
+Cambios tras la revisión: Reformulo la pregunta como abierta sobre ambas instituciones y dejo tres respuestas paralelas, mutuamente excluyentes, que combinan cada postura sobre el Senado y las diputaciones, con la misma extensión y tono.
+
+Nota: claridad 3, neutralidad 3, relevancia 2, respuestas bien. Pregunta doble (Senado y diputaciones) y tema técnico; aun así las opciones se distinguen.
+
+- `psoe-institucional-7` (psoe): Reformar el Senado como cámara de representación territorial
+- `erc-institucional-4` (erc): Suprimir el Senado por no cumplir como cámara territorial
+- `erc-institucional-10` (erc): Suprimir diputaciones y provincias traspasando competencias y recursos
+- `bng-institucional-7` (bng): Suprimir las diputaciones provinciales y la administración periférica del Estado
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Derechos LGTBI
 
-### `lgtbi-deporte-femenino` ✏️ reformulada (2)
+### `lgtbi-deporte-femenino` ✅ adoptada ✏️ reformulada (1)
 
 **¿Qué criterio debería determinar quién puede competir en las categorías deportivas femeninas?**
 
-_Los programas de los partidos difieren en cómo debe regularse el acceso de las personas trans a las categorías deportivas femeninas._
+_Se debate cómo encajar la participación de las personas trans con las reglas de las competiciones deportivas._
 
-- `sexo-biologico`: El sexo biológico: compiten en categorías femeninas solo las deportistas de sexo biológico femenino.
-- `identidad-genero`: La identidad de género: cada deportista compite en la categoría que corresponde a su identidad.
-- `segun-deporte`: Un criterio variable: lo fijan las federaciones de cada deporte según las características de la competición.
+- `sexo-biologico`: El sexo biológico de cada deportista, también para las personas trans
+- `inclusion-trans`: La inclusión de las personas trans, sin exigir el sexo biológico para competir
 
-Por qué: PP propone que el sexo biológico ordene las categorías deportivas femeninas y Vox plantea vigilar que no se discrimine a las mujeres frente a hombres que se autoperciben mujeres. ERC propone incluir a las personas trans en la ley contra la violencia y la intolerancia en el deporte, lo que sitúa el debate en su inclusión en la competición.
+Por qué: El PP propone que el sexo biológico ordene las categorías deportivas femeninas y Vox que se vigile que no se discrimine a mujeres frente a hombres que se autoperciban mujeres. ERC propone incluir a las personas trans en la ley contra la violencia en el deporte, una línea de inclusión.
 
-Cambios tras la revisión: Elimino el añadido de protección legal de la tercera respuesta, que solapaba con la primera y era más larga, para centrar todas las respuestas en un único eje (el criterio de acceso), con igual extensión, y añado una postura intermedia.
+Cambios tras la revisión: Pregunta abierta y neutra; reduzco a dos respuestas equivalentes en extensión y eje (criterio de acceso), quitando la opción de 'no regular' que no corresponde a ninguna propuesta y el añadido de protección legal.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La respuesta de sexo biológico es más larga y explícita que las demás; la de identidad no recoge matices (p. ej. criterios hormonales) y el contexto presupone que los programas difieren; igualar longitud y formato.
+Nota: claridad 5, neutralidad 4, relevancia 3, respuestas bien
 
 - `pp-lgtbi-4` (pp): En el deporte femenino, el sexo biológico ordenará las categorías
 - `vox-lgtbi-3` (vox): Vigilar que no se discrimine a mujeres frente a hombres autopercibidos mujeres
 - `erc-lgtbi-5` (erc): Modificar la ley contra la violencia en el deporte para incluir a las personas trans
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `lgtbi-ley-trans` ✅ adoptada ✏️ reformulada (2)
+### `lgtbi-ley-trans` ✅ adoptada
 
-**¿Qué debería hacerse con la ley estatal de 2023 sobre los derechos de las personas trans (Ley 4/2023)?**
+**¿Qué haría con la actual ley que regula los derechos de las personas trans?**
 
-_La ley de 2023 para la igualdad real y efectiva de las personas trans (Ley 4/2023) es la norma estatal vigente sobre sus derechos. Los partidos defienden opciones distintas: eliminarla, sustituirla por otra norma, aplicarla tal como está o ampliar los supuestos que reconoce, como el de las personas no binarias o el de los menores trans._
+_La ley de 2023 regula el reconocimiento legal de la identidad de las personas trans. Hay quien quiere aplicarla, quien quiere reformarla y quien quiere eliminarla._
 
-- `derogar`: Derogarla sin aprobar otra ley que la sustituya
-- `sustituir`: Derogarla y aprobar otra ley, tras dialogar con los sectores afectados
-- `mantener-aplicar`: Mantenerla como está y asegurar que se cumpla de forma efectiva
-- `ampliar`: Mantenerla y ampliar a más personas el reconocimiento que ofrece
+- `aplicar`: Aplicarla plenamente y ampliar la autodeterminación de las personas trans, intersex y no binarias
+- `nueva-consenso`: Sustituirla por una nueva ley hecha por consenso, con prudencia al conciliar identidad y protección de mujeres e infancia
+- `derogar`: Derogarla sin sustituirla
 
-Por qué: Vox propone derogar la ley trans de 2023; el PP aprobar una nueva ley de derechos de las personas transexuales, nacida del diálogo y legislando con prudencia; Sumar darle cumplimiento efectivo; ERC ampliar el reconocimiento legal a las personas no binarias y a los menores trans de menos de doce años.
+Por qué: Sumar quiere cumplir la ley 4/2023 y defender la autodeterminación; ERC amplía el reconocimiento a personas no binarias; el PP propone una nueva ley con prudencia y consenso; Vox quiere derogarla.
 
-Cambios tras la revisión: Cito la ley por su nombre además de su número, explico en el contexto los puntos en disputa solo con lo que dicen las propuestas (no binarias, menores) y igualo la redacción de las cuatro respuestas, con 'otra ley' en lugar de 'transexualidad'; no añado la opción de reforma parcial porque las propuestas no la respaldan.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. La respuesta 'sustituir' añade 'tras dialogar con los sectores afectados' (más matizada que las demás); el contexto menciona no binarios y menores solo como ampliación; falta una opción de modificarla o restringirla sin derogar; 'Ley 4/2023' es algo técnico.
-
-- `vox-lgtbi-2` (vox): Derogar la ley trans de 2023
+- `sumar-lgtbi-1` (sumar): Dar cumplimiento efectivo a la Ley 4/2023 trans y LGTBI+ con planes estratégicos y evaluación continua
+- `sumar-lgtbi-5` (sumar): Defender la autodeterminación y autonomía corporal de personas trans, intersex y no binarias
 - `pp-lgtbi-1` (pp): Aprobar una nueva ley de derechos de las personas transexuales, nacida del diálogo y el consenso
 - `pp-lgtbi-2` (pp): Legislar con máxima prudencia sobre transexualidad, rechazando posiciones extremas y protegiendo a mujeres, infancia y familias
-- `sumar-lgtbi-1` (sumar): Dar cumplimiento efectivo a la Ley 4/2023 trans y LGTBI+ con planes estratégicos y evaluación continua
+- `vox-lgtbi-2` (vox): Derogar la ley trans de 2023
 - `erc-lgtbi-2` (erc): Reconocer legalmente a las personas no binarias y sus derechos
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `lgtbi-menores-transicion` ✏️ reformulada (1)
+
+**¿Qué debería establecer la ley sobre los menores que se identifican como trans?**
+
+_Los programas difieren en si la ley debe reconocer a los menores trans, en si deben poder acceder a tratamientos médicos de transición y en qué marco legal debe regular estas cuestiones._
+
+- `reconocer-y-atender`: Reconocer legalmente a los menores trans, con rectificación del sexo registral y tratamientos en la sanidad pública
+- `nueva-ley-pactada`: Aprobar una nueva ley pactada con sectores sociales y profesionales, que defina con prudencia los derechos de los menores
+- `prohibir-tratamientos`: Prohibir los tratamientos hormonales y las cirugías de cambio de sexo a menores y derogar la ley trans vigente
+
+Por qué: ERC propone reconocer a los menores trans de menos de doce años, permitirles rectificar su sexo registral e incluir los tratamientos de transición en la cartera común de salud, y Sumar quiere garantizar tratamientos de identidad de género en el sistema público. El PP plantea una nueva ley nacida del diálogo y legislar con prudencia, sin concretar qué se permite a los menores. Vox quiere impedir tratamientos hormonales y cirugía a menores y derogar la ley trans.
+
+Cambios tras la revisión: Reformulo la pregunta y el contexto sin cargas valorativas, hago las opciones de extensión y tono similares, separo la postura de nueva ley pactada de la de prohibición con elementos concretos de cada programa, y añado las propuestas de tratamientos y derogación que las respaldan.
+
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Pregunta con varios asuntos; 'con prudencia' y 'pactada' dan tono favorable a la opción intermedia; la opción de prohibir añade derogar la ley.
+
 - `erc-lgtbi-3` (erc): Reconocer a los menores trans de menos de doce años y permitir rectificar su sexo registral
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `lgtbi-menores-tratamientos` ✅ adoptada ✏️ reformulada (2)
-
-**¿Qué postura debería recoger la ley sobre el acceso de los menores de edad a tratamientos hormonales y cirugías de transición de género?**
-
-_Se debate cómo conciliar la protección de los menores ante decisiones de efectos duraderos con su autonomía y su acceso a la atención sanitaria. Esta pregunta se refiere solo a los tratamientos médicos, no al reconocimiento legal de la identidad._
-
-- `prohibir`: Prohibir por ley estos tratamientos y cirugías a todos los menores de edad
-- `legislar-limites`: Regular el acceso a estos tratamientos con una ley nueva que fije condiciones y límites, sin prohibirlos ni garantizarlos
-- `acceso-sanidad-publica`: Garantizar a los menores el acceso a estos tratamientos dentro de la cartera común de la sanidad pública
-
-Por qué: Vox propone garantizar la imposibilidad de tratamientos hormonales y cirugía de cambio de sexo en menores; el PP propone legislar con máxima prudencia, rechazando posiciones extremas y conciliando identidad personal con el cuidado de la infancia y las familias; ERC propone incluir los tratamientos de transición en la cartera común del Sistema Nacional de Salud y Sumar garantizar los tratamientos de identidad de género en el sistema público.
-
-Cambios tras la revisión: Se quita la opción que mezclaba reconocimiento legal de identidad, se reduce a tres posturas distinguibles sobre un solo asunto (tratamientos médicos), se reformula la pregunta para que encaje con las respuestas y se neutralizan y equilibran los textos.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La opción intermedia es más larga y matizada que las otras; además "cartera común" es algo técnica y "cirugías de transición" en menores es poco frecuente, lo que puede sobredimensionar el asunto. Se podría acortar la respuesta intermedia.
-
-- `vox-lgtbi-1` (vox): Prohibir tratamientos hormonales y cirugía de cambio de sexo a menores
-- `pp-lgtbi-2` (pp): Legislar con máxima prudencia sobre transexualidad, rechazando posiciones extremas y protegiendo a mujeres, infancia y familias
 - `erc-lgtbi-4` (erc): Incluir en la cartera común del Sistema Nacional de Salud los tratamientos de transición
 - `sumar-lgtbi-3` (sumar): Erradicar las terapias de conversión y garantizar el acceso a técnicas de reproducción asistida y tratamientos de identidad de género en el sistema público
+- `pp-lgtbi-1` (pp): Aprobar una nueva ley de derechos de las personas transexuales, nacida del diálogo y el consenso
+- `pp-lgtbi-2` (pp): Legislar con máxima prudencia sobre transexualidad, rechazando posiciones extremas y protegiendo a mujeres, infancia y familias
+- `vox-lgtbi-1` (vox): Prohibir tratamientos hormonales y cirugía de cambio de sexo a menores
+- `vox-lgtbi-2` (vox): Derogar la ley trans de 2023
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `lgtbi-organizaciones-publicas`
+### `lgtbi-sanidad-publica` ✏️ reformulada (1)
 
-**¿Qué política deberían seguir las administraciones con las organizaciones y organismos públicos LGTBI?**
+**¿Qué debería establecer la ley sobre el acceso a tratamientos médicos de transición de género en el sistema público de salud?**
 
-_Afecta al uso del dinero público en entidades y estructuras que trabajan sobre diversidad sexual._
+_Los programas difieren sobre si estos tratamientos deben figurar en la cartera común del Sistema Nacional de Salud y sobre su acceso por parte de menores de edad._
 
-- `cerrar`: Cerrar los organismos y retirar su financiación
-- `mantener-neutral`: Mantener solo las políticas generales contra la discriminación
-- `reforzar`: Reforzar organismos, asociaciones y servicios en educación y empleo
-- `sancionar-contrarias`: Retirar ayudas y sancionar a entidades que vulneren los derechos LGTBI
+- `cartera-comun`: Incluirlos en la cartera común del sistema público de salud, para quien los necesite
+- `prohibir-menores`: Prohibir los tratamientos hormonales y quirúrgicos de transición a menores de edad
+- `nueva-ley-dialogo`: Fijar el alcance de la cobertura en una nueva ley, tras dialogar con sectores sociales y profesionales
 
-Por qué: Vox quiere cerrar organismos LGTB públicos; PSOE activa una autoridad antidiscriminación; BNG crea servicios en centros educativos y retira ayudas a entidades que vulneren derechos; Bildu da representación institucional al colectivo.
+Por qué: ERC y Sumar proponen incluir los tratamientos de transición en el sistema público de salud; Vox plantea prohibir los tratamientos hormonales y la cirugía a menores; el PP propone una nueva ley, nacida del diálogo, y legislar con prudencia sobre transexualidad.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Las respuestas mezclan dos ejes (financiación/existencia de organismos y sanción a entidades) y no son excluyentes: 'reforzar' y 'sancionar-contrarias' pueden combinarse, y esta última es confusa (¿entidades LGTBI o contrarias a ellas?, 'retirar ayudas' a quién). 'Reforzar' es más larga y detallada (educación y empleo) que 'cerrar'. Falta una opción intermedia de mantener el nivel actual. 'Organismos públicos LGTBI' y 'vulneren los derechos' son vagos; el contexto es algo técnico y 'estructuras' poco claro.
+Cambios tras la revisión: Reformulo la pregunta como abierta, quito del contexto la mención al gasto y a otras prioridades, y sustituyo las opciones solapadas por tres posturas distintas apoyadas en las propuestas (incluir, prohibir a menores, regular por nueva ley).
 
-- `vox-lgtbi-4` (vox): Cerrar organismos LGTB financiados con dinero público
-- `pp-lgtbi-3` (pp): Luchar contra la discriminación con protocolos educativos, cambios en el código penal y campañas de sensibilización
-- `psoe-lgtbi-4` (psoe): Poner en marcha la Autoridad Independiente para la igualdad de trato y la no discriminación (Ley Zerolo)
-- `bng-lgtbi-1` (bng): Suprimir subvenciones y sancionar a organizaciones que nieguen o vulneren los derechos LGBT
-- `bng-lgtbi-2` (bng): Servicio de igualdad de género y diversidad sexual en todos los centros de enseñanza
-- `bildu-lgtbi-2` (bildu): Luchar contra la discriminación laboral, económica, social y política y dar representación institucional al colectivo y sus asociaciones
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Solapa casi totalmente con e3; la opción de nueva ley con diálogo es más matizada que las otras; 'cartera común' es técnico.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+- `erc-lgtbi-4` (erc): Incluir en la cartera común del Sistema Nacional de Salud los tratamientos de transición
+- `sumar-lgtbi-3` (sumar): Erradicar las terapias de conversión y garantizar el acceso a técnicas de reproducción asistida y tratamientos de identidad de género en el sistema público
+- `vox-lgtbi-1` (vox): Prohibir tratamientos hormonales y cirugía de cambio de sexo a menores
+- `pp-lgtbi-1` (pp): Aprobar una nueva ley de derechos de las personas transexuales, nacida del diálogo y el consenso
+- `pp-lgtbi-2` (pp): Legislar con máxima prudencia sobre transexualidad, rechazando posiciones extremas y protegiendo a mujeres, infancia y familias
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Medio ambiente y energía
 
-### `medio_ambiente-energia-nuclear` ✏️ reformulada (1)
+### `medio_ambiente-centrales-nucleares` ✅ adoptada
 
-**¿Qué debería hacerse con las centrales nucleares en funcionamiento en España?**
+**¿Qué debería pasar con las centrales nucleares que hay en España?**
 
-_En España hay centrales nucleares en funcionamiento con un calendario de cierre previsto. Su continuidad se debate en función de la producción eléctrica, la seguridad, la gestión de los residuos radiactivos y los costes._
+_La energía nuclear aporta electricidad estable y sin emisiones de CO2 en su producción, pero genera residuos radiactivos y requiere inversiones y garantías de seguridad._
 
-- `prolongar-vida-util`: Prolongar su vida útil con inversiones para actualizarlas, siempre con la autorización del organismo regulador.
-- `cierre-gradual-plan`: Cerrarlas de forma gradual con un plan de residuos y desmantelamiento, sin vetar de antemano nuevas centrales.
-- `cierre-calendario-sin-nuevas`: Cerrarlas según el calendario previsto y suspender cualquier nueva iniciativa nuclear.
+- `ampliar-vida`: Alargar la vida de las centrales actuales y apoyar su inversión y actualización.
+- `cierre-ordenado`: Cerrarlas de forma ordenada y progresiva según el calendario previsto, gestionando sus residuos.
+- `cierre-moratoria`: Mantener el calendario de cierre y prohibir además cualquier nueva iniciativa nuclear.
 
-Por qué: PP propone extender la vida útil de las centrales con el visto bueno del Consejo de Seguridad Nuclear y Vox fomentar la inversión y actualización del parque de generación nuclear. PSOE plantea un plan con desmantelamiento ordenado y progresivo y gestión de residuos, y Sumar mantener el calendario de cierre con moratoria a cualquier nueva iniciativa nuclear.
+Por qué: PP propone extender la vida útil de las nucleares con el visto bueno del CSN y Vox fomentar la inversión y actualización del parque. PSOE plantea un desmantelamiento ordenado y progresivo y Sumar mantener el calendario de cierre con moratoria a nuevas iniciativas.
 
-Cambios tras la revisión: Reduzco a tres respuestas claramente distintas (fusiono las dos de prolongación y separo los dos cierres por la moratoria a nuevas iniciativas), neutralizo el contexto quitando el CO2 como primer argumento, igualo el nivel de detalle y el id de la última respuesta, y simplifico la jerga.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Faltan posturas: cierre inmediato/adelantado y ampliar con nuevas centrales. Las respuestas son asimétricas: la 2 y la 3 se solapan (ambas cierran), y solo difieren en vetar nuevas centrales. La 1 incluye la salvaguarda del regulador y la 2 el plan de residuos, lo que las hace más matizadas que la 3. El contexto menciona 'calendario de cierre' sin explicarlo y cita seguridad y residuos, que pesan más en contra de la energía nuclear.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las opciones están redactadas con distinta carga: 'apoyar su inversión' frente a 'gestionando sus residuos'. El contexto es algo favorable a la nuclear al empezar por sus ventajas.
 
 - `pp-medio_ambiente-1` (pp): Extender la vida útil de las centrales nucleares existentes con el visto bueno del CSN
 - `vox-medio_ambiente-3` (vox): Ampliar la vida útil de las nucleares
 - `psoe-medio_ambiente-2` (psoe): Plan General de Residuos Radiactivos con desmantelamiento ordenado y progresivo de las nucleares
 - `sumar-medio_ambiente-2` (sumar): Mantener el calendario de cierre nuclear, con moratoria a nuevas iniciativas
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `medio_ambiente-gestion-agua` ✅ adoptada ✏️ reformulada (2)
+### `medio_ambiente-eolica-territorio` ✏️ reformulada (1)
 
-**¿Qué medida debería ser la principal en la política del agua en España?**
+**¿Cómo debería decidirse dónde se instalan las grandes plantas renovables?**
 
-_La disponibilidad de agua varía mucho entre zonas y épocas del año. Los programas electorales proponen medidas distintas para abordarlo._
+_Las instalaciones de energía renovable afectan al paisaje y al entorno, y las administraciones y los territorios discrepan sobre quién y con qué criterios decide su ubicación._
 
-- `infraestructuras-conexion`: Modernizar presas y canales y conectar cuencas para llevar agua de unas zonas a otras.
-- `desalacion-reutilizacion`: Aumentar el agua disponible con más plantas desaladoras y más reutilización de agua depurada.
-- `ahorro-caudales`: Reducir el consumo y fijar caudales mínimos en los ríos, adaptando los usos al agua disponible.
+- `zonas-por-ley`: Mediante una ley que fije las zonas idóneas, acordada con comunidades y ayuntamientos.
+- `decide-comunidad`: Que la comunidad autónoma afectada decida sobre las grandes instalaciones de su territorio.
+- `caso-a-caso-informes`: Proyecto a proyecto, tras informes ambientales y de usos del suelo más exigentes.
 
-Por qué: Las propuestas se dividen en cómo afrontar la escasez: PP y Vox plantean presas, canales e interconexión de cuencas; el PSOE, duplicar la desalación y la reutilización; ERC y Bildu, caudales ecológicos, uso eficiente, control y ahorro.
+Por qué: PSOE propone una ley para identificar áreas idóneas junto a comunidades autónomas y entidades locales. BNG quiere que Galicia decida sobre las instalaciones de más de 50 MW. Vox propone reforzar los informes de afección medioambiental y de usos del suelo antes de los macroproyectos renovables.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre la medida principal, igualo extensión y tono de las respuestas, quito la definición por oposición ('sin trasvases'), sustituyo 'proteger los caudales' por 'fijar caudales mínimos' y simplifico términos técnicos.
+Cambios tras la revisión: Centro todas las respuestas en cómo y quién decide la ubicación, quito la opción de agilizar permisos y la de eólica marina, y neutralizo el contexto.
 
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La tercera respuesta es más larga y matizada ("adaptando los usos"); falta una opción de mantener el statu quo o priorizar según el uso (regadío/turismo); "caudales mínimos" es algo técnico y las opciones no son del todo excluyentes (se pueden combinar).
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. 'Ley de zonas acordada con comunidades' y 'decide la comunidad' pueden confundirse; la tercera añade 'más exigentes', sesgada hacia más control.
 
-- `pp-medio_ambiente-3` (pp): Plan de modernización de presas y canales
+- `psoe-medio_ambiente-1` (psoe): Ley para identificar áreas idóneas para renovables con comunidades autónomas y entidades locales
+- `bng-medio_ambiente-3` (bng): Transferir las competencias energéticas y que Galicia decida sobre instalaciones de más de 50 MW
+- `vox-medio_ambiente-8` (vox): Reforzar informes ambientales antes de macroproyectos renovables
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `medio_ambiente-gestion-agua` ✅ adoptada
+
+**¿Quién debería gestionar el agua y las cuencas de los ríos?**
+
+_La gestión del agua afecta al abastecimiento, al regadío y a los ecosistemas. Puede decidirse de forma centralizada o por comunidades, y ser pública o admitir gestión privada._
+
+- `estatal-unico`: Un organismo o plan estatal único para todo el territorio, con interconexión de cuencas.
+- `autonomica`: Que las comunidades autónomas gestionen las cuencas situadas en su territorio.
+- `publica-ley`: Garantizar por ley que el ciclo del agua tenga gestión pública.
+
+Por qué: PP propone una Autoridad Nacional del Agua y Vox un Plan Nacional del Agua con interconexión de cuencas. Junts quiere la gestión integral de las cuencas catalanas por la Generalitat. Sumar y PNV defienden la gestión pública.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
+
+- `pp-medio_ambiente-2` (pp): Pacto Nacional del Agua y Autoridad Nacional del Agua
 - `vox-medio_ambiente-6` (vox): Plan Nacional del Agua con interconexión de cuencas
-- `psoe-medio_ambiente-5` (psoe): Duplicar la capacidad de desalación en 2027 con renovables y duplicar la reutilización
-- `erc-medio_ambiente-9` (erc): Modificar la Ley de Costas y el Plan Hidrológico del Ebro; fondo estatal contra la sequía
-- `bildu-medio_ambiente-5` (bildu): Nueva política de sequía con regulación, control y ahorro, y mayor sanción a las eléctricas que usen irregularmente los embalses
+- `junts-medio_ambiente-1` (junts): Gestión integral de todas las cuencas de Cataluña, incluido el tramo catalán del Ebro, mediante nueva Ley de aguas
+- `sumar-medio_ambiente-7` (sumar): Gestión pública del ciclo integral del agua por ley orgánica
+- `pnv-medio_ambiente-9` (pnv): Gestión pública del abastecimiento de agua
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `medio_ambiente-mercado-electrico-propiedad` ✏️ reformulada (2)
+### `medio_ambiente-politica-climatica` ✅ adoptada ✏️ reformulada (2)
 
-**¿Qué orientación debería seguir la política del Gobierno para el sector eléctrico?**
+**¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?**
 
-_Los programas de los partidos plantean enfoques distintos sobre el precio de la electricidad y sobre las empresas que la producen, la distribuyen y la venden. Elige la orientación que consideres más adecuada._
+_España cuenta con una ley de cambio climático y transición energética y es parte del Acuerdo de París. Los partidos proponen cosas distintas sobre esa ley: modificar sus objetivos de inmediato, revisarlos más adelante o suprimirla._
 
-- `mercado-sin-excepciones`: Dejar que el mercado fije los precios y eliminar las medidas excepcionales de intervención en él.
-- `reformar-precio`: Mantener el mercado, pero cambiar la forma de calcular el precio y auditar los costes del sistema.
-- `separar-actividades`: Prohibir que un mismo grupo empresarial produzca, distribuya y venda electricidad.
-- `mas-empresa-publica`: Ampliar el sector público: recuperar centrales hidroeléctricas y crear empresas públicas que vendan electricidad.
+- `endurecer-ya`: Modificar ahora la ley para fijar objetivos más exigentes en 2030 y la neutralidad climática en 2040.
+- `revisar-periodicamente`: Conservar los objetivos actuales de la ley y revisarlos más adelante a intervalos periódicos, solo al alza.
+- `derogar-ley`: Suprimir la ley y los objetivos que fija, y retirar a España del Acuerdo de París.
 
-Por qué: El PP propone evitar y eliminar las intervenciones excepcionales en el mercado mayorista. ERC (con una auditoría de costes) y Bildu (desde la Presidencia de la UE) plantean cambiar el sistema marginalista de precios. Sumar y ERC proponen romper la integración vertical de generación, distribución y comercialización. Sumar (hidroeléctricas al caducar la concesión) y Bildu (empresas públicas de comercialización) proponen más presencia pública.
+Por qué: Sumar, Bildu y ERC proponen modificar ya la ley con objetivos más estrictos (Sumar y Bildu con neutralidad en 2040; ERC con el 55% en 2030). El PSOE propone mantener la ley y revisar sus compromisos periódicamente al alza. Vox propone derogar la ley y abandonar el Acuerdo de París.
 
-Cambios tras la revisión: Reformulo la pregunta y las respuestas como orientaciones alternativas y excluyentes, quito el "como principal", separo la medida sobre impuestos que mezclaba la primera opción y sustituyo la jerga por lenguaje llano.
+Cambios tras la revisión: Reformulé el contexto sin dar por buena ninguna postura y diferencié las dos primeras respuestas (modificar ahora frente a conservar y revisar después); mantuve tres respuestas porque ninguna propuesta apoya relajar objetivos sin derogar.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Las opciones mezclan ejes distintos (precio, estructura empresarial, propiedad pública) y no son excluyentes: se puede reformar el precio y separar actividades, o separar y ampliar lo público. Faltan posturas (p. ej. impulsar renovables/competencia sin cambios). La opción de mercado dice 'sin excepciones' y la pública es más larga y detallada; 'mercado' y 'reformar precio' se solapan en parte. Tema clasificado como medio_ambiente pero trata de precio/propiedad; vocabulario técnico ('distribuya', 'costes del sistema', 'auditar').
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La opción de derogar añade retirarse del Acuerdo de París (dos medidas en una); contexto ligeramente desigual.
 
-- `pp-medio_ambiente-6` (pp): Evitar y eliminar intervenciones excepcionales en el mercado mayorista eléctrico
-- `erc-medio_ambiente-6` (erc): Revisar el sistema marginalista de precios de la electricidad y auditar los costes reales del sistema
-- `bildu-medio_ambiente-3` (bildu): Reformar el sistema marginalista de precios energéticos europeo desde la Presidencia de la UE
-- `sumar-medio_ambiente-6` (sumar): Impedir la integración vertical de generación, distribución y comercialización eléctricas
-- `erc-medio_ambiente-4` (erc): Impedir prácticas oligopolísticas eléctricas: romper la integración vertical y hacer públicas las redes de distribución
-- `sumar-medio_ambiente-5` (sumar): Recuperar la titularidad pública de las hidroeléctricas al caducar las concesiones
-- `bildu-medio_ambiente-4` (bildu): Crear empresas públicas de comercialización eléctrica en todas las escalas institucionales
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `medio_ambiente-objetivos-climaticos` ✅ adoptada
-
-**¿Qué postura prefieres sobre los compromisos de España contra el cambio climático?**
-
-_Endurecer los objetivos de reducción de emisiones puede exigir cambios en industria, transporte y energía; relajarlos reduce esos costes pero aleja a España de los acuerdos internacionales._
-
-- `derogar-salir`: Derogar la ley de cambio climático y abandonar el Acuerdo de París.
-- `mantener`: Mantener los objetivos actuales sin endurecerlos.
-- `revisar-al-alza`: Revisar los objetivos periódicamente, siempre elevándolos.
-- `endurecer-ya`: Fijar ya metas más duras para 2030 y la neutralidad climática en 2040.
-
-Por qué: Vox propone derogar la ley y salir del Acuerdo de París; PSOE revisar siempre al alza; Sumar, Bildu y ERC endurecer objetivos de 2030 y neutralidad en 2040.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. El contexto es asimétrico: dice que relajar objetivos 'aleja a España de los acuerdos internacionales' pero no menciona costes económicos de endurecerlos más allá de 'cambios'; las opciones extremas son más específicas (ley, París, 2030/2040) que las intermedias, y 'mantener' vs 'revisar al alza' pueden confundirse algo.
-
-- `vox-medio_ambiente-1` (vox): Derogar la ley de cambio climático para explotar los recursos naturales
-- `vox-medio_ambiente-2` (vox): Abandonar el Acuerdo de París
-- `psoe-medio_ambiente-3` (psoe): Revisar siempre al alza los compromisos climáticos de España
 - `sumar-medio_ambiente-1` (sumar): Endurecer la Ley de Cambio Climático: -55% emisiones en 2030, 90% renovables en electricidad y neutralidad en 2040
 - `bildu-medio_ambiente-1` (bildu): Revisar la Ley de Cambio Climático para endurecer objetivos de 2030 y lograr la neutralidad climática en 2040
 - `erc-medio_ambiente-1` (erc): Elevar el objetivo de descarbonización de la ley de cambio climático al 55% en 2030
+- `psoe-medio_ambiente-3` (psoe): Revisar siempre al alza los compromisos climáticos de España
+- `vox-medio_ambiente-1` (vox): Derogar la ley de cambio climático para explotar los recursos naturales
+- `vox-medio_ambiente-2` (vox): Abandonar el Acuerdo de París
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Memoria histórica
 
-### `memoria-gasto-publico` ✅ adoptada ✏️ reformulada (2)
+### `memoria-financiacion-organismos` ✏️ reformulada (2)
 
-**¿Qué debería hacer el Estado con el dinero público que se destina a las políticas de memoria histórica (exhumaciones, centros y organismos)?**
+**¿Qué debería hacerse con la actual Ley de Memoria Democrática?**
 
-_Las administraciones públicas destinan fondos a actividades relacionadas con la memoria histórica de la Guerra Civil y la dictadura, como la localización de fosas o los centros de interpretación. Los partidos defienden posturas distintas sobre cuánto dinero público debe dedicarse a ello._
+_La Ley de Memoria Democrática de 2022 regula, entre otras cosas, la localización y exhumación de personas desaparecidas durante la guerra y la dictadura, y prevé instituciones y financiación pública para ello. Los partidos discrepan sobre si mantenerla, ampliarla, sustituirla o derogarla._
 
-- `suprimir`: Eliminar toda la financiación pública destinada a la memoria histórica.
-- `reducir`: Reducir la financiación pública y limitarla a las actuaciones que se consideren imprescindibles.
-- `mantener`: Mantener la financiación pública al nivel actual, sin aumentarla ni reducirla.
-- `aumentar`: Aumentar la financiación pública para ampliar las actuaciones de memoria histórica.
+- `aplicar-ley`: Mantenerla y aplicarla por completo, con más recursos públicos para exhumaciones e identificación
+- `ampliar-ley`: Ampliarla y reformarla para reforzar el acceso a la justicia y la reparación de las víctimas
+- `sustituir-ley`: Derogarla y sustituirla por una nueva norma consensuada de reconciliación
+- `derogar-sin-organismos`: Derogarla junto con el resto de la legislación de memoria y dejar de financiar con dinero público sus organismos
 
-Por qué: Vox propone cerrar los organismos de memoria histórica financiados con dinero público; el PP plantea derogar la ley y sustituirla por una norma consensuada; el PSOE quiere desarrollar íntegramente la ley, completando el plan de exhumaciones y creando un Centro de la Memoria Democrática; Sumar propone aumentar progresivamente la dotación presupuestaria y ERC promover una política activa de exhumaciones.
+Por qué: PSOE, Sumar y ERC proponen aplicar la ley vigente, con más dotación para exhumaciones; Bildu y PNV proponen ampliarla o reformarla para facilitar justicia y reparación; el PP propone derogarla y sustituirla por una norma consensuada de reconciliación; Vox propone derogar toda la legislación de memoria y cerrar los organismos de memoria histórica financiados con dinero público.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre qué hacer con la financiación y dejo solo respuestas sobre la cuantía (eliminar, reducir, mantener, aumentar), sin jerga legal ni mezcla con el cambio de ley, y neutralizo el contexto.
+Cambios tras la revisión: Se simplifica la pregunta a un solo eje (qué hacer con la ley vigente), se separan las posturas de aplicar y de ampliar la ley, y se distingue sustituir de derogar sin financiación.
 
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Respuesta 'reducir' es algo más larga y matizada ('imprescindibles' es vago); el contexto menciona exhumaciones/centros sin equilibrar con otras posturas; 'reducir' y 'suprimir' podrían acercarse si lo imprescindible es poco.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Las opciones 3 y 4 son ambas derogación y se distinguen por matices (sustituir vs. dejar de financiar); la 1 y la 2 se parecen (mantener y reforzar vs. ampliar); vocabulario cargado ('reconciliación', 'reparación').
 
-- `vox-memoria-5` (vox): Cerrar organismos de memoria histórica financiados con dinero público
-- `pp-memoria-1` (pp): Derogar la Ley de Memoria Democrática y sustituirla por una norma consensuada de reconciliación
 - `psoe-memoria-1` (psoe): Desarrollar íntegramente la Ley de Memoria Democrática: exhumar todas las fosas localizadas, banco de ADN y registro de víctimas
-- `psoe-memoria-4` (psoe): Crear un gran Centro de la Memoria Democrática
 - `sumar-memoria-2` (sumar): Aumentar la dotación presupuestaria para localizar, exhumar e identificar a las personas desaparecidas en la guerra y la dictadura
-- `erc-memoria-5` (erc): Promover exhumaciones, identificación de cuerpos y búsqueda de fosas
+- `erc-memoria-2` (erc): Garantizar el cumplimiento de la Ley de Memoria Democrática
+- `bildu-memoria-1` (bildu): Ampliar la Ley de Memoria Democrática para reconocer y reparar a las víctimas del franquismo, la tortura, el terrorismo de Estado y la ultraderecha
+- `pnv-memoria-2` (pnv): Reformas legislativas para que las víctimas del franquismo accedan a la justicia, frente a la interpretación de los tribunales basada en prescripción y Ley de Amnistía de 1977
+- `pp-memoria-1` (pp): Derogar la Ley de Memoria Democrática y sustituirla por una norma consensuada de reconciliación
+- `vox-memoria-1` (vox): Derogar toda la legislación de memoria histórica o democrática
+- `vox-memoria-5` (vox): Cerrar organismos de memoria histórica financiados con dinero público
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `memoria-ley-amnistia-1977` ✅ adoptada ✏️ reformulada (2)
+### `memoria-ley-amnistia-1977` ✅ adoptada
 
-**¿Qué debería hacerse con la Ley de Amnistía de 1977 y con la legislación de memoria en lo relativo a los hechos de la Guerra Civil y el franquismo?**
+**¿Qué debería hacerse con la Ley de Amnistía de 1977 en relación con los crímenes del franquismo?**
 
-_La Ley de Amnistía se aprobó en 1977. ERC, BNG y PNV sostienen que, junto con la prescripción, ha condicionado la actuación de los tribunales ante las denuncias de víctimas del franquismo. PSOE y Sumar proponen desarrollar la Ley de Memoria Democrática de 2022, mientras que PP y Vox proponen derogarla y sustituirla por una norma de reconciliación o concordia._
+_Los tribunales la han aplicado para no investigar delitos de la dictadura. Derogarla permitiría juzgarlos, pero cambiaría un pilar legal de la Transición._
 
-- `derogar-amnistia`: Derogar la Ley de Amnistía de 1977 y reconocer que los crímenes del franquismo no prescriben.
-- `mantener-y-reformar`: Mantener la Ley de Amnistía de 1977 y reformar otras leyes para facilitar el acceso de las víctimas a la justicia.
-- `mantener-y-desarrollar`: Mantener la Ley de Amnistía de 1977 y desarrollar por completo la Ley de Memoria Democrática de 2022.
-- `mantener-y-sustituir`: Mantener la Ley de Amnistía de 1977 y sustituir la legislación de memoria por una norma de reconciliación.
+- `derogar`: Derogarla para que se puedan juzgar los crímenes del franquismo
+- `reformar-acceso`: Mantenerla, pero reformar las leyes para facilitar a las víctimas el acceso a la justicia
+- `mantener`: Mantenerla tal como está y no reabrir esos asuntos
 
-Por qué: ERC y BNG proponen derogar la Ley de Amnistía de 1977; el PNV plantea reformas legislativas para allanar el acceso de las víctimas del franquismo a la justicia; PSOE y Sumar proponen desarrollar la Ley de Memoria Democrática; PP y Vox proponen derogar la legislación de memoria y aprobar una norma de reconciliación o una Ley de Concordia.
+Por qué: ERC y BNG proponen derogar la amnistía de 1977; PNV plantea reformas legislativas para allanar el acceso a la justicia de las víctimas; PP y Vox proponen derogar la ley de memoria y reconciliación sin tocar la amnistía.
 
-Cambios tras la revisión: Reformulo la pregunta y el contexto de forma neutral atribuyendo cada postura a sus partidos, hago concretas las opciones (qué se mantiene y qué se hace) y añado la postura de sustituir la legislación de memoria, que faltaba, con respuestas de extensión similar y sin solapes.
-
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Pregunta doble (Ley de Amnistía y legislación de memoria) que mezcla ejes; las respuestas no cubren derogar la Ley de Memoria sin mantener la amnistía, ni mantener todo sin cambios; 'mantener y reformar' y 'mantener y desarrollar' se solapan; la opción de derogar amnistía es más rotunda y añade premisa sobre imprescriptibilidad; contexto atribuye posturas por partido y es técnico (prescripción), con 'concordia' como eufemismo de un bando.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `erc-memoria-1` (erc): Derogar la ley de amnistía de 1977 y la reforma de la justicia universal de 2014
 - `bng-memoria-1` (bng): Derogar la Ley de Amnistía de 1977 y reconocer la imprescriptibilidad del genocidio y lesa humanidad
 - `pnv-memoria-2` (pnv): Reformas legislativas para que las víctimas del franquismo accedan a la justicia, frente a la interpretación de los tribunales basada en prescripción y Ley de Amnistía de 1977
-- `psoe-memoria-1` (psoe): Desarrollar íntegramente la Ley de Memoria Democrática: exhumar todas las fosas localizadas, banco de ADN y registro de víctimas
-- `sumar-memoria-1` (sumar): Desarrollo reglamentario urgente de la Ley de Memoria Democrática: censo de víctimas, banco de ADN, reforma de la Ley de Secretos Oficiales y revocación de condecoraciones franquistas
+- `junts-memoria-2` (junts): Homologar la ley de memoria española con las de países con pasado dictatorial, denunciando que mantiene la impunidad de los crímenes franquistas
 - `pp-memoria-1` (pp): Derogar la Ley de Memoria Democrática y sustituirla por una norma consensuada de reconciliación
 - `vox-memoria-1` (vox): Derogar toda la legislación de memoria histórica o democrática
-- `vox-memoria-2` (vox): Aprobar una Ley de Concordia
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `memoria-ley-vigente` ✅ adoptada ✏️ reformulada (1)
+### `memoria-ley-memoria-democratica` ✏️ reformulada (1)
 
 **¿Qué debería hacerse con la Ley de Memoria Democrática de 2022?**
 
-_La ley regula aspectos como las exhumaciones, los símbolos y el reconocimiento de las víctimas de la Guerra Civil y la dictadura. Los partidos proponen desde derogarla hasta aplicarla o modificarla._
+_La ley regula, entre otras materias, las exhumaciones, los símbolos y la reparación a las víctimas de la Guerra Civil y el franquismo. Los partidos difieren sobre si debe mantenerse, modificarse o sustituirse._
 
-- `derogar-sin-sustituir`: Derogarla y no aprobar otra ley equivalente sobre memoria histórica.
-- `derogar-y-sustituir`: Derogarla y aprobar en su lugar una norma nueva con otro enfoque.
-- `mantener-y-aplicar`: Mantenerla sin cambios y aplicar las medidas pendientes.
-- `modificar-y-ampliar`: Mantenerla y modificarla para extender su alcance y sus medidas.
+- `derogar-sustituir`: Derogarla y aprobar en su lugar una norma distinta
+- `aplicar`: Mantenerla como está y completar su aplicación
+- `reformar-ampliar`: Mantenerla y reformarla para ampliar derechos y acceso a la justicia
 
-Por qué: Vox propone derogar toda la legislación de memoria y aprobar una Ley de Concordia; el PP, derogar la ley y sustituirla por una norma consensuada; PSOE, ERC y PNV, desarrollarla o garantizar su cumplimiento; Sumar pide su desarrollo urgente y Bildu ampliarla; el BNG la critica porque mantiene la impunidad de los crímenes del franquismo.
+Por qué: PP propone derogar la ley y sustituirla por una norma consensuada, y Vox derogar la legislación de memoria y aprobar una Ley de Concordia. PSOE, Sumar y ERC piden desarrollarla o garantizar su cumplimiento. Bildu plantea ampliarla a más víctimas, y BNG y Junts señalan que mantiene la impunidad de los crímenes del franquismo. El PNV defiende reformas legislativas para que las víctimas del franquismo accedan a la justicia.
 
-Cambios tras la revisión: Formulé el contexto y la pregunta sin valoraciones, y reescribí las cuatro respuestas con extensión y tono similares, sin vocabulario valorativo ('consensuada de reconciliación', 'más reparación') ni redundancias, separando aplicar sin cambios de modificar y ampliar; no añadí una opción de reducir sin derogar porque ninguna propuesta del pack la plantea.
+Cambios tras la revisión: Reduzco las cinco respuestas solapadas a tres posturas distintas (derogar y sustituir, mantener y aplicar, reformar y ampliar) con redacción neutral, sin 'impunidad', 'reconciliación' ni 'concordia'.
 
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Leve asimetría: la opción de derogar aparece desdoblada en dos matices y 'modificar y ampliar' no contempla una reforma que no amplíe (p. ej. modificarla para reducirla); 'Mantenerla sin cambios' y 'aplicar medidas pendientes' mezclan dos ideas.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. 'Derogarla y aprobar una norma distinta' es vaga; 'ampliar derechos' es expresión algo cargada.
 
+- `pp-memoria-1` (pp): Derogar la Ley de Memoria Democrática y sustituirla por una norma consensuada de reconciliación
 - `vox-memoria-1` (vox): Derogar toda la legislación de memoria histórica o democrática
 - `vox-memoria-2` (vox): Aprobar una Ley de Concordia
-- `pp-memoria-1` (pp): Derogar la Ley de Memoria Democrática y sustituirla por una norma consensuada de reconciliación
 - `psoe-memoria-1` (psoe): Desarrollar íntegramente la Ley de Memoria Democrática: exhumar todas las fosas localizadas, banco de ADN y registro de víctimas
-- `erc-memoria-2` (erc): Garantizar el cumplimiento de la Ley de Memoria Democrática
-- `pnv-memoria-1` (pnv): Plena aplicación de las leyes de Memoria Histórica y Democrática, garantizando verdad, justicia y reparación a las víctimas de la Guerra Civil y el franquismo
 - `sumar-memoria-1` (sumar): Desarrollo reglamentario urgente de la Ley de Memoria Democrática: censo de víctimas, banco de ADN, reforma de la Ley de Secretos Oficiales y revocación de condecoraciones franquistas
+- `erc-memoria-2` (erc): Garantizar el cumplimiento de la Ley de Memoria Democrática
 - `bildu-memoria-1` (bildu): Ampliar la Ley de Memoria Democrática para reconocer y reparar a las víctimas del franquismo, la tortura, el terrorismo de Estado y la ultraderecha
 - `bng-memoria-3` (bng): Critica que la Ley de Memoria Democrática mantiene la impunidad de los crímenes del franquismo
+- `junts-memoria-2` (junts): Homologar la ley de memoria española con las de países con pasado dictatorial, denunciando que mantiene la impunidad de los crímenes franquistas
+- `pnv-memoria-2` (pnv): Reformas legislativas para que las víctimas del franquismo accedan a la justicia, frente a la interpretación de los tribunales basada en prescripción y Ley de Amnistía de 1977
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `memoria-secretos-oficiales` ✏️ reformulada (1)
+### `memoria-secretos-oficiales` ✏️ reformulada (2)
 
-**En relación con el acceso a los archivos sobre la Guerra Civil, la dictadura y la violencia política del pasado, ¿qué debería hacerse con la ley de secretos oficiales, que permite mantener documentos del Estado clasificados como secretos?**
+**¿Qué debería hacerse con la normativa sobre secretos oficiales, que regula durante cuánto tiempo y bajo qué condiciones los documentos del Estado permanecen reservados?**
 
-_La ley de secretos oficiales regula qué documentos del Estado se clasifican y durante cuánto tiempo. Quienes quieren más acceso a los archivos lo vinculan a la investigación histórica y a los derechos de las víctimas; quienes piden cautela destacan la seguridad del Estado y la confidencialidad de cierta información._
+_España tiene una ley de secretos oficiales que permite mantener reservados determinados documentos del Estado. Hay quien defiende que el acceso a esos documentos facilita la investigación histórica y de posibles abusos, y quien subraya que el Estado necesita preservar la reserva de cierta información por razones de seguridad._
 
-- `mantener-ley`: Mantener la ley actual sin cambios en sus reglas de clasificación y acceso.
-- `reforma-plazos`: Reformarla para que los documentos clasificados se desclasifiquen automáticamente al cumplirse unos plazos fijados.
-- `nueva-ley-sin-plazos`: Sustituirla por una nueva ley que redefina qué se clasifica y cómo se accede a la información, sin plazos automáticos.
+- `nueva-ley-plazos`: Aprobar una nueva ley que fije plazos tasados, tras los cuales los documentos se desclasifiquen de forma automática
+- `nueva-ley-sin-plazos`: Aprobar una nueva ley que refuerce la transparencia y el acceso, sin desclasificación automática por plazos
+- `reformar-vigente`: Mantener la ley actual y reformarla solo en los puntos concretos que se consideren necesarios
 
-Por qué: PNV propone una nueva ley con desclasificación automática por plazos; Bildu plantea acabar con la ley actual para dar otra con claridad, accesibilidad y protección de derechos; Junts exige una nueva legislación con más transparencia; Sumar propone reformar la ley de secretos oficiales. Las propuestas se dividen entre reformar con plazos automáticos y sustituir la ley por otra con reglas de acceso distintas.
+Por qué: PNV propone una nueva ley con desclasificación automática por plazos tasados. Bildu plantea acabar con la ley actual para asegurar una legislación con claridad y acceso, y Junts exige una nueva legislación que dé transparencia, sin mencionar plazos automáticos. Sumar incluye reformar la Ley de Secretos Oficiales ya existente.
 
-Cambios tras la revisión: Añadí a la pregunta el ámbito de memoria, expliqué la ley en el contexto con ambos enfoques equilibrados, y reescribí las respuestas con la misma extensión y tono neutral, separando con claridad plazos automáticos de nueva ley sin ellos y quitando la formulación cargada.
+Cambios tras la revisión: Aclaro la pregunta y reequilibro el contexto dando igual peso a la apertura y a la reserva, y hago las respuestas más parejas en extensión y más distinguibles (plazos automáticos, nueva ley sin plazos, reforma de la vigente).
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Pregunta larga y técnica (ley de secretos oficiales, clasificación); falta opción de abrir archivos de memoria histórica sin cambiar toda la ley y la de mayor restricción; la opción 3 es vaga y se solapa con la 2 (ambas reforman); el contexto da más matiz al lado pro-acceso; tema de relevancia baja para el votante medio.
+Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. Tema técnico y de nicho; las opciones 2 y 3 son difíciles de separar (nueva ley sin plazos vs. reformar la actual); pregunta larga.
 
 - `pnv-memoria-3` (pnv): Nueva Ley de Secretos Oficiales con desclasificación automática por plazos, para facilitar la investigación de abusos y el trabajo de historiadores
 - `bildu-memoria-2` (bildu): Acabar con la Ley de Secretos Oficiales para esclarecer casos como Mikel Zabalza, Germán Rodríguez y el 3 de Marzo de Gasteiz
 - `junts-memoria-3` (junts): Exigir una nueva legislación de secretos oficiales que dé transparencia a la corrupción y los crímenes de Estado
 - `sumar-memoria-1` (sumar): Desarrollo reglamentario urgente de la Ley de Memoria Democrática: censo de víctimas, banco de ADN, reforma de la Ley de Secretos Oficiales y revocación de condecoraciones franquistas
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Pensiones y Seguridad Social
 
-### `pensiones-competencias` ✅ adoptada ✏️ reformulada (2)
+### `pensiones-competencias-territorio` ✅ adoptada ✏️ reformulada (1)
 
-**¿Quién debería gestionar la Seguridad Social y las pensiones: el Estado, las comunidades autónomas o ambos con un reparto de funciones?**
+**¿Qué administración debería encargarse de la Seguridad Social y las pensiones?**
 
-_Hoy la Seguridad Social se gestiona desde el Estado con una caja única: un fondo común donde se recogen las cotizaciones de todo el territorio y del que salen todas las pensiones. Hay partidos que defienden mantener ese modelo y otros que piden que algunas comunidades gestionen el sistema, en parte o por completo._
+_Hoy la Seguridad Social tiene una caja y una regulación estatales. Algunos partidos proponen transferir parte de su gestión a determinadas comunidades; otros defienden mantenerla como un sistema único._
 
-- `estado-caja-unica`: El Estado debe gestionar todo el sistema, con una única caja común para todo el territorio.
-- `gestion-economica-autonomica`: Las comunidades que lo pidan deben cobrar las cotizaciones y pagar las pensiones, con normas comunes del Estado.
-- `competencias-autonomicas`: Las comunidades que lo pidan deben tener todas las competencias, incluidas las normas y las prestaciones.
+- `estatal`: El Estado, con una caja y una regulación únicas para todo el país
+- `transferir-regimen`: Las comunidades que lo pidan gestionarían la caja y el pago, con normas comunes
+- `transferir-total`: Las comunidades que lo pidan tendrían todas las competencias, incluida la regulación
 
-Por qué: Sumar propone una Seguridad Social como función del Estado, con caja única y sin lucro privado. PNV exige transferir a Euskadi la gestión del régimen económico, dentro del carácter unitario del sistema, y Bildu pide transferirlo a las instituciones vascas y navarras. Junts y BNG piden transferir a Cataluña y Galicia las competencias en Seguridad Social y pensiones.
+Por qué: Sumar defiende una Seguridad Social como función del Estado, con caja única. Bildu y PNV piden transferir la gestión del régimen económico, y el PNV lo plantea dentro de su carácter unitario y del principio de solidaridad. Junts y BNG piden transferir las competencias de Seguridad Social y pensiones a Cataluña y a Galicia.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta, equilibro el contexto, explico qué es la caja única y reescribo las tres respuestas con la misma extensión y una diferencia concreta (gestionar cobros y pagos con normas comunes frente a asumir todas las competencias).
+Cambios tras la revisión: Reformulé la pregunta y el contexto sin sesgo y separé las dos opciones de transferencia con una diferencia concreta (caja y pago con normas comunes, frente a todas las competencias incluida la regulación). Igualé la extensión de las tres respuestas.
 
-Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. Lenguaje técnico (caja única, cotizaciones, competencias, normas y prestaciones); las respuestas 2 y 3 se parecen para un votante corriente y la 1 es más corta que las otras; la pregunta menciona 'ambos con reparto' pero las respuestas lo plantean de forma distinta.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Matiz entre transferir caja/pago y transferir regulación algo técnico; contexto dice 'determinadas comunidades'.
 
-- `sumar-pensiones-2` (sumar): Reforma constitucional que blinde la Seguridad Social como función del Estado sin lucro privado, con reparto y caja única.
-- `pnv-pensiones-1` (pnv): Exigir la transferencia a Euskadi de la gestión del régimen económico de la Seguridad Social, según el Estatuto de Gernika.
 - `bildu-pensiones-4` (bildu): Transferir el Régimen Económico de la Seguridad Social a las instituciones vascas y navarras
+- `pnv-pensiones-1` (pnv): Exigir la transferencia a Euskadi de la gestión del régimen económico de la Seguridad Social, según el Estatuto de Gernika.
 - `junts-pensiones-4` (junts): Transferir las competencias de la Seguridad Social al Govern de Catalunya.
 - `bng-pensiones-1` (bng): Transferir a Galicia las competencias de Seguridad Social y pensiones
+- `sumar-pensiones-2` (sumar): Reforma constitucional que blinde la Seguridad Social como función del Estado sin lucro privado, con reparto y caja única.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `pensiones-complementarias` ✏️ reformulada (2)
+### `pensiones-complementarias` ✏️ reformulada (1)
 
-**¿Qué papel, si alguno, deberían tener los planes de ahorro para la jubilación, de empresas o contratados por cada persona, junto a la pensión pública?**
+**¿Qué papel deberían tener los planes de pensiones de empresa o de ahorro individual junto a la pensión pública?**
 
-_Además de la pensión pública, existen planes de ahorro para la jubilación, ya sean promovidos por empresas y sectores o contratados por cada persona. Hay posturas distintas sobre si deben tener un papel y cuál._
+_Además de la pensión pública, existen planes de empleo y otros sistemas de ahorro para la jubilación, cuyo importe depende de lo aportado y de la evolución de los mercados financieros._
 
-- `solo-publico`: Las pensiones deben cubrirse solo con el sistema público de Seguridad Social, sin planes complementarios.
-- `empleo-voluntario`: Se deben impulsar planes de empleo, de empresa o de sector, a los que cada trabajador pueda adherirse si quiere.
-- `empleo-garantizado`: Se debe garantizar por ley que todos los trabajadores tengan un plan de empleo, acordado entre empresas y sindicatos.
-- `empleo-e-individual`: Se deben impulsar tanto los planes de empleo como los planes de ahorro contratados por cada persona, todos voluntarios.
+- `solo-publico`: La jubilación debe cubrirse solo con el sistema público, sin que gestores privados participen en él
+- `empleo-convenio`: Se deben impulsar planes de empresa pactados en convenios colectivos como complemento de la pensión pública
+- `ahorro-garantizado`: Todos los trabajadores deben tener derecho a un plan complementario de ahorro acumulado con sus aportaciones
 
-Por qué: Sumar propone que la Seguridad Social sea una función del Estado de la que quede excluida toda operación de lucro privado. PSOE y PNV quieren desarrollar el segundo pilar, los fondos o sistemas de empleo, y PNV añade un tercer pilar como complemento del sistema público. Junts quiere garantizar a todos los trabajadores una pensión complementaria de capitalización acordada en la negociación colectiva.
+Por qué: Sumar propone blindar la Seguridad Social como función del Estado excluida de todo lucro privado; PSOE y PNV impulsan el segundo pilar de planes de empleo basados en la negociación colectiva; Junts plantea garantizar a todos los trabajadores una pensión complementaria de capitalización pactada en convenio.
 
-Cambios tras la revisión: Se han igualado la extensión y el tono de las respuestas, se ha quitado la carga negativa de la primera, se ha separado el plan de empleo voluntario del garantizado por ley, se ha dejado el ahorro individual solo en la última opción y se ha simplificado el vocabulario técnico.
+Cambios tras la revisión: Sustituyo términos técnicos o de bando ('capitalización', 'ánimo de lucro privado') por formulaciones neutrales, y aclaro la primera respuesta para que hable de la participación de gestores privados; igualo la extensión de las tres.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Falta una opción de planes individuales sin planes de empleo, y no hay opción de planes obligatorios; las respuestas de empleo son más detalladas y matizadas que 'solo público'; 'planes de empleo' y 'de sector' son jerga y 'empleo-voluntario' y 'empleo-e-individual' se parecen (difieren solo en añadir planes individuales).
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Las opciones 2 y 3 se parecen (ambas complementos privados); la 3 es más larga y la 1 incluye 'gestores privados' con carga; el contexto menciona riesgo de mercados.
 
 - `sumar-pensiones-2` (sumar): Reforma constitucional que blinde la Seguridad Social como función del Estado sin lucro privado, con reparto y caja única.
 - `psoe-pensiones-8` (psoe): Desarrollar fondos de pensiones de empleo (segundo pilar)
 - `pnv-pensiones-7` (pnv): Impulsar el segundo pilar (planes de empleo) y el tercero como complementos del sistema público.
 - `junts-pensiones-5` (junts): Garantizar una pensión complementaria de capitalización pactada en negociación colectiva para asalariados y autónomos.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `pensiones-edad-jubilacion` ✅ adoptada ✏️ reformulada (2)
+### `pensiones-edad-jubilacion` ✅ adoptada
 
-**¿Qué debería hacerse con la edad legal de jubilación?**
+**¿Qué debería hacerse con la edad de jubilación?**
 
-_La edad de jubilación determina durante cuántos años se cotiza y durante cuántos se cobra la pensión. Los programas de los partidos plantean enfoques distintos sobre si debe cambiarse, cómo y con qué criterio._
+_Retrasar la edad de jubilación alivia las cuentas del sistema, pero obliga a trabajar más años. Adelantarla o fijarla supone más gasto._
 
-- `fijar-65`: Fijar la edad ordinaria de jubilación en 65 años.
-- `no-aumentar`: Impedir cualquier aumento de la edad legal de jubilación.
-- `ligar-esperanza`: Permitir retrasar la edad legal solo en proporción a la esperanza de vida.
-- `modalidades-voluntarias`: Añadir modalidades voluntarias de jubilación parcial y activa, sin tocar la edad legal.
+- `bajar-65`: Volver a una edad ordinaria de 65 años para todos, sin exigir una cotización mínima
+- `no-subir`: No aumentar la edad de jubilación ni el periodo de cálculo de la pensión
+- `ligar-esperanza`: Retrasar la edad legal solo si aumenta la esperanza de vida, mediante un factor automático
+- `flexible`: Mantener la edad actual y ofrecer fórmulas de jubilación parcial y activa más flexibles
 
-Por qué: ERC y BNG proponen una edad ordinaria de 65 años; Bildu rechaza cualquier aumento de la edad de jubilación; Junts vincula cualquier retraso de la edad legal al aumento de la esperanza de vida; y el PSOE plantea nuevas modalidades de jubilación parcial y activa, voluntarias y flexibles.
+Por qué: ERC y BNG proponen volver a los 65 años; Bildu rechaza cualquier aumento de edad o del periodo de cómputo; Junts liga cualquier retraso a la esperanza de vida; el PSOE plantea nuevas modalidades de jubilación parcial y activa.
 
-Cambios tras la revisión: Elimino la opción ambigua «mantener la edad vigente» y el «de nuevo», la sustituyo por rechazar cualquier aumento, y igualo la extensión de las respuestas separando la flexibilidad voluntaria de la edad legal.
-
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas mal. Las opciones no cubren bien el abanico: faltan 'adelantar/flexibilizar a la baja' y 'subir la edad por sostenibilidad' sin ligarla a la esperanza de vida; 'fijar 65' y 'no aumentar' se solapan (ambas bloquean subidas); 'modalidades voluntarias' es más técnica y matizada; 'ligar a esperanza de vida' es la única opción que implica subida y está formulada de forma restrictiva ('solo en proporción'). Mezclan criterios distintos (edad fija, mecanismo, flexibilidad).
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `erc-pensiones-1` (erc): Rebajar la edad ordinaria de jubilación a 65 años sin cotización mínima
-- `bng-pensiones-4` (bng): Recuperar la jubilación ordinaria a los 65 años y la parcial a los 61
 - `bildu-pensiones-3` (bildu): Rechazar el aumento de la edad de jubilación y del periodo de cómputo
+- `bng-pensiones-4` (bng): Recuperar la jubilación ordinaria a los 65 años y la parcial a los 61
 - `junts-pensiones-2` (junts): Vincular cualquier retraso de la edad legal de jubilación al aumento de la esperanza de vida.
 - `psoe-pensiones-4` (psoe): Nuevas modalidades de jubilación parcial y activa, y jubilación anticipada para trabajos penosos
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `pensiones-financiacion` ✏️ reformulada (2) ❌ no apta
+### `pensiones-financiacion` ✅ adoptada ✏️ reformulada (3)
 
-**¿Cuál debería ser la principal fuente de financiación de las pensiones?**
+**¿Cómo deberían financiarse principalmente las pensiones públicas?**
 
-_Las pensiones se pagan hoy sobre todo con las cotizaciones que abonan trabajadores y empresas, calculadas sobre el salario. Otras fuentes posibles son los impuestos que recauda el Estado en los Presupuestos, un mayor número de personas cotizando o los planes de pensiones complementarios._
+_Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso._
 
-- `impuestos`: Los impuestos: que los Presupuestos Generales cubran una parte mayor del coste de las pensiones.
-- `cotizantes`: Las cotizaciones: que aumenten con más personas trabajando y con bases de cotización más altas.
-- `separar-gastos`: Las cotizaciones solo para pensiones contributivas: que los Presupuestos paguen los demás gastos.
-- `planes-empleo`: Los planes de empleo: que se sumen a la pensión pública mediante ahorro pactado en convenios.
+- `presupuestos`: Con más aportación de los Presupuestos del Estado, que asumirían los gastos que no son pensiones contributivas
+- `cotizaciones-ampliadas`: Con más ingresos por cotizaciones, gracias a que haya más cotizantes y bases de cotización más altas
 
-Por qué: BNG y ERC proponen financiar las pensiones con cargo a los Presupuestos; Sumar plantea más ingresos con más cotizantes y mayores bases, y Vox sitúa la natalidad como solución a largo plazo, con Junts incluyendo natalidad e inmigración; PNV quiere que las cotizaciones financien solo prestaciones contributivas y que los gastos impropios pasen a los Presupuestos; PSOE, PNV y Junts plantean completar el sistema público con planes de empleo o de capitalización pactados en la negociación colectiva.
+Por qué: BNG y ERC proponen financiar las pensiones con cargo a los presupuestos públicos (BNG, además, con impuestos sobre la riqueza). PNV y Junts quieren que las cotizaciones cubran solo prestaciones contributivas y que otros gastos y fuentes se separen y pasen a los Presupuestos. Sumar plantea reforzar los ingresos con más cotizantes y mayores bases de cotización.
 
-Cambios tras la revisión: Separo las respuestas solapadas (impuestos para las pensiones frente a cotizaciones solo contributivas con el resto a Presupuestos), sustituyo el término técnico, unifico planes de empleo y capitalización, igualo extensión y tono, y formulo la pregunta sin dar por buena ninguna vía.
+Cambios tras la revisión: Reformulo la pregunta sobre un único eje (fuente principal de financiación), elimino la opción de planes complementarios por ser otro eje, quito la mención a impuestos sobre la riqueza, diferencio las dos opciones de cotizaciones y igualo la extensión.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Las opciones se solapan: 'impuestos' y 'separar-gastos' implican ambas más financiación presupuestaria, y 'cotizantes' y 'separar-gastos' comparten las cotizaciones como base. 'Separar gastos' es técnica (contributivas, no contributivas). Las respuestas no son simétricas: la de cotizaciones añade 'bases más altas' y la de empleo añade 'ahorro pactado en convenios'. Falta una opción de planes privados individuales y otra de que no haya cambios. El contexto menciona 'más gente cotizando', que se mezcla con la respuesta. Habría que redefinir las opciones como fuentes claramente distintas y de longitud similar.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La primera respuesta añade una explicación (asumir gastos no contributivos) y la segunda una justificación (más cotizantes y bases altas), con distinta carga; conviene igualar longitud y evitar el matiz de 'gracias a que'. 'Bases de cotización' es algo técnico.
 
 - `bng-pensiones-5` (bng): Financiar las pensiones con cargo a presupuestos e impuestos sobre la riqueza
 - `erc-pensiones-4` (erc): Pata universal de pensiones financiada con presupuestos públicos
-- `sumar-pensiones-3` (sumar): Reforzar el sistema público de pensiones con más ingresos por nuevos mecanismos de financiación, más cotizantes y mayores bases.
-- `vox-pensiones-1` (vox): Afrontar el futuro de las pensiones con más natalidad
-- `junts-pensiones-7` (junts): Eliminar el déficit de la Seguridad Social separando fuentes de financiación e incluyendo natalidad e inmigración como factores de sostenibilidad.
 - `pnv-pensiones-3` (pnv): Destinar las cotizaciones solo a prestaciones contributivas, con aportaciones de los Presupuestos.
 - `pnv-pensiones-5` (pnv): Eliminar los gastos impropios de la Seguridad Social, que pasarían a los Presupuestos Generales.
-- `psoe-pensiones-8` (psoe): Desarrollar fondos de pensiones de empleo (segundo pilar)
-- `pnv-pensiones-7` (pnv): Impulsar el segundo pilar (planes de empleo) y el tercero como complementos del sistema público.
-- `junts-pensiones-5` (junts): Garantizar una pensión complementaria de capitalización pactada en negociación colectiva para asalariados y autónomos.
+- `junts-pensiones-7` (junts): Eliminar el déficit de la Seguridad Social separando fuentes de financiación e incluyendo natalidad e inmigración como factores de sostenibilidad.
+- `sumar-pensiones-3` (sumar): Reforzar el sistema público de pensiones con más ingresos por nuevos mecanismos de financiación, más cotizantes y mayores bases.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Mundo rural y agricultura
 
-### `rural-competencias-pac` ✏️ reformulada (2)
+### `rural-competencias` ✏️ reformulada (2)
 
-**¿Quién debería decidir cómo se reparten y se aplican en España las ayudas agrarias de la Política Agraria Común (PAC) de la Unión Europea?**
+**Las ayudas agrarias de la Unión Europea (la Política Agraria Común, PAC) se aplican en España mediante un plan estratégico. ¿Quién debería decidir cómo se aplican en cada territorio?**
 
-_La PAC es el conjunto de ayudas de la Unión Europea al campo. En España, el Estado elabora el plan que fija cómo se aplican y las comunidades autónomas participan en su gestión. Los partidos difieren sobre quién debería tener la última palabra._
+_La Política Agraria Común (PAC) es el conjunto de ayudas y normas agrarias de la Unión Europea. En España se aplica mediante un plan estratégico, y los programas difieren en qué administración debe diseñarlo y gestionarlo._
 
-- `estado`: El Estado, con un único plan para todo el país.
-- `compartida`: El Estado y cada comunidad, mediante acuerdos entre ambos.
-- `regional`: Cada comunidad, con su propio plan y sin depender del Estado.
+- `plan-estatal`: El Estado, con un único plan estratégico nacional que se revise y simplifique
+- `planes-regionales`: Las comunidades autónomas, con planes estratégicos propios en cada territorio
+- `gestion-bilateral`: Algunos territorios, por acuerdo bilateral con el Estado y sin normativa básica estatal
 
-Por qué: ERC y Junts piden descentralizar o regionalizar la PAC para que los planes se establezcan a nivel territorial. PNV propone una gestión subsidiaria entre Euskadi y el Estado y eliminar normativa básica en su ámbito de competencia. Las propuestas del pack de otros partidos no plantean cambiar el reparto actual, que corresponde a la primera respuesta.
+Por qué: PP y PNV proponen revisar el plan estratégico estatal de la PAC (el PNV, para reducir burocracia); ERC y Junts piden regionalizar la aplicación y que los planes se fijen a nivel territorial; el PNV plantea además una gestión subsidiaria entre Euskadi y el Estado eliminando normativa básica estatal.
 
-Cambios tras la revisión: He explicado qué es la PAC, hecho el contexto más concreto y neutral, y simplificado las respuestas, sin jerga y con extensión similar, para que se distingan mejor.
+Cambios tras la revisión: Explico la sigla PAC en pregunta y contexto, reformulo la pregunta de forma más cercana y pongo la simplificación en la opción estatal con tono equiparable al de las otras.
 
-Nota: claridad 4, neutralidad 4, relevancia 2, respuestas bien. Tema bastante técnico y de nicho para el votante medio; la opción regional añade 'sin depender del Estado', más enfática que las otras, y 'PAC' requiere el contexto para entenderse. Además, la UE exige un plan nacional único, lo que hace poco realista esa opción.
+Nota: claridad 3, neutralidad 4, relevancia 2, respuestas bien. Tema técnico (PAC, plan estratégico, bilateral); la tercera opción es poco comprensible para un votante corriente.
 
-- `pnv-rural-4` (pnv): Bilateralidad con el Estado en materia agraria
+- `pp-rural-3` (pp): Revisar el Plan Estratégico de la PAC y flexibilizar el Pacto Verde y De la Granja a la Mesa
+- `pnv-rural-3` (pnv): Revisar el Plan Estratégico de la PAC para reducir burocracia
 - `erc-rural-2` (erc): Aplicación descentralizada de la PAC y reequilibrio de los fondos europeos de desarrollo rural
 - `junts-rural-1` (junts): Regionalizar los fondos de la PAC para definir desde Cataluña las políticas agrarias
+- `pnv-rural-4` (pnv): Bilateralidad con el Estado en materia agraria
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `rural-lobo-proteccion` ✅ adoptada ✏️ reformulada (1)
+### `rural-lobo` ✅ adoptada ✏️ reformulada (2)
 
-**¿Qué régimen de protección legal debería tener el lobo en España?**
+**¿Qué estatus legal debería tener el lobo en España?**
 
-_El lobo es una especie presente sobre todo en el norte peninsular, y su régimen legal determina si se puede cazar o controlar su población. La protección del lobo se debate en relación con los daños al ganado y con la conservación de la especie._
+_En España existen distintas figuras legales de protección de especies silvestres, y los partidos proponen cambiar el estatus del lobo en direcciones diferentes._
 
-- `proteccion-estricta`: Protegerlo de forma estricta en todo el país, con la categoría legal de especie amenazada.
-- `mantener-regimen`: Mantener el régimen de protección que tiene ahora, sin cambiar su categoría legal.
-- `control-norte`: Permitir el control de su población al norte del Duero y mantener la protección en el resto del país.
-- `sin-proteccion`: Retirarle la protección especial en todo el país, sin distinguir zonas.
+- `amenazadas`: Protegerlo en todo el país, incluyéndolo en el catálogo de especies amenazadas
+- `control-norte`: Retirar la protección solo al norte del Duero, para permitir el control de su población
+- `sacar-listado`: Retirar la protección en todo el país, excluyéndolo del listado de especies protegidas
 
-Por qué: PP propone restablecer la protección previa a 2021 y permitir su control al norte del Duero. Vox propone excluir al lobo del listado de especies protegidas. Sumar propone incluir al lobo ibérico en el Catálogo de Especies Amenazadas. Las respuestas recogen estas tres posturas, más la de mantener el régimen vigente.
+Por qué: El PP propone restablecer la protección previa a 2021 y extraer del listado las poblaciones al norte del Duero, permitiendo su control; Vox propone excluir al lobo del listado de especies; Sumar propone incluir al lobo ibérico en el Catálogo de Especies Amenazadas.
 
-Cambios tras la revisión: Contexto reescrito con tono equilibrado, y respuestas reformuladas en lenguaje llano, con el régimen del norte del Duero explicado y con posturas más diferenciadas y de extensión similar.
+Cambios tras la revisión: Simplifico el lenguaje de listados, quito del contexto la afirmación causal sobre el control de poblaciones y hago que las tres respuestas describan de forma paralela el alcance de la protección.
 
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. "Mantener el régimen actual" es ambiguo porque el votante puede no saber cuál es (LESPRE, protección estricta en todo el país, con cambios recientes); además "especie amenazada" no es exactamente lo mismo que el régimen actual, y la opción de protección estricta y la de mantener pueden confundirse. Falta explicar qué implica cada categoría.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Los términos 'catálogo' y 'listado' son técnicos y se parecen; 'control de su población' es eufemismo ligero.
 
 - `pp-rural-1` (pp): Restablecer la protección del lobo previa a 2021 y permitir su control al norte del Duero
 - `vox-rural-3` (vox): Sacar al lobo del listado de protección especial
 - `sumar-rural-11` (sumar): Incluir al lobo ibérico en el Catálogo de Especies Amenazadas
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `rural-regadio-agua` ✏️ reformulada (2)
+### `rural-regadio` ✏️ reformulada (2)
 
-**¿Qué debería hacer la política pública con la superficie de regadío y el uso del agua en la agricultura?**
+**¿Qué orientación debería tener la política pública sobre el regadío agrícola?**
 
-_El regadío es una parte importante de la agricultura española. Los partidos proponen cosas distintas sobre si debe reducirse, mantenerse con instalaciones más eficientes o ampliarse._
+_El riego sostiene buena parte de la producción agraria, pero requiere mucha agua, y los periodos de sequía han reavivado el debate sobre cómo gestionarlo._
 
-- `limitar`: Aplicar una moratoria al regadío intensivo y reducir de forma progresiva el superintensivo.
-- `modernizar`: Mantener la superficie regada y modernizar las instalaciones para ahorrar agua, con apoyo presupuestario del Estado.
-- `ampliar`: Aumentar la superficie regada y planificar el uso del agua mediante un plan nacional.
+- `limitar`: Limitar el regadío intensivo con una moratoria y reducir progresivamente el superintensivo
+- `modernizar`: Modernizar los regadíos existentes con financiación pública, sin limitar la superficie regada
+- `ampliar`: Ampliar la superficie de regadío y las conexiones entre cuencas con planificación estatal
 
-Por qué: Sumar propone una moratoria del regadío intensivo y reducir el superintensivo. Vox plantea fomentar el aumento de la superficie de riego y un Plan Nacional del Agua. Junts propone modernizar regadíos para optimizar el agua, y ERC reclama que el Estado participe presupuestariamente en esa modernización.
+Por qué: Sumar propone una moratoria del regadío intensivo y reducir progresivamente el superintensivo; ERC y Junts plantean modernizar los regadíos (ERC con participación presupuestaria del Estado); Vox propone fomentar el aumento de la superficie de riego y un Plan Nacional del Agua con interconexión de cuencas.
 
-Cambios tras la revisión: Reduzco las opciones a tres en un solo eje (reducir, mantener y modernizar, o ampliar el regadío), quito la opción que mezclaba competencias autonómicas, corrijo la redundancia de 'limitar' y retiro 'conexión entre cuencas' y un contexto vago.
+Cambios tras la revisión: Igualo la estructura y extensión de las tres respuestas, de modo que cada una indique qué ocurre con la superficie regada y quién actúa, y quito matices desiguales como 'usar menos agua'; el plan nacional pasa a ser 'planificación estatal'.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Jerga técnica ("regadío intensivo", "superintensivo", "moratoria") poco comprensible; la opción de modernizar añade "apoyo presupuestario" y es más matizada, y la de ampliar incluye "plan nacional"; faltan posturas (dejar al mercado/sin intervención, modernizar sin apoyo público) y las respuestas mezclan superficie y modernización, no son del todo excluyentes en el eje.
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. 'Superintensivo' es poco claro; las opciones difieren en longitud y matiz; las dos últimas añaden otras medidas (financiación, conexiones entre cuencas).
 
 - `sumar-rural-5` (sumar): Moratoria del regadío intensivo y reducción del superintensivo
-- `vox-rural-10` (vox): Fomentar regadíos
-- `vox-rural-1` (vox): Plan Nacional del Agua con interconexión de cuencas
-- `junts-rural-10` (junts): Modernizar regadíos
 - `erc-rural-5` (erc): Participación presupuestaria del Estado en la modernización de regadíos
+- `junts-rural-10` (junts): Modernizar regadíos
+- `vox-rural-1` (vox): Plan Nacional del Agua con interconexión de cuencas
+- `vox-rural-10` (vox): Fomentar regadíos
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `rural-tauromaquia-apoyo` ✅ adoptada ✏️ reformulada (2)
+### `rural-tauromaquia` ✏️ reformulada (1)
 
-**¿Qué trato deberían dar las administraciones públicas del Estado a la tauromaquia?**
+**¿Qué papel debería tener el Estado respecto a las corridas de toros?**
 
-_La tauromaquia está regulada por una ley estatal de 2013 que la protege como patrimonio cultural. Los programas electorales plantean medidas distintas sobre esa ley, sobre su apoyo económico y sobre la propia práctica._
+_Una ley de 2013 regula la tauromaquia como patrimonio cultural. Los programas de los partidos difieren sobre si el Estado debe darle apoyo público, mantener la regulación vigente o retirarle ese reconocimiento._
 
-- `abolir`: Abolir las corridas de toros y derogar la ley que las protege como patrimonio cultural.
-- `derogar-ley`: Derogar la ley que las protege como patrimonio cultural, sin prohibir las corridas.
-- `mantener`: Mantener la ley actual de protección cultural, sin añadir ventajas fiscales ni créditos específicos.
-- `apoyar`: Mantener la ley actual y añadir ventajas fiscales y créditos específicos para el sector taurino.
+- `prohibir`: Prohibir las corridas de toros y derogar la ley que las regula como patrimonio cultural
+- `derogar-ley`: Derogar la ley que las regula como patrimonio, sin prohibirlas expresamente
+- `mantener-ley`: Mantener la ley vigente, sin añadir nuevas ayudas públicas
+- `apoyo-fiscal`: Mantener la ley y añadir apoyo con medidas fiscales y crediticias
 
-Por qué: Vox propone apoyar a la tauromaquia con medidas fiscales y crediticias. Sumar propone derogar la ley de protección cultural de la tauromaquia. ERC propone abolir las corridas de toros y derogar esa ley.
+Por qué: Vox propone apoyo fiscal y crediticio a la tauromaquia; Sumar plantea derogar la ley que la protege como patrimonio cultural y ERC aboga por abolir las corridas de toros y derogar esa ley.
 
-Cambios tras la revisión: Se concreta el contexto, se sustituye la jerga técnica por lenguaje llano y se acotan las respuestas a una misma extensión y a un eje único: el grado de protección y apoyo público, de más restrictivo a más favorable.
+Cambios tras la revisión: Pregunta y contexto reformulados sin dar por buena ninguna postura, y respuestas igualadas en extensión y concordancia, con la opción de mantener la ley sin nuevas ayudas y el id 'neutral' renombrado.
 
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Las respuestas 'abolir' y 'derogar-ley' se distinguen bien, pero faltan posturas como retirar solo subvenciones públicas manteniendo la ley, y 'mantener' vs 'apoyar' mezcla dos medidas (ley y ayudas). El contexto es correcto pero la pregunta dice 'Estado' y 'tauromaquia' sin aclarar que incluye ayudas; falta opción de prohibir solo ayudas públicas.
+Nota: claridad 4, neutralidad 3, relevancia 3, respuestas bien. Pregunta sobre 'papel del Estado' pero opciones incluyen prohibición; la opción prohibir incluye ley; contexto dice 'retirarle reconocimiento' y no prohibición; opciones de longitud desigual.
 
 - `vox-rural-7` (vox): Apoyo fiscal a la tauromaquia
 - `sumar-rural-10` (sumar): Derogar la ley de protección de la tauromaquia
 - `erc-rural-8` (erc): Abolir las corridas de toros y derogar la ley de tauromaquia como patrimonio cultural
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Sanidad
 
-### `sanidad-cartera-copagos` ✅ adoptada ✏️ reformulada (2)
+### `sanidad-cobertura-extranjeros` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué alcance debería tener la cartera de servicios de la sanidad pública?**
+**¿Qué criterio debería determinar quién tiene acceso a la atención sanitaria pública?**
 
-_La cartera de servicios es el conjunto de prestaciones que cubre la sanidad pública. Los programas difieren en si debe incluir prestaciones hoy poco o nada cubiertas, como la salud bucodental, la óptica o la psicoterapia, en si debe cambiar a un ritmo y para unos colectivos determinados, o en si debe mantenerse o reducirse._
+_Se trata de decidir qué peso tienen la residencia y la situación legal para acceder a la atención sanitaria con cargo a fondos públicos._
 
-- `ampliar-toda-poblacion`: Ampliarla con prestaciones como dental, óptica o psicoterapia, para toda la población.
-- `ampliar-gradual-colectivos`: Ampliarla por fases, con esas prestaciones dirigidas primero a ciertos colectivos.
-- `mantener-cartera`: Mantenerla como está, sin añadir prestaciones y destinando los recursos a lo ya cubierto.
-- `reducir-cartera`: Reducirla, sacando de la cobertura pública algunas intervenciones que hoy incluye.
+- `residencia-efectiva`: La residencia real en España: acceso para quien viva aquí, sin exigir un tiempo mínimo de estancia.
+- `preferencia-legales`: La situación legal: acceso completo para españoles y residentes legales, y solo urgencias vitales para el resto.
 
-Por qué: Sumar, BNG y Bildu proponen incorporar a la cartera pública prestaciones como salud bucodental, óptica o psicoterapia; el PSOE plantea incorporarlas de forma progresiva a más colectivos, empezando por los mayores de 75 años; el PP centra sus propuestas en reforzar la atención primaria sin añadir prestaciones; Vox propone excluir de la sanidad pública algunas intervenciones como cambio de sexo, aborto y eutanasia.
+Por qué: ERC propone vincular el derecho a la atención sanitaria pública a la residencia efectiva, sin mínimo de estancia, y PNV y PSOE defienden el acceso universal. Vox da preferencia a españoles y residentes legales y limita a los inmigrantes ilegales a urgencias vitales y enfermedades infectocontagiosas. La división es entre un criterio de residencia o universalidad y otro de situación legal.
 
-Cambios tras la revisión: Se convierte en pregunta única y abierta sin "en su caso", se equilibran longitud y tono de las respuestas, se separan ampliación general y por fases, se quita el ejemplo de los mayores y se añade la postura de reducir la cartera.
+Cambios tras la revisión: He fusionado las dos primeras respuestas, que eran la misma postura, en una basada en la residencia real, y he quitado 'equidad' y 'gratuita' para usar un vocabulario neutral.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas bien. "Cartera de servicios" es jerga (el contexto la explica); las respuestas de ampliar son más largas y detalladas con ejemplos que las de mantener/reducir, y "mantener" añade "destinando los recursos a lo ya cubierto" (matiz); "ampliar por fases" mezcla ritmo y colectivos.
+Nota: claridad 5, neutralidad 4, relevancia 5, respuestas bien
 
-- `sumar-sanidad-2` (sumar): Incorporar a la cartera pública salud bucodental, nutrición, óptica, audioprótesis, psicoterapia, terapia ocupacional y fisioterapia, y aprobar una ley de listas de espera con tiempos máximos
-- `bng-sanidad-4` (bng): Ampliar la cartera común de servicios con financiación 100% pública (ortoprótesis, rehabilitación, odontología, podología, logopedia...)
-- `bildu-sanidad-4` (bildu): Incluir servicios oftalmológicos y dentales básicos en la cartera pública
-- `psoe-sanidad-8` (psoe): Incluir empastes e implantes en la cartera de salud bucodental, empezando por mayores de 75 años
-- `pp-sanidad-1` (pp): Plan de choque en Atención Primaria para cubrir el déficit de especialistas, con incentivos y 1.000 plazas formativas más de medicina familiar en 2024
-- `vox-sanidad-6` (vox): Excluir de la sanidad pública cambio de sexo, aborto y eutanasia, y proteger a los menores
+- `erc-sanidad-6` (erc): Garantizar atención sanitaria pública a migrantes por residencia efectiva, sin mínimo de estancia
+- `pnv-sanidad-7` (pnv): Defender el acceso universal al sistema sanitario basado en equidad e igualdad
+- `psoe-sanidad-2` (psoe): Aprobar la Ley de Equidad para ampliar el acceso universal al SNS y garantizar que no se introduzcan nuevos copagos
+- `vox-sanidad-11` (vox): Preferencia sanitaria para españoles y residentes legales; a inmigrantes ilegales solo urgencias vitales y enfermedades infecto-contagiosas
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `sanidad-competencias-territoriales` ✅ adoptada ✏️ reformulada (1)
+### `sanidad-competencias` ✅ adoptada
 
-**¿A quién debería corresponder la gestión y la decisión en materia de sanidad pública en España?**
+**¿Quién debería tener las competencias sanitarias: el Estado o las comunidades autónomas?**
 
-_Hoy las comunidades autónomas gestionan los servicios sanitarios dentro del Sistema Nacional de Salud. Los partidos difieren sobre si esa responsabilidad debe estar en el Estado, en las comunidades o repartirse entre ambos._
+_La sanidad la gestionan hoy las comunidades. Centralizarla busca igualdad de servicios; ampliar la gestión autonómica busca decisiones más cercanas._
 
-- `estado-todo`: El Estado debería recuperar las competencias sanitarias y gestionar un único sistema para toda España.
-- `estado-coordina`: Las comunidades deberían seguir gestionando, pero el Estado debería fijar las normas comunes y coordinar el sistema.
-- `mas-transferencias`: Las comunidades deberían asumir más competencias sanitarias y los centros sanitarios que aún dependen del Estado.
-- `mantener-reparto`: Debería mantenerse el reparto actual de competencias entre el Estado y las comunidades sin cambios.
+- `recentralizar`: Devolver al Estado las competencias para tener un sistema único e igual en toda España.
+- `mantener`: Mantener el reparto actual y mejorar la coordinación del sistema con las comunidades.
+- `mas-autonomia`: Transferir a las comunidades las competencias y los centros sanitarios que aún dependen del Estado.
 
-Por qué: Según las propuestas, Vox quiere recuperar para el Estado las competencias sanitarias y crear un sistema único. El PP plantea una nueva ley que actualice la gobernanza del SNS con participación de las comunidades. ERC, Junts, PNV y BNG piden transferir a sus comunidades más competencias o equipamientos sanitarios.
+Por qué: Vox propone recuperar las competencias y un sistema nacional único; PP plantea una nueva ley de gobernanza del SNS con las comunidades; ERC, Junts, PNV y BNG piden traspasos de equipamientos, hospitales o competencias pendientes.
 
-Cambios tras la revisión: Centré todas las respuestas en quién tiene las competencias, quité la de financiación, añadí la de mantener el reparto actual, igualé su extensión y simplifiqué el contexto, sin dar por buena ninguna postura.
-
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. 'estado-coordina' y 'mantener-reparto' pueden confundirse (ambas mantienen la gestión autonómica) y la primera es más larga y matizada.
+Nota: claridad 5, neutralidad 4, relevancia 4, respuestas bien
 
 - `vox-sanidad-1` (vox): Recuperar para el Estado las competencias sanitarias y crear un sistema nacional de salud único e igual en toda España
+- `vox-sanidad-2` (vox): Plan Nacional de Sanidad para corregir el caos de gestión, con tarjeta sanitaria única y cartera de servicios común
 - `pp-sanidad-3` (pp): Aprobar una nueva Ley General de Sanidad que actualice la gobernanza del SNS e integre lo sanitario y lo sociosanitario
 - `erc-sanidad-5` (erc): Traspasar los equipamientos de asistencia sanitaria que gestionan las comunidades pero siguen en el patrimonio de la Seguridad Social
 - `junts-sanidad-3` (junts): Transferir a la Generalitat los hospitales que gestiona pero son patrimonio del INSS
 - `pnv-sanidad-1` (pnv): Transferir a Euskadi las competencias sanitarias pendientes: formación sanitaria especializada, acreditación de plazas, control de incapacidades laborales y sanidad exterior
 - `bng-sanidad-5` (bng): Eliminar la tasa de reposición de personal sanitario y transferir a Galicia la formación MIR, EIR y PIR
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `sanidad-eutanasia-aborto` ✏️ reformulada (2)
+### `sanidad-modelo-gestion` ✅ adoptada ✏️ reformulada (2)
 
-**¿Qué debería hacerse con la Ley de Eutanasia?**
+**¿Qué papel debería tener la provisión privada en la sanidad financiada con dinero público?**
 
-_La eutanasia está regulada por una ley específica y hoy se presta dentro del sistema público de salud. Los programas electorales plantean opciones distintas sobre esa ley._
+_Hoy parte de la atención sanitaria pública se presta mediante conciertos con centros privados. Hay quien sostiene que esa colaboración puede reducir las esperas y quien sostiene que puede restar recursos a los centros públicos._
 
-- `mantener`: Mantener la ley tal como está, con la prestación en la sanidad pública.
-- `modificar-con-comite`: Modificar la ley tras consultar al Comité de Bioética, sin suprimirla.
-- `derogar-y-excluir`: Derogar la ley y sacar la eutanasia de la sanidad pública.
+- `solo-publica`: Ninguno: la gestión y la prestación deben ser exclusivamente públicas, revirtiendo la externalización ya existente.
+- `publica-sin-ampliar`: Limitado: la sanidad debe seguir siendo pública, gratuita y universal, sin ampliar la gestión privada de servicios.
+- `mas-conciertos`: Mayor: debe ampliarse el recurso a centros privados mediante conciertos para reducir las listas de espera.
 
-Por qué: El PP propone revisar la Ley de Eutanasia tomando en consideración la opinión del Comité de Bioética, mientras que Vox propone derogar la eutanasia y suprimirla de la sanidad pública, con una ley de cuidados paliativos. Los demás partidos no proponen cambiarla en estas propuestas.
+Por qué: Bildu, BNG y Sumar proponen modificar o derogar la Ley 15/1997 o aplicar un plan de desprivatización para que el sistema sea público. El PSOE defiende una sanidad pública, gratuita y universal, sin plantear esa reversión. Vox propone reforzar los conciertos con la sanidad privada para reducir las listas de espera.
 
-Cambios tras la revisión: Pregunta y contexto centrados solo en la ley; respuestas con igual extensión y tono, y la opción de revisión pasa a «modificar tras consultar al Comité de Bioética, sin suprimirla» para distinguirla de mantener y derogar.
+Cambios tras la revisión: Sustituyo 'privatizaciones' por lenguaje neutral, diferencio las opciones 1 y 2 (revertir lo externalizado frente a no ampliarlo), quito la libre elección de la opción 3 para no mezclar ejes y retiro vox-sanidad-4.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Falta una opción intermedia clara (p. ej. ampliar la ley/acceso) y la opción 'modificar' está atada a consultar un Comité de Bioética, un detalle procedimental que la hace más matizada y larga que las demás; el abanico no cubre ampliar derechos ni derogar manteniendo otra regulación; 'sacar de la sanidad pública' y 'derogar' mezclan dos medidas en una respuesta.
-
-- `pp-sanidad-7` (pp): Impulsar los cuidados paliativos y revisar la Ley de Eutanasia
-- `vox-sanidad-5` (vox): Aprobar una Ley de Cuidados Paliativos y derogar eutanasia y aborto
-- `vox-sanidad-6` (vox): Excluir de la sanidad pública cambio de sexo, aborto y eutanasia, y proteger a los menores
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `sanidad-gestion-privada` ✅ adoptada ✏️ reformulada (2)
-
-**¿Qué papel deberían tener los centros privados que atienden a pacientes de la sanidad pública mediante conciertos?**
-
-_Los conciertos son acuerdos por los que centros privados atienden a pacientes de la sanidad pública, por ejemplo a personas en lista de espera. Los partidos discrepan sobre si conviene suprimirlos, reducirlos o reforzarlos._
-
-- `solo-publica`: Suprimirlos: la atención pública debe prestarse solo en centros de gestión pública.
-- `reducir-conciertos`: Reducirlos: usarlos solo de forma excepcional y por un tiempo limitado.
-- `mantener-conciertos`: Mantenerlos: conservarlos como están, junto a la red pública.
-- `ampliar-conciertos`: Ampliarlos: usarlos más para atender a más pacientes públicos.
-
-Por qué: Recoge la división sobre el peso de los centros privados en la sanidad pública. BNG, Bildu y Sumar proponen modificar la Ley 15/1997 o un plan de desprivatización para reforzar lo público. El PSOE defiende una sanidad pública y rechaza la privatización. Vox propone reforzar los conciertos con la sanidad privada para reducir las listas de espera.
-
-Cambios tras la revisión: Centro la pregunta y las respuestas solo en los conciertos, con un mismo eje (suprimir, reducir, mantener, ampliar), longitud similar y lenguaje más llano, y distingo reducir de mantener.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las justificaciones de las respuestas son desiguales (Ampliar suena a ventaja; Reducir añade matiz de excepcionalidad y límite temporal que Mantener no tiene); igualar longitud y tipo de justificación. 'Conciertos' es término algo técnico, aunque el contexto lo explica.
+Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. Contexto y respuestas algo asimétricos: la opción 'Limitado' añade 'pública, gratuita y universal' (vocabulario de un bando) y las etiquetas Ninguno/Limitado/Mayor no se corresponden bien con el texto.
 
 - `bildu-sanidad-1` (bildu): Derogar la Ley 15/1997 que permite la privatización y externalización de servicios sanitarios
 - `bng-sanidad-1` (bng): Garantizar que titularidad, financiación, gestión y provisión sanitaria sean exclusivamente públicas, modificando la Ley 15/97
@@ -1308,510 +1244,510 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las justificacio
 - `psoe-sanidad-6` (psoe): Rechazo frontal a la privatización y defensa de una sanidad pública, gratuita y universal
 - `vox-sanidad-3` (vox): Reducir listas de espera reforzando los conciertos con la sanidad privada
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `sanidad-prestaciones-copago`
+
+**¿Qué debería hacerse con el copago de medicamentos y las prestaciones como dentista u óptica?**
+
+_Ampliar prestaciones gratuitas o reducir copagos supone más gasto público y requiere más financiación._
+
+- `eliminar-copago`: Eliminar los copagos y ampliar mucho la cartera pública con dentista, óptica y otros servicios.
+- `copago-renta`: Mantener el copago, pero reducirlo para rentas bajas y ampliar la cartera de forma progresiva a colectivos concretos.
+- `no-nuevos-copagos`: Mantener el sistema actual y solo impedir que se creen nuevos copagos.
+
+Por qué: BNG y Sumar plantean eliminar el copago y ampliar la cartera; PSOE reforma el copago para rentas bajas, amplía dentales a mayores de 75 años y veta nuevos copagos; Bildu incluye servicios dentales y oftalmológicos básicos.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las respuestas extremas usan 'ampliar mucho'; la tercera opción mezcla mantener con vetar nuevos copagos. Contexto solo menciona costes de una opción.
+
+- `bng-sanidad-3` (bng): Acabar con copagos y repagos farmacéuticos, que califica de impuesto a la enfermedad
+- `bng-sanidad-4` (bng): Ampliar la cartera común de servicios con financiación 100% pública (ortoprótesis, rehabilitación, odontología, podología, logopedia...)
+- `sumar-sanidad-3` (sumar): Crear una empresa farmacéutica pública y avanzar en la eliminación progresiva del copago farmacéutico
+- `sumar-sanidad-2` (sumar): Incorporar a la cartera pública salud bucodental, nutrición, óptica, audioprótesis, psicoterapia, terapia ocupacional y fisioterapia, y aprobar una ley de listas de espera con tiempos máximos
+- `psoe-sanidad-5` (psoe): Reformar el copago farmacéutico en beneficio de rentas inferiores a 18.000 euros
+- `psoe-sanidad-8` (psoe): Incluir empastes e implantes en la cartera de salud bucodental, empezando por mayores de 75 años
+- `psoe-sanidad-2` (psoe): Aprobar la Ley de Equidad para ampliar el acceso universal al SNS y garantizar que no se introduzcan nuevos copagos
+- `bildu-sanidad-4` (bildu): Incluir servicios oftalmológicos y dentales básicos en la cartera pública
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Seguridad y justicia
 
-### `seguridad_justicia-delitos-politicos` ✏️ reformulada (2) ❌ no apta
+### `seguridad_justicia-ley-mordaza-policia` ✅ adoptada
 
-**¿Cómo debería regular el Código Penal los delitos de sedición y malversación?**
+**¿Qué postura prefieres sobre la regulación de las protestas y la actuación policial en ellas?**
 
-_El Código Penal se reformó en 2022 en lo relativo a estos delitos. Los partidos proponen soluciones distintas sobre cuál debe ser su regulación._
+_Se debate entre dar más margen a la policía y limitar sanciones y material antidisturbios para proteger la protesta._
 
-- `endurecer-penas`: Reintroducir ambos delitos con penas superiores a las que tenían antes de 2022.
-- `regulacion-anterior`: Reintroducir ambos delitos con la regulación que tenían antes de 2022.
-- `mantener-actual`: Mantener la regulación vigente tras la reforma de 2022, sin cambios.
+- `derogar`: Derogar la ley de seguridad ciudadana y prohibir las pelotas de goma.
+- `limitar`: Mantener la ley con reformas y límites a las paradas de identificación.
+- `supervision`: Crear un organismo independiente que supervise la actuación policial.
 
-Por qué: PP propone recuperar el delito de sedición y la malversación anterior a la reforma de 2022, adecuando su definición y penas a estándares europeos; Vox propone reintroducir sedición y malversación con penas mayores. Frente a ambas, queda la opción de mantener la regulación vigente.
+Por qué: BNG, Bildu y ERC piden derogar la ley mordaza. Sumar prohíbe las pelotas de goma y restringe las paradas de identificación. Junts exige reformarla con líneas rojas. ERC y Bildu piden un organismo de supervisión policial.
 
-Cambios tras la revisión: Centrada la pregunta en la regulación penal de sedición y malversación, retirando la amnistía y los indultos (asuntos distintos que mezclaban ejes), con respuestas de una sola medida, igual extensión y contexto sin dar por pendiente ninguna opción.
-
-Nota: claridad 2, neutralidad 3, relevancia 3, respuestas mal. Mezcla dos delitos distintos en una sola pregunta y las respuestas son inexactas (la malversación no se eliminó en 2022, solo se modificó, así que "reintroducir ambos" no tiene sentido); además faltan posturas intermedias (recuperar solo la sedición o solo endurecer la malversación) y hay dos opciones de revertir frente a una de mantener; conviene separar en dos preguntas con lenguaje llano.
-
-- `pp-seguridad_justicia-2` (pp): Recuperar el delito de sedición en el Código Penal
-- `pp-seguridad_justicia-3` (pp): Recuperar la malversación en su formulación anterior a la reforma de 2022
-- `vox-seguridad_justicia-1` (vox): Reintroducir los delitos de referéndum ilegal, sedición, traición y malversación, con penas mayores
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `seguridad_justicia-ley-mordaza-policia` ✅ adoptada ✏️ reformulada (2)
-
-**¿Qué debería hacerse con la Ley de Seguridad Ciudadana de 2015?**
-
-_La Ley de Seguridad Ciudadana (2015) regula las sanciones administrativas por determinadas conductas en la vía pública, como la desobediencia o la falta de respeto a los agentes, y establece normas sobre manifestaciones, identificaciones y medios de actuación policial. Los partidos discrepan sobre si debe mantenerse, modificarse o derogarse._
-
-- `derogar`: Derogarla íntegramente y dejar sin efecto sus sanciones y sus normas.
-- `reformar`: Modificarla en aspectos concretos, como los medios antidisturbios o las identificaciones.
-- `mantener`: Mantenerla en vigor tal como está, sin cambios en sus sanciones ni sus normas.
-
-Por qué: Bildu, BNG y ERC proponen derogar la ley o su marco de restricciones; Junts y Sumar plantean reformarla con límites concretos (pelotas de goma, devoluciones en caliente, paradas de identificación, perfiles raciales). Entre las propuestas del pack, ningún partido plantea cambiar la ley en sentido restrictivo, por lo que mantenerla sin cambios queda como la opción de no modificarla.
-
-Cambios tras la revisión: Pregunta más corta y abierta, contexto equilibrado, y tres respuestas simétricas, con 'mantener' sin el asunto añadido del refuerzo policial y 'derogar' y 'reformar' sin justificaciones; se retira la propuesta del PP, que no trata esta ley.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La opción de reformar da ejemplos concretos y las otras no; no hay opción de endurecerla; el nombre oficial es algo técnico.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `bildu-seguridad_justicia-1` (bildu): Derogar la Ley Mordaza, empezando por los artículos sobre 'faltas de respeto' y 'desobediencia' injustificadas
+- `bildu-seguridad_justicia-2` (bildu): Prohibir las pelotas de goma y las devoluciones en caliente
 - `bng-seguridad_justicia-1` (bng): Derogar íntegramente la Ley Mordaza, incluyendo prohibir las pelotas de goma y las devoluciones en caliente
 - `erc-seguridad_justicia-2` (erc): Derogar la ley mordaza y revisar el marco que restringe protesta, movilización y libertad de expresión
-- `junts-seguridad_justicia-6` (junts): Mantener como líneas rojas en la reforma de la Ley mordaza las balas de goma y las devoluciones en caliente
 - `sumar-seguridad_justicia-2` (sumar): Prohibir las pelotas de goma y otros materiales antidisturbios altamente lesivos y regular el uso de la fuerza policial
 - `sumar-seguridad_justicia-4` (sumar): Reformar o derogar la 'ley mordaza' y limitar las paradas de identificación, prohibiendo los perfiles raciales
+- `erc-seguridad_justicia-8` (erc): Crear un organismo independiente de supervisión de la actuación policial y prohibir los perfiles raciales
+- `bildu-seguridad_justicia-3` (bildu): Crear un mecanismo externo e independiente de supervisión e investigación de las actuaciones policiales
+- `junts-seguridad_justicia-6` (junts): Mantener como líneas rojas en la reforma de la Ley mordaza las balas de goma y las devoluciones en caliente
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `seguridad_justicia-prision-permanente` ✅ adoptada ✏️ reformulada (1)
+### `seguridad_justicia-modelo-policial` ✅ adoptada ✏️ reformulada (2)
 
-**¿Qué debería hacerse con la prisión permanente revisable en el Código Penal?**
+**¿Cómo debería repartirse la responsabilidad en seguridad pública entre el Estado y las comunidades autónomas?**
 
-_La prisión permanente revisable es una pena de cárcel de duración no fijada de antemano, que se revisa una vez cumplido un periodo mínimo. Los partidos discrepan sobre si debe mantenerse, ampliarse o suprimirse._
+_En España existen cuerpos policiales estatales y cuerpos autonómicos, y las competencias de cada uno varían según el territorio._
 
-- `suprimir`: Suprimirla del Código Penal.
-- `mantener`: Mantenerla para los delitos a los que se aplica ahora.
-- `ampliar`: Mantenerla y aplicarla también a más delitos.
+- `estatal`: Los cuerpos estatales asumen la seguridad en todo el territorio y las policías autonómicas se integran en ellos.
+- `estatal-reforzado`: Los cuerpos estatales mantienen su papel actual junto a los autonómicos, y se refuerzan con más agentes.
+- `propia`: Los cuerpos de cada comunidad asumen la seguridad pública y los cuerpos estatales dejan de ejercer en su territorio.
 
-Por qué: Las propuestas dividen a los partidos sobre esta pena: el PP plantea ampliarla al asesinato con ocultación de cadáver, mientras que Sumar, ERC, Junts, PNV y BNG proponen eliminarla, derogarla o rechazarla.
+Por qué: Las propuestas dividen a los partidos en tres posturas: Vox quiere suprimir progresivamente las policías autonómicas e integrarlas en los cuerpos nacionales; el PSOE propone seguir reforzando las plantillas de Policía Nacional y Guardia Civil; Junts y BNG piden que los cuerpos propios (catalanes, Policía Galega) asuman las competencias de seguridad.
 
-Cambios tras la revisión: Elimino la opción vaga 'reformar', acorto las respuestas a una sola acción cada una, quito del contexto el argumento disuasorio y la expresión 'indefinida', y dejo tres posturas claramente distintas.
+Cambios tras la revisión: Reformulo las tres respuestas con estructura y verbos paralelos, y la opción intermedia pasa a centrarse en mantener el papel estatal junto al autonómico con refuerzo de agentes; la pregunta queda abierta y neutral.
 
-Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. Falta una opción de endurecer/sustituir por otra pena (p. ej. cadena perpetua sin revisión) y el término 'revisable' es algo técnico; el contexto es neutral pero la opción 'ampliar' es más larga que las otras.
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas bien. La opción 'estatal-reforzado' añade 'más agentes', que es un elemento ajeno al reparto de responsabilidades.
+
+- `vox-seguridad_justicia-6` (vox): Suprimir progresivamente las policías autonómicas e integrarlas en los cuerpos nacionales
+- `psoe-seguridad_justicia-5` (psoe): Seguir aumentando efectivos de Policía Nacional y Guardia Civil, también en el medio rural
+- `junts-seguridad_justicia-8` (junts): Guardia Civil y Policía Nacional dejan de ejercer en Cataluña, con sus competencias asumidas por los cuerpos catalanes
+- `bng-seguridad_justicia-4` (bng): Traspasar a Galicia las competencias de seguridad pública, policía judicial y fiscal y tráfico, con despliegue de la Policía Galega
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `seguridad_justicia-prision-permanente` ✅ adoptada
+
+**¿Qué debería pasar con la prisión permanente revisable?**
+
+_Es una pena de cárcel de duración indefinida para los delitos más graves, que se revisa pasado un tiempo. Unos defienden su dureza; otros la consideran contraria a la reinserción._
+
+- `ampliar`: Mantenerla y aplicarla a más delitos, como el asesinato con ocultación de cadáver.
+- `eliminar`: Eliminarla y apostar por penas orientadas a la reinserción.
+
+Por qué: El PP propone ampliar la prisión permanente revisable. Sumar, ERC, PNV, BNG y Junts piden eliminarla o se oponen a ella, por ser de hecho cadena perpetua y contraria a la reinserción.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `pp-seguridad_justicia-4` (pp): Ampliar la prisión permanente revisable al asesinato con ocultación de cadáver
 - `sumar-seguridad_justicia-1` (sumar): Eliminar la prisión permanente revisable y reformar el sistema de penas hacia penas comunitarias y reinserción
 - `erc-seguridad_justicia-3` (erc): Derogar la cadena perpetua (prisión permanente revisable)
-- `junts-seguridad_justicia-12` (junts): Oponerse a la prisión permanente revisable
 - `pnv-seguridad_justicia-2` (pnv): Rechazar la prisión permanente revisable por ser de hecho cadena perpetua
 - `bng-seguridad_justicia-2` (bng): Derogar la prisión permanente revisable y las medidas de libertad vigilada posteriores a la pena
+- `junts-seguridad_justicia-12` (junts): Oponerse a la prisión permanente revisable
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `seguridad_justicia-seleccion-cgpj` ✏️ reformulada (2)
+### `seguridad_justicia-renovacion-cgpj` ✏️ reformulada (1)
 
-**¿Cómo debería decidirse quién forma parte del Consejo General del Poder Judicial, el órgano que gobierna a los jueces?**
+**¿Quién debería tener el peso principal en la elección de los vocales del Consejo General del Poder Judicial (el órgano de gobierno de los jueces)?**
 
-_Los partidos proponen fórmulas distintas para elegir a los miembros de este órgano y difieren en el papel que deben tener los propios jueces y el Parlamento._
+_Los vocales del Consejo General del Poder Judicial se eligen hoy con intervención tanto de jueces como del Parlamento. Los partidos discrepan sobre quién debe tener más peso en esa elección._
 
-- `jueces`: Que los jueces elijan a los miembros del Consejo que son jueces, sin que el Parlamento intervenga en esa elección.
-- `actual`: Que se mantenga el sistema actual, en el que el Parlamento elige a todos los miembros con parte de ellos propuestos por los jueces.
-- `parlamento`: Que el Parlamento decida más que ahora, con un papel reforzado en la renovación del Consejo.
+- `jueces`: Que los propios jueces y magistrados elijan a los vocales de procedencia judicial.
+- `actual`: Mantener el sistema actual, en el que intervienen jueces y Parlamento.
+- `parlamento`: Dar al Parlamento un papel mayor que el actual en la elección.
 
-Por qué: PP y Vox proponen que los jueces elijan a los vocales de procedencia judicial; el PSOE defiende mantener el sistema actual de doble legitimación; Sumar plantea reforzar el protagonismo del Parlamento en la renovación.
+Por qué: PP y Vox proponen que los jueces elijan a los vocales de procedencia judicial. El PSOE defiende mantener el sistema actual de doble legitimación. Sumar plantea reforzar el protagonismo del Parlamento en la renovación.
 
-Cambios tras la revisión: Simplifico la jerga, centro la pregunta en una sola cuestión (cómo se elige) y reformulo las tres respuestas con extensión similar y diferencias nítidas entre sí.
+Cambios tras la revisión: Elimino la respuesta de destituir a los miembros (trata de la renovación, no de cómo elegirlos) y la propuesta de Junts, quito la mezcla de 'renovar de inmediato' y diferencio 'actual' de 'Parlamento'; el contexto ya no da por buena ninguna postura.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. La opción 'actual' es confusa y no describe bien el sistema vigente (12 vocales judiciales elegidos por el Parlamento, 8 por el Parlamento entre juristas). La opción 'jueces' es más detallada que las demás. 'Parlamento decida más' es vaga y se solapa con 'actual'. Faltan posturas como elección por mayoría cualificada o reforma mixta. 'Órgano que gobierna a los jueces' es una simplificación.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Pregunta algo institucional; 'papel mayor que el actual' es vago.
 
 - `pp-seguridad_justicia-1` (pp): Reformar el sistema de elección del CGPJ para que jueces y magistrados elijan a los 12 vocales de procedencia judicial
 - `vox-seguridad_justicia-2` (vox): Que los propios jueces elijan a los vocales del CGPJ, sin injerencia de partidos
 - `psoe-seguridad_justicia-1` (psoe): Reclamar la renovación inmediata del CGPJ con el sistema actual de doble legitimación
 - `sumar-seguridad_justicia-6` (sumar): Renovar el CGPJ reforzando el protagonismo del Parlamento y convocar de inmediato el pleno de renovación
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Servicios sociales
 
-### `social-ayuda-hijos` ✅ adoptada ✏️ reformulada (1)
+### `social-ayuda-hijos` ✅ adoptada
 
-**¿Cuál debería ser el instrumento principal del Estado para apoyar a las familias con hijos?**
+**¿Qué tipo de ayuda económica debería recibir el Estado para las familias con hijos?**
 
-_Los programas plantean apoyar a las familias con hijos por vías distintas: pagos mensuales, servicios públicos o tiempo de permiso laboral. Cada vía tiene un coste y llega a un número distinto de hogares._
+_Una ayuda universal llega a todas las familias, pero cuesta más; una ayuda dirigida se concentra en quienes tienen menos ingresos._
 
-- `universal`: Una prestación mensual por hijo para todas las familias, con independencia de sus ingresos.
-- `dirigida`: Ayudas económicas por hijo solo para las familias con menos ingresos.
-- `servicios`: Servicios gratuitos para la infancia, como la educación de 0 a 3 años.
-- `permisos`: Permisos de nacimiento y cuidado más largos para madres y padres.
+- `universal`: Una prestación universal por cada hijo, con independencia de los ingresos.
+- `dirigida`: Ayudas dirigidas a familias con menos recursos, como el complemento de ayuda a la infancia.
+- `pobreza-ue`: Ayudas centradas en combatir la pobreza infantil mediante la garantía infantil europea.
+- `gasto-familiar`: Aumentar el gasto general en políticas familiares hasta un porcentaje fijo del PIB.
 
-Por qué: Sumar y ERC proponen una prestación universal por hijo y Junts apunta a ella con vocación universal; PSOE consolida el complemento de ayuda a la infancia y PP plantea ayudas contra la pobreza infantil, ambas orientadas a menores en situación de necesidad; PP y Sumar plantean educación 0-3 gratuita; PSOE, Sumar y ERC amplían permisos de nacimiento y cuidado.
+Por qué: Sumar y ERC proponen una prestación universal por hijo; Junts la ve como horizonte; PSOE consolida el complemento dirigido a menores vulnerables; PP y PNV apuestan por la garantía infantil europea.
 
-Cambios tras la revisión: Reformulo la pregunta como el instrumento principal, con cuatro respuestas de igual longitud y sin detalles técnicos, y un contexto que no reduce el debate a universal frente a dirigida.
-
-Nota: claridad 5, neutralidad 4, relevancia 4, respuestas bien. Las opciones mezclan dimensiones (dinero vs servicios vs tiempo) y falta una opción de 'no priorizar / bajar impuestos a familias'; 'servicios' y 'permisos' son claros pero la última es algo más limitada en detalle.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `sumar-social-2` (sumar): Prestación universal de 200 € mensuales por hijo o hija menor de 18 años
 - `erc-social-5` (erc): Establecer una prestación universal por crianza de hijos
 - `junts-social-3` (junts): Subir la prestación por hijo a cargo, con vocación de universalidad, y ampliar la deducción del IRPF
 - `psoe-social-5` (psoe): Consolidar IMV y Complemento de Ayuda a la Infancia hasta un millón de menores
 - `pp-social-5` (pp): Ayudas contra la pobreza infantil desplegando la Garantía Infantil Europea
-- `pp-social-3` (pp): Educación 0-3 años universal y gratuita, cofinanciada al 50 % por Estado y comunidades
-- `sumar-social-9` (sumar): Comedores escolares gratuitos y educación infantil gratuita de 0 a 3 años
-- `psoe-social-9` (psoe): Ampliar el permiso por nacimiento y cuidado a 20 semanas
-- `erc-social-9` (erc): Ampliar el permiso de maternidad hasta seis meses
+- `pnv-social-1` (pnv): Trabajar por erradicar la pobreza infantil y suscribir la estrategia europea de garantía infantil.
+- `erc-social-6` (erc): Aumentar progresivamente los recursos de políticas familiares hasta el 2,5% del PIB
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ### `social-dependencia-modelo` ✏️ reformulada (2)
 
-**¿Qué reparto de la financiación del sistema de dependencia entre el Estado y las comunidades autónomas debería haber?**
+**Si hubiera que elegir una sola prioridad para el sistema de atención a la dependencia, ¿cuál debería ser?**
 
-_El sistema de atención a la dependencia se financia con aportaciones del Estado y de las comunidades autónomas, que además gestionan los servicios. Los partidos tienen posturas distintas sobre si debe cambiar el reparto de esa financiación y cómo._
+_El sistema de dependencia se financia entre el Estado y las comunidades autónomas, y los servicios los prestan tanto entidades públicas como privadas concertadas. Los partidos proponen prioridades distintas._
 
-- `estado-mitad`: El Estado debería aportar al menos la mitad de la financiación, con una cantidad reservada solo para dependencia.
-- `evaluar-reparto`: Habría que evaluar primero cómo funciona la ley y revisar después el reparto, sin fijar ya un porcentaje.
-- `mantener-reparto`: El reparto entre administraciones debería seguir igual, y destinar más dinero a ayudas al cuidado y plazas en residencias.
+- `financiacion-estatal`: Que el Estado aumente su aportación hasta igualar la de las comunidades autónomas.
+- `evaluar-ley`: Evaluar primero cómo funciona la ley y revisar después su sistema de financiación.
+- `ampliar-servicios`: Ampliar las ayudas al cuidado en el hogar y las plazas en residencias.
+- `agilizar-cobro`: Fijar un plazo máximo de 30 días para empezar a cobrar la prestación.
+- `gestion-publica`: Reducir progresivamente la concertación con empresas privadas con ánimo de lucro.
 
-Por qué: Sumar, ERC, Junts y BNG piden que el Estado aporte el 50 % o al menos lo mismo que las comunidades, y ERC añade un sistema de financiación finalista. El PP propone evaluar la ley y revisar su financiación sin fijar un porcentaje. Vox plantea reforzar las partidas, las ayudas al cuidado en el hogar y las plazas en residencias, sin plantear un cambio en el reparto.
+Por qué: Sumar, Junts, ERC y BNG piden que el Estado eleve su aportación (al 50 % o igualando a las comunidades); Sumar añade acabar progresivamente con la concertación con el sector privado mercantil; el PP plantea evaluar la ley y revisar su financiación; Vox propone reforzar ayudas al cuidado en el hogar y plazas en residencias; el PSOE fija un máximo de 30 días para recibir la prestación.
 
-Cambios tras la revisión: Centro la pregunta y las respuestas solo en el reparto Estado-comunidades, fusiono las dos opciones solapadas de más aporte estatal y dejo opciones de revisión tras evaluar y de mantener el reparto actual, con redacción más sencilla.
+Cambios tras la revisión: Unifico las opciones como prioridades alternativas y excluyentes, reformulo la pregunta como elección de una sola prioridad y sustituyo «mercantiles» por «con ánimo de lucro».
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Tema algo técnico (financiación autonómica); las respuestas mezclan dimensiones (porcentaje del Estado, evaluar la ley, más dinero a ayudas/residencias) y no son simétricas: la primera es concreta, la segunda es procedimental y la tercera añade una medida distinta; faltan posturas como que las CCAA asuman más o financiación privada/copago. 'Mantener' y 'destinar más dinero' no aclara quién paga ese dinero extra.
+Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Las opciones son medidas de naturaleza distinta (financiación, evaluación, servicios, plazos, modelo de gestión), no posturas alternativas sobre un mismo eje; 'evaluar la ley' es poco concreta y 'ánimo de lucro' es una expresión cargada.
 
 - `sumar-social-3` (sumar): Elevar la financiación estatal de la dependencia al 50 % y acabar progresivamente con la concertación con el sector privado mercantil
-- `erc-social-1` (erc): Exigir el cumplimiento de la ley de dependencia con aportación estatal al menos igual a la autonómica
-- `erc-social-2` (erc): Reformar la financiación de la dependencia con un sistema finalista
 - `junts-social-1` (junts): Que el Estado financie la dependencia al 50/50 con la Generalitat y recupere la aportación de 2011
 - `bng-social-1` (bng): Exigir al Gobierno el 50 % de financiación del SAAD y el pago de la deuda con Galicia por dependencia
+- `erc-social-1` (erc): Exigir el cumplimiento de la ley de dependencia con aportación estatal al menos igual a la autonómica
 - `pp-social-2` (pp): Evaluar la Ley de Dependencia y revisar su financiación; declarar la dependencia con el diagnóstico de ELA
 - `vox-social-1` (vox): Reforzar la dependencia, ayudas al cuidado en el hogar, plazas en residencias y programas contra la soledad no deseada
+- `psoe-social-1` (psoe): Plazo máximo de 30 días para prestaciones sociales como la dependencia
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `social-gestion-prestaciones-territorio` ✅ adoptada ✏️ reformulada (1)
+### `social-gestion-imv` ✏️ reformulada (1)
 
-**¿Qué administración debería encargarse de gestionar el Ingreso Mínimo Vital, la ayuda económica para hogares con muy pocos recursos?**
+**¿Qué administración debería encargarse de gestionar el Ingreso Mínimo Vital?**
 
-_El Ingreso Mínimo Vital es una ayuda mensual para hogares con pocos ingresos. Hoy lo gestiona la Administración del Estado, y varias comunidades autónomas tienen además sus propias rentas de inclusión._
+_El Ingreso Mínimo Vital es hoy una prestación estatal para hogares con pocos recursos. Algunas comunidades gestionan además sus propias rentas de inclusión._
 
-- `estado`: La gestión debería seguir en manos del Estado, que la llevaría para todo el país.
-- `comunidades`: La gestión debería pasar a las comunidades autónomas, que la unirían a sus propias rentas.
-- `compartida`: La gestión debería repartirse: el Estado fijaría las condiciones y las comunidades las aplicarían.
+- `estado`: La gestión debe seguir en manos del Estado, con una única prestación para todo el territorio.
+- `comunidades`: La gestión debe traspasarse a las comunidades autónomas, que la adaptarían a su territorio.
 
-Por qué: ERC, Junts y BNG proponen que la gestión del Ingreso Mínimo Vital pase a sus comunidades, integrándolo con las rentas autonómicas. PSOE plantea integrar las prestaciones no contributivas en torno al IMV y una cartera común de servicios sociales, y Sumar una ley estatal de acceso a los servicios sociales como derecho subjetivo.
+Por qué: ERC, Junts y BNG proponen que las comunidades (Cataluña, Galicia) gestionen el IMV, mientras que el PSOE plantea integrar las prestaciones no contributivas en torno al IMV estatal.
 
-Cambios tras la revisión: Pregunta más concreta, con el IMV explicado; respuestas igualadas en extensión y tono, sin jerga ni beneficios añadidos a una de ellas.
+Cambios tras la revisión: Centro la pregunta solo en quién gestiona el IMV, abro el enunciado y elimino las respuestas que mezclaban contenido (itinerarios de empleo, renta europea) para que las dos restantes sean excluyentes.
 
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. La respuesta 'compartida' es más matizada que las otras; 'rentas de inclusión' es término algo técnico y el reparto de competencias es poco prioritario para el votante medio.
+Nota: claridad 5, neutralidad 4, relevancia 3, respuestas bien. La opción de comunidades añade 'que la adaptarían a su territorio' (matiz positivo) mientras la estatal añade 'única prestación'.
 
+- `psoe-social-2` (psoe): Integrar prestaciones no contributivas en torno al IMV
 - `erc-social-3` (erc): Traspasar la gestión del Ingreso Mínimo Vital y otras prestaciones no contributivas a las comunidades
 - `junts-social-2` (junts): Gestión del Ingreso Mínimo Vital por la Generalitat, integrándolo con la Renta Garantizada de Ciudadanía
 - `bng-social-2` (bng): Transferir a Galicia el Ingreso Mínimo Vital para crear una renta gallega de inclusión
-- `psoe-social-2` (psoe): Integrar prestaciones no contributivas en torno al IMV
-- `psoe-social-10` (psoe): Garantizar una cartera común de servicios sociales
-- `sumar-social-4` (sumar): Ley de Garantía de Acceso a los Servicios Sociales con derecho subjetivo
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `social-ingreso-minimo-condiciones` ✏️ reformulada (2)
+### `social-ingreso-minimo-alcance` ✅ adoptada ✏️ reformulada (1)
 
-**¿Cuál debería ser el cambio principal, si lo hay, en el Ingreso Mínimo Vital, la ayuda estatal de renta mínima?**
+**¿Cuál debería ser el cambio principal en el ingreso mínimo vital respecto a quién puede recibirlo y con qué condiciones?**
 
-_El Ingreso Mínimo Vital es una prestación estatal para hogares con pocos recursos. Los partidos proponen cambios distintos: sobre quién puede cobrarla, qué se exige a quien la cobra y qué administración la gestiona._
+_El ingreso mínimo vital es una prestación estatal para hogares con rentas bajas. Las propuestas sobre él difieren en a quién se dirige, qué se exige para cobrarlo y cuánto gasto público supone._
 
-- `ampliar-acceso-cuantias`: Ampliar el número de personas que pueden cobrarla y subir las cuantías.
-- `condicionar-insercion`: Exigir a quien la cobra que participe en itinerarios de inserción laboral.
-- `prioridad-nacionales`: Dar prioridad a los ciudadanos de nacionalidad española en el acceso a ella.
-- `gestion-autonomica`: Traspasar su gestión a las comunidades autónomas, en lugar del Estado.
-- `mantener-actual`: Mantenerla como prestación estatal con las reglas actuales, sin cambios en quién la cobra.
+- `ampliar`: Ampliar el número de beneficiarios y subir las cuantías, con requisitos más sencillos.
+- `condicionar`: Mantener el acceso actual, pero exigir participar en itinerarios de inserción laboral para cobrarlo.
+- `prioridad-nacional`: Mantener la prestación, pero dar prioridad a los ciudadanos españoles en el acceso a las ayudas.
+- `consolidar`: Mantener su alcance actual, consolidándolo e integrando en él otras prestaciones no contributivas.
 
-Por qué: Las propuestas dividen a los partidos según el cambio que priorizan en el IMV: Sumar y Bildu quieren ampliar beneficiarios y cuantías; el PP condicionarlo a itinerarios de inserción laboral; Vox establecer prioridad nacional en las ayudas sociales; ERC, Junts y BNG traspasar su gestión a las comunidades; el PSOE consolidarlo como prestación estatal e integrar en torno a él otras prestaciones no contributivas.
+Por qué: Sumar y Bildu proponen ampliar el IMV a más personas y subir las cuantías; el PP quiere condicionarlo a itinerarios de inserción laboral; Vox plantea prioridad nacional en las ayudas sociales; el PSOE propone consolidarlo e integrar en torno a él otras prestaciones no contributivas.
 
-Cambios tras la revisión: Unifico las respuestas en un solo eje (cuál es el cambio principal), las redacto con extensión y tono parejos, añado la opción de no cambiarlo y quito la jerga de 'consolidar-integrar'.
+Cambios tras la revisión: Hago las respuestas excluyentes (cada una es el cambio principal y las demás partes se formulan como mantenimiento), unifico su extensión y tono, y reescribo el contexto para que no incline la balanza hacia ninguna postura.
 
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. Las respuestas mezclan ejes distintos (quién cobra, condiciones, quién gestiona) y no son excluyentes: se podrían combinar varias, y falta la opción de reducirla o endurecerla en general; 'ampliar y subir' junta dos medidas y la opción de prioridad a nacionales es la única con un criterio de nacionalidad sin equivalente opuesto; 'mantener' es más larga y matizada. Conviene centrar la pregunta en un solo eje.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Opciones mezclan ejes distintos (ampliar, condicionar, nacionalidad, consolidar); 'mantener' aparece en tres y 'consolidar' se confunde con mantener el acceso actual; falta postura de reducir/recortar.
 
 - `sumar-social-1` (sumar): Mejorar el Ingreso Mínimo Vital: incluir a jóvenes de 18 a 23, ampliar a migrantes irregulares y simplificar requisitos
 - `bildu-social-1` (bildu): Ampliar el alcance del IMV elevando los máximos de renta y subiendo las cuantías al menos un 12 %, simplificando trámites y asegurando la tramitación presencial
 - `pp-social-1` (pp): Mejorar el Ingreso Mínimo Vital, condicionándolo a itinerarios de inserción y bonificando cotizaciones de quienes amplíen horas
 - `vox-social-6` (vox): Prioridad nacional en ayudas sociales y vivienda
-- `erc-social-3` (erc): Traspasar la gestión del Ingreso Mínimo Vital y otras prestaciones no contributivas a las comunidades
-- `junts-social-2` (junts): Gestión del Ingreso Mínimo Vital por la Generalitat, integrándolo con la Renta Garantizada de Ciudadanía
-- `bng-social-2` (bng): Transferir a Galicia el Ingreso Mínimo Vital para crear una renta gallega de inclusión
 - `psoe-social-2` (psoe): Integrar prestaciones no contributivas en torno al IMV
+- `psoe-social-5` (psoe): Consolidar IMV y Complemento de Ayuda a la Infancia hasta un millón de menores
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Tecnología y cultura
 
-### `tecnologia_cultura-apoyo-fiscal-cultura` ✅ adoptada ✏️ reformulada (2)
+### `tecnologia_cultura-ayudas-medios` ✏️ reformulada (2)
 
-**Si el Estado apoya la cultura, ¿cuál debería ser su instrumento principal?**
+**¿Cuál de estas debería ser la prioridad principal del Estado en relación con los medios de comunicación y la producción audiovisual?**
 
-_Los programas electorales proponen distintas vías para apoyar la cultura: rebajar impuestos sobre bienes y servicios culturales, incentivar fiscalmente las aportaciones privadas o aumentar el gasto público directo._
+_Los programas electorales plantean medidas distintas sobre financiación, medios públicos, propiedad de los medios y apoyo a productoras. Se pide elegir la que se considera prioritaria._
 
-- `iva-reducido`: Bajar el IVA de los bienes y servicios culturales hasta el tipo mínimo.
-- `incentivos-privados`: Dar ventajas fiscales a quienes aportan dinero privado a la cultura.
-- `gasto-directo`: Subir el gasto público directo, con más presupuesto y ayudas a la cultura.
+- `sin-ayudas-directas`: Retirar las ayudas públicas directas a los medios privados para que se financien por sí mismos.
+- `medio-publico`: Reforzar la radiotelevisión pública como motor de la producción audiovisual.
+- `limite-concentracion`: Fijar por ley un límite a la concentración de medios en manos de un mismo grupo.
+- `pequenas-productoras`: Dirigir el apoyo público a las pequeñas productoras independientes de los grandes grupos.
 
-Por qué: ERC, Junts y BNG proponen bajar el IVA cultural al 4 % o al tipo superreducido; PP, PSOE y Vox plantean incentivos a la aportación privada (nueva ley de mecenazgo, deducciones para artes escénicas y música); Sumar propone elevar el presupuesto de cultura hasta el 1 % de los PGE y extender el Bono Cultural Joven.
+Por qué: Vox propone prohibir las ayudas públicas directas a medios privados; el PSOE, promover a RTVE y otros entes públicos como motor de la producción audiovisual; Sumar, limitar el porcentaje de concentración de medios en un mismo ámbito; ERC, modificar la definición de productor independiente para proteger a las pequeñas productoras no dependientes de conglomerados.
 
-Cambios tras la revisión: Reformulé la pregunta para que trate solo del instrumento principal, hice las tres respuestas excluyentes y de igual extensión, quité la opción de mantener lo actual y el contexto vago, y sustituí el término técnico «mecenazgo».
+Cambios tras la revisión: Reformulo la pregunta como prioridad principal para que las opciones sean excluyentes, simplifico la opción técnica de las productoras y igualo extensión y tono de las cuatro respuestas.
 
-Nota: claridad 4, neutralidad 3, relevancia 2, respuestas mal. Falta la opción de que el Estado no deba apoyar la cultura o la dejaría al mercado, y la pregunta presupone el apoyo estatal; además las opciones no son excluyentes (se pueden combinar) y los instrumentos son algo técnicos y de poca relevancia para el votante; la opción de gasto directo es más larga/detallada.
+Nota: claridad 4, neutralidad 3, relevancia 2, respuestas mal. Las opciones son medidas de ejes distintos (subvenciones, medios públicos, concentración, productoras) que no se excluyen entre sí; el tema interesa poco al votante medio.
 
-- `erc-tecnologia_cultura-2` (erc): Reducir el IVA al 4% a todos los productos, servicios y eventos culturales
-- `junts-tecnologia_cultura-9` (junts): Bajar al 4 % el IVA de la cultura
-- `bng-tecnologia_cultura-6` (bng): Rebajar el IVA de bienes culturales al tipo superreducido
-- `psoe-tecnologia_cultura-6` (psoe): Equiparar deducciones de artes escénicas y música con las del cine
-- `pp-tecnologia_cultura-5` (pp): Nueva ley de mecenazgo y de patrimonio cultural
-- `vox-tecnologia_cultura-8` (vox): Plan nacional de patrimonio histórico-artístico y ley de mecenazgo
-- `sumar-tecnologia_cultura-5` (sumar): Ley de derechos culturales y extensión del Bono Cultural Joven a toda la población de 16 a 30 años
-- `sumar-tecnologia_cultura-6` (sumar): Aumentar el presupuesto de cultura hasta el 1 % de los PGE
+- `vox-tecnologia_cultura-3` (vox): Prohibir ayudas públicas directas a medios privados
+- `psoe-tecnologia_cultura-10` (psoe): Promover el papel de RTVE en la producción audiovisual
+- `sumar-tecnologia_cultura-10` (sumar): Limitar la concentración de medios de comunicación
+- `erc-tecnologia_cultura-11` (erc): Modificar la definición de productor independiente para proteger a pequeñas productoras
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `tecnologia_cultura-competencias-cultura-deporte` ✏️ reformulada (1)
+### `tecnologia_cultura-competencias-cultura` ✅ adoptada ✏️ reformulada (1)
 
-**¿Quién debería gestionar y financiar la cultura pública en España?**
+**¿Qué nivel de gobierno debería gestionar las políticas y el presupuesto de cultura y deporte?**
 
-_Hoy el Ministerio de Cultura gestiona fondos y organismos estatales, y las comunidades autónomas tienen también competencias propias. Las propuestas difieren en cómo repartir la gestión y la financiación entre el Estado, las comunidades y los particulares._
+_Hoy buena parte de la política cultural y deportiva depende de ministerios estatales. Los programas difieren sobre si debe mantenerse esa gestión estatal, repartirse con las comunidades o transferirse a ellas._
 
-- `estado`: El Estado central gestiona la cultura pública y destina a ella un presupuesto mayor.
-- `transferir-todo`: Las comunidades autónomas reciben todas las competencias y el presupuesto de cultura del Estado.
-- `fondos-territorializados`: El Estado conserva sus competencias y entrega a cada comunidad parte de los fondos para gestionarlos.
-- `mecenazgo`: El Estado reduce su gestión directa y la financiación se apoya en incentivos fiscales al mecenazgo.
+- `estado`: El Estado debe mantener la gestión y el presupuesto, con leyes y pactos estatales para todo el país.
+- `transferir-todo`: Las comunidades deben asumir íntegramente las competencias y el presupuesto de cultura y deporte.
+- `fondos-territorializados`: El Estado debe conservar sus competencias, pero entregar a las comunidades los fondos estatales para que los gestionen.
 
-Por qué: ERC propone transferir íntegramente las competencias y el presupuesto del Ministerio de Cultura; Junts y BNG piden territorializar fondos y traspasar competencias concretas; PSOE y Sumar plantean políticas estatales (pacto de Estado, 1% de los PGE); PP y Vox proponen una nueva ley de mecenazgo.
+Por qué: ERC propone transferir íntegramente a las comunidades las competencias y el presupuesto de Cultura y Deportes; Junts plantea territorializar los fondos estatales de cultura y lengua para que los gestione el gobierno catalán, y BNG traspasar fondos y competencias del audiovisual. PSOE propone un Pacto de Estado por la Cultura y PP una nueva ley estatal de mecenazgo, manteniendo el marco estatal.
 
-Cambios tras la revisión: Limité la pregunta a la cultura (quitando el deporte), reformulé el contexto sin premisas y rehíce las respuestas con igual extensión y posturas distintas, sustituyendo 'mixto' por una opción de mecenazgo.
+Cambios tras la revisión: Fusiono las dos respuestas casi idénticas de gestión estatal en una, acoto la de fondos territorializados a fondos estatales y dejo un contexto que describe las tres posturas sin destacar desventajas de ninguna.
 
-Nota: claridad 4, neutralidad 4, relevancia 2, respuestas mal. Las opciones mezclan dos ejes (quién gestiona y cuánto/cómo se financia) y faltan posturas como recortar el gasto cultural público; 'estado' y 'fondos-territorializados' se solapan en parte (Estado gestiona vs. reparte fondos). Tema de baja relevancia para el voto; 'estado' añade 'presupuesto mayor' y 'mecenazgo' queda como opción de otro bando con más matices.
+Nota: claridad 4, neutralidad 4, relevancia 2, respuestas bien. Tema de baja prioridad; 'leyes y pactos estatales' añade detalle solo a una opción.
 
 - `erc-tecnologia_cultura-1` (erc): Transferir íntegramente las competencias y presupuesto del Ministerio de Cultura a las comunidades
+- `erc-tecnologia_cultura-4` (erc): Disolver el Ministerio de Deportes y transferir sus competencias a las comunidades
 - `junts-tecnologia_cultura-8` (junts): Territorializar los fondos estatales de cultura y lengua y más recursos para museos consorciados
 - `bng-tecnologia_cultura-7` (bng): Traspasar fondos y competencias de fomento de la industria cinematográfica y audiovisual gallega
 - `psoe-tecnologia_cultura-5` (psoe): Pacto de Estado por la Cultura
-- `sumar-tecnologia_cultura-6` (sumar): Aumentar el presupuesto de cultura hasta el 1 % de los PGE
 - `pp-tecnologia_cultura-5` (pp): Nueva ley de mecenazgo y de patrimonio cultural
-- `vox-tecnologia_cultura-8` (vox): Plan nacional de patrimonio histórico-artístico y ley de mecenazgo
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `tecnologia_cultura-medios-comunicacion` ✏️ reformulada (2)
+### `tecnologia_cultura-datos-plataformas` ✏️ reformulada (2) ❌ no apta
 
-**¿Qué papel debería tener el Estado en la financiación y la propiedad de los medios de comunicación?**
+**¿Qué medida principal debería adoptar el Estado ante el uso de datos personales por las grandes empresas tecnológicas?**
 
-_Los medios de comunicación se financian con ingresos de lectores y anunciantes, con ayudas públicas o con titularidad pública. Los programas electorales plantean enfoques distintos sobre la intervención del Estado en este ámbito._
+_Las grandes empresas tecnológicas utilizan datos de sus usuarios en sus servicios y negocios. Los programas proponen instrumentos distintos para ordenar ese uso._
 
-- `sin-ayudas`: Que el Estado no dé ayudas directas a medios privados y estos se financien con sus propios ingresos.
-- `limitar-concentracion`: Que una ley limite el porcentaje que un mismo grupo puede tener en un ámbito de comunicación.
-- `medios-publicos`: Que el Estado refuerce los medios públicos y su papel en la producción audiovisual.
-- `apoyar-pequenos`: Que el Estado apoye a las productoras pequeñas e independientes, no vinculadas a grandes grupos.
+- `pago-usuarios`: Que las empresas paguen a los usuarios por el uso de sus datos.
+- `autorizacion-previa`: Que un organismo público autorice antes cualquier explotación de datos.
+- `registro-obligatorio`: Que las empresas registren obligatoriamente los sistemas que usan con datos.
+- `supervision-agencia`: Que una agencia pública supervise el uso de datos y algoritmos.
 
-Por qué: Vox propone prohibir las ayudas públicas directas a medios privados y desmontar los oligopolios informativos; Sumar quiere una norma que limite el porcentaje de un mismo ámbito comunicacional; el PSOE promueve el papel de RTVE y los entes públicos en la creación audiovisual; ERC quiere modificar la definición de productor independiente para proteger a las pequeñas productoras.
+Por qué: Las propuestas difieren en el instrumento: Vox plantea una pasarela de datos con pago a particulares y tributación de las grandes tecnológicas; Sumar, que ninguna empresa explote datos sin autorización previa de un organismo regulador; Junts, un registro obligatorio de los sistemas de IA que usan las empresas; el PP, desarrollar la Estrategia Nacional de IA con una Agencia Española de Supervisión.
 
-Cambios tras la revisión: Reformulo la pregunta de forma más concreta y abierta (papel del Estado), y igualo la extensión y el tono de las respuestas, quitando lenguaje valorativo y el matiz técnico de la definición oficial.
+Cambios tras la revisión: Elimino la opción de regulación europea (compatible con las demás), separo la compensación de la tributación, y igualo la extensión y el tono de las cuatro respuestas, que ahora son excluyentes.
 
-Nota: claridad 3, neutralidad 3, relevancia 2, respuestas mal. Pregunta doble (financiación y propiedad) y respuestas que tratan cosas distintas (ayudas, concentración, medios públicos, productoras); no son excluyentes (se pueden combinar) y falta la opción de reducir/privatizar medios públicos o mantener el statu quo. 'Productoras' es audiovisual, no medios de comunicación en sentido estricto. Las opciones intervencionistas son más numerosas que la no intervención. Tema de baja relevancia para el voto.
+Nota: claridad 3, neutralidad 4, relevancia 3, respuestas mal. 'autorizacion-previa', 'registro-obligatorio' y 'supervision-agencia' se confunden entre sí (todas son control administrativo); además 'registro' y 'algoritmos' son técnicos y no hay opción de no intervenir.
 
-- `vox-tecnologia_cultura-3` (vox): Prohibir ayudas públicas directas a medios privados
-- `vox-tecnologia_cultura-6` (vox): Desmontar oligopolios informativos
-- `sumar-tecnologia_cultura-10` (sumar): Limitar la concentración de medios de comunicación
-- `psoe-tecnologia_cultura-10` (psoe): Promover el papel de RTVE en la producción audiovisual
-- `erc-tecnologia_cultura-11` (erc): Modificar la definición de productor independiente para proteger a pequeñas productoras
+- `vox-tecnologia_cultura-1` (vox): Pasarela de datos con pago a particulares y tributación para tecnológicas extranjeras
+- `sumar-tecnologia_cultura-4` (sumar): Propiedad común de los datos gestionada por un organismo público que autorice su explotación
+- `junts-tecnologia_cultura-2` (junts): Regular la IA: registro obligatorio de sistemas, límites a los datos y juzgados especializados
+- `pp-tecnologia_cultura-1` (pp): Desarrollar la Estrategia Nacional de IA con Agencia Española de Supervisión e impulsar el reglamento europeo
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `tecnologia_cultura-menores-pantallas-apuestas` ✅ adoptada ✏️ reformulada (2)
+### `tecnologia_cultura-iva-cultura` ✏️ reformulada (1)
 
-**Respecto al uso que hacen los menores de redes sociales, videojuegos y apuestas, ¿qué tipo de medida deberían priorizar los poderes públicos?**
+**¿Qué medida fiscal, si alguna, debería usarse para facilitar el acceso a la cultura y al deporte?**
 
-_Los programas electorales proponen instrumentos distintos: normas sobre el acceso a las redes, programas de prevención y atención, regulación de ciertos elementos de los videojuegos y límites a la publicidad de apuestas._
+_El IVA aplicado a la cultura y al deporte afecta al precio que paga el público y a lo que recauda el Estado. Otra vía son las deducciones fiscales y el mecenazgo, que incentivan la financiación de estas actividades._
 
-- `acceso-redes`: Normas que regulen el acceso de los menores a las redes sociales.
-- `prevencion-atencion`: Programas públicos de prevención y atención del uso problemático.
-- `productos-videojuegos`: Una ley que regule los pagos por premios aleatorios en videojuegos.
-- `publicidad-apuestas`: Restricciones a la publicidad y a las promociones de las apuestas.
+- `iva-cultura-deporte`: Bajar el IVA tanto de los productos y eventos culturales como de la actividad deportiva.
+- `iva-solo-cultura`: Bajar el IVA de los bienes culturales y mantener el del deporte como está.
+- `deducciones-mecenazgo`: Dejar el IVA como está y apoyar con deducciones fiscales y mecenazgo.
 
-Por qué: El PSOE propone un grupo de trabajo con el sector privado y expertos para regular el acceso de menores a redes sociales; Vox, programas de prevención y atención del uso, abuso y adicción a nuevas tecnologías; Sumar, una ley de cajas botín (loot boxes) para proteger a menores; el BNG, restringir los anuncios y promociones de las casas de apuestas y elaborar planes contra la ludopatía.
+Por qué: ERC y Junts proponen rebajar el IVA cultural (al 4 %) y también el de la actividad y los servicios deportivos; BNG plantea bajar solo el de los bienes culturales al tipo superreducido; PSOE (deducciones para artes escénicas y música) y PP (nueva ley de mecenazgo) apuestan por incentivos fiscales y mecenazgo.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre el tipo de medida (sin dar por supuesta una protección concreta), uniformo las respuestas en extensión y eje de instrumento, quito el inciso sobre sector y expertos y sustituyo la jerga 'cajas de recompensa' por 'pagos por premios aleatorios'.
+Cambios tras la revisión: Reformulo la pregunta como abierta sobre la medida fiscal y sustituyo las respuestas por tres posturas excluyentes en un mismo eje (IVA en cultura y deporte, IVA solo en cultura, deducciones y mecenazgo), eliminando la opción de mantener sin apoyo, que ninguna propuesta respalda.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. Pregunta triple (redes, videojuegos, apuestas) que mezcla ámbitos; las respuestas no son comparables (una por ámbito) y faltan posturas como 'no intervenir/responsabilidad de las familias' o 'prohibir'. La opción de videojuegos es técnica ('pagos por premios aleatorios') y la de prevención es más genérica; no son excluyentes en la práctica.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien
 
-- `psoe-tecnologia_cultura-2` (psoe): Regular el acceso de menores a redes sociales con un grupo de trabajo
-- `vox-tecnologia_cultura-9` (vox): Prevención de adicción a nuevas tecnologías y videojuegos en jóvenes
-- `sumar-tecnologia_cultura-11` (sumar): Regular las loot boxes para proteger a menores
-- `bng-tecnologia_cultura-8` (bng): Restringir publicidad de casas de apuestas y planes contra la ludopatía
+- `erc-tecnologia_cultura-2` (erc): Reducir el IVA al 4% a todos los productos, servicios y eventos culturales
+- `erc-tecnologia_cultura-5` (erc): Reducir el IVA de la actividad física y deportiva
+- `junts-tecnologia_cultura-9` (junts): Bajar al 4 % el IVA de la cultura
+- `junts-tecnologia_cultura-6` (junts): IVA reducido para servicios deportivos y mejora del mecenazgo
+- `bng-tecnologia_cultura-6` (bng): Rebajar el IVA de bienes culturales al tipo superreducido
+- `psoe-tecnologia_cultura-6` (psoe): Equiparar deducciones de artes escénicas y música con las del cine
+- `pp-tecnologia_cultura-5` (pp): Nueva ley de mecenazgo y de patrimonio cultural
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Modelo territorial
 
-### `territorial-encaje-cataluna` ✅ adoptada ✏️ reformulada (2)
+### `territorial-autodeterminacion` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué debería hacerse con el encaje de Cataluña en España?**
+**¿Qué debería ocurrir con las consultas de autodeterminación en una parte de España?**
 
-_Los programas de los partidos proponen caminos distintos sobre el nivel de autogobierno de las comunidades autónomas y el modo de decidir el estatus de Cataluña._
+_Actualmente la Constitución no regula referendos de autodeterminación en una parte del territorio. Los partidos discrepan sobre si debe existir algún cauce legal para votar sobre la relación de un territorio con el Estado y sobre cómo tratar las consultas no autorizadas._
 
-- `menos-autogobierno`: Reducir el autogobierno autonómico, devolviendo al Estado competencias como educación, sanidad, seguridad y justicia.
-- `marco-actual-reformado`: Mantener el autogobierno autonómico actual, mejorando la financiación y la coordinación entre administraciones.
-- `nuevo-pacto-votado`: Ampliar el autogobierno con un nuevo pacto con la Generalitat, que se votaría en Cataluña dentro de España.
-- `referendum-independencia`: Acordar con el Estado un referéndum en Cataluña en el que se decida si pasa a ser un Estado independiente.
+- `referendo-pactado`: Se debería permitir un referéndum acordado con el Estado en el que se pueda votar la independencia del territorio
+- `votar-pacto`: Se debería permitir una votación en el territorio solo para ratificar un nuevo acuerdo con el Estado, sin incluir la independencia
+- `sin-referendo-dialogo`: No se debería permitir ninguna votación de este tipo; los cambios deberían tratarse dentro del marco constitucional actual
+- `tipificar-consultas`: No se debería permitir ninguna votación de este tipo, y las convocadas sin autorización deberían ser delito en el Código Penal
 
-Por qué: Las propuestas se dividen según el grado de autogobierno y quién decide. Vox propone devolver competencias al Estado. PP y PSOE proponen reformar la financiación y la cooperación entre administraciones dentro del marco autonómico. Sumar propone un nuevo pacto con reconocimiento plurinacional y votación en Cataluña. ERC, Junts y BNG plantean un referéndum o el reconocimiento de la autodeterminación.
+Por qué: ERC, Junts, BNG y Bildu proponen referendos o el reconocimiento de la autodeterminación o del derecho a decidir; Sumar propone que el nuevo pacto con Cataluña se vote en las urnas; PP y Vox quieren recuperar los delitos de sedición y de referéndum ilegal.
 
-Cambios tras la revisión: Cada respuesta pasa a contener una sola medida sobre un único eje (grado de autogobierno y modo de decidir), sin jerga penal, con extensión similar y con la diferencia entre pacto votado y referéndum de independencia explícita; la pregunta se formula de forma abierta.
+Cambios tras la revisión: Reformulé pregunta y contexto en términos neutrales y abiertos, quité 'derecho a decidir' y 'castigar', y separé con claridad las cuatro posturas con redacción y extensión homogéneas.
 
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. La pregunta mezcla el nivel de autogobierno general con el estatus de Cataluña; las respuestas varían en longitud y detalle (la 1 enumera competencias concretas, la 3 y la 4 añaden mecanismos); falta una opción de recentralización/statu quo sin reforma o sin votación explícita, y el abanico omite el federalismo; "encaje" es algo jergal. Conviene igualar el detalle de las respuestas.
+Nota: claridad 4, neutralidad 4, relevancia 5, respuestas bien. Las dos últimas opciones comparten el rechazo al referéndum y se distinguen solo por penalizar; el contexto afirma la situación constitucional como hecho.
 
-- `vox-territorial-1` (vox): Devolver al Estado las competencias en Educación, Sanidad, Seguridad y Justicia
-- `pp-territorial-3` (pp): Reformar la financiación autonómica negociándola con todas las CCAA, preservando su autonomía fiscal
-- `psoe-territorial-2` (psoe): Ley de Cohesión Territorial y fomento de la colaboración (cogobernanza)
-- `sumar-territorial-1` (sumar): Nuevo pacto territorial que reconozca España como realidad plurinacional
-- `sumar-territorial-3` (sumar): Mesa de diálogo con la Generalitat y votación en Cataluña del nuevo pacto resultante
 - `erc-territorial-1` (erc): Negociar un referéndum de autodeterminación en Cataluña con acompañamiento internacional
 - `junts-territorial-2` (junts): Reconocimiento internacional del derecho de autodeterminación de Cataluña
 - `bng-territorial-5` (bng): Convocar referendos vinculantes, incluido el de autodeterminación
+- `bildu-territorial-1` (bildu): Reconocer el carácter plurinacional del Estado, Euskal Herria como nación y el derecho a decidir
+- `sumar-territorial-3` (sumar): Mesa de diálogo con la Generalitat y votación en Cataluña del nuevo pacto resultante
+- `pp-territorial-1` (pp): Recuperar el delito de sedición y regular la deslealtad constitucional, incluidos referendos no autorizados
+- `vox-territorial-6` (vox): Reintroducir delitos de referéndum ilegal, sedición, traición y malversación
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `territorial-financiacion` ✅ adoptada ✏️ reformulada (2)
+### `territorial-competencias` ✏️ reformulada (2)
 
-**¿Cómo debería repartirse entre el Estado y las comunidades autónomas la recaudación y la decisión sobre los impuestos?**
+**¿Qué cambios, si los hay, debería haber en el reparto de competencias entre el Estado y las comunidades autónomas?**
 
-_Los programas difieren en quién recauda y gestiona los impuestos y en cuánta capacidad de decisión tiene cada comunidad sobre ellos._
+_Las comunidades autónomas gestionan hoy competencias como educación, sanidad o seguridad. Los partidos plantean propuestas distintas sobre quién debe ejercer cada competencia y cómo deben relacionarse las administraciones._
 
-- `modelo-comun`: Un mismo modelo de financiación para todas las comunidades, pactado con ellas, que respete su capacidad actual de decidir impuestos.
-- `suelo-estatal`: Un mismo modelo de financiación para todas, con un nivel mínimo de impuestos fijado por el Estado que ninguna pueda rebajar.
-- `gestion-estatal`: Una sola administración tributaria estatal que recaude y gestione todos los impuestos, también en las comunidades.
-- `regimen-propio`: Un régimen propio para ciertos territorios, que recauden sus impuestos y pacten bilateralmente con el Estado su aportación.
-- `titularidad-total`: Que cada comunidad que lo pida sea titular de todos los impuestos pagados en su territorio y negocie con el Estado.
+- `devolver-estado`: El Estado debería recuperar competencias como educación, sanidad, seguridad y justicia
+- `delimitar`: Las competencias deberían seguir como están, pero con una lista más precisa de qué administración hace cada cosa
+- `cooperacion`: Las competencias deberían seguir como están, pero con una ley y reuniones periódicas para decidir en común
+- `transferir-mas`: Algunas comunidades deberían recibir más competencias y negociar de forma directa con el Estado
 
-Por qué: PP y PSOE proponen reformar el sistema de financiación autonómica con un modelo común (el PP negociándolo con todas las comunidades); Sumar plantea un mínimo estatal en sucesiones que las comunidades no puedan rebajar; Vox quiere que la Agencia Tributaria estatal gestione y recaude todos los tributos; Bildu, PNV y BNG defienden un modelo de concierto y negociación bilateral con el Estado, y Junts que la Generalitat sea titular de todos los impuestos.
+Por qué: Vox propone devolver al Estado las competencias en educación, sanidad, seguridad y justicia. El PP quiere delimitar con más precisión el marco competencial de cada administración. El PSOE propone una Ley de Cohesión Territorial y reconocer la Conferencia de Presidentes como órgano de cogobernanza. Bildu, PNV y BNG exigen transferencias pendientes, y el PNV añade una relación bilateral con el Estado.
 
-Cambios tras la revisión: Reformulo la pregunta de forma abierta, igualo longitud y tono de las respuestas, evito jerga y separo el régimen de concierto bilateral (Bildu, PNV, BNG) de la titularidad total de impuestos (Junts).
+Cambios tras la revisión: Formulé la pregunta de forma abierta ("qué cambios, si los hay") y reescribí las respuestas en lenguaje llano, sin términos como Conferencia de Presidentes o bilateral, y separé mejor 'delimitar' (lista precisa de competencias) de 'cooperación' (ley y reuniones para decidir en común).
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas bien. Lenguaje técnico (titularidad, administración tributaria, bilateral, régimen propio) y respuestas largas con matices desiguales; 'modelo-comun' y 'suelo-estatal' se parecen (ambas modelo común) y 'regimen-propio' y 'titularidad-total' se confunden (ambas pacto bilateral con recaudación propia); el modelo-comun suena más conciliador ('pactado') y falta la opción de más centralización en decisión de tipos sin gestión única.
+Nota: claridad 4, neutralidad 4, relevancia 5, respuestas bien. 'delimitar' y 'cooperacion' son parecidas (ambas mantienen el reparto actual y solo cambian el mecanismo), y un votante dudaría entre ellas.
 
-- `pp-territorial-3` (pp): Reformar la financiación autonómica negociándola con todas las CCAA, preservando su autonomía fiscal
-- `psoe-territorial-1` (psoe): Aprobar en un año un nuevo sistema de financiación autonómica
-- `sumar-territorial-6` (sumar): Fijar un mínimo estatal en sucesiones y donaciones que las comunidades no puedan rebajar
-- `vox-territorial-10` (vox): Gestión de todos los tributos por la AEAT, sin agencias regionales
-- `junts-territorial-5` (junts): La Generalitat debe tener la titularidad de todos los impuestos
-- `bng-territorial-2` (bng): Nuevo modelo de financiación basado en concierto económico y bilateralidad, con Hacienda Galega
-- `bildu-territorial-5` (bildu): Renegociar el Concierto Económico y Convenio Navarro de igual a igual
-- `pnv-territorial-7` (pnv): Respeto al Concierto: tributos nuevos concertables y capacidad normativa vasca
+- `vox-territorial-1` (vox): Devolver al Estado las competencias en Educación, Sanidad, Seguridad y Justicia
+- `pp-territorial-5` (pp): Delimitar el marco competencial para evitar solapamientos y duplicidades
+- `psoe-territorial-2` (psoe): Ley de Cohesión Territorial y fomento de la colaboración (cogobernanza)
+- `psoe-territorial-3` (psoe): Reconocer la Conferencia de Presidentes como máximo órgano de cogobernanza política
+- `bildu-territorial-3` (bildu): Exigir la transferencia de todas las competencias pendientes del Estatuto Vasco y el Amejoramiento Navarro
+- `pnv-territorial-3` (pnv): Culminar las transferencias pendientes del Estatuto de Gernika, incluido el régimen económico de la Seguridad Social
+- `bng-territorial-3` (bng): Transferir competencias laborales, Seguridad Social y pensiones, y seguridad pública con Policía Galega
+- `pnv-territorial-1` (pnv): Reconocimiento nacional de Euskadi y bilateralidad con el Estado mediante soberanía compartida
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `territorial-lenguas-cooficiales` ✏️ reformulada (2)
+### `territorial-lenguas` ✏️ reformulada (2)
 
-**¿Hasta dónde debería llegar el uso del catalán, el euskera, el gallego y otras lenguas cooficiales fuera de las instituciones de sus propias comunidades?**
+**¿Qué presencia deberían tener las lenguas cooficiales en las instituciones del Estado?**
 
-_Las lenguas cooficiales son oficiales en sus comunidades junto al español. Los partidos tienen propuestas distintas sobre su uso en la Administración del Estado, en el Congreso, en las instituciones europeas y entre el personal público estatal destinado en esos territorios._
+_Catalán, euskera y gallego son cooficiales en sus comunidades. La pregunta se refiere a su uso en la Administración central, el Congreso y las instituciones europeas, no a la enseñanza._
 
-- `solo-espanol`: Las instituciones del Estado deben funcionar en español, y las demás lenguas deben usarse solo en las instituciones de sus comunidades.
-- `administracion-estatal`: Debe garantizarse que los ciudadanos usen su lengua en trámites con la Administración del Estado, y las demás instituciones centrales siguen en español.
-- `congreso-y-ue`: Deben usarse también en el Congreso y tener presencia en la UE, sin exigir su conocimiento al personal de la Administración estatal.
-- `exigir-funcionariado`: Deben usarse en el Estado, el Congreso y la UE, y el funcionariado estatal destinado en esos territorios debe tener que conocerlas.
+- `espanol-garantizado`: Las instituciones del Estado deben garantizar el uso del español en todo el territorio, como lengua común
+- `derecho-tramites`: Las lenguas cooficiales deben poder usarse en los trámites de la ciudadanía con la Administración del Estado
+- `presencia-plena`: Las lenguas cooficiales deben tener presencia plena: en el Congreso, en la UE y como requisito para el funcionariado destinado allí
 
-Por qué: Vox propone garantizar el uso del español en todo el territorio. Sumar, Bildu, PNV y BNG proponen garantizar el uso de las lenguas cooficiales ante la Administración del Estado. PNV, ERC y Junts añaden su presencia en las instituciones europeas, y ERC también su uso en el Congreso. Solo ERC exige conocer la lengua al funcionariado estatal destinado en esos territorios.
+Por qué: Vox propone garantizar el uso del español en todo el territorio. Sumar, Bildu, BNG y PNV piden garantizar el uso de las lenguas cooficiales en la Administración del Estado. ERC va más allá: pide que sean lenguas de trabajo del Congreso, que sean oficiales en la UE y que se exija la lengua al funcionariado estatal destinado en esos territorios. PNV también pide su oficialidad en la UE.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre el alcance del uso fuera de las instituciones autonómicas, y reescribo las respuestas con la misma extensión, sin "además" que las encadene, con una diferencia concreta entre ellas y sin términos técnicos como "oficialidad"; añado la propuesta de BNG.
+Cambios tras la revisión: Reduzco las respuestas a tres posturas excluyentes ordenadas en un solo eje (de menor a mayor presencia de las lenguas cooficiales), con redacción y longitud equiparables, y reformulo la pregunta como abierta.
 
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas bien. Pregunta con varios asuntos mezclados (Administración, Congreso, UE, funcionariado); las opciones son escalonadas y acumulativas, y no hay postura intermedia que acepte el Congreso pero no la UE ni una que exija conocimiento sin UE. La primera respuesta es más restrictiva y la última más larga; 'funcionariado' y 'UE' son algo técnicos. Separar en preguntas más simples.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La opción 'presencia-plena' es más larga y detallada que las demás y añade el requisito para funcionarios; la formulación del español como 'lengua común' es la de un bando.
 
 - `vox-territorial-4` (vox): Garantizar el uso del español en todo el territorio
 - `sumar-territorial-4` (sumar): Garantizar el uso efectivo de las lenguas cooficiales y aprobar una Ley de Lenguas
 - `bildu-territorial-4` (bildu): Garantizar el uso del euskera en las administraciones dependientes del Estado y exigir respeto a las demás lenguas propias
+- `bng-territorial-7` (bng): Normalizar el gallego en la administración central, RTVE y justicia
 - `pnv-territorial-8` (pnv): Defender la cooficialidad y el uso del euskera en la Administración del Estado
 - `pnv-territorial-9` (pnv): Oficialidad y uso de euskera, catalán y gallego en las instituciones europeas
 - `erc-territorial-7` (erc): Que catalán, euskera, gallego y otras sean lenguas de trabajo del Congreso
 - `erc-territorial-8` (erc): Exigir catalán como requisito para el funcionariado estatal destinado en territorios catalanohablantes
 - `erc-territorial-9` (erc): Instar a que catalán, occitano y lengua de signos catalana sean oficiales en la UE
-- `junts-territorial-7` (junts): Catalán oficial en la UE
-- `bng-territorial-7` (bng): Normalizar el gallego en la administración central, RTVE y justicia
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `territorial-reparto-competencias` ✅ adoptada
+### `territorial-policias-autonomicas`
 
-**¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?**
+**¿Qué debería pasar con las policías de las comunidades autónomas y la Policía Nacional y Guardia Civil?**
 
-_Competencias como educación, sanidad, seguridad o justicia pueden gestionarse desde el Estado o desde las comunidades; también hay quien propone más traspasos._
+_Algunas comunidades tienen policía propia. El modelo afecta a quién garantiza la seguridad y a quién depende._
 
-- `devolver-estado`: Devolver al Estado competencias como educación, sanidad, seguridad y justicia.
-- `delimitar`: Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades.
-- `completar-traspasos`: Completar las transferencias pendientes a las comunidades que las reclaman.
-- `ampliar-autogobierno`: Ampliar el autogobierno, incluidas policía propia, infraestructuras y justicia.
+- `suprimir-autonomicas`: Suprimir progresivamente las policías autonómicas e integrarlas en los cuerpos nacionales
+- `mantener`: Mantener el reparto actual sin cambios
+- `ampliar-autonomicas`: Que los cuerpos autonómicos asuman las competencias de seguridad en su territorio, incluso sustituyendo a los estatales
 
-Por qué: Vox quiere devolver competencias al Estado; PP delimitar el marco competencial; Bildu y PNV exigir transferencias pendientes; BNG y Junts policía propia y traspasos.
+Por qué: Vox propone suprimir las policías autonómicas, mientras Junts y BNG quieren que cuerpos propios asuman la seguridad y el PNV quiere Ertzaintza como policía judicial.
 
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. Las opciones extremas enumeran competencias concretas (y la última incluye policía propia) mientras las intermedias son más genéricas; 'devolver' y 'completar traspasos' llevan connotaciones. Falta opción de eliminar o reducir autonomías de forma más radical o de independencia/federalismo asimétrico, pero el abanico es razonable. 'Completar transferencias pendientes' es algo técnico.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien
 
-- `vox-territorial-1` (vox): Devolver al Estado las competencias en Educación, Sanidad, Seguridad y Justicia
-- `vox-territorial-2` (vox): Estado unitario administrativamente descentralizado
-- `pp-territorial-5` (pp): Delimitar el marco competencial para evitar solapamientos y duplicidades
-- `bildu-territorial-3` (bildu): Exigir la transferencia de todas las competencias pendientes del Estatuto Vasco y el Amejoramiento Navarro
-- `pnv-territorial-3` (pnv): Culminar las transferencias pendientes del Estatuto de Gernika, incluido el régimen económico de la Seguridad Social
-- `pnv-territorial-5` (pnv): Que la organización judicial culmine en el Tribunal Superior de Justicia del País Vasco, con Consejo Vasco de Justicia y Ertzaintza como policía judicial
-- `bng-territorial-3` (bng): Transferir competencias laborales, Seguridad Social y pensiones, y seguridad pública con Policía Galega
+- `vox-territorial-5` (vox): Suprimir progresivamente las policías autonómicas
 - `junts-territorial-9` (junts): Guardia Civil y Policía Nacional dejan sus competencias en Cataluña, asumidas por cuerpos catalanes
+- `bng-territorial-3` (bng): Transferir competencias laborales, Seguridad Social y pensiones, y seguridad pública con Policía Galega
+- `pnv-territorial-5` (pnv): Que la organización judicial culmine en el Tribunal Superior de Justicia del País Vasco, con Consejo Vasco de Justicia y Ertzaintza como policía judicial
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Trabajo
 
-### `trabajo-convenios-competencia` ✏️ reformulada (1)
+### `trabajo-convenios-competencias` ✏️ reformulada (2)
 
-**¿A qué nivel territorial debería decidirse la regulación laboral y los convenios colectivos (los acuerdos entre sindicatos y empresarios sobre condiciones de trabajo)?**
+**¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas en materia laboral y de negociación colectiva?**
 
-_Hoy la legislación laboral es estatal y los convenios de ámbito estatal tienen un papel importante en la negociación colectiva. Varias propuestas piden dar más competencias a las comunidades autónomas; otras no plantean cambios en este reparto._
+_En España la legislación laboral y buena parte de los convenios colectivos son de ámbito estatal. Algunos partidos proponen que las comunidades autónomas tengan distintos grados de competencia en este ámbito._
 
-- `estatal`: Todo debe decidirse a nivel estatal, con las mismas reglas laborales en todas las comunidades
-- `gestion-autonomica`: La ley sigue siendo estatal, pero las comunidades gestionan su aplicación, por ejemplo la Inspección de Trabajo
-- `convenios-propios`: La ley sigue siendo estatal, pero los convenios de cada comunidad tienen prioridad sobre los estatales
-- `marco-propio`: Las comunidades que lo pidan aprueban su propia legislación laboral y negocian sus propios convenios
+- `estatal-con-inspeccion`: La legislación y los convenios siguen siendo estatales; las comunidades solo gestionan la Inspección de Trabajo.
+- `prioridad-convenios-autonomicos`: La legislación sigue siendo estatal, pero los convenios autonómicos tienen prioridad sobre los estatales.
+- `marco-laboral-propio`: Cada comunidad que lo pida puede aprobar su propio marco de relaciones laborales.
 
-Por qué: Separa a quienes piden traspasar la Inspección de Trabajo (ERC, Bildu), a quienes piden que los convenios autonómicos prevalezcan sobre los estatales (Bildu, PNV, BNG) y a quienes reclaman un marco propio de relaciones laborales (Junts, PNV, BNG, Bildu), frente a los programas que no plantean cambios en el reparto territorial.
+Por qué: Las propuestas de ERC y Bildu piden traspasar la Inspección de Trabajo; Bildu, PNV y BNG piden que los convenios autonómicos prevalezcan sobre los estatales; y Bildu, PNV, BNG y Junts reclaman un marco propio de relaciones laborales (vasco, gallego o catalán). La pregunta recoge ese gradiente de competencia territorial.
 
-Cambios tras la revisión: Reduje la pregunta a un único eje (nivel territorial), quité la opción de pactos de empresa, que respondía a otro eje, y sustituí las opciones solapadas por cuatro grados de descentralización distintos con redacción más llana.
+Cambios tras la revisión: Reformulo la pregunta para aclarar que se trata del reparto de competencias entre Estado y comunidades, y uniformo las respuestas en longitud y tono.
 
-Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. Terminología técnica (convenios, prioridad aplicativa, competencias); 'gestion-autonomica' y 'convenios-propios' son matices que un votante corriente distingue con dificultad; la opción 'estatal' no menciona convenios y 'marco-propio' es más larga; el contexto cita 'varias propuestas' sin precisar.
+Nota: claridad 3, neutralidad 4, relevancia 3, respuestas bien. Terminología técnica ('negociación colectiva', 'convenios autonómicos') poco accesible y asunto de poco interés para el votante medio.
 
-- `bildu-trabajo-3` (bildu): Dar prioridad aplicativa a los convenios propios vascos y autonómicos frente a los estatales
+- `erc-trabajo-7` (erc): Traspasar la Inspección de Trabajo a las comunidades
 - `bildu-trabajo-6` (bildu): Transferir la Inspección de Trabajo y ampliar su plantilla mientras tanto
-- `bildu-trabajo-7` (bildu): Establecer el Marco Vasco y Navarro de Relaciones Laborales para la negociación colectiva
+- `bildu-trabajo-3` (bildu): Dar prioridad aplicativa a los convenios propios vascos y autonómicos frente a los estatales
 - `pnv-trabajo-1` (pnv): Prevalencia de los convenios colectivos autonómicos sobre los estatales cuando sean más favorables, y marco propio de relaciones laborales para Euskadi.
-- `pnv-trabajo-2` (pnv): Reclamar un marco autónomo vasco de relaciones laborales y modificar el ámbito de eficacia de los convenios.
 - `bng-trabajo-4` (bng): Prevalencia de los convenios sectoriales y gallegos sobre los de empresa y estatales
+- `bildu-trabajo-7` (bildu): Establecer el Marco Vasco y Navarro de Relaciones Laborales para la negociación colectiva
+- `pnv-trabajo-2` (pnv): Reclamar un marco autónomo vasco de relaciones laborales y modificar el ámbito de eficacia de los convenios.
 - `bng-trabajo-6` (bng): Transferir las competencias laborales para crear un marco gallego de relaciones laborales
 - `junts-trabajo-6` (junts): Crear un marco propio de relaciones laborales catalán con prevalencia de convenios y pactos de empresa.
-- `erc-trabajo-7` (erc): Traspasar la Inspección de Trabajo a las comunidades
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `trabajo-despido-mochila` ✅ adoptada ✏️ reformulada (2)
+### `trabajo-despido-reforma` ✅ adoptada
 
-**¿Qué modelo debería seguir la protección económica de los trabajadores frente al despido?**
+**¿Qué haría con las reformas laborales y las indemnizaciones por despido?**
 
-_Los programas electorales plantean opciones distintas sobre cómo compensar a quien pierde su empleo: cambiar la cuantía de la indemnización, crear fondos individuales, reforzar las garantías frente al despido o mantener la regulación actual._
+_Los cambios en la normativa laboral afectan a la facilidad de despedir, al coste del despido y a la estabilidad del empleo._
 
-- `indemnizacion-45-dias`: Recuperar por ley una indemnización de 45 días de salario por año trabajado, con salarios de tramitación
-- `fondo-individual`: Crear un fondo individual por trabajador, nutrido por la empresa, que se conserve al cambiar de empleo
-- `causa-y-readmision`: Reforzar las garantías frente al despido, con readmisión o indemnización adicional si no hay causa
-- `mantener-regulacion`: Mantener la regulación laboral vigente y no derogar las reformas ya aprobadas
+- `derogar-45`: Derogar las reformas y recuperar la indemnización de 45 días por año trabajado
+- `mantener`: Mantener la reforma laboral actual sin nuevos cambios de fondo
+- `reforzar-garantias`: Mantener la base actual pero reforzar las garantías frente al despido
+- `mochila`: Sustituir parte de la indemnización por un fondo de capitalización individual para cada trabajador
+- `derogar-actual`: Derogar la reforma actual para aplicar otra orientada a reducir cargas a las empresas
 
-Por qué: Bildu, ERC y BNG proponen recuperar la indemnización de 45 días por año trabajado; Junts (mochila austríaca con nuevo sistema de indemnizaciones) y el PP (cuentas individuales portables) apuestan por fondos individuales del trabajador; Sumar propone garantías frente al despido con un sistema restaurativo y disuasorio; el PSOE defiende no derogar las reformas laborales en marcha.
+Por qué: ERC, Bildu y BNG quieren recuperar los 45 días; PSOE defiende mantener la reforma; Sumar refuerza garantías frente al despido; Junts propone la mochila austríaca; Vox deroga la reforma actual por otras vías.
 
-Cambios tras la revisión: Se reformula la pregunta como abierta sobre el modelo de protección, se quita la cifra de 45 días del contexto, se aclara el fondo individual y se igualan la extensión y el eje de las cuatro respuestas, de modo que se excluyan entre sí.
+Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. 'Derogar la reforma actual para reducir cargas a las empresas' es redacción más valorativa; 'mantener' y 'reforzar garantías' se parecen algo.
 
-Nota: claridad 3, neutralidad 3, relevancia 4, respuestas mal. Las respuestas mezclan niveles distintos (cuantía, fondo individual, causa/readmisión, statu quo) y no son del todo excluyentes; la opción de 45 días es muy detallada (salarios de tramitación) y la de mantener regulación añade 'no derogar reformas'; falta opción de abaratar/flexibilizar el despido; 'causa y readmisión' y '45 días' se solapan al incluir indemnización; términos como 'salarios de tramitación' son técnicos.
-
-- `bildu-trabajo-1` (bildu): Recuperar la indemnización por despido de 45 días y los salarios de tramitación
 - `erc-trabajo-1` (erc): Derogar las reformas laborales y recuperar indemnización de 45 días por año
+- `bildu-trabajo-1` (bildu): Recuperar la indemnización por despido de 45 días y los salarios de tramitación
 - `bng-trabajo-1` (bng): Derogación íntegra de las reformas laborales y restitución de indemnización de 45 días, autorización administrativa en despidos colectivos y salarios de tramitación
-- `junts-trabajo-2` (junts): Implantar la «mochila austríaca»: fondo de capitalización para trabajadores y nuevo sistema de indemnizaciones por despido.
-- `pp-trabajo-3` (pp): Crear cuentas individuales portables para los trabajadores, nutridas con parte de las cotizaciones de la empresa
-- `sumar-trabajo-4` (sumar): Reforzar garantías frente al despido con readmisión o indemnización adicional y causalidad reforzada.
 - `psoe-trabajo-2` (psoe): Mantener la reforma laboral y no derogar reformas en marcha
+- `sumar-trabajo-4` (sumar): Reforzar garantías frente al despido con readmisión o indemnización adicional y causalidad reforzada.
+- `junts-trabajo-2` (junts): Implantar la «mochila austríaca»: fondo de capitalización para trabajadores y nuevo sistema de indemnizaciones por despido.
+- `vox-trabajo-1` (vox): Derogar la reforma laboral de Yolanda Díaz
+- `pp-trabajo-3` (pp): Crear cuentas individuales portables para los trabajadores, nutridas con parte de las cotizaciones de la empresa
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `trabajo-jornada-laboral` ✅ adoptada ✏️ reformulada (2)
+### `trabajo-jornada-laboral` ✅ adoptada
 
-**¿Qué debería hacerse con la duración máxima de la jornada laboral?**
+**¿Qué haría con la duración de la jornada laboral semanal?**
 
-_La duración máxima de la jornada se fija por ley y se concreta en convenios colectivos. Los programas electorales plantean opciones distintas: modificar ese máximo por ley, probar fórmulas nuevas en algunas empresas, cambiar la organización de los horarios o no tocar la regulación actual._
+_Reducir la jornada puede mejorar la conciliación, pero supone costes y ajustes para las empresas. Hay propuestas de ley y otras de pactar con las empresas._
 
-- `reducir-por-ley`: Reducir por ley el máximo de horas semanales para todos los sectores, manteniendo el salario
-- `pilotos-voluntarios`: Mantener el máximo legal y probar reducciones de jornada o semanas de cuatro días en empresas concretas
-- `flexibilizar-horarios`: Mantener el máximo legal y permitir a las empresas repartir las horas con más flexibilidad en el año
-- `sin-cambios`: Mantener la regulación actual del máximo legal y de los horarios, sin nuevas reducciones ni fórmulas
+- `reducir-32`: Reducirla por ley a unas 32 horas semanales sin bajar el salario
+- `reducir-35-375`: Reducirla por ley a un tope intermedio, de unas 35 a 37,5 horas, sin bajar el salario
+- `pilotos-flexible`: Probar reducciones solo mediante pilotos y fomentar horarios flexibles o semana de cuatro días
+- `flex-horas`: No reducirla; dar más flexibilidad a empresas y trabajadores con bancos de horas
 
-Por qué: Sumar, Bildu y BNG proponen reducir la jornada por ley sin reducción salarial (Sumar 37,5 h en 2024 y diálogo hacia 32 h; Bildu 32 h; BNG 35 h). PSOE continúa un piloto de reducción de jornada en industria y un plan de trabajo flexible con semana de cuatro días, y ERC plantea la semana de 4 días. El PP propone flexibilidad horaria y banco de horas sin afectar a las horas trabajadas ni al salario. La última opción recoge la postura de no impulsar cambios, que ningún programa del pack plantea expresamente.
+Por qué: Sumar propone 37,5 h y luego 32; Bildu 32 h y BNG 35 h sin recorte salarial. PSOE apoya pilotos y semana de cuatro días, ERC plantea la semana de 4 días y PP flexibilidad y banco de horas sin afectar a horas ni salario.
 
-Cambios tras la revisión: Fusiono las dos opciones de reducción por ley en una, separo claramente pilotos de flexibilidad horaria, quito matices desiguales, explico el banco de horas en lenguaje llano y añado la opción de no cambiar la regulación.
-
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La opción de reducir por ley añade "manteniendo el salario" (condición que atrae) y es más específica que las demás; "pilotos-voluntarios" no dice que sea voluntario en el texto; "sin cambios" es más larga y redundante con "mantener" repetido. Igualar longitud y condiciones, y no hay opción de reducir sin mantener salario o reducir pactándolo en convenio.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `sumar-trabajo-1` (sumar): Jornada máxima legal de 37,5 horas en 2024 y diálogo social para llegar a 32 horas semanales, sin reducción salarial.
 - `bildu-trabajo-2` (bildu): Reducir la jornada laboral a 32 horas semanales sin reducción salarial
@@ -1821,237 +1757,233 @@ Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. La opción de re
 - `erc-trabajo-6` (erc): Plantear la semana de 4 días y mejorar el teletrabajo
 - `pp-trabajo-6` (pp): Potenciar flexibilidad horaria y banco de horas sin afectar a horas ni salario
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `trabajo-reforma-laboral` ✅ adoptada
+### `trabajo-salario-minimo` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué debería hacerse con la reforma laboral vigente?**
+**¿Con qué criterio debería actualizarse el salario mínimo interprofesional?**
 
-_La reforma laboral en vigor cambió las reglas de contratación y despido. Mantenerla da estabilidad normativa; cambiarla puede alterar el equilibrio entre empresas y trabajadores._
+_El salario mínimo fija la retribución mínima legal. Su nivel afecta tanto a los ingresos de quienes lo cobran como a los costes de las empresas, y existen distintas fórmulas para actualizarlo._
 
-- `mantener`: Mantenerla tal como está para evitar incertidumbre
-- `derogar-liberalizar`: Derogarla y sustituirla por una regulación que dé más libertad a las empresas
-- `derogar-proteger`: Derogarla íntegramente y reforzar la protección de los trabajadores
-- `reforzar`: Mantenerla como base y reforzar las garantías frente al despido
+- `ref-60`: Fijarlo por ley en el 60 % del salario medio
+- `sobre-ipc`: Subirlo cada año por encima de la inflación
+- `cifra-ley`: Establecer por ley una cifra concreta en euros
+- `dialogo-social`: Decidirlo con sindicatos, empresarios y expertos
 
-Por qué: PSOE defiende mantener la reforma; Vox propone derogarla por no frenar la precariedad; ERC y BNG derogarla y recuperar la indemnización de 45 días; Sumar reforzar garantías frente al despido.
+Por qué: PSOE y BNG proponen ligar el SMI al 60 % del salario medio; Sumar, subirlo cada año por encima del IPC; ERC, Junts y Bildu fijan cifras concretas (1.250, 1.319 y 1.200 euros); el PP lo remite al diálogo social con sindicatos, empresarios y expertos.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Falta la opción de derogar sin más/flexibilizar aún más la reforma, y 'derogar-proteger' y 'reforzar' se solapan (ambas refuerzan garantías); el contexto presenta 'estabilidad' para mantener y 'alterar el equilibrio' para cambiar, y las respuestas 'mantener' llevan justificación ('para evitar incertidumbre') que las demás no; 'reforma laboral vigente' no se nombra (2021) y 'libertad a las empresas' es vocabulario de un bando.
+Cambios tras la revisión: Contexto equilibrado (ingresos y costes), pregunta centrada solo en el criterio de actualización, y eliminada la mezcla con la territorialización; la respuesta de cifra pasa a ser una cifra concreta fijada por ley, distinta de las demás.
 
-- `psoe-trabajo-2` (psoe): Mantener la reforma laboral y no derogar reformas en marcha
-- `vox-trabajo-1` (vox): Derogar la reforma laboral de Yolanda Díaz
-- `erc-trabajo-1` (erc): Derogar las reformas laborales y recuperar indemnización de 45 días por año
-- `bng-trabajo-1` (bng): Derogación íntegra de las reformas laborales y restitución de indemnización de 45 días, autorización administrativa en despidos colectivos y salarios de tramitación
-- `sumar-trabajo-4` (sumar): Reforzar garantías frente al despido con readmisión o indemnización adicional y causalidad reforzada.
+Nota: claridad 4, neutralidad 4, relevancia 4, respuestas mal. Mezcla criterios no excluyentes (60% del salario medio y sobre IPC pueden combinarse); 'sobre IPC' y 'cifra por ley' no son criterios comparables.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+- `psoe-trabajo-1` (psoe): Garantizar que el SMI se acompase al 60% del salario medio en el Estatuto de los Trabajadores
+- `bng-trabajo-3` (bng): Subir el SMI al 60 % del salario medio
+- `sumar-trabajo-2` (sumar): Subir el SMI por encima del IPC cada año.
+- `erc-trabajo-2` (erc): Subir el SMI a 1.250 euros y escala salarial 1/12
+- `junts-trabajo-1` (junts): Subir el SMI hasta el salario medio europeo (1.319 €) y que la Generalitat pueda fijar un SMI catalán, aproximándose a 1.400-1.500 €.
+- `bildu-trabajo-4` (bildu): Subir el SMI a 1.200 € y crear un SMI propio vasco, al 60 % del salario medio
+- `pp-trabajo-2` (pp): Actualizar el SMI en el marco del diálogo social con sindicatos, empresarios y expertos
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## UE y política exterior
 
-### `ue_exterior-ayuda-militar-ucrania` ✅ adoptada ✏️ reformulada (2)
+### `ue_exterior-gasto-defensa` ✏️ reformulada (1)
 
-**¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?**
+**¿Qué debería hacer España con su gasto en defensa?**
 
-_España forma parte de la UE y la OTAN. Los programas de los partidos difieren en si la ayuda a Ucrania debe incluir el envío de armas, en si se mantienen las sanciones a Rusia y en qué peso se da a la ayuda humanitaria y a la vía negociada._
+_España forma parte de la OTAN, cuyos aliados han acordado destinar el 2% del PIB a seguridad y defensa. Hay posturas distintas sobre si cumplir ese objetivo, mantener el nivel de gasto o reducirlo._
 
-- `militar-y-sanciones`: Mantener el apoyo militar, económico y humanitario a Ucrania y las sanciones a Rusia mientras sea necesario.
-- `apoyo-sin-armas-nuevas`: Mantener el apoyo a Ucrania y centrarlo en la ayuda humanitaria y la reconstrucción, sin ampliar el envío de armas.
-- `cesar-armas-negociar`: Dejar de enviar armas a Ucrania, enviar solo material humanitario y promover una salida negociada.
+- `cumplir-2`: Cumplir el compromiso del 2% del PIB y reforzar los efectivos de las Fuerzas Armadas.
+- `recortar-armamento`: Mantener el compromiso, pero reducir a la mitad el presupuesto en programas de armamento.
+- `anular`: Anular el compromiso del 2% del PIB y no aumentar el gasto militar.
 
-Por qué: PP propone mantener las sanciones a Rusia y el apoyo militar, económico y humanitario a Ucrania; PSOE, ERC y PNV también expresan su apoyo a Ucrania. Sumar pone el acento en la ayuda humanitaria y en la reconstrucción. El BNG propone cesar el envío de armas, reforzar el material humanitario y buscar una salida negociada.
+Por qué: El PP propone cumplir el 2% del PIB en defensa y elevar los efectivos de las Fuerzas Armadas. El BNG propone anular el compromiso de llegar al 2% y destinar ese dinero a gasto social. ERC propone reducir un 50% el presupuesto de Defensa en partidas y programas armamentísticos.
 
-Cambios tras la revisión: Reformulo las tres respuestas con la misma extensión y tono, separo claramente cada postura según el envío de armas (mantener, no ampliar, cesar) y quito la premisa sobre ayudas frente a préstamos.
+Cambios tras la revisión: Se elimina la opción intermedia 'mantener', que no aparece en las propuestas, y se separan 'recortar' y 'anular' por su diferencia concreta (reducir el armamento a la mitad frente a anular el 2%). Además, el contexto es neutral y ya no destaca el coste de aumentar el gasto.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. Falta una postura que rechace todo apoyo/sanciones o que priorice a Rusia; la primera respuesta es más larga y con 'mientras sea necesario'; la 2 y 3 se parecen (ambas sin armas nuevas/humanitaria), y 'sin ampliar' vs 'dejar de enviar' es sutil; la 3 incluye 'salida negociada' mientras otras no; no queda claro qué pasa con las sanciones en 2 y 3.
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Primera respuesta añade 'reforzar efectivos' y la segunda es muy específica (reducir a la mitad armamento); 'mantener el compromiso' de contexto confuso.
 
-- `pp-ue_exterior-1` (pp): Mantener sanciones a Rusia y apoyo militar, económico y humanitario a Ucrania, y su adhesión a UE y OTAN
-- `psoe-ue_exterior-1` (psoe): Seguir apoyando a Ucrania y trabajar por la paz y su integración europea
-- `sumar-ue_exterior-3` (sumar): Reforzar la ayuda humanitaria a Ucrania y financiar su reconstrucción con ayudas, no préstamos
-- `bng-ue_exterior-2` (bng): Neutralidad activa en Ucrania, cesar el envío de armas y apoyar una salida negociada
-- `erc-ue_exterior-4` (erc): Mantener la solidaridad con Ucrania frente a la invasión rusa
-- `pnv-ue_exterior-4` (pnv): Apoyo a Ucrania y unidad de acción de la UE
+- `pp-ue_exterior-8` (pp): Cumplir el 2% del PIB en defensa y elevar efectivos de las Fuerzas Armadas a 140.000
+- `bng-ue_exterior-3` (bng): Anular el compromiso de gasto militar del 2 % del PIB y destinarlo a gasto social
+- `erc-ue_exterior-7` (erc): Alcanzar el 0,7% en cooperación al desarrollo y reducir un 50% el presupuesto militar en armamento
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `ue_exterior-israel-palestina` ✅ adoptada ✏️ reformulada (2)
+### `ue_exterior-otan-pertenencia` ✏️ reformulada (1)
 
-**¿Qué medidas debería adoptar España en el conflicto israelo-palestino, en particular sobre el reconocimiento del Estado palestino?**
+**¿Qué relación debería tener España con la OTAN en materia de seguridad y defensa?**
 
-_Los programas coinciden en mencionar la solución de dos Estados, pero difieren en si el reconocimiento de Palestina debe esperar a un acuerdo entre las partes o puede darse antes, y en si deben adoptarse medidas respecto a Israel, como el comercio de armas._
+_España pertenece a la OTAN, alianza militar de la que también forman parte Estados Unidos y otros países. Los programas plantean posturas distintas sobre el papel de la OTAN y sobre el de una defensa europea._
 
-- `solo-tras-acuerdo`: Defender los dos Estados mediante negociación entre las partes, y reconocer a Palestina solo como resultado de ese acuerdo.
-- `avanzar-sin-fecha`: Defender los dos Estados y adoptar medidas que acerquen el reconocimiento de Palestina, sin fijar una fecha para darlo.
-- `reconocer-ya`: Reconocer ya a Palestina como Estado por decisión propia, sin esperar a un acuerdo entre las partes.
-- `reconocer-y-limitar`: Reconocer ya a Palestina como Estado y suspender el comercio de armas con Israel como medida de presión.
+- `mantener-otan`: Mantener la OTAN y la alianza con Estados Unidos como base de la seguridad española.
+- `europea-complementaria`: Mantener la OTAN y desarrollar además una defensa europea que la complemente.
+- `sustituir-gradual`: Reducir gradualmente la dependencia de la OTAN hasta que una defensa europea asuma esa función.
+- `salir`: Salir de la OTAN y promover que la alianza deje de existir.
 
-Por qué: PP y PSOE hablan de la solución de dos Estados sin proponer reconocer ya a Palestina. Sumar propone políticas para avanzar hacia el reconocimiento del Estado palestino. El BNG plantea reconocerlo y condenar a Israel por la ocupación. ERC propone detener el comercio de armas con países que vulneran derechos humanos, entre ellos Israel.
+Por qué: PSOE propone seguir en la OTAN y mantener la alianza con EEUU; PP también refuerza la relación con EEUU y plantea una defensa europea complementaria de la OTAN; Sumar propone desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea; BNG pide salir de la OTAN y disolverla.
 
-Cambios tras la revisión: Reformulo la pregunta como abierta sobre medidas, con una escala única de menos a más intervención, y retiro 'condenar' y la opción de reconocer sin matiz por una gradación paralela y con la misma extensión.
+Cambios tras la revisión: Neutralizo la pregunta, separo con claridad 'complementar' (mantener la OTAN y añadir defensa europea) de 'sustituir gradualmente', y reformulo 'salir' para igualar tono y extensión.
 
-Nota: claridad 4, neutralidad 3, relevancia 4, respuestas mal. La pregunta mezcla dos asuntos (reconocimiento y armas); faltan posturas como no reconocer nunca o apoyar a Israel, y no hay opción de reconocer sin limitar armas con medidas más duras. Las dos primeras respuestas se parecen y 'avanzar-sin-fecha' es vaga; la última es más larga y combina dos medidas, y el contexto menciona las armas como medida respecto a Israel, lo que sesga hacia una postura.
-
-- `pp-ue_exterior-2` (pp): Solución de dos Estados en el conflicto israelo-palestino y relaciones con Israel y el Golfo
-- `psoe-ue_exterior-2` (psoe): Apoyar la solución de dos Estados entre Israel y Palestina
-- `sumar-ue_exterior-2` (sumar): Avanzar hacia el reconocimiento del Estado palestino
-- `bng-ue_exterior-5` (bng): Condenar a Israel y reconocer el Estado palestino
-- `erc-ue_exterior-5` (erc): Suspender las licencias de exportación de armas y cortar el comercio armamentístico con países que vulneran derechos humanos (incl. Israel)
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `ue_exterior-otan-defensa` ✏️ reformulada (1)
-
-**¿En qué marco de alianzas debería apoyarse la defensa de España?**
-
-_Los programas difieren sobre la pertenencia de España a la OTAN y sobre el papel que debería tener una defensa común europea. Esta pregunta trata solo del marco de alianzas, no del nivel de gasto militar._
-
-- `solo-otan`: España debería seguir en la OTAN como marco principal de su defensa, sin una defensa europea propia.
-- `otan-y-europa`: España debería seguir en la OTAN y, a la vez, desarrollar una defensa europea que la complemente.
-- `europa-sustituye`: España debería sustituir progresivamente la protección de la OTAN por una defensa europea propia.
-- `salir-otan`: España debería salir de la OTAN y no formar parte de ninguna alianza militar permanente.
-
-Por qué: PSOE mantiene el compromiso con la OTAN y el PP también, añadiendo una autonomía estratégica europea complementaria de la Alianza; Vox quiere ampliar el Tratado a Ceuta y Melilla, dentro de la Alianza. Sumar propone desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía europea, y el BNG defiende salir de la OTAN y disolverla.
-
-Cambios tras la revisión: Dejo solo el eje del marco de alianzas (quito el gasto y el destino del dinero), añado la opción de OTAN con defensa europea complementaria, igualo la extensión y el tono de las respuestas y neutralizo el contexto.
-
-Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. Siglas OTAN sin desarrollar y 'defensa europea' ambigua; la opción 'solo-otan' añade 'sin una defensa europea propia' y 'salir-otan' añade 'ninguna alianza permanente', lo que las hace algo más largas; falta la opción de defensa europea sin OTAN desde el inicio, aunque 'europa-sustituye' la cubre parcialmente.
+Nota: claridad 4, neutralidad 4, relevancia 3, respuestas bien. 'sustituir-gradual' y 'salir' se distinguen, pero la pregunta es de poca saliencia electoral actual.
 
 - `pp-ue_exterior-6` (pp): Autonomía estratégica abierta y Europa de la defensa complementaria de la OTAN
+- `pp-ue_exterior-11` (pp): Reforzar relación con Estados Unidos como aliado esencial
 - `psoe-ue_exterior-9` (psoe): Mantener la alianza con EEUU y el compromiso en la OTAN
-- `vox-ue_exterior-10` (vox): Incluir Ceuta y Melilla en la OTAN
 - `sumar-ue_exterior-4` (sumar): Desplazar progresivamente las garantías de seguridad de la OTAN hacia una autonomía estratégica europea
 - `bng-ue_exterior-1` (bng): Salir de la OTAN y disolverla
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `ue_exterior-sahara` ✅ adoptada ✏️ reformulada (1)
+### `ue_exterior-sahara` ✅ adoptada
 
-**¿Qué posición debería adoptar España sobre el futuro del Sáhara Occidental?**
+**¿Qué postura debería tener España sobre el Sáhara Occidental?**
 
-_En 2022 el Gobierno español modificó su posición sobre el Sáhara Occidental. Varios programas describen ese cambio como un acercamiento a la posición de Marruecos, y otros hablan de una solución bajo Naciones Unidas. El asunto afecta a la relación con Marruecos y a la autodeterminación del pueblo saharaui._
+_En 2022 el Gobierno cambió su posición oficial hacia Marruecos. El conflicto se trata en el marco de la ONU._
 
-- `mediacion-onu`: Apoyar una solución política bajo Naciones Unidas, aceptable para las partes, sin fijar de antemano su resultado.
-- `revertir-referendum`: Revertir el cambio de 2022 y defender que el pueblo saharaui decida su futuro mediante autodeterminación.
-- `mantener-giro`: Mantener la posición adoptada en 2022 y dar prioridad a una relación estable con Marruecos.
+- `onu-mutua`: Apoyar la mediación de la ONU para una solución política aceptable para las partes.
+- `revertir`: Revertir el cambio de 2022 y defender el derecho de autodeterminación del pueblo saharaui.
 
-Por qué: PP y PSOE apoyan una solución política en el marco de Naciones Unidas aceptable para las partes. Sumar, ERC, PNV, BNG y Junts piden revertir el cambio de 2022 o exigir el respeto a la autodeterminación saharaui.
+Por qué: PP y PSOE apoyan una solución política en la ONU; Sumar, ERC, BNG y PNV piden revertir el giro y defender la autodeterminación.
 
-Cambios tras la revisión: Fusiono las dos respuestas casi idénticas sobre autodeterminación, quito el término 'ocupación', explico el cambio de 2022 en el contexto sin dar por buena ninguna postura y reformulo la pregunta de forma abierta.
-
-Nota: claridad 4, neutralidad 3, relevancia 3, respuestas mal. El contexto presenta el cambio como 'acercamiento a la posición de Marruecos' (encuadre crítico) sin mencionar que el Gobierno lo justificó como apoyo al plan de autonomía; falta una opción clara de apoyo a la autonomía marroquí como solución final, y 'mediación-onu' y 'revertir-referendum' se solapan parcialmente (ambas bajo ONU/autodeterminación); la opción de mantener el giro está formulada en términos de relación con Marruecos, no del estatus del Sáhara.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `pp-ue_exterior-3` (pp): Apoyar una solución política en el Sáhara Occidental bajo Naciones Unidas y relación equilibrada con el Magreb
 - `psoe-ue_exterior-3` (psoe): Apoyar solución en el Sáhara Occidental en el marco de la ONU y mantener la ayuda humanitaria
 - `sumar-ue_exterior-1` (sumar): Revertir el cambio de posición de 2022 sobre el Sáhara y apoyar la autodeterminación saharaui
 - `erc-ue_exterior-3` (erc): Revertir el reconocimiento español de la soberanía marroquí sobre el Sáhara y defender su autodeterminación
-- `pnv-ue_exterior-1` (pnv): Defender la autodeterminación del pueblo saharaui y rechazar el giro del Gobierno hacia Marruecos
 - `bng-ue_exterior-4` (bng): Revertir el giro sobre el Sáhara, condenar la ocupación marroquí y promover un referéndum
-- `junts-ue_exterior-6` (junts): Exigir cumplimiento de resoluciones de la ONU y sentencias del TJUE sobre el Sáhara
+- `pnv-ue_exterior-1` (pnv): Defender la autodeterminación del pueblo saharaui y rechazar el giro del Gobierno hacia Marruecos
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `ue_exterior-ucrania-armas` ✏️ reformulada (1)
+
+**¿Qué tipo de apoyo debería prestar España a Ucrania en el conflicto con Rusia?**
+
+_Los programas difieren en si el apoyo español debe incluir el envío de armas y en qué forma de ayuda debe priorizarse._
+
+- `militar-economico`: Mantener las sanciones a Rusia y el apoyo militar, económico y humanitario mientras haga falta.
+- `sin-armas-ayuda-reconstruccion`: No enviar armas; reforzar la ayuda humanitaria y financiar la reconstrucción con ayudas, no con préstamos.
+- `sin-armas-negociacion`: Cesar el envío de armas, enviar solo material humanitario y apoyar una salida negociada.
+
+Por qué: El PP defiende mantener sanciones y apoyo militar, económico y humanitario. Sumar destaca el refuerzo de la ayuda humanitaria y la reconstrucción con ayudas, no préstamos. El BNG pide cesar el envío de armas, reforzar el material humanitario y buscar una salida negociada.
+
+Cambios tras la revisión: Reformulo la pregunta con 'conflicto' en lugar de 'invasión', y hago las respuestas excluyentes precisando si incluyen o no el envío de armas; quito propuestas que no sostienen una postura distinta.
+
+Nota: claridad 4, neutralidad 3, relevancia 4, respuestas bien. Las dos últimas respuestas ('sin armas') se parecen; la segunda mezcla financiación de reconstrucción; la primera incluye sanciones.
+
+- `pp-ue_exterior-1` (pp): Mantener sanciones a Rusia y apoyo militar, económico y humanitario a Ucrania, y su adhesión a UE y OTAN
+- `sumar-ue_exterior-3` (sumar): Reforzar la ayuda humanitaria a Ucrania y financiar su reconstrucción con ayudas, no préstamos
+- `bng-ue_exterior-2` (bng): Neutralidad activa en Ucrania, cesar el envío de armas y apoyar una salida negociada
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
 ## Vivienda
 
-### `vivienda-control-alquileres` ✅ adoptada ✏️ reformulada (1)
+### `vivienda-ayudas-compra` ✅ adoptada ✏️ reformulada (1)
 
-**¿Qué debería hacer el Estado respecto a los precios de los alquileres?**
+**¿Cómo debería apoyar el Estado el acceso a la primera vivienda, si debe hacerlo?**
 
-_Hay quien sostiene que fijar límites a los precios abarata el alquiler y quien sostiene que reduce la oferta disponible. También se debate si el Estado debe actuar sobre los precios, sobre la oferta de vivienda o no intervenir._
+_Los programas electorales plantean distintas vías para facilitar el acceso a la primera vivienda: ayudas económicas o fiscales a quien compra, o actuaciones sobre la oferta de vivienda pública._
 
-- `topes-obligatorios`: Establecer topes de precio en todas las zonas del país que cumplan criterios objetivos de mercado tensionado.
-- `topes-autonomicos`: Permitir que cada comunidad autónoma decida si pone topes de precio al alquiler en su territorio.
-- `incentivos-fiscales`: No poner topes, y dar ventajas fiscales a quien alquile por debajo de un precio de referencia.
-- `mas-oferta-publica`: No poner topes, y ampliar la oferta con más vivienda pública de alquiler y suelo público.
-- `mercado-libre`: No poner topes ni incentivos de precio, y retirar la regulación vigente para que los fije el mercado.
+- `ayudas-jovenes`: Ayudas dirigidas a jóvenes, como avales públicos para la hipoteca o incentivos al ahorro previo
+- `rebaja-impuestos`: Rebajas fiscales en la compra de la vivienda habitual para cualquier comprador
+- `vivienda-publica`: Más vivienda pública de alquiler, en lugar de ayudas a la compra
 
-Por qué: Sumar quiere hacer obligatoria la declaración de zona tensionada donde se cumplan los requisitos de la ley; ERC, que las comunidades puedan regular íntegramente los precios; Junts, incentivos fiscales a alquileres por debajo del índice de referencia; PSOE y PP proponen vivienda pública o suelo público en alquiler asequible; Vox quiere acabar con el control de rentas y PP derogar la ley de vivienda.
+Por qué: PP, Junts y PSOE proponen avales hipotecarios para jóvenes y el PSOE una cuenta de ahorro bonificada; Vox prefiere eliminar el IVA, bonificar el ITP y recuperar la deducción por vivienda habitual para los compradores en general; PSOE y Sumar plantean ampliar el parque público de alquiler (20 % de vivienda pública; 1 % del PIB durante diez años).
 
-Cambios tras la revisión: Reformulo la pregunta y el contexto de forma abierta, y las respuestas pasan a un solo eje (instrumento del Estado) con extensión similar, añadiendo la vía de oferta pública y sustituyendo 'prohibir cualquier control' por retirar la regulación vigente.
+Cambios tras la revisión: Elimino la opción sobre quienes ya tienen hipoteca (fuera del asunto), fusiono avales y cuenta de ahorro en una sola opción de ayudas a jóvenes, añado la vía de vivienda pública en lugar de ayudas a la compra y dejo la pregunta abierta y el contexto sin sesgo.
 
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. 'Mercado tensionado' es jerga; las respuestas de mercado libre y oferta pública son más largas/cargadas ('retirar la regulación vigente') que otras; topes estatales y autonómicos pueden confundirse en parte.
+Nota: claridad 4, neutralidad 4, relevancia 5, respuestas bien. La pregunta 'si debe hacerlo' sin opción de no intervenir; la respuesta de vivienda pública es la única con 'en lugar de'.
+
+- `pp-vivienda-2` (pp): Programa de avales para jóvenes de hasta 35 años que cubra hasta el 95 % del precio de la vivienda
+- `psoe-vivienda-5` (psoe): Consolidar el Bono Alquiler Joven y avales ICO para jóvenes
+- `psoe-vivienda-6` (psoe): Cuenta de ahorro bonificada exenta de IRPF para jóvenes de hasta 39 años
+- `junts-vivienda-8` (junts): Medidas para jóvenes: transformar el Bono Joven en renta de emancipación, avales hipotecarios del ICO hasta 35 años y recuperar la deducción por alquiler para menores de 30.
+- `vox-vivienda-5` (vox): Eliminar el IVA en la compra de la primera vivienda habitual
+- `vox-vivienda-11` (vox): Bonificar el ITP al 100% en vivienda habitual hasta 300.000 euros
+- `vox-vivienda-6` (vox): Recuperar la deducción por vivienda habitual en la Renta
+- `psoe-vivienda-1` (psoe): Alcanzar el 20% de vivienda pública de alquiler social
+- `sumar-vivienda-1` (sumar): Invertir el 1% del PIB durante diez años para crear un parque de más de dos millones de viviendas protegidas de alquiler.
+
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
+
+### `vivienda-control-alquileres` ✅ adoptada
+
+**¿Qué debería hacer el Estado con los precios de los alquileres?**
+
+_Limitar precios puede abaratar el alquiler a quien ya lo tiene, pero algunos opinan que reduce la oferta de pisos disponibles._
+
+- `limitar-obligatorio`: Limitar los precios en todas las zonas con precios disparados, de forma obligatoria
+- `limitar-autonomias`: Dejar que cada comunidad autónoma decida si regula los precios y cómo
+- `incentivos-fiscales`: No limitar precios y ofrecer ventajas fiscales a quien alquile
+- `equilibrio-contratos`: No fijar precios y buscar un equilibrio de derechos entre inquilino y propietario
+
+Por qué: Sumar quiere hacer obligatoria la declaración de zonas tensionadas; ERC pide que las comunidades regulen íntegramente los alquileres; Vox y PP derogarían la ley de vivienda y Vox acabaría con el control de rentas, apostando por incentivos fiscales; PNV busca equilibrio entre partes; PSOE desarrolla la contención de precios.
+
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `sumar-vivienda-2` (sumar): Aplicar la regulación de alquileres a todas las zonas tensionadas, con precio de referencia del 30% de los ingresos de hogares que alquilan, sin depender de la comunidad autónoma.
 - `erc-vivienda-1` (erc): Permitir a las comunidades regular íntegramente los alquileres, incluidos precios
-- `junts-vivienda-7` (junts): Incentivos fiscales (IRPF, sociedades, IBI) a alquileres por debajo del índice de referencia de precios fijado por la Generalitat.
-- `psoe-vivienda-1` (psoe): Alcanzar el 20% de vivienda pública de alquiler social
-- `pp-vivienda-3` (pp): Movilizar suelo público para vivienda en alquiler asequible y promover vivienda social
 - `vox-vivienda-8` (vox): Acabar con la expropiación temporal y el control de rentas del alquiler
 - `pp-vivienda-1` (pp): Derogar la ley de vivienda y proponer un Pacto de Estado de la vivienda con CCAA y entidades locales
+- `vox-vivienda-10` (vox): Incentivar fiscalmente el alquiler de viviendas vacías
+- `pnv-vivienda-4` (pnv): Buscar equilibrio entre arrendatario y arrendador que asegure los derechos de ambas partes.
+- `psoe-vivienda-2` (psoe): Desarrollar las medidas de la Ley de Vivienda para contener precios
+- `junts-vivienda-7` (junts): Incentivos fiscales (IRPF, sociedades, IBI) a alquileres por debajo del índice de referencia de precios fijado por la Generalitat.
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `vivienda-okupacion` ✅ adoptada ✏️ reformulada (2)
+### `vivienda-okupacion` ✅ adoptada
 
-**¿Cómo debería actuar la ley cuando una vivienda es ocupada sin permiso de su propietario?**
+**¿Cómo debería actuar la ley ante la okupación de viviendas?**
 
-_Los programas difieren en los plazos de desalojo, en si distinguen según el tipo de ocupación y en el papel que dan a las administraciones y a la situación de los ocupantes._
+_Se trata de equilibrar la rapidez en recuperar la vivienda con las garantías procesales y la situación de las personas que la ocupan._
 
-- `desalojo-rapido-general`: Desalojo en un plazo máximo de 24 a 48 horas en todos los casos de ocupación ilegal, sea cual sea el caso.
-- `desalojo-rapido-acotado`: Desalojo cautelar en 48 horas solo si hay delito o perturbación de la convivencia, valorando la vulnerabilidad.
-- `plazos-actuales-alojamiento`: Plazos judiciales actuales y obligación de las administraciones de ofrecer alojamiento alternativo a los hogares vulnerables.
+- `desalojo-24h-penas`: Desalojo en 24 horas y penas de cárcel más duras
+- `desalojo-48h`: Desalojo en 48 horas, con especial atención a mafias
+- `desalojo-casos-graves`: Desalojo cautelar rápido solo si perturba la convivencia o es delictivo, atendiendo a la vulnerabilidad
+- `administracion-recupera`: Dar a la administración vías para recuperar viviendas y ofrecer alternativas habitacionales a quien desalojan
 
-Por qué: PP plantea desalojos en 24 horas y PSOE garantizar el desalojo en 48 horas en toda ocupación ilegal (Vox propone tolerancia cero con reformas penales y procesales); Junts limita el desalojo cautelar en 48 horas a ocupaciones que perturben la convivencia o sean delincuenciales, atendiendo la vulnerabilidad; Sumar plantea obligaciones de vivienda alternativa por parte de las administraciones frente a los desahucios.
+Por qué: PP propone desalojos en 24 horas y más pena; PSOE garantiza el desalojo en 48 horas; Junts lo limita a casos que perturben la convivencia o sean delincuenciales; Vox, tolerancia cero; Sumar exige vivienda alternativa frente a desahucios y ERC faculta a la administración para recuperar viviendas.
 
-Cambios tras la revisión: Fusiono las dos primeras respuestas en un único desalojo rápido general, quito las penas para no mezclar ejes, doy a las tres opciones una extensión similar y separo la última de la recuperación de viviendas vacías.
-
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas mal. Falta una postura intermedia/alternativa (p. ej. distinguir primera vivienda/okupación de vivienda vacía de grandes tenedores) y la respuesta 1 es redundante ('en todos los casos... sea cual sea el caso') y más enfática; la 3 es más larga y suma dos medidas (plazos actuales + alojamiento); las respuestas 1 y 2 se parecen (ambas 24-48h) y se distinguen solo por matices; el contexto menciona 'tipo de ocupación' que no se refleja claramente en las respuestas.
+Nota: sin puntuar (`aqpv llm mejorar-preguntas`)
 
 - `pp-vivienda-5` (pp): Paquete anti-okupación: desalojos en 24 horas, sin carga tributaria y sin empadronamiento de ocupas
+- `pp-vivienda-7` (pp): Endurecer el delito de usurpación hasta 3 años de cárcel
 - `psoe-vivienda-8` (psoe): Garantizar el desalojo de ocupas ilegales en 48 horas y combatir mafias de ocupación
-- `vox-vivienda-1` (vox): Tolerancia cero con la okupación: reformas penales y procesales
 - `junts-vivienda-4` (junts): Agilizar la respuesta ante la okupación ilegal con desalojo cautelar en 48 h en casos que perturben la convivencia o sean delincuenciales, atendiendo la vulnerabilidad.
+- `vox-vivienda-1` (vox): Tolerancia cero con la okupación: reformas penales y procesales
 - `sumar-vivienda-8` (sumar): Alquiler social obligatorio para grandes tenedores, dación en pago y obligaciones de vivienda alternativa frente a desahucios.
+- `erc-vivienda-6` (erc): Permitir a las administraciones recuperar viviendas por inactividad de la propiedad
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 
-### `vivienda-parque-publico` ✅ adoptada ✏️ reformulada (2)
+### `vivienda-vivienda-publica` ✏️ reformulada (1)
 
-**¿Qué medida debería ser la principal para aumentar la oferta de vivienda asequible?**
+**¿Cómo debería aumentar la oferta de vivienda asequible?**
 
-_La oferta de vivienda asequible puede ampliarse con distintos instrumentos, que implican de forma diferente a las administraciones públicas, a los propietarios y a los promotores privados._
+_Las propuestas sobre vivienda asequible difieren en quién promueve las viviendas y con qué instrumentos: las administraciones, la promoción privada sujeta a obligaciones o la promoción privada con menos trabas normativas._
 
-- `promocion-publica`: Que las administraciones promuevan directamente vivienda de alquiler con inversión y suelo públicos.
-- `reserva-obligatoria`: Que la norma obligue a reservar un porcentaje de las nuevas promociones para vivienda protegida.
-- `liberar-suelo`: Que se libere más suelo y se dé más seguridad jurídica al urbanismo para que construya el sector privado.
-- `incentivos-alquiler`: Que se den beneficios fiscales a los propietarios para que pongan en alquiler las viviendas vacías.
+- `promocion-publica`: Que las administraciones construyan y movilicen vivienda, incluido suelo público, para un parque de alquiler asequible
+- `reserva-obligatoria`: Que la normativa obligue a reservar un porcentaje de las nuevas promociones a vivienda protegida
+- `liberar-suelo`: Que se libere más suelo y se dé seguridad jurídica para que el sector privado construya más
 
-Por qué: Recoge la división sobre quién y cómo amplía la oferta: Sumar (1% del PIB durante diez años), PSOE (20% de vivienda pública de alquiler) y PP (movilizar suelo público para alquiler asequible) apuestan por la promoción pública; Sumar (30% de reserva en suelo urbano consolidado) y BNG (más reservas de suelo protegido) por reservas obligatorias; Vox (nueva Ley del Suelo) y PP (ley de seguridad jurídica en urbanismo) por liberar suelo y dar seguridad al desarrollo urbanístico; Vox (más beneficios fiscales a las rentas de alquiler) por incentivar que los propietarios alquilen viviendas vacías.
+Por qué: Sumar propone invertir el 1% del PIB en un parque protegido, PSOE fija el 20% de vivienda pública de alquiler y PP movilizar suelo público para alquiler asequible: la vía de la promoción pública. Sumar (30% de reserva), BNG (más reservas de suelo protegido) y PSOE (50% del suelo de VPO a alquiler) apuestan por exigir reservas de vivienda protegida. Vox (nueva Ley del Suelo) y PP (ley de seguridad jurídica urbanística) se centran en facilitar la promoción liberando suelo y dando estabilidad a los planes.
 
-Cambios tras la revisión: Fusioné inversión pública y cesión de suelo público en una sola opción, igualé la extensión de las respuestas y añadí una opción de incentivos fiscales al alquiler de viviendas vacías, apoyada en las propuestas de Vox.
+Cambios tras la revisión: Fusiono las respuestas de inversión y suelo público, que se solapaban, igualo la extensión y el tono de las respuestas y reescribo el contexto sin presentar ninguna vía como más cara o más dependiente del mercado.
 
-Nota: claridad 4, neutralidad 3, relevancia 5, respuestas bien. Respuestas de longitud y matiz desiguales (la de liberar suelo añade 'seguridad jurídica' y es más larga); faltan opciones como regular precios/alquileres o no intervenir; 'reserva obligatoria' y 'liberar suelo' pueden solaparse al ser ambas sobre nuevas promociones; 'seguridad jurídica al urbanismo' es algo técnico.
+Nota: claridad 4, neutralidad 4, relevancia 5, respuestas bien
 
 - `sumar-vivienda-1` (sumar): Invertir el 1% del PIB durante diez años para crear un parque de más de dos millones de viviendas protegidas de alquiler.
 - `psoe-vivienda-1` (psoe): Alcanzar el 20% de vivienda pública de alquiler social
 - `pp-vivienda-3` (pp): Movilizar suelo público para vivienda en alquiler asequible y promover vivienda social
 - `sumar-vivienda-6` (sumar): Reserva del 30% de vivienda protegida en suelo urbano consolidado.
 - `bng-vivienda-3` (bng): Aumentar las reservas mínimas de suelo de vivienda protegida
+- `psoe-vivienda-4` (psoe): Reservar al menos el 50% del suelo VPO a alquiler social y asequible
 - `vox-vivienda-4` (vox): Liberar suelo con una nueva Ley del Suelo
 - `pp-vivienda-4` (pp): Ley de seguridad jurídica en urbanismo para preservar planes impugnados en cuestiones no estructurantes
-- `vox-vivienda-10` (vox): Incentivar fiscalmente el alquiler de viviendas vacías
 
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
-
-### `vivienda-sareb-grandes-tenedores` ✏️ reformulada (2)
-
-**¿Qué destino debería tener el patrimonio de viviendas y suelo que gestiona la Sareb?**
-
-_La Sareb es una sociedad que gestiona viviendas y suelo que le fueron traspasados por entidades financieras. Los partidos proponen destinos distintos para ese patrimonio, sobre todo en cuanto a quién debe controlarlo._
-
-- `herramienta-estatal`: Que el Estado lo conserve y lo use como instrumento público de vivienda.
-- `transferencia-total`: Que se transfiera todo, sin coste, a los gobiernos autonómicos.
-- `transferencia-parcial`: Que se ceda un porcentaje de los pisos vacíos a gobiernos autonómicos y ayuntamientos.
-- `sin-cambios`: Que siga gestionándose como hasta ahora, sin nuevas medidas.
-
-Por qué: Sumar convertiría la Sareb en una herramienta pública para garantizar el derecho a la vivienda; BNG pide transferir gratuitamente sus viviendas y suelos a Galicia; Junts exige transmitir el 30 % de sus pisos vacíos en Catalunya a la Generalitat y a los ayuntamientos; ERC propone una ley para recuperar sus pisos. Las propuestas de PP y Vox no plantean medidas sobre ella.
-
-Cambios tras la revisión: Explico mejor qué es la Sareb, reformulo las respuestas con la misma extensión y marco (quién controla el patrimonio), distingo la cesión total de la parcial (todo vs. un porcentaje de pisos vacíos, también a ayuntamientos) y la separo de la opción estatal, y dejo «sin cambios» con el mismo tono que las demás.
-
-Nota: claridad 3, neutralidad 3, relevancia 3, respuestas mal. «Sareb» es poco conocida y el contexto no explica qué es (banco malo); las respuestas no cubren vender al mercado/privatizar ni destinar a alquiler social o cooperativas; «transferencia-total» y «transferencia-parcial» se solapan en parte y la «parcial» se limita a pisos vacíos; «sin cambios» es vago y las opciones difieren en longitud y matiz.
-
-- `sumar-vivienda-7` (sumar): Prohibir la venta de patrimonio público de suelo y vivienda y convertir la Sareb en herramienta pública de vivienda.
-- `bng-vivienda-2` (bng): Transferir gratuitamente a Galicia las viviendas y suelos de la SAREB para ampliar el parque público
-- `junts-vivienda-2` (junts): Exigir la transmisión del 30 % de los pisos vacíos de la SAREB en Catalunya a Generalitat y ayuntamientos.
-- `erc-vivienda-4` (erc): Ley para recuperar los pisos de la Sareb
-
-<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 61b8cb5bdf59f120</sub>
+<sub>claude-haiku-5-5,claude-sonnet-5-5 · prompt 97b16ad7deeef035</sub>
 

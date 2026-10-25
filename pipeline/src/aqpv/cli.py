@@ -111,6 +111,7 @@ def cmd_llm(args: argparse.Namespace) -> int:
         posiciones,
         preguntas,
         puntos_iniciativas,
+        revision,
         temas_votaciones,
     )
 
@@ -122,6 +123,9 @@ def cmd_llm(args: argparse.Namespace) -> int:
         "efectos": efectos.run,
         "posiciones-programas": posiciones.run,
         "efectos-corrientes": corrientes.run,
+        "revision-preguntas": lambda model, limit, jobs, _: (
+            1 if revision.revisar_preguntas(model, limit, jobs) else 0
+        ),
     }
     batch = args.batch_size or {
         "temas-votaciones": 20,
@@ -133,7 +137,7 @@ def cmd_llm(args: argparse.Namespace) -> int:
     from aqpv import llm
 
     # Las etapas compuestas eligen el modelo de cada subetapa en modelos.toml.
-    compuestas = {"mejorar-preguntas", "efectos", "efectos-corrientes"}
+    compuestas = {"mejorar-preguntas", "efectos", "efectos-corrientes", "revision-preguntas"}
     model = args.model if args.stage in compuestas else llm.modelo(args.stage, args.model)
     # preguntas genera con su modelo y mejora con los de modelos.toml.
     return stages[args.stage](model, args.limit, args.jobs, batch)
@@ -200,6 +204,12 @@ def cmd_runs(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_pipeline(args: argparse.Namespace) -> int:
+    from aqpv import pipeline
+
+    return pipeline.run(descargar=not args.sin_descargas, tests=args.test)
+
+
 def cmd_release(args: argparse.Namespace) -> int:
     from aqpv import release
 
@@ -234,6 +244,7 @@ def main(argv: list[str] | None = None) -> int:
             "efectos",
             "posiciones-programas",
             "efectos-corrientes",
+            "revision-preguntas",
         ],
     )
     m.add_argument("--model", help="sustituye al de pipeline/modelos.toml en esta ejecución")
@@ -244,13 +255,22 @@ def main(argv: list[str] | None = None) -> int:
     m.add_argument("--batch-size", type=int, help="elementos por llamada (según la etapa)")
     m.set_defaults(func=cmd_llm)
 
+    pi = sub.add_parser("pipeline", help="todo el flujo, sin supervisión (idempotente)")
+    pi.add_argument("--sin-descargas", action="store_true",
+                    help="no vuelve a mirar las fuentes (fetch); lo demás, igual")  # fmt: skip
+    pi.add_argument("--test", action="append", choices=TESTS,
+                    help="solo este test (repetible); por defecto, todos")  # fmt: skip
+    pi.set_defaults(func=cmd_pipeline)
+
     r = sub.add_parser("release", help="data/curated -> public/data/quiz-<test>.json")
     r.add_argument("--version", help="congela una versión en data/release/<versión>/")
     r.add_argument("--test", action="append", choices=TESTS,
                    help="solo este test (repetible); por defecto, todos con preguntas")  # fmt: skip
     r.set_defaults(func=cmd_release)
 
-    a = sub.add_parser("adopt", help="pasa una propuesta a data/curated/ (lo ejecuta una persona)")
+    a = sub.add_parser(
+        "adopt", help="pasa una propuesta a data/curated/ (la pipeline lo hace sola)"
+    )
     a.add_argument("id", nargs="?")
     a.add_argument("--test", choices=TESTS, default="votaciones")
     a.add_argument("--seleccion", action="store_true",
@@ -278,7 +298,7 @@ def main(argv: list[str] | None = None) -> int:
     s.set_defaults(func=cmd_status)
 
     args = p.parse_args(argv)
-    if isinstance(getattr(args, "test", None), str):  # release usa --test como lista
+    if isinstance(getattr(args, "test", None), str):  # release y pipeline: lista
         from aqpv import banco
 
         banco.usar(args.test)

@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756).
+# Revisión final (educacion-educacion-afectivo-sexual@73112b36b54eef29): reescribir. Las votaciones s164 (garantizar) y s191 (impulsar) solo distinguen tres posturas: sí a ambas, no a garantizar pero sí a impulsar (PNV) y no a ambas (PP, Vox). Uno «opcional-familias» y «fuera-escuela», que solo difieren en intensidad.
+# Por qué: PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron sí a garantizar/impulsar la educación sexual y afectivo-sexual; PP y Vox votaron no en ambas. Junts votó no en una y se abstuvo en otra; PNV votó no en una y sí en otra. En la moción sobre derecho de los padres a elegir y evitar adoctrinamientos afectivo-sexuales, PP y Vox votaron sí y el resto no.
+
+id = "educacion-educacion-afectivo-sexual"
+tema = "educacion"
+texto = "¿Qué papel debería tener la educación afectivo-sexual en los colegios e institutos?"
+contexto = "Se debate si las administraciones deben garantizar esta formación a todo el alumnado, impulsarla dejando margen a cada comunidad o centro, o no promoverla y dejar que decidan las familias."
+votaciones = ["leg15-s164-20260226-v001", "leg15-s191-20260625-v014", "leg15-s066-20241010-v013"]
+
+[[respuestas]]
+id = "garantizada-todos"
+texto = "Debe garantizarse a todo el alumnado en todos los centros, como parte obligatoria de la enseñanza."
+
+[[respuestas]]
+id = "impulsar-flexible"
+texto = "Debe impulsarse desde las administraciones, pero cada comunidad o centro decide cómo y con qué contenidos."
+
+[[respuestas]]
+id = "decidan-familias"
+texto = "No deben promoverla las administraciones; debe depender de lo que decida cada familia sobre sus hijos."

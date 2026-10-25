@@ -17,6 +17,11 @@ Dos listones distintos:
 
 De cada pregunta cuenta su MEJOR versión puntuada, no necesariamente la última.
 
+**Revisión final** (``revision``): si Opus revisó la mejor versión (porque sus efectos
+tenían defectos), manda su decisión. ``reescribir`` añade una versión nueva que retira a
+todas las anteriores (se puntúa como cualquiera, pero no se reformula); ``excluir`` deja
+la pregunta fuera (``excluida``); ``mantener`` la da por buena tal cual (``mantenida``).
+
 Las adoptadas (curated) también se puntúan, sobre su texto actual: así compiten en la
 selección con las candidatas, y una edición a mano se vuelve a puntuar sola. No se
 reformulan: lo adoptado solo se edita a mano.
@@ -87,12 +92,37 @@ def _version(qid: str, q: dict, ronda: int, notas: dict) -> dict:
     return {"pregunta": q, "ronda": ronda, "clave": k, "nota": notas.get(k)}
 
 
+def _revisar(qid: str, mejor: dict, ultima: dict, notas: dict, decisiones: dict) -> dict:
+    """Aplica las decisiones de la revisión final a partir de la mejor versión: el estado
+    con ``pregunta``/``clave``/``nota`` (la versión que vale), ``ultima``, ``excluida``
+    (razón o None), ``mantenida``, ``reescrituras`` y ``traza`` (las decisiones
+    aplicadas, para los comentarios de curated)."""
+    out = {**mejor, "ultima": ultima, "excluida": None, "mantenida": False, "reescrituras": 0,
+           "traza": []}  # fmt: skip
+    while (d := decisiones.get(out["clave"])) is not None:
+        razon = " ".join(d["razon"].split())
+        out["traza"].append(f"# Revisión final ({out['clave']}): {d['decision']}. {razon}")
+        if d["decision"] == "mantener":
+            out["mantenida"] = True
+            break
+        if d["decision"] == "excluir":
+            out["excluida"] = d["razon"]
+            break
+        q = {**out["pregunta"], **{k: d[k] for k in CONTENIDO}}
+        v = _version(qid, q, out["ronda"] + 1, notas)
+        out.update(v, ultima=v, reescrituras=out["reescrituras"] + 1)
+    return out
+
+
 def actuales() -> dict[str, dict]:
     """id -> estado de cada candidata: su mejor versión puntuada (``pregunta``, ``ronda``
     (0 = original), ``clave``, ``nota``; si ninguna tiene nota, la última), la
     ``ultima`` (la que se puntúa o reformula a continuación), ``original``, ``tema`` y
     ``registro`` (el de ``preguntas``)."""
+    from aqpv.stages import revision
+
     notas, reformas = _outputs("puntuar_preguntas"), _outputs("reformular_preguntas")
+    decisiones = revision.decisiones()
     out = {}
     for qid, (q0, rec) in preguntas.candidatas().items():
         vs = [_version(qid, q, i, notas) for i, q in enumerate(versiones(qid, q0, notas, reformas))]
@@ -100,26 +130,32 @@ def actuales() -> dict[str, dict]:
         mejor = (
             max(puntuadas, key=lambda v: (valor(v["nota"]), v["ronda"])) if puntuadas else vs[-1]
         )
-        out[qid] = {**mejor, "ultima": vs[-1], "original": q0, "adoptada": False,
-                    "tema": preguntas.tema_de(rec["id"]), "registro": rec}  # fmt: skip
+        e = _revisar(qid, mejor, vs[-1], notas, decisiones)
+        out[qid] = {**e, "original": q0, "adoptada": False, "tema": preguntas.tema_de(rec["id"]),
+                    "registro": rec}  # fmt: skip
     return out
 
 
 def todas() -> dict[str, dict]:
     """Las candidatas y las adoptadas; una adoptada sustituye a la candidata de su id."""
+    from aqpv.stages import revision
+
     notas = _outputs("puntuar_preguntas")
+    decisiones = revision.decisiones()
     out = actuales()
     for q in preguntas.adoptadas():
         ev = banco.actual().evidencias
         q = {**q, "contexto": q.get("contexto", ""), ev: q.get(ev, [])}
         v = _version(q["id"], q, 0, notas)
-        out[q["id"]] = {**v, "ultima": v, "original": q, "tema": q["tema"], "registro": None,
+        e = _revisar(q["id"], v, v, notas, decisiones)
+        out[q["id"]] = {**e, "original": q, "tema": q["tema"], "registro": None,
                         "adoptada": True}  # fmt: skip
     return out
 
 
 def aprobada(estado: dict) -> bool:
-    """Apta para el test (su mejor versión)."""
+    """Apta para el test (su mejor versión). No mira la revisión final: así lo que excluye
+    no cambia el plan de generación ni el agrupamiento (lo aplica ``select``)."""
     return estado["nota"] is not None and apta(estado["nota"])
 
 
@@ -140,8 +176,8 @@ def _items_reformular(estados: dict[str, dict]) -> list[tuple[str, dict]]:
     out = []
     for _, e in sorted(estados.items()):
         u = e["ultima"]
-        if e["adoptada"] or u["nota"] is None or not mejorable(u["nota"]):
-            continue
+        if e["adoptada"] or e["reescrituras"] or u["nota"] is None or not mejorable(u["nota"]):
+            continue  # lo adoptado y lo reescrito en la revisión final no se reformula
         if u["ronda"] >= MAX_REFORMULACIONES:
             continue
         campos = ("claridad", "neutralidad", "distinguibles", "respuestas_ok", "problemas")

@@ -1,0 +1,572 @@
+{
+ "bioetica-aborto-regimen@83eaf992794721aa": {
+  "defectos": [
+   "las respuestas «mantener» y «ampliar-garantias» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ampliar-garantias": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": -1,
+    "psoe": 2,
+    "sumar": 2,
+    "vox": -2
+   },
+   "derogar-prohibir": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": -1,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   },
+   "limitar-condiciones": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 2,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -1
+   },
+   "mantener": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 1,
+    "junts": 0,
+    "pnv": 0,
+    "pp": -1,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "Hoy existe una ley que permite abortar en determinados plazos. Está en juego cuánto se protege la decisión de la mujer frente a la protección del feto.",
+   "respuestas": [
+    {
+     "id": "derogar-prohibir",
+     "texto": "Derogar la ley actual y restringir el aborto, ofreciendo alternativas a la mujer embarazada"
+    },
+    {
+     "id": "limitar-condiciones",
+     "texto": "Mantener el aborto pero con más requisitos, como el consentimiento de los padres en menores"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener la regulación actual tal como está"
+    },
+    {
+     "id": "ampliar-garantias",
+     "texto": "Mantener el aborto y reforzar su acceso real y su protección como derecho en toda España"
+    }
+   ],
+   "texto": "¿Qué regulación del aborto te parece más adecuada?"
+  },
+  "puede_reescribir": true,
+  "tema": "bioetica"
+ },
+ "institucional-consultas-territoriales@0984fd6d0a2070e2": {
+  "defectos": [
+   "las respuestas «solo-instituciones-estatales» y «solo-ciudadania-estatal» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "acuerdo-territorio-estado": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 1,
+    "vox": 0
+   },
+   "solo-ciudadania-estatal": {
+    "bildu": -2,
+    "bng": -1,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": -1,
+    "vox": 0
+   },
+   "solo-instituciones-estatales": {
+    "bildu": -2,
+    "bng": -1,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": -1,
+    "vox": 0
+   },
+   "territorio-propio": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "Algunos partidos proponen que los territorios puedan votar sobre su relación con el Estado, y discrepan sobre quién tiene la capacidad de convocar esas consultas.",
+   "respuestas": [
+    {
+     "id": "territorio-propio",
+     "texto": "El propio territorio, por decisión de sus instituciones y sin necesitar autorización del Estado."
+    },
+    {
+     "id": "acuerdo-territorio-estado",
+     "texto": "El territorio y el Estado de común acuerdo, tras una negociación previa entre ambos."
+    },
+    {
+     "id": "solo-instituciones-estatales",
+     "texto": "Solo las instituciones del Estado, que decidirían si se convoca o no una consulta."
+    },
+    {
+     "id": "solo-ciudadania-estatal",
+     "texto": "Solo el conjunto de la ciudadanía española, mediante una votación en todo el Estado."
+    }
+   ],
+   "texto": "¿Quién debería poder convocar una consulta sobre el futuro político de un territorio, como una comunidad autónoma?"
+  },
+  "puede_reescribir": true,
+  "tema": "institucional"
+ },
+ "medio_ambiente-objetivos-climaticos@b68a20cd5d7d2639": {
+  "defectos": [
+   "las respuestas «revisar-al-alza» y «endurecer-ya» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "derogar-salir": {
+    "bildu": -2,
+    "bng": 0,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": -2,
+    "sumar": -2,
+    "vox": 2
+   },
+   "endurecer-ya": {
+    "bildu": 2,
+    "bng": 0,
+    "erc": 2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 2,
+    "vox": -2
+   },
+   "mantener": {
+    "bildu": -1,
+    "bng": 0,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": -1,
+    "sumar": -1,
+    "vox": -1
+   },
+   "revisar-al-alza": {
+    "bildu": 1,
+    "bng": 0,
+    "erc": 1,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 2,
+    "sumar": 1,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "Endurecer los objetivos de reducción de emisiones puede exigir cambios en industria, transporte y energía; relajarlos reduce esos costes pero aleja a España de los acuerdos internacionales.",
+   "respuestas": [
+    {
+     "id": "derogar-salir",
+     "texto": "Derogar la ley de cambio climático y abandonar el Acuerdo de París."
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener los objetivos actuales sin endurecerlos."
+    },
+    {
+     "id": "revisar-al-alza",
+     "texto": "Revisar los objetivos periódicamente, siempre elevándolos."
+    },
+    {
+     "id": "endurecer-ya",
+     "texto": "Fijar ya metas más duras para 2030 y la neutralidad climática en 2040."
+    }
+   ],
+   "texto": "¿Qué postura prefieres sobre los compromisos de España contra el cambio climático?"
+  },
+  "puede_reescribir": true,
+  "tema": "medio_ambiente"
+ },
+ "pensiones-financiacion@bf80688289fe1270": {
+  "defectos": [
+   "las respuestas «presupuestos» y «cotizaciones-contributivas» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "cotizaciones-ampliadas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -1,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 2,
+    "vox": 1
+   },
+   "cotizaciones-contributivas": {
+    "bildu": 0,
+    "bng": 1,
+    "erc": 1,
+    "junts": 2,
+    "pnv": 2,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 0,
+    "vox": 0
+   },
+   "presupuestos": {
+    "bildu": 0,
+    "bng": 2,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso.",
+   "respuestas": [
+    {
+     "id": "presupuestos",
+     "texto": "Los Presupuestos del Estado, financiados con impuestos generales, más que las cotizaciones de los trabajadores"
+    },
+    {
+     "id": "cotizaciones-contributivas",
+     "texto": "Las cotizaciones, solo para pensiones contributivas, y los Presupuestos asumen el resto de gastos"
+    },
+    {
+     "id": "cotizaciones-ampliadas",
+     "texto": "Las cotizaciones, con más cotizantes y mayores bases de cotización para obtener más ingresos"
+    }
+   ],
+   "texto": "¿Cuál debería ser la principal fuente de financiación de las pensiones públicas?"
+  },
+  "puede_reescribir": true,
+  "tema": "pensiones"
+ },
+ "rural-tauromaquia-apoyo@d641fa82d53b195d": {
+  "defectos": [
+   "las respuestas «abolir» y «derogar-ley» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "abolir": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 1,
+    "vox": -2
+   },
+   "apoyar": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": -2,
+    "vox": 2
+   },
+   "derogar-ley": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 1,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 2,
+    "vox": -2
+   },
+   "mantener": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -2,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": -2,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "La tauromaquia está regulada por una ley estatal de 2013 que la protege como patrimonio cultural. Los programas electorales plantean medidas distintas sobre esa ley, sobre su apoyo económico y sobre la propia práctica.",
+   "respuestas": [
+    {
+     "id": "abolir",
+     "texto": "Abolir las corridas de toros y derogar la ley que las protege como patrimonio cultural."
+    },
+    {
+     "id": "derogar-ley",
+     "texto": "Derogar la ley que las protege como patrimonio cultural, sin prohibir las corridas."
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener la ley actual de protección cultural, sin añadir ventajas fiscales ni créditos específicos."
+    },
+    {
+     "id": "apoyar",
+     "texto": "Mantener la ley actual y añadir ventajas fiscales y créditos específicos para el sector taurino."
+    }
+   ],
+   "texto": "¿Qué trato deberían dar las administraciones públicas del Estado a la tauromaquia?"
+  },
+  "puede_reescribir": true,
+  "tema": "rural"
+ },
+ "sanidad-gestion-privada@bc0c361e7e1261cf": {
+  "defectos": [
+   "las respuestas «solo-publica» y «reducir-conciertos» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ampliar-conciertos": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": -1,
+    "sumar": -2,
+    "vox": 2
+   },
+   "mantener-conciertos": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": -1,
+    "vox": -1
+   },
+   "reducir-conciertos": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 1,
+    "vox": -2
+   },
+   "solo-publica": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 2,
+    "vox": -2
+   }
+  },
+  "pregunta": {
+   "contexto": "Los conciertos son acuerdos por los que centros privados atienden a pacientes de la sanidad pública, por ejemplo a personas en lista de espera. Los partidos discrepan sobre si conviene suprimirlos, reducirlos o reforzarlos.",
+   "respuestas": [
+    {
+     "id": "solo-publica",
+     "texto": "Suprimirlos: la atención pública debe prestarse solo en centros de gestión pública."
+    },
+    {
+     "id": "reducir-conciertos",
+     "texto": "Reducirlos: usarlos solo de forma excepcional y por un tiempo limitado."
+    },
+    {
+     "id": "mantener-conciertos",
+     "texto": "Mantenerlos: conservarlos como están, junto a la red pública."
+    },
+    {
+     "id": "ampliar-conciertos",
+     "texto": "Ampliarlos: usarlos más para atender a más pacientes públicos."
+    }
+   ],
+   "texto": "¿Qué papel deberían tener los centros privados que atienden a pacientes de la sanidad pública mediante conciertos?"
+  },
+  "puede_reescribir": true,
+  "tema": "sanidad"
+ },
+ "social-gestion-prestaciones-territorio@0a0efb9ae6a3b108": {
+  "defectos": [
+   "la respuesta «compartida» vale 0 para todos los partidos: no aporta nada al resultado"
+  ],
+  "efectos": {
+   "compartida": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "junts": 0,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "comunidades": {
+    "bildu": 0,
+    "bng": 2,
+    "erc": 2,
+    "junts": 2,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": 0
+   },
+   "estado": {
+    "bildu": 0,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": 0,
+    "pp": 0,
+    "psoe": 1,
+    "sumar": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "El Ingreso Mínimo Vital es una ayuda mensual para hogares con pocos ingresos. Hoy lo gestiona la Administración del Estado, y varias comunidades autónomas tienen además sus propias rentas de inclusión.",
+   "respuestas": [
+    {
+     "id": "estado",
+     "texto": "La gestión debería seguir en manos del Estado, que la llevaría para todo el país."
+    },
+    {
+     "id": "comunidades",
+     "texto": "La gestión debería pasar a las comunidades autónomas, que la unirían a sus propias rentas."
+    },
+    {
+     "id": "compartida",
+     "texto": "La gestión debería repartirse: el Estado fijaría las condiciones y las comunidades las aplicarían."
+    }
+   ],
+   "texto": "¿Qué administración debería encargarse de gestionar el Ingreso Mínimo Vital, la ayuda económica para hogares con muy pocos recursos?"
+  },
+  "puede_reescribir": true,
+  "tema": "social"
+ },
+ "territorial-reparto-competencias@40dc6ac82d2259ad": {
+  "defectos": [
+   "las respuestas «completar-traspasos» y «ampliar-autogobierno» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "ampliar-autogobierno": {
+    "bildu": 1,
+    "bng": 2,
+    "erc": 1,
+    "junts": 1,
+    "pnv": 1,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -2
+   },
+   "completar-traspasos": {
+    "bildu": 2,
+    "bng": 1,
+    "erc": 2,
+    "junts": 1,
+    "pnv": 2,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -2
+   },
+   "delimitar": {
+    "bildu": -1,
+    "bng": -1,
+    "erc": -1,
+    "junts": -1,
+    "pnv": -1,
+    "pp": 2,
+    "psoe": 0,
+    "sumar": 0,
+    "vox": -1
+   },
+   "devolver-estado": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "junts": -2,
+    "pnv": -2,
+    "pp": 0,
+    "psoe": 0,
+    "sumar": -1,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "Competencias como educación, sanidad, seguridad o justicia pueden gestionarse desde el Estado o desde las comunidades; también hay quien propone más traspasos.",
+   "respuestas": [
+    {
+     "id": "devolver-estado",
+     "texto": "Devolver al Estado competencias como educación, sanidad, seguridad y justicia."
+    },
+    {
+     "id": "delimitar",
+     "texto": "Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades."
+    },
+    {
+     "id": "completar-traspasos",
+     "texto": "Completar las transferencias pendientes a las comunidades que las reclaman."
+    },
+    {
+     "id": "ampliar-autogobierno",
+     "texto": "Ampliar el autogobierno, incluidas policía propia, infraestructuras y justicia."
+    }
+   ],
+   "texto": "¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?"
+  },
+  "puede_reescribir": true,
+  "tema": "territorial"
+ }
+}

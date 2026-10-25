@@ -1,5 +1,6 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
 # Por qué: Recoge dos votaciones con bloques opuestos: la ley sobre la libertad de decisión de los deportistas contó con el sí de todos los grupos salvo PP y Vox, que votaron no; la ley sobre la representación internacional de las federaciones solo recibió el sí de PP y Vox, y el resto votó no.
+# Revisión final (tecnologia_cultura-deporte-federaciones-deportistas@4605131811c7bedd): reescribir. «administracion» y «segun-modalidad» valen 0 para todos: ninguna votación las recoge. Quedan las dos posturas votadas: autonomía del deportista (s013-v002) y representación por federaciones (s071-v002), que separan a PP y Vox del resto.
 
 id = "tecnologia_cultura-deporte-federaciones-deportistas"
 tema = "tecnologia_cultura"
@@ -14,11 +15,3 @@ texto = "El deportista, que decide por sí mismo si participa."
 [[respuestas]]
 id = "federacion"
 texto = "La federación española, que decide quién representa a España."
-
-[[respuestas]]
-id = "administracion"
-texto = "La Administración pública, que decide por encima de ambos."
-
-[[respuestas]]
-id = "segun-modalidad"
-texto = "El deportista en pruebas individuales y la federación en las de selección."

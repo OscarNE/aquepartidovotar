@@ -28,8 +28,10 @@ from pathlib import Path
 
 import polars as pl
 
-from aqpv import citas, llm, significado
+from aqpv import banco, citas, defectos, llm, significado
 from aqpv.paths import CLEAN, CURATED, DATA, RAW, REPO, TESTS
+from aqpv.stages import preguntas as banco_preguntas
+from aqpv.stages.mejora import clave
 
 PUBLIC = REPO / "public" / "data"
 RELEASES = DATA / "release"
@@ -41,9 +43,6 @@ VOTO = {"si": "yes", "no": "no", "abstencion": "abstain"}
 # Longitudes del test que puede elegir el usuario: el de N son las N primeras preguntas
 # de la selección. El ``level`` de una pregunta es el test más corto en que sale.
 NIVELES = (10, 30, 50)
-# Dos respuestas cuyos efectos difieren en total en esto o menos, sumando todos los
-# partidos, puntúan casi igual: para el resultado da lo mismo cuál se elija.
-CASI_IGUALES = 1
 
 
 def quiz_path(test: str) -> Path:
@@ -109,16 +108,18 @@ def nivel(posicion: int) -> int:
     return next((n for n in NIVELES if posicion <= n), NIVELES[-1])
 
 
-def casi_iguales(question: dict) -> list[str]:
-    """Pares de respuestas que puntúan casi igual a todos los partidos."""
-    out = []
-    answers = question["answers"]
-    for i, a in enumerate(answers):
-        for b in answers[i + 1 :]:
-            d = sum(abs(a["effects"][p] - b["effects"][p]) for p in a["effects"])
-            if d <= CASI_IGUALES:
-                out.append(f"{question['id']}: {a['id']} y {b['id']} puntúan casi igual")
-    return out
+def defectos_pregunta(question: dict) -> list[str]:
+    """Los defectos de una pregunta del quiz según sus efectos (``aqpv.defectos``)."""
+    efs = {a["id"]: a["effects"] for a in question["answers"]}
+    return [f"{question['id']}: {d.texto()}" for d in defectos.buscar(efs)]
+
+
+def _mantenidas(test: str, proposals: Path) -> set[str]:
+    """Claves de versión (``<id>@<hash>``) que la revisión final decidió mantener tal cual
+    pese a sus defectos."""
+    etapa = banco.BANCOS[test].etapa("revision_preguntas")
+    rs = llm.Proposals(etapa, root=proposals).records
+    return {k for k, r in rs.items() if r["output"]["decision"] == "mantener"}
 
 
 class Pruebas:
@@ -421,7 +422,8 @@ def build(
         except ReleaseError as e:
             errors.append(f"{where}: {e}")
             continue
-        efectos[key] = {"valor": valor, "confianza": row["confianza"], "sources": refs}
+        efectos[key] = {"valor": valor, "confianza": row["confianza"], "sources": refs,
+                        "version": row.get("version", "")}  # fmt: skip
     if errors:
         raise ReleaseError("\n".join(errors))
 
@@ -432,7 +434,13 @@ def build(
     elif len(preguntas) < NIVELES[-1]:
         result.warnings.append(f"{len(preguntas)} preguntas, no {NIVELES[-1]}")
     questions = []
+    mantenidas = _mantenidas(test, proposals)
     for posicion, q in enumerate(preguntas, 1):
+        v = banco_preguntas.version(q)
+        viejas = {k for k, e in efectos.items() if k[0] == q["id"] and e["version"] not in ("", v)}
+        if viejas:
+            result.warnings.append(f"{q['id']}: {len(viejas)} efectos codificados para otra "
+                                   "versión de la pregunta: relanza la pipeline")  # fmt: skip
         codificados = {p for (qid, _, p) in efectos if qid == q["id"]}
         if faltan := sorted(party_ids - codificados):
             result.problems.append(f"{q['id']}: sin efectos para {', '.join(faltan)}")
@@ -468,7 +476,10 @@ def build(
             question["context"] = q["contexto"]
         question["answers"] = answers
         questions.append(question)
-        result.warnings += casi_iguales(question)
+        contenido = {"texto": q["texto"], "contexto": q.get("contexto", ""),
+                     "respuestas": q["respuestas"]}  # fmt: skip
+        if clave(q["id"], contenido) not in mantenidas:
+            result.warnings += defectos_pregunta(question)
 
     sin_cita = sorted(set(pruebas.sin_cita) & {r.removeprefix("congreso:") for r in citadas})
     if sin_cita:

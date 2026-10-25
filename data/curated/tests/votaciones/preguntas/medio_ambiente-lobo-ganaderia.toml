@@ -1,25 +1,18 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-opus-5-5, prompt d95701ff07b1de83).
 # Votaciones en que se apoyó: leg15-s036-20240423-v002
 # Por qué: Para tramitar una ley que haga compatible la conservación del lobo con la ganadería extensiva y la lucha contra la despoblación, PP, Vox, Junts y PNV votaron a favor; Bildu se abstuvo; PSOE, Sumar, Podemos, ERC y BNG votaron en contra. Es una división distinta de las demás: PNV y Junts votan con PP y Vox.
+# Revisión final (medio_ambiente-lobo-ganaderia@5d9eda02e090dbc7): reescribir. Solo hay una votación sobre el lobo (23-04-2024): PP, Vox, Junts y PNV a favor y PSOE, Sumar, Podemos, ERC y BNG en contra. «flexibilizar» y «prioridad» son iguales; «proteger-compensar» es casi todo ceros. Quedan las dos posturas votadas.
 
 id = "medio_ambiente-lobo-ganaderia"
 tema = "medio_ambiente"
-texto = "¿Cómo se debería equilibrar la protección del lobo con la ganadería?"
+texto = "¿Debería hacerse una ley nueva sobre cómo se protege al lobo y cómo convive con la ganadería?"
 contexto = "El lobo es una especie protegida, pero sus ataques causan pérdidas a los ganaderos que crían animales en el campo abierto, sobre todo en zonas rurales que pierden población."
 votaciones = ["leg15-s036-20240423-v002"]
 
 [[respuestas]]
-id = "proteccion-estricta"
-texto = "Mantener una protección estricta del lobo en todo el país"
+id = "proteccion-actual"
+texto = "No, mantener la protección del lobo tal como está ahora"
 
 [[respuestas]]
-id = "proteger-compensar"
-texto = "Protegerlo y compensar mejor a los ganaderos afectados"
-
-[[respuestas]]
-id = "flexibilizar-zonas"
-texto = "Dar más margen para controlar su población donde haya más daños"
-
-[[respuestas]]
-id = "prioridad-ganaderia"
-texto = "Dar prioridad a la ganadería y al medio rural sobre la protección del lobo"
+id = "ley-compatibilizar"
+texto = "Sí, una ley que haga su protección compatible con la ganadería"

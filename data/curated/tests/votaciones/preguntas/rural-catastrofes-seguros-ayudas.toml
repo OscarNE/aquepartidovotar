@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Revisión final (rural-catastrofes-seguros-ayudas@040b7b55e372ce26): reescribir. «ayuda-general» no corresponde a nada votado (0 en todos). En ayudas DANA/incendios y en la reforma de seguros agrarios, PSOE, Sumar, Podemos y Bildu votaron no o se abstuvieron: esa postura es no crear instrumentos nuevos y queda sin respuesta.
+# Por qué: En las votaciones de ayudas y medidas fiscales para explotaciones afectadas votaron sí PP, Vox y Junts, y no Podemos y Sumar. En la reforma de seguros agrarios sobre ingresos y rentas votaron sí PP, Vox, Junts, ERC, PNV y BNG, y no PSOE, Sumar, Podemos y Bildu.
+
+id = "rural-catastrofes-seguros-ayudas"
+tema = "rural"
+texto = "Cuando una catástrofe (incendio, inundación) daña explotaciones agrarias, ¿qué debería hacer principalmente el Estado para responder?"
+contexto = "Tras una catástrofe, el Estado puede dar ayudas extraordinarias, avales y medidas fiscales para compensar las pérdidas ya ocurridas. También puede reformar los seguros agrarios para que cubran los ingresos del agricultor, contratados antes del daño. Otra opción es mantener los instrumentos que ya existen, sin crear medidas nuevas para el sector."
+votaciones = ["leg15-s082-20241128-v005", "leg15-s136-20251008-v107", "leg15-s167-20260324-v002"]
+
+[[respuestas]]
+id = "ayudas-extraordinarias"
+texto = "Dar ayudas extraordinarias al sector, con avales y medidas fiscales, después del daño."
+
+[[respuestas]]
+id = "seguros-renta"
+texto = "Apoyar seguros agrarios que cubran los ingresos, contratados antes del daño."
+
+[[respuestas]]
+id = "instrumentos-actuales"
+texto = "Mantener los instrumentos actuales, sin crear ayudas ni seguros nuevos para el sector."

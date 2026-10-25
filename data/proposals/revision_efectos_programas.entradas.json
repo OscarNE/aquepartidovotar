@@ -1,0 +1,709 @@
+{
+ "defensa-otan-europa": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-defensa-1"
+     ],
+     "razon": "Rechaza alianzas militares; sustituir por la UE no encaja.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-defensa-1"
+     ],
+     "razon": "Defiende salir de la OTAN y disolverla, pero no propone defensa de la UE; rechaza alianzas militares, así que encaja mal.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-defensa-1"
+     ],
+     "razon": "Rechaza la OTAN; no menciona la defensa de la UE como sustituto.",
+     "valor": 1
+    },
+    "partido": "bng",
+    "respuesta": "sustituir-otan-ue"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-defensa-1"
+     ],
+     "razon": "Cumple compromisos internacionales aliados; no plantea salir.",
+     "valor": -2
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-defensa-1"
+     ],
+     "razon": "Cumple compromisos internacionales de inversión y apoya a aliados; no plantea salir, aunque no cita explícitamente la OTAN.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [],
+     "razon": "El pack no se pronuncia sobre la OTAN ni su salida.",
+     "valor": 0
+    },
+    "partido": "psoe",
+    "respuesta": "salir-otan"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-defensa-3"
+     ],
+     "razon": "Refuerza defensa europea, pero no propone sustituir la OTAN.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-defensa-3"
+     ],
+     "razon": "Refuerza la defensa europea y PESCO, pero no propone sustituir la OTAN: ni a favor ni en contra.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-defensa-3"
+     ],
+     "razon": "Refuerza la defensa europea y PESCO; no habla de sustituir a la OTAN.",
+     "valor": 1
+    },
+    "partido": "psoe",
+    "respuesta": "sustituir-otan-ue"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España es miembro de la OTAN y de la Unión Europea. Los programas electorales plantean distintas combinaciones entre ambas organizaciones, desde salir de la OTAN hasta mantenerla como base de la defensa.",
+   "respuestas": [
+    {
+     "id": "salir-otan",
+     "texto": "España debería salir de la OTAN y no integrarse en otra alianza militar."
+    },
+    {
+     "id": "sustituir-otan-ue",
+     "texto": "España debería sustituir gradualmente la protección de la OTAN por una defensa de la UE."
+    },
+    {
+     "id": "ejercito-ue-en-otan",
+     "texto": "España debería seguir en la OTAN y promover unas fuerzas armadas conjuntas de la UE."
+    },
+    {
+     "id": "otan-base-ue-apoyo",
+     "texto": "España debería mantener la OTAN como base de su defensa y reforzar la cooperación europea."
+    }
+   ],
+   "texto": "¿Qué papel deberían tener la OTAN y la Unión Europea en la defensa de España?"
+  }
+ },
+ "economia-reglas-fiscales-deficit": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "sumar-economia-6"
+     ],
+     "razon": "Critica la ley que institucionaliza la austeridad.",
+     "valor": -2
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "sumar-economia-6"
+     ],
+     "razon": "Sumar considera la ley de estabilidad una institucionalización de la austeridad y quiere reformarla para permitir inversión; se aleja de eliminar déficit y deuda.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "sumar-economia-6"
+     ],
+     "razon": "No plantea eliminar déficit; propone reformar la ley de estabilidad.",
+     "valor": 0
+    },
+    "partido": "sumar",
+    "respuesta": "eliminar-deficit"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los partidos discrepan sobre cuánto deben limitarse el déficit y la deuda y sobre qué margen debe quedar para la inversión pública.",
+   "respuestas": [
+    {
+     "id": "eliminar-deficit",
+     "texto": "Eliminar de forma progresiva el déficit y la deuda públicos, revisando todo el gasto"
+    },
+    {
+     "id": "consolidar",
+     "texto": "Reducir el déficit estructural sin subir impuestos en general, aumentando los ingresos con la lucha contra el fraude"
+    },
+    {
+     "id": "flexibilizar",
+     "texto": "Mantener los límites de déficit, pero con flexibilidad para la inversión pública, por ejemplo en transición ecológica"
+    },
+    {
+     "id": "rechazar-reglas",
+     "texto": "Suprimir los límites de déficit y derogar la prioridad constitucional del pago de la deuda"
+    }
+   ],
+   "texto": "¿Qué criterio debería seguir la política de déficit y deuda pública?"
+  }
+ },
+ "igualdad-ley-violencia-genero": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-igualdad-1"
+     ],
+     "razon": "Conserva la ley pero la amplía.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-igualdad-1"
+     ],
+     "razon": "Amplía la ley vigente en lugar de solo mantenerla y actualizarla con el Pacto de Estado; coincide solo en parte, pues conserva la ley.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-igualdad-1"
+     ],
+     "razon": "Quiere ampliar la ley a todas las formas de violencia contra las mujeres.",
+     "valor": -1
+    },
+    "partido": "erc",
+    "respuesta": "mantener-actualizar"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [],
+     "razon": "Sin postura sobre derogación.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-igualdad-2"
+     ],
+     "razon": "No propone derogar; sus medidas específicas en violencia machista se alejan de aplicar solo el Código Penal general.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-igualdad-2"
+     ],
+     "razon": "Prueba preconstituida y medidas específicas exigen norma propia; sin ella se aleja.",
+     "valor": -2
+    },
+    "partido": "junts",
+    "respuesta": "derogar-sin-sustituto"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La ley vigente regula la violencia contra las mujeres en el ámbito de la pareja. Los partidos proponen mantenerla con el Pacto de Estado, ampliar su alcance o derogarla.",
+   "respuestas": [
+    {
+     "id": "mantener-actualizar",
+     "texto": "Mantener la ley actual y desarrollarla con el Pacto de Estado, evaluando y actualizando sus medidas."
+    },
+    {
+     "id": "ampliar-todas-formas",
+     "texto": "Ampliar la ley para que cubra todas las formas de violencia contra las mujeres, dentro y fuera de la pareja."
+    },
+    {
+     "id": "derogar-norma-general",
+     "texto": "Derogar la ley y proteger a todas las víctimas de violencia en el hogar con una norma común, sin distinguir por sexo."
+    },
+    {
+     "id": "derogar-sin-sustituto",
+     "texto": "Derogar la ley y aplicar solo el Código Penal general, sin una norma específica para este tipo de violencia."
+    }
+   ],
+   "texto": "¿Qué debería hacerse con la actual ley integral contra la violencia de género, que se centra en la violencia ejercida contra las mujeres por sus parejas o exparejas?"
+  }
+ },
+ "inmigracion-control-fronteras": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "vox-inmigracion-2"
+     ],
+     "razon": "Expulsión inmediata, no procedimiento garantista de registro.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "vox-inmigracion-2",
+      "vox-inmigracion-7"
+     ],
+     "razon": "Comparte el control fronterizo, pero propone expulsión inmediata de todos, sin registro ni comprobación de tratados; se aleja del enfoque garantista.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "vox-inmigracion-2",
+      "vox-inmigracion-7"
+     ],
+     "razon": "Defiende mano dura y control; no menciona registro de rechazos.",
+     "valor": 1
+    },
+    "partido": "vox",
+    "respuesta": "rechazo-con-registro"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas de los partidos difieren en cómo gestionar la frontera: unos proponen reforzar el control y las expulsiones, otros reformar el rechazo en frontera y otros cambiar los acuerdos con terceros países.",
+   "respuestas": [
+    {
+     "id": "control-militar",
+     "texto": "Reforzar la frontera con medios militares y navales, y expulsar de inmediato a quienes hayan entrado de forma irregular."
+    },
+    {
+     "id": "control-y-retornos",
+     "texto": "Reforzar la inspección y los sistemas de control fronterizo europeos, y agilizar los retornos mediante acuerdos con países de origen o tránsito."
+    },
+    {
+     "id": "rechazo-con-registro",
+     "texto": "Mantener el control y los acuerdos con otros países, y reformar la ley para que cada rechazo en frontera quede registrado y se pueda comprobar que respeta los tratados."
+    },
+    {
+     "id": "fin-rechazos-sumarios",
+     "texto": "Prohibir los rechazos inmediatos en frontera sin examinar cada caso, y poner fin a los acuerdos para que otros países contengan la migración."
+    }
+   ],
+   "texto": "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?"
+  }
+ },
+ "inmigracion-irregulares-situacion": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bng-inmigracion-1"
+     ],
+     "razon": "Compatible con facilitar regularización, aunque más amplia.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-inmigracion-1"
+     ],
+     "razon": "Propone facilitar la regularización en general; incluiría a quienes tienen contrato, aunque no la limita a ellos.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bng-inmigracion-1"
+     ],
+     "razon": "Facilitar la regularización en general; limitarla a contratos se aleja de ello.",
+     "valor": -1
+    },
+    "partido": "bng",
+    "respuesta": "regularizar-contrato"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Las propuestas de los partidos difieren en si debe abrirse algún camino para obtener la residencia legal, a quién se aplicaría y qué papel deben tener los retornos y las expulsiones.",
+   "respuestas": [
+    {
+     "id": "regularizar-todas",
+     "texto": "Crear un procedimiento de regularización abierto a todas, sin exigir contrato de trabajo"
+    },
+    {
+     "id": "regularizar-contrato",
+     "texto": "Regularizar a quienes tengan contrato de trabajo, sin otros trámites previos"
+    },
+    {
+     "id": "retornos-delitos",
+     "texto": "Agilizar las órdenes de retorno ya dictadas y la expulsión de quienes hayan delinquido"
+    },
+    {
+     "id": "expulsar-todas",
+     "texto": "Expulsar a todas y suprimir las vías de regularización por permanencia en España"
+    }
+   ],
+   "texto": "¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?"
+  }
+ },
+ "social-ayuda-hijos": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-social-3"
+     ],
+     "razon": "Prestación por hijo a cargo actual, no universal.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-social-3"
+     ],
+     "razon": "Pide subir la prestación por hijo con vocación de universalidad futura; se aleja de limitarla a rentas bajas.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-social-3"
+     ],
+     "razon": "Quiere que la prestación por hijo tienda a ser universal, no focalizada.",
+     "valor": -1
+    },
+    "partido": "junts",
+    "respuesta": "dirigida"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas plantean apoyar a las familias con hijos por vías distintas: pagos mensuales, servicios públicos o tiempo de permiso laboral. Cada vía tiene un coste y llega a un número distinto de hogares.",
+   "respuestas": [
+    {
+     "id": "universal",
+     "texto": "Una prestación mensual por hijo para todas las familias, con independencia de sus ingresos."
+    },
+    {
+     "id": "dirigida",
+     "texto": "Ayudas económicas por hijo solo para las familias con menos ingresos."
+    },
+    {
+     "id": "servicios",
+     "texto": "Servicios gratuitos para la infancia, como la educación de 0 a 3 años."
+    },
+    {
+     "id": "permisos",
+     "texto": "Permisos de nacimiento y cuidado más largos para madres y padres."
+    }
+   ],
+   "texto": "¿Cuál debería ser el instrumento principal del Estado para apoyar a las familias con hijos?"
+  }
+ },
+ "tecnologia_cultura-apoyo-fiscal-cultura": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "vox-tecnologia_cultura-3"
+     ],
+     "razon": "Prohíbe ayudas directas a medios, aunque apoya fiscalmente la tauromaquia.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "vox-tecnologia_cultura-3",
+      "vox-tecnologia_cultura-8"
+     ],
+     "razon": "Plan público de patrimonio implica gasto, pero prohíbe ayudas directas a medios y favorece vías fiscales (mecenazgo, tauromaquia); no hay subida clara.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "vox-tecnologia_cultura-8"
+     ],
+     "razon": "Plan nacional público de catalogación, restauración y conservación del patrimonio.",
+     "valor": 1
+    },
+    "partido": "vox",
+    "respuesta": "gasto-directo"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas electorales proponen distintas vías para apoyar la cultura: rebajar impuestos sobre bienes y servicios culturales, incentivar fiscalmente las aportaciones privadas o aumentar el gasto público directo.",
+   "respuestas": [
+    {
+     "id": "iva-reducido",
+     "texto": "Bajar el IVA de los bienes y servicios culturales hasta el tipo mínimo."
+    },
+    {
+     "id": "incentivos-privados",
+     "texto": "Dar ventajas fiscales a quienes aportan dinero privado a la cultura."
+    },
+    {
+     "id": "gasto-directo",
+     "texto": "Subir el gasto público directo, con más presupuesto y ayudas a la cultura."
+    }
+   ],
+   "texto": "Si el Estado apoya la cultura, ¿cuál debería ser su instrumento principal?"
+  }
+ },
+ "territorial-encaje-cataluna": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-territorial-1",
+      "erc-territorial-6"
+     ],
+     "razon": "Ampliar autogobierno encaja, pero su meta es la autodeterminación.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-territorial-1"
+     ],
+     "razon": "Propone negociar un referéndum de autodeterminación, no un pacto dentro de España; se aleja.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-territorial-1"
+     ],
+     "razon": "Prioriza un referéndum de autodeterminación con acompañamiento internacional sobre un pacto interno.",
+     "valor": -1
+    },
+    "partido": "erc",
+    "respuesta": "nuevo-pacto-votado"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-territorial-5",
+      "junts-territorial-9"
+     ],
+     "razon": "Quiere más autogobierno, aunque su objetivo es la autodeterminación.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-territorial-2"
+     ],
+     "razon": "Busca reconocimiento de la autodeterminación y un Estado propio, no un pacto votado dentro de España.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-territorial-2"
+     ],
+     "razon": "Exige reconocer el derecho de autodeterminación; un pacto dentro de España se queda corto.",
+     "valor": -1
+    },
+    "partido": "junts",
+    "respuesta": "nuevo-pacto-votado"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas de los partidos proponen caminos distintos sobre el nivel de autogobierno de las comunidades autónomas y el modo de decidir el estatus de Cataluña.",
+   "respuestas": [
+    {
+     "id": "menos-autogobierno",
+     "texto": "Reducir el autogobierno autonómico, devolviendo al Estado competencias como educación, sanidad, seguridad y justicia."
+    },
+    {
+     "id": "marco-actual-reformado",
+     "texto": "Mantener el autogobierno autonómico actual, mejorando la financiación y la coordinación entre administraciones."
+    },
+    {
+     "id": "nuevo-pacto-votado",
+     "texto": "Ampliar el autogobierno con un nuevo pacto con la Generalitat, que se votaría en Cataluña dentro de España."
+    },
+    {
+     "id": "referendum-independencia",
+     "texto": "Acordar con el Estado un referéndum en Cataluña en el que se decida si pasa a ser un Estado independiente."
+    }
+   ],
+   "texto": "¿Qué debería hacerse con el encaje de Cataluña en España?"
+  }
+ },
+ "ue_exterior-ayuda-militar-ucrania": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-ue_exterior-4"
+     ],
+     "razon": "Mantiene solidaridad con Ucrania frente a la invasión.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-ue_exterior-4"
+     ],
+     "razon": "Mantiene solidaridad con Ucrania frente a la invasión ilegal rusa; no propone dejar de enviar armas ni negociar. Recorte militar es general.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-ue_exterior-4",
+      "erc-ue_exterior-7"
+     ],
+     "razon": "Solidaridad con Ucrania y recorte militar; dejar de armar encaja en parte.",
+     "valor": 1
+    },
+    "partido": "erc",
+    "respuesta": "cesar-armas-negociar"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-ue_exterior-4"
+     ],
+     "razon": "Solidaridad con Ucrania ante invasión ilegal; sin detallar armas.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-ue_exterior-4"
+     ],
+     "razon": "Solidaridad con Ucrania ante invasión ilegal; no detalla armas ni sanciones. El recorte de armamento es de gasto general, no sobre Ucrania.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-ue_exterior-4",
+      "erc-ue_exterior-7"
+     ],
+     "razon": "Solidaridad con Ucrania, pero recorta un 50% el gasto militar en armamento.",
+     "valor": -1
+    },
+    "partido": "erc",
+    "respuesta": "militar-y-sanciones"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "sumar-ue_exterior-3"
+     ],
+     "razon": "Prioriza ayuda humanitaria y reconstrucción, no apoyo militar.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "sumar-ue_exterior-3"
+     ],
+     "razon": "Refuerza ayuda humanitaria y reconstrucción con ayudas; no menciona armas ni sanciones, el énfasis se aleja del apoyo militar.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "sumar-ue_exterior-3"
+     ],
+     "razon": "Refuerza la ayuda humanitaria a Ucrania; no menciona armas ni sanciones.",
+     "valor": 1
+    },
+    "partido": "sumar",
+    "respuesta": "militar-y-sanciones"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España forma parte de la UE y la OTAN. Los programas de los partidos difieren en si la ayuda a Ucrania debe incluir el envío de armas, en si se mantienen las sanciones a Rusia y en qué peso se da a la ayuda humanitaria y a la vía negociada.",
+   "respuestas": [
+    {
+     "id": "militar-y-sanciones",
+     "texto": "Mantener el apoyo militar, económico y humanitario a Ucrania y las sanciones a Rusia mientras sea necesario."
+    },
+    {
+     "id": "apoyo-sin-armas-nuevas",
+     "texto": "Mantener el apoyo a Ucrania y centrarlo en la ayuda humanitaria y la reconstrucción, sin ampliar el envío de armas."
+    },
+    {
+     "id": "cesar-armas-negociar",
+     "texto": "Dejar de enviar armas a Ucrania, enviar solo material humanitario y promover una salida negociada."
+    }
+   ],
+   "texto": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?"
+  }
+ },
+ "vivienda-control-alquileres": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-vivienda-2"
+     ],
+     "razon": "Contención de precios, sin detallar decisión autonómica.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-vivienda-2"
+     ],
+     "razon": "Solo habla de desarrollar medidas de contención de precios de la Ley de Vivienda; no menciona decisión autonómica sobre topes. Ni encaja ni contradice.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-vivienda-2"
+     ],
+     "razon": "Contención de precios de ámbito estatal; no prevé que cada comunidad decida.",
+     "valor": -1
+    },
+    "partido": "psoe",
+    "respuesta": "topes-autonomicos"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Hay quien sostiene que fijar límites a los precios abarata el alquiler y quien sostiene que reduce la oferta disponible. También se debate si el Estado debe actuar sobre los precios, sobre la oferta de vivienda o no intervenir.",
+   "respuestas": [
+    {
+     "id": "topes-obligatorios",
+     "texto": "Establecer topes de precio en todas las zonas del país que cumplan criterios objetivos de mercado tensionado."
+    },
+    {
+     "id": "topes-autonomicos",
+     "texto": "Permitir que cada comunidad autónoma decida si pone topes de precio al alquiler en su territorio."
+    },
+    {
+     "id": "incentivos-fiscales",
+     "texto": "No poner topes, y dar ventajas fiscales a quien alquile por debajo de un precio de referencia."
+    },
+    {
+     "id": "mas-oferta-publica",
+     "texto": "No poner topes, y ampliar la oferta con más vivienda pública de alquiler y suelo público."
+    },
+    {
+     "id": "mercado-libre",
+     "texto": "No poner topes ni incentivos de precio, y retirar la regulación vigente para que los fije el mercado."
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado respecto a los precios de los alquileres?"
+  }
+ }
+}

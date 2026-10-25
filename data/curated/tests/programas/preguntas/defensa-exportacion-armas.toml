@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: ERC propone suspender las licencias de exportación de armamento a cualquier Estado tercero. Sumar y Junts proponen prohibir la venta a países que vulneren los derechos humanos, y BNG eliminarla a regímenes dictatoriales y autoritarios; ERC también plantea detener las transacciones con países que vulneran los derechos humanos. PP y PSOE proponen impulsar la industria de defensa nacional y no plantean restringir las exportaciones.
+
+id = "defensa-exportacion-armas"
+tema = "defensa"
+texto = "¿Qué criterio debería aplicarse a la exportación de armamento desde España?"
+contexto = "España fabrica material de defensa y parte de él se vende a otros países. Los partidos difieren en si deben fijarse límites a esas ventas y, en su caso, cuáles."
+propuestas = ["erc-defensa-2", "erc-defensa-4", "sumar-defensa-3", "junts-defensa-3", "bng-defensa-4", "pp-defensa-5", "psoe-defensa-2"]
+
+[[respuestas]]
+id = "suspender-todas"
+texto = "Suspender las exportaciones de armamento a cualquier país"
+
+[[respuestas]]
+id = "prohibir-segun-pais"
+texto = "Prohibir las exportaciones de armamento a países que vulneren los derechos humanos o sean regímenes autoritarios"
+
+[[respuestas]]
+id = "sin-nuevas-restricciones"
+texto = "Mantener las exportaciones de armamento sin añadir nuevas restricciones a las actuales"

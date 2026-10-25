@@ -1,5 +1,6 @@
 # Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120).
 # Por qué: Vox propone derogar la ley y salir del Acuerdo de París; PSOE revisar siempre al alza; Sumar, Bildu y ERC endurecer objetivos de 2030 y neutralidad en 2040.
+# Revisión final (medio_ambiente-objetivos-climaticos@b68a20cd5d7d2639): reescribir. «revisar-al-alza» y «endurecer-ya» tienen el mismo signo para todos los partidos (PSOE revisar siempre al alza; Sumar, ERC y Bildu endurecer 2030/2040). Las uno. Mantengo «mantener», con efectos propios, y «derogar-salir» (Vox).
 
 id = "medio_ambiente-objetivos-climaticos"
 tema = "medio_ambiente"
@@ -13,12 +14,8 @@ texto = "Derogar la ley de cambio climático y abandonar el Acuerdo de París."
 
 [[respuestas]]
 id = "mantener"
-texto = "Mantener los objetivos actuales sin endurecerlos."
+texto = "Mantener los objetivos actuales sin endurecerlos ni rebajarlos."
 
 [[respuestas]]
-id = "revisar-al-alza"
-texto = "Revisar los objetivos periódicamente, siempre elevándolos."
-
-[[respuestas]]
-id = "endurecer-ya"
-texto = "Fijar ya metas más duras para 2030 y la neutralidad climática en 2040."
+id = "endurecer"
+texto = "Endurecer los objetivos de reducción de emisiones y elevarlos con el tiempo."

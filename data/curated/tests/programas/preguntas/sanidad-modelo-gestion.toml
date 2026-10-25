@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Bildu, BNG y Sumar proponen modificar o derogar la Ley 15/1997 o aplicar un plan de desprivatización para que el sistema sea público. El PSOE defiende una sanidad pública, gratuita y universal, sin plantear esa reversión. Vox propone reforzar los conciertos con la sanidad privada para reducir las listas de espera.
+
+id = "sanidad-modelo-gestion"
+tema = "sanidad"
+texto = "¿Qué papel debería tener la provisión privada en la sanidad financiada con dinero público?"
+contexto = "Hoy parte de la atención sanitaria pública se presta mediante conciertos con centros privados. Hay quien sostiene que esa colaboración puede reducir las esperas y quien sostiene que puede restar recursos a los centros públicos."
+propuestas = ["bildu-sanidad-1", "bng-sanidad-1", "sumar-sanidad-1", "psoe-sanidad-6", "vox-sanidad-3"]
+
+[[respuestas]]
+id = "solo-publica"
+texto = "Ninguno: la gestión y la prestación deben ser exclusivamente públicas, revirtiendo la externalización ya existente."
+
+[[respuestas]]
+id = "publica-sin-ampliar"
+texto = "Limitado: la sanidad debe seguir siendo pública, gratuita y universal, sin ampliar la gestión privada de servicios."
+
+[[respuestas]]
+id = "mas-conciertos"
+texto = "Mayor: debe ampliarse el recurso a centros privados mediante conciertos para reducir las listas de espera."

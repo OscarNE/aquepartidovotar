@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP y Vox votaron no a la ley de amnistía y sí a instar al Gobierno a pedir su retirada; PSOE, Sumar, ERC, Junts, Bildu, PNV, Podemos y BNG votaron sí a la ley y no a esa moción.
+
+id = "territorial-amnistia"
+tema = "territorial"
+texto = "¿Qué postura tienes sobre la ley de amnistía para las personas vinculadas al proceso independentista catalán?"
+contexto = "En 2024 el Congreso votó una proposición de ley orgánica de amnistía referida a Cataluña. Después se votó una moción que pedía al Gobierno solicitar su retirada."
+votaciones = ["leg15-s018-20240130-v009", "leg15-s030-20240314-v001", "leg15-s034-20240409-v015"]
+
+[[respuestas]]
+id = "a-favor"
+texto = "Estoy a favor de la ley de amnistía y de que el Congreso la apruebe."
+
+[[respuestas]]
+id = "en-contra"
+texto = "Estoy en contra de la ley de amnistía y de que el Congreso la apruebe."

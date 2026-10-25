@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4).
+# Por qué: Podemos, Bildu, BNG y Sumar votaron a favor de salir de la OTAN y de convocar un referéndum (Sumar se abstuvo en el referéndum; ERC se abstuvo en la salida y apoyó el referéndum); PP, PSOE, Vox, Junts y PNV votaron no.
+
+id = "defensa-otan-permanencia"
+tema = "defensa"
+texto = "¿Qué postura debería tener España respecto a la OTAN?"
+contexto = "La pertenencia a la alianza implica compromisos de defensa conjunta y de inversión militar."
+votaciones = ["leg15-s101-20250320-v011", "leg15-s174-20260422-v009", "leg15-s174-20260422-v010"]
+
+[[respuestas]]
+id = "seguir"
+texto = "Seguir en la OTAN y cumplir sus compromisos"
+
+[[respuestas]]
+id = "referendum"
+texto = "Seguir por ahora, pero consultar a la ciudadanía en un referéndum"
+
+[[respuestas]]
+id = "salir"
+texto = "Abandonar la OTAN y pedir su disolución"

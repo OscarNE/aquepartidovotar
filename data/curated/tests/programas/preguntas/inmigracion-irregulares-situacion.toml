@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sumar propone una regularización permanente, ERC una extraordinaria y BNG facilitar la regularización; el PNV plantea que quien tenga contrato de trabajo no pase por el arraigo; el PP quiere agilizar retornos y expulsiones de quienes delincan; Vox propone expulsar a quienes accedan ilegalmente y suprimir el arraigo.
+
+id = "inmigracion-irregulares-situacion"
+tema = "inmigracion"
+texto = "¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?"
+contexto = "Las propuestas de los partidos difieren en si debe abrirse algún camino para obtener la residencia legal, a quién se aplicaría y qué papel deben tener los retornos y las expulsiones."
+propuestas = ["sumar-inmigracion-1", "erc-inmigracion-2", "bng-inmigracion-1", "pnv-inmigracion-6", "pp-inmigracion-1", "vox-inmigracion-2", "vox-inmigracion-3"]
+
+[[respuestas]]
+id = "regularizar-todas"
+texto = "Crear un procedimiento de regularización abierto a todas, sin exigir contrato de trabajo"
+
+[[respuestas]]
+id = "regularizar-contrato"
+texto = "Regularizar a quienes tengan contrato de trabajo, sin otros trámites previos"
+
+[[respuestas]]
+id = "retornos-delitos"
+texto = "Agilizar las órdenes de retorno ya dictadas y la expulsión de quienes hayan delinquido"
+
+[[respuestas]]
+id = "expulsar-todas"
+texto = "Expulsar a todas y suprimir las vías de regularización por permanencia en España"

@@ -20,6 +20,10 @@ posiciones-programas = "sonnet"
 efectos-corrientes-a = "sonnet"
 efectos-corrientes-b = "haiku"   # el segundo codificador, de otro modelo (como efectos-b)
 efectos-corrientes-arbitro = "sonnet"
+# La revisión final decide lo que antes quedaba para una persona: el mejor modelo.
+revision-preguntas = "opus"
+revision-efectos = "opus"
+revision-corrientes = "opus"
 
 # Esfuerzo de razonamiento (--effort: low | medium | high | xhigh | max) donde no
 # hace falta el que trae el modelo por defecto. Cambiarlo también regenera la etapa.

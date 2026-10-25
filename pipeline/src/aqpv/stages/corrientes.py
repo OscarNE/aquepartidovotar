@@ -26,7 +26,10 @@ compartido (``llm.CONTEXTO``, al final del system prompt) y las preguntas de LOS
 tests son los elementos. Así cada declaración se escribe en caché una vez por modelo y
 todas las llamadas de esa corriente la leen a ~0,1x.
 
-Salidas: data/proposals/efectos_corrientes_{a,b,arbitro}.jsonl (ids
+Lo que el árbitro no ve claro (``DUDOSO``) lo decide la revisión final
+(``revision_corrientes``, Opus), con la misma regla que el árbitro: sin deducciones.
+
+Salidas: data/proposals/efectos_corrientes_{a,b,arbitro}.jsonl y revision_corrientes.jsonl (ids
 ``<test>/<corriente>/<pregunta>``) y, por test, la propuesta combinada en
 data/proposals/efectos_corrientes[_programas].csv con su vista .md.
 """
@@ -43,11 +46,13 @@ import polars as pl
 from aqpv import banco, llm
 from aqpv.paths import CLEAN, DATA, TESTS, test_dir
 from aqpv.sources import corrientes as src
+from aqpv.stages import revision
 from aqpv.stages.posiciones import _paginas_de_contexto, canon
+from aqpv.stages.preguntas import version
 
 PREGUNTAS_POR_LLAMADA = 10
 COLUMNAS = ["pregunta", "respuesta", "corriente", "valor", "nivel", "cita", "pagina", "razon",
-            "nota"]  # fmt: skip
+            "nota", "version"]  # fmt: skip
 NIVELES = ("explicita", "deducida", "no_consta")
 
 
@@ -193,18 +198,21 @@ def validar_arbitraje(entrada: dict, salida: dict) -> str | None:
 # --- Combinación ----------------------------------------------------------------------
 
 
-def combinar(cods: list[tuple[str, dict]]) -> dict[str, list[dict]]:
-    """Filas del efectos_corrientes.csv de cada test."""
+def _celdas(cods: list[tuple[str, dict]]) -> dict[str, list[tuple[str, str, dict]]]:
+    """iid -> [(respuesta, tipo, casilla)] de los elementos con las dos codificaciones al
+    día. ``tipo``: no_consta, acuerdo, leve, sin_acuerdo, arbitrado o dudoso; las dudosas
+    traen ``a``, ``b`` y ``arbitro``."""
     ra, rb = _registros("efectos_corrientes_a"), _registros("efectos_corrientes_b")
     rarb = _registros("efectos_corrientes_arbitro")
-    filas: dict[str, list[dict]] = {}
+    out = {}
     for iid, entrada in cods:
-        test, corriente, pregunta = iid.split("/")
-        a, b = _por_respuesta(ra.get(iid)), _por_respuesta(rb.get(iid))
-        if not a or not b:
+        s = llm.sha(entrada)
+        if iid not in ra or iid not in rb or {ra[iid]["input_sha"], rb[iid]["input_sha"]} != {s}:
             continue
+        a, b = _por_respuesta(ra[iid]), _por_respuesta(rb[iid])
         arb = {d["respuesta"]: d for d in (rarb[iid]["output"]["decisiones"]
                                            if iid in rarb else [])}  # fmt: skip
+        celdas = []
         for r in entrada["respuestas"]:
             tipo, c = comparar(a[r["id"]], b[r["id"]])
             if tipo == "conflicto":
@@ -213,10 +221,70 @@ def combinar(cods: list[tuple[str, dict]]) -> dict[str, list[dict]]:
                     continue  # pendiente: el árbitro aún no ha decidido
                 quien = f"A={a[r['id']]['nivel']} {a[r['id']]['valor']}, "
                 quien += f"B={b[r['id']]['nivel']} {b[r['id']]['valor']}"
-                nota = f"árbitro ({quien})"
-                c = {**_casilla(d), "nota": nota if d["seguro"] else f"DUDOSO, revisar: {nota}"}
+                tipo = "arbitrado" if d["seguro"] else "dudoso"
+                c = {**_casilla(d), "nota": f"árbitro ({quien})"}
+                if tipo == "dudoso":
+                    c |= {"a": _casilla(a[r["id"]]), "b": _casilla(b[r["id"]]),
+                          "arbitro": _casilla(d), "quien": quien}  # fmt: skip
+            celdas.append((r["id"], tipo, c))
+        out[iid] = celdas
+    return out
+
+
+def items_revision(cods: list[tuple[str, dict]], celdas: dict) -> list[tuple[str, dict]]:
+    out = []
+    for iid, entrada in cods:
+        dudosas = [{"respuesta": r, **{k: c[k] for k in ("a", "b", "arbitro")}}
+                   for r, tipo, c in celdas.get(iid, []) if tipo == "dudoso"]  # fmt: skip
+        if dudosas:
+            pregunta = {k: entrada[k] for k in ("texto", "contexto", "respuestas")}
+            out.append((iid, {"pregunta": pregunta, "casillas": dudosas,
+                              llm.CONTEXTO: entrada[llm.CONTEXTO]}))  # fmt: skip
+    return out
+
+
+def validar_revision(entrada: dict, salida: dict) -> str | None:
+    esperadas = {(c["respuesta"],) for c in entrada["casillas"]}
+    if err := revision.validar_casillas(esperadas, salida, ("respuesta",)):
+        return err
+    paginas = _paginas_de_contexto(entrada[llm.CONTEXTO])
+    niveles = ("explicita", "no_consta")
+    errores = [err for d in salida["decisiones"] if (err := _comprobar(d, paginas, niveles))]
+    return "; ".join(errores) or None
+
+
+def combinar(cods: list[tuple[str, dict]]) -> dict[str, list[dict]]:
+    """Filas del efectos_corrientes.csv de cada test. Una dudosa con decisión de la
+    revisión final (sobre su entrada actual) toma esa decisión."""
+    celdas = _celdas(cods)
+    rev = llm.Proposals("revision_corrientes").records
+    revisables = dict(items_revision(cods, celdas))
+    filas: dict[str, list[dict]] = {}
+    for iid, entrada in cods:
+        if iid not in celdas:
+            continue
+        test, corriente, pregunta = iid.split("/")
+        decididas = {}
+        if iid in rev and iid in revisables and rev[iid]["input_sha"] == llm.sha(revisables[iid]):
+            decididas = {d["respuesta"]: d for d in rev[iid]["output"]["decisiones"]}
+        v = version(entrada)
+        for r, tipo, c in celdas[iid]:
+            if tipo == "dudoso":
+                d = decididas.get(r)
+                if d is None:
+                    c = {**_casilla(c), "nota": f"DUDOSO, revisar: {c['nota']}"}
+                else:
+                    nota = (f"revisión final ({c['quien']}, árbitro={c['arbitro']['nivel']} "
+                            f"{c['arbitro']['valor']} sin estar seguro): {d['razon']}")  # fmt: skip
+                    c = {**_casilla(d), "nota": nota}
             filas.setdefault(test, []).append(
-                {"pregunta": pregunta, "respuesta": r["id"], "corriente": corriente, **c}
+                {
+                    "pregunta": pregunta,
+                    "respuesta": r,
+                    "corriente": corriente,
+                    **{k: c[k] for k in ("valor", "nivel", "cita", "pagina", "razon", "nota")},
+                    "version": v,
+                }  # fmt: skip
             )
     return filas
 
@@ -287,6 +355,13 @@ def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int
     s = llm.run(arbitro, items_arbitro(cods), batch_size=batch_size, jobs=jobs, limit=limit,
                 validate=validar_arbitraje)  # fmt: skip
     fallidos += s["lotes_fallidos"]
+    pendientes = items_revision(cods, _celdas(cods))
+    revision.guardar_entradas("revision_corrientes", pendientes)
+    st = llm.Stage.load("revision_corrientes", llm.modelo("revision-corrientes", model),
+                        effort=llm.esfuerzo("revision-corrientes"))  # fmt: skip
+    s = llm.run(st, pendientes, batch_size=batch_size, jobs=jobs, limit=limit,
+                validate=validar_revision)  # fmt: skip
+    fallidos += s["lotes_fallidos"]
 
     por_test = combinar(cods)
     for test in TESTS:
@@ -301,8 +376,10 @@ def run(model: str | None, limit: int | None, jobs: int, batch_size: int) -> int
 
 
 def adopt() -> int:
-    """Añade al efectos_corrientes.csv del test (``--test``) las filas propuestas que aún
-    no estén. Nunca cambia una que ya exista: lo de curated lo ha decidido una persona."""
+    """Lleva al efectos_corrientes.csv del test (``--test``) las filas propuestas, con la
+    misma regla que los efectos de los partidos (``efectos.sincronizar``)."""
+    from aqpv.stages.efectos import respuestas_adoptadas, sincronizar
+
     b = banco.actual()
     propuesta = b.proposal("efectos_corrientes", ".csv")
     if not propuesta.exists():
@@ -313,13 +390,11 @@ def adopt() -> int:
     if destino.exists():
         with open(destino, newline="") as f:
             actuales = list(csv.DictReader(f))
-    hay = {(r["pregunta"], r["respuesta"], r["corriente"]) for r in actuales}
     with open(propuesta, newline="") as f:
-        nuevas = [r for r in csv.DictReader(f)
-                  if (r["pregunta"], r["respuesta"], r["corriente"]) not in hay]  # fmt: skip
-    destino.write_text(_csv(actuales + nuevas))
-    dudosas = sum(r["nota"].startswith("DUDOSO") for r in nuevas)
-    print(f"{len(nuevas)} efectos de corrientes añadidos a curated/tests/{b.test}/"
-          f"efectos_corrientes.csv ({len(actuales)} ya estaban, sin tocar). "
-          f"{dudosas} marcados DUDOSO en la nota: revísalos.")  # fmt: skip
+        propuestas = list(csv.DictReader(f))
+    clave = ("pregunta", "respuesta", "corriente")
+    filas, n = sincronizar(actuales, propuestas, clave, respuestas_adoptadas())
+    destino.write_text(_csv(filas))
+    dudosas = sum(r["nota"].startswith("DUDOSO") for r in filas)
+    print(f"curated/tests/{b.test}/efectos_corrientes.csv: {n}. {dudosas} DUDOSO en total.")
     return 0

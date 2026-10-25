@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: ERC propone vincular el derecho a la atención sanitaria pública a la residencia efectiva, sin mínimo de estancia, y PNV y PSOE defienden el acceso universal. Vox da preferencia a españoles y residentes legales y limita a los inmigrantes ilegales a urgencias vitales y enfermedades infectocontagiosas. La división es entre un criterio de residencia o universalidad y otro de situación legal.
+
+id = "sanidad-cobertura-extranjeros"
+tema = "sanidad"
+texto = "¿Qué criterio debería determinar quién tiene acceso a la atención sanitaria pública?"
+contexto = "Se trata de decidir qué peso tienen la residencia y la situación legal para acceder a la atención sanitaria con cargo a fondos públicos."
+propuestas = ["erc-sanidad-6", "pnv-sanidad-7", "psoe-sanidad-2", "vox-sanidad-11"]
+
+[[respuestas]]
+id = "residencia-efectiva"
+texto = "La residencia real en España: acceso para quien viva aquí, sin exigir un tiempo mínimo de estancia."
+
+[[respuestas]]
+id = "preferencia-legales"
+texto = "La situación legal: acceso completo para españoles y residentes legales, y solo urgencias vitales para el resto."

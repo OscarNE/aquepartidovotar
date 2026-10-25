@@ -155,11 +155,14 @@ def test_rejects_selection_of_unknown_question(curated):
         build(curated)
 
 
-def test_warns_about_answers_that_score_alike(curated):
+def test_warns_about_answer_defects(curated):
     efectos(curated, ["vivienda,a,x,1,estimada,,", "vivienda,a,y,0,estimada,,"])
-    assert "vivienda: a y b puntúan casi igual" in build(curated).warnings
-    efectos(curated, ["vivienda,a,x,2,estimada,,", "vivienda,a,y,-1,estimada,,"])
-    assert not [w for w in build(curated).warnings if "casi igual" in w]
+    assert any("«b» vale 0 para todos" in w for w in build(curated).warnings)
+    efectos(curated, ["vivienda,a,x,2,estimada,,", "vivienda,b,x,1,estimada,,"])
+    assert any("«a» y «b» solo se diferencian en intensidad" in w
+               for w in build(curated).warnings)  # fmt: skip
+    efectos(curated, ["vivienda,a,x,2,estimada,,", "vivienda,b,y,-1,estimada,,"])
+    assert not [w for w in build(curated).warnings if "vivienda:" in w]
 
 
 def test_program_evidence_resolves_to_page_and_quote(curated, monkeypatch):

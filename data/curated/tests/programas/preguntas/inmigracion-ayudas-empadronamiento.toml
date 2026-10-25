@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox vincula las ayudas a la residencia legal y propone impedir el empadronamiento de inmigrantes ilegales. Sumar propone acceso universal a la sanidad eliminando barreras para personas en situación irregular. BNG y Bildu proponen reformas legales para garantizar derechos y acceso a servicios públicos a la población migrante.
+
+id = "inmigracion-ayudas-empadronamiento"
+tema = "inmigracion"
+texto = "¿Qué papel debería tener la situación administrativa de una persona migrante para acceder a las ayudas sociales y a los servicios públicos?"
+contexto = "Los programas discrepan sobre si el acceso a ayudas y servicios públicos, como la sanidad, debe depender de la residencia legal o debe garantizarse también a quienes están en situación irregular, y sobre qué papel debe tener el empadronamiento."
+propuestas = ["vox-inmigracion-4", "vox-inmigracion-11", "sumar-inmigracion-7", "bng-inmigracion-1", "bildu-inmigracion-1"]
+
+[[respuestas]]
+id = "residencia-legal"
+texto = "El acceso debe depender de la residencia legal, y el empadronamiento por sí solo no debe darlo"
+
+[[respuestas]]
+id = "sin-condicion-administrativa"
+texto = "El acceso debe garantizarse a todas las personas migrantes, con independencia de su situación administrativa"

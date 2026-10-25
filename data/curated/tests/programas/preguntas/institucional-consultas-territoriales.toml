@@ -1,10 +1,11 @@
 # Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
 # Por qué: BNG y Bildu plantean referendos vinculantes o el derecho a decidir, y ERC que autonomías y entes locales convoquen consultas sin autorización estatal. Sumar propone un nuevo pacto territorial entre Cataluña y el Estado que se someta a votación en Cataluña. Vox prohíbe los indultos por delitos contra la integridad territorial, lo que apunta a una posición más restrictiva sobre este asunto.
+# Revisión final (institucional-consultas-territoriales@0984fd6d0a2070e2): reescribir. «solo-instituciones-estatales» y «solo-ciudadania-estatal» tienen valores idénticos y ninguna propuesta las separa. Las uno en una sola. Mantengo la consulta sin autorización (ERC, Bildu, BNG) y el acuerdo que pasa por las urnas (Sumar).
 
 id = "institucional-consultas-territoriales"
 tema = "institucional"
 texto = "¿Quién debería poder convocar una consulta sobre el futuro político de un territorio, como una comunidad autónoma?"
-contexto = "Algunos partidos proponen que los territorios puedan votar sobre su relación con el Estado, y discrepan sobre quién tiene la capacidad de convocar esas consultas."
+contexto = "Algunos partidos proponen que los territorios puedan votar sobre su relación con el Estado. Hay desacuerdo sobre quién puede convocar esas consultas."
 propuestas = ["bng-institucional-2", "erc-institucional-5", "sumar-institucional-7", "bildu-institucional-4", "vox-institucional-3"]
 
 [[respuestas]]
@@ -16,9 +17,5 @@ id = "acuerdo-territorio-estado"
 texto = "El territorio y el Estado de común acuerdo, tras una negociación previa entre ambos."
 
 [[respuestas]]
-id = "solo-instituciones-estatales"
-texto = "Solo las instituciones del Estado, que decidirían si se convoca o no una consulta."
-
-[[respuestas]]
-id = "solo-ciudadania-estatal"
-texto = "Solo el conjunto de la ciudadanía española, mediante una votación en todo el Estado."
+id = "solo-estado"
+texto = "Solo el Estado, que decidiría si se convoca una consulta y quién vota en ella."

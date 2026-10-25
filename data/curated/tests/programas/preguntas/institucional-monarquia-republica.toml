@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: ERC propone apoyar un referéndum sobre monarquía o república, además de fiscalizar a la Corona y despenalizar las injurias; PNV plantea suprimir la inviolabilidad del Rey en actos no institucionales; Vox prohíbe los indultos por delitos contra la forma política del Estado, lo que apunta a preservar el marco actual.
+
+id = "institucional-monarquia-republica"
+tema = "institucional"
+texto = "¿Qué debería hacerse respecto a la monarquía como forma de Estado?"
+contexto = "Las posturas van desde mantener la institución con su régimen actual hasta reformar su estatuto jurídico o someter la forma de Estado a consulta."
+propuestas = ["erc-institucional-1", "erc-institucional-2", "erc-institucional-3", "pnv-institucional-3", "vox-institucional-3"]
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener la monarquía con su régimen jurídico actual, sin cambios"
+
+[[respuestas]]
+id = "reformar-estatuto"
+texto = "Mantener la monarquía y reformar su estatuto: control de cuentas y límites a la inviolabilidad"
+
+[[respuestas]]
+id = "referendum"
+texto = "Convocar un referéndum para elegir entre monarquía y república"

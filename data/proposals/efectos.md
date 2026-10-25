@@ -2,42 +2,49 @@
 
 Generado por `aqpv llm efectos`; no editar. Para adoptarlos: `aqpv adopt --efectos`.
 
-Leyenda: ~ diferencia leve entre codificadores · ⚖ decidido por el árbitro · ❓ el árbitro no lo ve claro (revisar) · valores en *cursiva*: confianza estimada.
+Leyenda: ~ diferencia leve entre codificadores · ⚖ decidido por el árbitro · 🔎 el árbitro no lo vio claro y lo decidió la revisión final · ❓ pendiente de la revisión final · valores en *cursiva*: confianza estimada.
 
-acuerdo: 1238, leve: 551, arbitrado: 41, dudoso: 30, pendiente: 0
+acuerdo: 1061, leve: 406, arbitrado: 36, revisado: 17, dudoso: 0, pendiente: 0
 
-## `vivienda-ocupacion-desalojos`
+## `vivienda-ocupacion-desalojo`
 
-**Ante la ocupación de viviendas sin permiso del propietario, ¿qué prefieres?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Permitir el desalojo en 24-48 horas y endurecer la ley contra la ocupación. | +2 | -1~ | +2 | -2 | -2 | -2 | +2 | -2 | +2 | *-1* |
-| Aprobar una ley con medidas urgentes contra la ocupación, sin fijar plazos tan cortos. | +1~ | +2 | +1~ | -2 | -2 | -2 | +1~ | -2 | +1~ | -2 |
-| Mantener la suspensión de desahucios a familias vulnerables y priorizar la solución social. | *-1* | *0* | *-1* | *+1* | *+1* | *+1* | *-1* | *+1* | *0*~ | *+1* |
-| Dejar la regulación como está, sin cambios en materia de ocupación. | -2 | -1 | -2 | *+1* | *+1* | *+1* | -2 | *+1* | -1~ | *+1* |
-
-## `seguridad_justicia-multirreincidencia`
-
-**¿Cómo debería tratar la ley a quienes cometen de forma reiterada delitos como hurtos o estafas?**
+**Cuando una vivienda es ocupada sin permiso del propietario, ¿qué debería hacer la ley?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Reformar el Código Penal para que reiterar delitos conlleve penas más largas. | +2 | +2 | +2 | -2 | -2 | -1 | +2 | -2 | +2 | -2 |
-| Agilizar los juicios por delitos reiterados, sin cambiar las penas actuales. | *-1* | *-1* | *-1* | *0*~ | *0*~ | *0* | *-1* | *0*~ | *-1* | *0*~ |
-| Evitar penas mayores y reforzar medidas como el tratamiento o los trabajos comunitarios. | -2 | -2 | -2 | *+1* | *+1* | *0*~ | -2 | *+1* | -2 | *+1* |
-| Mantener la legislación vigente tal y como está, sin reformas. | -2 | -2 | -2 | *+1* | *+1* | *0* | -2 | *+1* | -2 | *+1* |
+| Aprobar medidas que permitan expulsar a los ocupantes en un plazo de 24-48 horas. | +2 | -1~ | +2 | -2 | -2 | -2 | +2 | -2 | +2 | *-1* |
+| Aprobar una ley con medidas urgentes contra la ocupación, sin fijar ese plazo de 24-48 horas. | +1~ | +2 | +1~ | -2 | -2 | -2 | +1~ | -2 | +1~ | -2 |
+| No aprobar nuevas medidas contra la ocupación y mantener la regulación actual. | -2 | -1 | -2 | +2 | +2 | +2 | -2 | +2 | -2 | +2 |
 
-## `economia-empresa-publica-supermercado`
+## `economia-rebaja-iva-alimentos`
 
-**¿Qué papel debería tener el Estado en el sector de la energía: operar con una empresa propia, limitar precios, ambas cosas o ninguna?**
+**Ante la evolución de los precios de los alimentos, ¿qué actuación pública, si alguna, te parece más adecuada?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Crear una empresa pública de generación y, además, limitar los precios de carburantes y electricidad | -1~ | +1 | -1~ | +1 | +1 | +1 | -1~ | +1 | -1~ | +1 |
-| Crear una empresa pública de generación, pero sin limitar los precios de carburantes y electricidad | 0~ | -1 | 0~ | -1 | -1 | -1 | 0~ | -1 | 0~ | -1 |
-| No crear una empresa pública de generación, pero sí limitar los precios de carburantes y electricidad | -1~ | +1 | -1~ | +1 | +1 | +1 | -1~ | +1 | -1~ | +1 |
-| No crear una empresa pública de generación ni limitar los precios de carburantes y electricidad | +1 | -1~ | +1 | -1~ | -1~ | -1~ | +1 | -1~ | +1 | -1~ |
+| Rebajar temporalmente el IVA de los alimentos básicos. | +2 | -1~ | +2 | -1~ | 0 | -1~ | 0~ | -1~ | 0~ | +1 |
+| Limitar los márgenes de las grandes distribuidoras o crear un supermercado público. | -2 | -1~ | -2 | 0~ | +2 | +2 | -2 | +2 | -2 | +2 |
+| Dejar que el mercado fije los precios, sin rebajas de IVA ni límites a márgenes. | 0~ | +1~ | 0~ | *0*~ | -2 | -1~ | 0~ | -1~ | +1~ | -2 |
+
+## `pensiones-compatibilidad-trabajo`
+
+**¿Se debería facilitar que una persona jubilada cobre su pensión y siga trabajando a la vez?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sí, hay que facilitar que se combinen pensión y trabajo | +2 | +2 | -2 | +2 | -2 | +2 | -2 | -2 | +2 | -2 |
+| Solo en casos concretos y con límites claros | *+1* | *+1* | *0*~ | *+1* | *0*~ | *+1* | *0*~ | *0*~ | *+1* | *0*~ |
+| No, la pensión debería ser para quien ya ha dejado de trabajar | -2 | -2 | +1~ | -2 | +1~ | -2 | +1~ | +1~ | -2 | +1~ |
+
+## `defensa-otan-permanencia`
+
+**¿Qué postura debería tener España respecto a la OTAN?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Seguir en la OTAN y cumplir sus compromisos | +2 | +2 | +2 | -1~ | -2 | -1~ | +1 | -2 | +2 | -2 |
+| Seguir por ahora, pero consultar a la ciudadanía en un referéndum | -1~ | -1~ | -1~ | +1 | +1~ | +2 | -1~ | +1~ | -1~ | +1~ |
+| Abandonar la OTAN y pedir su disolución | -2 | -2 | -2 | +2 | +2 | 0~ | -2 | +2 | -2 | +2 |
 
 ## `inmigracion-regularizacion-irregulares`
 
@@ -46,12 +53,22 @@ acuerdo: 1238, leve: 551, arbitrado: 41, dudoso: 30, pendiente: 0
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Abrir un proceso extraordinario de residencia para quienes ya estén en España en una fecha fijada. | -2 | +1 | -2 | +2 | +2 | +2 | -2 | +2 | -1 | +2 |
-| Mantener las vías individuales actuales, como el arraigo, sin proceso extraordinario ni cambios. | -1 | 0~ | -1~ | -1 | -1 | -1 | +1❓ | -1 | +1 | -1 |
+| Mantener las vías individuales actuales, como el arraigo, sin proceso extraordinario ni cambios. | -1 | 0~ | -1~ | -1 | -1 | -1 | +1🔎 | -1 | +1 | -1 |
 | Endurecer los requisitos de las vías individuales, como el arraigo, y regularizar solo casos excepcionales. | +2 | -2 | +1~ | -2 | -2 | -2 | 0 | -2 | -1 | -2 |
 | No regularizar a nadie y ejecutar el retorno o la expulsión de quienes estén en situación irregular. | +1 | -1~ | +2 | -2 | -2 | -2 | +1~ | -2 | -1 | -2 |
 
-Para revisar:
-- junts / mantener-vias-actuales: DUDOSO, revisar: árbitro (A=0, B=2): Votó no a restringir el arraigo, a la regularización y a reformar la ley; pero apoya expulsiones. Encaje parcial.
+Dudosas del árbitro:
+- junts / mantener-vias-actuales: revisión final (A=0, B=2, árbitro=1 sin estar seguro): Rechazó restringir el arraigo y la regularización extraordinaria (encaja), pero apoya más expulsiones y endurecer en otros frentes: coincidencia parcial.
+
+## `medio_ambiente-energia-publica`
+
+**¿Qué intervención, si alguna, debería tener el Estado en la generación de electricidad?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Crear una empresa pública de generación eléctrica que dé al Estado control sobre el sector. | -2 | -1 | -2 | +2 | +2 | +1 | -2 | 0~ | -2 | +2 |
+| Mantener la generación privada y restringir por ley el reparto de dividendos de las eléctricas. | -2 | -2 | -2 | +1~ | +1~ | +2 | -2 | +2 | -2 | +1~ |
+| Mantener la generación privada y el modelo actual, sin empresa pública ni límites a dividendos. | +2 | +1 | +2 | -2 | -2 | -2 | +2 | -2 | +2 | -2 |
 
 ## `ue_exterior-israel-medidas`
 
@@ -64,232 +81,44 @@ Para revisar:
 | Prohibir todo comercio con Israel de material militar y de bienes de uso civil y militar, sin excepciones, manteniendo las relaciones diplomáticas | -2 | -1 | -2 | +1 | +1 | +2 | -2 | +1 | -1 | +1 |
 | Prohibir todo ese comercio y además suspender las relaciones diplomáticas con Israel | -2 | -2 | -2 | +2 | +2 | -1 | -2 | +2 | -2 | +2 |
 
-## `defensa-gasto-militar`
+## `trabajo-jornada-maxima`
 
-**¿Qué debería ocurrir con el nivel de gasto en defensa de España en los próximos años?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Reducirlo por debajo del nivel actual y destinar esos recursos a otras políticas públicas | -2 | -2 | -2 | +2 | +2 | +2 | -1~ | +2 | -2 | +2 |
-| Mantenerlo en el nivel actual, sin subidas ni recortes | -1~ | -1 | -1~ | +1 | +1 | 0~ | -1❓ | +1 | -1~ | +1 |
-| Aumentarlo de forma gradual hasta el 2% del PIB, con un plan de inversiones aprobado por el Congreso | +2 | +1 | +2 | -1~ | -2 | -1~ | 0~ | -2 | +1 | -2 |
-| Aumentarlo por encima del 2% del PIB, con un plan de inversiones más ambicioso | *+1*~ | *0*~ | *+1*~ | *-2* | *-2* | *-2* | *0* | *-2* | *0* | *-2* |
-
-Para revisar:
-- junts / mantener: DUDOSO, revisar: árbitro (A=0, B=-2): Rechazó renunciar a todo aumento del gasto militar, pero también rechazó revertirlo y se abstuvo en revocar el rearme: se aleja, sin ser frontal.
-
-## `pensiones-compatibilidad-trabajo`
-
-**¿Se debería facilitar que una persona jubilada cobre su pensión y siga trabajando a la vez?**
+**¿Qué debería hacerse con la duración máxima de la jornada laboral semanal?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sí, hay que facilitar que se combinen pensión y trabajo | +2 | +2 | -2 | +2 | -2 | +2 | -2 | -2 | +2 | -2 |
-| Solo en casos concretos y con límites claros | *+1* | *+1* | *0*~ | *+1* | *0*~ | *+1* | *0*~ | *0*~ | *+1* | *0*~ |
-| No, la pensión debería ser para quien ya ha dejado de trabajar | -2 | -2 | +1~ | -2 | +1~ | -2 | +1~ | +1~ | -2 | +1~ |
+| Reducir por ley el límite de jornada a 35 horas semanales, para todos los sectores. | -2 | +2 | -2 | +2 | +2 | +2 | -2 | +2 | +1 | +2 |
+| Reducir la jornada solo mediante acuerdos sectoriales o de empresa, sin cambiar el límite legal. | *+1* | *-1* | *+1* | *-1* | *-1* | *-1* | *+1* | *-1* | *0* | *-1* |
+| Mantener el límite legal de jornada actual y no impulsar su reducción. | +2 | -2 | +2 | -2 | -2 | -2 | +1~ | -2 | -1 | -2 |
 
-## `institucional-control-ayudas-contratos-publicos`
+## `institucional-responsabilidad-gobierno-corrupcion`
 
-**Cuando hay sospechas sobre contratos o ayudas públicas concedidas por el Gobierno, ¿quién debería investigarlas?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Un organismo independiente ajeno al Gobierno, mediante auditoría con informe público | +1⚖ | 0~ | +1⚖ | 0~ | 0~ | 0~ | *0*❓ | 0~ | 0~ | +1~ |
-| El propio Gobierno, revisando sus decisiones y rindiendo cuentas ante el Congreso | +1~ | *-1*❓ | +1~ | *-1*❓ | *-1*❓ | -1~ | +1~ | -1~ | -1~ | +1~ |
-| El Congreso, con acceso directo a los expedientes completos | +2 | -1~ | +2 | -1~ | -1~ | -1 | +1~ | -1~ | -1~ | +2 |
-| Los tribunales y los controles administrativos ordinarios ya existentes | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*❓ | *0*❓ | *0*~ | *0*~ | *0*~ |
-
-Para revisar:
-- junts / auditoria-externa: DUDOSO, revisar: árbitro (A=1, B=-1): Abstención en estudio AIReF y rechazo a la oficina independiente: posición intermedia.
-- psoe / revision-gobierno: DUDOSO, revisar: árbitro (A=0, B=-2): Votó no a revisar el rescate y a dar cuenta al Congreso, aunque el rechazo puede ser a la moción del PP.
-- sumar / revision-gobierno: DUDOSO, revisar: árbitro (A=0, B=-2): Votó no a revisar el rescate y a dar cuenta al Congreso, aunque el rechazo puede ser a la moción del PP.
-- podemos / revision-gobierno: DUDOSO, revisar: árbitro (A=0, B=-2): Votó no a revisar el rescate y a dar cuenta al Congreso, aunque el rechazo puede ser a la moción del PP.
-- erc / tribunales-controles: DUDOSO, revisar: árbitro (A=1, B=-1): Rechazó control del Congreso pero apoyó oficina nueva anticorrupción; no hay posición clara sobre cauces ordinarios.
-- junts / tribunales-controles: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó revisar el rescate y control del Congreso, pero rechazó nueva oficina; señales contradictorias.
-
-## `bioetica-educacion-sexual-escuelas`
-
-**¿Qué papel debería tener la educación sexual en los centros educativos?**
+**Cuando hay investigaciones judiciales sobre presunta corrupción que afectan a cargos o personas vinculadas a un Gobierno, ¿qué consecuencias políticas, si las hay, debería asumir ese Gobierno?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Que el Estado la garantice en todos los centros con contenidos comunes obligatorios para todo el alumnado | -1~ | +2 | -2 | +2 | +2 | +2 | -1~ | +2 | -1~ | +2 |
-| Que haya contenidos comunes en todos los centros, pero con posibilidad de que las familias eximan a sus hijos | *0* | *-1*❓ | *0* | *-1*❓ | *-1*❓ | *-1*❓ | *0* | *-1*❓ | *0* | *-1*❓ |
-| Que cada comunidad o centro decida si la imparte y con qué contenidos, sin mínimos comunes estatales | *0*~ | -2 | *0*~ | -2 | -2 | -2 | *0*~ | -2 | *0*~ | -2 |
-| Que no forme parte de la enseñanza reglada y sea responsabilidad exclusiva de las familias | *0*~ | -2 | *+1* | -2 | -2 | -2 | *0*~ | -2 | *0*~ | -2 |
+| El presidente debería dimitir o someterse a una cuestión de confianza, sin esperar a decisiones judiciales. | +2 | -2 | +2 | -2 | -2 | -2 | +2 | -2 | -2 | -2 |
+| El Gobierno debería asumir responsabilidades políticas, pero sin dimitir ni plantear una cuestión de confianza. | -1⚖ | 0~ | -1⚖ | *0*~ | *0*~ | *+1* | 0~ | *0*~ | +1 | +1~ |
+| El Gobierno no debería afrontar consecuencias políticas hasta que haya decisiones judiciales. | -2 | *+1* | -2 | *+1* | *+1* | *0*~ | -2 | *+1* | *0* | -1⚖ |
 
-Para revisar:
-- psoe / comun-con-exencion: DUDOSO, revisar: árbitro (A=-1, B=1): Apoya garantía efectiva del derecho; la exención familiar no consta en la votación y la debilita.
-- sumar / comun-con-exencion: DUDOSO, revisar: árbitro (A=-1, B=1): Apoya garantía efectiva del derecho; la exención familiar no consta en la votación y la debilita.
-- podemos / comun-con-exencion: DUDOSO, revisar: árbitro (A=-1, B=1): Apoya garantía efectiva del derecho; la exención familiar no consta en la votación y la debilita.
-- erc / comun-con-exencion: DUDOSO, revisar: árbitro (A=-1, B=1): Apoya garantía efectiva del derecho; la exención familiar no consta en la votación y la debilita.
-- bildu / comun-con-exencion: DUDOSO, revisar: árbitro (A=-1, B=1): Apoya garantía efectiva del derecho; la exención familiar no consta en la votación y la debilita.
-- bng / comun-con-exencion: DUDOSO, revisar: árbitro (A=-1, B=1): Apoya garantía efectiva del derecho; la exención familiar no consta en la votación y la debilita.
+## `seguridad_justicia-multirreincidencia`
 
-## `territorial-competencias-estado`
-
-**¿Cómo debería evolucionar el reparto de competencias entre el Estado y las comunidades autónomas?**
+**¿Debería la ley castigar con más dureza a quienes cometen de forma reiterada delitos como hurtos o estafas?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| El Estado debería recuperar competencias que hoy ejercen las comunidades autónomas. | 0~ | -1~ | +2 | -1~ | -1~ | -2 | -2 | -2 | -2 | -2 |
-| Las comunidades deberían conservar sus competencias, pero con normas estatales comunes que se apliquen en todo el territorio. | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-| El reparto actual debería mantenerse tal como está, sin recuperar ni traspasar competencias. | *+1*~ | *0*~ | *0*~ | *-2* | *-2* | *-2* | *-2* | *-2* | *-2* | *-2* |
-| El Estado debería traspasar nuevas competencias a las comunidades autónomas que las soliciten. | -2 | +1 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+| Reformar el Código Penal para que reiterar delitos conlleve penas más duras. | +2 | +2 | +1~ | -2 | -2 | -1 | +2 | -2 | +2 | -2 |
+| Mantener las penas actuales, sin endurecerlas por el hecho de reiterar delitos. | -2 | -2 | -1~ | +2 | +2 | +1 | -2 | +2 | -2 | +2 |
 
-## `medio_ambiente-lobo-ganaderia`
+## `educacion-educacion-afectivo-sexual`
 
-**¿Cómo se debería equilibrar la protección del lobo con la ganadería?**
+**¿Qué papel debería tener la educación afectivo-sexual en los colegios e institutos?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mantener una protección estricta del lobo en todo el país | *-1*~ | *+1* | *-1*~ | *+1* | *+1* | *+1* | *-1* | *0* | *-1* | *+1* |
-| Protegerlo y compensar mejor a los ganaderos afectados | *+1* | *0*~ | *0*~ | *0* | *0* | *0* | *+1* | *0* | *+1* | *0* |
-| Dar más margen para controlar su población donde haya más daños | *+1*~ | *-1* | *+1*~ | *-1* | *-1* | *-1* | *+1*~ | *0* | *+1*~ | *-1* |
-| Dar prioridad a la ganadería y al medio rural sobre la protección del lobo | *+1* | *-1* | *+1*~ | *-1*~ | *-1*~ | *-1* | *+1* | *0* | *+1* | *-1* |
-
-## `rural-agua-regadio`
-
-**Cuando hay sequía y el agua no basta para todo el riego agrario, ¿qué debería hacer la administración?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Dar prioridad de riego a las explotaciones familiares y recortar el agua de las grandes explotaciones intensivas. | -1~ | -1 | -1~ | +2 | +2 | +1~ | -1~ | +2 | -1~ | 0 |
-| Ajustar qué cultivos se riegan en cada zona a su disponibilidad de agua, con independencia del tamaño. | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-| Recortar el agua de riego en la misma proporción a todas las explotaciones, según sus derechos actuales. | *0* | *0* | *0* | *0*~ | *0*~ | *0*~ | *0* | *0*~ | *0* | *0* |
-| No recortar derechos de riego y compensar con ayudas públicas a quienes pierdan producción. | *+1*~ | *0* | *+1*~ | *-1*⚖ | *-1*⚖ | *0*~ | *+1* | *0*~ | *0*~ | *0* |
-
-## `social-vivienda-ayuda-familias-vulnerables`
-
-**Cuando una familia con pocos recursos tiene problemas para pagar su vivienda, ¿quién debería asumir principalmente el apoyo y de qué forma?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| El Estado, mediante ayudas públicas, sin imponer nuevas obligaciones a los propietarios. | *0*~ | *0*❓ | *0*~ | *0*❓ | *0*❓ | *0*❓ | *0*~ | *0*❓ | *0*❓ | *0*❓ |
-| El Estado mediante ayudas públicas y, además, los propietarios mediante obligaciones temporales. | *-1* | *+1*~ | *-1* | *+1*~ | *+1*~ | *+1*~ | *-1* | *+1*~ | *+1*~ | *+1*~ |
-| Los propietarios, mediante obligaciones legales como prórrogas o límites a los desahucios, sin ayudas públicas adicionales. | *0*❓ | *-1* | *0*❓ | *-1* | *-1* | *-1* | *0*❓ | *-1* | *-1* | *-1* |
-
-Para revisar:
-- psoe / solo-ayudas-publicas: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó prorrogar medidas de vulnerabilidad social, pero el pack no detalla si incluyen obligaciones a propietarios.
-- sumar / solo-ayudas-publicas: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó prorrogar medidas de vulnerabilidad social, pero el pack no detalla si incluyen obligaciones a propietarios.
-- podemos / solo-ayudas-publicas: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó prorrogar medidas de vulnerabilidad social, pero el pack no detalla si incluyen obligaciones a propietarios.
-- erc / solo-ayudas-publicas: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó prorrogar medidas de vulnerabilidad social, pero el pack no detalla si incluyen obligaciones a propietarios.
-- bildu / solo-ayudas-publicas: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó prorrogar medidas de vulnerabilidad social, pero el pack no detalla si incluyen obligaciones a propietarios.
-- pnv / solo-ayudas-publicas: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó prorrogar medidas de vulnerabilidad social, pero el pack no detalla si incluyen obligaciones a propietarios.
-- bng / solo-ayudas-publicas: DUDOSO, revisar: árbitro (A=-1, B=1): Apoyó prorrogar medidas de vulnerabilidad social, pero el pack no detalla si incluyen obligaciones a propietarios.
-- pp / solo-obligaciones: DUDOSO, revisar: árbitro (A=-1, B=1): Votó no a decretos mixtos; rechazar el paquete no implica preferir solo obligaciones.
-- vox / solo-obligaciones: DUDOSO, revisar: árbitro (A=-1, B=1): Votó no a decretos mixtos; rechazar el paquete no implica preferir solo obligaciones.
-- junts / solo-obligaciones: DUDOSO, revisar: árbitro (A=-1, B=1): Votó no a decretos mixtos; rechazar el paquete no implica preferir solo obligaciones.
-
-## `memoria-23f-desclasificacion`
-
-**¿Qué debería hacer el Gobierno con la documentación oficial que conserva sobre el golpe de Estado del 23 de febrero de 1981?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Hacer pública toda la documentación, sin excepciones | -1~ | -1~ | -1~ | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
-| Hacer pública la documentación, salvo la que afecte a seguridad o datos personales | *0* | *0* | *0* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* |
-| No hacer pública más documentación y mantener la situación actual | +1 | +1 | +1 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
-
-## `trabajo-sector-turistico-condiciones`
-
-**¿Qué medidas, si alguna, deberían aplicarse específicamente a las condiciones laborales del sector turístico?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Aplicar las tres: jubilación anticipada, prohibición de subcontratar actividades propias e inspecciones reforzadas | -2 | -1~ | -2 | -1~ | +2 | +2 | +2 | +2 | -1~ | +2 |
-| Limitar la subcontratación y reforzar las inspecciones, sin adelantar la jubilación | -1 | -1 | -1 | -1 | +1 | +1 | +1 | +1 | -1 | +1 |
-| Reforzar las inspecciones de trabajo, sin crear normas laborales nuevas para el sector | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
-| No aplicar medidas específicas: mantener para el sector las normas laborales generales | +1~ | +1~ | +1~ | +1~ | -2 | -2 | -2 | -2 | +1~ | -2 |
-
-## `sanidad-agencia-salud-publica`
-
-**¿Qué organismo debería encargarse de las funciones de vigilancia y coordinación de la salud pública en España?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Una agencia estatal con funciones propias de vigilancia y gestión de la salud pública. | -2 | +2 | -2 | +2 | +2 | +2 | -2 | +2 | +2 | 0~ |
-| Un órgano estatal que solo coordine a las comunidades, sin funciones propias de gestión. | *0* | *0*~ | *0* | *0*~ | *0*~ | *0*~ | *0* | *0*~ | *0*~ | *0* |
-| Los organismos y mecanismos de coordinación que ya existen, sin crear ninguno nuevo. | *+1*~ | -2 | *+1*~ | -2 | -2 | -2 | *+1*~ | -2 | -2 | *0* |
-| Cada comunidad autónoma, con sus propios servicios y sin organismo estatal. | *0*~ | -2 | *0*~ | -2 | -2 | -2 | *+1* | -2 | -2 | *0* |
-
-## `educacion-pasar-curso-suspensos`
-
-**¿Debería poder un alumno pasar de curso u obtener el título con asignaturas suspensas?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| No, para pasar de curso u obtener el título hay que aprobar todas las asignaturas. | +2 | *-1* | +2 | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* |
-| Solo de forma excepcional, con un límite fijo de muy pocas asignaturas suspensas. | -1⚖ | *0*~ | -1⚖ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
-| Sí, cuando el equipo docente lo decida según la evolución global de cada alumno. | -1 | *0*~ | -1 | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
-| Sí, como regla general, recuperando los suspensos con refuerzo y sin repetir curso. | -2 | *0*~ | -2 | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
-
-## `igualdad-paridad-ley`
-
-**¿Debería la ley obligar a que haya una presencia equilibrada de mujeres y hombres en listas electorales, gobiernos y órganos de dirección?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Sí, la ley debería exigir esa presencia equilibrada | -2 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
-| Debería fomentarse con incentivos, pero sin imponerla | *+1* | -1 | *0*~ | -1 | -1 | -1 | -1 | -1 | -1 | -1 |
-| No, cada organización debería decidir libremente | *0*~ | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
-
-## `tecnologia_cultura-ia-economia-administracion`
-
-**¿Qué papel debería tener el Gobierno en el uso de la inteligencia artificial en la economía y la Administración?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Debe fomentar su adopción con financiación e iniciativas propias, con una regulación ligera. | +1 | +1 | +1 | +1 | -1 | 0 | 0 | -1 | +1 | 0 |
-| Debe fomentar su adopción y a la vez fijar normas estrictas de supervisión y protección de derechos. | +1 | +1 | +1 | +1 | -1 | 0 | 0 | -1 | +1 | 0 |
-| Debe fijar normas de supervisión y protección de derechos, sin financiar ni promover su adopción. | -1~ | -1~ | -1~ | -1~ | *+1* | 0 | 0 | *+1* | -1~ | 0 |
-| Debe abstenerse de intervenir: ni normas específicas ni ayudas, y dejar la adopción al mercado. | -1~ | -1~ | -1~ | -1~ | *0* | *0*~ | *0*~ | *0* | -1~ | *0*~ |
-| Debe restringir su extensión en la economía y la Administración. | -2 | -2 | -2 | -2 | *+1* | 0~ | 0~ | *+1* | -2 | 0~ |
-
-## `lgtbi-difusion-terapias-internet`
-
-**¿Qué debería hacer el Estado respecto a la promoción y difusión de las prácticas que buscan modificar la orientación sexual o la identidad de género de una persona, también en internet?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Prohibir toda su promoción y difusión, también en internet. | -2 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | 0 | +2 |
-| Prohibir solo su publicidad comercial y permitir otros mensajes. | *0* | *0*~ | *0* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
-| No prohibir su difusión y permitirla como cualquier otra opinión. | +1 | -2 | +1~ | -2 | -2 | -2 | -2 | -2 | 0~ | -2 |
-
-## `economia-rebaja-iva-alimentos`
-
-**Ante la evolución de los precios de los alimentos, ¿qué actuación pública, si alguna, te parece más adecuada?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Rebajar temporalmente el IVA de los alimentos básicos. | +2 | -1~ | +2 | -1~ | 0 | -1~ | 0~ | -1~ | 0~ | +1 |
-| Limitar por ley los márgenes de beneficio de las grandes distribuidoras. | -2 | -2 | -2 | 0~ | +2 | +2 | -2 | +2 | -2 | +2 |
-| Crear una empresa pública de distribución de alimentos básicos. | -2 | -2 | -2 | 0 | +2 | +2 | -2 | +2 | -2 | +2 |
-| Dejar que el mercado fije los precios, sin rebajas de IVA ni límites a márgenes. | 0~ | +1 | 0~ | 0~ | -2 | -1~ | 0 | -1~ | +1 | -2 |
-
-## `vivienda-impuestos-acumulacion-grandes-tenedores`
-
-**¿Qué papel deberían tener los impuestos para frenar la compra de viviendas por parte de grandes propietarios e inversores?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Crear un impuesto a partir del tercer inmueble y eliminar las ventajas fiscales de las sociedades inmobiliarias. | -2 | -2 | -2 | +2 | +2 | +2 | 0~ | +2 | 0~ | +2 |
-| Permitir a los ayuntamientos aplicar recargos a grandes propietarios y a viviendas turísticas, sin un impuesto estatal nuevo. | *0* | *0* | *0* | *0*~ | *0*~ | *0*~ | *0* | *0*~ | *0* | *0*~ |
-| Prohibir comprar vivienda salvo para residir en ella uno mismo o su familia directa. | -2 | -2 | -2 | +2 | +2 | +2 | -2 | +2 | -2 | *0*~ |
-| No crear nuevos impuestos ni recargos y mantener la fiscalidad actual de los propietarios. | +2 | +1~ | +2 | -2 | -2 | -2 | 0~ | -2 | 0~ | -2 |
-
-## `defensa-referendum-otan`
-
-**¿Debería convocarse un referéndum sobre la permanencia de España en la OTAN?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Sí, se debería convocar un referéndum sobre la permanencia en la OTAN | -2 | -2 | -2 | 0 | +2 | +2 | -2 | +2 | -2 | +2 |
-| Solo si el Gobierno planteara modificar la relación de España con la OTAN | *0*~ | *0*~ | *0*~ | *+1* | -1⚖ | -1⚖ | *0*~ | -1⚖ | *0*~ | -1⚖ |
-| No, la decisión corresponde al Gobierno y al Parlamento sin referéndum | +2 | +2 | +2 | 0❓ | -2 | -2 | +2 | -2 | +2 | -2 |
-
-Para revisar:
-- sumar / sin-referendum: DUDOSO, revisar: árbitro (A=-1, B=1): Se abstuvo en el referéndum: ni lo apoya ni lo rechaza; posición intermedia, no consta rechazo.
+| Debe garantizarse a todo el alumnado en todos los centros, como parte obligatoria de la enseñanza. | -2 | +2 | -2 | +2 | +2 | +2 | -1~ | +2 | -1 | +2 |
+| Debe impulsarse desde las administraciones, pero cada comunidad o centro decide cómo y con qué contenidos. | -1 | +1 | -1~ | +1 | +1 | +1 | 0~ | +1 | +1~ | +1 |
+| No deben promoverla las administraciones; debe depender de lo que decida cada familia sobre sus hijos. | *+1* | -2 | *+1*~ | -2 | -2 | -2 | *0*~ | -2 | -1~ | -2 |
 
 ## `territorial-inversion-estatal-modelo`
 
@@ -301,97 +130,157 @@ Para revisar:
 | Con un criterio general para todas y acuerdos específicos solo en casos excepcionales | +1 | +1 | 0~ | *0*~ | *0*~ | *0*~ | *0* | *0*~ | *0* | *0*~ |
 | Con acuerdos específicos entre el Estado y cada comunidad como vía principal de decisión | -1~ | +1 | -2 | +1~ | +1~ | +2 | +1 | +2 | +1 | +2 |
 
-## `seguridad_justicia-actitud-poder-politico-justicia`
-
-**Cuando jueces, fiscales o policías investigan a personas del ámbito político, ¿cómo debería comportarse el Gobierno en sus declaraciones públicas sobre esas actuaciones?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Debería abstenerse de opinar sobre casos concretos en curso y limitarse a respetar el trabajo de jueces, fiscales y agentes. | +2 | *0*~ | +2 | *0*~ | *-1* | *-1* | *-1* | *-1* | *0* | *-1* |
-| Debería poder criticar resoluciones judiciales concretas, siempre sin cuestionar la profesionalidad de las personas ni de las instituciones. | *0* | *0* | *0* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0* | *0*~ |
-| Debería poder denunciar abiertamente cuando considere que se están usando los tribunales contra partidos o políticos determinados. | -2 | -1~ | -2 | +2 | +2 | +2 | +2 | +2 | *0* | +2 |
-| Debería tener la misma libertad de expresión que cualquier otro actor político, sin pautas específicas sobre estas investigaciones. | *-1* | *0* | *-1* | *0* | *0*~ | *0*~ | *0*~ | *0*~ | *0* | *0*~ |
-
-## `inmigracion-migracion-laboral-puntos`
-
-**¿Con qué criterio debería decidirse qué personas extranjeras pueden venir a España a trabajar?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Por el perfil de cada persona: puntos según formación, experiencia, idioma e integración. | +2 | -1~ | -1~ | -1~ | -1~ | -1~ | +2 | -1~ | -1~ | -1~ |
-| Por las necesidades de empleo: contratar solo donde falte mano de obra. | *0*~ | *0* | *0* | *0* | *0* | *0* | *0*~ | *0* | *0* | *0* |
-| Con las reglas actuales de permisos de trabajo y residencia, sin cambiarlas. | -1~ | *0*⚖ | *-1*❓ | *0*⚖ | *0*⚖ | *0*⚖ | -1~ | *0*⚖ | *0*⚖ | *0*⚖ |
-| Limitando la entrada para trabajar a casos muy excepcionales. | *-1*⚖ | *-1* | *+1* | *-1*~ | *-1*~ | *-1*~ | *0*~ | *-1*~ | *-1* | *-1*~ |
-
-Para revisar:
-- vox / mantener-reglas: DUDOSO, revisar: árbitro (A=-1, B=1): Votó no a los puntos, pero quiere endurecer la ley de extranjería; no defiende las reglas actuales.
-
 ## `rural-modelo-explotaciones`
 
 **¿A qué tipo de explotaciones agrarias debería dirigir el Estado de forma preferente sus ayudas públicas?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| A las explotaciones familiares y pequeñas, con ayudas orientadas específicamente a ellas. | -1~ | +1 | -1 | +2 | +2 | 0~ | -1~ | +1~ | -1~ | 0❓ |
+| A las explotaciones familiares y pequeñas, con ayudas orientadas específicamente a ellas. | -1~ | +1 | -1 | +2 | +2 | 0~ | -1~ | +1~ | -1~ | *0*🔎 |
 | A todas las explotaciones por igual, con los mismos criterios sin distinguir por tamaño ni modelo. | *+1* | *0*~ | *0*~ | *-1* | *-1* | *0* | *+1* | *-1* | *+1* | *0* |
 | A las explotaciones grandes y competitivas, con ayudas orientadas a reforzar la producción y el abastecimiento. | *+1* | *0*~ | *+1* | *-1* | *-1*~ | *0*~ | *+1* | *-1* | *+1* | *0* |
 
-Para revisar:
-- bng / familiares-pequenas: DUDOSO, revisar: árbitro (A=1, B=-1): Contradictorio: sí al plan cooperativo SAREB, abstención en riego familiar, no a la ley de agricultura familiar. Neto neutro.
+Dudosas del árbitro:
+- bng / familiares-pequenas: revisión final (A=1, B=-1, árbitro=0 sin estar seguro): Contradictorio: no a la ley de agricultura familiar, abstención en riego prioritario familiar, sí al plan cooperativo SAREB. Prudente: neutro, estimada.
 
-## `ue_exterior-ucrania-ayuda-militar`
+## `igualdad-paridad-ley`
 
-**¿Qué tipo de apoyo, si alguno, debería prestar España a Ucrania en la guerra con Rusia?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Enviar ayuda militar a Ucrania, además de ayuda financiera y humanitaria. | +2 | +1~ | +1~ | -1~ | -1~ | -1~ | 0~ | -1~ | +2 | -1~ |
-| Prestar ayuda financiera y humanitaria a Ucrania, pero no enviar armamento. | -1 | *-1* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *-1* | *0*~ |
-| No prestar ayuda militar ni financiera a Ucrania y limitarse a facilitar una negociación de paz. | -2 | -2 | -1~ | *0*~ | *0*~ | *0*~ | *0* | *0*~ | -2 | *0*~ |
-
-## `social-acceso-ayudas-extranjeros`
-
-**¿Con qué criterio debería darse acceso a las ayudas sociales y a la vivienda protegida?**
+**¿Debería la ley obligar a que haya una presencia equilibrada de mujeres y hombres en listas electorales, gobiernos y órganos de dirección?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Debe darse prioridad a las personas de nacionalidad española sobre las extranjeras. | +1 | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
-| Debe exigirse un tiempo mínimo de residencia a todos los solicitantes, sea cual sea su nacionalidad. | +1 | *-1* | +1 | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* |
-| Debe decidir la situación de necesidad, sin exigir antigüedad, a quien tenga residencia legal. | *0*~ | *+1* | *-1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* |
-| Debe decidir la situación de necesidad, sin exigir antigüedad, a toda persona que viva en España. | -1~ | *+1* | -2 | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* |
+| Sí, la ley debería exigir esa presencia equilibrada | -2 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+| Debería fomentarse con incentivos, pero sin imponerla | *+1* | -1 | *0*~ | -1 | -1 | -1 | -1 | -1 | -1 | -1 |
+| No, cada organización debería decidir libremente | *0*~ | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
 
-## `memoria-leyes-memoria-democratica`
+## `bioetica-instrucciones-previas`
 
-**¿Qué debería hacer el Estado con la ley de memoria democrática aprobada en 2022?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Mantener la ley y ampliarla con nuevas medidas y reconocimientos. | -2 | +2 | -2 | +2 | +2 | +2 | +1 | +2 | +2 | +2 |
-| Mantener la ley tal como está y aplicarla sin ampliarla. | -1~ | +1 | -2 | +1 | +1 | +1 | +1 | +1 | +1 | +1 |
-| Sustituir la ley por otra que trate el pasado de forma distinta. | *+1* | -2 | *+1* | -2 | -2 | -2 | -1~ | -2 | -2 | -2 |
-| Derogar la ley y no sustituirla por ninguna otra. | *+1* | -2 | +1~ | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
-
-## `trabajo-indemnizacion-despido`
-
-**¿Qué debería hacerse con la indemnización que cobra un trabajador cuando su despido se declara improcedente?**
+**¿Debería regularse con una nueva ley el derecho a dejar por escrito qué atención sanitaria quieres recibir si un día no puedes decidir por ti mismo?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Aumentarla, para que repare el perjuicio del trabajador y el coste disuada a la empresa de despedir. | -2 | +2 | -2 | +2 | +2 | +2 | 0 | +2 | +1 | +2 |
-| Mantenerla como está, sin modificar la cuantía que fija ahora la legislación. | +1~ | -1~ | +1~ | -1~ | -1~ | -1~ | 0 | -1~ | -1 | -1~ |
-| Reducirla, para que el despido improcedente suponga un coste menor para la empresa. | *0*~ | -2 | *0*~ | -2 | -2 | -2 | *0* | -2 | -1~ | -2 |
+| Sí, con una ley estatal que lo refuerce en toda España | -2 | +2 | -2 | +2 | +2 | +2 | -2 | +2 | -2 | +2 |
+| Que lo regule cada comunidad autónoma | *+1* | -1 | *0*~ | -1 | -1 | -1 | *+1* | -1 | *+1* | -1 |
+| No hace falta, la regulación actual es suficiente | +1~ | -2 | +1~ | -2 | -2 | -2 | +1~ | -2 | +1~ | -2 |
 
-## `institucional-presupuestos-estado-nacion`
+## `social-natalidad-educacion-infantil`
 
-**Cuando un Gobierno no cuenta con apoyos suficientes en el Congreso para aprobar sus Presupuestos, ¿qué le parece más adecuado que haga?**
+**Si el Estado tuviera que elegir una sola medida para apoyar a las familias con hijos pequeños, ¿cuál debería ser?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mantener los Presupuestos prorrogados y no presentar unos nuevos | *0*~ | *0*~ | *0*~ | *0*~ | *0* | *0* | *0*~ | *0* | *0* | *0* |
-| Seguir negociando y presentar el proyecto solo cuando tenga la mayoría asegurada | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-| Presentar el proyecto en el Congreso aunque pueda ser rechazado | *0*~ | *0* | *0*~ | *0* | *0* | *0* | *0*~ | *0* | *0* | *0* |
-| Plantear una cuestión de confianza ante el Congreso | +2 | -1~ | +2 | -1~ | -1~ | -1~ | +2 | -1~ | -1~ | -1~ |
-| Convocar elecciones anticipadas | *+1*~ | *-1* | *+1*~ | *-1* | *0*~ | *0*~ | *+1* | *0*~ | *0*~ | *0*~ |
+| Una prestación económica universal por cada hijo a cargo. | 0 | -1~ | +2 | -1~ | -1~ | -1~ | -1~ | -1~ | -1~ | -1~ |
+| La gratuidad de la educación infantil de 0 a 3 años. | +2 | -1~ | +2 | -1~ | 0 | -1~ | 0 | -1~ | -1~ | -1~ |
+| Ratios máximas de alumnos por aula en la educación infantil de 0 a 3 años. | -1~ | +2 | -1~ | +2 | +2 | +2 | 0 | +2 | +2 | +2 |
+
+## `tecnologia_cultura-menores-verificacion-edad`
+
+**¿Cómo debería controlarse el acceso de los menores a contenidos en Internet?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Exigir a las plataformas verificar la edad, con la colaboración de las grandes empresas tecnológicas. | +2 | 0~ | +2 | 0~ | +2 | 0 | -1 | -1 | 0~ | +1 |
+| Exigir a las plataformas verificar la edad, sin que dependa de las grandes empresas tecnológicas. | -1⚖ | 0~ | -1⚖ | 0~ | -1⚖ | +2 | +1 | +1 | 0~ | +1 |
+| No exigir a las plataformas ningún sistema obligatorio de verificación de edad. | -2 | 0~ | -2 | 0~ | -2 | -2 | 0~ | 0~ | 0~ | -1~ |
+
+## `memoria-23f-desclasificacion`
+
+**¿Qué debería hacer el Gobierno con la documentación oficial que conserva sobre el golpe de Estado del 23 de febrero de 1981?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Hacer pública toda la documentación, sin excepciones | -1~ | -1~ | -1~ | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+| Hacer pública la documentación, salvo la que afecte a seguridad o datos personales | *0* | *0* | *0* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* |
+| No hacer pública más documentación y mantener la situación actual | +1 | +1 | +1 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+
+## `lgtbi-estrategia-victimas-pseudoterapias`
+
+**¿Qué debería hacer el Estado ante las llamadas terapias de conversión, dirigidas a cambiar la orientación sexual o la identidad de género de una persona?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Castigarlas en el Código Penal y aprobar además una estrategia estatal de prevención y apoyo a las víctimas. | -1 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +1 | +2 |
+| Castigarlas en el Código Penal, sin aprobar además una estrategia estatal específica. | +1 | -1⚖ | -2 | -1⚖ | -1⚖ | -1⚖ | -1⚖ | -1⚖ | +1~ | -1⚖ |
+| No crear medidas específicas contra ellas, ni penales ni de estrategia estatal. | -1 | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+
+## `sanidad-atencion-extranjeros-sin-residencia`
+
+**¿Qué debería hacerse con el real decreto que regula la atención sanitaria con fondos públicos a las personas extranjeras sin residencia legal en España?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mantenerlo, de modo que esas personas conserven el derecho a atención sanitaria con cargo a fondos públicos. | +1 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+| Derogarlo, de modo que deje de estar vigente la norma que regula ese derecho para esas personas. | -1 | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+
+## `vivienda-regulacion-alquiler`
+
+**¿Hasta dónde debería intervenir la ley en los precios y las condiciones de los alquileres?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Rebajar por ley el precio de todos los alquileres y hacer los contratos indefinidos. | -2 | -1 | -2 | +1 | +2 | +2 | -2 | +2 | -2 | +2 |
+| Extender los límites actuales a los alquileres de temporada y por habitaciones. | -2 | -1 | -2 | +2 | +2 | +2 | -2 | +2 | 0 | +2 |
+| Mantener la regulación actual del alquiler sin ampliarla ni reducirla. | *-1* | +1 | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* | +1 | *-1* |
+| Reducir la regulación y dejar que propietario e inquilino pacten libremente. | +2 | -2 | +2 | -2 | -2 | -2 | +2 | -2 | -1~ | -2 |
+
+## `economia-empresa-publica-supermercado`
+
+**¿Qué debería hacer el Estado ante los precios de la energía: limitar los precios, gravar los beneficios extraordinarios de las grandes energéticas, ambas cosas o ninguna?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Limitar los precios de carburantes y electricidad y crear un impuesto permanente a los beneficios extraordinarios de las energéticas | -2 | +1 | -2 | +2 | +2 | +2 | -2 | +2 | -2 | +2 |
+| Limitar los precios de carburantes y electricidad, sin crear un impuesto permanente a los beneficios extraordinarios de las energéticas | -1~ | +2 | -1~ | -1 | -1 | -1 | -1~ | -1 | -1~ | -1 |
+| No limitar los precios de carburantes y electricidad ni crear un impuesto permanente a los beneficios extraordinarios de las energéticas | +2 | -2 | +2 | -2 | -2 | -2 | +2 | -2 | +2 | -2 |
+
+## `ue_exterior-ucrania-gasto-militar`
+
+**¿Debería España enviar ayuda militar a Ucrania?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sí, toda la ayuda militar que pidan los aliados, incluidos sistemas antimisil, munición y carros de combate | +2 | +1~ | +2 | -2 | -2 | -2 | 0~ | -2 | +1~ | -2 |
+| Sí, pero en menor cantidad y decidiendo caso por caso qué material militar se envía | *0*~ | *+1* | *0*~ | *-1* | *-1* | *-1* | *+1* | *-1* | *+1* | *-1* |
+| No, el apoyo a Ucrania debería limitarse a la ayuda humanitaria, económica y diplomática | -2 | -2 | -2 | +1~ | +1~ | +1~ | 0~ | +1~ | -1~ | +1~ |
+
+## `pensiones-policia-guardia-civil-jubilacion`
+
+**¿Deberían poder jubilarse antes los policías nacionales y los guardias civiles por el riesgo de su trabajo?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sí, reconocer su profesión de riesgo y adelantar su jubilación | +2 | -1 | +2 | +1 | 0 | -2 | -2 | -2 | 0~ | -2 |
+| Solo si un estudio previo demuestra que está justificado | *0*⚖ | +1 | *0*⚖ | +1 | *0*~ | *0*~ | *0*~ | *0*~ | +1 | *0*~ |
+| No, deberían jubilarse con las mismas reglas que los demás | -2 | +1 | -2 | -1 | 0 | +2 | +2 | +2 | 0 | +2 |
+
+## `inmigracion-expulsiones-retornos`
+
+**¿Qué peso deberían tener las expulsiones de extranjeros sin permiso para quedarse en España?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Expulsar de inmediato a toda persona que esté en España sin permiso | -1 | -2 | +2 | -2 | -2 | -2 | -1~ | -2 | -1~ | -2 |
+| Cumplir rápido las órdenes de expulsión y presionar a los países que no colaboren | +2 | -1~ | +2 | -2 | -2 | -2 | +1 | -2 | 0~ | -2 |
+| Hacer de la expulsión la norma solo para quien cometa delitos graves o reincida | +1~ | -1~ | -1🔎 | -1~ | -2 | -1~ | 0~ | -1~ | -1~ | -1~ |
+| No dar prioridad a las expulsiones y centrarse en la integración | -2 | *+1*~ | -2 | +2 | +2 | +2 | -1~ | +2 | 0~ | +2 |
+
+Dudosas del árbitro:
+- vox / solo-delitos-graves: revisión final (A=1, B=-1, árbitro=0 sin estar seguro): Apoya expulsar condenados, pero vota sí a expulsar/repatriar a todo irregular; limitar la expulsión 'solo' a delitos graves se aleja de su postura.
+
+## `institucional-oficina-anticorrupcion-lobbies`
+
+**¿Debería el Estado crear nuevos organismos y normas para prevenir la corrupción y controlar la actividad de los grupos de presión (lobbies)?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sí, hace falta una oficina anticorrupción y regular a los lobbies | -2 | +2 | -2 | +2 | +1 | +2 | -2 | +2 | +1 | +2 |
+| Solo regular a los lobbies, sin crear otro organismo nuevo | 0~ | -1⚖ | 0~ | -1⚖ | 0~ | -1⚖ | 0~ | -1⚖ | 0~ | -1⚖ |
+| Hay que combatir la corrupción, pero con otras medidas distintas | *+1* | -1 | *+1* | -1 | *0*~ | -1 | *+1* | -1 | *0*~ | -1 |
+| No, los controles y organismos actuales son suficientes | *+1*🔎 | -2 | *+1*🔎 | -2 | -1~ | -2 | *+1*~ | -2 | -1~ | -2 |
+
+Dudosas del árbitro:
+- pp / no-necesario: revisión final (A=0, B=2, árbitro=1 sin estar seguro): Votó no a la Oficina y a regular lobbies, pero apoyó reforzar controles anticorrupción; no consta que crea suficientes los actuales.
+- vox / no-necesario: revisión final (A=0, B=2, árbitro=1 sin estar seguro): Votó no a la Oficina y a regular lobbies, pero apoyó reforzar controles anticorrupción; no consta que crea suficientes los actuales.
 
 ## `medio_ambiente-nuclear-futuro`
 
@@ -404,62 +293,132 @@ Para revisar:
 | Prorrogar la vida útil de todas las centrales existentes, sin construir nuevas. | +2 | -2 | +1 | -2 | -2 | -1 | 0 | -2 | -2 | -2 |
 | Prorrogar las centrales existentes y planificar la construcción de otras nuevas. | +1 | -2 | +2 | -2 | -2 | -1 | -1 | -2 | -2 | -2 |
 
-## `sanidad-promocion-alimentacion-saludable`
+## `defensa-gasto-militar`
 
-**¿Qué papel debería tener el Estado para favorecer una alimentación saludable en la población?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Aprobar una ley estatal que imponga obligaciones, por ejemplo sobre etiquetado, publicidad o impuestos. | -1 | +1 | -1 | +1~ | +1~ | +1 | -1 | +1 | *0* | +1 |
-| Aprobar una ley estatal basada en incentivos y ayudas, sin nuevas obligaciones para las empresas. | -1 | +1 | -1 | +1 | +1 | +1 | -1 | +1 | *0* | +1 |
-| Limitarse a campañas informativas y educativas, sin ley específica. | *+1* | -1 | *+1* | -1 | -1 | -1 | *+1* | -1 | *0* | -1 |
-| No intervenir: la alimentación es una decisión personal y del mercado. | *0*~ | -2 | *0*~ | -2 | -2 | -2 | *0*~ | -2 | *0*~ | -2 |
-
-## `educacion-libros-texto-gratuidad`
-
-**¿Cómo debería afrontarse el coste de libros de texto y material escolar?**
+**¿Qué debería ocurrir con el nivel de gasto en defensa de España en los próximos años?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Un plan estatal que dé libros y material gratis a todo el alumnado. | -1~ | 0~ | -1~ | 0~ | +2 | +2 | 0~ | +2 | 0~ | +1~ |
-| Más fondos estatales a las comunidades, que siguen gestionando las ayudas. | +2 | -1~ | +2 | -1~ | +1~ | 0~ | +2 | -1~ | -1~ | +1~ |
-| Ayudas solo para las familias con menor renta. | *0*~ | *0* | *0*~ | *0* | -2⚖ | -2⚖ | *0* | -2⚖ | *0* | *-1*❓ |
-| Mantener la financiación y el reparto de funciones actuales. | -1 | +1 | -1 | +1 | -1~ | -2⚖ | -1 | -2⚖ | +1 | -1~ |
+| Reducirlo por debajo del nivel actual y destinar esos recursos a otras políticas públicas | -2 | -2 | -2 | +2 | +2 | +2 | -1~ | +2 | -2 | +2 |
+| Mantenerlo en el nivel actual, sin subidas ni recortes | -1~ | -1 | -1~ | +1 | +1 | 0~ | *-1*🔎 | +1 | -1~ | +1 |
+| Aumentarlo de forma gradual hasta el 2% del PIB, con un plan de inversiones aprobado por el Congreso | +2 | +1 | +2 | -1~ | -2 | -1~ | 0~ | -2 | +1 | -2 |
+| Aumentarlo por encima del 2% del PIB, con un plan de inversiones más ambicioso | *+1*~ | *0*~ | *+1*~ | *-2* | *-2* | *-2* | *0* | *-2* | *0* | *-2* |
 
-Para revisar:
-- bng / ayudas-por-renta: DUDOSO, revisar: árbitro (A=0, B=-2): Se abstuvo en la gratuidad universal y votó sí al acceso universal a materiales; se aleja de ayudas solo por renta.
+Dudosas del árbitro:
+- junts / mantener: revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): Rechazó renunciar a todo aumento y revertirlo, pero se abstuvo en el 2% y en revocar el rearme: señales mixtas, se aleja con prudencia.
 
-## `igualdad-justicia-especializada-violencia`
+## `seguridad_justicia-prision-permanente-revisable`
 
-**¿Cómo debería organizarse la atención judicial de los casos de violencia sobre la mujer?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Aprobar una ley que garantice secciones judiciales específicas y jueces especializados. | +2 | -1~ | -1~ | -1~ | -1~ | -1~ | +2 | -1~ | +2 | -1~ |
-| Reforzar con más medios y formación las secciones actuales, sin aprobar una ley. | *-1* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *-1* | *0*~ | *-1* | *0*~ |
-| Mantener la organización actual de estos casos, sin cambios ni nuevos recursos. | *-1*~ | *0* | *0* | *0* | *0* | *0* | *-1*~ | *0* | *-1*~ | *0* |
-| Que estos casos los traten los juzgados ordinarios, sin secciones específicas. | -2 | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | -2 | *0*~ | -2 | *0*~ |
-
-## `bioetica-morir-dignamente`
-
-**¿Cuál de estas posturas se acerca más a la tuya sobre la regulación de la ayuda para morir (eutanasia) en España?**
+**¿Qué postura defiendes sobre la prisión permanente revisable y su posible aplicación a más delitos?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Debería regularse de forma más flexible, con menos requisitos de acceso. | *-1* | *+1* | *-1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* |
-| Debería mantenerse la regulación tal como está ahora. | *+1* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
-| Debería regularse de forma más estricta, con más requisitos de acceso. | *0*~ | *-1* | *0*~ | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* |
-| Debería dejar de estar permitida por la ley. | *0*~ | *-2* | *0*~ | *-2* | *-2* | *-2* | *-2* | *-2* | *-2* | *-2* |
+| Mantenerla y ampliarla a más delitos de los actuales. | +2 | -1~ | +2 | -2 | -2 | -2 | -1~ | -2 | -1~ | -2 |
+| Mantenerla solo en los delitos actuales, sin ampliarla. | -1~ | *+1* | -1~ | *0*~ | *0*~ | *0*~ | *+1* | *0*~ | *+1* | *0*~ |
+| Suprimirla y sustituirla por penas de duración fija. | *-2* | *0*~ | *-2* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
 
-## `pensiones-permiso-parental-pagado`
+## `educacion-libros-material`
 
-**¿Cómo debería retribuirse el permiso parental de 8 semanas por hijo o hija?**
+**¿Qué papel debería tener el Estado en la financiación de libros de texto y material escolar?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sin prestación pública: la Seguridad Social no debería pagar este permiso. | -2 | *+1* | *+1*~ | -2 | -2 | -2 | 0~ | -2 | -2 | -2 |
-| Con una prestación pública parcial: la Seguridad Social pagaría solo una parte de las 8 semanas. | -1⚖ | *0* | *0*~ | -1⚖ | -1⚖ | -1⚖ | 0~ | -1⚖ | -1⚖ | -1⚖ |
-| Con una prestación pública íntegra: la Seguridad Social pagaría las 8 semanas completas. | +2 | -1~ | -2 | +2 | +2 | +2 | 0~ | +2 | +2 | +2 |
+| Aumentar el dinero que el Estado transfiere a las comunidades para libros y material. | +2 | -1~ | +2 | -1~ | +2 | 0 | +2 | -1~ | -1~ | +2 |
+| Crear un plan estatal que garantice libros y material gratuitos a todo el alumnado. | -2 | 0 | -2 | 0 | +2 | +2 | 0 | +2 | 0 | +1~ |
+| Mantener la financiación estatal actual sin ampliarla ni crear un plan nuevo. | -2 | +1 | -1~ | +1 | -2 | -1 | -1~ | 0~ | +1 | -2 |
+
+## `territorial-amnistia`
+
+**¿Qué postura tienes sobre la ley de amnistía para las personas vinculadas al proceso independentista catalán?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Estoy a favor de la ley de amnistía y de que el Congreso la apruebe. | -2 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+| Estoy en contra de la ley de amnistía y de que el Congreso la apruebe. | +2 | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+
+## `trabajo-indemnizacion-despido`
+
+**¿Qué debería hacerse con la indemnización que cobra un trabajador cuando su despido se declara improcedente?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Aumentarla, para que repare el perjuicio del trabajador y el coste disuada a la empresa de despedir. | -2 | +2 | -2 | +2 | +2 | +2 | 0 | +2 | +1 | +2 |
+| Mantenerla como está, sin modificar la cuantía que fija ahora la legislación. | +1~ | -1~ | +1~ | -1~ | -1~ | -1~ | 0 | -1~ | -1 | -1~ |
+| Reducirla, para que el despido improcedente suponga un coste menor para la empresa. | *0*~ | -2 | *0*~ | -2 | -2 | -2 | *0* | -2 | -1~ | -2 |
+
+## `rural-catastrofes-seguros-ayudas`
+
+**Cuando una catástrofe (incendio, inundación) daña explotaciones agrarias, ¿qué debería hacer principalmente el Estado para responder?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Dar ayudas extraordinarias al sector, con avales y medidas fiscales, después del daño. | +2 | 0~ | +2 | -1~ | -1~ | 0 | +1 | -1~ | 0 | 0 |
+| Apoyar seguros agrarios que cubran los ingresos, contratados antes del daño. | +2 | -1~ | +2 | -1~ | -1~ | +2 | +2 | -1~ | +2 | +2 |
+| Mantener los instrumentos actuales, sin crear ayudas ni seguros nuevos para el sector. | *-1*~ | *0*~ | *-1*~ | *0*~ | *0*~ | -1⚖ | *-1*~ | *0*~ | -1⚖ | -1⚖ |
+
+## `tecnologia_cultura-tauromaquia`
+
+**¿Qué debería hacerse con la ley que regula la tauromaquia como patrimonio cultural?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Derogarla: la ley debería dejar de estar vigente. | -2 | -1 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+| Mantenerla: la ley debería seguir vigente tal como está. | +2 | 0~ | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+| Abrir el debate sobre ella sin decidir aún si derogarla o mantenerla. | *0*~ | *+1* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
+
+## `social-ingreso-minimo-empleo`
+
+**¿Debería exigirse a quienes cobran el Ingreso Mínimo Vital que busquen empleo activamente?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sí, la prestación debería estar vinculada a la búsqueda activa de empleo. | +2 | -2 | -1~ | -2 | -2 | -2 | +2 | -2 | 0~ | -2 |
+| No, debería mantenerse como renta garantizada sin exigir búsqueda de empleo. | -2 | +2 | +1~ | +2 | +2 | +2 | -2 | +2 | 0~ | +2 |
+
+## `igualdad-velo-integral`
+
+**¿Qué debería establecer la ley, si es que debe establecer algo, sobre el uso de prendas que cubren totalmente el rostro en espacios y establecimientos públicos?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Prohibir por ley su uso en espacios y establecimientos públicos con carácter general. | *+1* | *0*~ | *+1* | *-1* | *-1* | *0* | *+1* | *0* | *0*~ | *0* |
+| Permitir su uso en general, pero exigir por ley descubrir el rostro en situaciones concretas, como la identificación. | *+1* | *+1* | *+1* | *0*~ | *0*~ | *0* | *+1* | *0* | *+1* | *0* |
+| No aprobar ninguna ley específica: dejar su uso sin regulación propia en espacios públicos. | *-1*~ | *-1*~ | *-1*~ | *+1* | *+1* | *0* | *-1*~ | *0* | *-1*~ | *0* |
+
+## `sanidad-salud-mental-recursos`
+
+**¿Debería aumentarse ya el dinero para salud mental en la sanidad pública, por ejemplo para atención en colegios o para afectados por catástrofes?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sí, hay que aumentar ya los recursos para salud mental. | +2 | 0 | +2 | 0~ | 0~ | *-1* | +1 | *-1*~ | 0 | *-1* |
+| No, ahora no hace falta aumentar los recursos para salud mental. | -2 | 0 | -2 | 0~ | 0~ | *0*~ | -1 | *+1*🔎 | 0 | *0*~ |
+
+Dudosas del árbitro:
+- bildu / mantener: revisión final (A=0, B=2, árbitro=1 sin estar seguro): Votó no a ambas mociones con medidas de salud mental, pero incluían otras medidas; el rechazo explícito a más recursos es ambiguo. Valor prudente.
+
+## `bioetica-politicas-igualdad-salud-reproductiva`
+
+**¿Qué papel deberían tener los poderes públicos para garantizar el acceso a la interrupción voluntaria del embarazo y a la educación sexual en los centros educativos?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Garantizar activamente ambos: el acceso en la sanidad pública y la educación sexual en todos los centros. | -1~ | +1~ | -1~ | +1~ | +1~ | +1~ | -1~ | +1~ | -1~ | +1~ |
+| Garantizar el acceso en la sanidad pública, pero sin imponer la educación sexual en todos los centros. | *0*~ | -1 | *0*🔎 | -1 | -1 | -1 | *0*~ | -1 | *0*~ | -1 |
+| Mantener la regulación actual, sin nuevas medidas de garantía ni cambios en la ley. | +1 | -1 | +1 | -1 | -1 | -1 | +1 | -1 | +1 | -1 |
+| Reducir la intervención pública en ambos ámbitos, con menos garantías de acceso y de contenidos obligatorios. | *0*~ | -1~ | *+1* | -1~ | -1~ | -1~ | *0*~ | -1~ | *0*~ | -1~ |
+
+Dudosas del árbitro:
+- vox / garantizar-sanidad: revisión final (A=-1, B=1, árbitro=0 sin estar seguro): Votó no a garantizar educación sexual (coincide en esa mitad), pero el pack no tiene votación sobre acceso sanitario al aborto. Por prudencia, 0.
+
+## `memoria-politicas-memoria-democratica`
+
+**¿Qué debería hacer el Estado con la actual Ley de Memoria Democrática?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Cumplir la ley y ampliarla con más medidas de reconocimiento y reparación a víctimas. | -2 | +2 | -2 | +2 | +2 | +2 | +1 | +2 | +2 | +2 |
+| Limitar mucho la ley o derogarla, y sustituirla por normas con otro enfoque. | +2 | -2 | +2 | -2 | -2 | -2 | -1 | -2 | -2 | -2 |
 
 ## `lgtbi-protocolos-formacion-profesionales`
 
@@ -471,105 +430,83 @@ Para revisar:
 | Ofrecer formación voluntaria, sin protocolos obligatorios de detección. | *0*~ | -1 | *0*~ | -1 | -1 | -1 | -1 | -1 | 0 | -1 |
 | No añadir protocolos ni formación; basta con la deontología profesional actual. | +1 | -2 | +1~ | -2 | -2 | -2 | -2 | -2 | 0~ | -2 |
 
-## `tecnologia_cultura-deporte-federaciones-deportistas`
+## `vivienda-oferta-fiscalidad`
 
-**Si un deportista y su federación no coinciden sobre si debe participar en una competición internacional representando a España, ¿quién debería tener la última palabra?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| El deportista, que decide por sí mismo si participa. | -2 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
-| La federación española, que decide quién representa a España. | +2 | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
-| La Administración pública, que decide por encima de ambos. | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-| El deportista en pruebas individuales y la federación en las de selección. | *0*~ | *0* | *0*~ | *0* | *0* | *0* | *0* | *0* | *0* | *0* |
-
-## `economia-impuesto-beneficios-extraordinarios`
-
-**¿Deberían pagar un impuesto especial los grandes bancos y las grandes empresas energéticas cuando tienen beneficios extraordinarios?**
+**¿Qué tipo de medida debería priorizarse para mejorar el acceso a la vivienda?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sí, un impuesto permanente a bancos y energéticas sobre esos beneficios | -2 | 0~ | -2 | +2 | +2 | +2 | -2 | +2 | -2 | +2 |
-| Solo un impuesto temporal mientras dure una crisis de precios | -2 | +1~ | -2 | +1 | +1 | +1 | -1~ | +1 | -2 | +1 |
-| No, deberían pagar los mismos impuestos que el resto de empresas | +2 | -1 | +2 | -2 | -2 | -2 | +1~ | -2 | +2 | -2 |
+| Agilizar los trámites y licencias para que se pueda construir más vivienda. | +2 | -1 | +2 | -1~ | -1~ | -1~ | +2 | -1~ | 0~ | -1~ |
+| Crear un impuesto específico para quienes acumulan varias viviendas. | -2 | -1~ | -2 | +2 | +2 | +2 | -2 | +2 | -2 | +2 |
+| Incorporar al parque público el uso de viviendas de grandes propietarios. | -2 | 0 | -2 | 0 | +2 | +2 | -2 | +2 | -2 | +2 |
 
-## `vivienda-ayudas-compra-jovenes`
+## `economia-impuesto-generacion-electrica`
 
-**¿Qué debería priorizar el Estado para mejorar el acceso de los jóvenes a la vivienda?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Ayudas a la compra: rebajas de impuestos y avales públicos para jóvenes. | +2 | -1~ | +2 | -1~ | -1~ | 0~ | +2 | -1~ | +2 | 0 |
-| Menos trabas: reducir trámites y reforzar la seguridad jurídica para que se construya más. | +2 | -1~ | +2 | -2 | -2 | -2 | +2 | -2 | 0 | -1~ |
-| Suelo público: destinar el del Estado a alquiler asequible por debajo del precio de mercado. | +1~ | 0 | +1~ | -1~ | -1~ | +2⚖ | 0⚖ | -1~ | 0 | +2⚖ |
-| Límite de precios: rebajar por ley los alquileres respecto a los actuales. | -2 | 0 | -2 | 0~ | +2 | +2 | -2 | +2 | -1~ | +2 |
-| Impuesto a la tenencia: gravar la posesión de varias viviendas a partir de la tercera. | -2 | -1~ | -2 | +2 | +2 | +2 | -2 | +2 | -2 | +2 |
-
-## `inmigracion-competencias-autonomicas`
-
-**¿Qué nivel de administración debería gestionar las competencias de inmigración, como los permisos de trabajo y residencia, el asilo y los pasos fronterizos?**
+**España aplica un impuesto del 7% sobre los ingresos de las empresas que generan electricidad. ¿Qué debería hacerse con este impuesto?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Todas deben seguir en manos del Estado, sin delegar ninguna en las comunidades autónomas. | +2 | -2 | +2 | -2 | *0*~ | -2 | -2 | -2 | -2 | -2 |
-| El Estado puede delegar algunas, como los permisos, en una comunidad que lo pida, y conservar el asilo y las fronteras. | -1~ | *+1* | -1~ | *+1* | *0* | *+1* | *+1* | *+1* | *+1* | *+1* |
-| El Estado puede delegar en una comunidad que lo pida cualquiera de ellas, incluidos el asilo y las fronteras. | -2 | *+1*~ | -2 | *+1*~ | *0*~ | *+1*~ | *+1*~ | *+1*~ | *+1*~ | *+1*~ |
+| Suprimirlo para todas las empresas que generan electricidad | +2 | -2 | +2 | -2 | -2 | +2 | +2 | -2 | 0~ | 0 |
+| Suprimirlo solo para la electricidad que consume la industria | +1~ | -1~ | +1~ | -1~ | -1~ | +1~ | +1~ | -1~ | +2 | -1🔎 |
+| Mantenerlo tal como está para todas las empresas generadoras | -2 | +2 | -2 | +2 | +2 | -1~ | -2 | +2 | -1⚖ | 0~ |
 
-## `ue_exterior-kosovo-reconocimiento`
+Dudosas del árbitro:
+- bng / suprimir-industria: revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): Votó no al 0% para la industria (v032), pero apoyó el 0% general (v011) y se abstuvo en suprimirlo (v048). Señal mixta: valor prudente.
 
-**¿Qué postura debería adoptar España sobre el reconocimiento de Kosovo como Estado soberano?**
+## `inmigracion-requisitos-nacionalidad`
 
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| España debería reconocer a Kosovo como Estado soberano ya | -2 | -2 | -2 | 0~ | -2 | +2 | +2 | +2 | +2 | *0* |
-| España debería reconocerlo solo cuando Serbia y Kosovo lo acuerden | *+1* | *+1* | *+1* | *0*~ | *+1* | *-1* | *-1* | *-1* | *-1* | *0* |
-| España no debería reconocerlo, ni siquiera con acuerdo entre ambos | +1 | +1 | +1 | 0 | +1 | -2 | -2 | -2 | -2 | *0* |
-
-## `social-cuidadoras-familiares-prestacion`
-
-**Si una persona cuida en casa a un familiar dependiente, ¿debería cobrar una prestación equivalente a una parte del salario mínimo?**
+**¿Deberían cambiar los requisitos para obtener la nacionalidad española y, en tal caso, en qué sentido?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sí, una prestación ligada al salario mínimo según el grado de dependencia. | -1~ | 0~ | -1~ | 0~ | +2 | +2 | -1~ | +2 | *0* | +2 |
-| Sí, pero una ayuda más moderada que no se ligue al salario mínimo. | *0*❓ | *0* | *0*❓ | *0* | -1⚖ | -1⚖ | *0*~ | -1⚖ | *0* | -1⚖ |
-| No, priorizar servicios públicos de cuidado como residencias y ayuda a domicilio. | *0*~ | *0*~ | *0* | *0*~ | *-1* | *-1* | *0*~ | *-1* | *0*~ | *-1* |
-| No ampliar el gasto: mantener las prestaciones tal como están. | *0* | *0*~ | *0*~ | *0*~ | -2 | -2 | *0* | -2 | *0*~ | -2 |
+| Hacerlos más exigentes que los actuales. | +2 | -1~ | +2 | -1~ | -1~ | -1~ | -1~ | -1~ | -1~ | -1~ |
+| Mantenerlos tal como están ahora. | -1 | *+1* | -1 | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* | *+1* |
+| Hacerlos menos exigentes que los actuales. | -2 | *0*~ | -2 | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
 
-Para revisar:
-- pp / si-ayuda-menor: DUDOSO, revisar: árbitro (A=1, B=-1): Votó no a un paquete amplio con prestación ligada al SMI; el pack no muestra apoyo a una ayuda moderada.
-- vox / si-ayuda-menor: DUDOSO, revisar: árbitro (A=1, B=-1): Votó no a un paquete amplio con prestación ligada al SMI; el pack no muestra apoyo a una ayuda moderada.
+## `pensiones-permiso-parental-pagado`
 
-## `trabajo-jornada-laboral`
-
-**¿Qué debería hacerse con la duración de la jornada laboral máxima legal?**
+**¿Cómo debería retribuirse el permiso parental de 8 semanas por hijo o hija?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mantener la jornada máxima actual tal como está. | +2 | -2 | +2 | -2 | -2 | -2 | +1~ | -2 | -1 | -2 |
-| Reducirla solo si se pacta en cada sector o empresa. | *+1* | *-1* | *+1* | *-1* | *-1* | *-1* | *+1* | *-1* | *0*~ | *-1* |
-| Reducirla por ley, de forma moderada y sin bajar el salario. | -2 | +2 | -2 | +1~ | +1~ | +1~ | -2 | +1~ | +1~ | +1~ |
-| Reducirla por ley a 35 horas semanales sin bajar el salario. | -2 | +1~ | -2 | +2 | +2 | +2 | -2 | +2 | 0 | +2 |
+| Sin prestación pública: la Seguridad Social no debería pagar este permiso. | -2 | *+1* | *+1*~ | -2 | -2 | -2 | 0~ | -2 | -2 | -2 |
+| Con una prestación pública parcial: la Seguridad Social pagaría solo una parte de las 8 semanas. | -1⚖ | *0* | *0*~ | -1⚖ | -1⚖ | -1⚖ | 0~ | -1⚖ | -1⚖ | -1⚖ |
+| Con una prestación pública íntegra: la Seguridad Social pagaría las 8 semanas completas. | +2 | -1~ | -2 | +2 | +2 | +2 | 0~ | +2 | +2 | +2 |
 
-## `territorial-plurilinguismo`
+## `ue_exterior-venezuela`
 
-**¿Qué uso deben tener las lenguas cooficiales (catalán, gallego, euskera y otras) ante las instituciones del Estado?**
-
-| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Cualquier ciudadano debería poder usar la lengua cooficial que elija ante todas las instituciones del Estado. | -2 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
-| Las lenguas cooficiales deberían usarse solo en algunas instituciones estatales, como el Congreso. | *0*~ | *-1* | *0*~ | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* | *-1* |
-| Las instituciones del Estado deberían funcionar solo en castellano, y las lenguas cooficiales, en las autonómicas. | *+1* | -2 | *+1*~ | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
-
-## `educacion-competencias-estado-autonomias`
-
-**¿Cómo debería repartirse la responsabilidad sobre la organización de la educación entre el Estado y las comunidades autónomas?**
+**¿Cómo debería actuar España ante el régimen de Venezuela?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| El Estado debería recuperar las competencias educativas y fijar de forma común currículos y organización. | 0~ | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
-| Las comunidades deberían seguir gestionando, pero con currículos y pruebas de acceso comunes en todo el país. | +2 | -1 | +1 | -1 | -1 | -1~ | -1~ | -1~ | -1~ | -1~ |
-| Debería mantenerse el reparto actual de competencias entre el Estado y las comunidades. | *0*⚖ | +1~ | -2 | +1~ | +1~ | *+1* | *+1* | *+1* | *+1* | *+1* |
-| Las comunidades deberían tener más capacidad que ahora para decidir sobre su educación. | *-1* | *0*~ | -2 | *0*~ | *0*~ | *+1* | *+1* | *+1* | *+1* | *+1* |
+| Reconocer al candidato opositor como ganador y respaldar acciones judiciales internacionales contra Maduro. | +2 | -2 | +2 | -2 | -2 | -2 | *0*🔎 | -2 | +1 | -2 |
+| Exigir elecciones libres con observadores y la liberación de presos políticos, sin reconocer a un ganador ni pedir su arresto. | +1⚖ | +1🔎 | +1⚖ | -1~ | -1~ | -1~ | 0~ | -1~ | +1 | -1~ |
+| No intervenir en asuntos internos de Venezuela. | -2 | -1🔎 | -2 | *+1* | *+1* | *+1* | *0*~ | *+1* | -1~ | *+1* |
+
+Dudosas del árbitro:
+- junts / presion-maxima: revisión final (A=1, B=-1, árbitro=0 sin estar seguro): No votó el reconocimiento; se abstuvo en la orden de arresto y apoyó el comunicado a Maduro. Posición intermedia, por prudencia 0.
+- psoe / presion-moderada: revisión final (A=2, B=-2, árbitro=1 sin estar seguro): Sí a elecciones libres con observadores, no al reconocimiento ni al arresto, pero no al comunicado sobre presos: coincide en parte.
+- psoe / no-injerencia: revisión final (A=-1, B=1, árbitro=-1 sin estar seguro): Apoyó exigir elecciones libres con observadores, lo que se aleja de no intervenir; aunque rechazó el reconocimiento y el arresto.
+
+## `territorial-competencias-estado`
+
+**¿Cómo debería evolucionar el reparto de competencias entre el Estado y las comunidades autónomas?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| El Estado debería recuperar competencias que hoy ejercen las comunidades autónomas. | 0~ | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+| El reparto actual debería quedarse como está, sin recuperar ni traspasar competencias. | *0*~ | *-1* | *-1* | *-1*~ | *-1*~ | *-1*~ | *-1*~ | *-1*~ | *-1*~ | *-1*~ |
+| El Estado debería traspasar nuevas competencias a las comunidades autónomas que las pidan. | -1~ | +1 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+
+## `trabajo-cuota-autonomos`
+
+**Si los ingresos netos de un autónomo no llegan al salario mínimo, ¿cómo debería tratarse su situación respecto a la Seguridad Social y los impuestos?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Eximirlos de la cuota mientras sus ingresos netos estén por debajo del salario mínimo. | 0 | -1~ | +2 | -1~ | -1~ | -1~ | -1~ | -1~ | -1~ | -1~ |
+| Mantener su cuota y aliviar su carga con medidas fiscales, como deducciones o devolución del IVA. | +2 | -1 | +1 | -1 | -1 | +2 | +2 | 0 | +2 | +2 |
+| Mantener su cuota y las medidas actuales, sin eximirlos ni añadir nuevas rebajas fiscales. | -1 | *+1*~ | -2 | *+1*~ | *+1*~ | -1 | -1 | *0*~ | -1 | -1 |
 
 ## `medio_ambiente-pacto-verde-clima`
 
@@ -577,18 +514,34 @@ Para revisar:
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Cumplirlos e ir incluso más rápido en la transición energética | -2 | +1~ | -2 | +1~ | +1~ | +1~ | +1~ | +1~ | +1~ | +1~ |
-| Mantenerlos y seguir aplicándolos como hasta ahora | -1 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
-| Mantener el objetivo, pero suavizar las normas que afectan al campo y la industria | *+1* | *0*~ | -1⚖ | *-1* | *-1* | *-1* | *0*~ | *-1* | *0*~ | *-1* |
-| Rechazarlos y revertir las políticas que se han derivado de ellos | -1⚖ | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+| Mantenerlos y seguir aplicando las políticas para cumplirlos | -1 | +2 | -2 | +2 | +2 | +2 | +2 | +2 | +2 | +2 |
+| Conservar el objetivo, pero rebajar las exigencias al campo y la industria | *+1* | *0*~ | *-1*⚖ | *-1* | *-1* | *-1* | *0*~ | *-1* | *-1* | *-1* |
+| Rechazarlos y revertir las políticas que se han derivado de ellos | 0~ | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
 
-## `seguridad_justicia-prision-permanente-revisable`
+## `educacion-competencias-estado`
 
-**¿Qué postura defiendes sobre la prisión permanente revisable y su posible aplicación a más delitos?**
+**¿Quién debería tener las competencias en educación?**
 
 | Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mantenerla y ampliarla a más delitos de los actuales. | +2 | -1~ | +2 | -2 | -2 | -2 | -1~ | -2 | -1~ | -2 |
-| Mantenerla solo en los delitos actuales, sin ampliarla. | -1~ | *+1* | -1~ | *0*~ | *0*~ | *0*~ | *+1* | *0*~ | *+1* | *0*~ |
-| Suprimirla y sustituirla por penas de duración fija. | *-2* | *0*~ | *-2* | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
+| El Estado debería recuperar todas las competencias educativas. | -1 | -2 | +2 | -2 | -2 | -2 | -2 | -2 | -2 | -2 |
+| Las comunidades deberían conservarlas, con currículos y prueba de acceso a la universidad comunes. | +2 | *0*~ | -1⚖ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ | *0*~ |
+| Las comunidades deberían conservarlas tal como están ahora. | -1 | +1 | -2 | +1 | +1 | +1~ | +1~ | +1~ | +1~ | +1~ |
+
+## `seguridad_justicia-actitud-poder-politico-justicia`
+
+**Cuando jueces, fiscales o policías investigan a personas del ámbito político, ¿cómo debería comportarse el Gobierno en sus declaraciones públicas sobre esas actuaciones?**
+
+| Respuesta | pp | psoe | vox | sumar | podemos | erc | junts | bildu | pnv | bng |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Debería abstenerse de opinar sobre casos concretos en curso y limitarse a respetar el trabajo de jueces, fiscales y agentes. | +1~ | -1 | +1~ | -1 | -1 | -1 | -1 | -1 | *0* | -1 |
+| Debería defender la profesionalidad de jueces, fiscales y agentes, aunque pueda discrepar en público de actuaciones concretas. | +1~ | +1~ | +1~ | +1~ | *-1*🔎 | *-1*🔎 | *-1*🔎 | *-1*🔎 | *0*~ | *-1*🔎 |
+| Debería poder denunciar abiertamente cuando considere que se están usando los tribunales contra partidos o políticos determinados. | -2 | -1~ | -2 | +2 | +2 | +2 | +2 | +2 | *0* | +2 |
+
+Dudosas del árbitro:
+- podemos / respaldar-y-discrepar: revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): Votó no a reconocer la labor de la UCO y sí a reconocer lawfare: se aleja. Moción partidista, por eso solo -1 y estimada.
+- erc / respaldar-y-discrepar: revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): Votó no a reconocer la labor de la UCO y sí a reconocer lawfare: se aleja. Moción partidista, por eso solo -1 y estimada.
+- junts / respaldar-y-discrepar: revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): Votó no a reconocer la labor de la UCO y sí a reconocer lawfare: se aleja. Moción partidista, por eso solo -1 y estimada.
+- bildu / respaldar-y-discrepar: revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): Votó no a reconocer la labor de la UCO y sí a reconocer lawfare: se aleja. Moción partidista, por eso solo -1 y estimada.
+- bng / respaldar-y-discrepar: revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): Votó no a reconocer la labor de la UCO y sí a reconocer lawfare: se aleja. Moción partidista, por eso solo -1 y estimada.
 

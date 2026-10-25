@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la votación para crear una subcomisión que estudie medidas legislativas sobre prendas que cubren totalmente el rostro, votaron sí PSOE, PP, Vox, Junts y PNV; votaron no Podemos y Sumar; y se abstuvieron ERC, Bildu y BNG. La división es entre impulsar el estudio de una regulación y rechazarlo, con otros partidos sin posicionarse.
+
+id = "igualdad-velo-integral"
+tema = "igualdad"
+texto = "¿Qué debería establecer la ley, si es que debe establecer algo, sobre el uso de prendas que cubren totalmente el rostro en espacios y establecimientos públicos?"
+contexto = "En mayo de 2026 el Congreso aprobó crear en la Comisión Constitucional una subcomisión para analizar posibles medidas legislativas sobre las prendas que cubren totalmente el rostro en espacios y establecimientos públicos. Hay posturas distintas sobre si debe haber una norma y, en su caso, qué alcance debería tener."
+votaciones = ["leg15-s183-20260528-v015"]
+
+[[respuestas]]
+id = "prohibicion-general"
+texto = "Prohibir por ley su uso en espacios y establecimientos públicos con carácter general."
+
+[[respuestas]]
+id = "limites-concretos"
+texto = "Permitir su uso en general, pero exigir por ley descubrir el rostro en situaciones concretas, como la identificación."
+
+[[respuestas]]
+id = "sin-ley-especifica"
+texto = "No aprobar ninguna ley específica: dejar su uso sin regulación propia en espacios públicos."

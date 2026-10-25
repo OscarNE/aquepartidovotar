@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: El BNG propone abolir la prostitución castigando al proxeneta y al prostituidor, sin criminalizar a las mujeres. PP y Sumar plantean leyes integrales contra la trata (con fines de explotación sexual en el caso del PP) y ERC un fondo de indemnización para víctimas de trata y explotación sexual. Ninguna propuesta del pack aborda regularizar la prostitución.
+
+id = "igualdad-prostitucion-subrogada"
+tema = "igualdad"
+texto = "¿Qué enfoque debería adoptar el Estado ante la prostitución y la trata con fines de explotación sexual?"
+contexto = "Las propuestas de los partidos difieren en si la actuación pública debe dirigirse a toda la prostitución o centrarse en la trata y la explotación sexual."
+propuestas = ["bng-igualdad-6", "pp-igualdad-3", "sumar-igualdad-5", "erc-igualdad-4"]
+
+[[respuestas]]
+id = "abolir"
+texto = "Prohibir la prostitución en su conjunto, sancionando a quienes la organizan y a los clientes, pero no a las mujeres que la ejercen"
+
+[[respuestas]]
+id = "trata"
+texto = "Limitar la actuación a la trata y la explotación sexual, con leyes específicas y apoyo a las víctimas, sin prohibir la prostitución en su conjunto"
