@@ -134,7 +134,7 @@ muestran (`siglas`, `color`, `descripcion`).
 La idea original era que `curated/` recogiera decisiones humanas. En la práctica, para
 la primera versión casi todo lo ha producido el pipeline (LLM y algoritmos) o el agente
 que lo construyó, y una persona ha dado el visto bueno a criterios y listas, no a cada
-valor. Estado a 2026-10-17:
+valor. Estado a 2026-10-26:
 
 | Fichero | Quién lo produjo | Qué revisó una persona |
 |---|---|---|
@@ -142,17 +142,19 @@ valor. Estado a 2026-10-17:
 | `partidos.csv` | El agente: formaciones y grupos sacados del dataset del Congreso; siglas, colores y descripciones propuestos por él | El criterio de `en_test` (CC y UPN fuera); los colores y descripciones no |
 | `afiliacion.csv` | El agente: fechas del dataset de diputados, fuente de prensa buscada por él | El criterio (los votos de Podemos, aparte de los de Sumar) |
 | `alias_diputados.csv` | El agente (un caso evidente en los datos) | No |
-| `tests/votaciones/preguntas/*.toml` | 77: 30 del flujo anterior (Opus) y 46 del actual (Sonnet, `aqpv llm preguntas`), generadas, puntuadas y reformuladas por LLM; la del aborto, reescrita a mano por el agente. No todas están en el test: lo decide `seleccion.csv` | Las 30 primeras, en bloque; ninguna editada aún. Las 46 nuevas, no |
+| `tests/votaciones/preguntas/*.toml` | 97: 30 del flujo anterior (Opus) y 67 del actual (Sonnet, `aqpv llm preguntas`; las 10 últimas, 2026-10-25, al regenerar el banco con las citas literales de `puntos-iniciativas`), generadas, puntuadas y reformuladas por LLM; la del aborto, reescrita a mano por el agente. No todas están en el test: lo decide `seleccion.csv` | Las 30 primeras, en bloque; ninguna editada aún. Las demás, no |
 | `tests/*/excluidas.csv` | El agente, al revisar las respuestas que puntúan casi igual (2026-10-18) | No |
-| `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-18, con el banco regenerado y asuntos): 50 en 20 temas | El criterio (round robin, listones, variedad de asuntos); la lista, no |
-| `tests/votaciones/efectos.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos`): 1.070 de las 31 primeras y los de las 34 nuevas | Adoptados en bloque; las `DUDOSO` del test, revisadas por el agente (ver abajo) |
+| `tests/votaciones/seleccion.csv` | `aqpv select` + `adopt --seleccion` (2026-10-25, con el banco regenerado tras las citas literales): 50 en 20 temas; entran 14 y salen 14 respecto a la del 2026-10-18 | El criterio (round robin, listones, variedad de asuntos); la lista, no |
+| `tests/votaciones/efectos.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos`, 2026-10-25): el fichero se vació y se recodificó entero para la selección nueva, 1.860 efectos | Adoptados en bloque. Las 30 `DUDOSO`, sin revisar: la revisión del agente del 2026-10-18 se perdió al sustituir el fichero |
 | `tests/*/test.toml` | Títulos, descripciones y `partidos_fuera` (Podemos en programas), propuestos por el agente | No |
 | `programas.csv` | El agente: URLs de los programas de 2023 buscadas por él (PSOE y Junts, copias en prensa) | No |
 | `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline (2026-10-18): posiciones con cita verificada, 80 candidatas, 50 elegidas, 1.710 efectos por doble codificación (24 `DUDOSO`, revisadas por el agente) | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
-| `corrientes.csv` | El agente (2026-10-25), aplicando la regla de inclusión a una búsqueda web de organizaciones y sus declaraciones | La regla, sí; la lista y las URLs, no |
+| `corrientes.csv` | El agente (2026-10-25), aplicando la regla de inclusión a una búsqueda web de organizaciones y sus declaraciones: 26, con la IV Internacional a petición de una persona | La regla, sí; la lista y las URLs, no |
+| `tests/*/efectos_corrientes.csv` | Doble codificación LLM y árbitro (`aqpv llm efectos-corrientes`, 2026-10-25) para las 26 corrientes y las preguntas de cada test: 4.836 casillas en votaciones (67 `DUDOSO`) y 4.940 en programas (70 `DUDOSO`); 7 preguntas de cada test sin postura de ninguna corriente | Adoptados en bloque; las `DUDOSO`, sin revisar |
 
-**Revisión del agente (2026-10-18)**, a petición de una persona: las casillas `DUDOSO`
+**Revisión del agente (2026-10-18)**, a petición de una persona (en votaciones, ya
+sustituida por la recodificación del 2026-10-25): las casillas `DUDOSO`
 de los dos tests (65: 61 confirmadas y 4 cambiadas, con el motivo en la `nota`, que
 empieza por "revisado por el agente"); las respuestas que puntúan casi igual (11 se
 quedan: son posturas distintas que las pruebas no separan; 3 preguntas a
@@ -403,6 +405,7 @@ las de otras iniciativas) lo resuelve `release` (ver abajo).
 | `preguntas` | `packs/preguntas/<tema>.json` + lo que ya hay del tema | Candidatas por tema, por rondas hasta tener 50 aptas repartidas (con respuestas, las votaciones en que se apoyan y la división que capturan); en cada ronda, la mejora |
 | `mejorar-preguntas` | candidatas, adoptadas y packs | Una nota por versión de cada pregunta, reformulaciones de las candidatas mejorables, y grupos de duplicados y asuntos (`agrupar`) |
 | `efectos` | preguntas del test (`seleccion.csv`) + packs | Doble codificación (A y B), arbitraje de los conflictos y la propuesta combinada en `proposals/efectos.csv` |
+| `efectos-corrientes` | preguntas de los dos tests + `clean/corrientes/paginas.parquet` | Lo mismo por corriente (explícita, deducida o no consta, con cita comprobada) en `proposals/efectos_corrientes[_programas].csv` |
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
@@ -582,6 +585,16 @@ uv run aqpv select preguntas --test programas
 uv run aqpv adopt --seleccion --test programas
 uv run aqpv llm efectos --test programas
 uv run aqpv adopt --efectos --test programas
+```
+
+Para el perfil de corrientes (los dos tests a la vez; tras adoptar sus selecciones):
+
+```sh
+uv run aqpv fetch corrientes
+uv run aqpv clean corrientes
+uv run aqpv llm efectos-corrientes
+uv run aqpv adopt --efectos-corrientes --test votaciones
+uv run aqpv adopt --efectos-corrientes --test programas
 ```
 
 Y para la web:

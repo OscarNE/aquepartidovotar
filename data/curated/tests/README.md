@@ -14,6 +14,8 @@ Cada directorio tiene:
 - `seleccion.csv`: qué preguntas entran en el test y en qué orden (`aqpv adopt --seleccion`).
 - `efectos.csv`: cuánto encaja cada respuesta con cada partido, con sus pruebas (ver
   docs/data-architecture.md).
+- `efectos_corrientes.csv`: lo mismo para cada corriente ideológica del perfil paralelo
+  (`aqpv adopt --efectos-corrientes`).
 
 Lo compartido (partidos, temas, pruebas que no son votaciones) está en `../`.
 
