@@ -1,5 +1,5 @@
 {
- "candidatas": 5,
+ "candidatas": 4,
  "descripcion": "Aborto, eutanasia, gestación subrogada",
  "nombre": "Bioética",
  "partidos": [
@@ -16,26 +16,6 @@
  ],
  "tema": "bioetica",
  "votaciones": [
-  {
-   "aprobada": true,
-   "fecha": "2024-11-21",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre el compromiso con el derecho a la igualdad efectiva entre hombres y mujeres, con especial atención a la garantía en el derecho a la salud sexual y reproductiva.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "abstencion",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica apoyar que el Gobierno siga desarrollando políticas de igualdad de género centradas en los derechos sexuales y reproductivos, que complete el protocolo de objeción de conciencia en la Ley del aborto para garantizar el acceso en el sistema público, y que rechace públicamente los planteamientos y asociaciones contrarias a la interrupción voluntaria del embarazo.",
-   "texto_votado": "1. El Congreso de los Diputados manifiesta su compromiso con el derecho a la igualdad efectiva entre mujeres y hombres e insta al Gobierno a continuar desarrollando políticas públicas adecuadas para garantizar la igualdad de género, con especial atención a la protección y defensa de los derechos sexuales y reproductivos. 2. El Congreso de los Diputados insta al Gobierno a culminar el trabajo ya iniciado por el Ministerio de Sanidad en la redacción del protocolo de personas objetoras de conciencia previsto en la Ley Orgánica 1/2023 de Salud Sexual y Reproductiva y de la Interrupción Voluntaria ",
-   "votacion": "leg15-s079-20241121-v025"
-  },
   {
    "aprobada": false,
    "fecha": "2024-12-10",

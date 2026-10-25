@@ -1,24 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
 # Por qué: En la votación del dictamen de la Agencia Estatal de Salud Pública votaron sí Bildu, ERC, PNV, Podemos, PSOE y Sumar; en contra Junts, PP y Vox; el BNG se abstuvo.
+# Revisión final (sanidad-agencia-salud-publica@e6f3fda4bbab2514): reescribir. La única votación (leg15-s101-20250320-v019) separa crear la Agencia Estatal de Salud Pública (PSOE, Sumar, Podemos, ERC, Bildu, PNV) de no crearla (PP, VOX, Junts). «coordinacion-estatal» vale 0 para todos y el modelo autonómico no se votó aparte: se fusiona con no crearla.
 
 id = "sanidad-agencia-salud-publica"
 tema = "sanidad"
-texto = "¿Qué organismo debería encargarse de las funciones de vigilancia y coordinación de la salud pública en España?"
-contexto = "El Congreso votó en marzo de 2025 el dictamen del proyecto de ley que crea la Agencia Estatal de Salud Pública y modifica la Ley General de Salud Pública. La salud pública es una materia en la que intervienen el Estado y las comunidades autónomas."
+texto = "¿Debería crearse una agencia estatal dedicada a la vigilancia y coordinación de la salud pública?"
+contexto = "En marzo de 2025 el Congreso votó el proyecto de ley que creaba la Agencia Estatal de Salud Pública y modificaba la Ley General de Salud Pública. En la salud pública intervienen tanto el Estado como las comunidades autónomas."
 votaciones = ["leg15-s101-20250320-v019"]
 
 [[respuestas]]
 id = "agencia-estatal-ejecutiva"
-texto = "Una agencia estatal con funciones propias de vigilancia y gestión de la salud pública."
-
-[[respuestas]]
-id = "coordinacion-estatal"
-texto = "Un órgano estatal que solo coordine a las comunidades, sin funciones propias de gestión."
+texto = "Sí, crear una agencia estatal con funciones propias de vigilancia y coordinación de la salud pública."
 
 [[respuestas]]
 id = "estructuras-actuales"
-texto = "Los organismos y mecanismos de coordinación que ya existen, sin crear ninguno nuevo."
-
-[[respuestas]]
-id = "competencia-autonomica"
-texto = "Cada comunidad autónoma, con sus propios servicios y sin organismo estatal."
+texto = "No, mantener los organismos actuales del Estado y de las comunidades, sin crear una agencia nueva."

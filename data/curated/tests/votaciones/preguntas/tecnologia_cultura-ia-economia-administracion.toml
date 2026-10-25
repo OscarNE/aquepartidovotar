@@ -1,28 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
 # Por qué: Captura la división sobre impulsar la IA en la economía y la Administración: votaron sí PP, Vox, PSOE, Sumar y PNV; votaron no Podemos y Bildu; BNG, ERC y Junts se abstuvieron.
+# Revisión final (tecnologia_cultura-ia-economia-administracion@e1033da55b21669b): reescribir. La única votación (leg15-s177-20260430-v008) solo separa impulsar la IA en Administraciones y pymes (PP, PSOE, Vox, Sumar, PNV) de no impulsarla (Podemos, Bildu). La regulación no se votó: uno las respuestas en dos posturas.
 
 id = "tecnologia_cultura-ia-economia-administracion"
 tema = "tecnologia_cultura"
-texto = "¿Qué papel debería tener el Gobierno en el uso de la inteligencia artificial en la economía y la Administración?"
-contexto = "El Congreso votó una moción que incluía pedir que se integre la inteligencia artificial en las administraciones públicas y en las pymes. Hay posturas distintas sobre cuánto debe intervenir el sector público, con argumentos sobre la eficiencia, los riesgos para el empleo y la protección de derechos."
+texto = "¿Debería el Gobierno impulsar el uso de la inteligencia artificial en las administraciones públicas y en las pequeñas y medianas empresas?"
+contexto = "El Congreso votó una moción que pedía al Gobierno impulsar la transformación digital de la economía integrando la inteligencia artificial en las administraciones públicas y en las pymes, y desarrollar España como centro industrial y tecnológico en este campo."
 votaciones = ["leg15-s177-20260430-v008"]
 
 [[respuestas]]
-id = "impulso-publico"
-texto = "Debe fomentar su adopción con financiación e iniciativas propias, con una regulación ligera."
+id = "impulsar"
+texto = "Sí, el Gobierno debe impulsar activamente su uso en la Administración y en las pymes."
 
 [[respuestas]]
-id = "impulso-y-regulacion"
-texto = "Debe fomentar su adopción y a la vez fijar normas estrictas de supervisión y protección de derechos."
-
-[[respuestas]]
-id = "solo-regular"
-texto = "Debe fijar normas de supervisión y protección de derechos, sin financiar ni promover su adopción."
-
-[[respuestas]]
-id = "mercado-decide"
-texto = "Debe abstenerse de intervenir: ni normas específicas ni ayudas, y dejar la adopción al mercado."
-
-[[respuestas]]
-id = "limitar-uso"
-texto = "Debe restringir su extensión en la economía y la Administración."
+id = "no-impulsar"
+texto = "No, el Gobierno no debe impulsar su uso en la Administración ni en las pymes."

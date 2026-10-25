@@ -1,20 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
 # Por qué: En la proposición para que el Gobierno reconozca a Kosovo votaron sí Bildu, ERC, Junts y PNV; votaron no PP, PSOE, Vox y Podemos; Sumar se abstuvo.
+# Revisión final (ue_exterior-kosovo-reconocimiento@b6279a061bf80928): reescribir. La única votación (leg15-s052-20240627-v022) separa reconocer o no reconocer a Kosovo. Ninguna votación distingue «con-acuerdo» de «no-reconocer», que además tienen el mismo signo para todos los partidos. Las uno en una sola respuesta.
 
 id = "ue_exterior-kosovo-reconocimiento"
 tema = "ue_exterior"
-texto = "¿Qué postura debería adoptar España sobre el reconocimiento de Kosovo como Estado soberano?"
-contexto = "Kosovo se declaró independiente de Serbia en 2008. Reconocer o no a un Estado es una decisión del Gobierno en política exterior, y el Congreso votó en 2024 una proposición que le instaba a reconocer a Kosovo."
+texto = "¿Debería España reconocer a Kosovo como Estado soberano?"
+contexto = "Reconocer o no a un Estado es una decisión del Gobierno en política exterior. En 2024 el Congreso votó una proposición que pedía al Gobierno reconocer a la República de Kosovo como Estado soberano."
 votaciones = ["leg15-s052-20240627-v022"]
 
 [[respuestas]]
 id = "reconocer"
-texto = "España debería reconocer a Kosovo como Estado soberano ya"
-
-[[respuestas]]
-id = "con-acuerdo"
-texto = "España debería reconocerlo solo cuando Serbia y Kosovo lo acuerden"
+texto = "Sí, España debería reconocer a Kosovo como Estado soberano"
 
 [[respuestas]]
 id = "no-reconocer"
-texto = "España no debería reconocerlo, ni siquiera con acuerdo entre ambos"
+texto = "No, España no debería reconocer a Kosovo como Estado soberano"

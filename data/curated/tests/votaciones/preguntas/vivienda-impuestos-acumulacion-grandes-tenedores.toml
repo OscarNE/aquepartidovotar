@@ -1,24 +1,25 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756).
 # Por qué: El impuesto a partir del tercer inmueble lo apoyan Bildu, BNG, ERC, Podemos y Sumar, y lo rechazan PP, PSOE, Vox, Junts y PNV. Los recargos del IBI a grandes tenedores y la eliminación de privilegios de las SOCIMIs suman también a Junts y PNV, con PP, Vox y PSOE en contra. Prohibir comprar para fines distintos de residir lo apoyan Bildu, ERC, Podemos y Sumar, y lo rechazan PP, PSOE, Vox, Junts y PNV.
+# Revisión final (vivienda-impuestos-acumulacion-grandes-tenedores@9245a82d96bd802c): reescribir. «recargos-municipales» no corresponde a ninguna votación. La sustituyo por quitar ventajas a las SOCIMI sin impuesto por acumulación: es lo que votaron Junts y PNV (sí en v093, no en v090). Así esa postura tiene su respuesta.
 
 id = "vivienda-impuestos-acumulacion-grandes-tenedores"
 tema = "vivienda"
 texto = "¿Qué papel deberían tener los impuestos para frenar la compra de viviendas por parte de grandes propietarios e inversores?"
-contexto = "Se han planteado recargos o impuestos a quien acumula muchas viviendas, y el fin de ventajas fiscales a ciertas sociedades inmobiliarias. Sus defensores buscan frenar la especulación; sus críticos temen que desincentive la inversión y la oferta."
+contexto = "Se ha propuesto crear un impuesto a quien tiene muchas viviendas y quitar las ventajas fiscales a las sociedades cotizadas de inversión inmobiliaria (SOCIMI). Quienes lo defienden quieren frenar la especulación. Quienes lo critican temen que haya menos inversión y menos viviendas en el mercado."
 votaciones = ["leg15-s136-20251008-v090", "leg15-s136-20251008-v092", "leg15-s136-20251008-v093", "leg15-s093-20250219-v006", "leg15-s118-20250612-v012"]
 
 [[respuestas]]
 id = "impuesto-acumulacion"
-texto = "Crear un impuesto a partir del tercer inmueble y eliminar las ventajas fiscales de las sociedades inmobiliarias."
+texto = "Crear un impuesto a partir de la tercera vivienda y eliminar las ventajas fiscales de las SOCIMI."
 
 [[respuestas]]
-id = "recargos-municipales"
-texto = "Permitir a los ayuntamientos aplicar recargos a grandes propietarios y a viviendas turísticas, sin un impuesto estatal nuevo."
+id = "solo-socimi"
+texto = "Eliminar las ventajas fiscales de las SOCIMI, sin crear un impuesto nuevo por tener varias viviendas."
 
 [[respuestas]]
 id = "prohibir-compra-inversion"
-texto = "Prohibir comprar vivienda salvo para residir en ella uno mismo o su familia directa."
+texto = "Prohibir comprar vivienda salvo para vivir en ella uno mismo o su familia directa."
 
 [[respuestas]]
 id = "sin-nuevos-impuestos"
-texto = "No crear nuevos impuestos ni recargos y mantener la fiscalidad actual de los propietarios."
+texto = "No crear impuestos nuevos y mantener las ventajas fiscales actuales de las SOCIMI."

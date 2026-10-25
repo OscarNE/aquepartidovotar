@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4).
+# Por qué: Reconocer a González: PP, Vox y PNV sí; PSOE, Sumar, Podemos, ERC, Bildu y BNG no. Elecciones libres: también PSOE sí. Comunicado a Maduro: Junts también sí; PSOE no. Orden de arresto: PP y Vox sí; Junts y PNV se abstienen.
+
+id = "ue_exterior-venezuela"
+tema = "ue_exterior"
+texto = "¿Cómo debería actuar España ante el régimen de Venezuela?"
+contexto = "Se votó reconocer a Edmundo González como ganador de las elecciones, exigir elecciones libres y pedir una orden de arresto contra Maduro ante el Tribunal Penal Internacional."
+votaciones = ["leg15-s058-20240911-v001", "leg15-s040-20240523-v010", "leg15-s085-20241212-v002", "leg15-s085-20241212-v003"]
+
+[[respuestas]]
+id = "presion-maxima"
+texto = "Reconocer al candidato opositor como ganador y respaldar acciones judiciales internacionales contra Maduro."
+
+[[respuestas]]
+id = "presion-moderada"
+texto = "Exigir elecciones libres con observadores y la liberación de presos políticos, sin reconocer a un ganador ni pedir su arresto."
+
+[[respuestas]]
+id = "no-injerencia"
+texto = "No intervenir en asuntos internos de Venezuela."

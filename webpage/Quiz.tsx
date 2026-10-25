@@ -1,4 +1,5 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { AnswerDebug } from './AnswerDebug'
 import { Arrow } from './Arrow'
 import { GatherSquares } from './GatherSquares'
 import { ShareResult } from './ShareResult'
@@ -35,7 +36,7 @@ export const TESTS: {
 // 20 is one question per topic: the selection takes one from each of the 20 topics per round.
 export const QUIZ_LENGTHS: QuizLength[] = [20, 50]
 
-type Party = {
+export type Party = {
   id: string
   name: string
   shortName: string
@@ -43,10 +44,49 @@ type Party = {
   description: string
 }
 
-type QuizAnswer = {
+export type Vote = 'yes' | 'no' | 'abstain'
+
+export type EvidenceSource = {
+  type: 'vote' | 'program' | 'principles' | 'statement' | 'other'
+  title: string
+  url: string
+  date?: string
+  // Votes only: what voting yes meant, and how each party voted.
+  meaning?: string
+  votes?: Record<string, Vote>
+  // Literal text; quoteUrl opens the original at that page (highlighted where supported).
+  quote?: string
+  quoteUrl?: string
+}
+
+export type Evidence = {
+  confidence: 'documented' | 'estimated'
+  // Ids in QuizData.sources.
+  sources: string[]
+}
+
+// Ideological currents: a parallel profile on the same answers (see public/data/README.md).
+export type Current = {
+  id: string
+  name: string
+  shortName: string
+  document: { title: string; url: string }
+}
+
+export type CurrentEvidence = {
+  level: 'explicit' | 'deduced'
+  // Ids in QuizData.sources.
+  sources: string[]
+  reasoning: string
+}
+
+export type QuizAnswer = {
   id: string
   label: string
   effects: Record<string, number>
+  evidence?: Record<string, Evidence>
+  currentEffects?: Record<string, number>
+  currentEvidence?: Record<string, CurrentEvidence>
 }
 
 type Question = {
@@ -76,6 +116,8 @@ type QuizData = {
   }
   parties: Party[]
   questions: Question[]
+  sources: Record<string, EvidenceSource>
+  currents?: Current[]
 }
 
 type AnswerMap = Record<string, string>
@@ -753,6 +795,7 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
 
       <div className="quiz-copy" key={`question-${question.id}`}>
         <h1 id="quiz-prompt">{question.prompt}</h1>
+        {DEBUG_TOOL && debugEnabled && <code className="debug-id">{question.id} · nivel {question.level ?? '—'}</code>}
       </div>
 
       {DEBUG_TOOL && (
@@ -770,9 +813,9 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
       <div className="quiz-scroll">
       <div className="quiz-answers" key={`answers-${question.id}`} role="radiogroup" aria-labelledby="quiz-prompt">
         {question.answers.map((answer, index) => (
+          <Fragment key={answer.id}>
           <button
             className="quiz-answer"
-            key={answer.id}
             type="button"
             role="radio"
             aria-checked={selectedAnswer === answer.id}
@@ -782,20 +825,11 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
               {/* The letter inside the text, not in a column of its own: the room goes to the text. */}
               <b className="quiz-answer-key" aria-hidden="true">{String.fromCharCode(65 + index)}</b>
               {answer.label}
-              {DEBUG_TOOL && debugEnabled && (
-                <span className="answer-scores">
-                  {data.parties.map((party) => {
-                    const score = answer.effects[party.id] ?? 0
-                    return (
-                      <span className="answer-score" key={party.id} title={party.name}>
-                        {party.shortName}: {score > 0 ? `+${score}` : score}
-                      </span>
-                    )
-                  })}
-                </span>
-              )}
             </span>
           </button>
+          {/* Each answer's score per party and, on click, the evidence behind it. */}
+          {DEBUG_TOOL && debugEnabled && <AnswerDebug answer={answer} parties={data.parties} sources={data.sources} />}
+          </Fragment>
         ))}
       </div>
       </div>

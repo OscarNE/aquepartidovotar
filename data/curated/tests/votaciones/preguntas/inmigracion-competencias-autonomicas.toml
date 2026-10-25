@@ -1,5 +1,6 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
 # Por qué: PP y Vox votaron a favor de mantener estas competencias en el Estado y en contra de la delegación en Cataluña. PSOE, Sumar, ERC, Bildu, BNG, PNV y Junts apoyaron tramitar la delegación y rechazaron las iniciativas de PP y Vox. Podemos votó en contra de ambas.
+# Revisión final (inmigracion-competencias-autonomicas@848360b98947fa63): reescribir. Ninguna votación distingue delegación parcial de amplia: la ley de delegación en Cataluña (s133-v001) y la de competencias no delegables (s098-v007) solo separan Estado exclusivo frente a delegar. Uno ambas respuestas.
 
 id = "inmigracion-competencias-autonomicas"
 tema = "inmigracion"
@@ -12,9 +13,5 @@ id = "solo-estado"
 texto = "Todas deben seguir en manos del Estado, sin delegar ninguna en las comunidades autónomas."
 
 [[respuestas]]
-id = "delegar-parcial"
-texto = "El Estado puede delegar algunas, como los permisos, en una comunidad que lo pida, y conservar el asilo y las fronteras."
-
-[[respuestas]]
-id = "delegar-amplia"
-texto = "El Estado puede delegar en una comunidad que lo pida cualquiera de ellas, incluidos el asilo y las fronteras."
+id = "delegar"
+texto = "El Estado puede delegar estas competencias en una comunidad autónoma que lo pida."

@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación sobre desclasificar y hacer pública la documentación del 23-F, Podemos, Sumar, ERC, Junts, Bildu, PNV y BNG votan a favor, mientras que PP, PSOE y Vox votan en contra.
+
+id = "memoria-golpe-23f-documentos"
+tema = "memoria"
+texto = "¿Debería el Gobierno desclasificar y hacer pública la documentación que conserva sobre el intento de golpe de Estado del 23 de febrero de 1981?"
+contexto = "El Congreso votó una moción que instaba al Gobierno a desclasificar y hacer pública toda la documentación en su poder sobre el 23-F. La cuestión es si debe cambiarse el tratamiento actual de esos documentos o mantenerse."
+votaciones = ["leg15-s079-20241121-v027"]
+
+[[respuestas]]
+id = "desclasificar"
+texto = "Sí, el Gobierno debería desclasificar esa documentación y hacerla pública."
+
+[[respuestas]]
+id = "no-desclasificar"
+texto = "No, el Gobierno no debería desclasificar esa documentación ni hacerla pública."

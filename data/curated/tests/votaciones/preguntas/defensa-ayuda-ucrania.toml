@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación sobre reiterar la condena de la invasión rusa y enviar ayuda militar a Ucrania, PP, PSOE, PNV y Vox votaron a favor; Sumar, Podemos, Bildu, BNG y ERC votaron en contra y Junts se abstuvo.
+
+id = "defensa-ayuda-ucrania"
+tema = "defensa"
+texto = "¿Debería España enviar ayuda militar a Ucrania?"
+contexto = "El Congreso votó en 2024 una moción que pedía reiterar la condena de la invasión rusa y enviar la ayuda militar solicitada (sistemas Patriot, munición y tanques Leopard). El envío de armamento se debate por sus implicaciones militares, diplomáticas y de gasto público."
+votaciones = ["leg15-s040-20240523-v008"]
+
+[[respuestas]]
+id = "enviar"
+texto = "Sí, España debería enviar ayuda militar a Ucrania"
+
+[[respuestas]]
+id = "no-enviar"
+texto = "No, España no debería enviar ayuda militar a Ucrania"

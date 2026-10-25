@@ -14,6 +14,14 @@ Cada directorio tiene:
 - `seleccion.csv`: qué preguntas entran en el test y en qué orden (`aqpv adopt --seleccion`).
 - `efectos.csv`: cuánto encaja cada respuesta con cada partido, con sus pruebas (ver
   docs/data-architecture.md).
+- `efectos_corrientes.csv`: lo mismo para cada corriente ideológica del perfil paralelo
+  (`aqpv adopt --efectos-corrientes`).
+- `excluidas.csv`: preguntas que una revisión ha sacado del test, con su motivo.
+
+Lo escribe la pipeline (`aqpv pipeline`), tras la revisión final; cada cambio remite a
+su decisión en `data/proposals/revision*.md`. Las filas de los efectos llevan la
+`version` de la pregunta para la que se codificaron: si la pregunta cambia, se
+recodifican.
 
 Lo compartido (partidos, temas, pruebas que no son votaciones) está en `../`.
 

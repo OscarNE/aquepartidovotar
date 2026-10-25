@@ -1,10 +1,11 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 1 vez/veces tras la revisión.
 # Por qué: Recoge una división sobre el grado de descentralización. Vox vota sí a devolver al Estado las competencias educativas y a un paquete de recuperación de competencias; el PP apoya los currículos comunes, pero se abstiene en el paquete de Vox y vota no a traspasar Cercanías. Bildu, BNG, ERC, Podemos y Sumar votan sí a traspasar Cercanías, y Junts se suma en el caso valenciano. El PSOE vota no a los currículos comunes y a Cercanías en Valencia, y se abstiene en Cataluña.
+# Revisión final (territorial-competencias-estado@d0721ba9df56eaf1): reescribir. «normas-comunes» vale 0 para todos y en el pack no hay ninguna votación sobre normas estatales comunes ni sobre educación. Se quita. Quedan tres posturas: recuperar competencias (moción de Vox), dejar el reparto como está y traspasar más (AP-9, Cercanías valencianas, Rodalies).
 
 id = "territorial-competencias-estado"
 tema = "territorial"
 texto = "¿Cómo debería evolucionar el reparto de competencias entre el Estado y las comunidades autónomas?"
-contexto = "En el Congreso se han votado propuestas en sentidos distintos: que el Estado recupere competencias hoy autonómicas, que fije contenidos comunes en ámbitos como la educación, y que se traspasen a las comunidades nuevas competencias, como la gestión de Cercanías ferroviarias."
+contexto = "En el Congreso se han votado propuestas en sentidos distintos: que el Estado recupere competencias que hoy tienen las comunidades autónomas, y que se traspasen a las comunidades nuevas competencias, como la autopista AP-9 a Galicia o los servicios de Cercanías ferroviarias."
 votaciones = ["leg15-s066-20241010-v008", "leg15-s066-20241010-v012", "leg15-s103-20250326-v003", "leg15-s103-20250326-v007", "leg15-s164-20260226-v011"]
 
 [[respuestas]]
@@ -12,13 +13,9 @@ id = "recentralizar"
 texto = "El Estado debería recuperar competencias que hoy ejercen las comunidades autónomas."
 
 [[respuestas]]
-id = "normas-comunes"
-texto = "Las comunidades deberían conservar sus competencias, pero con normas estatales comunes que se apliquen en todo el territorio."
-
-[[respuestas]]
 id = "mantener-actual"
-texto = "El reparto actual debería mantenerse tal como está, sin recuperar ni traspasar competencias."
+texto = "El reparto actual debería quedarse como está, sin recuperar ni traspasar competencias."
 
 [[respuestas]]
 id = "mas-traspasos"
-texto = "El Estado debería traspasar nuevas competencias a las comunidades autónomas que las soliciten."
+texto = "El Estado debería traspasar nuevas competencias a las comunidades autónomas que las pidan."

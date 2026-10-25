@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP propone eliminar el impuesto a las grandes fortunas y Vox suprimir Patrimonio, Sucesiones y Donaciones. PSOE solo plantea evaluar la prórroga de los gravámenes temporales. Sumar, Bildu y BNG lo quieren permanente.
+
+id = "economia-impuesto-grandes-fortunas"
+tema = "economia"
+texto = "¿Qué debería hacerse con el impuesto estatal a las grandes fortunas?"
+contexto = "Es un impuesto que grava los patrimonios de mayor valor. Los programas plantean opciones distintas sobre su continuidad: eliminarlo, revisar caso por caso su prórroga o convertirlo en un impuesto estable."
+propuestas = ["pp-economia-2", "vox-economia-3", "psoe-economia-3", "sumar-economia-1", "bildu-economia-1", "bng-economia-5"]
+
+[[respuestas]]
+id = "suprimir"
+texto = "Suprimirlo y no sustituirlo por otro impuesto equivalente"
+
+[[respuestas]]
+id = "temporal"
+texto = "Mantenerlo por un plazo limitado y decidir después si se prorroga"
+
+[[respuestas]]
+id = "permanente"
+texto = "Convertirlo en un impuesto estable, sin fecha de finalización"

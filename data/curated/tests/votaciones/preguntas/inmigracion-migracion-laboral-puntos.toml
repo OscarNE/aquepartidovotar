@@ -1,24 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
 # Por qué: El sistema de puntos con contratación en origen solo recibe el sí de PP y Junts; PSOE, Sumar, Podemos, ERC, Bildu, PNV, BNG y Vox votan no. Separa a quienes quieren cambiar el criterio de selección de los que no lo apoyan.
+# Revisión final (inmigracion-migracion-laboral-puntos@aa332cde1545a397): reescribir. Solo la votación v017 (sistema de puntos) trata este asunto: a favor PP y Junts, en contra el resto, Vox incluido. «necesidad-sectores» y «limitar-entrada» no corresponden a nada votado. Queda sí o no al sistema de puntos.
 
 id = "inmigracion-migracion-laboral-puntos"
 tema = "inmigracion"
-texto = "¿Con qué criterio debería decidirse qué personas extranjeras pueden venir a España a trabajar?"
-contexto = "Hoy se conceden permisos de trabajo y residencia a quienes vienen de fuera de la UE. En el Congreso se ha debatido si cambiar el criterio de selección, por ejemplo con un sistema de puntos que valore formación, experiencia, idioma e integración, y con contratación en el país de origen."
+texto = "¿Debería elegirse por un sistema de puntos a las personas de fuera de la UE que vienen a trabajar a España?"
+contexto = "En el Congreso se ha votado una propuesta de dar permisos temporales de residencia y trabajo mediante un sistema de puntos que valore formación, experiencia, idioma e integración, con contratación en el país de origen y migración circular. La propuesta no salió adelante."
 votaciones = ["leg15-s142-20251028-v017"]
 
 [[respuestas]]
 id = "puntos-perfil"
-texto = "Por el perfil de cada persona: puntos según formación, experiencia, idioma e integración."
+texto = "Sí, con puntos según formación, experiencia, idioma e integración de cada persona."
 
 [[respuestas]]
-id = "necesidad-sectores"
-texto = "Por las necesidades de empleo: contratar solo donde falte mano de obra."
-
-[[respuestas]]
-id = "mantener-reglas"
-texto = "Con las reglas actuales de permisos de trabajo y residencia, sin cambiarlas."
-
-[[respuestas]]
-id = "limitar-entrada"
-texto = "Limitando la entrada para trabajar a casos muy excepcionales."
+id = "sin-puntos"
+texto = "No, los permisos de trabajo no deberían darse con un sistema de puntos."

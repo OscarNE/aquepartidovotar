@@ -1,0 +1,17 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756).
+# Revisión final (ue_exterior-justicia-internacional-crimenes@32ebaddc3daf8277): reescribir. v011 (apoyo a la CPI) y v008 (sanciones europeas) tienen las mismas posiciones: sí del bloque PSOE-Sumar-Podemos-ERC-Bildu-PNV-BNG, no de PP-Vox-Junts. Ninguna votación separa «no intervenir» de «solo diplomacia». Quedan dos posturas.
+# Por qué: En la PNL de febrero de 2024, Bildu, BNG, ERC, PNV, Podemos, PSOE y Sumar votaron sí a apoyar la investigación de la Fiscalía de la Corte Penal Internacional y a promover sanciones económicas en la UE contra los responsables de crímenes en Gaza y Palestina; PP, Vox y Junts votaron no en ambas.
+
+id = "ue_exterior-justicia-internacional-crimenes"
+tema = "ue_exterior"
+texto = "Cuando se denuncian crímenes graves cometidos en un conflicto armado, ¿cómo debería actuar España?"
+contexto = "Respaldar a tribunales internacionales y sanciones busca exigir responsabilidades, pero puede tensar las relaciones diplomáticas con los países implicados."
+votaciones = ["leg15-s026-20240229-v008", "leg15-s026-20240229-v011"]
+
+[[respuestas]]
+id = "solo-diplomacia"
+texto = "No apoyar procesos judiciales internacionales ni sanciones, y dejar el asunto a la diplomacia"
+
+[[respuestas]]
+id = "tribunal-y-sanciones"
+texto = "Apoyar a la Corte Penal Internacional y promover sanciones económicas europeas contra los responsables"

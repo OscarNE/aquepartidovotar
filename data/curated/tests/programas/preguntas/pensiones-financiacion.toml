@@ -1,0 +1,17 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Revisión final (pensiones-financiacion@bf80688289fe1270): reescribir. «presupuestos» y «cotizaciones-contributivas» tienen el mismo signo en todos los partidos. ERC, BNG, PNV, Junts y PSOE proponen dar más peso a los Presupuestos o separar las fuentes; Sumar propone más cotizantes y bases. Se unen esas dos respuestas.
+# Por qué: BNG y ERC proponen financiar las pensiones con cargo a los presupuestos públicos (BNG, además, con impuestos sobre la riqueza). PNV y Junts quieren que las cotizaciones cubran solo prestaciones contributivas y que otros gastos y fuentes se separen y pasen a los Presupuestos. Sumar plantea reforzar los ingresos con más cotizantes y mayores bases de cotización.
+
+id = "pensiones-financiacion"
+tema = "pensiones"
+texto = "¿Cómo deberían financiarse principalmente las pensiones públicas?"
+contexto = "Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso."
+propuestas = ["bng-pensiones-5", "erc-pensiones-4", "pnv-pensiones-3", "pnv-pensiones-5", "junts-pensiones-7", "sumar-pensiones-3"]
+
+[[respuestas]]
+id = "presupuestos"
+texto = "Con más aportación de los Presupuestos del Estado, que asumirían los gastos que no son pensiones contributivas"
+
+[[respuestas]]
+id = "cotizaciones-ampliadas"
+texto = "Con más ingresos por cotizaciones, gracias a que haya más cotizantes y bases de cotización más altas"

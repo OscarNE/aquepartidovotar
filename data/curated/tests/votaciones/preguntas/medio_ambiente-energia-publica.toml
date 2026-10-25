@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sumar, Podemos y BNG votaron sí a prohibir dividendos y a crear una empresa pública. ERC y Bildu votaron sí a prohibir dividendos y se dividieron entre sí y abstención en la empresa pública. PSOE votó no a lo primero y a la empresa pública en 2025, y se abstuvo en 2026. PP, Vox, Junts y PNV votaron no en las tres.
+
+id = "medio_ambiente-energia-publica"
+tema = "medio_ambiente"
+texto = "¿Qué intervención, si alguna, debería tener el Estado en la generación de electricidad?"
+contexto = "En el Congreso se han votado propuestas sobre el papel del Estado en la generación eléctrica, desde crear una empresa pública hasta limitar los dividendos de las generadoras o no cambiar el modelo actual."
+votaciones = ["leg15-s111-20250514-v003", "leg15-s111-20250514-v004", "leg15-s202-20260930-v005"]
+
+[[respuestas]]
+id = "empresa-publica"
+texto = "Crear una empresa pública de generación eléctrica que dé al Estado control sobre el sector."
+
+[[respuestas]]
+id = "limitar-dividendos"
+texto = "Mantener la generación privada y restringir por ley el reparto de dividendos de las eléctricas."
+
+[[respuestas]]
+id = "sin-intervencion"
+texto = "Mantener la generación privada y el modelo actual, sin empresa pública ni límites a dividendos."

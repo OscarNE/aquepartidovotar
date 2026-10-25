@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 1 vez/veces tras la revisión.
+# Por qué: En la votación sobre remunerar con cargo a la Seguridad Social las 8 semanas del permiso parental votaron sí PP, Sumar, Podemos, ERC, Bildu, PNV y BNG; PSOE y Vox votaron no, y Junts se abstuvo.
+
+id = "pensiones-permiso-parental-pagado"
+tema = "pensiones"
+texto = "¿Cómo debería retribuirse el permiso parental de 8 semanas por hijo o hija?"
+contexto = "El Congreso votó una moción que pedía remunerar con cargo a la Seguridad Social las 8 semanas de este permiso, que cubre el cuidado de hijos e hijas hasta los 8 años. Hacerlo supone un gasto para la Seguridad Social y, para las familias, un ingreso durante el tiempo de cuidado."
+votaciones = ["leg15-s098-20250313-v008"]
+
+[[respuestas]]
+id = "sin-prestacion"
+texto = "Sin prestación pública: la Seguridad Social no debería pagar este permiso."
+
+[[respuestas]]
+id = "prestacion-parcial"
+texto = "Con una prestación pública parcial: la Seguridad Social pagaría solo una parte de las 8 semanas."
+
+[[respuestas]]
+id = "prestacion-total"
+texto = "Con una prestación pública íntegra: la Seguridad Social pagaría las 8 semanas completas."

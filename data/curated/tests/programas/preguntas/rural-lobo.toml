@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: El PP propone restablecer la protección previa a 2021 y extraer del listado las poblaciones al norte del Duero, permitiendo su control; Vox propone excluir al lobo del listado de especies; Sumar propone incluir al lobo ibérico en el Catálogo de Especies Amenazadas.
+
+id = "rural-lobo"
+tema = "rural"
+texto = "¿Qué estatus legal debería tener el lobo en España?"
+contexto = "En España existen distintas figuras legales de protección de especies silvestres, y los partidos proponen cambiar el estatus del lobo en direcciones diferentes."
+propuestas = ["pp-rural-1", "vox-rural-3", "sumar-rural-11"]
+
+[[respuestas]]
+id = "amenazadas"
+texto = "Protegerlo en todo el país, incluyéndolo en el catálogo de especies amenazadas"
+
+[[respuestas]]
+id = "control-norte"
+texto = "Retirar la protección solo al norte del Duero, para permitir el control de su población"
+
+[[respuestas]]
+id = "sacar-listado"
+texto = "Retirar la protección en todo el país, excluyéndolo del listado de especies protegidas"

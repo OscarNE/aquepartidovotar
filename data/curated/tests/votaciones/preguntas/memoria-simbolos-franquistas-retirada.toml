@@ -1,24 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
 # Por qué: En la moción sobre el despliegue de la Ley de Memoria Democrática, que incluye presentar el catálogo de símbolos franquistas a retirar, votaron sí PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG; PP y Vox votaron no.
+# Revisión final (memoria-simbolos-franquistas-retirada@087a91bbf15fa766): reescribir. Solo leg15-s019-20240206-v005 (presentar el catálogo de símbolos: PP y Vox no, resto sí) trata los símbolos. Ninguna votación separa retirar todos, retirar salvo valor artístico o contextualizar. Quedan dos posturas: catalogarlos o no.
 
 id = "memoria-simbolos-franquistas-retirada"
 tema = "memoria"
-texto = "¿Qué debería hacer el Estado con los símbolos y monumentos vinculados a la dictadura franquista que siguen en espacios públicos?"
-contexto = "La Ley de Memoria Democrática de 2022 prevé un catálogo de símbolos y elementos vinculados a la dictadura. Existen posturas distintas sobre si deben retirarse, conservarse o mantenerse con explicación, y sobre qué criterios aplicar en cada caso."
+texto = "¿Debería el Gobierno elaborar y presentar el catálogo de símbolos y elementos vinculados a la dictadura que prevé la Ley de Memoria Democrática?"
+contexto = "La Ley de Memoria Democrática de 2022 prevé un catálogo de símbolos y elementos vinculados a la dictadura franquista. Hay posturas distintas sobre si el Estado debe elaborarlo y actuar sobre esos símbolos o no intervenir."
 votaciones = ["leg15-s019-20240206-v005"]
 
 [[respuestas]]
-id = "retirar-todos"
-texto = "Retirarlos todos de los espacios públicos, sin excepciones por su valor artístico"
+id = "elaborar-catalogo"
+texto = "Sí, el Gobierno debería elaborar y presentar ese catálogo"
 
 [[respuestas]]
-id = "retirar-salvo-valor"
-texto = "Retirarlos de los espacios públicos, salvo los de valor artístico, que irían a museos"
-
-[[respuestas]]
-id = "contextualizar"
-texto = "Mantenerlos en su lugar, con una explicación histórica sobre su origen"
-
-[[respuestas]]
-id = "mantener-sin-actuar"
-texto = "Mantenerlos en su lugar, sin ninguna actuación del Estado"
+id = "no-catalogo"
+texto = "No, el Gobierno no debería elaborar ni aplicar ese catálogo"

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la verificación de edad (v004), PP, Vox, Podemos, BNG y ERC votaron sí, y Bildu, Junts, PNV, PSOE y Sumar se abstuvieron. En la colaboración con grandes tecnológicas (v007), PP, Vox y Podemos votaron sí; Bildu, ERC y Junts votaron no; BNG, PNV, PSOE y Sumar se abstuvieron. ERC apoya la verificación pero rechaza la colaboración con las tecnológicas.
+
+id = "tecnologia_cultura-menores-verificacion-edad"
+tema = "tecnologia_cultura"
+texto = "¿Cómo debería controlarse el acceso de los menores a contenidos en Internet?"
+contexto = "En junio de 2024 el Congreso votó por separado dos cuestiones: exigir procedimientos de verificación de edad y promover la colaboración con grandes empresas tecnológicas para controlar el acceso de menores. Hay quien destaca la protección de los menores y quien destaca la privacidad y el tratamiento de datos personales."
+votaciones = ["leg15-s046-20240613-v004", "leg15-s046-20240613-v007"]
+
+[[respuestas]]
+id = "verificacion-con-tecnologicas"
+texto = "Exigir a las plataformas verificar la edad, con la colaboración de las grandes empresas tecnológicas."
+
+[[respuestas]]
+id = "verificacion-sin-tecnologicas"
+texto = "Exigir a las plataformas verificar la edad, sin que dependa de las grandes empresas tecnológicas."
+
+[[respuestas]]
+id = "sin-verificacion-obligatoria"
+texto = "No exigir a las plataformas ningún sistema obligatorio de verificación de edad."

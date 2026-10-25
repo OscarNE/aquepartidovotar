@@ -1,5 +1,5 @@
 {
- "candidatas": 50,
+ "candidatas": 46,
  "descripcion": "Sistema sanitario, sanidad pública/privada, salud mental, farmacia",
  "nombre": "Sanidad",
  "partidos": [
@@ -32,8 +32,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Significa instar al Gobierno a garantizar el acceso igualitario a los servicios sanitarios en toda España independientemente de la comunidad autónoma de residencia, a promover una ley de atención integral para enfermos de ELA y personas en gran dependencia, a facilitar el diagnóstico y tratamiento de enfermedades raras, a elaborar un Plan Nacional de Sanidad con tarjeta sanitaria única e historia clínica digital común, y a mejorar las condiciones laborales y salariales del personal sanitario en todo el país.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Promover que se garantice la suficiencia de la atención a las necesidades reales de los españoles [...]. 2. Garantizar el acceso de todos los españoles en condiciones de igualdad a los servicios sanitarios, con independencia de su lugar de residencia. 3. Promover la aprobación de una ley que asegure la atención integral a los enfermos de Esclerosis Lateral Amiotrófica ('ELA') y otras personas en situación de gran dependencia. 4. Favorecer que las personas que padecen enfermedades raras puedan beneficiarse de un diagnóstico precoz y acceder a",
+   "significado_si": "Apoya instar al Gobierno a garantizar la igualdad de acceso sanitario en todo el territorio, aprobar una ley de atención integral a enfermos de ELA, facilitar tratamientos de enfermedades raras, crear un Plan Nacional de Sanidad y mejorar las condiciones laborales del personal sanitario.",
+   "texto_votado": "1. Promover que se garantice la suficiencia de la atención a las necesidades reales de los españoles y, en particular, de los más vulnerables.\n2. Garantizar el acceso de todos los españoles en condiciones de igualdad a los servicios sanitarios, con independencia de su lugar de residencia.",
    "votacion": "leg15-s019-20240206-v006"
   },
   {
@@ -98,26 +98,6 @@
   },
   {
    "aprobada": true,
-   "fecha": "2024-05-28",
-   "iniciativa": "Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su posterior trasplante.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "si",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "si"
-   },
-   "significado_si": "Vota sí apoya iniciar la tramitación de la proposición de ley para mejorar la protección de las personas donantes vivos de órganos destinados a trasplante.",
-   "texto_votado": "",
-   "votacion": "leg15-s041-20240528-v002"
-  },
-  {
-   "aprobada": true,
    "fecha": "2024-05-30",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las medidas que piensa adoptar el Gobierno para favorecer las condiciones de vida de los jóvenes en España.",
    "posiciones": {
@@ -132,8 +112,8 @@
     "sumar": "abstencion",
     "vox": "si"
    },
-   "significado_si": "Significa pedir al Gobierno que implemente de inmediato las medidas de prevencion y atencion del suicidio y la salud mental en el ambito educativo, y que aumente los recursos destinados a la salud mental.",
-   "texto_votado": "Implementar de inmediato las iniciativas aprobadas para la prevencion, deteccion y atencion a problemas de salud mental y conducta suicida en el ambito educativo como consecuencia de la mocion de interpelacion urgente del Grupo Popular, del dia 23 de marzo de 2023, debatida en el Congreso de los Diputados. Asi como aumentar los recursos destinados a la salud mental.",
+   "significado_si": "Se pide al Gobierno aplicar ya las iniciativas aprobadas sobre salud mental y prevención del suicidio en el ámbito educativo y aumentar los recursos para salud mental.",
+   "texto_votado": "Implementar de inmediato las iniciativas aprobadas para la prevención, detección y atención a problemas de salud mental y conducta suicida en el ámbito educativo como consecuencia de la moción de interpelación urgente del Grupo Popular,",
    "votacion": "leg15-s043-20240530-v025"
   },
   {
@@ -177,26 +157,6 @@
    "votacion": "leg15-s049-20240620-v024"
   },
   {
-   "aprobada": false,
-   "fecha": "2024-06-20",
-   "iniciativa": "Votación de la enmienda a la totalidad de texto alternativo a la Proposición de Ley para la atención integral de las personas afectadas por enfermedades neurodegenerativas, como la Esclerosis Lateral Amiotrófica (ELA), presentada por el Grupo Parlamentario VOX.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Sustituir la proposición de ley sobre atención a personas con enfermedades neurodegenerativas (como la ELA) por el texto alternativo presentado por VOX.",
-   "texto_votado": "",
-   "votacion": "leg15-s049-20240620-v025"
-  },
-  {
    "aprobada": true,
    "fecha": "2024-06-27",
    "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la consecución urgente de soluciones a la necesidad extrema de profesionales sanitarios de atención primaria en el conjunto del Sistema Nacional de Salud este verano.",
@@ -212,8 +172,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa pedir al Gobierno/Ministerio de Sanidad que, coordinándose con las Comunidades Autónomas y los profesionales, adopte con urgencia medidas para cubrir la falta de sanitarios en Atención Primaria este verano, priorizando la homologación de títulos extracomunitarios y permitiendo que los MIR de cuarto año atiendan pacientes con supervisión.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno -al Ministerio de Sanidad- a trabajar, desde el cumplimiento riguroso de la normativa y del reparto competencial vigentes, y desde el consenso real con las Comunidades Autónomas y la coordinación plena con los representantes de los profesionales sanitarios, para materializar con extrema urgencia medidas de utilidad real frente a la crítica necesidad de los citados profesionales sanitarios que existe en la Atención Primaria del conjunto del Sistema Nacional de Salud de cara a los meses del presente verano. Garantizando siempre la calidad y la segur",
+   "significado_si": "Instar al Ministerio de Sanidad a trabajar con las comunidades autónomas y los profesionales para aplicar con urgencia medidas contra la falta de profesionales en Atención Primaria este verano, priorizando la homologación de títulos extracomunitarios y que los MIR de cuarto año atiendan pacientes.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno -al Ministerio de Sanidad- a trabajar, desde el cumplimiento riguroso de la normativa y del reparto competencial vigentes, y desde el consenso real con las Comunidades Autónomas y la\ncoordinación plena con los representantes de los profesionales sanitarios, para materializar con extrema urgencia medidas de utilidad real frente a la crítica necesidad de los citados profesionales sanitarios que existe en la Atención Primaria del\nconjunto del Sistema Nacional de Salud de cara a los meses del presente verano.",
    "votacion": "leg15-s052-20240627-v023"
   },
   {
@@ -252,8 +212,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar que se agilice el uso del fondo de 15 millones para salud mental y se cree un gabinete psicológico de apoyo a los afectados por la DANA.",
-   "texto_votado": "Asegurar la eficaz y ágil ejecución del fondo de 15 millones incluido en el Real Decreto Ley 7/2024 en materia de salud mental... creación de un gabinete psicológico de seguimiento de los afectados... facilitar espacios... apoyo psicológico y emocional necesario.",
+   "significado_si": "Pide asegurar la ejecución del fondo de 15 millones de salud mental y crear un gabinete psicológico para los afectados.",
+   "texto_votado": "9. Asegurar la eficaz y ágil ejecución del fondo de 15 millones incluido en el Real Decreto Ley 7/2024 en materia de salud mental",
    "votacion": "leg15-s079-20241121-v054"
   },
   {
@@ -317,6 +277,26 @@
    "votacion": "leg15-s085-20241212-v012"
   },
   {
+   "aprobada": true,
+   "fecha": "2024-12-19",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a garantizar la dotación adecuada de recursos para asegurar el pleno cumplimiento de la \"Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible\".",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Se insta al Gobierno a garantizar la dotación presupuestaria necesaria para cumplir la ley de ELA y otras enfermedades de alta complejidad, con independencia de que haya nuevos Presupuestos en 2025.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a garantizar, con independencia de que se aprueben o no nuevos Presupuestos Generales del Estado para el año 2025, la dotación presupuestaria que resulte necesaria para asegurar que todos los\navances contemplados en la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible se materializan y son accesibles en\ncondiciones de equidad en toda España, en tiempo y forma para la totalidad de los afectados.",
+   "votacion": "leg15-s088-20241219-v057"
+  },
+  {
    "aprobada": false,
    "fecha": "2025-02-11",
    "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la violencia en el ámbito sanitario.",
@@ -339,7 +319,7 @@
   {
    "aprobada": true,
    "fecha": "2025-02-12",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre la menopausia.",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Valido García), sobre la atención sanitaria a los miles de migrantes que llegan a las costas canarias cada mes.",
    "posiciones": {
     "bildu": "si",
     "bng": "si",
@@ -352,9 +332,9 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica instar al Gobierno a investigar la menopausia y sus síntomas, informar sobre la falta de eficacia de terapias no científicas, lanzar campañas de sensibilización, mejorar la coordinación asistencial entre Atención Primaria y Especializada, formar a profesionales sanitarios en menopausia y aplicar la ley de salud sexual y reproductiva en materia de educación menstrual.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Estudiar, investigar y analizar los casos de las mujeres con menopausias que tengan afectada su salud por precocidad (premenopausia), y en la menopausia y posmenopausia (climaterio) con signos y síntomas evidentes. [...] 3. Poner en marcha campañas de información, sensibilización, difusión y educación para la salud sobre la menopausia [...] 6. Fomentar la inclusión de la menopausia en la formación de matronas, enfermería obstétrico-ginecológica, enfermería general y medicina familiar y comunitaria [...]",
-   "votacion": "leg15-s091-20250212-v002"
+   "significado_si": "Insta al Gobierno a acordar con Canarias una financiación extraordinaria para la atención sanitaria a los migrantes que llegan a sus costas.",
+   "texto_votado": "El Gobierno de España acuerde con el Gobierno de Canarias la financiación extraordinaria que supone la atención sanitaria a las personas migrantes que llegan a las costas canarias, frontera sur del Estado",
+   "votacion": "leg15-s091-20250212-v003"
   },
   {
    "aprobada": false,
@@ -398,8 +378,8 @@
   },
   {
    "aprobada": true,
-   "fecha": "2025-10-16",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre la aplicación del baremo de valoración de la discapacidad a las personas con cardiopatía congénita del adulto.",
+   "fecha": "2025-05-28",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a financiar con máxima urgencia la \"Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible\".",
    "posiciones": {
     "bildu": "si",
     "bng": "si",
@@ -410,31 +390,11 @@
     "pp": "si",
     "psoe": "si",
     "sumar": "si",
-    "vox": "abstencion"
-   },
-   "significado_si": "Apoyar que el Gobierno impulse, junto con comunidades autónomas y entidades locales, un estudio sobre cómo se aplica el baremo de discapacidad a adultos con cardiopatía congénita, para detectar problemas y proponer soluciones.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a impulsar, en colaboración con las comunidades autónomas y entidades locales, en el ámbito de sus competencias, en el marco de la Comisión Estatal de Coordinación y Seguimiento de la Valoración del Grado de Discapacidad, un estudio relativo a la aplicación del baremo de valoración de la discapacidad a las personas con cardiopatía congénita del adulto con la finalidad de detectar posibles problemas o disfunciones, así como, en su caso, proponer medidas para solucionarlos.",
-   "votacion": "leg15-s139-20251016-v001"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2025-10-21",
-   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de compensación económica para las personas celíacas.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "abstencion",
-    "pp": "si",
-    "psoe": "si",
-    "sumar": "si",
     "vox": "si"
    },
-   "significado_si": "Votar sí permite iniciar el trámite parlamentario de una ley para establecer una compensación económica a las personas celíacas.",
-   "texto_votado": "",
-   "votacion": "leg15-s140-20251021-v001"
+   "significado_si": "Instar al Gobierno a aprobar y distribuir con máxima urgencia la dotación presupuestaria para aplicar plenamente la Ley 3/2024 sobre ELA, con carácter retroactivo y en equidad en toda España.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a aprobar y distribuir con máxima urgencia la dotación presupuestaria necesaria para asegurar que todos los avances y derechos contemplados en la Ley 3/2024",
+   "votacion": "leg15-s115-20250528-v001"
   },
   {
    "aprobada": true,
@@ -452,8 +412,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica instar al Gobierno a promover, junto a medios de comunicación e instituciones, un lenguaje responsable y empático sobre el cáncer que evite su uso como metáfora de algo destructivo, y a elaborar recomendaciones para el tratamiento informativo de la enfermedad basadas en evidencias científicas.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. En colaboración con los medios de comunicación, instituciones educativas, culturales y sanitarias, y entidades sociales, promover en el conjunto de la acción institucional un lenguaje responsable y empático en torno al cáncer, evitando su uso como sinónimo de hecho grupal destructivo, y reconociendo la realidad creciente de quienes lo superan. 2. Elaborar y difundir recomendaciones para el tratamiento informativo sobre el cáncer por los medios de comunicación, basado en evidencias científicas, que contribuya a reducir la desinformación en es",
+   "significado_si": "Apoya instar al Gobierno a promover un lenguaje responsable y empático sobre el cáncer, evitando su uso como metáfora de algo destructivo, y a elaborar recomendaciones para el tratamiento informativo del cáncer en los medios.",
+   "texto_votado": "1. En colaboración con los medios de comunicación, instituciones educativas, culturales y sanitarias, y entidades sociales, promover en el conjunto de la acción institucional un lenguaje responsable y empático en torno al cáncer, evitando\nsu uso como sinónimo de hecho grupal destructivo, y reconociendo la realidad creciente de quienes lo superan.",
    "votacion": "leg15-s142-20251028-v003"
   },
   {
@@ -472,8 +432,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí supone apoyar el reconocimiento institucional del 40 aniversario de la Ley General de Sanidad y de la figura de Ernest Lluch como su impulsor, destacar el papel de los profesionales sanitarios desde su entrada en vigor, y reafirmar el compromiso con la sanidad pública, gratuita y universal.",
-   "texto_votado": "El Congreso insta al Gobierno a: 1. Promover el reconocimiento institucional del 40 aniversario de la aprobación de la Ley General de Sanidad... 2. Reconocer la figura de Ernest Lluch, Ministro de Sanidad impulsor de la Ley General de Sanidad... 3. Defender el papel de los profesionales sanitarios... 4. Asimismo, el Congreso reafirma su compromiso con la defensa de la sanidad pública, gratuita y universal, y con el reconocimiento de quienes, como Ernest Lluch, la hicieron posible.",
+   "significado_si": "Apoya instar al Gobierno a conmemorar el 40 aniversario de la Ley General de Sanidad, reconocer a Ernest Lluch, defender a los profesionales sanitarios y reafirmar el compromiso con la sanidad pública, gratuita y universal.",
+   "texto_votado": "4. Asimismo, el Congreso reafirma su compromiso con la defensa de la sanidad pública, gratuita y universal, y con el reconocimiento de quienes, como Ernest Lluch, la hicieron posible.",
    "votacion": "leg15-s146-20251113-v058"
   },
   {
@@ -499,6 +459,26 @@
   {
    "aprobada": false,
    "fecha": "2026-03-26",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Junts per Catalunya, sobre las dificultades fiscales y económicas de la clase media y trabajadora.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "no"
+   },
+   "significado_si": "Aprobar las medidas para los médicos: más financiación sanitaria para Cataluña, más plazas MIR, Estatuto Médico propio y distrito universitario catalán.",
+   "texto_votado": "3. Para los médicos:",
+   "votacion": "leg15-s169-20260326-v039"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-03-26",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar la asistencia sanitaria de los españoles.",
    "posiciones": {
     "bildu": "no",
@@ -512,8 +492,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa pedir derogar el decreto que amplía el acceso sanitario a los extranjeros sin residencia legal, establecer la prioridad nacional en el acceso al sistema sanitario y la remigración de extranjeros que no cotizan, combatir el turismo sanitario, reforzar personal y financiación del Sistema Nacional de Salud, retirar la reforma del Estatuto Marco y crear un Estatuto Médico propio.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Derogar el Real Decreto 180/2026... 2. Establecer la prioridad nacional en el acceso al sistema sanitario con carácter general... y proceder a la remigración de todos aquellos extranjeros que, por no contribuir con su trabajo y esfuerzo a la economía nacional, erosionan el estado de bienestar de los españoles... 9. Retirar de forma inmediata la propuesta del Gobierno de reformar la Ley 55/2003... 10. Promover los cambios legislativos necesarios para la creación de un Estatuto Médico propio...",
+   "significado_si": "Apoya instar al Gobierno a derogar el RD 180/2026 sobre atención sanitaria a extranjeros sin residencia legal, priorizar a nacionales, combatir el turismo sanitario y crear un Estatuto Médico propio.",
+   "texto_votado": "1. Derogar el Real Decreto 180/2026, de 11 de marzo, por el que se regula el reconocimiento del derecho a la protección de la salud y a la atención sanitaria con cargo a fondos públicos de las personas extranjeras que encontrándose en\nEspaña no tengan su residencia legal en el territorio español.",
    "votacion": "leg15-s169-20260326-v051"
   },
   {
@@ -532,8 +512,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar derogar el Real Decreto que regula el acceso sanitario con cargo a fondos públicos de extranjeros sin residencia legal, establecer la prioridad nacional en el acceso al sistema sanitario, vincular el deterioro de la sanidad pública a la inmigración masiva y combatir el 'turismo sanitario'.",
-   "texto_votado": "1. Derogar el Real Decreto 180/2026, de 11 de marzo, por el que se regula el reconocimiento del derecho a la protección de la salud y a la atención sanitaria con cargo a fondos públicos de las personas extranjeras que encontrándose en España no tengan su residencia legal en el territorio español. 2. Establecer la prioridad nacional en el acceso al sistema sanitario con carácter general... y proceder a la remigración de todos aquellos extranjeros que, por no contribuir con su trabajo y esfuerzo a la economía nacional, erosionan el estado de bienestar de los españoles.",
+   "significado_si": "Apoyar la PNL de VOX: derogar el Real Decreto 180/2026 sobre atención sanitaria a extranjeros sin residencia legal, establecer la prioridad nacional en el acceso a la sanidad, combatir el turismo sanitario y reforzar personal y financiación del sistema.",
+   "texto_votado": "1. Derogar el Real Decreto 180/2026, de 11 de marzo, por el que se regula el reconocimiento del derecho a la protección de la salud y a la atención sanitaria con cargo a fondos públicos de las personas extranjeras que encontrándose en\nEspaña no tengan su residencia legal en el territorio español.",
    "votacion": "leg15-s177-20260430-v001"
   },
   {
@@ -615,6 +595,26 @@
    "significado_si": "Votar sí implica apoyar que se tramite el reconocimiento de las profesiones de biólogo y trabajador social como profesión sanitaria.",
    "texto_votado": "",
    "votacion": "leg15-s196-20260910-v016"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Valido García), sobre la reforma del Estatuto Marco del personal estatutario de los servicios de salud, en particular en lo relativo a la actualización de la clasificación profesional y retributiva del personal sanitario de formación profesional y del personal de gestión y servicios, la reforma del sistema de carrera profesional y la financiación necesaria para garantizar su aplicación en el conjunto del Sistema Nacional de Salud.",
+   "posiciones": {
+    "bildu": "abstencion",
+    "bng": "si",
+    "erc": "si",
+    "junts": "no",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "no"
+   },
+   "significado_si": "Se apoya instar al Gobierno a reclasificar y mejorar las retribuciones de TCAE y otro personal sanitario de FP y de gestión y servicios en la reforma del Estatuto Marco, reformar la carrera profesional y financiarlo.",
+   "texto_votado": "1. Incorporar en la reforma del Estatuto Marco una revisión integral de la clasificación profesional del personal sanitario de formación profesional y del personal de gestión y servicios, adaptándola a la realidad formativa actual y a los\nmarcos estatales y europeos de cualificación.\n2. Proceder a la reclasificación profesional con adecuación retributiva de todas las categorías afectadas, garantizando la correspondencia entre funciones, responsabilidad y grupo profesional.",
+   "votacion": "leg15-s200-20260923-v003"
   }
  ]
 }

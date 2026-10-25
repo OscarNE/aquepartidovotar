@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: ERC propone transferir íntegramente a las comunidades las competencias y el presupuesto de Cultura y Deportes; Junts plantea territorializar los fondos estatales de cultura y lengua para que los gestione el gobierno catalán, y BNG traspasar fondos y competencias del audiovisual. PSOE propone un Pacto de Estado por la Cultura y PP una nueva ley estatal de mecenazgo, manteniendo el marco estatal.
+
+id = "tecnologia_cultura-competencias-cultura"
+tema = "tecnologia_cultura"
+texto = "¿Qué nivel de gobierno debería gestionar las políticas y el presupuesto de cultura y deporte?"
+contexto = "Hoy buena parte de la política cultural y deportiva depende de ministerios estatales. Los programas difieren sobre si debe mantenerse esa gestión estatal, repartirse con las comunidades o transferirse a ellas."
+propuestas = ["erc-tecnologia_cultura-1", "erc-tecnologia_cultura-4", "junts-tecnologia_cultura-8", "bng-tecnologia_cultura-7", "psoe-tecnologia_cultura-5", "pp-tecnologia_cultura-5"]
+
+[[respuestas]]
+id = "estado"
+texto = "El Estado debe mantener la gestión y el presupuesto, con leyes y pactos estatales para todo el país."
+
+[[respuestas]]
+id = "transferir-todo"
+texto = "Las comunidades deben asumir íntegramente las competencias y el presupuesto de cultura y deporte."
+
+[[respuestas]]
+id = "fondos-territorializados"
+texto = "El Estado debe conservar sus competencias, pero entregar a las comunidades los fondos estatales para que los gestionen."

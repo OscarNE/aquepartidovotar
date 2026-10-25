@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox plantea eliminar progresivamente déficit y deuda con presupuestos de base cero. PSOE propone reducir el déficit estructural y luchar contra el fraude sin subir impuestos en general. Sumar y PNV piden reformar o flexibilizar las reglas para permitir inversión. Bildu rechaza las reglas fiscales y propone derogar la reforma del artículo 135 de la Constitución.
+
+id = "economia-reglas-fiscales-deficit"
+tema = "economia"
+texto = "¿Qué criterio debería seguir la política de déficit y deuda pública?"
+contexto = "Los partidos discrepan sobre cuánto deben limitarse el déficit y la deuda y sobre qué margen debe quedar para la inversión pública."
+propuestas = ["vox-economia-5", "psoe-economia-2", "sumar-economia-6", "pnv-economia-4", "bildu-economia-3", "bildu-economia-4"]
+
+[[respuestas]]
+id = "eliminar-deficit"
+texto = "Eliminar de forma progresiva el déficit y la deuda públicos, revisando todo el gasto"
+
+[[respuestas]]
+id = "consolidar"
+texto = "Reducir el déficit estructural sin subir impuestos en general, aumentando los ingresos con la lucha contra el fraude"
+
+[[respuestas]]
+id = "flexibilizar"
+texto = "Mantener los límites de déficit, pero con flexibilidad para la inversión pública, por ejemplo en transición ecológica"
+
+[[respuestas]]
+id = "rechazar-reglas"
+texto = "Suprimir los límites de déficit y derogar la prioridad constitucional del pago de la deuda"

@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: El PP propone que el sexo biológico ordene las categorías deportivas femeninas y Vox que se vigile que no se discrimine a mujeres frente a hombres que se autoperciban mujeres. ERC propone incluir a las personas trans en la ley contra la violencia en el deporte, una línea de inclusión.
+
+id = "lgtbi-deporte-femenino"
+tema = "lgtbi"
+texto = "¿Qué criterio debería determinar quién puede competir en las categorías deportivas femeninas?"
+contexto = "Se debate cómo encajar la participación de las personas trans con las reglas de las competiciones deportivas."
+propuestas = ["pp-lgtbi-4", "vox-lgtbi-3", "erc-lgtbi-5"]
+
+[[respuestas]]
+id = "sexo-biologico"
+texto = "El sexo biológico de cada deportista, también para las personas trans"
+
+[[respuestas]]
+id = "inclusion-trans"
+texto = "La inclusión de las personas trans, sin exigir el sexo biológico para competir"

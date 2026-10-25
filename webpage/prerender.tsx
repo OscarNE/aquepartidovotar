@@ -14,19 +14,22 @@ export async function renderSketch() {
 }
 
 type Source = { type: string; title: string; url: string; date?: string }
+// Each answer's evidence names its sources by id, in the file's `sources`.
 type QuizFile = {
   parties: { id: string; name: string; shortName: string }[]
   questions: {
     topic: string
-    answers: { evidence?: Record<string, { confidence: string; sources?: Source[] }> }[]
+    answers: { evidence?: Record<string, { confidence: string; sources?: string[] }> }[]
   }[]
+  sources: Record<string, Source>
 }
+const sourcesOf = (quiz: QuizFile, ids: string[] = []) => ids.flatMap((id) => (quiz.sources[id] ? [quiz.sources[id]] : []))
 
 // The figures the methodology states, read from the released quiz file. Build time
 // only: the landing's bundle never includes these files.
 function stats(quiz: QuizFile): TestStats {
   const evidence = quiz.questions.flatMap((q) => q.answers.flatMap((a) => Object.values(a.evidence ?? {})))
-  const dates = evidence.flatMap((e) => (e.sources ?? []).flatMap((s) => (s.date ? [s.date] : []))).sort()
+  const dates = evidence.flatMap((e) => sourcesOf(quiz, e.sources).flatMap((s) => (s.date ? [s.date] : []))).sort()
   return {
     questions: quiz.questions.length,
     parties: quiz.parties.map((p) => p.shortName),
@@ -42,7 +45,7 @@ function stats(quiz: QuizFile): TestStats {
 // how often it is cited, and each vote once, the latest first.
 function sources(programas: QuizFile, votaciones: QuizFile): SourceList {
   const cited = (quiz: QuizFile) => quiz.questions.flatMap((q) => q.answers.flatMap((a) =>
-    Object.entries(a.evidence ?? {}).flatMap(([party, e]) => (e.sources ?? []).map((source) => ({ party, source })))))
+    Object.entries(a.evidence ?? {}).flatMap(([party, e]) => sourcesOf(quiz, e.sources).map((source) => ({ party, source })))))
   const programs = new Map<string, SourceList['programs'][number]>()
   for (const { party, source } of cited(programas)) {
     if (source.type !== 'program') continue
@@ -69,8 +72,8 @@ function sources(programas: QuizFile, votaciones: QuizFile): SourceList {
 export async function renderPages() {
   const { Methodology } = await import('./Methodology')
   const { Contact, Cookies, LegalNotice, Privacy, Sources } = await import('./Pages')
-  const votaciones = (await import('../public/data/quiz-votaciones.json')).default as QuizFile
-  const programas = (await import('../public/data/quiz-programas.json')).default as QuizFile
+  const votaciones = (await import('../public/data/quiz-votaciones.json')).default as unknown as QuizFile
+  const programas = (await import('../public/data/quiz-programas.json')).default as unknown as QuizFile
   return [
     {
       dir: 'metodologia', title: 'Metodología',

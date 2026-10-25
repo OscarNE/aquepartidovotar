@@ -16,13 +16,31 @@ BOLETIN = (
 )
 
 
-def test_secciones_skip_index_and_page_marks():
+def test_secciones_skip_index_and_keep_page_marks():
     lines = si.texto_boletin(BOLETIN)
-    assert "Página 2" not in lines
+    assert lines[0] == "[Página 1]" and "[Página 2]" in lines and "Página 2" not in lines
+    # Cada bloque empieza por la página en que empieza y marca las que cruza.
     assert si.secciones(lines, "162/000091") == [
-        "Texto de la\nenmienda.\nEl Pleno ha acordado aprobar:\n1. Punto uno."
+        "[Página 1]\nTexto de la\nenmienda.\n[Página 2]\nEl Pleno ha acordado aprobar:\n"
+        "1. Punto uno."
     ]
-    assert si.secciones(lines, "162/000092") == ["Otra iniciativa."]
+    assert si.secciones(lines, "162/000092") == ["[Página 2]\nOtra iniciativa."]
+
+
+def test_secciones_drop_trailing_page_marks():
+    lines = ["[Página 1]", "162/000091", "Texto.", "[Página 2]", "162/000092", "Otro."]
+    assert si.secciones(lines, "162/000091") == ["[Página 1]\nTexto."]
+
+
+def test_pdf_boletin_is_the_bulletins_own():
+    html = (
+        "<a href='/public_oficiales/L12/CONG/BOCG/D/BOCG-12-D-148.PDF'>otro</a>"
+        '<a href="/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-117.PDF">pdf</a>'
+    )
+    assert si.pdf_boletin(html, "BOCG-15-D-117") == (
+        "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-117.PDF"
+    )
+    assert si.pdf_boletin(html, "BOCG-15-D-1") is None
 
 
 def test_parse_bocg_links():

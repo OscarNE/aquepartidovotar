@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "efectos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "respuesta": { "type": "string" },
+          "nivel": { "type": "string", "enum": ["explicita", "deducida", "no_consta"] },
+          "valor": { "type": "integer", "minimum": -2, "maximum": 2 },
+          "cita": { "type": "string" },
+          "pagina": { "type": "integer", "minimum": 1 },
+          "razon": { "type": "string" }
+        },
+        "required": ["respuesta", "nivel", "valor", "cita", "pagina", "razon"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["efectos"],
+  "additionalProperties": false
+}

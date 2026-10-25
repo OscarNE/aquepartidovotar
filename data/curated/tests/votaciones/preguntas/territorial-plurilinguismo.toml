@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Captura la división sobre la ley de plurilingüismo ante las instituciones del Estado: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí, mientras PP y Vox votaron no.
+
+id = "territorial-plurilinguismo"
+tema = "territorial"
+texto = "¿Qué uso deben tener las lenguas cooficiales (catalán, gallego, euskera y otras) ante las instituciones del Estado?"
+contexto = "El Congreso votó en diciembre de 2025 tramitar una ley orgánica sobre plurilingüismo y derechos lingüísticos ante las instituciones del Estado. PP y Vox votaron en contra; el resto de grupos, a favor. La pregunta se refiere solo a instituciones estatales, no autonómicas."
+votaciones = ["leg15-s152-20251209-v003"]
+
+[[respuestas]]
+id = "derecho-general"
+texto = "Cualquier ciudadano debería poder usar la lengua cooficial que elija ante todas las instituciones del Estado."
+
+[[respuestas]]
+id = "ambitos-concretos"
+texto = "Las lenguas cooficiales deberían usarse solo en algunas instituciones estatales, como el Congreso."
+
+[[respuestas]]
+id = "solo-castellano"
+texto = "Las instituciones del Estado deberían funcionar solo en castellano, y las lenguas cooficiales, en las autonómicas."

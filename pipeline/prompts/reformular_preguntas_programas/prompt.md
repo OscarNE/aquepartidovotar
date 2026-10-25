@@ -16,8 +16,9 @@ en una frase, qué has cambiado y por qué.
 - Corrige exactamente los problemas señalados, sin cambiar el asunto de la pregunta.
 - La pregunta y el contexto no pueden dar por buena ninguna postura: si la original
   partía de una premisa discutible, formúlala como pregunta abierta.
-- Entre 3 y 5 respuestas mutuamente excluyentes que cubran el abanico de posturas que
-  aparecen en las propuestas, con la misma extensión y el mismo tono, sin opciones
+- Entre 3 y 5 respuestas, o tantas como posturas distintas aparezcan en las propuestas
+  si son menos (como mínimo 2), mutuamente excluyentes, que cubran esas posturas (no
+  añadas respuestas que no correspondan a ninguna), con la misma extensión y el mismo tono, sin opciones
   vacías ("no tengo opinión") y sin cambiar de eje en mitad de la lista. Cada
   respuesta tiene que ser una postura claramente distinta de las demás: si dos se
   confunden, fusiónalas o sepáralas con una diferencia concreta.

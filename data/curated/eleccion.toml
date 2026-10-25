@@ -1,0 +1,9 @@
+# La elección para la que se preparan los tests y las páginas de tema (aqpv release).
+# `id` es el slug de sus URLs de archivo (/<id>/temas/<tema>) y de su carpeta en
+# public/data/<id>/. Al pasar a otra elección se cambia este fichero: la carpeta de la
+# anterior se queda congelada como archivo y public/data/elecciones.json la sigue
+# listando. Las fuentes de cada test (qué programas, qué legislatura) las dice el
+# test.toml de cada test, no este fichero.
+id = "generales-2026"
+nombre = "Elecciones generales del 29 de noviembre de 2026"
+fecha = "2026-11-29"

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sumar defiende una Seguridad Social como función del Estado, con caja única. Bildu y PNV piden transferir la gestión del régimen económico, y el PNV lo plantea dentro de su carácter unitario y del principio de solidaridad. Junts y BNG piden transferir las competencias de Seguridad Social y pensiones a Cataluña y a Galicia.
+
+id = "pensiones-competencias-territorio"
+tema = "pensiones"
+texto = "¿Qué administración debería encargarse de la Seguridad Social y las pensiones?"
+contexto = "Hoy la Seguridad Social tiene una caja y una regulación estatales. Algunos partidos proponen transferir parte de su gestión a determinadas comunidades; otros defienden mantenerla como un sistema único."
+propuestas = ["bildu-pensiones-4", "pnv-pensiones-1", "junts-pensiones-4", "bng-pensiones-1", "sumar-pensiones-2"]
+
+[[respuestas]]
+id = "estatal"
+texto = "El Estado, con una caja y una regulación únicas para todo el país"
+
+[[respuestas]]
+id = "transferir-regimen"
+texto = "Las comunidades que lo pidan gestionarían la caja y el pago, con normas comunes"
+
+[[respuestas]]
+id = "transferir-total"
+texto = "Las comunidades que lo pidan tendrían todas las competencias, incluida la regulación"

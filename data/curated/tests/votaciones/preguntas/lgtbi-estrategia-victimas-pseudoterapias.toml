@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Por qué: En la estrategia estatal, PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG votaron sí, PNV se abstuvo y PP y Vox votaron no. En la reforma penal votaron sí todos esos partidos y PNV, el PP se abstuvo y Vox votó no, lo que separa apoyar ambas medidas, solo la penal o ninguna.
+
+id = "lgtbi-estrategia-victimas-pseudoterapias"
+tema = "lgtbi"
+texto = "¿Qué debería hacer el Estado ante las llamadas terapias de conversión, dirigidas a cambiar la orientación sexual o la identidad de género de una persona?"
+contexto = "El Congreso votó una reforma del Código Penal sobre estas prácticas y, aparte, una moción que pedía al Gobierno una estrategia estatal con prevención, asistencia y reparación a las víctimas, protocolos, control de entidades con fondos públicos y prohibición de su promoción."
+votaciones = ["leg15-s191-20260625-v015", "leg15-s191-20260625-v021"]
+
+[[respuestas]]
+id = "penal-y-estrategia"
+texto = "Castigarlas en el Código Penal y aprobar además una estrategia estatal de prevención y apoyo a las víctimas."
+
+[[respuestas]]
+id = "solo-penal"
+texto = "Castigarlas en el Código Penal, sin aprobar además una estrategia estatal específica."
+
+[[respuestas]]
+id = "sin-medidas-especificas"
+texto = "No crear medidas específicas contra ellas, ni penales ni de estrategia estatal."

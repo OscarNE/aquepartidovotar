@@ -1,0 +1,342 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026)."
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023."
+    }
+  },
+  "topics": [
+    {
+      "id": "economia",
+      "name": "Economía y fiscalidad",
+      "description": "Impuestos, gasto público, déficit, regulación de mercados, empresas",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "trabajo",
+      "name": "Trabajo",
+      "description": "Salario mínimo, reforma laboral, jornada, sindicatos, autónomos",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "pensiones",
+      "name": "Pensiones y Seguridad Social",
+      "description": "Sistema de pensiones, revalorización, cotizaciones",
+      "questions": {
+        "votaciones": 3,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "vivienda",
+      "name": "Vivienda",
+      "description": "Alquiler, precios, vivienda pública, desahucios, okupación",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "sanidad",
+      "name": "Sanidad",
+      "description": "Sistema sanitario, sanidad pública/privada, salud mental, farmacia",
+      "questions": {
+        "votaciones": 2,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "educacion",
+      "name": "Educación",
+      "description": "Sistema educativo, universidades, becas, concertada",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "territorial",
+      "name": "Modelo territorial",
+      "description": "Autonomías, financiación autonómica, Cataluña, País Vasco, amnistía, lenguas cooficiales",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "inmigracion",
+      "name": "Inmigración",
+      "description": "Fronteras, regularización, asilo, menores no acompañados",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "igualdad",
+      "name": "Igualdad y feminismo",
+      "description": "Violencia de género, paridad, brecha salarial",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "lgtbi",
+      "name": "Derechos LGTBI",
+      "description": "Ley trans, matrimonio, discriminación",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "bioetica",
+      "name": "Bioética",
+      "description": "Aborto, eutanasia, gestación subrogada",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "memoria",
+      "name": "Memoria histórica",
+      "description": "Memoria democrática, franquismo, víctimas",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "seguridad_justicia",
+      "name": "Seguridad y justicia",
+      "description": "Código Penal, policía, poder judicial, CGPJ, terrorismo",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "medio_ambiente",
+      "name": "Medio ambiente y energía",
+      "description": "Clima, renovables, nuclear, agua, transición energética",
+      "questions": {
+        "votaciones": 3,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "rural",
+      "name": "Mundo rural y agricultura",
+      "description": "Agricultura, ganadería, pesca, despoblación, caza",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "ue_exterior",
+      "name": "UE y política exterior",
+      "description": "Unión Europea, relaciones internacionales, Israel/Palestina, Ucrania, Sáhara",
+      "questions": {
+        "votaciones": 3,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "defensa",
+      "name": "Defensa",
+      "description": "Gasto militar, OTAN, Fuerzas Armadas",
+      "questions": {
+        "votaciones": 2,
+        "programas": 3
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "institucional",
+      "name": "Instituciones y democracia",
+      "description": "Corrupción, transparencia, monarquía, ley electoral, RTVE, reglamento del Congreso",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "social",
+      "name": "Servicios sociales",
+      "description": "Dependencia, ingreso mínimo vital, infancia, discapacidad",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    },
+    {
+      "id": "tecnologia_cultura",
+      "name": "Tecnología y cultura",
+      "description": "Digital, IA, cultura, medios, deporte",
+      "questions": {
+        "votaciones": 2,
+        "programas": 2
+      },
+      "page": true,
+      "indexable": true,
+      "updated": "2026-10-25",
+      "intro": true
+    }
+  ]
+}

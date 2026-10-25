@@ -6,22 +6,29 @@ todas sus votaciones, para no repetir el texto en cada una.
 
 Entrada: data/clean/congreso/votaciones + data/clean/iniciativas/*.
 Salida: data/proposals/puntos_iniciativas.jsonl.
+
+``texto_votado`` tiene que ser una cita literal del texto recibido: la entrega la
+comprueba con ``aqpv.citas`` y, si aparece varias veces, pide al modelo que diga cuál
+se votó (``ocurrencia``). Con eso la web enlaza la cita a su página del boletín.
 """
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import polars as pl
 
-from aqpv import llm
+from aqpv import citas, llm
 from aqpv.paths import CLEAN
 from aqpv.stages.temas_votaciones import load_temas
 
 MAX_TEXTO = 40_000  # caracteres; los boletines con muchas enmiendas se recortan
+MAX_ERRORES = 6_000  # caracteres de errores de citas por iniciativa en cada respuesta
 
 
-def items() -> list[tuple[str, dict]]:
-    votaciones = pl.read_parquet(CLEAN / "congreso" / "votaciones.parquet")
-    d = CLEAN / "iniciativas"
+def items(clean: Path = CLEAN) -> list[tuple[str, dict]]:
+    votaciones = pl.read_parquet(clean / "congreso" / "votaciones.parquet")
+    d = clean / "iniciativas"
     enlaces = pl.read_parquet(d / "votacion_iniciativa.parquet").drop_nulls("iniciativa")
     inis = {
         r["iniciativa"]: r for r in pl.read_parquet(d / "iniciativas.parquet").iter_rows(named=True)
@@ -71,9 +78,30 @@ def validar(temas_validos: set[str]):
             faltan, sobran = sorted(enviadas - set(devueltas)), sorted(set(devueltas) - enviadas)
             return f"votaciones distintas de las enviadas (faltan {faltan}, sobran {sobran})"
         fuera = sorted({t for v in salida["votaciones"] for t in v["temas"]} - temas_validos)
-        return f"temas fuera de la taxonomía: {fuera}" if fuera else None
+        if fuera:
+            return f"temas fuera de la taxonomía: {fuera}"
+        return errores_citas(entrada["texto"], salida["votaciones"])
 
     return validate
+
+
+def errores_citas(texto: str, votaciones: list[dict]) -> str | None:
+    """Los errores de las citas, enteros y hasta MAX_ERRORES caracteres: los que no
+    caben se anuncian, y salen en la siguiente entrega."""
+    errores = [
+        f"{v['votacion']}: texto_votado: {e}"
+        for v in votaciones
+        if (e := citas.revisar(texto, v["texto_votado"], v.get("ocurrencia")))
+    ]
+    out, largo = [], 0
+    for e in errores:
+        if out and largo + len(e) > MAX_ERRORES:
+            out.append(f"(y {len(errores) - len(out)} votaciones más con la cita mal: "
+                       "corrige estas y te las diré al volver a entregar)")  # fmt: skip
+            break
+        out.append(e)
+        largo += len(e)
+    return "\n".join(out) or None
 
 
 def run(model: str, limit: int | None, jobs: int, batch_size: int) -> int:

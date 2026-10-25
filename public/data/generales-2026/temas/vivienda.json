@@ -1,0 +1,2519 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "vivienda",
+    "name": "Vivienda",
+    "description": "Alquiler, precios, vivienda pública, desahucios, okupación"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "vivienda-ocupacion-desalojo",
+          "level": 10,
+          "prompt": "Cuando una vivienda es ocupada sin permiso del propietario, ¿qué debería hacer la ley?",
+          "context": "Las posturas difieren en si hace falta una nueva ley y en si esta debe fijar un plazo muy corto para recuperar la vivienda.",
+          "answers": [
+            {
+              "id": "desalojo-24-48h",
+              "label": "Aprobar medidas que permitan expulsar a los ocupantes en un plazo de 24-48 horas.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ley-urgente-sin-plazo",
+              "label": "Aprobar una ley con medidas urgentes contra la ocupación, sin fijar ese plazo de 24-48 horas.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-regulacion",
+              "label": "No aprobar nuevas medidas contra la ocupación y mantener la regulación actual.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v016",
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s099-20250318-v001"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "vivienda-regulacion-alquiler",
+          "level": 30,
+          "prompt": "¿Hasta dónde debería intervenir la ley en los precios y las condiciones de los alquileres?",
+          "context": "Más regulación protege más al inquilino frente a subidas y a contratos cortos. Pero puede hacer que algunos propietarios dejen de alquilar o se pasen a otras modalidades.",
+          "answers": [
+            {
+              "id": "rebaja-obligatoria",
+              "label": "Rebajar por ley el precio de todos los alquileres y hacer los contratos indefinidos.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v008",
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ampliar-regulacion",
+              "label": "Extender los límites actuales a los alquileres de temporada y por habitaciones.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v004",
+                    "congreso:leg15-s034-20240409-v005",
+                    "congreso:leg15-s118-20250612-v012",
+                    "congreso:leg15-s136-20251008-v094"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-regulacion",
+              "label": "Mantener la regulación actual del alquiler sin ampliarla ni reducirla.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016",
+                    "congreso:leg15-s175-20260428-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016",
+                    "congreso:leg15-s136-20251008-v094",
+                    "congreso:leg15-s197-20260915-v002"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016",
+                    "congreso:leg15-s136-20251008-v094",
+                    "congreso:leg15-s197-20260915-v002"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016",
+                    "congreso:leg15-s136-20251008-v094",
+                    "congreso:leg15-s197-20260915-v002"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016",
+                    "congreso:leg15-s136-20251008-v094",
+                    "congreso:leg15-s197-20260915-v002"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016",
+                    "congreso:leg15-s197-20260915-v002"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016",
+                    "congreso:leg15-s136-20251008-v094",
+                    "congreso:leg15-s197-20260915-v002"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "menos-regulacion",
+              "label": "Reducir la regulación y dejar que propietario e inquilino pacten libremente.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s132-20250917-v016"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "vivienda-oferta-fiscalidad",
+          "level": 50,
+          "prompt": "¿Qué tipo de medida debería priorizarse para mejorar el acceso a la vivienda?",
+          "context": "En el Congreso se han votado propuestas de distinto tipo sobre vivienda: unas se centran en agilizar los trámites para construir, otras en gravar la tenencia de varias viviendas y otras en incorporar viviendas de grandes propietarios al parque público.",
+          "answers": [
+            {
+              "id": "agilizar-licencias",
+              "label": "Agilizar los trámites y licencias para que se pueda construir más vivienda.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s161-20260218-v005",
+                    "congreso:leg15-s173-20260421-v001",
+                    "congreso:leg15-s180-20260520-v007",
+                    "congreso:leg15-s180-20260520-v009"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "impuesto-acumulacion",
+              "label": "Crear un impuesto específico para quienes acumulan varias viviendas.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v090"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "uso-publico-viviendas",
+              "label": "Incorporar al parque público el uso de viviendas de grandes propietarios.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s198-20260916-v004",
+                    "congreso:leg15-s198-20260916-v005"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "vivienda-control-alquileres",
+          "level": 10,
+          "prompt": "¿Qué debería hacer el Estado respecto a los precios de los alquileres?",
+          "context": "Hay quien sostiene que fijar límites a los precios abarata el alquiler y quien sostiene que reduce la oferta disponible. También se debate si el Estado debe actuar sobre los precios, sobre la oferta de vivienda o no intervenir.",
+          "answers": [
+            {
+              "id": "topes-obligatorios",
+              "label": "Establecer topes de precio en todas las zonas del país que cumplan criterios objetivos de mercado tensionado.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-vivienda-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-vivienda-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-vivienda-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-vivienda-1"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-vivienda-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-vivienda-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-vivienda-2"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "topes-autonomicos",
+              "label": "Permitir que cada comunidad autónoma decida si pone topes de precio al alquiler en su territorio.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-vivienda-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-vivienda-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-vivienda-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-vivienda-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-vivienda-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-vivienda-2"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "incentivos-fiscales",
+              "label": "No poner topes, y dar ventajas fiscales a quien alquile por debajo de un precio de referencia.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-vivienda-9"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-vivienda-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-10"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-vivienda-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-vivienda-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-vivienda-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-vivienda-4"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-vivienda-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mas-oferta-publica",
+              "label": "No poner topes, y ampliar la oferta con más vivienda pública de alquiler y suelo público.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-1",
+                    "programa:psoe-vivienda-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-vivienda-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-vivienda-1",
+                    "programa:sumar-vivienda-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-3",
+                    "programa:erc-vivienda-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-1",
+                    "programa:junts-vivienda-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-vivienda-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-vivienda-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-1",
+                    "programa:bng-vivienda-2",
+                    "programa:bng-vivienda-3",
+                    "programa:bng-vivienda-6"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mercado-libre",
+              "label": "No poner topes ni incentivos de precio, y retirar la regulación vigente para que los fije el mercado.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-vivienda-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-7",
+                    "programa:vox-vivienda-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-vivienda-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-1"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-vivienda-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-vivienda-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-vivienda-4"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-vivienda-1"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "vivienda-ayudas-compra",
+          "level": 30,
+          "prompt": "¿Cómo debería apoyar el Estado el acceso a la primera vivienda, si debe hacerlo?",
+          "context": "Los programas electorales plantean distintas vías para facilitar el acceso a la primera vivienda: ayudas económicas o fiscales a quien compra, o actuaciones sobre la oferta de vivienda pública.",
+          "answers": [
+            {
+              "id": "ayudas-jovenes",
+              "label": "Ayudas dirigidas a jóvenes, como avales públicos para la hipoteca o incentivos al ahorro previo",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-5",
+                    "programa:psoe-vivienda-6"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-vivienda-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-8"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "rebaja-impuestos",
+              "label": "Rebajas fiscales en la compra de la vivienda habitual para cualquier comprador",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-9"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-vivienda-6"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-11",
+                    "programa:vox-vivienda-5",
+                    "programa:vox-vivienda-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-vivienda-1",
+                    "programa:sumar-vivienda-10"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-vivienda-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-vivienda-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-vivienda-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "vivienda-publica",
+              "label": "Más vivienda pública de alquiler, en lugar de ayudas a la compra",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-2",
+                    "programa:pp-vivienda-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-1",
+                    "programa:psoe-vivienda-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-vivienda-10",
+                    "programa:vox-vivienda-11",
+                    "programa:vox-vivienda-5",
+                    "programa:vox-vivienda-7",
+                    "programa:vox-vivienda-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-vivienda-1",
+                    "programa:sumar-vivienda-7",
+                    "programa:sumar-vivienda-8"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-3",
+                    "programa:erc-vivienda-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-1",
+                    "programa:junts-vivienda-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-vivienda-1",
+                    "programa:pnv-vivienda-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-1",
+                    "programa:bng-vivienda-2",
+                    "programa:bng-vivienda-3"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "vivienda-parque-publico",
+          "level": 50,
+          "prompt": "¿Qué medida debería ser la principal para aumentar la oferta de vivienda asequible?",
+          "context": "La oferta de vivienda asequible puede ampliarse con distintos instrumentos, que implican de forma diferente a las administraciones públicas, a los propietarios y a los promotores privados.",
+          "answers": [
+            {
+              "id": "promocion-publica",
+              "label": "Que las administraciones promuevan directamente vivienda de alquiler con inversión y suelo públicos.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-vivienda-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-vivienda-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-3",
+                    "programa:erc-vivienda-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-1",
+                    "programa:junts-vivienda-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-vivienda-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-1",
+                    "programa:bng-vivienda-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reserva-obligatoria",
+              "label": "Que la norma obligue a reservar un porcentaje de las nuevas promociones para vivienda protegida.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-vivienda-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-vivienda-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "liberar-suelo",
+              "label": "Que se libere más suelo y se dé más seguridad jurídica al urbanismo para que construya el sector privado.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-vivienda-1",
+                    "programa:sumar-vivienda-10"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-vivienda-3"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-vivienda-6"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "incentivos-alquiler",
+              "label": "Que se den beneficios fiscales a los propietarios para que pongan en alquiler las viviendas vacías.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-10"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-vivienda-10"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-vivienda-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-vivienda-1",
+                    "programa:pnv-vivienda-4"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-5"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s034-20240409-v004": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Euskal Herria Bildu, relativa a las medidas para asegurar el derecho efectivo a la vivienda. — Punto 2.1",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000167",
+      "date": "2024-04-09",
+      "meaning": "Pide regular los alquileres de temporada para que queden sujetos a las mismas obligaciones y regulaciones que los de vivienda habitual.",
+      "quote": "2.1 Regular, mediante las modificaciones legislativas oportunas y ofreciendo las garantías jurídicas necesarias a las instituciones competentes para ello, los alquileres de temporada",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-111.PDF#page=22:~:text=2.1%20Regular%2C%20mediante%20las,los%20alquileres%20de%20temporada",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s034-20240409-v005": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Euskal Herria Bildu, relativa a las medidas para asegurar el derecho efectivo a la vivienda. — Punto 2.2",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000167",
+      "date": "2024-04-09",
+      "meaning": "Pide regular los alquileres por habitaciones para que la suma de rentas no supere el precio máximo del alquiler de la vivienda completa.",
+      "quote": "2.2 Regular, mediante las modificaciones legislativas oportunas y ofreciendo las garantías jurídicas necesarias a las instituciones competentes para ello, los contratos de arrendamiento por habitaciones",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-111.PDF#page=22:~:text=2.2%20Regular%2C%20mediante%20las,de%20arrendamiento%20por%20habitaciones",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s093-20250219-v008": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), sobre la política del Gobierno para garantizar el derecho a la vivienda. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000076",
+      "date": "2025-02-19",
+      "meaning": "Hacer indefinida por ley la duración de los contratos de alquiler de vivienda.",
+      "quote": "4. Modificar la duración legal de los contratos de arrendamiento de vivienda pasando de cinco o siete años a indefinidos.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-291.PDF#page=7:~:text=4.%20Modificar%20la%20duraci%C3%B3n,siete%20a%C3%B1os%20a%20indefinidos.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no"
+      }
+    },
+    "congreso:leg15-s093-20250219-v016": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el fracaso de la política del Gobierno en materia de vivienda. — Punto 6.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000078",
+      "date": "2025-02-19",
+      "meaning": "Apoya luchar contra la ocupación ilegal y la inquiocupación, permitiendo expulsar a los ocupantes en 24-48 horas.",
+      "quote": "Luchar contra la ocupación ilegal de viviendas y el nuevo fenómeno de la inquiocupación, haciendo que las personas que ocupan ilegalmente una vivienda puedan ser expulsadas en un plazo de 24-48 horas.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-291.PDF#page=15:~:text=Luchar%20contra%20la%20ocupaci%C3%B3n,plazo%20de%2024%2D48%20horas.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "yes"
+      }
+    },
+    "congreso:leg15-s099-20250318-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Junts per Catalunya, de medidas urgentes para hacer frente a la ocupación ilegal de inmuebles (Orgánica).",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion099/20250318/Votacion001/VOT_20250318201321.json",
+      "date": "2025-03-18",
+      "meaning": "Votar sí supone apoyar que se tramite una ley con medidas urgentes para hacer frente a la ocupación ilegal de inmuebles.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s118-20250612-v012": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre las medidas que el Gobierno tiene previsto adoptar para hacer frente a la emergencia social derivada de la imposibilidad de acceder a una vivienda y del incremento descontrolado de la adquisición de inmuebles con fines especulativos.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000105",
+      "date": "2025-06-12",
+      "meaning": "Se insta al Gobierno a impulsar la ley de alquileres de temporada, crear un impuesto a la acumulación de viviendas, derogar beneficios de las SOCIMI, rebajar el IVA a jóvenes y aplicar el 21 % a alquileres turísticos, entre otras medidas.",
+      "quote": "1. Impulsar políticamente el avance de la tramitación de la Proposición de ley para la regulación de contratos de alquiler temporal y alquiler de habitaciones (122/136) para conseguir su aprobación en el Congreso de los Diputados antes de que finalice el actual período de sesiones.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-360.PDF#page=14:~:text=1.%20Impulsar%20pol%C3%ADticamente%20el,actual%20per%C3%ADodo%20de%20sesiones.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s132-20250917-v016": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de emergencia que atraviesa la vivienda en España y la falta de respuesta del Gobierno. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000118",
+      "date": "2025-09-17",
+      "meaning": "Instar al Gobierno a derogar la Ley de Vivienda de 2023, calificada de intervencionista.",
+      "quote": "1. Derogar la Ley de Vivienda de 2023, una ley intervencionista que está provocando inseguridad jurídica, subida de precios, reducción de la oferta y un incremento de la ocupación e inquiocupación.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-398.PDF#page=21:~:text=1.%20Derogar%20la%20Ley,la%20ocupaci%C3%B3n%20e%20inquiocupaci%C3%B3n.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s136-20251008-v090": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Republicano, de medidas fiscales, regulatorias y de adquisición pública para asegurar el derecho a la vivienda. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000580",
+      "date": "2025-10-08",
+      "meaning": "Iniciar la tramitación de un impuesto sobre la acumulación de viviendas a partir del tercer inmueble, con la recaudación destinada a las comunidades autónomas.",
+      "quote": "2. Iniciar el trámite legislativo para el establecimiento de un impuesto sobre la acumulación de viviendas, aplicable a partir del tercer inmueble",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-399.PDF#page=31:~:text=2.%20Iniciar%20el%20tr%C3%A1mite,partir%20del%20tercer%20inmueble",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s136-20251008-v094": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Republicano, de medidas fiscales, regulatorias y de adquisición pública para asegurar el derecho a la vivienda. — Punto 6.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000580",
+      "date": "2025-10-08",
+      "meaning": "Extender los topes de precio del alquiler de zonas tensionadas a los alquileres temporales y de habitaciones.",
+      "quote": "6. Extender inmediatamente, dada la situación de extraordinaria y urgente necesidad, los topes a los precios de alquiler vigentes en las zonas de mercado residencial tensionado a los arrendamientos temporales y de habitaciones",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-399.PDF#page=31:~:text=6.%20Extender%20inmediatamente%2C%20dada,temporales%20y%20de%20habitaciones",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s161-20260218-v005": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el evidente fracaso de las políticas en materia de vivienda de este Gobierno. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000150",
+      "date": "2026-02-18",
+      "meaning": "Se insta al Gobierno a generar condiciones para iniciar la construcción de un millón de viviendas en cuatro años entre el sector público y el privado.",
+      "quote": "1. Generar las condiciones favorables en el mercado para que, entre el sector público y privado, se pueda iniciar la construcción de un millón de viviendas en España en los próximos cuatro años, situadas en las zonas de mayor demanda, y así eliminar el déficit de viviendas acumulado.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-484.PDF#page=17:~:text=1.%20Generar%20las%20condiciones%20favorables%20en%20el%20mercado%20para%20que%2C%20entre%20el%20sector%20p%C3%BAblico%20y%20privado%2C,a%C3%B1os%2C%20situadas%20en%20las%20zonas%20de%20mayor%20demanda%2C%20y%20as%C3%AD%20eliminar%20el%20d%C3%A9ficit%20de%20viviendas%20acumulado.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s173-20260421-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de medidas administrativas y procesales para la seguridad jurídica de la ordenación territorial y urbanística, el impulso del desarrollo urbano y la vivienda.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion173/20260421/Votacion001/VOT_20260421201008.json",
+      "date": "2026-04-21",
+      "meaning": "Permitir que el Congreso debata la proposición de ley del PP con medidas administrativas y procesales para agilizar la ordenación territorial, el urbanismo y el desarrollo de vivienda.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s175-20260428-v003": {
+      "type": "vote",
+      "title": "Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion175/20260428/Votacion003/VOT_20260428200330.json",
+      "date": "2026-04-28",
+      "meaning": "Votar sí implica convalidar el Real Decreto-ley que establece medidas en materia de alquiler ante las consecuencias económicas y sociales de la guerra de Irán.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s180-20260520-v007": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de vivienda de este Gobierno. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000171",
+      "date": "2026-05-20",
+      "meaning": "Pide reorientar por completo la política de vivienda del Gobierno para aumentar la oferta, dar seguridad jurídica y reducir burocracia.",
+      "quote": "1. Reorientar por completo su política en materia de vivienda, con medidas enfocadas a aumentar la oferta de vivienda, garantizar la seguridad jurídica y reducir la burocracia asfixiante, procediendo a evitar medidas propagandísticas vacías que consumen recursos públicos sin que tengan retorno en soluciones para el problema de la vivienda.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-538.PDF#page=17:~:text=1.%20Reorientar%20por%20completo,problema%20de%20la%20vivienda.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s180-20260520-v009": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de vivienda de este Gobierno. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000171",
+      "date": "2026-05-20",
+      "meaning": "Pide aplicar el silencio administrativo positivo si no se responde a licencias e informes sectoriales en plazo.",
+      "quote": "3. Dar respuesta a la necesidad de oferta de vivienda mediante la aplicación del silencio administrativo positivo en caso de no respuesta a las licencias e informes sectoriales en el plazo establecido.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-538.PDF#page=18:~:text=3.%20Dar%20respuesta%20a,en%20el%20plazo%20establecido.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s197-20260915-v002": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, para la modificación de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion197/20260915/Votacion002/VOT_20260915204523.json",
+      "date": "2026-09-15",
+      "meaning": "Apoyar que se tramite la propuesta de SUMAR para modificar la Ley 12/2023 del derecho a la vivienda.",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s198-20260916-v003": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno sobre el encarecimiento de la vida. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000187",
+      "date": "2026-09-16",
+      "meaning": "Se insta al Gobierno a rebajar por ley un 40 % todos los alquileres respecto a los precios actuales.",
+      "quote": "1. Rebajar la cuantía de todos los alquileres un 40 % con respecto a los precios actuales por ley.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-590.PDF#page=32:~:text=1.%20Rebajar%20la%20cuant%C3%ADa,precios%20actuales%20por%20ley.",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "abstain",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s198-20260916-v004": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno sobre el encarecimiento de la vida. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000187",
+      "date": "2026-09-16",
+      "meaning": "Se insta al Gobierno a expropiar el uso de las viviendas turísticas ilegales para el parque público de vivienda.",
+      "quote": "2. Proceder a la expropiación del uso de las viviendas turísticas ilegales para su incorporación al parque público de vivienda",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-590.PDF#page=32:~:text=2.%20Proceder%20a%20la,parque%20p%C3%BAblico%20de%20vivienda",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "abstain",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s198-20260916-v005": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno sobre el encarecimiento de la vida. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000187",
+      "date": "2026-09-16",
+      "meaning": "Se insta al Gobierno a expropiar el uso de las 650.000 viviendas de grandes propietarios para el parque público de vivienda.",
+      "quote": "3. Proceder a la expropiación del uso de las 650.000 viviendas en manos de grandes propietarios para su incorporación al parque público de vivienda.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-590.PDF#page=32:~:text=3.%20Proceder%20a%20la,parque%20p%C3%BAblico%20de%20vivienda.",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "abstain",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "programa:bildu-vivienda-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 4",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=4",
+      "quote": "Recuperar, de manera indefinida, la prórroga automática de los contratos de alquiler en caso de renovación, manteniendo condiciones y cuantías de renta.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=4:~:text=Recuperar%2C%20de%20manera%20indefinida%2C,y%20cuant%C3%ADas%20de%20renta."
+    },
+    "programa:bng-vivienda-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
+      "quote": "Aumentar o investimento destinado á vivenda até alcanzar os 250 euros por habitante.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Aumentar%20o%20investimento%20destinado,250%20euros%20por%20habitante."
+    },
+    "programa:bng-vivienda-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
+      "quote": "transferir de forma gratuíta as vivendas, solos e promocións da SAREB, de forma que permitan aumentar a oferta de parque público de vivenda do IGVS",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=transferir%20de%20forma%20gratu%C3%ADta,de%20vivenda%20do%20IGVS"
+    },
+    "programa:bng-vivienda-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
+      "quote": "Incrementar as reservas mínimas de solo de vivenda protexida, especialmente para actuacións de renovación e rexeneración urbanas.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Incrementar%20as%20reservas%20m%C3%ADnimas,renovaci%C3%B3n%20e%20rexeneraci%C3%B3n%20urbanas."
+    },
+    "programa:bng-vivienda-5": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
+      "quote": "Ampliar os criterios de recargo do IBI de forma que promovan unha maior mobilización da vivenda baleira.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Ampliar%20os%20criterios%20de,mobilizaci%C3%B3n%20da%20vivenda%20baleira."
+    },
+    "programa:bng-vivienda-6": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
+      "quote": "Evitar a degradación, o alleamento e a privatización do patrimonio público do solo e da vivenda, nomeadamente de entidades estatais como AdIF, INVIEd ou Portos do Estado",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Evitar%20a%20degradaci%C3%B3n%2C%20o,ou%20Portos%20do%20Estado"
+    },
+    "programa:bng-vivienda-7": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 16",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16",
+      "quote": "Modificar os criterios do bono xove de vivenda, para adecualo á realidade dos pisos compartidos.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16:~:text=Modificar%20os%20criterios%20do,realidade%20dos%20pisos%20compartidos."
+    },
+    "programa:erc-vivienda-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 114",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114",
+      "quote": "puguin regular íntegrament els contractes d’arrendaments urbans, incloent la regulació dels preus de lloguer, la durada dels contractes i les seves pròrrogues",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114:~:text=puguin%20regular%20%C3%ADntegrament%20els,i%20les%20seves%20pr%C3%B2rrogues"
+    },
+    "programa:erc-vivienda-3": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 114",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114",
+      "quote": "Incrementar el parc d’habitatge existent sotmès a algun tipus de protecció pública",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114"
+    },
+    "programa:erc-vivienda-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 115",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115",
+      "quote": "Proposició de llei de per a recuperar els pisos de la Sareb.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115:~:text=Proposici%C3%B3%20de%20llei%20de,pisos%20de%20la%20Sareb."
+    },
+    "programa:erc-vivienda-5": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 115",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115",
+      "quote": "Restablir la deducció en l’IRPF de les rendes de lloguer de l’habitatge habitual als arrendataris",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115"
+    },
+    "programa:junts-vivienda-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 94",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=94",
+      "quote": "augmentar progressivament els fons estatals destinats a polítiques d’habitatge, per a situar-los en la mitjana europea, del 0,6 % del PIB",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=94:~:text=augmentar%20progressivament%20els%20fons,0%2C6%20%25%20del%20PIB"
+    },
+    "programa:junts-vivienda-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 95",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95",
+      "quote": "Exigir la transmissió a la Generalitat i als ajuntaments del 30% dels pisos buits que la SAREB té a Catalunya",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95:~:text=Exigir%20la%20transmissi%C3%B3%20a,SAREB%20t%C3%A9%20a%20Catalunya"
+    },
+    "programa:junts-vivienda-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 96",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=96",
+      "quote": "Impulsar un canvi en profunditat de la Llei d’Arrendaments Urbans (LAU)",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=96"
+    },
+    "programa:junts-vivienda-7": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 95",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95",
+      "quote": "Limitar les reduccions dels rendiments del lloguer a l’IRPF quan els lloguers es trobin per sota de l'Índex de Referència de Preus del Lloguer",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95:~:text=Limitar%20les%20reduccions%20dels,de%20Preus%20del%20Lloguer"
+    },
+    "programa:junts-vivienda-8": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 98",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=98",
+      "quote": "Transformar el “Bono Joven” en una veritable renda per a l’emancipació́ juvenil",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=98"
+    },
+    "programa:pnv-vivienda-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 45",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45",
+      "quote": "Abogamos por políticas que fomenten el alquiler y la promoción de vivienda pública sufi ciente para hacer frente a esta realidad",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45:~:text=Abogamos%20por%20pol%C3%ADticas%20que,frente%20a%20esta%20realidad"
+    },
+    "programa:pnv-vivienda-2": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 45",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45",
+      "quote": "Pero no podemos compartir las propuestas que erosionen nuestro autogobierno y menoscaben al Parlamento Vasco",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45:~:text=Pero%20no%20podemos%20compartir,menoscaben%20al%20Parlamento%20Vasco"
+    },
+    "programa:pnv-vivienda-3": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 46",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46",
+      "quote": "EAJ-PNV se compromete igualmente a seguir impulsando acuerdos como el logrado para la ciudad de Donostia con los terrenos de Loiola, donde se construirán cientos de viviendas.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46:~:text=EAJ%2DPNV%20se%20compromete%20igualmente,construir%C3%A1n%20cientos%20de%20viviendas."
+    },
+    "programa:pnv-vivienda-4": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 46",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46",
+      "quote": "Y abogaremos por un equilibrio entre arrendatario y arrendador que asegure los derechos de ambas partes.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46:~:text=Y%20abogaremos%20por%20un,derechos%20de%20ambas%20partes."
+    },
+    "programa:pp-vivienda-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
+      "quote": "Derogaremos la ley de vivienda, que ha generado inseguridad jurídica y no resuelve ninguno de los problemas de fondo del mercado de la vivienda.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=Derogaremos%20la%20ley%20de,mercado%20de%20la%20vivienda."
+    },
+    "programa:pp-vivienda-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
+      "quote": "LLEVAREMOS A CABO UN PROGRAMA DE AVALES DESTINADO A JÓVENES de hasta 35 años, a fin de garantizar la concesión de créditos hipotecarios por valor de hasta un 95% de la totalidad del precio de la vivienda.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=LLEVAREMOS%20A%20CABO%20UN,precio%20de%20la%20vivienda."
+    },
+    "programa:pp-vivienda-3": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
+      "quote": "MOVILIZAREMOS EL SUELO DE TITULARIDAD PÚBLICA destinado a redes públicas de vivienda, tanto patrimonial como demanial, con destino a fórmulas de promoción de vivienda en alquiler asequible.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=MOVILIZAREMOS%20EL%20SUELO%20DE,vivienda%20en%20alquiler%20asequible."
+    },
+    "programa:pp-vivienda-4": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
+      "quote": "IMPULSAREMOS UNA LEY DE SEGURIDAD JURÍDICA EN MATERIA DE URBANISMO, que garantice la perdurabilidad de los planes urbanísticos cuando se impugnen cuestiones no estructurantes de los mismos.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=IMPULSAREMOS%20UNA%20LEY%20DE,estructurantes%20de%20los%20mismos."
+    },
+    "programa:pp-vivienda-9": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 32",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=32",
+      "quote": "Bonificaremos el Impuesto de Transmisiones y de Actos Jurídicos Documentados o el IBI por compra de una vivienda en el rural",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=32:~:text=Bonificaremos%20el%20Impuesto%20de,vivienda%20en%20el%20rural"
+    },
+    "programa:psoe-vivienda-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 222",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=222",
+      "quote": "El objetivo será alcanzar el 20% de vivienda pública en régimen de alquiler en los próximos años",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=222:~:text=El%20objetivo%20ser%C3%A1%20alcanzar,en%20los%20pr%C3%B3ximos%20a%C3%B1os"
+    },
+    "programa:psoe-vivienda-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 221",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=221",
+      "quote": "Desarrollaremos las medidas contempladas para la contención de los precios de la vivienda.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=221:~:text=Desarrollaremos%20las%20medidas%20contempladas,precios%20de%20la%20vivienda."
+    },
+    "programa:psoe-vivienda-4": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 223",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=223",
+      "quote": "destinen, por lo menos, el 50% a la construcción de viviendas en régimen de alquiler social y alquiler asequible.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=223:~:text=destinen%2C%20por%20lo%20menos%2C,social%20y%20alquiler%20asequible."
+    },
+    "programa:psoe-vivienda-5": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 226",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226",
+      "quote": "Desarrollaremos y aplicaremos la nueva línea de avales del Instituto de Crédito Oficial (ICO) de 2.500 millones de euros para ayudar a los jóvenes menores de 35 años.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226:~:text=Desarrollaremos%20y%20aplicaremos%20la%20nueva%20l%C3%ADnea%20de%20avales%20del%20Instituto%20de%20Cr%C3%A9dito%20Oficial%20%28ICO%29%20de%202.500%20millones%20de%20euros%20para%20ayudar%20a%20los%20j%C3%B3venes%20menores%20de%2035%20a%C3%B1os."
+    },
+    "programa:psoe-vivienda-6": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 226",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226",
+      "quote": "una cuenta de ahorro bonificada para la compra de una primera vivienda. Podrán abrirla jóvenes de hasta 39 años",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226:~:text=una%20cuenta%20de%20ahorro,de%20hasta%2039%20a%C3%B1os"
+    },
+    "programa:sumar-vivienda-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 76",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76",
+      "quote": "Invertiremos sostenidamente, durante diez años, el 1% del PIB en construcción, compra, movilización y rehabilitación de vivienda",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76:~:text=Invertiremos%20sostenidamente%2C%20durante%20diez,y%20rehabilitaci%C3%B3n%20de%20vivienda"
+    },
+    "programa:sumar-vivienda-10": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 76",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76",
+      "quote": "condicionar los beneficios fiscales en el impuesto de sociedades para las SOCIMIS, EDAVS, y las sociedades y fondos de inversión inmobiliarios",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76:~:text=condicionar%20los%20beneficios%20fiscales,fondos%20de%20inversi%C3%B3n%20inmobiliarios"
+    },
+    "programa:sumar-vivienda-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 78",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=78",
+      "quote": "haremos obligatoria la declaración de zona de mercado tensionado en las áreas geográficas en las que se cumplan objetivamente los requisitos que la Ley de Vivienda establece",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=78:~:text=haremos%20obligatoria%20la%20declaraci%C3%B3n,Ley%20de%20Vivienda%20establece"
+    },
+    "programa:sumar-vivienda-4": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 77",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77",
+      "quote": "La cuantía del bono será de 1.000€ por hogar y ayudará a sufragar una parte del aumento de la hipoteca.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77:~:text=por%20el%20BCE.-,La%20cuant%C3%ADa%20del%20bono,aumento%20de%20la%20hipoteca."
+    },
+    "programa:sumar-vivienda-6": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 79",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=79",
+      "quote": "Desarrollaremos una normativa específica para que en suelo urbano consolidado se garantice una reserva del 30% para vivienda protegida.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=79:~:text=Desarrollaremos%20una%20normativa%20espec%C3%ADfica,30%25%20para%20vivienda%20protegida."
+    },
+    "programa:sumar-vivienda-7": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 77",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77",
+      "quote": "Convertiremos la Sareb en una herramienta pública que tenga como objetivo garantizar el derecho a la vivienda.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77:~:text=Convertiremos%20la%20Sareb%20en,derecho%20a%20la%20vivienda."
+    },
+    "programa:sumar-vivienda-8": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 77",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77",
+      "quote": "el alquiler social obligatorio para grandes tenedores, la dación en pago, obligaciones de resultado para las Administraciones públicas en materia de vivienda alternativa frente a los desahucios",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77:~:text=el%20alquiler%20social%20obligatorio,frente%20a%20los%20desahucios"
+    },
+    "programa:vox-vivienda-10": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 42",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42",
+      "quote": "Fomentaremos que los propietarios pongan sus viviendas vacías en alquiler a través del incremento de los beneficios fiscales a las rentas de alquiler",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42:~:text=Fomentaremos%20que%20los%20propietarios,las%20rentas%20de%20alquiler"
+    },
+    "programa:vox-vivienda-11": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 78",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78",
+      "quote": "bonificaremos el ITP en cuota del 100% para compra de vivienda habitual , cuyo precio sea inferior o igual a 300.000 euros",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78:~:text=bonificaremos%20el%20ITP%20en,igual%20a%20300.000%20euros"
+    },
+    "programa:vox-vivienda-4": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 40",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40",
+      "quote": "que asegure un correcto, ágil y armónico desarrollo ur",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40:~:text=que%20asegure%20un%20correcto%2C,y%20arm%C3%B3nico%20desarrollo%20ur"
+    },
+    "programa:vox-vivienda-5": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 40",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40",
+      "quote": "Modificaremos la Ley del Impuesto sobre el Valor Añadido con el fin de eliminar el IVA en la adquisición de la primera vivienda habitual.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40:~:text=Modificaremos%20la%20Ley%20del,la%20primera%20vivienda%20habitual."
+    },
+    "programa:vox-vivienda-6": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 40",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40",
+      "quote": "Recuperaremos la deducción por vivienda habitual en la declaración de la Renta.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40:~:text=Recuperaremos%20la%20deducci%C3%B3n%20por,declaraci%C3%B3n%20de%20la%20Renta."
+    },
+    "programa:vox-vivienda-7": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 43",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=43",
+      "quote": "Derogaremos la Ley por el derecho a la vivienda aprobada por el gobierno de Sánchez",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=43:~:text=Derogaremos%20la%20Ley%20por,el%20gobierno%20de%20S%C3%A1nchez"
+    },
+    "programa:vox-vivienda-8": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 42",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42",
+      "quote": "Acabaremos con la expropiación temporal de inmuebles y con el control de rentas en el contrato de arrendamiento",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42:~:text=Acabaremos%20con%20la%20expropiaci%C3%B3n,el%20contrato%20de%20arrendamiento"
+    }
+  },
+  "intro": {
+    "text": "Este tema trata del acceso a la vivienda: qué hacer cuando una vivienda es ocupada sin permiso, cuánto regular los alquileres y qué medidas priorizar para ampliar la oferta asequible. En el Congreso, PP, Vox, Junts y PNV votaron por permitir expulsar a los ocupantes en 24-48 horas, el PSOE por una ley urgente sin ese plazo, y Sumar, Podemos, ERC, Bildu y BNG por mantener la regulación actual. En sus programas de 2023, Sumar propone topes de precio al alquiler en todas las zonas tensionadas, ERC que cada comunidad decida y Vox retirar la regulación vigente.",
+    "summary": "Ocupación de viviendas, regulación del alquiler, vivienda pública y ayudas a la compra: posturas de los partidos en votaciones y programas."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "092673331b96b79d"
+}

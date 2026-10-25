@@ -1,0 +1,1494 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "igualdad",
+    "name": "Igualdad y feminismo",
+    "description": "Violencia de género, paridad, brecha salarial"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "igualdad-paridad-ley",
+          "level": 30,
+          "prompt": "¿Debería la ley obligar a que haya una presencia equilibrada de mujeres y hombres en listas electorales, gobiernos y órganos de dirección?",
+          "context": "Una norma de paridad fija porcentajes mínimos para cada sexo en ciertos órganos. A favor se dice que corrige la infrarrepresentación de las mujeres; en contra, que limita la libertad de cada organización para elegir a sus miembros.",
+          "answers": [
+            {
+              "id": "obligar",
+              "label": "Sí, la ley debería exigir esa presencia equilibrada",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "fomentar",
+              "label": "Debería fomentarse con incentivos, pero sin imponerla",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "no-regular",
+              "label": "No, cada organización debería decidir libremente",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v017",
+                    "congreso:leg15-s052-20240627-v043",
+                    "congreso:leg15-s052-20240627-v044",
+                    "congreso:leg15-s056-20240723-v068"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "igualdad-velo-integral",
+          "level": 50,
+          "prompt": "¿Qué debería establecer la ley, si es que debe establecer algo, sobre el uso de prendas que cubren totalmente el rostro en espacios y establecimientos públicos?",
+          "context": "En mayo de 2026 el Congreso aprobó crear en la Comisión Constitucional una subcomisión para analizar posibles medidas legislativas sobre las prendas que cubren totalmente el rostro en espacios y establecimientos públicos. Hay posturas distintas sobre si debe haber una norma y, en su caso, qué alcance debería tener.",
+          "answers": [
+            {
+              "id": "prohibicion-general",
+              "label": "Prohibir por ley su uso en espacios y establecimientos públicos con carácter general.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "limites-concretos",
+              "label": "Permitir su uso en general, pero exigir por ley descubrir el rostro en situaciones concretas, como la identificación.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-ley-especifica",
+              "label": "No aprobar ninguna ley específica: dejar su uso sin regulación propia en espacios públicos.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s183-20260528-v015"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "igualdad-ley-violencia-genero",
+          "level": 10,
+          "prompt": "¿Qué debería hacerse con la actual ley integral contra la violencia de género, que se centra en la violencia ejercida contra las mujeres por sus parejas o exparejas?",
+          "context": "La ley vigente regula la violencia contra las mujeres en el ámbito de la pareja. Los partidos proponen mantenerla con el Pacto de Estado, ampliar su alcance o derogarla.",
+          "answers": [
+            {
+              "id": "mantener-actualizar",
+              "label": "Mantener la ley actual y desarrollarla con el Pacto de Estado, evaluando y actualizando sus medidas.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-igualdad-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-igualdad-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-igualdad-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-igualdad-1",
+                    "programa:junts-igualdad-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-igualdad-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-igualdad-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-igualdad-3",
+                    "programa:bng-igualdad-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ampliar-todas-formas",
+              "label": "Ampliar la ley para que cubra todas las formas de violencia contra las mujeres, dentro y fuera de la pareja.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-igualdad-2",
+                    "programa:pp-igualdad-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-igualdad-4",
+                    "programa:psoe-igualdad-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-1",
+                    "programa:vox-igualdad-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-igualdad-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-igualdad-1",
+                    "programa:erc-igualdad-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-igualdad-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-igualdad-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-igualdad-6",
+                    "programa:pnv-igualdad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-1",
+                    "programa:bng-igualdad-2",
+                    "programa:bng-igualdad-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "derogar-norma-general",
+              "label": "Derogar la ley y proteger a todas las víctimas de violencia en el hogar con una norma común, sin distinguir por sexo.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-igualdad-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-igualdad-4"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-igualdad-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-igualdad-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-igualdad-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-igualdad-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-igualdad-1",
+                    "programa:bng-igualdad-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "derogar-sin-sustituto",
+              "label": "Derogar la ley y aplicar solo el Código Penal general, sin una norma específica para este tipo de violencia.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-igualdad-1",
+                    "programa:pp-igualdad-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-igualdad-4"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-igualdad-1",
+                    "programa:erc-igualdad-2"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-igualdad-1",
+                    "programa:junts-igualdad-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-igualdad-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-igualdad-1",
+                    "programa:pnv-igualdad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-igualdad-1",
+                    "programa:bng-igualdad-3"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "igualdad-juzgados-violencia",
+          "level": 50,
+          "prompt": "¿Qué debería hacerse con los juzgados de violencia sobre la mujer?",
+          "context": "En España existen juzgados especializados en violencia sobre la mujer. Los programas electorales proponen desde suprimirlos hasta extender su presencia por el territorio o ampliar los delitos que juzgan.",
+          "answers": [
+            {
+              "id": "suprimir",
+              "label": "Suprimirlos, de modo que los juzgados ordinarios se encarguen de estos casos.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-igualdad-4",
+                    "programa:pp-igualdad-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-igualdad-4"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-igualdad-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-igualdad-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-igualdad-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-igualdad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantenerlos como están, con las competencias y la implantación territorial actuales.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-igualdad-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-igualdad-4"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-igualdad-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-igualdad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "extender-territorio",
+              "label": "Extender su implantación a más lugares del territorio, sin cambiar los delitos que juzgan.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-igualdad-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ampliar-competencias",
+              "label": "Ampliar los delitos que juzgan, como los sexuales, y especializar a sus jueces y fiscales.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-igualdad-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-igualdad-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-igualdad-1",
+                    "programa:erc-igualdad-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-igualdad-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-igualdad-6",
+                    "programa:pnv-igualdad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-1"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s023-20240222-v017": {
+      "type": "vote",
+      "title": "Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, presentada por el Grupo Parlamentario VOX.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion023/20240222/Votacion017/VOT_20240222110807.json",
+      "date": "2024-02-22",
+      "meaning": "Votar sí supone rechazar en su totalidad el Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, devolviéndolo al Gobierno sin continuar su tramitación.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s052-20240627-v043": {
+      "type": "vote",
+      "title": "Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres. — Votación del dictamen",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion052/20240627/Votacion043/VOT_20240627130415.json",
+      "date": "2024-06-27",
+      "meaning": "Apoyar el proyecto de ley orgánica de representación paritaria y presencia equilibrada de mujeres y hombres.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s052-20240627-v044": {
+      "type": "vote",
+      "title": "Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres. — Votación de conjunto del Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, por tener el mismo carácter orgánico.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion052/20240627/Votacion044/VOT_20240627130417.json",
+      "date": "2024-06-27",
+      "meaning": "Aprobar en conjunto el proyecto de ley orgánica de representación paritaria y presencia equilibrada de mujeres y hombres.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s056-20240723-v068": {
+      "type": "vote",
+      "title": "Votación de conjunto del Proyecto de Ley Orgánica de representación paritaria y presencia equilibrada de mujeres y hombres, por tener la misma carácter orgánico.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion056/20240723/Votacion068/VOT_20240723221740.json",
+      "date": "2024-07-23",
+      "meaning": "Aprueba definitivamente, por su carácter orgánico, la ley de representación paritaria y presencia equilibrada de mujeres y hombres.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s183-20260528-v015": {
+      "type": "vote",
+      "title": "Propuesta de la Comisión Constitucional, de creación de una Subcomisión al objeto de analizar la eventual adopción de medidas legislativas relativas al uso de prendas que cubran totalmente el rostro, como el velo integral femenino, en espacios y establecimientos públicos, así como sus consecuencias.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion183/20260528/Votacion015/VOT_20260528125356.json",
+      "date": "2026-05-28",
+      "meaning": "Apoyar la creación de una subcomisión en la Comisión Constitucional para estudiar posibles medidas legislativas sobre el uso de prendas que cubran totalmente el rostro, como el velo integral, en espacios y establecimientos públicos.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "yes",
+        "bildu": "abstain",
+        "pnv": "yes",
+        "bng": "abstain"
+      }
+    },
+    "programa:bildu-igualdad-2": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 10",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10",
+      "quote": "Además de reforzar la lucha contra la violencia machista desde todos los ámbitos, trabajaremos por la igualdad real y efectiva desde los valores transformadores feministas",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10:~:text=Adem%C3%A1s%20de%20reforzar%20la,los%20valores%20transformadores%20feministas"
+    },
+    "programa:bng-igualdad-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
+      "quote": "Creación de xulgados exclusivos de violencia machista, nos que tamén se inclúa o tratamento dos delitos sexuais, en Lugo, Ourense, Compostela, Ferrol e Pontevedra.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Creaci%C3%B3n%20de%20xulgados%20exclusivos,Compostela%2C%20Ferrol%20e%20Pontevedra."
+    },
+    "programa:bng-igualdad-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
+      "quote": "Revisar a lexislación en materia de violencia sexual, de forma que o consentimento sexa o elemento central, en liña coas exixencias e acordos do Convenio de Istambul",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Revisar%20a%20lexislaci%C3%B3n%20en,do%20Convenio%20de%20Istambul"
+    },
+    "programa:bng-igualdad-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
+      "quote": "Introdución do termo feminicidio na lexislación española e impulso dun Estatuto de Vítima de Feminicidio para unha abordaxe integral da violencia machista.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Introduci%C3%B3n%20do%20termo%20feminicidio,integral%20da%20violencia%20machista."
+    },
+    "programa:bng-igualdad-4": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
+      "quote": "Impulso das mudanzas necesarias para estender os mecanismos de xeolocalización do agresor a partir daqueles casos con valoración de risco medio.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Impulso%20das%20mudanzas%20necesarias,valoraci%C3%B3n%20de%20risco%20medio."
+    },
+    "programa:erc-igualdad-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 46",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46",
+      "quote": "Ampliar la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género , per tal que contempli la prevenció i la reparació per a totes les formes i àmbits de les violències contra les dones",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46:~:text=Ampliar%20la%20Ley%20Org%C3%A1nica,viol%C3%A8ncies%20contra%20les%20dones"
+    },
+    "programa:erc-igualdad-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 46",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46",
+      "quote": "Ampliació dels Jutjats especialitzats, convertint els Jutjats de VIDO en jutjats de violències masclistes (incloent tots els àmbits i formes, per descomptat també les violències sexuals).",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46:~:text=Ampliaci%C3%B3%20dels%20Jutjats%20especialitzats%2C,tamb%C3%A9%20les%20viol%C3%A8ncies%20sexuals%29."
+    },
+    "programa:junts-igualdad-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 111",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111",
+      "quote": "Impulsar polítiques de sensibilització i prevenció sobre les violències masclistes, que incloguin un acompanyament a la víctima en tot el procés",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111:~:text=Impulsar%20pol%C3%ADtiques%20de%20sensibilitzaci%C3%B3,en%20tot%20el%20proc%C3%A9s"
+    },
+    "programa:junts-igualdad-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 111",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111",
+      "quote": "Incloure en la legislació processal per tal que en casos de violència masclista la declaració de les dones i la dels menors sigui prova preconstituïda.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111:~:text=Incloure%20en%20la%20legislaci%C3%B3,menors%20sigui%20prova%20preconstitu%C3%AFda."
+    },
+    "programa:pnv-igualdad-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 8",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=8",
+      "quote": "Cumplimiento en su integridad de las medias suscritas en el Pacto de Estado contra la Violencia de Género.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=8:~:text=Cumplimiento%20en%20su%20integridad,la%20Violencia%20de%20G%C3%A9nero."
+    },
+    "programa:pnv-igualdad-6": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 27",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27",
+      "quote": "Desde EAJ-PNV hemos defendido que debe ser el consentimiento el elemento que determine si hay o no delito sexual",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27:~:text=Desde%20EAJ%2DPNV%20hemos%20defendido,o%20no%20delito%20sexual"
+    },
+    "programa:pnv-igualdad-7": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 27",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27",
+      "quote": "Modifi car la legislación para la especialización en violencia sexual de la fi scalía y jueces que sirvan en los juzgados especializados de violencia sobre la mujer",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27:~:text=Modifi%20car%20la%20legislaci%C3%B3n%20para%20la%20especializaci%C3%B3n%20en,los%20juzgados%20especializados%20de%20violencia%20sobre%20la%20mujer"
+    },
+    "programa:pp-igualdad-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 62",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62",
+      "quote": "CUMPLIREMOS EL PACTO DE ESTADO CONTRA LA VIOLENCIA DE GÉNERO PROMOVIDO POR EL PARTIDO POPULAR, evaluando cada una de sus medidas y actualizando los contenidos para una mayor efectividad",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62:~:text=CUMPLIREMOS%20EL%20PACTO%20DE,para%20una%20mayor%20efectividad"
+    },
+    "programa:pp-igualdad-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 62",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62",
+      "quote": "Modificaremos la ley para tipificar la violencia digital y luchar contra la violencia de control, amenazas o violencia psicológica a través de los móviles y otros dispositivos digitales.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62:~:text=Modificaremos%20la%20ley%20para,y%20otros%20dispositivos%20digitales."
+    },
+    "programa:pp-igualdad-4": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 62",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62",
+      "quote": "REFORZAREMOS LAS UNIDADES DE ATENCIÓN DE LA FAMILIA Y DE LA MUJER (UFAM) de la Policía Nacional y los Equipos Mujer-Menor (EMUME) de la Guardia Civil.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62:~:text=REFORZAREMOS%20LAS%20UNIDADES%20DE,de%20la%20Guardia%20Civil."
+    },
+    "programa:pp-igualdad-5": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 63",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=63",
+      "quote": "REFORMAREMOS LA LEY ORGÁNICA DEL PODER JUDICIAL para atribuir la competencia a los Juzgados de Violencia Sobre la Mujer de todos los delitos comprendidos en el ámbito de aplicación del Convenio de Estambul.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=63:~:text=REFORMAREMOS%20LA%20LEY%20ORG%C3%81NICA,del%20Convenio%20de%20Estambul."
+    },
+    "programa:psoe-igualdad-4": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 152",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=152",
+      "quote": "Creación de las Unidades de Valoración Forense y de Juzgados especializados en Violencia contra la Mujer en todo el territorio nacional",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=152:~:text=Creaci%C3%B3n%20de%20las%20Unidades,todo%20el%20territorio%20nacional"
+    },
+    "programa:psoe-igualdad-5": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 153",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=153",
+      "quote": "Extenderemos el acceso a recursos socioeconómicos como víctimas directas de la violencia de género a efectos administrativos hasta los 2 6 años",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=153:~:text=Extenderemos%20el%20acceso%20a,los%202%206%20a%C3%B1os"
+    },
+    "programa:sumar-igualdad-4": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 111",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=111",
+      "quote": "Blindar el Pacto de Estado contra la Violencia de Género.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=111:~:text=Blindar%20el%20Pacto%20de,la%20Violencia%20de%20G%C3%A9nero."
+    },
+    "programa:vox-igualdad-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 10",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10",
+      "quote": "Derogaremos la Ley Integral de Violencia de Género , que consagra la",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10:~:text=Derogaremos%20la%20Ley%20Integral,%2C%20que%20consagra%20la"
+    },
+    "programa:vox-igualdad-4": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 128",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=128",
+      "quote": "Eliminaremos los Juzgados de Violencia sobre la mujer.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=128:~:text=Eliminaremos%20los%20Juzgados%20de%20Violencia%20sobre%20la%20mujer."
+    }
+  },
+  "intro": {
+    "text": "Aquí se decide si la ley debe obligar a una presencia equilibrada de mujeres y hombres en listas y órganos de dirección, y qué hacer con la ley integral contra la violencia de género o con los juzgados especializados. En el Congreso, PP y Vox votaron en contra de imponer esa paridad por ley, que apoyó el resto de grupos. En sus programas de 2023, PP, PSOE y PNV proponen mantener la ley de violencia de género y actualizarla; Sumar y ERC, ampliarla a todas las formas de violencia contra las mujeres, y Vox, derogarla y sustituirla por una norma común sin distinguir por sexo.",
+    "summary": "Paridad obligatoria, ley integral contra la violencia de género y juzgados especializados: qué votan y qué proponen los partidos."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "e264972cb40b7bad"
+}

@@ -10,17 +10,23 @@ primeras de la selección. Una sola regla para las tres longitudes:
 1. Filtro: la mejor versión está puntuada y es apta (claridad, neutralidad y
    distinguibles >= 3) y se apoya en al menos una votación del pack. Las adoptadas
    pasan el mismo filtro, con su texto actual. Las de ``excluidas.csv`` (decisión de
-   una revisión) no entran nunca.
+   una revisión) no entran nunca, ni las que la revisión final (``revision``) excluyó.
+   Tampoco una versión cuyos efectos ya codificados tienen defectos
+   (``aqpv.defectos``) que la revisión final aún no ha visto: la pipeline la revisa
+   antes de la siguiente selección.
 2. Duplicados: de cada grupo de ``agrupar_preguntas`` se queda la de mejor
    puntuación (en empate, la adoptada).
-3. Puntuación = (división + calidad + relevancia) / 3, las tres en [0, 1]:
+3. Puntuación = (división + calidad + relevancia) / 3 - BINARIA si la pregunta solo
+   tiene dos respuestas, las tres en [0, 1]:
    - división: en sus votaciones, media del bando menor entre sí y no, sobre la
      mitad de los partidos con datos (1 = la votación parte a los partidos en dos). En
      el banco de programas, cobertura: qué parte de los partidos con programa tienen
      alguna propuesta citada en la pregunta;
    - calidad: (claridad + neutralidad + distinguibles + 5 si las respuestas son
      excluyentes y completas) / 20: lo que no descarta, resta;
-   - relevancia: la de la nota / 5 (cuánto le importa a un votante corriente).
+   - relevancia: la de la nota / 5 (cuánto le importa a un votante corriente);
+   - BINARIA: una pregunta de sí o no matiza menos que una con más posturas, así que
+     cede su sitio a otra parecida del mismo tema; si su tema no tiene otra, entra igual.
 4. Round robin por temas con variedad de asuntos: en cada vuelta, cada tema aporta una
    pregunta; se elige una a una la de mayor puntuación AJUSTADA entre los temas que aún
    no han aportado en la vuelta. Ajustada = puntuación - PENALIZACION por cada pregunta
@@ -49,6 +55,7 @@ def out(ext: str):
 PENALIZACION = (
     0.1  # por pregunta ya elegida que comparte un asunto (las puntuaciones van de ~0,5 a ~0,9)
 )
+BINARIA = 0.1  # se resta a la puntuación de una pregunta con solo dos respuestas
 N = NIVELES[-1]
 MIN_CALIDAD = mejora.MIN_APTA
 
@@ -82,6 +89,7 @@ def evaluar(estado: dict, pack: dict, grupo: str, asuntos: list[str] | None = No
         motivo = f"adoptada, pero {motivo}: edítala o déjala fuera"
     calidad = mejora.valor(rev) / 20 if rev else 0.0
     relevancia = rev["relevancia"] / 5 if rev else 0.0
+    binaria = len(q["respuestas"]) == 2
     return {
         "id": q["id"],
         "tema": estado["tema"],
@@ -91,7 +99,8 @@ def evaluar(estado: dict, pack: dict, grupo: str, asuntos: list[str] | None = No
         "division": round(div, 3),
         "calidad": round(calidad, 3),
         "relevancia": round(relevancia, 3),
-        "puntuacion": round((div + calidad + relevancia) / 3, 3),
+        "binaria": binaria,
+        "puntuacion": round((div + calidad + relevancia) / 3 - BINARIA * binaria, 3),
         "ronda": ronda,
         "problemas": rev["problemas"] if rev else "",
         "descartada": motivo,
@@ -160,9 +169,18 @@ def run() -> int:
         for qid, e in sorted(estados.items())
     ]
     fuera = excluidas()
+    from aqpv.stages import revision
+
+    _, defs = revision.pendientes(estados)
     for e in evals:
+        estado = estados[e["id"]]
         if e["id"] in fuera:
             e["descartada"] = f"excluida en la revisión: {fuera[e['id']]}"
+        elif estado["excluida"]:
+            e["descartada"] = f"excluida en la revisión final: {estado['excluida']}"
+        elif e["id"] in defs:
+            textos = "; ".join(d.texto() for d in defs[e["id"]])
+            e["descartada"] = f"defectos en sus efectos, sin revisar: {textos}"
     elegidas = seleccionar(evals, temas)
     result = {
         "parametros": {
@@ -170,6 +188,7 @@ def run() -> int:
             "niveles": list(NIVELES),
             "min_calidad": MIN_CALIDAD,
             "penalizacion": PENALIZACION,
+            "binaria": BINARIA,
         },
         "seleccion": [e["id"] for e in elegidas],
         "evaluaciones": sorted(evals, key=lambda e: e["id"]),
@@ -197,7 +216,8 @@ def render(result: dict, estados: dict) -> str:
         "",
         f"Generado por `aqpv select preguntas` (N={p['n']}, round robin por temas, calidad "
         f"mínima {p['min_calidad']}); no editar. El test de N son las N primeras "
-        f"(niveles {p['niveles']}). ✅ = ya adoptada · ✏️ = reformulada tras la revisión. "
+        f"(niveles {p['niveles']}). ✅ = ya adoptada · ✏️ = reformulada tras la revisión · "
+        f"② = solo dos respuestas (puntuación −{p.get('binaria', 0)}). "
         "Para adoptarla: `aqpv adopt --seleccion`.",
         "",
         "| # | Pregunta | Tema | Asuntos | División | Calidad | Relevancia | Puntuación "
@@ -208,6 +228,7 @@ def render(result: dict, estados: dict) -> str:
         e = by_id[qid]
         texto = estados[qid]["pregunta"]["texto"].replace("|", "/")
         marca = (" ✅" if e["adoptada"] else "") + (" ✏️" if e["ronda"] else "")
+        marca += " ②" if e.get("binaria") else ""
         notas = (f"{e['division']} | {e['calidad']} | {e['relevancia']} | {e['puntuacion']} | "
                  f"{e.get('ajustada', '')}")  # fmt: skip
         temas_q = ", ".join(e["asuntos"])

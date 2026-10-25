@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Revisión final (institucional-responsabilidad-gobierno-corrupcion@e4d67f321a995959): reescribir. «dimision» y «cuestion-confianza» tienen efectos idénticos; las votaciones v018 (cuestión de confianza) y v019 (dimisión) del 25-06-2026 tienen las mismas posiciones de todos los partidos. Se unen en una sola respuesta.
+# Por qué: PP y Vox votaron sí en las cuatro mociones (dimisión, cuestión de confianza y asunción de responsabilidad política). Junts votó sí en tres, entre ellas dimisión y cuestión de confianza, y no en la de Vox sobre asumir responsabilidad política. PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron no en todas, y el PNV también salvo una abstención.
+
+id = "institucional-responsabilidad-gobierno-corrupcion"
+tema = "institucional"
+texto = "Cuando hay investigaciones judiciales sobre presunta corrupción que afectan a cargos o personas vinculadas a un Gobierno, ¿qué consecuencias políticas, si las hay, debería asumir ese Gobierno?"
+contexto = "En el Congreso se votaron mociones que pedían al Gobierno o a su presidente asumir responsabilidades políticas, dimitir o plantear una cuestión de confianza. Los grupos discrepan sobre cuándo y de qué forma deben exigirse esas responsabilidades, y si deben esperar a decisiones judiciales."
+votaciones = ["leg15-s191-20260625-v019", "leg15-s191-20260625-v018", "leg15-s124-20250626-v006", "leg15-s188-20260618-v013"]
+
+[[respuestas]]
+id = "dimision-o-confianza"
+texto = "El presidente debería dimitir o someterse a una cuestión de confianza, sin esperar a decisiones judiciales."
+
+[[respuestas]]
+id = "responsabilidad-sin-dimision"
+texto = "El Gobierno debería asumir responsabilidades políticas, pero sin dimitir ni plantear una cuestión de confianza."
+
+[[respuestas]]
+id = "esperar-justicia"
+texto = "El Gobierno no debería afrontar consecuencias políticas hasta que haya decisiones judiciales."

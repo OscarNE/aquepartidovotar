@@ -1,5 +1,6 @@
 # Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
 # Por qué: ERC, Junts y BNG proponen que la gestión del Ingreso Mínimo Vital pase a sus comunidades, integrándolo con las rentas autonómicas. PSOE plantea integrar las prestaciones no contributivas en torno al IMV y una cartera común de servicios sociales, y Sumar una ley estatal de acceso a los servicios sociales como derecho subjetivo.
+# Revisión final (social-gestion-prestaciones-territorio@0a0efb9ae6a3b108): reescribir. Ninguna propuesta defiende una gestión compartida (vale 0 para todos). ERC, Junts y BNG piden traspasar el IMV a las comunidades; PSOE quiere integrar las prestaciones no contributivas en torno al IMV estatal. Quedan esas dos posturas.
 
 id = "social-gestion-prestaciones-territorio"
 tema = "social"
@@ -14,7 +15,3 @@ texto = "La gestión debería seguir en manos del Estado, que la llevaría para 
 [[respuestas]]
 id = "comunidades"
 texto = "La gestión debería pasar a las comunidades autónomas, que la unirían a sus propias rentas."
-
-[[respuestas]]
-id = "compartida"
-texto = "La gestión debería repartirse: el Estado fijaría las condiciones y las comunidades las aplicarían."

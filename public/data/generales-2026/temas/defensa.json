@@ -1,0 +1,1943 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "defensa",
+    "name": "Defensa",
+    "description": "Gasto militar, OTAN, Fuerzas Armadas"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "defensa-otan-permanencia",
+          "level": 10,
+          "prompt": "¿Qué postura debería tener España respecto a la OTAN?",
+          "context": "La pertenencia a la alianza implica compromisos de defensa conjunta y de inversión militar.",
+          "answers": [
+            {
+              "id": "seguir",
+              "label": "Seguir en la OTAN y cumplir sus compromisos",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "referendum",
+              "label": "Seguir por ahora, pero consultar a la ciudadanía en un referéndum",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011",
+                    "congreso:leg15-s174-20260422-v009"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "salir",
+              "label": "Abandonar la OTAN y pedir su disolución",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v011"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "defensa-gasto-militar",
+          "level": 30,
+          "prompt": "¿Qué debería ocurrir con el nivel de gasto en defensa de España en los próximos años?",
+          "context": "El gasto en defensa financia a las Fuerzas Armadas y su material. Modificar su nivel afecta al reparto del resto del presupuesto público. En el Congreso se han votado propuestas para reducirlo, para mantenerlo y para aumentarlo, con distintos criterios.",
+          "answers": [
+            {
+              "id": "reducir",
+              "label": "Reducirlo por debajo del nivel actual y destinar esos recursos a otras políticas públicas",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v024",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantenerlo en el nivel actual, sin subidas ni recortes",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s103-20250326-v010"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s118-20250612-v007",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "subir-gradual",
+              "label": "Aumentarlo de forma gradual hasta el 2% del PIB, con un plan de inversiones aprobado por el Congreso",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s118-20250612-v007"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s118-20250612-v007"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v007",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s118-20250612-v007"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "subir-mas",
+              "label": "Aumentarlo por encima del 2% del PIB, con un plan de inversiones más ambicioso",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012",
+                    "congreso:leg15-s118-20250612-v007"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v009",
+                    "congreso:leg15-s103-20250326-v010",
+                    "congreso:leg15-s103-20250326-v011",
+                    "congreso:leg15-s103-20250326-v012",
+                    "congreso:leg15-s174-20260422-v011"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "defensa-gasto-militar",
+          "level": 10,
+          "prompt": "¿Qué debería hacer España con su gasto en defensa?",
+          "context": "Más gasto supone reforzar equipos y personal, pero tiene un coste presupuestario que podría destinarse a otras políticas.",
+          "answers": [
+            {
+              "id": "reducir-mucho",
+              "label": "Reducirlo de forma notable y destinar ese dinero a otras políticas.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2",
+                    "programa:pp-defensa-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-defensa-1"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-defensa-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-defensa-2",
+                    "programa:sumar-defensa-9"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-defensa-1",
+                    "programa:erc-defensa-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-defensa-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-defensa-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-1",
+                    "programa:bng-defensa-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantenerlo en el nivel actual sin nuevos compromisos de aumento.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-defensa-1"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-defensa-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-defensa-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-defensa-1",
+                    "programa:erc-defensa-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-defensa-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-defensa-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cumplir-2",
+              "label": "Aumentarlo hasta cumplir el compromiso internacional del 2 % del PIB.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-defensa-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-defensa-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-defensa-5",
+                    "programa:sumar-defensa-9"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-defensa-1",
+                    "programa:erc-defensa-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-defensa-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-defensa-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "aumentar-mas",
+              "label": "Aumentarlo de forma amplia para reforzar al máximo las Fuerzas Armadas.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2",
+                    "programa:pp-defensa-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-defensa-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-defensa-1",
+                    "programa:vox-defensa-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-defensa-1",
+                    "programa:sumar-defensa-2",
+                    "programa:sumar-defensa-5"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-defensa-1",
+                    "programa:erc-defensa-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-defensa-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-defensa-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-1",
+                    "programa:bng-defensa-2"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "defensa-exportacion-armas",
+          "level": 30,
+          "prompt": "¿Qué criterio debería aplicarse a la exportación de armamento desde España?",
+          "context": "España fabrica material de defensa y parte de él se vende a otros países. Los partidos difieren en si deben fijarse límites a esas ventas y, en su caso, cuáles.",
+          "answers": [
+            {
+              "id": "suspender-todas",
+              "label": "Suspender las exportaciones de armamento a cualquier país",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-defensa-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-defensa-2"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-defensa-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "prohibir-segun-pais",
+              "label": "Prohibir las exportaciones de armamento a países que vulneren los derechos humanos o sean regímenes autoritarios",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-defensa-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-defensa-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-defensa-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-nuevas-restricciones",
+              "label": "Mantener las exportaciones de armamento sin añadir nuevas restricciones a las actuales",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-defensa-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-defensa-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-defensa-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-defensa-2",
+                    "programa:erc-defensa-4"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-defensa-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-4"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "defensa-otan-europa",
+          "level": 50,
+          "prompt": "¿Qué papel deberían tener la OTAN y la Unión Europea en la defensa de España?",
+          "context": "España es miembro de la OTAN y de la Unión Europea. Los programas electorales plantean distintas combinaciones entre ambas organizaciones, desde salir de la OTAN hasta mantenerla como base de la defensa.",
+          "answers": [
+            {
+              "id": "salir-otan",
+              "label": "España debería salir de la OTAN y no integrarse en otra alianza militar.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2",
+                    "programa:pp-defensa-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-defensa-1",
+                    "programa:psoe-defensa-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-defensa-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-defensa-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-defensa-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sustituir-otan-ue",
+              "label": "España debería sustituir gradualmente la protección de la OTAN por una defensa de la UE.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2",
+                    "programa:pp-defensa-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-defensa-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-defensa-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-defensa-1",
+                    "programa:junts-defensa-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-defensa-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-defensa-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ejercito-ue-en-otan",
+              "label": "España debería seguir en la OTAN y promover unas fuerzas armadas conjuntas de la UE.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2",
+                    "programa:pp-defensa-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-defensa-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-defensa-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-defensa-1",
+                    "programa:junts-defensa-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-defensa-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "otan-base-ue-apoyo",
+              "label": "España debería mantener la OTAN como base de su defensa y reforzar la cooperación europea.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-defensa-2",
+                    "programa:pp-defensa-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-defensa-1",
+                    "programa:psoe-defensa-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-defensa-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-defensa-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-defensa-1",
+                    "programa:junts-defensa-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-defensa-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-defensa-1",
+                    "programa:bng-defensa-2"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s040-20240523-v007": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000025",
+      "date": "2024-05-23",
+      "meaning": "Pedir al Gobierno que cumpla el compromiso con la OTAN de invertir en Defensa el 2 % del PIB en 2030.",
+      "quote": "3. Cumplir con el compromiso adquirido con la OTAN de invertir en Defensa hasta llegar al 2 % del PIB en 2030.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-150.PDF#page=9:~:text=3.%20Cumplir%20con%20el,del%20PIB%20en%202030.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s040-20240523-v024": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), en relación con la política general del Gobierno sobre la evolución del gasto militar.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000027",
+      "date": "2024-05-23",
+      "meaning": "Revocar la compra de material militar de 1129 millones, suspender el comercio de armas con Israel y promover un embargo europeo.",
+      "quote": "1. Revocar el acuerdo del Consejo de Ministros de 16 de abril por el que se destinan 1129 Millones de Euros para adquirir material militar.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-150.PDF#page=20:~:text=1.%20Revocar%20el%20acuerdo,para%20adquirir%20material%20militar.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s101-20250320-v009": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la posición del Gobierno español ante los anuncios intervencionistas, belicistas, anexionistas y de apoyo a la limpieza étnica de los Estados Unidos de América. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000087",
+      "date": "2025-03-20",
+      "meaning": "Se insta al Gobierno a renunciar a cualquier aumento del gasto militar.",
+      "quote": "Renunciar a cualquier aumento del gasto militar, que redundaría en una reducción de los recursos disponibles para destinarlos a políticas sociales o inversiones públicas necesarias.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-311.PDF#page=19:~:text=Renunciar%20a%20cualquier%20aumento,o%20inversiones%20p%C3%BAblicas%20necesarias.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s101-20250320-v011": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la posición del Gobierno español ante los anuncios intervencionistas, belicistas, anexionistas y de apoyo a la limpieza étnica de los Estados Unidos de América. — Punto 6.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000087",
+      "date": "2025-03-20",
+      "meaning": "Se insta al Gobierno a que España abandone la OTAN y exija su disolución.",
+      "quote": "Renunciar a la participación del Estado español en la OTAN, abandonando esta alianza militar y exigiendo su disolución.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-311.PDF#page=19:~:text=Renunciar%20a%20la%20participaci%C3%B3n,y%20exigiendo%20su%20disoluci%C3%B3n.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "abstain",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s103-20250326-v010": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nueva programación militar de la defensa y el nuevo concepto de seguridad y defensa del Gobierno. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000090",
+      "date": "2025-03-26",
+      "meaning": "Insta al Gobierno a presentar al Congreso un plan plurianual de inversiones en Defensa acorde con los compromisos con la UE y la OTAN.",
+      "quote": "1. Elaborar y presentar al Congreso de los Diputados para su aprobación un plan plurianual de inversiones en materia de Defensa, de acuerdo con los compromisos adquiridos en la Unión Europea y la OTAN que asegure el cumplimiento de los objetivos establecidos y los que se van a establecer en los próximos meses.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-317.PDF#page=32:~:text=1.%20Elaborar%20y%20presentar,en%20los%20pr%C3%B3ximos%20meses.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s103-20250326-v011": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nueva programación militar de la defensa y el nuevo concepto de seguridad y defensa del Gobierno. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000090",
+      "date": "2025-03-26",
+      "meaning": "Exige recabar el consentimiento del Congreso antes de activar la cláusula de escape nacional para subir el gasto en Defensa hasta el 1,5 % del PIB.",
+      "quote": "2. Recabar el consentimiento del Congreso de los Diputados con carácter previo a la solicitud de activación de la cláusula de escape nacional para incrementar el gasto en Defensa hasta un 1,5 % del PIB y antes de adquirir ningún compromiso en materia de Defensa con las instituciones europeas.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-317.PDF#page=32:~:text=2.%20Recabar%20el%20consentimiento,con%20las%20instituciones%20europeas.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s103-20250326-v012": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nueva programación militar de la defensa y el nuevo concepto de seguridad y defensa del Gobierno. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000090",
+      "date": "2025-03-26",
+      "meaning": "Insta a detallar calendario, presupuesto y devolución de los créditos del aumento del gasto en Defensa en el plan fiscal a medio plazo.",
+      "quote": "3. Detallar el calendario, presupuesto, créditos y plan de devolución de los créditos del plan de incremento del gasto en hasta un 1,5 % PIB en Defensa en el plan fiscal estructural a medio plazo que se presenta a la Comisión Europea.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-317.PDF#page=32:~:text=3.%20Detallar%20el%20calendario%2C,a%20la%20Comisi%C3%B3n%20Europea.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s118-20250612-v007": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre la necesidad de destinar los fondos del plan de rearme a fortalecer la educación pública. Se vota en los términos resultantes de la incorporación de la enmienda presentada por el Grupo Parlamentario Euskal Herria Bildu.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000103",
+      "date": "2025-06-12",
+      "meaning": "Probablemente apoya la moción con la enmienda de EH Bildu: revocar el plan de rearme y destinar los 10.500 millones a servicios públicos y políticas sociales, con al menos la mitad para las comunidades autónomas.",
+      "quote": "1. Revocar el plan de rearme aprobado sin respaldo parlamentario, no comprometerse a nuevos aumentos del gasto militar en el marco de la OTAN y, en consecuencia, no realizar ulteriores incrementos del gasto militar en ese sentido.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-360.PDF#page=6:~:text=1.%20Revocar%20el%20plan,militar%20en%20ese%20sentido.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s174-20260422-v009": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno para abandonar la guerra y el rearme criminal. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000163",
+      "date": "2026-04-22",
+      "meaning": "Se pide al Gobierno convocar un referéndum sobre la permanencia de España en la OTAN.",
+      "quote": "Convocar un referéndum sobre la permanencia de España en la OTAN.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-522.PDF#page=14:~:text=Convocar%20un%20refer%C3%A9ndum%20sobre,Espa%C3%B1a%20en%20la%20OTAN.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "abstain",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s174-20260422-v011": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno para abandonar la guerra y el rearme criminal. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000163",
+      "date": "2026-04-22",
+      "meaning": "Se pide revertir por completo el aumento del gasto militar realizado en el marco de los acuerdos de la OTAN.",
+      "quote": "Reversión completa del mayor aumento del gasto militar de la historia de nuestro país que ha llevado a cabo el actual gobierno en el marco de los acuerdos OTAN.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-522.PDF#page=14:~:text=Reversi%C3%B3n%20completa%20del%20mayor,de%20los%20acuerdos%20OTAN.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "programa:bng-defensa-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 67",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67",
+      "quote": "defender a saída da OTAN e a disolución desta alianza militar do imperialismo.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67:~:text=defender%20a%20sa%C3%ADda%20da,alianza%20militar%20do%20imperialismo."
+    },
+    "programa:bng-defensa-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 66",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66",
+      "quote": "Anular o compromiso do goberno español de aumentar o gasto militar até chegar a 2 % do PIB estatal, de maneira que se destinen ditos fondos ao incremento de diferentes",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66:~:text=Anular%20o%20compromiso%20do,ao%20incremento%20de%20diferentes"
+    },
+    "programa:bng-defensa-4": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 67",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67",
+      "quote": "Eliminar a política de venda de armamento a réximes ditatoriais e autoritarios, así como a países con intereses neocoloniais",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67:~:text=Eliminar%20a%20pol%C3%ADtica%20de,pa%C3%ADses%20con%20intereses%20neocoloniais"
+    },
+    "programa:erc-defensa-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
+      "quote": "Reduir un 50% el pressupost anual del Ministeri de Defensa destinat a partides i programes armamentístics",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30:~:text=Reduir%20un%2050%25%20el,partides%20i%20programes%20armament%C3%ADstics"
+    },
+    "programa:erc-defensa-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
+      "quote": "i material de defensa de qualsevol índole i ocupabilitat a qualsevol Estat tercer, independentment de la seva pertinença a la Unió Europea",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30:~:text=i%20material%20de%20defensa,a%20la%20Uni%C3%B3%20Europea"
+    },
+    "programa:erc-defensa-3": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
+      "quote": "Reduir la despesa militar espanyola, tant en efectius com en capacitat",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30:~:text=Reduir%20la%20despesa%20militar,efectius%20com%20en%20capacitat"
+    },
+    "programa:erc-defensa-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
+      "quote": "Detenir les transaccions comercials armamentístiques a països",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30:~:text=Detenir%20les%20transaccions%20comercials%20armament%C3%ADstiques%20a%20pa%C3%AFsos"
+    },
+    "programa:junts-defensa-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 132",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=132",
+      "quote": "l’impuls d’una més alta interrelació amb els exèrcits dels països membres de la UE amb l'objectiu enfortir la política comú de seguretat i defensa i d’avançar cap a la consolidació d’un exèrcit europeu.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=132"
+    },
+    "programa:junts-defensa-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 132",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=132",
+      "quote": "No és admissible que a Espanya, el Ministeri de defensa acordi i decideixi els seus programes armamentistes amb opacitat, a banda de la legislació vigent",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=132:~:text=No%20%C3%A9s%20admissible%20que%20a%20Espanya%2C%20el%20Ministeri,amb%20opacitat%2C%20a%20banda%20de%20la%20legislaci%C3%B3%20vigent"
+    },
+    "programa:junts-defensa-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 132",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=132",
+      "quote": "El compromís de no exportació de material de defensa, altre material o productes i tecnologies de doble ús a països on es violen els Drets Humans",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=132:~:text=El%20comprom%C3%ADs%20de%20no,violen%20els%20Drets%20Humans"
+    },
+    "programa:junts-defensa-4": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 30",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=30",
+      "quote": "Declarem el nostre suport per Ucraïna enfront la invasió il·legal russa i, congruentment, exigim que l’Estat espanyol compleixi els seus",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=30:~:text=Declarem%20el%20nostre%20suport,espanyol%20compleixi%20els%20seus"
+    },
+    "programa:pnv-defensa-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 35",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=35",
+      "quote": "apoyaremos cuantas medidas sirvan para avanzar de manera decidida en la Autonomía Estratégica abierta de la UE",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=35:~:text=apoyaremos%20cuantas%20medidas%20sirvan,abierta%20de%20la%20UE"
+    },
+    "programa:pp-defensa-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 103",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=103",
+      "quote": "Cumpliremos el compromiso adquirido por los aliados de destinar un 2% del PIB nacional en seguridad y defensa.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=103:~:text=Cumpliremos%20el%20compromiso%20adquirido,en%20seguridad%20y%20defensa."
+    },
+    "programa:pp-defensa-3": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 103",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=103",
+      "quote": "ELEVAREMOS EL NÚMERO DE EFECTIVOS DE LAS FUERZAS ARMADAS durante dos legislaturas hasta alcanzar los 140.000 previstos por la ley",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=103:~:text=ELEVAREMOS%20EL%20N%C3%9AMERO%20DE,previstos%20por%20la%20ley"
+    },
+    "programa:pp-defensa-5": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 103",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=103",
+      "quote": "Priorizaremos la inversión en España, promoviendo que el suministro de material de defensa se realice por nuestras empresas o con aliados.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=103:~:text=Priorizaremos%20la%20inversi%C3%B3n%20en,empresas%20o%20con%20aliados."
+    },
+    "programa:pp-defensa-7": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 99",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=99",
+      "quote": "IMPULSAREMOS UNA AUTONOMÍA ESTRATÉGICA ABIERTA que desarrolle una Europa de la seguridad y la defensa",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=99:~:text=IMPULSAREMOS%20UNA%20AUTONOM%C3%8DA%20ESTRAT%C3%89GICA,seguridad%20y%20la%20defensa"
+    },
+    "programa:psoe-defensa-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 270",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=270",
+      "quote": "Reforzaremos el presupuesto específico de Defensa que permita desarrollar los proyectos de planeamiento",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=270:~:text=Reforzaremos%20el%20presupuesto%20espec%C3%ADfico,los%20proyectos%20de%20planeamiento"
+    },
+    "programa:psoe-defensa-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 270",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=270",
+      "quote": "Lideraremos una política industrial de defensa que asegure nuestra autonomía estratégica mediante el fomento de la competitividad, el desarrollo tecnológico y el empleo.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=270:~:text=Lideraremos%20una%20pol%C3%ADtica%20industrial,tecnol%C3%B3gico%20y%20el%20empleo."
+    },
+    "programa:psoe-defensa-3": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 269",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=269",
+      "quote": "Contribuiremos al reforzamiento de las capacidades propias de la Unión Europea en materia de defensa y reforzaremos la participación española en los proyectos PESCO.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=269:~:text=Contribuiremos%20al%20reforzamiento%20de,en%20los%20proyectos%20PESCO."
+    },
+    "programa:psoe-defensa-4": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 269",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=269",
+      "quote": "Mantendremos el apoyo solidario de España a los aliados afectados por el conflicto en Ucrania",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=269:~:text=Mantendremos%20el%20apoyo%20solidario,el%20conflicto%20en%20Ucrania"
+    },
+    "programa:sumar-defensa-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 138",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=138",
+      "quote": "Adoptaremos, en el ámbito específico de la política de defensa, una Estrategia Nacio - nal de Seguridad Humana que fortalezca el compromiso con el derecho internacional humanitario.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=138:~:text=Adoptaremos%2C%20en%20el%20%C3%A1mbito,el%20derecho%20internacional%20humanitario."
+    },
+    "programa:sumar-defensa-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 139",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139",
+      "quote": "Promoveremos la revisión y auditoría de los Programas Especiales de Armamento y otros gastos asociados a planes de defensa con el fin de dotarlos de mayor transpa - rencia.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139:~:text=Promoveremos%20la%20revisi%C3%B3n%20y,mayor%20transpa%20%2D%20rencia."
+    },
+    "programa:sumar-defensa-3": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 139",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139",
+      "quote": "Revisaremos en profundidad la política de exportación de armamento, tanto a nivel estatal como europeo, para prohibir la venta de armas a países que vulneren los dere - chos humanos",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139:~:text=Revisaremos%20en%20profundidad%20la,dere%20%2D%20chos%20humanos"
+    },
+    "programa:sumar-defensa-5": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 139",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139",
+      "quote": "Promoveremos el desplazamiento progresivo de las garantías de seguridad de la OTAN hacia una autonomía estratégica integral al servicio de la ciudadanía europea y no de la industria armamentística",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139:~:text=Promoveremos%20el%20desplazamiento%20progresivo,de%20la%20industria%20armament%C3%ADstica"
+    },
+    "programa:sumar-defensa-9": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 166",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=166",
+      "quote": "Debe tratarse de unos presupuestos en los que no figuren gastos ajenos a la investigación o la innovación (como los de construcción de armamento)",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=166:~:text=Debe%20tratarse%20de%20unos,de%20construcci%C3%B3n%20de%20armamento%29"
+    },
+    "programa:vox-defensa-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 93",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=93",
+      "quote": "Aumentaremos la inversión en Defensa y aseguraremos sueldos dignos y ayudas a la movilidad geográfica",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=93:~:text=Aumentaremos%20la%20inversi%C3%B3n%20en,a%20la%20movilidad%20geogr%C3%A1fica"
+    },
+    "programa:vox-defensa-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 91",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=91",
+      "quote": "Despliegue militar en las fronteras de Ceuta, Melilla y Canarias para garantizar la protección de esos territorios",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=91:~:text=Despliegue%20militar%20en%20las,protecci%C3%B3n%20de%20esos%20territorios"
+    },
+    "programa:vox-defensa-5": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 92",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=92",
+      "quote": "revisaremos la contribución e incluso la per - tenencia de España a organismos internacionales si ac - túan contra los intereses nacionales.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=92:~:text=revisaremos%20la%20contribuci%C3%B3n%20e,contra%20los%20intereses%20nacionales."
+    }
+  },
+  "intro": {
+    "text": "Este tema trata de si España debe seguir en la OTAN, cuánto debe gastar en defensa y qué límites poner a la venta de armamento. En el Congreso votaron por seguir en la OTAN PP, PSOE, Vox y PNV, mientras Sumar, Podemos, Bildu y BNG apoyaron salir de ella. En el Congreso, Sumar, Podemos, ERC, Bildu y BNG votaron también por reducir el gasto en defensa. En sus programas de 2023, PP y PSOE proponen subirlo hasta el 2 % del PIB, Vox plantea un aumento amplio y ERC y BNG, reducirlo de forma notable.",
+    "summary": "Preguntas sobre la OTAN, el nivel de gasto en defensa y la exportación de armamento, con la posición de cada partido según votos y programas."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "a7cdf3f910d59ba2"
+}

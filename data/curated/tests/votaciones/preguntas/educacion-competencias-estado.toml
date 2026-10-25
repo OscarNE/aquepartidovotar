@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4).
+# Por qué: Vox votó sí a devolver las competencias al Estado; PP votó sí a currículos comunes y prueba única, pero se abstuvo en la moción que pedía devolverlas. El resto de partidos votó no.
+
+id = "educacion-competencias-estado"
+tema = "educacion"
+texto = "¿Quién debería tener las competencias en educación?"
+contexto = "Hoy las comunidades autónomas gestionan buena parte de la educación. Cambiarlo afectaría a currículos, evaluaciones y a la gestión de los centros."
+votaciones = ["leg15-s066-20241010-v008", "leg15-s066-20241010-v012", "leg15-s136-20251008-v099", "leg15-s200-20260923-v004"]
+
+[[respuestas]]
+id = "devolver-estado"
+texto = "El Estado debería recuperar todas las competencias educativas."
+
+[[respuestas]]
+id = "mantener-con-minimos"
+texto = "Las comunidades deberían conservarlas, con currículos y prueba de acceso a la universidad comunes."
+
+[[respuestas]]
+id = "mantener-actual"
+texto = "Las comunidades deberían conservarlas tal como están ahora."

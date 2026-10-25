@@ -1,0 +1,1401 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "pensiones",
+    "name": "Pensiones y Seguridad Social",
+    "description": "Sistema de pensiones, revalorización, cotizaciones"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "pensiones-compatibilidad-trabajo",
+          "level": 10,
+          "prompt": "¿Se debería facilitar que una persona jubilada cobre su pensión y siga trabajando a la vez?",
+          "context": "Permitirlo ayuda a quien quiere seguir trabajando y aporta cotizaciones al sistema. A cambio, hay quien piensa que la pensión debe ser para quien ya ha dejado de trabajar.",
+          "answers": [
+            {
+              "id": "facilitar",
+              "label": "Sí, hay que facilitar que se combinen pensión y trabajo",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "con-limites",
+              "label": "Solo en casos concretos y con límites claros",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "no-compatibilizar",
+              "label": "No, la pensión debería ser para quien ya ha dejado de trabajar",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s089-20250122-v003"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pensiones-policia-guardia-civil-jubilacion",
+          "level": 30,
+          "prompt": "¿Deberían poder jubilarse antes los policías nacionales y los guardias civiles por el riesgo de su trabajo?",
+          "context": "Si se reconoce como profesión de riesgo, podrían jubilarse antes de la edad ordinaria, igual que otros colectivos con trabajos peligrosos. Esto tiene un coste para el sistema de pensiones.",
+          "answers": [
+            {
+              "id": "si-profesion-riesgo",
+              "label": "Sí, reconocer su profesión de riesgo y adelantar su jubilación",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "estudiarlo",
+              "label": "Solo si un estudio previo demuestra que está justificado",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mismas-reglas",
+              "label": "No, deberían jubilarse con las mismas reglas que los demás",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s068-20241016-v004",
+                    "congreso:leg15-s183-20260528-v004"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pensiones-permiso-parental-pagado",
+          "level": 50,
+          "prompt": "¿Cómo debería retribuirse el permiso parental de 8 semanas por hijo o hija?",
+          "context": "El Congreso votó una moción que pedía remunerar con cargo a la Seguridad Social las 8 semanas de este permiso, que cubre el cuidado de hijos e hijas hasta los 8 años. Hacerlo supone un gasto para la Seguridad Social y, para las familias, un ingreso durante el tiempo de cuidado.",
+          "answers": [
+            {
+              "id": "sin-prestacion",
+              "label": "Sin prestación pública: la Seguridad Social no debería pagar este permiso.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "prestacion-parcial",
+              "label": "Con una prestación pública parcial: la Seguridad Social pagaría solo una parte de las 8 semanas.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "prestacion-total",
+              "label": "Con una prestación pública íntegra: la Seguridad Social pagaría las 8 semanas completas.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s098-20250313-v008"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "pensiones-competencias-territorio",
+          "level": 30,
+          "prompt": "¿Qué administración debería encargarse de la Seguridad Social y las pensiones?",
+          "context": "Hoy la Seguridad Social tiene una caja y una regulación estatales. Algunos partidos proponen transferir parte de su gestión a determinadas comunidades; otros defienden mantenerla como un sistema único.",
+          "answers": [
+            {
+              "id": "estatal",
+              "label": "El Estado, con una caja y una regulación únicas para todo el país",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-pensiones-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-pensiones-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-pensiones-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-pensiones-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "transferir-regimen",
+              "label": "Las comunidades que lo pidan gestionarían la caja y el pago, con normas comunes",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-pensiones-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-pensiones-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-pensiones-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-pensiones-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "transferir-total",
+              "label": "Las comunidades que lo pidan tendrían todas las competencias, incluida la regulación",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-pensiones-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-pensiones-3",
+                    "programa:junts-pensiones-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-pensiones-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-pensiones-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-1"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pensiones-financiacion",
+          "level": 50,
+          "prompt": "¿Cómo deberían financiarse principalmente las pensiones públicas?",
+          "context": "Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso.",
+          "answers": [
+            {
+              "id": "presupuestos",
+              "label": "Con más aportación de los Presupuestos del Estado, que asumirían los gastos que no son pensiones contributivas",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-pensiones-7"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-pensiones-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-pensiones-2",
+                    "programa:erc-pensiones-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-pensiones-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-pensiones-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-pensiones-3",
+                    "programa:pnv-pensiones-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cotizaciones-ampliadas",
+              "label": "Con más ingresos por cotizaciones, gracias a que haya más cotizantes y bases de cotización más altas",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-pensiones-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-pensiones-7"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-pensiones-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-pensiones-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-pensiones-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-pensiones-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-pensiones-8"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-pensiones-5"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s068-20241016-v004": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, sobre equiparación salarial real y total de la Policía Nacional y la Guardia Civil, así como su jubilación anticipada. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000242",
+      "date": "2024-10-16",
+      "meaning": "Se apoya realizar estudios y modificaciones legislativas para aprobar la jubilación voluntaria anticipada de Policías Nacionales y Guardias Civiles.",
+      "quote": "4. Proceder a los estudios y modificaciones legislativas oportunas, para aprobar la jubilación voluntaria anticipada a Policías Nacionales y Guardias Civiles.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-146.PDF#page=12:~:text=4.%20Proceder%20a%20los,Nacionales%20y%20Guardias%20Civiles.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s089-20250122-v003": {
+      "type": "vote",
+      "title": "Real Decreto-ley 11/2024, de 23 de diciembre, para la mejora de la compatibilidad de la pensión de jubilación con el trabajo.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion089/20250122/Votacion003/VOT_20250122154429.json",
+      "date": "2025-01-22",
+      "meaning": "Votar sí supone convalidar la mejora de la compatibilidad entre cobrar la pensión de jubilación y seguir trabajando.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "no",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s098-20250313-v008": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre la retribución del permiso parental de cuidados de 8 semanas. Se vota en los términos resultantes de la incorporación de la enmienda presentada por el Grupo Parlamentario Vasco (EAJ-PNV).",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000081",
+      "date": "2025-03-13",
+      "meaning": "Apoya remunerar con cargo a la Seguridad Social, con efectos retroactivos al 2 de agosto de 2024, todo el permiso parental de 8 semanas, y garantizar 16 semanas a las familias monomarentales.",
+      "quote": "Aprobar con carácter de urgencia, y en el plazo de un mes, con efectos retroactivos al 2 de agosto de 2024, la remuneración de la totalidad del permiso parental de cuidados de 8 semanas por hijo o hija a cargo hasta los 8 años de edad y con cargo a la Seguridad Social.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-306.PDF#page=16:~:text=Aprobar%20con%20car%C3%A1cter%20de%20urgencia%2C%20y%20en%20el%20plazo%20de%20un%20mes%2C%20con%20efectos%20retroactivos%20al,hija%20a%20cargo%20hasta%20los%208%20a%C3%B1os%20de%20edad%20y%20con%20cargo%20a%20la%20Seguridad%20Social.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s183-20260528-v004": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de las Fuerzas y Cuerpos de Seguridad del Estado en la lucha contra el narcotráfico. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000172",
+      "date": "2026-05-28",
+      "meaning": "Instar al Gobierno a reconocer la profesión de riesgo de policías nacionales y guardias civiles, con coeficiente reductor de la edad de jubilación.",
+      "quote": "2. Impulsar los cambios legislativos oportunos para reconocer la profesión de riesgo a los miembros de la Policía Nacional y de la Guardia Civil, a efectos de que puedan optar al coeficiente reductor de la edad de jubilación debido a la peligrosidad de su trabajo.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-543.PDF#page=18:~:text=2.%20Impulsar%20los%20cambios,peligrosidad%20de%20su%20trabajo.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "abstain",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "programa:bildu-pensiones-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 5",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5",
+      "quote": "Aumento inmediato de las pensiones mínimas hasta los 1.080€, asumiendo también la capacidad propia para complementar estas pensiones",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5:~:text=Aumento%20inmediato%20de%20las,para%20complementar%20estas%20pensiones"
+    },
+    "programa:bildu-pensiones-4": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 5",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5",
+      "quote": "Transferencia del Régimen Económico de la Seguridad Social a las instituciones vascas y navarras.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5:~:text=Transferencia%20del%20R%C3%A9gimen%20Econ%C3%B3mico,instituciones%20vascas%20y%20navarras."
+    },
+    "programa:bng-pensiones-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 11",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11",
+      "quote": "transferencia das competencias en materia de Seguranza Social e pensións, co obxectivo de garantir un sistema sanitario e de atención social ben financiado e unhas pensións dignas",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11:~:text=transferencia%20das%20competencias%20en%20materia%20de%20Seguranza%20Social,atenci%C3%B3n%20social%20ben%20financiado%20e%20unhas%20pensi%C3%B3ns%20dignas"
+    },
+    "programa:bng-pensiones-5": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 18",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=18",
+      "quote": "Garantía de sostemento do sistema público de pensións a través da supresión do veto ao financiamento público, con cargo aos orzamentos e aos impostos que gravan a riqueza.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=18:~:text=Garant%C3%ADa%20de%20sostemento%20do,que%20gravan%20a%20riqueza."
+    },
+    "programa:erc-pensiones-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 96",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96",
+      "quote": "Establir un pla de compensació i retorn de les quantitats sostretes de la caixa de la Seguretat Social per mitjà de despeses impròpies.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96:~:text=Establir%20un%20pla%20de,mitj%C3%A0%20de%20despeses%20impr%C3%B2pies."
+    },
+    "programa:erc-pensiones-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 96",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96",
+      "quote": "ha de ser finançada per les aportacions dels pressupostos públics, no per les aportacions dels treballadors en actiu.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96:~:text=ha%20de%20ser%20finan%C3%A7ada,dels%20treballadors%20en%20actiu."
+    },
+    "programa:junts-pensiones-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 100",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100",
+      "quote": "S’ha d’introduir un mecanisme que incorpori la variable “cost de la vida” a l’hora de calcular els imports de les prestacions",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100"
+    },
+    "programa:junts-pensiones-4": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 103",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=103",
+      "quote": "Transferir les competències de la seguretat social al govern de Catalunya",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=103:~:text=Transferir%20les%20compet%C3%A8ncies%20de,al%20govern%20de%20Catalunya"
+    },
+    "programa:junts-pensiones-7": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 100",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100",
+      "quote": "Seguir avançant en la separació de les fonts de finançament de la Seguretat Social és una de les vies per reduir aquest dèficit.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100:~:text=Seguir%20avan%C3%A7ant%20en%20la,per%20reduir%20aquest%20d%C3%A8ficit."
+    },
+    "programa:pnv-pensiones-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 33",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33",
+      "quote": "exigimos la transferencia de las competencias de gestión del régimen económico de la Seguridad Social, dentro de su carácter unitario y del respeto al principio de solidaridad.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33:~:text=exigimos%20la%20transferencia%20de,al%20principio%20de%20solidaridad."
+    },
+    "programa:pnv-pensiones-3": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 33",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33",
+      "quote": "las cotizaciones deben ser destinadas exclusivamente a fi nanciar prestaciones contributivas",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33:~:text=las%20cotizaciones%20deben%20ser,fi%20nanciar%20prestaciones%20contributivas"
+    },
+    "programa:pnv-pensiones-5": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 34",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34",
+      "quote": "Revisar y, en su caso, eliminar los gastos impropios del Sistema de Seguridad Social entre los que se encuentran las exenciones, bonifi caciones y reducciones de la cotización",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34:~:text=Revisar%20y%2C%20en%20su,reducciones%20de%20la%20cotizaci%C3%B3n"
+    },
+    "programa:pnv-pensiones-8": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 34",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34",
+      "quote": "aquellas personas migrantes que cuenten con contrato de trabajo no necesiten pasar por el proceso de arraigo actualmente vigente.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34:~:text=aquellas%20personas%20migrantes%20que%20cuenten%20con%20contrato%20de,pasar%20por%20el%20proceso%20de%20arraigo%20actualmente%20vigente."
+    },
+    "programa:pp-pensiones-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 20",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=20",
+      "quote": "Impulsaremos la contributividad del sistema y lo dotaremos de mayor transparencia y accesibilidad, de modo que todos los trabajadores puedan acceder con mayor sencillez a la estimación de la pensión futura.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=20:~:text=Impulsaremos%20la%20contributividad%20del,de%20la%20pensi%C3%B3n%20futura."
+    },
+    "programa:psoe-pensiones-7": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 172",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=172",
+      "quote": "Rellenaremos la hucha de las pensiones. El Fondo de Reserva de la Seguridad Social estará dotado con más de 20.000 millones de euros en 2027.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=172:~:text=Rellenaremos%20la%20hucha%20de,de%20euros%20en%202027."
+    },
+    "programa:sumar-pensiones-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 34",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=34",
+      "quote": "el sistema de la Seguridad Social es una función del Estado de la que está excluida toda operación de lucro privado",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=34:~:text=el%20sistema%20de%20la%20Seguridad%20Social%20es%20una,que%20est%C3%A1%20excluida%20toda%20operaci%C3%B3n%20de%20lucro%20privado"
+    },
+    "programa:sumar-pensiones-3": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 15",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=15",
+      "quote": "También se seguirá reforzando el sistema público de pensiones con más ingresos, derivados tanto de los nuevos mecanismos de financiación como del aumento de cotizantes y de mayores bases de cotización.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=15:~:text=Tambi%C3%A9n%20se%20seguir%C3%A1%20reforzando,mayores%20bases%20de%20cotizaci%C3%B3n."
+    },
+    "programa:vox-pensiones-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 25",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=25",
+      "quote": "La solución estructural a largo plazo debe ser el incremento de la natalidad frente al invierno demográfico",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=25:~:text=La%20soluci%C3%B3n%20estructural%20a,frente%20al%20invierno%20demogr%C3%A1fico"
+    }
+  },
+  "intro": {
+    "text": "Este tema trata del sistema de pensiones: si se puede cobrar la pensión y trabajar a la vez, si policías y guardias civiles deben jubilarse antes, cómo pagar el permiso parental y qué administración gestiona la Seguridad Social. En el Congreso, PP, PSOE, Sumar, ERC y PNV votaron por facilitar que se combinen pensión y trabajo, y Vox, Podemos, Junts, Bildu y BNG, en contra. También en el Congreso, PP y Vox apoyaron adelantar la jubilación de policías y guardias civiles. En sus programas de 2023, Sumar defiende una caja estatal única, mientras Junts y BNG proponen transferir todas las competencias a las comunidades que lo pidan.",
+    "summary": "Pensiones y Seguridad Social: compatibilidad con el trabajo, jubilación anticipada, permiso parental, financiación y gestión territorial."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "069d9aae2ecc3a15"
+}

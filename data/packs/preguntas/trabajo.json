@@ -1,5 +1,5 @@
 {
- "candidatas": 95,
+ "candidatas": 84,
  "descripcion": "Salario mínimo, reforma laboral, jornada, sindicatos, autónomos",
  "nombre": "Trabajo",
  "partidos": [
@@ -16,6 +16,26 @@
  ],
  "tema": "trabajo",
  "votaciones": [
+  {
+   "aprobada": false,
+   "fecha": "2024-01-10",
+   "iniciativa": "Real Decreto-ley 7/2023, de 19 de diciembre, por el que se adoptan medidas urgentes, para completar la transposición de la Directiva (UE) 2019/1158, del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo, y para la simplificación y mejora del nivel asistencial de la protección por desempleo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": null,
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoyar la convalidación del decreto que amplía la conciliación de la vida familiar y laboral y simplifica la protección por desempleo.",
+   "texto_votado": "",
+   "votacion": "leg15-s015-20240110-v003"
+  },
   {
    "aprobada": true,
    "fecha": "2024-02-22",
@@ -52,8 +72,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa apoyar unificar el subsidio y la renta agraria para trabajadores del campo con una prestación del 50% del SMI, eliminando el mínimo de peonadas y basando el acceso en la residencia previa en Andalucía o Extremadura.",
-   "texto_votado": "Impulsar las reformas necesarias para la reforma del sistema de protección por desempleo de los trabajadores del campo, unificando el subsidio agrario con la renta agraria, con una prestación equivalente al 50 % del SMI, eliminando el número mínimo de las peonadas para percibirla, como único requisito para la activación inicial del derecho la residencia previa en los territorios de Andalucía o Extremadura por un periodo continuado de tres años, y el haber trabajado en el sector, al menos 30 días, en un periodo superior a un año e inferior a dos años.",
+   "significado_si": "Reformar la protección por desempleo de los trabajadores del campo, unificando subsidio y renta agraria con prestación del 50 % del SMI.",
+   "texto_votado": "Impulsar las reformas necesarias para la reforma del sistema de protección por desempleo de los trabajadores del campo, unificando el subsidio agrario con la renta agraria, con una prestación equivalente al 50 % del SMI",
    "votacion": "leg15-s029-20240314-v045"
   },
   {
@@ -72,8 +92,28 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa apoyar bonificar al 100% las cotizaciones de las empresas por nuevos empleos indefinidos durante el primer año y al 50% en el segundo.",
-   "texto_votado": "Impulsar la disminución en las cotizaciones a las empresas que contraten a trabajadores españoles de manera indefinida, bonificando al 100 % los nuevos empleos creados durante el primer año para cualquier edad, y al 50 % en el segundo año.",
+   "significado_si": "Pide reducir cargas sobre las empresas y suprimir regulaciones como los planes de igualdad, la ley de cambio climático y el impuesto a envases de plástico.",
+   "texto_votado": "1. Promover una reducción drástica de las cargas burocráticas, fiscales y de otro tipo sobre las empresas, y la supresión de las regulaciones abusivas inspiradas por la ideología de género y el fanatismo climático, que perjudican la",
+   "votacion": "leg15-s049-20240620-v009"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar el empleo estable y de calidad en España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "no",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Pide bonificar cotizaciones (100 % el primer año, 50 % el segundo) a empresas que contraten indefinidamente a trabajadores españoles.",
+   "texto_votado": "2. Impulsar la disminución en las cotizaciones a las empresas que contraten a trabajadores españoles de manera indefinida, bonificando al 100 % los nuevos empleos creados durante el primer año para cualquier edad, y al 50 % en el segundo\naño.",
    "votacion": "leg15-s049-20240620-v010"
   },
   {
@@ -92,49 +132,9 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa apoyar eximir de cuota a los autónomos cuyos ingresos netos no alcancen el Salario Mínimo Interprofesional y bonificar totalmente la cuota de los autónomos de baja médica.",
-   "texto_votado": "Promover la exoneración de la cuota de los trabajadores autónomos a aquellos cuyos ingresos netos no lleguen al Salario Mínimo Interprofesional, y la bonificación total a los autónomos que estén de baja médica.",
+   "significado_si": "Pide exonerar de cuota a autónomos con ingresos por debajo del SMI y bonificar totalmente a los autónomos de baja médica.",
+   "texto_votado": "3. Promover la exoneración de la cuota de los trabajadores autónomos a aquellos cuyos ingresos netos no lleguen al Salario Mínimo Interprofesional, y la bonificación total a los autónomos que estén de baja médica.",
    "votacion": "leg15-s049-20240620-v011"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2024-06-20",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar el empleo estable y de calidad en España.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí significa apoyar reformas legislativas con deducciones fiscales y reducciones de cotizaciones a empresas que creen empleo para familias numerosas, personas con hijos con discapacidad o mujeres embarazadas o con hijos pequeños.",
-   "texto_votado": "Promover reformas legislativas que favorezcan a las empresas que creen empleo para padres o madres de familias numerosas o que tengan hijos con discapacidad, así como para mujeres embarazadas o con hijos de edades comprendidas entre 0 y 3 años, en concreto con deducciones de su cuota íntegra del Impuesto sobre Sociedades y con reducciones de su cotización a la Seguridad Social.",
-   "votacion": "leg15-s049-20240620-v012"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2024-06-20",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar el empleo estable y de calidad en España.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí significa apoyar incentivos fiscales para fomentar la contratación indefinida como vía para mejorar la calidad del empleo.",
-   "texto_votado": "Fomentar la creación de empleo de calidad mediante el establecimiento de incentivos fiscales para la contratación indefinida.",
-   "votacion": "leg15-s049-20240620-v013"
   },
   {
    "aprobada": false,
@@ -152,9 +152,29 @@
     "sumar": "no",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa apoyar reformas laborales para el sector turístico, incluyendo jubilación anticipada con coeficientes reductores, prohibir la subcontratación de actividades propias de las empresas turísticas y aumentar las inspecciones de trabajo.",
-   "texto_votado": "Impulsar las reformas pertinentes en materia laboral de las trabajadoras y trabajadores del sector turístico, en particular la facilitación de la jubilación anticipada con aplicación de coeficientes reductores y la prohibición de subcontratación de actividades que son propias a las empresas turísticas, así como el incremento de las inspecciones de trabajo en el sector.",
+   "significado_si": "Se apoyan reformas laborales en el turismo: jubilación anticipada con coeficientes reductores, prohibir la subcontratación de actividades propias y más inspecciones de trabajo.",
+   "texto_votado": "Impulsar las reformas pertinentes en materia laboral de las trabajadoras y trabajadores del sector turístico, en particular la facilitación de la jubilación anticipada con aplicación de coeficientes reductores y la prohibición de",
    "votacion": "leg15-s049-20240620-v018"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-06-20",
+   "iniciativa": "Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo, y para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Convalidar el decreto-ley que simplifica y mejora la protección por desempleo y completa la normativa de conciliación de la vida familiar y profesional.",
+   "texto_votado": "",
+   "votacion": "leg15-s049-20240620-v019"
   },
   {
    "aprobada": false,
@@ -172,8 +192,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa instar al Gobierno a reducir la jornada laboral máxima semanal sin reducir el salario, adoptar medidas para racionalizar y reducir el tiempo de trabajo (limitando el trabajo nocturno, los turnos rotatorios y las horas complementarias) y volver a fijar la edad ordinaria de jubilación en los 65 años.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno español a: 1. Llevar a cabo la necesaria modificación del artículo 34 del Real Decreto Legislativo 2/2015... a fin de reducir la duración de la jornada máxima semanal sin reducción del salario de las personas trabajadoras. 2. Adoptar todas las medidas normativas oportunas para mejorar el reparto del tiempo de trabajo y la racionalización del mismo... 3. Realizar las modificaciones legislativas oportunas para establecer de nuevo la edad ordinaria de jubilación en los 65 años.",
+   "significado_si": "Apoya instar al Gobierno a reducir la jornada máxima semanal sin bajar el salario, mejorar el reparto del tiempo de trabajo y volver a fijar la jubilación ordinaria en 65 años.",
+   "texto_votado": "1. Llevar a cabo la necesaria modificación del artículo 34 del Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores, así como de todos aquellos otros\npreceptos que resulten oportunos a fin de reducir la duración de la jornada máxima semanal sin reducción del salario de las personas trabajadoras.",
    "votacion": "leg15-s058-20240911-v010"
   },
   {
@@ -212,9 +232,29 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar que se incremente hasta el 100% el salario en los casos de incapacidad temporal extraordinaria derivados de la DANA.",
-   "texto_votado": "Incrementar hasta el 100 % el salario de los casos de incapacidad temporal extraordinaria recogidos en el RD-Ley, de forma proporcional en función de los ingresos referenciados al IPREM.",
-   "votacion": "leg15-s079-20241121-v058"
+   "significado_si": "Pide medidas para empresas, autónomos y trabajadores afectados: gestión de ERTE de fuerza mayor, bonificaciones, pago de prestaciones y protección de autónomos.",
+   "texto_votado": "6. Desarrollar de manera ágil y eficaz las medidas necesarias para paliar el impacto de la DANA en las empresas, los autónomos y los propios trabajadores. En particular,",
+   "votacion": "leg15-s079-20241121-v051"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-11-28",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la necesidad de implementar de manera urgente las ayudas que necesitan los afectados por la DANA.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "abstencion",
+    "erc": "abstencion",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Pide ampliar los criterios de acceso a ayudas directas para incluir a todos los autónomos afectados, incluidos desplazados y nuevos autónomos.",
+   "texto_votado": "4. Ampliar los criterios de acceso a las ayudas directas para no dejar fuera a ningún autónomo afectado por la DANA, lo que debe incluir:",
+   "votacion": "leg15-s082-20241128-v006"
   },
   {
    "aprobada": false,
@@ -232,9 +272,69 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que aumente la indemnización por despido improcedente hasta recuperar el nivel previo a la reforma laboral de 2012, para que sea más disuasoria para las empresas.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: Aumentar, en consonancia con el requerimiento realizado por el Consejo de Europa, la indemnización por despido improcedente de manera que garantice la protección de las personas trabajadoras y sea disuasoria para el empresario, recuperando la suficiencia previa a la Reforma Laboral del 2012 mediante modificación de la legislación laboral en materia de despidos.",
+   "significado_si": "Apoya instar al Gobierno a aumentar la indemnización por despido improcedente para que proteja a los trabajadores y sea disuasoria para el empresario, recuperando la suficiencia previa a la reforma laboral de 2012.",
+   "texto_votado": "Aumentar, en consonancia con el requerimiento realizado por el Consejo de Europa, la indemnización por despido improcedente de manera que garantice la protección de las personas trabajadoras y sea disuasoria para el empresario, recuperando\nla suficiencia previa a la Reforma Laboral del 2012 mediante modificación de la legislación laboral en materia de despidos.",
    "votacion": "leg15-s088-20241219-v056"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-12-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la democratización del sistema de representatividad y la lucha contra la precariedad laboral y económica del sector del transporte de mercancías por carretera.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Pide modificar la normativa de representatividad en el Comité Nacional de Transportes para reflejar a autónomos y pequeños empresarios.",
+   "texto_votado": "Modificar la normativa que regula la representatividad del sector en el Comité Nacional de Transportes, para garantizar una representación justa y democrática de manera que los criterios de acceso permitan reflejar la realidad de los",
+   "votacion": "leg15-s088-20241219-v067"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-12-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la democratización del sistema de representatividad y la lucha contra la precariedad laboral y económica del sector del transporte de mercancías por carretera.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Pide que el transporte de mercancías no se pague por debajo de los costes reales, con el observatorio de costes como referencia obligatoria.",
+   "texto_votado": "Establecer que los servicios de transporte de mercancías no se paguen por debajo de los costos reales, usando el observatorio de costes del Ministerio de Transportes como referencia obligatoria y sin posibilidad de pactos en contra.",
+   "votacion": "leg15-s088-20241219-v068"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-11",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, para la recuperación de la bonificación de las cuotas patronales de la Seguridad Social para los empresarios de las ciudades de Ceuta y Melilla, cuyas actividades estén encuadradas en los sectores recogidos en la presente ley, con cuentas de cotización y trabajadores asignados a dichas empresas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "abstencion",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Apoyar que se recupere la bonificación de las cuotas patronales a la Seguridad Social para empresas de los sectores afectados en Ceuta y Melilla.",
+   "texto_votado": "",
+   "votacion": "leg15-s096-20250311-v002"
   },
   {
    "aprobada": true,
@@ -252,8 +352,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa pedir al Gobierno que remunere con carácter de urgencia y retroactivo al 2 de agosto de 2024 el permiso parental de 8 semanas con cargo a la Seguridad Social, y que las familias monomarentales tengan garantizado un permiso de 16 semanas.",
-   "texto_votado": "Aprobar con carácter de urgencia, y en el plazo de un mes, con efectos retroactivos al 2 de agosto de 2024, la remuneración de la totalidad del permiso parental de cuidados de 8 semanas por hijo o hija a cargo hasta los 8 años de edad y con cargo a la Seguridad Social. - Garantizar la existencia de un permiso parental de 16 semanas para las familias monomarentales, de tal manera que no se vean perjudicadas.",
+   "significado_si": "Apoya remunerar con cargo a la Seguridad Social, con efectos retroactivos al 2 de agosto de 2024, todo el permiso parental de 8 semanas, y garantizar 16 semanas a las familias monomarentales.",
+   "texto_votado": "Aprobar con carácter de urgencia, y en el plazo de un mes, con efectos retroactivos al 2 de agosto de 2024, la remuneración de la totalidad del permiso parental de cuidados de 8 semanas por hijo o hija a cargo hasta los 8 años de edad y con cargo a la Seguridad Social.",
    "votacion": "leg15-s098-20250313-v008"
   },
   {
@@ -272,8 +372,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar que el Gobierno dé prioridad a la contratación de trabajadores españoles frente a los extranjeros, facilite y abarate el retorno de los que trabajan fuera (incluidos sanitarios), y adopte medidas de bajada de impuestos y acceso a la vivienda para frenar la emigración, en un contexto en el que la moción vincula explícitamente este fenómeno con la política de inmigración del Gobierno.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Desarrollar políticas sociales para la protección de los trabajadores españoles con el fin de brindarles oportunidades reales y condiciones materiales suficientes... 2. Establecer la prioridad nacional en la contratación laboral y la generación de puestos de trabajo... 3. Favorecer el retorno de trabajadores españoles con actuaciones como las siguientes... 4. Impulsar las siguientes medidas específicamente en materia sanitaria...",
+   "significado_si": "Insta al Gobierno a dar prioridad nacional en la contratación, con bonificaciones a contratar españoles, a favorecer el retorno de trabajadores españoles del extranjero y a adoptar medidas sanitarias como mejorar las retribuciones de los médicos.",
+   "texto_votado": "1. Desarrollar políticas sociales para la protección de los trabajadores españoles con el fin de brindarles oportunidades reales y condiciones materiales suficientes: estabilidad económica, sueldos dignos, horarios que faciliten la\nconciliación, acceso a la vivienda y la posibilidad de formar un hogar en su propia tierra.",
    "votacion": "leg15-s106-20250410-v011"
   },
   {
@@ -352,9 +452,29 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Pedir al Gobierno que modifique la ley para que la indemnización por despido improcedente sea realmente disuasoria y reparadora para la persona trabajadora, conforme a la Carta Social Europea y el Convenio 158 de la OIT.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a adoptar las medidas necesarias para que la legislación española dé cumplimiento a lo dispuesto por los instrumentos internacionales ratificados, en particular la Carta Social Europea, en la interpretación que de ella hace el Comité Europeo de Derechos Sociales, y el Convenio 158 de la Organización Internacional del Trabajo, regulando una indemnización en caso de despido improcedente que sea realmente disuasoria y restaurativa.",
+   "significado_si": "Se insta al Gobierno a regular una indemnización por despido improcedente realmente disuasoria y restaurativa, conforme a la Carta Social Europea y el Convenio 158 de la OIT.",
+   "texto_votado": "'El Congreso de los Diputados insta al Gobierno a adoptar las medidas necesarias para que la legislación española dé cumplimiento a lo dispuesto por los instrumentos internacionales ratificados, en particular la Carta Social Europea, en la interpretación que de ella hace el Comité Europeo de Derechos Sociales, y el Convenio 158 de la Organización Internacional del Trabajo, regulando una indemnización en caso de despido improcedente que sea realmente disuasoria y restaurativa.'",
    "votacion": "leg15-s132-20250917-v003"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-10-08",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las actuaciones que piensa acometer el Gobierno en apoyo al medio rural y al sistema agroalimentario, en particular al sector primario y al forestal, por su contribución en la lucha contra los incendios, en un contexto de cambio climático.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "abstencion"
+   },
+   "significado_si": "Se pide revisar la regulación social y laboral que dificulta el acceso a mano de obra en zonas rurales, incluida la contratación de inmigrantes regulares en origen.",
+   "texto_votado": "Revisar la regulación social y laboral que está impidiendo el acceso a mano de obra en las zonas rurales, entre ellas la contratación de inmigrantes regulares en origen",
+   "votacion": "leg15-s136-20251008-v115"
   },
   {
    "aprobada": false,
@@ -392,8 +512,8 @@
     "sumar": "si",
     "vox": "abstencion"
    },
-   "significado_si": "Votar sí implica apoyar que el Gobierno impulse medidas legislativas para que los empleados públicos de todas las Administraciones que estén o hayan estado en situación de abuso de temporalidad o fraude (incluidos los ya cesados) obtengan la condición de empleados públicos fijos.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: Impulsar las medidas legislativas necesarias para que los empleados públicos de todas las Administraciones que estén contratados por un tiempo superior al legal o en abuso de temporalidad o lo hayan estado y hayan sido cesados, obtengan la condición de empleados públicos fijos.",
+   "significado_si": "Apoya impulsar leyes para que los empleados públicos en abuso de temporalidad, en activo o cesados, obtengan la condición de fijos.",
+   "texto_votado": "Impulsar las medidas legislativas necesarias para que los empleados públicos de todas las Administraciones que estén contratados por un tiempo superior al legal o en abuso de temporalidad o lo hayan estado y hayan sido cesados, obtengan la condición de empleados públicos fijos.",
    "votacion": "leg15-s141-20251022-v003"
   },
   {
@@ -412,149 +532,9 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa apoyar un paquete de medidas fiscales y laborales a favor de los autónomos: eliminar la cuota para quienes ganen menos del SMI, ampliar plazos de pago a Hacienda, rebajar el IRPF, reducir el gasto público considerado superfluo, bonificar contrataciones, impulsar la FP dual y derogar el actual sistema de cotización por rendimientos (RD-ley 13/2022), entre otras.",
-   "texto_votado": "1. Eliminar la cuota de autónomos para quienes ingresen menos que el Salario Mínimo. 2. Extender a seis meses el plazo que tiene el contribuyente para hacer efectivo el pago a Hacienda... 4. Reducir el IRPF a un tipo del 15 % a aplicar sobre bases imponibles inferiores a 70.000 euros y un tipo del 25 % a aplicar sobre bases imponibles superiores... 5. Llevar a cabo una drástica reducción del gasto no esencial, superfluo, ideológico e improductivo... 11. Impulsar la derogación de las modificaciones legislativas incorporadas por el Real Decreto-ley 13/2022...",
+   "significado_si": "Se insta al Gobierno a aliviar la carga fiscal y de cotización de los autónomos: eliminar la cuota para ingresos bajo el SMI, rebajar el IRPF, ampliar plazos de pago, bonificar contrataciones y derogar el nuevo sistema de cotización, entre otras medidas.",
+   "texto_votado": "«El Congreso de los Diputados, insta al Gobierno a:\n1. Eliminar la cuota de autónomos para quienes ingresen menos que el Salario Mínimo.",
    "votacion": "leg15-s146-20251113-v061"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "si",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica apoyar que los autónomos coticen a la Seguridad Social según un sistema real y progresivo basado en sus ingresos reales, con tramos ajustados a su capacidad económica.",
-   "texto_votado": "Implantar un sistema de cotización real y progresivo basado en ingresos reales, tramos claros y cuotas ajustadas a la capacidad económica.",
-   "votacion": "leg15-s159-20260212-v009"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "abstencion",
-    "pnv": "abstencion",
-    "podemos": "si",
-    "pp": "abstencion",
-    "psoe": "no",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica apoyar que se creen nuevos tramos de cotización más altos para los autónomos con ingresos reales superiores a 6.000 euros mensuales.",
-   "texto_votado": "Incorporar nuevos tramos de cotización por trabajadores autónomos con ingresos reales superiores a 6000 euros mensuales.",
-   "votacion": "leg15-s159-20260212-v010"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "abstencion",
-    "psoe": "no",
-    "sumar": "si",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica apoyar una cuota reducida para los autónomos con ingresos inferiores al SMI, financiada con aportaciones de los Presupuestos Generales del Estado para no perder derechos a futuras prestaciones.",
-   "texto_votado": "Establecer una cuota reducida para los trabajadores autónomos con ingresos inferiores al SMI con las aportaciones necesarias de los Presupuestos Generales del Estado para garantizar el mantenimiento de la base de cotización a efectos de generar derecho a futuras prestaciones.",
-   "votacion": "leg15-s159-20260212-v011"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "si",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "abstencion"
-   },
-   "significado_si": "Votar sí implica apoyar convertir la prestación por cese de actividad de los autónomos en una prestación de desempleo real, equivalente a la de los asalariados, con requisitos más razonables.",
-   "texto_votado": "Convertir la prestación por cese de la actividad en una prestación por desempleo real, equiparable a la de los trabajadores incluidos en el Régimen General de la Seguridad Social con requisitos razonables y trámites ágiles.",
-   "votacion": "leg15-s159-20260212-v012"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "abstencion",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "abstencion"
-   },
-   "significado_si": "Votar sí implica apoyar crear un subsidio para autónomos mayores de 52 años equivalente al que existe para los trabajadores asalariados.",
-   "texto_votado": "Crear un subsidio para mayores de 52 años autónomos, equivalente al subsidio para los trabajadores incluidos en el Régimen General de la Seguridad Social.",
-   "votacion": "leg15-s159-20260212-v013"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "si",
-    "vox": "abstencion"
-   },
-   "significado_si": "Votar sí implica apoyar que las prestaciones de enfermedad, maternidad, paternidad, lactancia y cuidado de menores con enfermedades graves de los autónomos se equiparen a las de los asalariados.",
-   "texto_votado": "Equiparar las prestaciones de enfermedad, maternidad, paternidad, lactancia y por cuidado de menores con enfermedades graves de los trabajadores autónomos a las previstas por situaciones análogas de los trabajadores incluidos en el Régimen General de la Seguridad Social.",
-   "votacion": "leg15-s159-20260212-v014"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Votar sí implica apoyar regular a los TRADE con un registro obligatorio de contratos y reconocerles derecho a indemnización y a una prestación de desempleo efectiva.",
-   "texto_votado": "Regular los TRADE estableciendo un registro obligatorio de contratos, así como el derecho a indemnización y una prestación de desempleo efectiva.",
-   "votacion": "leg15-s159-20260212-v016"
   },
   {
    "aprobada": false,
@@ -578,8 +558,28 @@
   },
   {
    "aprobada": false,
+   "fecha": "2026-03-17",
+   "iniciativa": "Proposición de Ley del Grupo Parlamentario Mixto, para la modificación del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público y de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Votar sí supone admitir a trámite la proposición de ley que modifica el Estatuto Básico del Empleado Público y la Ley General de Subvenciones.",
+   "texto_votado": "",
+   "votacion": "leg15-s165-20260317-v001"
+  },
+  {
+   "aprobada": true,
    "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Junts per Catalunya, sobre las dificultades fiscales y económicas de la clase media y trabajadora.",
    "posiciones": {
     "bildu": "abstencion",
     "bng": "si",
@@ -587,34 +587,34 @@
     "junts": "si",
     "pnv": "si",
     "podemos": "no",
-    "pp": "abstencion",
+    "pp": "si",
     "psoe": "no",
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Vale a favor de una reforma integral de la fiscalidad y protección patrimonial de los autónomos: revisar la cotización por ingresos reales, ampliar deducciones de gastos (vehículo, vivienda, suministros) y proteger la vivienda habitual del autónomo frente a embargos por deudas de su actividad.",
-   "texto_votado": "Aprobar una ley para la reforma integral del trabajo autónomo, que entre otras medidas, implique: a. Atender la reivindicación de los autónomos para modificar el RDL 13/2022... b. Aumentar el porcentaje aplicable a los gastos de difícil justificación hasta el 10 %...",
-   "votacion": "leg15-s169-20260326-v016"
+   "significado_si": "Aprobar las medidas para autónomos: deflactar impuestos, más deducciones, devolución trimestral del IVA, rebaja del impuesto de sociedades y reforma del trabajo autónomo.",
+   "texto_votado": "4. Para los autónomos:",
+   "votacion": "leg15-s169-20260326-v040"
   },
   {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
+   "aprobada": true,
+   "fecha": "2026-07-23",
+   "iniciativa": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes Balears.",
    "posiciones": {
     "bildu": "si",
-    "bng": "no",
+    "bng": "si",
     "erc": "si",
-    "junts": "si",
+    "junts": "abstencion",
     "pnv": "si",
     "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Vale a favor de que el salario mínimo interprofesional varíe según el coste de vida de cada territorio en lugar de ser único para todo el Estado.",
-   "texto_votado": "Ajustar el salario mínimo interprofesional (SMI) al coste real de la vida en cada nación o comunidad autónoma, permitiendo que su cuantía sea superior en aquellos lugares donde los precios de bienes y servicios esenciales sean mayores...",
-   "votacion": "leg15-s169-20260326-v025"
+   "significado_si": "Votar sí implica convalidar las medidas urgentes sobre jubilación parcial anticipada del personal laboral de las Administraciones Públicas y el complemento de insularidad en Illes Balears.",
+   "texto_votado": "",
+   "votacion": "leg15-s193-20260723-v008"
   }
  ]
 }
