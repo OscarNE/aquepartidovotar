@@ -1,6 +1,8 @@
+import { Arrow } from './Arrow'
 import type { ReactNode } from 'react'
 import { Brand, ElectionNotice, Navigation, SiteFooter } from './App'
 import { LEGAL } from './legal'
+import { RollingCubes } from './RollingCubes'
 
 // The layout of the site's static pages (prerender.mjs): the landing's header and
 // footer around a single readable column. `path` is the page's own href, for the menu.
@@ -132,7 +134,7 @@ export function Privacy() {
 
 // What the sources page lists, computed from the quiz files at build time (prerender.tsx).
 export type SourceList = {
-  programs: { party: string; title: string; url: string; host: string; citations: number }[]
+  programs: { party: string; color: string; title: string; url: string; host: string; citations: number }[]
   votes: { date: string; title: string; url: string }[]
 }
 
@@ -143,7 +145,9 @@ const number = new Intl.NumberFormat('es')
 export function Sources({ programs, votes }: SourceList) {
   return (
     <InfoPage path="/dist/fuentes/index.html">
-      <h1>Fuentes</h1>
+      {/* As Metodología: the page's name small, the question it answers on one line. */}
+      <p className="method-kicker">Fuentes</p>
+      <h1 data-fit><span>¿En qué se basa el test?</span></h1>
       <p className="method-lede">
         Los documentos en los que se apoya cada test. Las listas salen de los propios datos del test: son
         exactamente los que usa.
@@ -157,28 +161,42 @@ export function Sources({ programs, votes }: SourceList) {
         <ul className="method-sources">
           {programs.map((p) => (
             <li key={p.url}>
-              <strong>{p.party}</strong>{' '}
+              <strong><i className="method-swatch" style={{ background: p.color }} aria-hidden="true" />{p.party}</strong>{' '}
               <a href={p.url}>{p.title}</a>{' '}
               <small>{p.host} · {number.format(p.citations)} citas</small>
             </li>
           ))}
         </ul>
       </section>
-      <section>
+      {/* The votes, set apart: a band of the other colour, like Metodología's. */}
+      <section className="method-band inverted">
         <h2>Votaciones del Congreso</h2>
-        <p>
+        <p className="method-band-lede">
           {number.format(votes.length)} votaciones del Pleno del Congreso de los Diputados en la XV legislatura,
           {votes.length > 0 && <> de {date(votes.at(-1)!.date)} a {date(votes[0].date)},</>} tomadas de sus{' '}
           <a href="https://www.congreso.es/es/opendata/votaciones">datos abiertos</a>.
         </p>
         <details className="method-more">
-          <summary>Ver las {number.format(votes.length)} votaciones</summary>
-          <ol className="method-sources">
+          <summary>Ver las {number.format(votes.length)} votaciones<Arrow /></summary>
+          {/* A search over the list, like the result's (filtered by main.tsx: the page is
+              static, its script adds this). */}
+          <div className="quiz-review-tools method-search">
+            <label className="quiz-review-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+              <span className="sr-only">Buscar en las votaciones</span>
+              <input type="search" data-filter="votes" placeholder="Buscar: vivienda, energía…" />
+            </label>
+            <p className="quiz-review-count" data-filter-count="votes" aria-live="polite">{number.format(votes.length)} votaciones</p>
+          </div>
+          <ol className="method-sources" data-filter-list="votes">
             {votes.map((v) => (
               <li key={v.url}><small>{date(v.date)}</small> <a href={v.url}>{v.title}</a></li>
             ))}
           </ol>
         </details>
+        {/* The landing's party cubes rolling across the brand, to close, on the band's dark
+            (paced by main.tsx). */}
+        <RollingCubes />
       </section>
     </InfoPage>
   )

@@ -656,6 +656,40 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 
 /* Methodology (Methodology.tsx): one of its sections, the score, a band of the other
    colour; the parties as their chips; the scale and the share of documented values drawn. */
+/* Fuentes: each programme under its party's colour; in the band, the votes' paragraph in
+   the type of the landing's statements, and «Ver las…» as the site's arrow links (the
+   arrow turns down when open). */
+.method-swatch { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 3px; vertical-align: .05em; }
+.method .method-band-lede {
+  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 3.6vw, 34px); line-height: 1.2; letter-spacing: -.03em;
+  text-align: justify; text-align-last: left; hyphens: auto;
+}
+.method-band-lede a { color: inherit; }
+.method-band .method-more summary {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; padding: 8px 0; font-weight: 700; list-style: none; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.method-band .method-more summary::-webkit-details-marker { display: none; }
+.method-band .method-more summary .arrow { transition: transform .25s cubic-bezier(.3, 0, .2, 1); }
+.method-band .method-more[open] summary .arrow { transform: rotate(90deg); }
+/* The 131 votes in a box of their own that scrolls, like the result's review: most of
+   the screen, framed; white with black words with the light theme. */
+.method-band .method-search { margin-top: 18px; }
+.method .method-search .quiz-review-count { margin: 0 4px; font-size: 13px; text-align: left; } /* not the column's paragraph */
+.method-band .method-search + .method-sources { margin-top: 12px; }
+.method-sources li[hidden] { display: none; }
+.method-band .method-sources {
+  max-height: 64svh; margin-top: 18px; padding: 0 16px; overflow-y: auto; overscroll-behavior: contain;
+  border: 1.5px solid var(--line); border-radius: 20px; scrollbar-width: thin; scrollbar-gutter: stable;
+}
+.method-band .method-sources li:first-child { border-top: 0; }
+.landing[data-theme="light"] .method-band .method-sources {
+  --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4; background: var(--bg); color: var(--fg); border-color: var(--bg);
+}
+/* The cubes inside the band: its black their edges, well under the link, edge to edge. */
+.method-band .rolling-cubes { --cube-body: var(--bg); margin: clamp(140px, 26vw, 220px) calc(-1 * var(--page-x)) 0; }
+/* A page that ends in its band goes straight into the footer, no white strip between. */
+.method:has(> .method-band:last-child) { padding-bottom: 0; }
 .method > .rolling-cubes { margin: clamp(140px, 26vw, 220px) calc(-1 * var(--page-x)) 0; } /* edge to edge, as on the landing, well under the key */
 .method .method-band {
   margin-top: 72px; /* the standard end of a stretch of page before a band, as on the topic pages */

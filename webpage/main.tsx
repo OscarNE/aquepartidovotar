@@ -15,6 +15,25 @@ if (root) {
     createRoot(root).render(app)
   }
 } else {
+  // Searches over a list (Fuentes' votes): every word, no accents nor capitals.
+  const plain = (text: string) => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
+  for (const input of document.querySelectorAll<HTMLInputElement>('input[data-filter]')) {
+    const name = input.dataset.filter
+    const list = document.querySelector(`[data-filter-list="${name}"]`)
+    const count = document.querySelector(`[data-filter-count="${name}"]`)
+    if (!list) continue
+    const items = [...list.children] as HTMLElement[]
+    input.addEventListener('input', () => {
+      const words = plain(input.value).split(/\s+/).filter(Boolean)
+      let shown = 0
+      for (const item of items) {
+        const hit = words.every((word) => plain(item.textContent ?? '').includes(word))
+        item.hidden = !hit
+        if (hit) shown++
+      }
+      if (count) count.textContent = words.length ? (shown ? `${shown} de ${items.length} votaciones` : 'Ninguna votación con esas palabras') : `${items.length} votaciones`
+    })
+  }
   // Lines that fill their column (data-fit), now and when the fonts or the width change.
   const fit = () => fitWidth()
   fit()

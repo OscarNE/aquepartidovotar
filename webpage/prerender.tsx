@@ -54,6 +54,7 @@ function sources(programas: QuizFile, votaciones: QuizFile): SourceList {
     if (known) { known.citations++; continue }
     programs.set(url, {
       party: programas.parties.find((p) => p.id === party)?.name ?? party,
+      color: programas.parties.find((p) => p.id === party)?.color ?? 'currentColor',
       title: source.title.replace(/, p\. \d+(-\d+)?$/, ''),
       url, host: new URL(url).hostname.replace(/^www\./, ''), citations: 1,
     })
@@ -81,7 +82,7 @@ export async function renderPages() {
       markup: renderToString(<Methodology votaciones={stats(votaciones)} programas={stats(programas)} />),
     },
     {
-      dir: 'fuentes', title: 'Fuentes',
+      dir: 'fuentes', title: 'Fuentes', script: true, // the title's fit and the rolling cubes (main.tsx)
       description: 'Los programas electorales y las votaciones del Congreso en los que se apoya cada test.',
       markup: renderToString(<Sources {...sources(programas, votaciones)} />),
     },
