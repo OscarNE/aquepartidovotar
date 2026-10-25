@@ -657,7 +657,11 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 /* Topic pages (Topics.tsx): the method page's column; each question with its answers
    lettered, and below, party by party, the answer it stands closest to; its sources
    open under it (details, no JavaScript needed). */
-.topic-updated { margin: 0; color: var(--muted); font-size: 14px; }
+/* A topic page's head: the name, then as its subtitle the date of the last update, then
+   what it rests on, justified (its last line from the left), like the lede under it. */
+.method .topic-updated { margin: 0 0 8px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 17px; text-align: left; }
+.method .topic-basis { text-align: justify; text-align-last: left; hyphens: auto; }
+.method .topic-basis { margin: 0 0 18px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; font-weight: 600; line-height: 1.4; }
 .method .topic-test h2 { margin-bottom: 6px; }
 .method .topic-test > p { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
 .topic-question { padding: 22px 0 8px; border-top: 1.5px solid var(--line); margin-top: 22px; }
@@ -787,12 +791,15 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 /* A stroke too, the light shade alone fades on poor screens; much softer than the keys'
    so the cards don't look like buttons. */
 .test-modes-info > div { padding: 14px 16px; border: 1.5px solid color-mix(in srgb, var(--fg) 28%, var(--bg)); border-radius: 14px; background: color-mix(in srgb, var(--fg) 5%, var(--bg)); }
-.test-modes-info dt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 8px; font-size: 17px; }
+.test-modes-info dt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; font-size: 17px; }
 /* Title and chips on one line, down to the narrowest phones. */
 .test-modes-chips { display: flex; gap: 4px; }
+/* Below that, where «Completo» and its chips no longer fit on one line: both cards put
+   their chips under the title, so the two always look alike. */
+@media (max-width: 355px) { .test-modes-info dt { flex-direction: column; align-items: flex-start; } }
 .test-modes-chips span {
   /* Tags, not buttons: a soft fill and no stroke. */
-  padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--fg) 10%, var(--bg));
+  padding: 4px 8px; border-radius: 999px; background: color-mix(in srgb, var(--fg) 10%, var(--bg));
   font-size: 13px; font-weight: 600; white-space: nowrap;
 }
 .test-modes-info dd { margin: 8px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.4; }

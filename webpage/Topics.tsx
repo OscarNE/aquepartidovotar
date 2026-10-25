@@ -29,6 +29,12 @@ export type TopicIndexData = {
 // The order the tests are shown in: what was voted, then what was promised.
 const TESTS = ['votaciones', 'programas'] as const
 const letter = (index: number) => String.fromCharCode(65 + index)
+// What the pages rest on, said plainly at the top: not the coming election's manifestos
+// (the data's election is the one being prepared for, see eleccion.toml), but what the
+// tests cover today. TODO: from the data (metadata.test), like TESTS in Quiz.tsx; until
+// then, change it with them when the 29N manifestos come in.
+const BASIS = 'Programas de las generales de 2023 y votaciones del Congreso de la XV legislatura (2023–2026)'
+
 export const topicHref = (id: string) => pageHref(`/dist/temas/${id}/index.html`)
 
 
@@ -72,10 +78,12 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
   const others = index.topics.filter((other) => other.page && other.id !== topic.id)
   return (
     <InfoPage path={`/dist/temas/${topic.id}/index.html`}>
-      <p className="method-kicker">Tema · {data.election.name}</p>
+      {/* Before anything, where the reader stands: under the name, when it was last
+          updated (the subtitle) and what it rests on; then the lede. */}
       <h1>{topic.name}</h1>
-      <p className="method-lede">{intro?.text ?? topic.description}</p>
       <p className="topic-updated">Actualizado el {date(data.updated)}</p>
+      <p className="topic-basis">{BASIS}.</p>
+      <p className="method-lede">{intro?.text ?? topic.description}</p>
       {TESTS.filter((test) => data.tests[test].questions.length).map((id) => {
         const test = data.tests[id]
         return (
@@ -117,7 +125,7 @@ export function TopicIndex({ index }: { index: TopicIndexData }) {
   const topics = index.topics.filter((topic) => topic.page)
   return (
     <InfoPage path="/dist/temas/index.html">
-      <p className="method-kicker">{index.election.name}</p>
+      <p className="method-kicker">{BASIS}</p>
       <h1>Temas</h1>
       <p className="method-lede">
         Qué ha votado y qué propone cada partido, tema a tema, con las mismas preguntas del test y sus fuentes.

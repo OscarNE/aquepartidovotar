@@ -21,8 +21,8 @@ export function Brand() {
 const NAV_ITEMS = [
   ['Inicio', '/'],
   ['Test político', '/test/index.html'],
-  // The topic pages, generated from the pipeline's data (Topics.tsx); two of them by name.
-  ['Temas', '/dist/temas/index.html'],
+  // Two topic pages (Topics.tsx) by name. Their index is left out for the v0.1, not
+  // finished; to bring it back: ['Temas', '/dist/temas/index.html'].
   ['Vivienda', '/dist/temas/vivienda/index.html'],
   ['Inmigración', '/dist/temas/inmigracion/index.html'],
   ['Metodología', '/dist/metodologia/index.html'],

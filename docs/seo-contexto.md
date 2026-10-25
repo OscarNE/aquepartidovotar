@@ -182,12 +182,8 @@ claro y gris oscuro con el oscuro; nunca blanco.
 - **Rutas limpias.** `/metodologia/` etc. necesitan reescritura en CloudFront a
   `index.html` (`defaultRootObject` solo resuelve la raíz). Los enlaces usan `pageHref`
   (`/dist/…` en desarrollo, `/…` en producción).
-- **Páginas de tema (hechas, 25 oct.).** Generadas desde los datos de la pipeline
-  (`public/data/elecciones.json` y `<elección>/temas*.json`) con una plantilla,
-  `webpage/Topics.tsx`; `renderTopicPages()` (prerender.tsx) escribe `/temas/<tema>/`,
-  `/<elección>/temas/<tema>/` (canónica a la vigente) y el índice `/temas/`, con
-  `index` solo donde `indexable`. El menú (`NAV_ITEMS`) enlaza Temas, Vivienda e
-  Inmigración. Falta: sitemap, y las rutas limpias en CloudFront.
+- **Páginas de tema: preparadas; en la v0.1, solo Vivienda e Inmigración en el menú.** Ver la sección «Páginas de tema»
+  al final de este documento.
 - **Revisión de respuestas en el resultado (hecha).** «Tus respuestas, una a una»
   (`webpage/ResultReview.tsx`): qué sumó o restó cada respuesta a cada partido y su
   fuente original (`SourceNote.tsx`, compartida con las páginas de tema).
@@ -211,3 +207,48 @@ claro y gris oscuro con el oscuro; nunca blanco.
   programas (20 preguntas respondidas al azar; `?final#votaciones` para el de votaciones).
   En la web publicada no existe (`JUMP_TO_RESULT` en `webpage/Quiz.tsx`). Con `?fin` en vez
   de `?final` se abre la pantalla de justo antes, «Has terminado el test» (`JUMP_TO_END`).
+
+## Páginas de tema (estado al 25 de octubre de 2026)
+
+En la v0.1 solo Vivienda e Inmigración están en el menú y en el pie; el índice
+`/temas/` y los otros 18 temas no se enlazan. Todas llevan `noindex, nofollow` hasta
+revisarlas. Se generan en cada build.
+
+**Qué hay.** Una plantilla, `webpage/Topics.tsx`, rellenada con lo que publica la
+pipeline (`aqpv release`): `public/data/elecciones.json`, `<elección>/temas.json` (índice)
+y `<elección>/temas/<tema>.json` (formato en `public/data/README.md`, «Topic pages»).
+`renderTopicPages()` (`webpage/prerender.tsx`) escribe:
+
+- `/temas/<tema>/` para la elección vigente y `/<elección>/temas/<tema>/` como archivo,
+  con canónica a la primera; y el índice `/temas/`. En desarrollo:
+  `/dist/temas/vivienda/index.html`.
+- Cada página: «Tema», el nombre, la entradilla de la pipeline (`intro.text`, escrita
+  por Opus y adoptada) o, si no hay, la descripción; debajo, en qué se basa y la fecha
+  de actualización. Después, por test (primero votaciones, luego programas) cada
+  pregunta con sus respuestas A, B, C… y «Dónde está cada partido»: las siglas, el nombre
+  debajo, la letra de la respuesta con la que más encaja (la de mayor efecto, si es
+  positivo), «estimada» si no hay fuente explícita y, al abrirla, las fuentes
+  (`SourceNote.tsx`: cita literal, voto del partido, enlace al original). Sin JavaScript.
+  Al final, una nota sobre «estimada», el botón al test y la lista de los otros temas.
+
+**Lo que se corrigió antes de ocultarlas.** La etiqueta superior decía el nombre de la
+elección de los datos («Elecciones generales del 29 de noviembre de 2026», de
+`data/curated/eleccion.toml`). Pero el contenido son los programas de 2023 y las
+votaciones de la XV legislatura: encabezarlo con el 29N lo presenta como propuestas
+para esas elecciones. Ahora dice en qué se basa (constante `BASIS` en `Topics.tsx`).
+
+**Qué falta para publicarlas.**
+
+1. **Revisión editorial** de las 20 páginas con la persona propietaria: las entradillas
+   (generadas por Opus), si «la respuesta con la que más encaja» representa bien a cada
+   partido y cómo se muestran los empates y los «sin postura clara».
+2. **`BASIS` desde los datos** (`metadata.test`), como los periodos de `TESTS` en
+   `Quiz.tsx`, para que cambie sola cuando entren los programas del 29N.
+3. **Diseño**: las páginas usan la columna de Metodología sin pasar por la misma
+   iteración visual que el test (tamaños, modo oscuro y tablet sin revisar a fondo).
+4. **Indexación**: volver a `indexable: data.indexable && current` en `prerender.tsx`
+   (hoy `false` a la fuerza), añadir un sitemap y datos estructurados.
+5. **Rutas limpias** en CloudFront (`/temas/vivienda/` → `index.html`) y 404.
+6. **Enlazar el índice y el resto**: en `NAV_ITEMS` (`App.tsx`) está comentado cómo; y desde el
+   resultado del test, donde encajan («¿Quieres ver este tema entero?»).
+

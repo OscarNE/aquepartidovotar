@@ -116,7 +116,9 @@ export async function renderTopicPages() {
       const page = {
         title: `${data.topic.name}: qué han votado y qué proponen los partidos`,
         description: data.intro?.summary ?? data.topic.description,
-        indexable: data.indexable && current,
+        // Not indexed in the v0.1 (the pages are not finished nor linked; docs/seo-contexto.md):
+        // back to `data.indexable && current` once they are.
+        indexable: false,
         canonical: `${site}/temas/${topic.id}/`,
         markup: renderToString(<TopicPage data={data} index={index} />),
       }

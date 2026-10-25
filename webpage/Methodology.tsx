@@ -124,7 +124,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         <p>
           Que un valor sea estimado no quiere decir que esté mal, pero sí que hay que tomarlo con más cautela.
           Al terminar el test, en «Tus respuestas, una a una», puedes ver para cada respuesta la votación o la
-          cita en la que se apoya, y en las páginas de cada tema, dónde está cada partido y por qué.
+          cita en la que se apoya.
         </p>
       </section>
 
