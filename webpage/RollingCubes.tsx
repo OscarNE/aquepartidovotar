@@ -16,20 +16,23 @@ const CUBES = [
 // party, on a floor with the brand written on it. Pure CSS (landing.css); the only
 // measuring here is the floor's width, and from it how long each trip takes, so that a
 // cube moves one side per quarter turn and never slides.
+// Also called on the static pages (main.tsx), where the component is not hydrated.
+export function paceRollingFloor(floor: HTMLElement) {
+  const width = floor.clientWidth
+  floor.style.setProperty('--w', `${width}px`)
+  for (const lane of floor.querySelectorAll<HTMLElement>('.rolling-lane')) {
+    const { size, turn } = CUBES[Number(lane.dataset.cube)]
+    lane.style.setProperty('--trip', `${((width + 3 * size) / size) * turn}s`)
+  }
+}
+
 export function RollingCubes() {
   const ref = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     const floor = ref.current
     if (!floor) return
-    const pace = () => {
-      const width = floor.clientWidth
-      floor.style.setProperty('--w', `${width}px`)
-      for (const lane of floor.querySelectorAll<HTMLElement>('.rolling-lane')) {
-        const { size, turn } = CUBES[Number(lane.dataset.cube)]
-        lane.style.setProperty('--trip', `${((width + 3 * size) / size) * turn}s`)
-      }
-    }
+    const pace = () => paceRollingFloor(floor)
     pace()
     addEventListener('resize', pace)
     return () => removeEventListener('resize', pace)

@@ -16,7 +16,7 @@ export async function renderSketch() {
 type Source = { type: string; title: string; url: string; date?: string }
 // Each answer's evidence names its sources by id, in the file's `sources`.
 type QuizFile = {
-  parties: { id: string; name: string; shortName: string }[]
+  parties: { id: string; name: string; shortName: string; color: string }[]
   questions: {
     topic: string
     answers: { evidence?: Record<string, { confidence: string; sources?: string[] }> }[]
@@ -32,7 +32,7 @@ function stats(quiz: QuizFile): TestStats {
   const dates = evidence.flatMap((e) => sourcesOf(quiz, e.sources).flatMap((s) => (s.date ? [s.date] : []))).sort()
   return {
     questions: quiz.questions.length,
-    parties: quiz.parties.map((p) => p.shortName),
+    parties: quiz.parties.map((p) => ({ shortName: p.shortName, name: p.name, color: p.color })),
     documented: evidence.filter((e) => e.confidence === 'documented').length,
     estimated: evidence.filter((e) => e.confidence === 'estimated').length,
     topics: new Set(quiz.questions.map((q) => q.topic)).size,
@@ -76,7 +76,7 @@ export async function renderPages() {
   const programas = (await import('../public/data/quiz-programas.json')).default as unknown as QuizFile
   return [
     {
-      dir: 'metodologia', title: 'Metodología',
+      dir: 'metodologia', title: 'Metodología', script: true, // the rolling cubes' pace (main.tsx)
       description: 'Cómo se eligen las preguntas, cómo se decide qué respuesta encaja con cada partido y cómo se calcula tu afinidad.',
       markup: renderToString(<Methodology votaciones={stats(votaciones)} programas={stats(programas)} />),
     },

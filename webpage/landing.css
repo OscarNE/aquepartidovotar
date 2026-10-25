@@ -654,6 +654,42 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .method-more summary { cursor: pointer; font-weight: 700; padding: 8px 0 12px; }
 .method a { color: var(--fg); text-underline-offset: 5px; text-decoration-thickness: 1.5px; } /* the underline clear of the letters */
 
+/* Methodology (Methodology.tsx): its sections numbered like the landing's tests (01, 02…,
+   the number light before the bold title); one of them, the score, a band of the other
+   colour; the parties as their chips; the scale and the share of documented values drawn. */
+.method:has(.method-step) { counter-reset: method-step; }
+.method > .rolling-cubes { margin-inline: calc(-1 * var(--page-x)); } /* edge to edge, as on the landing */
+.method .method-step { counter-increment: method-step; }
+.method .method-step > h2::before { content: counter(method-step, decimal-leading-zero); margin-right: .35em; font-weight: 400; }
+.method .method-band {
+  margin-top: clamp(36px, 6vw, 56px); padding: var(--section-top) 0 clamp(64px, 10vw, 128px);
+  background: var(--bg); color: var(--fg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax);
+}
+.landing[data-theme="light"] .method-band.inverted { --bg: #161616; --line: #383838; }
+.landing[data-theme="dark"] .method-band.inverted { --bg: #000; }
+.method .method-band + .method-step { padding-top: var(--section-top); }
+.method .method-parties { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 4px 0 18px; padding: 0; list-style: none; }
+.method .method-parties li { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; text-align: left; }
+.method-parties i { width: 12px; height: 12px; border-radius: 3px; }
+.method .method-aside { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
+.method-scale td { display: grid; gap: 6px; padding: 10px 0; }
+.method-scale-bar { display: block; width: 120px; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--fg) 12%, var(--bg)); overflow: hidden; }
+.method-scale-bar i { display: block; height: 100%; border-radius: 3px; background: var(--fg); }
+.method-scale-bar i[data-side="down"] { background: repeating-linear-gradient(-45deg, var(--fg) 0 3px, transparent 3px 6px); }
+.method .method-share { margin: 18px 0 22px; }
+.method .method-share p { margin: 0; text-align: left; }
+.method .method-share p:first-child { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+.method-share p:first-child span { color: var(--muted); font-size: 14px; }
+.method-share-bar {
+  height: 14px; border-radius: 7px; overflow: hidden;
+  background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--fg) 40%, var(--bg)) 0 3px, transparent 3px 7px);
+  border: 1.5px solid var(--fg);
+}
+.method-share-bar i { display: block; height: 100%; background: var(--fg); }
+.method .method-share-figures { display: flex; justify-content: space-between; gap: 12px; margin-top: 8px; font-size: 14px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); }
+.method-share-figures span { white-space: nowrap; }
+.method-share-figures span:last-child { text-align: right; }
+
 /* Topic pages (Topics.tsx): the method page's column; each question with its answers
    lettered, and below, party by party, the answer it stands closest to; its sources
    open under it (details, no JavaScript needed). */

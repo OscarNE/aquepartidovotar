@@ -1,11 +1,12 @@
 import { Arrow } from './Arrow'
 import { InfoPage } from './Pages'
+import { RollingCubes } from './RollingCubes'
 
 // What the page states about each test, computed from its quiz file at build time
 // (prerender.tsx), so the figures follow the data instead of being written by hand.
 export type TestStats = {
   questions: number
-  parties: string[]
+  parties: { shortName: string, name: string, color: string }[]
   documented: number
   estimated: number
   topics: number
@@ -16,17 +17,42 @@ export type TestStats = {
 const number = new Intl.NumberFormat('es')
 const date = (iso: string) =>
   new Intl.DateTimeFormat('es', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso))
-const list = (items: string[]) => new Intl.ListFormat('es', { type: 'conjunction' }).format(items)
-
-function Share({ stats }: { stats: TestStats }) {
-  const total = stats.documented + stats.estimated
+// A test's parties as the site shows them: each its colour and its initials.
+function Parties({ stats }: { stats: TestStats }) {
   return (
-    <>
-      {number.format(stats.documented)} documentadas y {number.format(stats.estimated)} estimadas,
-      de {number.format(total)} ({Math.round((stats.estimated / total) * 100)} % estimadas)
-    </>
+    <ul className="method-parties" aria-label="Partidos">
+      {stats.parties.map((party) => (
+        <li key={party.shortName} title={party.name}><i style={{ background: party.color }} aria-hidden="true" />{party.shortName}</li>
+      ))}
+    </ul>
   )
 }
+
+// Documented against estimated, as a bar: the documented part in ink, the estimated one
+// hatched, the figures under it.
+function Share({ name, stats }: { name: string, stats: TestStats }) {
+  const total = stats.documented + stats.estimated
+  const documented = Math.round((stats.documented / total) * 100)
+  return (
+    <div className="method-share">
+      <p><strong>{name}</strong> <span>{number.format(total)} valores</span></p>
+      <div className="method-share-bar" aria-hidden="true"><i style={{ width: `${documented}%` }} /></div>
+      <p className="method-share-figures">
+        <span><b>{number.format(stats.documented)}</b> documentados ({documented} %)</span>
+        <span><b>{number.format(stats.estimated)}</b> estimados ({100 - documented} %)</span>
+      </p>
+    </div>
+  )
+}
+
+// The value of an answer for a party, as a row: the figure and a bar of its weight.
+const SCALE: [string, number, string][] = [
+  ['+2', 2, 'coincide con la posición del partido'],
+  ['+1', 1, 'coincide en parte o es compatible con ella'],
+  ['0', 0, 'es neutra, o no consta la posición del partido'],
+  ['−1', -1, 'se aleja de su posición'],
+  ['−2', -2, 'es contraria a su posición'],
+]
 
 // The methodology, as it is today: a draft to review, not yet indexed (see prerender.mjs).
 // It must say only what the pipeline and the code really do (docs/data-architecture.md,
@@ -41,7 +67,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         afinidad. También lo que todavía no está bien resuelto.
       </p>
 
-      <section>
+      <section className="method-step">
         <h2>Dos tests, dos fuentes</h2>
         <h3>Votaciones del Congreso</h3>
         <p>
@@ -53,7 +79,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
           . El voto de un partido es el de la mayoría de sus diputados. Podemos cuenta aparte de Sumar, porque
           han votado distinto.
         </p>
-        <p>Partidos: {list(votaciones.parties)}.</p>
+        <Parties stats={votaciones} />
         <h3>Programas electorales</h3>
         <p>
           Compara tus respuestas con lo que cada partido propuso en su programa para las elecciones generales de
@@ -62,10 +88,11 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
           mantiene en ella. Los programas de PSOE y Junts proceden de copias publicadas en prensa, porque el
           original no se puede descargar.
         </p>
-        <p>Partidos: {list(programas.parties)}. Podemos no aparece: en 2023 no tuvo programa propio.</p>
+        <Parties stats={programas} />
+        <p className="method-aside">Podemos no aparece: en 2023 no tuvo programa propio.</p>
       </section>
 
-      <section>
+      <section className="method-step">
         <h2>Las preguntas</h2>
         <p>
           Cada pregunta plantea un problema concreto y varias soluciones; eliges la que más te convence. Las
@@ -83,16 +110,21 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         </p>
       </section>
 
-      <section>
+      {/* The heart of it, set apart: a band of the other colour, like the landing's. */}
+      <section className="method-step method-band inverted">
         <h2>Cómo se calcula tu afinidad</h2>
         <p>Para cada partido, cada respuesta tiene un valor:</p>
-        <table className="method-table">
+        <table className="method-table method-scale">
           <tbody>
-            <tr><th scope="row">+2</th><td>coincide con la posición del partido</td></tr>
-            <tr><th scope="row">+1</th><td>coincide en parte o es compatible con ella</td></tr>
-            <tr><th scope="row">0</th><td>es neutra, o no consta la posición del partido</td></tr>
-            <tr><th scope="row">−1</th><td>se aleja de su posición</td></tr>
-            <tr><th scope="row">−2</th><td>es contraria a su posición</td></tr>
+            {SCALE.map(([label, value, text]) => (
+              <tr key={label}>
+                <th scope="row">{label}</th>
+                <td>
+                  <span className="method-scale-bar" aria-hidden="true"><i style={{ width: `${Math.abs(value) * 50}%` }} data-side={value < 0 ? 'down' : 'up'} /></span>
+                  {text}
+                </td>
+              </tr>
+            ))}
           </tbody>
         </table>
         <p>
@@ -106,7 +138,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         </p>
       </section>
 
-      <section>
+      <section className="method-step">
         <h2>Documentado y estimado</h2>
         <p>
           Cada valor lo asignan dos modelos de lenguaje por separado, sin ver lo que ha decidido el otro. Si
@@ -117,10 +149,8 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
           Un valor es <strong>documentado</strong> cuando se apoya en una votación concreta o en una cita del
           programa, y <strong>estimado</strong> cuando se deduce sin una fuente explícita. Hoy:
         </p>
-        <ul>
-          <li>Votaciones: <Share stats={votaciones} />.</li>
-          <li>Programas: <Share stats={programas} />.</li>
-        </ul>
+        <Share name="Votaciones" stats={votaciones} />
+        <Share name="Programas" stats={programas} />
         <p>
           Que un valor sea estimado no quiere decir que esté mal, pero sí que hay que tomarlo con más cautela.
           Al terminar el test, en «Tus respuestas, una a una», puedes ver para cada respuesta la votación o la
@@ -128,7 +158,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         </p>
       </section>
 
-      <section>
+      <section className="method-step">
         <h2>Qué ha revisado una persona</h2>
         <p>
           Es una versión alfa. Casi todo lo han producido el proceso automático y los modelos de lenguaje; una
@@ -137,7 +167,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         </p>
       </section>
 
-      <section>
+      <section className="method-step">
         <h2>Tus respuestas</h2>
         <p>
           No hace falta registrarse y tus respuestas no salen de tu dispositivo: no se envían ni se guardan en
@@ -146,6 +176,8 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
       </section>
 
       <a className="start-test-link landing-method-link" href="/">Hacer el test<Arrow /></a>
+      {/* The landing's party cubes rolling across the brand, to close (paced by main.tsx). */}
+      <RollingCubes />
     </InfoPage>
   )
 }

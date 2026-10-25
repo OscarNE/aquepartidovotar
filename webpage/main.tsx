@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
+import { paceRollingFloor } from './RollingCubes'
 
 const root = document.getElementById('root')
 if (root) {
@@ -13,6 +14,11 @@ if (root) {
     createRoot(root).render(app)
   }
 } else {
+  // A static page with the rolling cubes (Metodología): their pace, from the floor's width.
+  for (const floor of document.querySelectorAll<HTMLElement>('.rolling-floor')) {
+    paceRollingFloor(floor)
+    addEventListener('resize', () => paceRollingFloor(floor))
+  }
   // A topic page: its tests' party squares come in from the right edge as the tests come
   // into view, one after another, falling sideways into their places (landing.css).
   for (const slots of document.querySelectorAll<HTMLElement>('.topic-sources-list .sticker-slots')) {
