@@ -48,7 +48,8 @@ function Stances({ question, test, parties, sources }: { question: Question, tes
         const row = (
           <>
             <i className="topic-swatch" style={{ background: party.color }} aria-hidden="true" />
-            <span className="topic-party"><span className="topic-long">{party.name}</span><span className="topic-short" aria-hidden="true">{party.shortName}</span></span>
+            {/* Initials first, the full name under them, small: static, always room. */}
+            <span className="topic-party"><b>{party.shortName}</b>{party.name !== party.shortName && <small>{party.name}</small>}</span>
             {chosen.length
               ? <span className="topic-choice">{chosen.map(({ index }) => <b key={index}>{letter(index)}</b>)}{estimated && <em>estimada</em>}</span>
               : <span className="topic-choice topic-none">Sin postura clara</span>}

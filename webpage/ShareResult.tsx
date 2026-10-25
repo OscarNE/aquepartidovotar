@@ -43,10 +43,9 @@ async function drawCard(results: Ranked[], testTitle: string): Promise<Blob | nu
   ctx.font = `700 30px ${sans}`
   ctx.fillText('MI COINCIDENCIA MÁS CERCANA', pad, 300)
 
-  // The winner: its colour, its name (the short one if the full one is too long) and score.
+  // The winner: its colour, its initials (as everyone knows it) and score.
   ctx.font = `700 92px ${serif}`
-  const room = W - 2 * pad - 260
-  const name = ctx.measureText(best.name).width <= room - 90 ? best.name : best.shortName
+  const name = best.shortName
   ctx.fillStyle = best.color
   ctx.beginPath()
   ctx.roundRect(pad, 352, 62, 62, 14)
@@ -73,9 +72,17 @@ async function drawCard(results: Ranked[], testTitle: string): Promise<Blob | nu
     ctx.roundRect(pad, y - 30, 30, 30, 7)
     ctx.fill()
     ctx.fillStyle = '#000'
+    // Its initials, and its full name after them, quieter, if it fits before the score.
     ctx.font = `700 40px ${sans}`
-    const label = ctx.measureText(party.name).width <= W - 2 * pad - 200 ? party.name : party.shortName
-    ctx.fillText(label, pad + 52, y)
+    ctx.fillText(party.shortName, pad + 52, y)
+    const after = pad + 52 + ctx.measureText(party.shortName).width + 16
+    ctx.font = `500 40px ${sans}`
+    if (party.name !== party.shortName && after + ctx.measureText(party.name).width <= W - pad - 110) {
+      ctx.fillStyle = '#626262'
+      ctx.fillText(party.name, after, y)
+      ctx.fillStyle = '#000'
+    }
+    ctx.font = `700 40px ${sans}`
     ctx.textAlign = 'right'
     ctx.fillText(String(party.similarity), W - pad, y)
     ctx.textAlign = 'left'

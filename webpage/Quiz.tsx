@@ -3,6 +3,7 @@ import { AnswerDebug } from './AnswerDebug'
 import { Arrow } from './Arrow'
 import { fitWidth } from './fitWidth'
 import { GatherSquares } from './GatherSquares'
+import { PartyName, fitPartyNames } from './PartyName'
 import { ResultReview } from './ResultReview'
 import { ShareResult } from './ShareResult'
 
@@ -170,18 +171,6 @@ function shuffledQuiz(all: Question[], length: number): Question[] {
     order.push(...next)
   }
   return order.map((question) => ({ ...question, answers: shuffled(question.answers) }))
-}
-
-// The party's full name, or its short one (PSOE, PP…) where there is no room for it:
-// the headline on phones, a ranking line it does not fit (landing.css). Screen readers
-// always get the full one.
-function PartyName({ party }: { party: Party }) {
-  return (
-    <>
-      <span className="party-name-long">{party.name}</span>
-      <span className="party-name-short" aria-hidden="true">{party.shortName}</span>
-    </>
-  )
 }
 
 // A question must fit on the screen, never scrolled: the text's sizes are tried in this
@@ -594,22 +583,23 @@ export function QuizExperience({ test, length, onExit, notice, header, resultHea
     else setAtEnd(true)
   }, [questions])
 
-  // In the ranking, each party's full name when it fits on its line, its short one when
-  // not (data-short, landing.css); the headline is short on phones regardless. And the
-  // lines over and under the winner as wide as the headline, edge to edge (data-fit).
+  // Each party's initials, and its full name where it fits (PartyName); and the lines
+  // over and under the winner as wide as the headline, edge to edge (data-fit). Again as
+  // a review question opens: its names had no width while closed.
   useLayoutEffect(() => {
     if (!finished) return
     const fit = () => {
-      for (const name of document.querySelectorAll<HTMLElement>('.quiz-ranking-name')) {
-        delete name.dataset.short
-        if (name.scrollWidth > name.clientWidth) name.dataset.short = ''
-      }
+      fitPartyNames()
       fitWidth()
     }
     fit()
     document.fonts?.ready.then(fit)
     addEventListener('resize', fit)
-    return () => removeEventListener('resize', fit)
+    document.addEventListener('toggle', fit, true)
+    return () => {
+      removeEventListener('resize', fit)
+      document.removeEventListener('toggle', fit, true)
+    }
   }, [finished, showAllResults])
 
   const results = useMemo(

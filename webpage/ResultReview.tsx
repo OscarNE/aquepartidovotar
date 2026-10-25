@@ -1,4 +1,5 @@
 import type { Party, QuizAnswer } from './Quiz'
+import { PartyName } from './PartyName'
 import { SourceNote, type Source } from './SourceNote'
 
 type Question = { id: string, prompt: string, answers: QuizAnswer[] }
@@ -16,7 +17,8 @@ export function ResultReview({ questions, answers, parties, sources }: {
 }) {
   return (
     <section id="quiz-review" className="quiz-review inverted" aria-labelledby="quiz-review-title">
-      <h2 id="quiz-review-title">Tus respuestas, una a una</h2>
+      {/* Edge to edge, as the lede under it, justified (data-fit). */}
+      <h2 id="quiz-review-title" data-fit><span>Tus respuestas, una a una</span></h2>
       <p className="quiz-review-lede">Qué sumó o restó cada respuesta a cada partido, y en qué se basa. Toca un partido para ver la fuente original.</p>
       <ol className="quiz-review-list">
         {questions.map((question, number) => {
@@ -46,7 +48,7 @@ export function ResultReview({ questions, answers, parties, sources }: {
                         const row = (
                           <>
                             <i style={{ background: party.color }} aria-hidden="true" />
-                            <span className="quiz-review-party">{party.shortName}</span>
+                            <span className="quiz-review-party"><PartyName party={party} /></span>
                             {cell?.confidence === 'estimated' && <em>estimada</em>}
                             <b className={effect > 0 ? 'up' : 'down'}>{signed(effect)}</b>
                           </>
