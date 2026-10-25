@@ -25,7 +25,10 @@ const Email = () => <a href={`mailto:${LEGAL.email}`}>{LEGAL.email}</a>
 export function Contact() {
   return (
     <InfoPage path="/dist/contacto/index.html">
-      <h1>Contacto</h1>
+      {/* As Metodología and Fuentes: a small label, the title on one line (data-fit, by
+          main.tsx; "shrink": a short title keeps its size). */}
+      <p className="method-kicker">Vota Mejor</p>
+      <h1 data-fit="shrink"><span>Contacto</span></h1>
       <p className="method-lede">
         Para avisarnos de un error, proponer una mejora o preguntar cualquier cosa, escríbenos a <Email />.
       </p>
@@ -40,7 +43,8 @@ export function Contact() {
 export function Cookies() {
   return (
     <InfoPage path="/dist/cookies/index.html">
-      <h1>Política de cookies</h1>
+      <p className="method-kicker">Información legal</p>
+      <h1 data-fit="shrink"><span>Política de cookies</span></h1>
       <p className="method-lede">Esta web no usa cookies.</p>
       <p>
         Tampoco usa herramientas de analítica ni publicidad. Lo único que guarda en tu navegador, en su
@@ -55,7 +59,8 @@ export function Cookies() {
 export function LegalNotice() {
   return (
     <InfoPage path="/dist/aviso-legal/index.html">
-      <h1>Aviso legal</h1>
+      <p className="method-kicker">Información legal</p>
+      <h1 data-fit="shrink"><span>Aviso legal</span></h1>
       <section>
         <h2>Titular</h2>
         <dl className="method-facts">
@@ -88,7 +93,8 @@ export function LegalNotice() {
 export function Privacy() {
   return (
     <InfoPage path="/dist/privacidad/index.html">
-      <h1>Política de privacidad</h1>
+      <p className="method-kicker">Información legal</p>
+      <h1 data-fit="shrink"><span>Política de privacidad</span></h1>
       <p className="method-lede">
         Hoy no recogemos datos tuyos: tus respuestas se procesan en tu navegador y no se envían a ningún servidor.
       </p>

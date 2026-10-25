@@ -86,10 +86,10 @@ export async function renderPages() {
       description: 'Los programas electorales y las votaciones del Congreso en los que se apoya cada test.',
       markup: renderToString(<Sources {...sources(programas, votaciones)} />),
     },
-    { dir: 'contacto', title: 'Contacto', description: 'Cómo escribirnos.', markup: renderToString(<Contact />) },
-    { dir: 'aviso-legal', title: 'Aviso legal', description: 'Titular del proyecto e información legal.', markup: renderToString(<LegalNotice />) },
-    { dir: 'cookies', title: 'Política de cookies', description: 'Esta web no usa cookies.', markup: renderToString(<Cookies />) },
-    { dir: 'privacidad', title: 'Política de privacidad', description: 'Qué datos tratamos: hoy, ninguno tuyo.', markup: renderToString(<Privacy />) },
+    { dir: 'contacto', script: true, title: 'Contacto', description: 'Cómo escribirnos.', markup: renderToString(<Contact />) },
+    { dir: 'aviso-legal', script: true, title: 'Aviso legal', description: 'Titular del proyecto e información legal.', markup: renderToString(<LegalNotice />) },
+    { dir: 'cookies', script: true, title: 'Política de cookies', description: 'Esta web no usa cookies.', markup: renderToString(<Cookies />) },
+    { dir: 'privacidad', script: true, title: 'Política de privacidad', description: 'Qué datos tratamos: hoy, ninguno tuyo.', markup: renderToString(<Privacy />) },
   ]
 }
 

@@ -3,6 +3,28 @@
 Actualizado: 21 de octubre de 2026. Leer junto con
 [la arquitectura propuesta](seo-architecture.md).
 
+## ⚠️ Antes de publicar la v0.1: falta, y no es diseño
+
+El diseño de la v0.1 está hecho (rama `cayi`). **No publicar sin cerrar esto**, que
+corresponde a la persona titular del proyecto y a quien lleve lo legal:
+
+1. **Datos legales reales.** Titular, NIF, domicilio y correo son de prueba en
+   `webpage/legal.ts` («Nombre Example Example», «11111111?», «Calle Example 1, 11111
+   ????», «contacto@example.com»). Salen en el pie, Contacto, Aviso legal y Privacidad.
+   Cada `pnpm build` avisa mientras queden («Aviso: datos legales de prueba sin
+   sustituir…»). Al ponerlos, `pending: false`.
+2. **Revisión jurídica** de Aviso legal, Privacidad y Cookies: son borradores. En
+   especial, confirmar que guardar solo la preferencia de tema (claro/oscuro) en el
+   navegador no exige banner ni consentimiento (en principio exento) y si el alojamiento
+   (CloudFront/WAF) guarda registros de acceso y cuánto tiempo: lo que diga Privacidad
+   debe coincidir.
+3. **Nada de recoger respuestas** (estadísticas, envío de datos): son opiniones
+   políticas, categoría especial (ver `docs/proteccion-datos.md`). Hoy no se envía nada.
+4. **Servidor de producción**: rutas limpias (`/temas/vivienda/` → `index.html`) y 404
+   en CloudFront; los enlaces de la web llevan `index.html`, así que no se rompen.
+5. **Indexación**: todas las páginas salvo la portada llevan `noindex`; no hay
+   sitemap. Quitarlo página a página cuando se revisen (ver «Páginas de tema»).
+
 ## Intención de la persona propietaria
 
 ¿A qué partido votar? compara elecciones entre soluciones políticas concretas con
