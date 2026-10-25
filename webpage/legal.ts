@@ -9,6 +9,9 @@ export const LEGAL = {
   email: 'contacto@example.com',
 }
 
+// Where people write for help, shown in the footer. Real.
+export const SUPPORT = { email: 'soporte.votamejor@gmail.com' }
+
 // Who did the visual design, commissioned: credited in the footer, not the holder. Real.
 export const DESIGNER = {
   name: 'Claudia Rodríguez Mayán',

@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { Arrow } from './Arrow'
 import { Cube } from './Cube'
-import { DESIGNER, LEGAL } from './legal'
+import { DESIGNER, LEGAL, SUPPORT } from './legal'
 import { RollingCubes } from './RollingCubes'
 import { StickerCloud, StickerSlots } from './Stickers'
 import { JUMP_TO_END, JUMP_TO_RESULT, QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
@@ -55,8 +55,7 @@ export function SiteFooter() {
         <div className="site-footer-contact">
           <h2>Contacto</h2>
           <ul>
-            <li><PinIcon />{LEGAL.address}</li>
-            <li><MailIcon /><a href={`mailto:${LEGAL.email}`}>{LEGAL.email}</a></li>
+            <li><MailIcon /><a href={`mailto:${SUPPORT.email}`}>{SUPPORT.email}</a></li>
             <li><AlertIcon /><a href={pageHref('/dist/contacto/index.html')}>Avísanos de un error en los datos</a></li>
           </ul>
         </div>
@@ -92,9 +91,6 @@ export function SiteFooter() {
   )
 }
 
-const PinIcon = () => (
-  <svg className="site-footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
-)
 const MailIcon = () => (
   <svg className="site-footer-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
 )
@@ -326,6 +322,69 @@ function useMeetIntro() {
   return ref
 }
 
+// On tablets each key carries its mode's text (keycap-mode, landing.css). The two share one
+// size, the text size at most, and grow only while neither text passes two lines: the size
+// is measured down from there (to 14px at least) on load and on every resize. Where the
+// texts are hidden (phones, desktop, the lowest tablets) nothing is set.
+function useModeTextFit() {
+  const ref = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    const tray = ref.current
+    if (!tray) return
+    const fit = () => {
+      tray.style.removeProperty('--mode-fs')
+      const texts = [...tray.querySelectorAll<HTMLElement>('.keycap-mode span')].filter((text) => text.offsetParent)
+      if (!texts.length) return
+      const lines = (text: HTMLElement) => Math.round(text.getBoundingClientRect().height / parseFloat(getComputedStyle(text).lineHeight))
+      let size = parseFloat(getComputedStyle(texts[0]).fontSize)
+      while (size > 14 && texts.some((text) => lines(text) > 2)) {
+        size -= 0.5
+        tray.style.setProperty('--mode-fs', `${size}px`)
+      }
+    }
+    fit()
+    document.fonts.ready.then(fit)
+    addEventListener('resize', fit)
+    return () => removeEventListener('resize', fit)
+  }, [])
+  return ref
+}
+
+// On tablets the test's name heads the keys' panel, as wide as the keys, and so does the
+// period under it: their type is scaled
+// so each box (as wide as the longest name or period, see TestPage) measures a key's
+// width (text widths scale with the type). The CSS asks for it with --fit-current: 1
+// (landing.css), so phones and desktops keep theirs. The longest name sets the size, so
+// switching tests changes nothing; again when the size changes.
+function useCurrentLineFit() {
+  const ref = useRef<HTMLElement>(null)
+  useLayoutEffect(() => {
+    const group = ref.current
+    const line = group?.querySelector<HTMLElement>('.test-modes-current')
+    const name = group?.querySelector<HTMLElement>('.test-modes-heading')
+    const key = group?.closest('main')?.querySelector<HTMLElement>('.test-modes-start button')
+    if (!group || !line || !name || !key) return
+    const period = group?.closest('main')?.querySelector<HTMLElement>('.test-modes-source')
+    // A box's type scaled so the box measures a key's width, never under the floor.
+    const fitTo = (box: HTMLElement, sized: HTMLElement, floor: number) => {
+      const size = parseFloat(getComputedStyle(sized).fontSize)
+      sized.style.fontSize = `${Math.max(floor, size * key.getBoundingClientRect().width / box.getBoundingClientRect().width)}px`
+    }
+    const fit = () => {
+      line.style.removeProperty('font-size')
+      period?.style.removeProperty('font-size')
+      if (getComputedStyle(line).getPropertyValue('--fit-current').trim() !== '1') return
+      fitTo(name, line, 14)
+      if (period) fitTo(period, period, 12) // the period under it, as wide as the keys too
+    }
+    fit()
+    document.fonts.ready.then(fit)
+    addEventListener('resize', fit)
+    return () => removeEventListener('resize', fit)
+  }, [])
+  return ref
+}
+
 function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   const [theme, toggleTheme] = useTheme()
   // The programs' test by default; the link under the intro swaps to the other one, kept in
@@ -336,25 +395,38 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   }, [])
   const test = TESTS.find((item) => item.id === testId)!
   const other = TESTS.find((item) => item.id !== testId)!
+  // Each switch replays the panel's entrance on tablets (landing.css): an animation only
+  // restarts under a new name, so data-swap alternates between two copies of it.
+  const [swaps, setSwaps] = useState(0)
   const switchTest = () => {
     setTestId(other.id)
+    setSwaps((count) => count + 1)
     history.replaceState(null, '', other.id === 'programas' ? location.pathname : '#votaciones')
   }
   const intro = useMeetIntro()
+  const modeTexts = useModeTextFit()
+  const currentLine = useCurrentLineFit()
   return (
     <div className="landing test-page" data-theme={theme} suppressHydrationWarning>
       <ElectionNotice />
       <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />
-      <main ref={intro} className="test-modes">
+      <main ref={intro} className="test-modes" data-swap={swaps ? (swaps % 2 ? 'a' : 'b') : undefined}>
         {/* Copy after JT's proposal: a clearer intro, the modes between rules, a line in
             the middle of the spare room, and the two keys grouped as one selector. */}
-        <hgroup>
+        <hgroup ref={currentLine}>
           <h1>Elige tu recorrido</h1>
           <p>Una primera aproximación o un análisis más completo.</p>
           {/* Which test the keys start, and the way to the other one. */}
           <p className="test-modes-current">
-            {test.heading}<span aria-hidden="true">·</span>
-            <button type="button" className="test-modes-switch" onClick={switchTest}>Otros tests<Arrow /></button>
+            {/* Every test's name in the same box, only the current one shown: the box is as
+                wide as the longest, so switching moves nothing. */}
+            <span className="test-modes-heading">
+              {TESTS.map((item) => (
+                <span key={item.id} data-current={item.id === test.id || undefined} aria-hidden={item.id !== test.id || undefined}>{item.heading}</span>
+              ))}
+            </span>
+            <span className="test-modes-dot" aria-hidden="true">·</span>
+            <button type="button" className="test-modes-switch" onClick={switchTest}><span>Otros tests</span><Arrow /></button>
           </p>
         </hgroup>
         <dl className="test-modes-info">
@@ -369,16 +441,22 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           ))}
         </dl>
         <p className="test-modes-motto">Mismo criterio, distinta profundidad.</p>
-        <div className="test-modes-start" role="group" aria-label="Elige cuántas preguntas">
+        <div ref={modeTexts} className="test-modes-start" role="group" aria-label="Elige cuántas preguntas">
           {MODES.map((mode) => (
             <button key={mode.length} type="button" onClick={() => onStart({ test: test.id, length: mode.length })}>
-              {/* The key's top, on its base (landing.css): a computer key. */}
-              <span className="keycap"><strong>{mode.length}</strong> preguntas</span>
+              {/* The key's top, on its base (landing.css): a computer key. On tablets the
+                  mode's card goes into the key (keycap-mode), hidden elsewhere. */}
+              <span className="keycap"><strong>{mode.length}</strong> preguntas<span className="keycap-mode"><b>{mode.title} · {mode.time}</b> <span>{mode.text}</span></span></span>
             </button>
           ))}
         </div>
         {/* In the room under the keys (landing.css), not above them. */}
-        <p className="test-modes-source">{test.period}</p>
+        <p className="test-modes-source">
+          {/* Every period in the same box, only the current one shown, like the names. */}
+          {TESTS.map((item) => (
+            <span key={item.id} data-current={item.id === test.id || undefined} aria-hidden={item.id !== test.id || undefined}>{item.period}</span>
+          ))}
+        </p>
       </main>
       <SiteFooter />
     </div>
@@ -451,7 +529,7 @@ export type Page = 'landing' | 'test'
 // Pressing a button should feel like pressing a key (landing.css): it stays down at
 // least PRESS_MS, even on a quick tap where :active would barely show, and phones that
 // can give the lightest buzz. The test starts once the button is back up.
-const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .quiz-nav button, .quiz-context-open, .quiz-context-done, .quiz-share-links a, .quiz-share-links button, '
+const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .test-modes-switch, .quiz-nav button, .quiz-context-open, .quiz-context-done, .quiz-share-links a, .quiz-share-links button, '
   + '.quiz-result-more, .quiz-why, .quiz-review-sources a, .topic-sources a'
 const PRESS_MS = 110
 const EXIT_MS = 300

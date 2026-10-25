@@ -514,6 +514,12 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 @keyframes test-meet-up-note { from { translate: 0 calc(100% - var(--meet-bottom, 0px)); } to { translate: 0 100%; } }
 /* Into the blank left between them once they have parted. */
 @keyframes test-modes-in { from { opacity: 0; transform: scale(.96); } }
+@keyframes panel-in { from { opacity: 0; transform: translateY(16px) scale(.96); } }
+/* The same, twice more under other names, to replay them (data-swap on the test page). */
+@keyframes panel-in-a { from { opacity: 0; transform: translateY(16px) scale(.96); } }
+@keyframes panel-in-b { from { opacity: 0; transform: translateY(16px) scale(.96); } }
+@keyframes item-in-a { from { opacity: 0; transform: translateY(24px); } }
+@keyframes item-in-b { from { opacity: 0; transform: translateY(24px); } }
 
 /* Fading in as they come on screen (data-reveal; useReveal in App.tsx), one after
    another within each section. */
@@ -941,8 +947,31 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   display: inline-flex; align-items: center; gap: 6px; padding: 2px 0; border: 0; background: none; color: var(--fg); white-space: nowrap;
   font: inherit; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent;
 }
-.test-modes-switch:active .arrow { transform: translateX(8px); }
-@media (hover: hover) { .test-modes-switch:hover .arrow { transform: translateX(8px); } }
+/* The test's name in a box as wide as the longest name (all of them in it, only the
+   current one visible), next to the dot: switching tests moves neither the dot nor the link. */
+.test-modes-heading { display: inline-grid; justify-items: end; }
+.test-modes-heading > span { grid-area: 1 / 1; }
+.test-modes-heading > span:not([data-current]) { visibility: hidden; }
+/* The period the same way: every one in one box, the current one shown. */
+.test-modes-source { display: grid; justify-items: center; }
+.test-modes-source > span { grid-area: 1 / 1; }
+.test-modes-source > span:not([data-current]) { visibility: hidden; }
+/* Under 360px the longest name, the dot and the link do not fit on one line: the name
+   above, the link under it. */
+@media (max-width: 359px) {
+  .test-modes hgroup .test-modes-current { flex-direction: column; gap: 2px; }
+  .test-modes-heading { justify-items: center; }
+  .test-modes-dot { display: none; }
+}
+/* Pressed (held a moment by usePressFeel, so a quick tap shows it) or hovered, the words
+   and the arrow pull apart: the arrow forward, the words back, with the same curve. */
+.test-modes-switch span { transition: transform .25s cubic-bezier(.3, 0, .2, 1); }
+.test-modes-switch:active .arrow, .test-modes-switch[data-pressed] .arrow { transform: translateX(8px); }
+.test-modes-switch:active span, .test-modes-switch[data-pressed] span { transform: translateX(-4px); }
+@media (hover: hover) {
+  .test-modes-switch:hover .arrow { transform: translateX(8px); }
+  .test-modes-switch:hover span { transform: translateX(-4px); }
+}
 
 .test-modes-start { margin-top: auto; }
 /* A single line, between the cards and the keys. */
@@ -986,6 +1015,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .test-modes-start button:first-child { --base: color-mix(in srgb, var(--fg) 62%, var(--bg)); }
 .test-modes-start button:first-child .keycap { background: var(--fg); color: var(--bg); }
 .test-modes-start button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+/* The mode's card inside the key: only on tablets (the tablet block, at the end). */
+.keycap-mode { display: none; }
 
 /* Buttons with softly rounded corners, like the test page's (trying it out). */
 .start-test-link, .test-source-start button { border-radius: 12px; }
@@ -1675,7 +1706,9 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   }
 
   /* The column. */
-  .test-sources, .landing-method, .site-footer { padding-inline: max(var(--page-x), (100% - var(--col)) / 2); }
+  .test-sources, .landing-method { padding-inline: max(var(--page-x), (100% - var(--col)) / 2); }
+  /* The footer, as wide as the header (its brand to its menu): it closes the page. */
+  .site-footer { padding-inline: var(--page-x); }
   .method, .test-modes, .quiz-result { max-width: calc(var(--col) + 2 * var(--page-x)); margin-inline: auto; }
   .quiz-question { max-width: calc(var(--col) + 2 * var(--quiz-x)); }
 
@@ -1694,21 +1727,129 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 
   /* The test page. */
   .test-modes h1 { font-size: var(--t-display); }
-  .test-modes hgroup p { font-size: var(--t-lede); }
-  .test-modes hgroup .test-modes-current { font-size: var(--t-small); }
+  /* The subtitle as big as the first screen's; the title and it a little wider than the
+     column (half a unit each side, still inside the page's margins) so it keeps two lines. */
+  .test-modes hgroup { margin-inline: calc(var(--hero-u) * -.5); }
+  .test-modes hgroup p { font-size: var(--t-sub); }
+  /* The test's name on a line of its own, as wide as the subtitle (useCurrentLineFit,
+     App.tsx, scales the type); «Otros tests» under it, a step smaller, in em so it scales
+     with it. No dot between them. */
+  .test-modes hgroup .test-modes-current { --fit-current: 1; font-size: var(--t-small); }
+  .test-modes-heading { justify-items: center; }
+  .test-modes-dot { display: none; }
+  .test-modes .test-modes-switch { gap: .4em; font-size: calc(var(--hero-u) * .42); } /* the lede's size: the way to the other test */
+  /* A button, like the site's others (a key on its hard shadow), no arrow: pressed it
+     sinks, hovered it rises; the words stay put. */
+  .test-modes .test-modes-switch {
+    padding: .4em 1.1em; border: 1.5px solid var(--fg); border-radius: 12px; background: var(--bg); box-shadow: 0 4px 0 var(--fg);
+    transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+  }
+  .test-modes .test-modes-switch .arrow { display: none; }
+  .test-modes .test-modes-switch span { transform: none !important; }
+  .test-modes .test-modes-switch:active, .test-modes .test-modes-switch[data-pressed] {
+    transform: translateY(4px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; transition-timing-function: ease-out;
+  }
+  @media (hover: hover) { .test-modes .test-modes-switch:hover:not(:active, [data-pressed]) { transform: translateY(-2px); box-shadow: 0 6px 0 var(--fg); } }
   .test-modes-info dt { font-size: var(--t-h3); }
   .test-modes-info dd, .test-modes-chips span { font-size: var(--t-small); }
-  .test-modes-motto { font-size: var(--t-h3); }
+  .test-modes-motto { font-size: calc(var(--hero-u) * .4); }
   .keycap { font-size: var(--t-body); }
   .keycap strong { font-size: var(--hero-u); }
   .test-modes-source { font-size: var(--t-label); }
+  /* Composed like the first screen: one group in the middle of the screen (a little
+     above), the same room between its parts, in the unit; not the phone's keys pushed
+     down to the thumb. The source's line right under the keys. */
+  .test-modes { --tm-gap: calc(var(--hero-u) * .8); justify-content: center; gap: var(--tm-gap); padding-bottom: 4svh; }
+  .test-modes-info, .test-modes-motto, .test-modes-start { margin: 0; }
+  /* The modes' cards merged into the keys: under the length, the mode, its time and what
+     it is for; the separate cards go. */
+  .test-modes-info { display: none; }
+  /* Long keys, one under the other, as wide as the column: the length on the left, the
+     mode, its time and what it is for on the right. */
+  .test-modes-start { grid-template-columns: 1fr; }
+  .test-modes-start button { min-height: 0; }
+  .keycap {
+    grid-template-columns: auto 1fr; grid-template-rows: auto auto; align-items: center; justify-content: stretch;
+    column-gap: calc(var(--hero-u) * .3); padding: calc(var(--hero-u) * .25) calc(var(--hero-u) * .28); text-align: left;
+  }
+  .keycap strong { grid-area: 1 / 1; justify-self: center; }
+  /* Up to a step over the text size (what helps choose), but never more than two lines for either key:
+     useModeTextFit (App.tsx) sets --mode-fs smaller when one would pass them. */
+  .keycap-mode { grid-area: 1 / 2 / 3 / 3; display: grid; gap: .6em; font-size: var(--mode-fs, calc(var(--hero-u) * .36)); font-weight: 400; line-height: 1.4; }
+  .keycap-mode span { text-align: justify; hyphens: auto; } /* justified, like the site's other texts */
+  .keycap-mode b { font-weight: 700; white-space: nowrap; }
+  .keycap-mode span { opacity: .75; }
+  .test-modes-source { position: static; translate: none; margin-top: calc(12px - var(--tm-gap)); }
   /* The lowest tablets (landscape, 600px high): as on the shortest phones, each mode only
      its name and chips, and less room between the parts, so the keys stay on the screen. */
   @media (max-height: 700px) {
-    .test-modes { gap: 16px; padding-top: 20px; }
+    .test-modes { --tm-gap: 12px; gap: var(--tm-gap); padding-top: 12px; }
     .test-modes-info { gap: 12px; }
     .test-modes-info dd { display: none; }
+    .keycap-mode span { display: none; }
     .keycap strong { font-size: calc(var(--hero-u) * .8); }
+  }
+  /* The page a grid. Rows: the title, the subtitle, a long grey panel (the page's
+     ::before, rows 3-5) with the test's name, its period and the keys, then «Otros
+     tests» under it. The intro's box and the name's line give their parts to the
+     grid; the keys' own tray is the panel now. */
+  .test-modes { --panel-pad: calc(var(--hero-u) * .7); --panel-pad-x: calc(var(--hero-u) * .45); /* the panel's room: above and below inside, at the sides outside the column */ display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; row-gap: 0; }
+  .test-modes hgroup, .test-modes hgroup .test-modes-current { display: contents; }
+  .test-modes h1 { grid-row: 1; margin-inline: calc(var(--hero-u) * -.5); }
+  .test-modes hgroup > p:not(.test-modes-current) { grid-row: 2; margin-inline: calc(var(--hero-u) * -.5); }
+  .test-modes .test-modes-switch { grid-row: 6; justify-self: center; margin-top: calc(var(--hero-u) * .6); } /* under the panel */
+  .test-modes-motto { display: none; } /* not on tablets: the panel and its button say it */
+  /* The panel's title: the site's title type (serif, bold, the text colour), as wide as the
+     keys; the period under it is the muted note. */
+  .test-modes-heading {
+    grid-row: 3; justify-self: center; margin-top: var(--tm-gap); padding-top: var(--panel-pad);
+    color: var(--fg); font-family: Georgia, 'Times New Roman', serif; font-weight: 700; line-height: 1.1; letter-spacing: -.03em;
+  }
+  .test-modes > .test-modes-source {
+    grid-row: 4; justify-self: center; inset: auto; margin-top: calc(var(--hero-u) * .3); font-size: max(12px, var(--hero-u) * .25); /* none of the phone's anchoring to the bottom */
+    /* As wide as the keys: useCurrentLineFit (App.tsx) scales its type, letters at their usual spacing. */
+  }
+  .test-modes-start { grid-row: 5; margin-top: calc(var(--hero-u) * .75); padding: 0 0 var(--panel-pad); background: none; }
+  .test-modes::before {
+    /* Only decoration: drawn out past the column's sides, so what is in it keeps the
+       column's whole width. */
+    content: ''; grid-area: 3 / 1 / 6 / 2; margin: var(--tm-gap) calc(-1 * var(--panel-pad-x)) 0; border-radius: 20px;
+    background: color-mix(in srgb, var(--fg) 5%, var(--bg));
+  }
+  .test-modes > *, .test-modes hgroup > *, .test-modes-current > * { position: relative; grid-column: 1; } /* over the panel, in its column */
+  /* The intro that meets in the middle needs the intro's box: here the title comes in as
+     everywhere, then the panel settles (rising a little from 96%) and what is in it follows
+     top to bottom, the name, the period, one key and the other; «Otros tests» last.
+     backwards, not both: once in, the keys' and the button's own transforms (pressed,
+     hovered) are free again. */
+  @media (prefers-reduced-motion: no-preference) {
+    .test-modes::before { animation: panel-in .7s cubic-bezier(.2, .7, .2, 1) .25s backwards; }
+    .test-modes-heading, .test-modes > .test-modes-source, .test-modes-start button, .test-modes .test-modes-switch {
+      animation: landing-in .7s cubic-bezier(.2, .6, .2, 1) backwards;
+    }
+    .test-modes > .test-modes-start { animation: none; }
+    .test-modes-heading { animation-delay: .45s; }
+    .test-modes > .test-modes-source { animation-delay: .53s; }
+    .test-modes-start button:first-child { animation-delay: .63s; }
+    .test-modes-start button:last-child { animation-delay: .73s; }
+    .test-modes .test-modes-switch { animation-delay: .9s; }
+    /* Replayed at once on every switch (data-swap, TestPage): the panel and what is in
+       it, the same steps without the page's first wait; the button that was pressed stays. */
+    .test-modes[data-swap]::before { animation: panel-in-a .6s cubic-bezier(.2, .7, .2, 1) backwards; }
+    .test-modes[data-swap] :is(.test-modes-heading, .test-modes-source, .test-modes-start button) { animation: item-in-a .6s cubic-bezier(.2, .6, .2, 1) backwards; }
+    .test-modes[data-swap="b"]::before { animation-name: panel-in-b; }
+    .test-modes[data-swap="b"] :is(.test-modes-heading, .test-modes-source, .test-modes-start button) { animation-name: item-in-b; }
+    .test-modes[data-swap] .test-modes-heading { animation-delay: .12s; }
+    .test-modes[data-swap] .test-modes-source { animation-delay: .2s; }
+    .test-modes[data-swap] .test-modes-start button:first-child { animation-delay: .28s; }
+    .test-modes[data-swap] .test-modes-start button:last-child { animation-delay: .36s; }
+    .test-modes[data-swap] .test-modes-switch { animation: none; }
+  }
+
+  /* Landscape is short: the room between the parts also kept to a share of the height. */
+  @media (orientation: landscape) {
+    .test-modes { --tm-gap: min(var(--hero-u) * .8, 2svh); }
+    .test-modes .test-modes-switch { margin-top: calc(var(--hero-u) * .4); }
   }
 
   /* The test: the question and the answers (still shrunk by --fit when they do not fit). */
@@ -1738,6 +1879,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .method-sources small, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
 
   /* Footer: the column, and its reading texts at the body size. */
+  /* The footer opens like any other section: the page's room above a section. */
+  .site-footer { padding-top: var(--section-top); }
   .site-footer-about { max-width: none; }
   /* Stacked as on phones even from 1000px wide: three columns do not fit in the column
      (the contact cards broke the address and the e-mail). Undoes the desktop footer. */
@@ -1746,17 +1889,49 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .site-footer-main > * + * { padding-top: 40px; border-top: 1px solid var(--line); border-left: 0; }
   .site-footer-explore a:first-child { padding-top: 16px; }
   .site-footer-bar { grid-template-columns: none; margin-top: 40px; border-bottom: 1px solid var(--line); }
-  .site-footer-fine { grid-template-columns: auto 1fr; padding-top: 28px; align-items: stretch; }
+  .site-footer-fine { grid-template-columns: auto 1fr; padding-top: 28px; align-items: stretch; row-gap: 12px; }
   /* The designer's picture as tall as the credit beside it, square: it adds no height of
      its own to the row (height 0) and is stretched to the row the text sets. */
   .site-footer-fine img { width: auto; height: 0; min-height: 100%; aspect-ratio: 1; }
   .site-footer-fine > div { max-width: none; font-size: max(16px, var(--hero-u) * .33); align-self: start; } /* the credit, bigger */
-  /* «Diseño visual por encargo», the name and «— Cayi» each on a line of its own: the
-     line break replaces the colon. */
-  .site-footer-fine strong::before, .site-footer-alias::before { content: '\A'; white-space: pre; }
+  /* «Diseño visual por encargo» on its own line, then the name with «— Cayi»: the line
+     break replaces the colon. The picture follows the two lines' height. */
+  .site-footer-fine strong::before { content: '\A'; white-space: pre; }
+  .site-footer-fine strong { white-space: nowrap; }
   .site-footer-colon { display: none; }
-  .site-footer-author { grid-column: 1 / -1; justify-items: start; }
-  .site-footer-about p, .site-footer-explore a, .site-footer-contact li { font-size: var(--t-body); }
+  /* The picture beside a block of the credit and, under it, the designer's links; the ©
+     under both, across. The author's box gives its two parts to the footer's grid. */
+  .site-footer-fine > .site-footer-author { display: contents; }
+  .site-footer-fine img { grid-area: 1 / 1 / 3 / 2; }
+  .site-footer-fine > div:not(.site-footer-author) { grid-area: 1 / 2; }
+  /* Spread out to the side margin: the first under the credit, the last at the edge. */
+  .site-footer-author nav { grid-area: 2 / 2; column-gap: 1.2em; justify-content: space-between; }
+  /* LinkedIn, GitHub and the e-mail on one line: the row is about 25 times its type, so
+     the type is the smaller of its size and what fits beside the picture (the footer's
+     width, a container, less ~140px for the picture and the gap). It may still wrap. */
+  .site-footer-fine { container-type: inline-size; }
+  .site-footer .site-footer-author nav { font-size: max(15px, min(max(17px, var(--hero-u) * .33), (100cqi - 140px) / 25.5)); }
+  .site-footer .site-footer-copy { grid-area: 3 / 1 / 4 / 3; }
+  .site-footer-about p { font-size: max(17px, var(--hero-u) * .33); }
+  /* The links and the contact cards a step bigger, their arrows and icons with the text
+     and the arrows in the text's colour: muted and small they hardly showed. */
+  .site-footer-explore a, .site-footer-contact li { font-size: max(18px, var(--hero-u) * .4); }
+  .site-footer-explore .arrow { width: 1em; height: 1em; color: var(--fg); }
+  .site-footer-contact li { gap: .8em; padding: .8em 1em; }
+  .site-footer-icon { width: 1.1em; height: 1.1em; }
+  /* The legal bar: its line centred. */
+  .site-footer-bar { justify-items: center; text-align: center; }
+  /* One column as wide as its line (never wider than the footer), centred, and the links
+     spread across that same width: they start and end where the line does. */
+  .site-footer-bar { grid-template-columns: fit-content(100%); justify-content: center; }
+  .site-footer-bar nav { justify-self: stretch; justify-content: space-between; }
+  /* Its titles and brand grow too, so they stay above the texts; the legal bar and the
+     designer's links at the texts' size, the © a step under. All a step over the pages' scale:
+     the footer's short lines read from further away. The credit keeps its own size. */
+  .site-footer h2, .site-footer-brand .brand { font-size: max(22px, var(--hero-u) * .42); }
+  .site-footer-bar, .site-footer-author nav { font-size: max(17px, var(--hero-u) * .33); line-height: 1.45; }
+  /* The ©, apart from the designer's links by a line, like the footer's other parts. */
+  .site-footer .site-footer-copy { justify-self: stretch; font-size: max(15px, var(--hero-u) * .28); margin-top: 20px; padding-top: 28px; border-top: 1px solid var(--line); }
 }
 
 /* Justified with hyphens, the site's way with running text: the result's review and note,
