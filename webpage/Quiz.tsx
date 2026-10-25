@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { Arrow } from './Arrow'
 import { GatherSquares } from './GatherSquares'
+import { ShareResult } from './ShareResult'
 
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 20 | 50
@@ -692,12 +693,14 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
           </button>
         )}
 
+        {/* Sharing first, by the thumb: the result as a card with the brand. */}
+        <ShareResult results={results} testTitle={data.metadata.test?.title ?? test} />
         <p className="quiz-result-note">
           Este resultado compara afinidad política; no predice qué partido deberías votar.
           {data.metadata.status !== 'published' && ' La metodología y los datos siguen en revisión.'}
         </p>
         <div className="quiz-result-actions">
-          <button className="start-test-link" type="button" onClick={restart}>Repetir el test</button>
+          <button className="quiz-result-home" type="button" onClick={restart}>Repetir el test</button>
           <button className="quiz-result-home" type="button" onClick={onExit}>Volver al inicio</button>
         </div>
       </section>
