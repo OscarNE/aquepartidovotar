@@ -176,10 +176,10 @@ function shuffledQuiz(all: Question[], length: number): Question[] {
 // A question must fit on the screen, never scrolled: the text's sizes are tried in this
 // order, from the most comfortable, until it fits (landing.css reads --fit). If nothing
 // fits, only the answers scroll, in their own box (.quiz-scroll, data-overflow); the
-// question and the arrows stay put. Reading comes first: the text never goes below 88 %
-// (answers at 14px). The context is always folded into the + on the topic's line, so
-// every question looks the same.
-const FIT_STEPS = [1, 0.94, 0.88]
+// question and the arrows stay put. Reading comes first: the text never goes below 94 %
+// (answers at 15px, the site's floor for reading). The context is always folded into
+// the + on the topic's line, so every question looks the same.
+const FIT_STEPS = [1, 0.94]
 
 const ADVANCE_MS = 380
 
@@ -738,7 +738,7 @@ export function QuizExperience({ test, length, onExit, notice, header, resultHea
         <button
           className="quiz-why"
           type="button"
-          onClick={() => document.getElementById('quiz-review')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}
+          onClick={() => document.getElementById('quiz-review-title')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}
         >
           ¿Por qué te ha salido {best?.shortName}?<Arrow />
         </button>

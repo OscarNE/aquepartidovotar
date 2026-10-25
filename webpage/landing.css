@@ -1,4 +1,8 @@
-/* The landing: black or white, and the only colour is the parties'. */
+/* The landing: black or white, and the only colour is the parties'.
+   Type floor, on every page: text to be read at least 15px; labels and supporting data
+   (eyebrows, chips, source labels, «estimada») at least 13px.
+   Ink: text to be read in the ink at 80 % (color-mix with the background), never the
+   light grey of --muted, which is for labels and supporting data only. */
 /* .inverted takes the other theme's palette with the light theme. With the dark one it
    stays dark, never white: another black, a little lifted, sets it apart. */
 .landing, .landing[data-theme="light"] .inverted { --bg: #000; --fg: #fff; --muted: #9a9a9a; --line: #333; --cube-body: #0a0a0a; }
@@ -67,7 +71,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .site-navigation[open] .hamburger i:last-child { transform: translateY(-7px) rotate(-45deg); }
 .site-navigation nav { display: flex; flex-direction: column; gap: 8px; padding-bottom: 14px; }
 .site-navigation nav a { display: block; min-height: 52px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; color: inherit; text-decoration: none; font-size: 16px; }
-.site-navigation nav small { color: var(--muted); font-size: 12px; margin-right: 4px; }
+.site-navigation nav small { color: var(--muted); font-size: 13px; margin-right: 4px; }
 .site-navigation a:focus-visible, .site-navigation summary:focus-visible, .landing-brand:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
 @media (max-width: 420px) {
   .landing-header { gap: 12px; }
@@ -167,10 +171,10 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 
 .landing-invitation {
   grid-column: 1; grid-row: 1; margin: 0; text-align: right;
-  color: var(--muted); font-size: clamp(16px, 1.6vw, 20px); line-height: 1.5;
+  color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: clamp(16px, 1.6vw, 20px); line-height: 1.5;
 }
 @media (max-width: 820px) {
-  .landing-invitation { font-size: clamp(14px, 3.2vw, 18px); }
+  .landing-invitation { font-size: clamp(15px, 3.2vw, 18px); }
 }
 
 
@@ -404,7 +408,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 /* The details fill the rest of the column, so the buttons line up at the bottom. */
 .test-source-details { flex: 1; display: grid; grid-template-rows: 1fr; }
 .test-source-details > div { display: flex; flex-direction: column; min-height: 0; }
-.test-source .test-source-period { margin: 12px 0 0; text-align: center; /* under the buttons, centred on them */ color: var(--muted); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; }
+.test-source .test-source-period { margin: 12px 0 0; text-align: center; /* under the buttons, centred on them */ color: var(--muted); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; }
 /* As many equal buttons as lengths offered. */
 .test-source-start { margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
 .test-source-start span { flex-basis: 100%; margin-bottom: 4px; font-size: 15px; font-weight: 750; }
@@ -424,7 +428,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   display: flex; align-items: center; justify-content: center; gap: 8px;
   background: var(--fg);
   color: color-mix(in srgb, var(--bg) 75%, var(--fg));
-  font-size: min(13px, 3.6vw); line-height: 1.2; white-space: nowrap; /* one line: shrinks on narrow screens */
+  font-size: 13px; line-height: 1.2; white-space: nowrap; /* one line; 13px is the floor for labels */
 }
 .calendar-icon { width: 1.5em; height: 1.5em; flex-shrink: 0; fill: currentColor; }
 .notice-label { font-size: .8em; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; color: var(--bg); }
@@ -616,7 +620,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 
 .site-footer-fine { display: grid; grid-template-columns: auto 1fr; gap: 20px; padding-top: 28px; align-items: start; }
 .site-footer-fine img { width: 96px; height: 96px; }
-.site-footer-fine > div { display: grid; gap: 8px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.site-footer-fine > div { display: grid; gap: 8px; color: var(--muted); font-size: 15px; line-height: 1.6; }
 .site-footer-fine strong { color: var(--fg); }
 .site-footer-author { grid-column: 1 / -1; display: grid; gap: 12px; }
 .site-footer-author nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; font-size: 15px; font-weight: 700; }
@@ -655,12 +659,12 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
    open under it (details, no JavaScript needed). */
 .topic-updated { margin: 0; color: var(--muted); font-size: 14px; }
 .method .topic-test h2 { margin-bottom: 6px; }
-.method .topic-test > p { color: var(--muted); font-size: 15px; text-align: left; }
+.method .topic-test > p { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
 .topic-question { padding: 22px 0 8px; border-top: 1.5px solid var(--line); margin-top: 22px; }
 .method .topic-question h3 { margin: 0 0 8px; font-family: Georgia, 'Times New Roman', serif; font-size: 22px; line-height: 1.25; letter-spacing: -.02em; }
-.method .topic-context { color: var(--muted); font-size: 15px; }
+.method .topic-context { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
 .method .topic-answers { display: grid; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
-.method .topic-answers li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; font-size: 16px; line-height: 1.4; text-align: left; hyphens: manual; }
+.method .topic-answers li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; font-size: 16px; line-height: 1.4; }
 .topic-answers b, .topic-choice b {
   display: inline-grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid var(--fg); border-radius: 7px; font-size: 13px;
 }
@@ -680,18 +684,18 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .topic-choice em { margin-left: 4px; color: var(--muted); font-size: 13px; font-style: normal; }
 .topic-none { color: var(--muted); font-size: 14px; }
 .method .topic-sources { display: grid; gap: 14px; margin: 0 0 14px 22px; padding: 4px 0 0; list-style: none; }
-.method .topic-sources li { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; text-align: left; hyphens: manual; overflow-wrap: anywhere; }
+.method .topic-sources li { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
 .topic-sources small { color: var(--muted); font-size: 13px; }
 .topic-sources blockquote { margin: 2px 0; padding-left: 10px; border-left: 2px solid var(--line); font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
 .topic-sources a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
 .topic-end { padding-top: 40px; }
-.method .topic-note { color: var(--muted); font-size: 15px; text-align: left; }
+.method .topic-note { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
 .topic-cta { margin: 18px 0 8px; }
 .method .topic-list { display: grid; margin: 0; padding: 0; list-style: none; }
 .method .topic-list li { border-top: 1px solid var(--line); text-align: left; }
 .topic-list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; font-weight: 700; text-decoration: none; }
 .topic-list a span { display: grid; gap: 2px; }
-.topic-list small { color: var(--muted); font-size: 14px; font-weight: 400; }
+.topic-list small { color: var(--muted); font-size: 15px; font-weight: 400; }
 
 /* Under the methodology, party cubes roll by on a floor seen in perspective, with the
    brand written on it, faintly (RollingCubes.tsx). Each lane crosses the floor; inside
@@ -790,15 +794,15 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .test-modes-chips span {
   /* Tags, not buttons: a soft fill and no stroke. */
   padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--fg) 10%, var(--bg));
-  font-size: clamp(12px, 3.4vw, 13px); font-weight: 600; white-space: nowrap;
+  font-size: 13px; font-weight: 600; white-space: nowrap;
 }
-.test-modes-info dd { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.4; }
+.test-modes-info dd { margin: 8px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.4; }
 /* Just under the keys' tray, in the room left down to --thumb-bottom: out of the flow,
    so it never moves them. One line down to the narrowest phones. */
 .test-modes { position: relative; }
 .test-modes-source {
   position: absolute; inset-inline: 0; bottom: calc(var(--thumb-bottom) - 12px - 12px); translate: 0 100%; margin: 0;
-  text-align: center; color: var(--muted); font-size: clamp(12px, 3.4vw, 13px); font-weight: 700; letter-spacing: .04em;
+  text-align: center; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .04em;
   text-transform: uppercase; white-space: nowrap;
 }
 /* Under the intro: the test the keys start and the way to the other one, only words and
@@ -960,7 +964,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-progress { display: block; height: 5px; background: color-mix(in srgb, var(--fg) 14%, var(--bg)); }
 .quiz-progress b { display: block; height: 100%; background: var(--fg); transition: width .3s ease; }
 .quiz-topic {
-  margin: 0; overflow: hidden; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .06em;
+  margin: 0; overflow: hidden; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .06em;
   text-overflow: ellipsis; text-transform: uppercase; white-space: nowrap;
 }
 .quiz-copy h1 {
@@ -990,7 +994,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-context-hint {
   position: absolute; top: calc(100% + 12px); right: calc(var(--quiz-x) - 6px); z-index: 2; max-width: 200px;
   margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--fg); color: var(--bg);
-  font-size: 13px; font-weight: 600; line-height: 1.35; cursor: pointer;
+  font-size: 14px; font-weight: 600; line-height: 1.35; cursor: pointer;
 }
 /* No white with the dark theme: the lifted black of .inverted. */
 .landing[data-theme="dark"] .quiz-context-hint { background: #3d3d3d; color: var(--fg); }
@@ -1199,7 +1203,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
    takes a moment. */
 .landing .quiz-state {
   display: grid; place-content: center; justify-items: center; gap: 12px; min-height: calc(100svh - var(--notice-h) - var(--header-h));
-  margin: 0; padding: 0 var(--page-x) var(--thumb-bottom); color: var(--muted); font-size: 15px; text-align: center;
+  margin: 0; padding: 0 var(--page-x) var(--thumb-bottom); color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; text-align: center;
 }
 .landing .quiz-state strong { color: var(--fg); font-size: 18px; }
 .landing .quiz-state .start-test-link { margin-top: 12px; border: 1.5px solid var(--fg); background: var(--bg); font-weight: 750; }
@@ -1214,7 +1218,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   min-height: calc(100svh - var(--notice-h) - var(--header-h));
   padding: 28px var(--page-x) calc(var(--thumb-bottom) + env(safe-area-inset-bottom, 0px));
 }
-.quiz-result-eyebrow { margin: 0; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.quiz-result-eyebrow { margin: 0; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
 .quiz-result-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-top: 10px; }
 .quiz-result-head h1 {
   min-width: 0; margin: 0; text-wrap: balance;
@@ -1239,7 +1243,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-result-score { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
 .quiz-result-score strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 10vw, 56px); line-height: 1; }
 .quiz-result-score span { margin-left: 2px; color: var(--muted); font-size: 15px; font-weight: 700; }
-.quiz-result-meta { margin: 14px 0 0; color: var(--muted); font-size: 16px; text-align: center; }
+.quiz-result-meta { margin: 14px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; text-align: center; }
 /* Lines that fill their column edge to edge (data-fit, fitWidth.ts): one line, measured. */
 [data-fit] { white-space: nowrap; }
 [data-fit] > * { display: inline-block; }
@@ -1266,7 +1270,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 }
 .quiz-result-more:active .arrow { transform: translateX(8px); }
 @media (hover: hover) { .quiz-result-more:hover .arrow { transform: translateX(8px); } }
-.quiz-result-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.quiz-result-note { margin: 16px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.45; }
 
 /* The review of the answers (ResultReview.tsx): a question per line, opening to the
    parties the answer moved, each opening to its sources. No cards: lines, like the
@@ -1274,7 +1278,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 /* A band of the other colour, edge to edge, like the landing's sections: the change of
    section shows at a glance, and its top edge peeking in says there is more below. */
 .quiz-review {
-  margin-top: 36px; padding: 40px 0 32px; background: var(--bg); color: var(--fg);
+  /* The room of the landing's sections: --section-top above, as much as its bands below. */
+  margin-top: 36px; padding: var(--section-top) 0 clamp(64px, 10vw, 128px); background: var(--bg); color: var(--fg);
   box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); scroll-margin-top: var(--header-h); /* under the header */
 }
 /* With the dark theme the test is on the lifted black already: the band, the deep one. */
@@ -1296,44 +1301,94 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   font-family: Georgia, 'Times New Roman', serif; line-height: 1.15; letter-spacing: -.03em;
   text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2;
 }
-.quiz-review h2 { margin: 0; font-size: var(--statement); font-weight: 700; }
-.quiz-review-lede { margin: .5em 0 24px; font-size: clamp(24px, 3.6vw, 44px); }
+.quiz-review h2 { margin: 0; font-size: var(--statement); font-weight: 700; scroll-margin-top: calc(var(--header-h) + var(--page-top)); }
+.quiz-review-lede { margin: .5em 0 0; font-size: clamp(24px, 3.6vw, 44px); }
 .quiz-review-list, .quiz-review-parties, .quiz-review-sources { margin: 0; padding: 0; list-style: none; }
 .quiz-review-list > li { border-top: 1px solid var(--line); }
-.quiz-review-list > li > details > summary {
-  position: relative; display: grid; grid-template-columns: 26px 1fr; gap: 10px; padding: 14px 24px 14px 0; cursor: pointer; list-style: none;
+/* The search and its count on a tray of their own, well apart from the title, like the
+   keys' tray of the test page; then the questions in a framed box that scrolls. */
+.quiz-review-tools {
+  /* minmax(0, 1fr): the field never wider than the tray (an input has a width of its own). */
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: clamp(36px, 8vw, 56px); padding: 12px; border-radius: 20px;
+  background: color-mix(in srgb, var(--fg) 10%, var(--bg));
 }
+/* The search, a field like the site's keys; the count under it. */
+.quiz-review-search {
+  display: flex; align-items: center; gap: 10px; min-width: 0; height: 52px; padding: 0 14px; border: 1.5px solid var(--fg); border-radius: 12px;
+  background: var(--bg); cursor: text;
+}
+.quiz-review-search svg { flex-shrink: 0; width: 20px; height: 20px; fill: none; stroke: var(--muted); stroke-width: 2.2; stroke-linecap: round; }
+.quiz-review-search input {
+  flex: 1; width: 0; min-width: 0; height: 100%; border: 0; background: none; color: var(--fg); font: inherit; font-size: 16px; outline: none;
+}
+.quiz-review-search input::placeholder { color: var(--muted); }
+/* With the light theme the questions' box is a white page inside the black band: long
+   reading (the quotes) in black on white; the band keeps them apart. Dark theme: as is. */
+.landing[data-theme="light"] .quiz-review-list {
+  --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4;
+  background: var(--bg); color: var(--fg); border-color: var(--bg);
+}
+/* With the light theme the field is white on the black band, its text black (the page's
+   colours, not the band's); with the dark one it stays dark: no white there. */
+.landing[data-theme="light"] .quiz-review-search { background: #fff; border-color: #fff; }
+.landing[data-theme="light"] .quiz-review-search input { color: #000; }
+.landing[data-theme="light"] .quiz-review-search input::placeholder { color: #626262; }
+.landing[data-theme="light"] .quiz-review-search svg { stroke: #626262; }
+.quiz-review-search:focus-within { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--fg); }
+.quiz-review-count { margin: 0 4px; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+/* The questions' own scroll box: most of the screen, clean edges. */
+.quiz-review-list {
+  max-height: 72svh; margin-top: 16px; padding: 0 16px; overflow-y: auto; overscroll-behavior: contain;
+  border: 1.5px solid var(--line); border-radius: 20px; scrollbar-color: var(--muted) transparent; scrollbar-width: thin; scrollbar-gutter: stable;
+}
+.quiz-review-list > li:first-child { border-top: 0; }
+.quiz-review-list > li > details > summary { display: grid; justify-items: start; gap: 8px; padding: 20px 0; cursor: pointer; list-style: none; }
 .quiz-review summary::-webkit-details-marker { display: none; }
-.quiz-review summary::after { content: '+'; position: absolute; top: 50%; right: 2px; translate: 0 -50%; color: var(--muted); font-weight: 700; }
-.quiz-review details[open] > summary::after { content: '−'; }
-.quiz-review-number { color: var(--muted); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; padding-top: 2px; }
-.quiz-review-question { display: grid; gap: 6px; }
-.quiz-review-question strong { font-size: 16px; line-height: 1.35; }
-.quiz-review-question span { color: var(--muted); font-size: 14px; line-height: 1.4; }
-.quiz-review-question b { color: var(--fg); }
-.quiz-review-none { margin: 0 0 14px 36px; color: var(--muted); font-size: 14px; }
-.quiz-review-parties { margin: 0 0 14px 36px; }
+.quiz-review-number { font-family: Georgia, 'Times New Roman', serif; font-size: 30px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.quiz-review-list summary > strong { font-size: 17px; line-height: 1.35; }
+.quiz-review-answer { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.4; }
+.quiz-review-answer b { color: var(--fg); }
+/* Its tray: a long, low rounded bar in a very light grey; the key centred on it, its
+   bottom (and shadow) on the bar's, standing out of it above. */
+.quiz-review-tray {
+  display: flex; justify-content: center; align-items: flex-start; justify-self: stretch; height: 34px; margin: 14px 0 4px; border-radius: 12px;
+  background: color-mix(in srgb, var(--fg) 6%, var(--bg));
+}
+/* The key that opens it: like the test's + key, bigger; − once open. */
+.quiz-review-open {
+  display: grid; place-items: center; width: 44px; height: 36px; border: 1.5px solid var(--fg); border-radius: 10px; background: var(--bg);
+  box-shadow: 0 3px 0 var(--fg); transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+}
+.quiz-review-tray .quiz-review-open { flex-shrink: 0; margin-top: calc(34px - 36px - 3px); } /* bar − key − its 3px shadow: the shadow ends on the bar's bottom edge, the key stands out above */
+.quiz-review-open svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; transition: rotate .25s ease; }
+.quiz-review details[open] > summary .quiz-review-open .vertical { display: none; }
+summary:active .quiz-review-open { transform: translateY(3px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; }
+/* The parties' rows keep a small + at their right edge. */
+.quiz-review-parties summary::after { content: '+'; position: absolute; top: 50%; right: 2px; translate: 0 -50%; color: var(--muted); font-weight: 700; }
+.quiz-review-parties details[open] > summary::after { content: '−'; }
+.quiz-review-none { margin: 0 0 14px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
+.quiz-review-parties { margin: 0 0 20px; }
 .quiz-review-parties > li { border-top: 1px solid var(--line); }
 .quiz-review-parties summary, .quiz-review-row { position: relative; display: grid; grid-template-columns: 12px 1fr auto auto; align-items: center; gap: 10px; min-height: 42px; padding-right: 24px; }
 .quiz-review-parties summary { cursor: pointer; list-style: none; }
 .quiz-review-parties i { width: 12px; height: 12px; border-radius: 3px; }
-.quiz-review-party { font-size: 15px; font-weight: 700; }
+.quiz-review-party { min-width: 0; font-size: 15px; font-weight: 700; } /* min-width: its name can be measured and cut, never push the score out */
 .quiz-review-parties em { color: var(--muted); font-size: 13px; font-style: normal; }
 .quiz-review-parties b { min-width: 2.2em; text-align: right; font-size: 15px; font-variant-numeric: tabular-nums; }
 .quiz-review-parties b.down { color: var(--muted); }
 .quiz-review-sources { display: grid; gap: 14px; padding: 4px 0 14px 22px; }
-.quiz-review-sources li { display: grid; gap: 4px; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
-.quiz-review-sources small { color: var(--muted); font-size: 12px; }
+.quiz-review-sources li { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
+.quiz-review-sources small { color: var(--muted); font-size: 13px; }
 .quiz-review-sources blockquote { margin: 2px 0; padding-left: 10px; border-left: 2px solid var(--line); font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
 .quiz-review-sources a { display: inline-flex; align-items: center; gap: 6px; color: var(--fg); font-weight: 700; }
-.quiz-review-note { margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.quiz-review-note { margin: 14px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.45; }
 /* Sharing (ShareResult.tsx): the main key, then the other ways in a row of small chips. */
 .quiz-share { display: grid; justify-items: center; gap: 14px; margin-top: 28px; }
 .landing .quiz-share .quiz-share-main { width: 100%; max-width: 360px; border: 1.5px solid var(--fg); background: var(--bg); font-weight: 750; }
 .landing.quiz-page[data-theme="dark"] .quiz-share .quiz-share-main { background: #000; }
 .quiz-share-links { display: flex; justify-content: center; gap: 12px; width: 100%; max-width: 360px; margin: 6px 0 0; padding: 0; list-style: none; }
 .quiz-share-links a, .landing .quiz-share-links button {
-  display: grid; justify-items: center; gap: 6px; width: 100%; padding: 0; color: var(--muted); font-size: 12px; font-weight: 600;
+  display: grid; justify-items: center; gap: 6px; width: 100%; padding: 0; color: var(--muted); font-size: 13px; font-weight: 600;
   line-height: 1.2; text-align: center; text-decoration: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
 }
 /* The key: like the arrows, smaller, the icon in ink. */
@@ -1348,7 +1403,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 }
 .quiz-share-key svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 .quiz-share-key svg .fill { fill: currentColor; stroke: none; }
-.quiz-share-note { min-height: 1.3em; margin: 0; color: var(--muted); font-size: 14px; font-weight: 600; }
+.quiz-share-note { min-height: 1.3em; margin: 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; font-weight: 600; }
 .quiz-result-actions { display: flex; justify-content: center; gap: 8px 20px; margin-top: auto; padding-top: 20px; }
 .landing .quiz-result-home { padding: 6px 12px; color: var(--muted); font-size: 15px; font-weight: 700; }
 
@@ -1406,9 +1461,9 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .landing { --notice-fs: clamp(14px, 1.1vw + 9px, 17px); --notice-h: calc(var(--notice-fs) * 2.3); }
   .election-notice { font-size: var(--notice-fs); color: color-mix(in srgb, var(--bg) 88%, var(--fg)); }
   .landing[data-theme="dark"] .election-notice { color: color-mix(in srgb, var(--fg) 88%, var(--bg)); }
-  /* Floor: no secondary text under 14px (short uppercase labels stay at 12px). */
+  /* Floor: no secondary text under 14px here (the site-wide floor, at the top). */
   .site-navigation nav small, .test-source-start button, .test-modes-chips span, .quiz-context-hint,
-  .quiz-result-meta, .quiz-result-note, .site-footer-copy { font-size: 14px; }
+  .site-footer-copy { font-size: 14px; }
   /* The header grows with the screen too: its height (every full-screen height counts
      --header-h), the brand, and the icons inside their touch targets. */
   .landing { --header-h: clamp(64px, 2.5vw + 48px, 76px); }
@@ -1520,4 +1575,12 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .site-footer-colon { display: none; }
   .site-footer-author { grid-column: 1 / -1; justify-items: start; }
   .site-footer-about p, .site-footer-explore a, .site-footer-contact li { font-size: var(--t-body); }
+}
+
+/* Justified with hyphens, the site's way with running text: the result's review and note,
+   and the topic pages' questions, answers and sources (the method page's paragraphs
+   already are). */
+.quiz-review-list summary > strong, .quiz-review-answer, .quiz-review-sources li, .quiz-review-note, .quiz-result-note,
+.method .topic-question h3, .method .topic-answers li, .method .topic-sources li, .method .topic-test > p, .method .topic-note {
+  text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2;
 }
