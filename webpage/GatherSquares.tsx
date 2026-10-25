@@ -24,13 +24,14 @@ export function GatherSquares({ colors, settled }: { colors: string[], settled: 
   const count = colors.length
   const [phase, setPhase] = useState<'scattered' | 'gathered' | 'squeezed' | 'swollen'>(settled ? 'swollen' : 'scattered')
 
-  const { squares, height, size } = useMemo(() => {
+  const { squares, height, size, width } = useMemo(() => {
     // The block as square as it gets: 20 is 5 × 4, 50 is 8 × 7 with the last row short.
     const cols = Math.ceil(Math.sqrt(count))
     const rows = Math.ceil(count / cols)
-    // A good part of the middle of the screen without filling it: up to 210px wide or
-    // 28% of the height, airy: the gap is 45 % of a square.
-    const room = typeof window === 'undefined' ? 210 : Math.min(210, innerWidth * 0.55, (innerHeight * 0.28 * cols) / rows)
+    // A good part of the middle of the screen without filling it: up to 210px wide, 55 %
+    // of the width, or a fifth of the height (shorter phones, a smaller present), airy:
+    // the gap is 45 % of a square.
+    const room = typeof window === 'undefined' ? 210 : Math.min(210, innerWidth * 0.55, (innerHeight * 0.2 * cols) / rows)
     const size = Math.floor(room / (cols + (cols - 1) * 0.45))
     const gap = Math.round(size * 0.45)
     const width = cols * (size + gap) - gap
@@ -56,7 +57,7 @@ export function GatherSquares({ colors, settled }: { colors: string[], settled: 
         flip: Math.random() < 0.5 ? 'normal' : 'reverse',
       }
     })
-    return { squares, height, size }
+    return { squares, height, size, width }
   }, [count, colors])
 
   useEffect(() => {
@@ -71,7 +72,7 @@ export function GatherSquares({ colors, settled }: { colors: string[], settled: 
   const k = phase === 'swollen' ? 1 : (SMALL / size) * (phase === 'squeezed' ? 0.72 : 1)
 
   return (
-    <div className="gather" data-phase={phase} data-settled={settled || undefined} style={{ '--h': `${height}px`, '--s': `${size}px` } as CSSProperties} aria-hidden="true">
+    <div className="gather" data-phase={phase} data-settled={settled || undefined} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px` } as CSSProperties} aria-hidden="true">
       {squares.map((square, index) => (
         <i
           key={index}
@@ -93,10 +94,16 @@ export function GatherSquares({ colors, settled }: { colors: string[], settled: 
           } as CSSProperties}
         />
       ))}
+      {/* The bow drawn twice: a little wider in ink under it, then in the page's colour,
+          so only its outline shows, inside the loops too. */}
       <svg className="gather-bow" viewBox="0 0 64 40">
-        <path d="M32 22C22 6 6 4 8 16c2 10 16 8 24 6zM32 22c10-16 26-18 24-6-2 10-16 8-24 6z" />
-        <path d="M29 25 21 38M35 25l8 13" />
-        <rect x="26.5" y="16.5" width="11" height="11" rx="3.5" />
+        {['gather-bow-edge', 'gather-bow-ribbon'].map((layer) => (
+          <g key={layer} className={layer}>
+            <path d="M32 22C22 6 6 4 8 16c2 10 16 8 24 6zM32 22c10-16 26-18 24-6-2 10-16 8-24 6z" />
+            <path d="M29 25 21 38M35 25l8 13" />
+            <rect x="26.5" y="16.5" width="11" height="11" rx="3.5" />
+          </g>
+        ))}
       </svg>
     </div>
   )

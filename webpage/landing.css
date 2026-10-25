@@ -1055,7 +1055,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
    --x/--y; scattered and small (--k) they pop in one by one, glide into a small block,
    which then swells to its size, over which a slow
    wave runs corner to corner while it waits. */
-.gather { --bow: 96px; position: relative; width: min(100%, 300px); height: calc(var(--h) + var(--bow)); }
+.gather { --bow: calc(var(--w) * .46); position: relative; width: min(100%, 300px); height: calc(var(--h) + var(--bow)); }
 .gather i {
   position: absolute; top: var(--bow); left: 50%; display: grid; width: var(--s); height: var(--s);
   translate: var(--x) var(--y); rotate: var(--turn); transform: scale(var(--k)); transform-origin: 0 0;
@@ -1079,12 +1079,22 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   87% { translate: -.5px 0; rotate: -2deg; }
 }
 /* The bow, on top of the swollen block (in the room --bow keeps above it), in the page's
-   ink: drops in and wobbles. */
+   ink: drops in and wobbles. Its size and room follow the block's width (--w). */
 .gather-bow {
-  position: absolute; left: 50%; top: 0; width: 184px; height: 115px; margin: 12px 0 0 -92px; opacity: 0; overflow: visible;
-  fill: none; stroke: var(--fg); stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; pointer-events: none;
+  position: absolute; left: 50%; top: 0; width: calc(var(--w) * .88); height: calc(var(--w) * .55);
+  margin: calc(var(--w) * .057) 0 0 calc(var(--w) * -.44); opacity: 0; overflow: visible;
+  fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none;
 }
-.gather-bow rect { fill: var(--fg); stroke: none; }
+/* The bow, loops open: with the dark theme drawn in the page's ink; with the light one
+   in white, outlined in grey (its outline only, never where its parts meet); the knot
+   the same size in both. */
+.gather-bow-edge { stroke: var(--muted); stroke-width: 5.4; }
+.gather-bow-edge rect { fill: var(--muted); stroke-width: 1.8; }
+.gather-bow-ribbon { stroke: var(--bg); stroke-width: 3.6; }
+.gather-bow-ribbon rect { fill: var(--bg); stroke: none; }
+.landing[data-theme="dark"] .gather-bow-edge { display: none; }
+.landing[data-theme="dark"] .gather-bow-ribbon { stroke: var(--fg); }
+.landing[data-theme="dark"] .gather-bow-ribbon rect { fill: var(--fg); }
 .gather[data-phase="swollen"] .gather-bow { opacity: 1; }
 @media (prefers-reduced-motion: no-preference) {
   .gather[data-phase="swollen"] .gather-bow { animation: bow-in .55s cubic-bezier(.3, 1.6, .5, 1) .38s both; transform-origin: 50% 70%; }
