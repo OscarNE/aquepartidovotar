@@ -855,6 +855,21 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
    smaller (--fit) until it fits; if it still does not, only
    the answers scroll, in their box (.quiz-scroll); the question and the arrows stay. Mobile first. */
 .quiz-page { display: block; }
+/* With the dark theme the test, under the notice, the header and the progress (which keep
+   their colours), takes the lifted black the landing's sections use (.inverted). */
+.landing.quiz-page[data-theme="dark"] .quiz-stage { --bg: #161616; --line: #383838; background: var(--bg); }
+/* The answer cards and the keys (arrows, +, Cerrar, Ver mi resultado), on it, in the
+   deep black, the header's. */
+.landing.quiz-page[data-theme="dark"] .quiz-answer:not([aria-checked="true"]),
+.landing.quiz-page[data-theme="dark"] .quiz-nav button,
+.landing.quiz-page[data-theme="dark"] .quiz-context-open,
+.landing.quiz-page[data-theme="dark"] .quiz-context-done { background: #000; }
+@media (hover: hover) { .landing.quiz-page[data-theme="dark"] .quiz-answer:hover:not([aria-checked="true"]) { background: #222; } }
+/* Chosen, with the dark theme: not a white card (a flash, every question), but a lit grey
+   with a white edge and a thicker white side. */
+.landing.quiz-page[data-theme="dark"] .quiz-answer[aria-checked="true"] {
+  border: 2px solid var(--fg); background: #4a4a4a; color: var(--fg); box-shadow: -6px 0 0 var(--fg);
+}
 /* In the menu button's place and box (.site-navigation summary), so the theme switch stays put. */
 .header-actions .quiz-exit { display: grid; place-items: center; width: 44px; height: 44px; }
 .quiz-exit svg {
@@ -935,7 +950,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   font-size: 13px; font-weight: 600; line-height: 1.35; cursor: pointer;
 }
 /* No white with the dark theme: the lifted black of .inverted. */
-.landing[data-theme="dark"] .quiz-context-hint { background: #262626; color: var(--fg); }
+.landing[data-theme="dark"] .quiz-context-hint { background: #3d3d3d; color: var(--fg); }
 .quiz-context-hint::before {
   content: ''; position: absolute; top: -6px; right: 14px; width: 12px; height: 12px;
   background: inherit; transform: rotate(45deg); border-radius: 2px;
@@ -1026,6 +1041,109 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-question { padding-top: 12px; }
   .landing .quiz-nav button { height: 44px; }
 }
+/* The stop before the result (atEnd in Quiz.tsx), composed like the landing's top: a few
+   centred words above, the site's cube putting its colours in order in the middle, and
+   at the bottom, where the arrows were and as far from the edge, back and a wide key to
+   the result. */
+.quiz-end {
+  display: flex; flex-direction: column; align-items: center; width: 100%; max-width: calc(720px + 2 * var(--page-x)); margin: 0 auto;
+  min-height: calc(100svh - var(--notice-h) - var(--header-h) - 5px); text-align: center;
+  padding: var(--page-top) var(--page-x) calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
+}
+.quiz-end .gather { margin: auto 0; }
+/* The answers' squares (GatherSquares.tsx): placed from the middle top of their box by
+   --x/--y; scattered and small (--k) they pop in one by one, glide into a small block,
+   which then swells to its size, over which a slow
+   wave runs corner to corner while it waits. */
+.gather { --bow: 96px; position: relative; width: min(100%, 300px); height: calc(var(--h) + var(--bow)); }
+.gather i {
+  position: absolute; top: var(--bow); left: 50%; display: grid; width: var(--s); height: var(--s);
+  translate: var(--x) var(--y); rotate: var(--turn); transform: scale(var(--k)); transform-origin: 0 0;
+  transition: translate .5s cubic-bezier(.45, 0, .25, 1.15) var(--delay), rotate .5s cubic-bezier(.45, 0, .25, 1) var(--delay),
+    transform .5s cubic-bezier(.45, 0, .25, 1.2) var(--delay);
+}
+/* The square itself is drawn inside its place, so it can tremble without moving it. */
+.gather i::before { content: ''; border-radius: 26%; background: var(--c); }
+/* Swollen, once settled, each square trembles on its own, a little out of step. */
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-phase="swollen"] i::before { animation: gather-tremble .33s linear calc(.36s + var(--jitter)) var(--flip) both; }
+}
+@keyframes gather-tremble {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  12% { translate: -1.5px 1px; rotate: -6deg; }
+  25% { translate: 1.5px -1px; rotate: 6deg; }
+  37% { translate: -1.5px -1px; rotate: -5deg; }
+  50% { translate: 1.5px 1px; rotate: 6deg; }
+  62% { translate: -1px 1px; rotate: -5deg; }
+  75% { translate: 1px -1px; rotate: 4deg; }
+  87% { translate: -.5px 0; rotate: -2deg; }
+}
+/* The bow, on top of the swollen block (in the room --bow keeps above it), in the page's
+   ink: drops in and wobbles. */
+.gather-bow {
+  position: absolute; left: 50%; top: 0; width: 184px; height: 115px; margin: 12px 0 0 -92px; opacity: 0; overflow: visible;
+  fill: none; stroke: var(--fg); stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; pointer-events: none;
+}
+.gather-bow rect { fill: var(--fg); stroke: none; }
+.gather[data-phase="swollen"] .gather-bow { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-phase="swollen"] .gather-bow { animation: bow-in .55s cubic-bezier(.3, 1.6, .5, 1) .38s both; transform-origin: 50% 70%; }
+}
+@keyframes bow-in {
+  0% { opacity: 0; translate: 0 -24px; scale: .4; rotate: -20deg; }
+  60% { opacity: 1; rotate: 8deg; }
+  100% { translate: 0 0; scale: 1; rotate: 0deg; }
+}
+/* The run-up: a quick draw-in, then the swell, springy. */
+.gather[data-phase="squeezed"] i { transition-duration: .12s; transition-timing-function: cubic-bezier(.5, 0, .9, .6); }
+.gather[data-phase="swollen"] i { transition-duration: .34s; transition-timing-function: cubic-bezier(.25, 1.5, .5, 1); }
+@media (prefers-reduced-motion: no-preference) {
+  .gather i { animation: gather-in .25s cubic-bezier(.3, 1.6, .5, 1) calc(var(--delay) * .5) both; }
+  /* Scattered they are never still: each drifts in from a little way off, spinning,
+     slowing down just as the gathering takes it, which starts gently (ease-in-out). */
+  .gather i::before { animation: gather-drift .8s cubic-bezier(.2, .7, .3, 1) calc(var(--delay) * .5) both; }
+  .gather[data-phase="swollen"] i {
+    animation: gather-in .25s cubic-bezier(.3, 1.6, .5, 1) calc(var(--delay) * .5) both,
+      gather-wave 2.6s ease-in-out calc(1s + var(--wave)) infinite;
+  }
+}
+/* Already unwrapped (settled): no entrance, no tremble, no bow drop; just the wave. */
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-settled] i { animation: gather-wave 2.6s ease-in-out var(--wave) infinite; }
+  .gather[data-settled] i::before, .gather[data-settled] .gather-bow { animation: none; }
+}
+@keyframes gather-in { from { opacity: 0; scale: .2; } }
+@keyframes gather-drift { from { translate: var(--dx) var(--dy); rotate: var(--spin); } }
+@keyframes gather-wave { 0%, 30%, 100% { scale: 1; } 12% { scale: .72; } }
+.quiz-end h1 {
+  margin: 10px 0 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 8vw, 46px);
+  line-height: 1.08; letter-spacing: -.03em; text-wrap: balance;
+}
+/* Its count a little bigger than the result's eyebrow. */
+.quiz-end .quiz-result-eyebrow { font-size: 14px; }
+/* The landing's subtitle (Descubre qué partido…): its serif, size and ink; justified,
+   the last line from the left. */
+.quiz-end-note {
+  max-width: 520px; margin: 16px 0 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(26px, 7.4vw, 34px);
+  font-weight: 400; line-height: 1.2; letter-spacing: -.035em; text-align: justify; text-align-last: left; hyphens: auto;
+}
+/* A box of its own width, the keys from its start: while the result key grows, the
+   back one keeps its place (centred, it would move with every pixel). */
+.quiz-end .quiz-end-nav { width: min(100%, 358px); justify-content: flex-start; padding-top: 16px; }
+.landing .quiz-end-nav .quiz-end-go { position: relative; flex: 1; width: auto; padding: 0 16px; overflow: hidden; font-size: 17px; font-weight: 750; white-space: nowrap; }
+/* The forward arrow it grew from (only seen while it grows) and the count's copy. */
+.quiz-end-go svg { position: absolute; top: 50%; right: 12px; translate: 0 -50%; opacity: 0; }
+.quiz-end-nav { position: relative; }
+.quiz-end-ghost { position: absolute; z-index: 0; display: grid; place-items: center; min-width: 0; pointer-events: none; }
+/* The growing key passes over the fading count. */
+.landing .quiz-end-nav .quiz-end-go { z-index: 1; background: var(--bg); }
+@media (prefers-reduced-motion: no-preference) {
+  /* Ultra light: the squares gather, the words rise a few pixels, one after another. */
+  .quiz-end > :not(.gather, .quiz-end-nav) { animation: end-in .35s cubic-bezier(.2, .6, .2, 1) .1s both; }
+  .quiz-end h1 { animation-delay: .15s; }
+  .quiz-end-note { animation-delay: .2s; }
+}
+@keyframes end-in { from { opacity: 0; translate: 0 8px; } }
 /* Loading and errors: words in the middle of the page, in the page's colours (no card:
    with the dark theme it would flash white). The loading note only shows if loading
    takes a moment. */

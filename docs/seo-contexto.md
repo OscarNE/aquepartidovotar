@@ -204,4 +204,5 @@ claro y gris oscuro con el oscuro; nunca blanco.
 - **Saltar al resultado.** Para editar la pantalla final sin responder el test: en
   desarrollo, `/test/index.html?final` abre directamente el resultado del test de
   programas (20 preguntas respondidas al azar; `?final#votaciones` para el de votaciones).
-  En la web publicada no existe (`JUMP_TO_RESULT` en `webpage/Quiz.tsx`).
+  En la web publicada no existe (`JUMP_TO_RESULT` en `webpage/Quiz.tsx`). Con `?fin` en vez
+  de `?final` se abre la pantalla de justo antes, «Has terminado el test» (`JUMP_TO_END`).

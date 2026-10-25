@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { Arrow } from './Arrow'
+import { GatherSquares } from './GatherSquares'
 
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 20 | 50
@@ -160,6 +161,8 @@ const ADVANCE_MS = 380
 // the test opens straight on the result, answered at random (App.tsx picks the test from
 // the page: #votaciones or programas, 20 questions). See docs/seo-contexto.md.
 export const JUMP_TO_RESULT = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('final')
+// The same for the stop just before it (Has terminado el test): ?fin.
+export const JUMP_TO_END = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('fin')
 
 const DEBUG_TOOL = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug')
 
@@ -210,7 +213,8 @@ function morphFromKey(sheet: HTMLElement): Keyframe[] | null {
     const style = getComputedStyle(el)
     return {
       top: `${box.top - origin.top}px`, left: `${box.left - origin.left}px`, right: 'auto',
-      width: `${box.width}px`, height: `${box.height}px`, overflow: 'hidden',
+      // The padding too: the sheet's would keep it from getting as small as the key.
+      width: `${box.width}px`, height: `${box.height}px`, padding: style.padding, overflow: 'hidden',
       borderRadius: style.borderTopLeftRadius, borderColor: style.borderTopColor, boxShadow: style.boxShadow,
     }
   }
@@ -250,17 +254,25 @@ function useContextSheet(open: boolean, onClosed: () => void) {
       else child.animate(fadeIn, timing)
     }
   }, [open])
+  // Closing lands softly into the key (it slows down at the end, not speeds up: speeding
+  // up, it was a snap), the text gone first; the key, back, gives a small pop as it
+  // takes the sheet in.
   const close = () => {
     const sheet = ref.current
     const frames = sheet && morphFromKey(sheet)
     if (!sheet || !frames) return onClosed()
-    const timing = { duration: 260, easing: 'cubic-bezier(.5, 0, .7, .3)', fill: 'forwards' as const }
-    scrimOf(sheet)?.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-in', fill: 'forwards' })
+    const timing = { duration: 340, easing: 'cubic-bezier(.4, 0, .2, 1)', fill: 'forwards' as const }
+    scrimOf(sheet)?.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' })
     for (const child of sheet.children) {
       if (child.matches('.quiz-context-close')) child.querySelector('svg')?.animate([...turnIntoClose].reverse(), timing)
-      else child.animate([...fadeIn].reverse(), { ...timing, duration: 200 })
+      else child.animate([{ opacity: 1 }, { opacity: 0, offset: 0.35 }, { opacity: 0 }], timing)
     }
-    sheet.animate([...frames].reverse(), timing).finished.then(onClosed, onClosed)
+    const key = sheet.parentElement?.querySelector<HTMLElement>('.quiz-context-open')
+    const landed = () => {
+      onClosed()
+      key?.animate([{ scale: '1.12' }, { scale: '1' }], { duration: 260, easing: 'cubic-bezier(.3, 1.6, .5, 1)' })
+    }
+    sheet.animate([...frames].reverse(), timing).finished.then(landed, onClosed)
   }
   return [ref, close] as const
 }
@@ -345,6 +357,18 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [answers, setAnswers] = useState<AnswerMap>({})
   const [finished, setFinished] = useState(false)
+  // After the last answer, a stop before the result: the test does not end by surprise.
+  // Its keys grow out of the question's (where they were, taken as it goes): the back
+  // arrow slides to its place, the forward one stretches into Ver mi resultado over the
+  // count, which fades.
+  const [atEnd, setAtEnd] = useState(false)
+  const navFrom = useRef<DOMRect[] | null>(null)
+  // The present is unwrapped once: back and forth again, it is already there.
+  const giftSeen = useRef(false)
+  const goToEnd = () => {
+    navFrom.current = [...document.querySelectorAll('.quiz-question .quiz-nav > *')].map((el) => el.getBoundingClientRect())
+    setAtEnd(true)
+  }
   const [showAllResults, setShowAllResults] = useState(false)
   const [debugEnabled, setDebugEnabled] = useState(false)
   const [contextOpen, setContextOpen] = useState(false)
@@ -364,17 +388,51 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
   }, [test])
 
   const questions = useMemo(() => (data ? shuffledQuiz(data.questions, length) : []), [data, length])
+  // The present's squares: the parties' colours at random, one per question, chosen once.
+  const giftColors = useMemo(() => {
+    const colors = data?.parties.map((party) => party.color) ?? []
+    return questions.map(() => colors[Math.floor(Math.random() * colors.length)])
+  }, [data, questions])
 
-  const questionId = finished ? undefined : questions[currentIndex]?.id
+  useLayoutEffect(() => {
+    const from = navFrom.current
+    navFrom.current = null
+    const nav = document.querySelector('.quiz-end-nav')
+    if (!atEnd || !from || from.length < 3 || !nav || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const [back, count, next] = from
+    const [backKey, goKey] = nav.querySelectorAll<HTMLElement>(':scope > button')
+    const timing = { duration: 520, easing: 'cubic-bezier(.3, 1.25, .4, 1)' }
+    const slide = (el: HTMLElement, old: DOMRect) => {
+      const now = el.getBoundingClientRect()
+      return { translate: `${old.left - now.left}px ${old.top - now.top}px`, width: `${old.width}px` }
+    }
+    backKey.animate([slide(backKey, back), { translate: '0 0', width: `${backKey.offsetWidth}px` }], timing)
+    goKey.animate([{ ...slide(goKey, next), flex: 'none' }, { translate: '0 0', width: `${goKey.offsetWidth}px`, flex: 'none' }], timing)
+    goKey.querySelector('svg')?.animate([{ opacity: 1 }, { opacity: 0, offset: 0.3 }, { opacity: 0 }], timing)
+    goKey.querySelector('span')?.animate([{ opacity: 0 }, { opacity: 0, offset: 0.35 }, { opacity: 1 }], timing)
+    // The count, gone with the question: a copy where it was, fading.
+    const ghost = document.createElement('span')
+    ghost.className = 'quiz-count quiz-end-ghost'
+    ghost.textContent = `${questions.length} / ${questions.length}`
+    const box = nav.getBoundingClientRect()
+    Object.assign(ghost.style, { left: `${count.left - box.left}px`, top: `${count.top - box.top}px`, width: `${count.width}px`, height: `${count.height}px` })
+    nav.append(ghost)
+    ghost.animate([{ opacity: 1, scale: '1' }, { opacity: 0, scale: '.8' }], { duration: 200, easing: 'ease-in', fill: 'forwards' })
+      .finished.then(() => ghost.remove(), () => ghost.remove())
+  }, [atEnd, questions.length])
+
+  const questionId = finished || atEnd ? undefined : questions[currentIndex]?.id
   const fit = useFit(`${questionId}-${debugEnabled}`)
   useEffect(() => setContextOpen(false), [questionId])
   useEffect(() => { if (currentIndex > 0) setContextHint(false) }, [currentIndex])
 
   useEffect(() => {
-    if (!JUMP_TO_RESULT || questions.length === 0) return
+    if (!(JUMP_TO_RESULT || JUMP_TO_END) || questions.length === 0) return
     setAnswers(Object.fromEntries(questions.map((question) =>
       [question.id, question.answers[Math.floor(Math.random() * question.answers.length)].id])))
-    setFinished(true)
+    setCurrentIndex(questions.length - 1)
+    if (JUMP_TO_RESULT) setFinished(true)
+    else setAtEnd(true)
   }, [questions])
 
   // In the ranking, each party's full name when it fits on its line, its short one when
@@ -432,7 +490,41 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
     setAnswers({})
     setCurrentIndex(0)
     setFinished(false)
+    setAtEnd(false)
+    giftSeen.current = false
     setShowAllResults(false)
+  }
+
+  if (atEnd && !finished) {
+    // The stop before the result: every question answered, the result one key away, and
+    // the way back to change something.
+    return (
+      <>
+      {chrome}
+      <i className="quiz-progress" aria-hidden="true"><b style={{ width: '100%' }} /></i>
+      <main className="quiz-stage">
+      <section className="quiz-end" aria-labelledby="quiz-end-title">
+        <p className="quiz-result-eyebrow">{questions.length} de {questions.length} respondidas</p>
+        <h1 id="quiz-end-title">¡Has terminado el test!</h1>
+        <p className="quiz-end-note">Puedes ver ya tu resultado o volver atrás para cambiar alguna respuesta.</p>
+        {/* The answers just given, gathered (not sorted: that is the result), in the middle
+            as the landing's cube. */}
+        <GatherSquares colors={giftColors} settled={giftSeen.current} />
+        {/* Where the arrows were: back, to the last question, and the rest of the row for
+            the result. */}
+        <nav className="quiz-nav quiz-end-nav" aria-label="Final del test">
+          <button type="button" onClick={() => { giftSeen.current = true; setAtEnd(false) }} aria-label="Volver a la última pregunta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+          </button>
+          <button type="button" className="quiz-end-go" onClick={() => setFinished(true)}>
+            <span>Ver mi resultado</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
+          </button>
+        </nav>
+      </section>
+      </main>
+      </>
+    )
   }
 
   if (finished) {
@@ -499,7 +591,7 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
     setAnswers((current) => ({ ...current, [question.id]: answerId }))
     clearTimeout(advance.current)
     advance.current = setTimeout(() => {
-      if (currentIndex === questions.length - 1) setFinished(true)
+      if (currentIndex === questions.length - 1) goToEnd()
       else setCurrentIndex(currentIndex + 1)
     }, ADVANCE_MS)
   }
@@ -600,8 +692,8 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
         <button
           type="button"
           disabled={!selectedAnswer}
-          onClick={() => (last ? setFinished(true) : setCurrentIndex((index) => index + 1))}
-          aria-label={last ? 'Ver resultado' : 'Pregunta siguiente'}
+          onClick={() => (last ? goToEnd() : setCurrentIndex((index) => index + 1))}
+          aria-label={last ? 'Terminar' : 'Pregunta siguiente'}
         >
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
         </button>

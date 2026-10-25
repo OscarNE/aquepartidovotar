@@ -5,7 +5,7 @@ import { Cube } from './Cube'
 import { DESIGNER, LEGAL } from './legal'
 import { RollingCubes } from './RollingCubes'
 import { StickerCloud, StickerSlots } from './Stickers'
-import { JUMP_TO_RESULT, QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
+import { JUMP_TO_END, JUMP_TO_RESULT, QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
 import './styles.css'
 import './landing.css'
 
@@ -474,7 +474,7 @@ function usePressFeel() {
 }
 
 export function App({ page = 'landing' }: { page?: Page }) {
-  const [choice, setChoice] = useState<QuizChoice | null>(() => JUMP_TO_RESULT
+  const [choice, setChoice] = useState<QuizChoice | null>(() => JUMP_TO_RESULT || JUMP_TO_END
     ? { test: location.hash === '#votaciones' ? 'votaciones' : 'programas', length: 20 }
     : null)
   // The test starts when the pressed button has come back up, so the press is felt.
