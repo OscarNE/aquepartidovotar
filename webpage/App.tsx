@@ -76,7 +76,8 @@ export function SiteFooter() {
         {/* The designer's mark: the visual design was commissioned; the project is led by its holder (legal.ts). */}
         <img src="/cayi-logo.svg" width="132" height="132" alt="" />
         <div>
-          <p>Diseño visual por <strong>{DESIGNER.name}</strong>, por encargo.</p>
+          {/* Name and alias apart so tablets can put each on its own line, without the colon (landing.css). */}
+          <p>Diseño visual por encargo<span className="site-footer-colon">:</span> <strong>{DESIGNER.name} <span className="site-footer-alias">— {DESIGNER.alias}</span></strong></p>
         </div>
         <div className="site-footer-author">
           <nav aria-label="Diseño visual">

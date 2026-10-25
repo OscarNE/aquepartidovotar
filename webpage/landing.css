@@ -1418,4 +1418,106 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .theme-icon { width: clamp(24px, .6vw + 20px, 28px); height: clamp(24px, .6vw + 20px, 28px); }
   .quiz-exit svg { width: clamp(26px, .6vw + 22px, 30px); height: clamp(26px, .6vw + 22px, 30px); }
   .hamburger { width: clamp(26px, .6vw + 22px, 30px); }
+
+  /* Every other page in the first screen's measures: a type scale and the spacing drawn
+     in the same unit (--hero-u), with floors so nothing gets hard to read on the lowest
+     tablets, and one centred column as wide as the first screen's composition. */
+  .landing {
+    --t-display: calc(var(--hero-u) * .68); --t-sub: calc(var(--hero-u) * .634); --t-h2: calc(var(--hero-u) * .5);
+    --t-lede: calc(var(--hero-u) * .42); --t-h3: calc(var(--hero-u) * .33); --t-body: max(16px, var(--hero-u) * .29);
+    --t-small: max(14px, var(--hero-u) * .245); --t-label: max(12px, var(--hero-u) * .2);
+    /* The first screen's composition (6 units: its subtitle) and a little air; never under
+       360px, where the height keeps the composition small (low landscape tablets). */
+    --col: max(360px, var(--hero-u) * 6.5);
+    --page-top: calc(var(--hero-u) * .8); --section-top: calc(var(--hero-u) * 1.6);
+  }
+  /* Buttons that are a .start-test-link besides the hero's: the hero's measures. */
+  .start-test-link.landing-method-link, .landing .quiz-share .quiz-share-main {
+    min-height: max(48px, var(--hero-u) * 1.046); padding: calc(var(--hero-u) * .279) calc(var(--hero-u) * .628);
+    font-size: max(16px, var(--hero-u) * .383);
+  }
+
+  /* The column. */
+  .test-sources, .landing-method, .site-footer { padding-inline: max(var(--page-x), (100% - var(--col)) / 2); }
+  .method, .test-modes, .quiz-result { max-width: calc(var(--col) + 2 * var(--page-x)); margin-inline: auto; }
+  .quiz-question { max-width: calc(var(--col) + 2 * var(--quiz-x)); }
+
+  /* Landing, after the first screen: the texts fill the column. */
+  .test-sources-lede { max-width: none; font-size: var(--t-lede); }
+  /* Left-aligned at this size: justified, its few words per line leave wide gaps. */
+  .test-sources-lede p:first-child { font-size: var(--t-display); text-align: left; }
+  .test-source h2 { font-size: var(--t-h2); }
+  .test-source-details p:not(.test-source-period) { max-width: none; font-size: var(--t-body); }
+  .test-source-start span { font-size: var(--t-body); }
+  .test-source-start button { min-height: max(60px, var(--hero-u) * 1.3); font-size: var(--t-small); }
+  .test-source-start strong { font-size: calc(var(--hero-u) * .5); }
+  .test-source .test-source-period { font-size: var(--t-label); }
+  .landing-method h2 { max-width: none; font-size: var(--t-display); }
+  .landing-method p { max-width: none; font-size: var(--t-body); }
+
+  /* The test page. */
+  .test-modes h1 { font-size: var(--t-display); }
+  .test-modes hgroup p { font-size: var(--t-lede); }
+  .test-modes hgroup .test-modes-current { font-size: var(--t-small); }
+  .test-modes-info dt { font-size: var(--t-h3); }
+  .test-modes-info dd, .test-modes-chips span { font-size: var(--t-small); }
+  .test-modes-motto { font-size: var(--t-h3); }
+  .keycap { font-size: var(--t-body); }
+  .keycap strong { font-size: var(--hero-u); }
+  .test-modes-source { font-size: var(--t-label); }
+  /* The lowest tablets (landscape, 600px high): as on the shortest phones, each mode only
+     its name and chips, and less room between the parts, so the keys stay on the screen. */
+  @media (max-height: 700px) {
+    .test-modes { gap: 16px; padding-top: 20px; }
+    .test-modes-info { gap: 12px; }
+    .test-modes-info dd { display: none; }
+    .keycap strong { font-size: calc(var(--hero-u) * .8); }
+  }
+
+  /* The test: the question and the answers (still shrunk by --fit when they do not fit). */
+  .quiz-topic { font-size: var(--t-label); }
+  .quiz-copy h1 { font-size: calc(var(--hero-u) * .5 * var(--fit)); }
+  .landing .quiz-answer { font-size: calc(var(--t-body) * var(--fit)); }
+
+  /* The result. */
+  .quiz-result-eyebrow { font-size: var(--t-label); }
+  .quiz-result-head h1 { font-size: calc(var(--hero-u) * .78); }
+  .quiz-result-score strong { font-size: calc(var(--hero-u) * .9); }
+  .quiz-result-score span, .quiz-result-meta, .quiz-result-note, .quiz-review-lede, .quiz-review-question span,
+  .quiz-review-number, .quiz-review-party, .quiz-review-parties b, .quiz-review-sources li, .quiz-review-none { font-size: var(--t-small); }
+  .quiz-ranking-name, .quiz-ranking b, .landing .quiz-result-more, .quiz-review-question strong { font-size: var(--t-body); }
+  .quiz-review h2 { font-size: var(--t-h2); }
+  .quiz-review-parties em, .quiz-review-sources small { font-size: var(--t-label); }
+
+  /* Methodology, sources, legal and topic pages. */
+  .method .method-kicker, .method .topic-stances-title { font-size: var(--t-label); }
+  .method h1 { font-size: var(--t-display); }
+  .method .method-lede { font-size: var(--t-lede); text-align: left; } /* justified, the narrow column leaves gaps */
+  .method h2 { font-size: var(--t-h2); }
+  .method h3 { font-size: var(--t-h3); }
+  .method .topic-question h3 { font-size: calc(var(--hero-u) * .36); }
+  .method p, .method li, .method-table, .method-facts, .method .topic-answers li, .method .topic-stances > li { font-size: var(--t-body); }
+  .method-table th { font-size: var(--t-h3); }
+  .method-sources small, .method .topic-test > p, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
+
+  /* Footer: the column, and its reading texts at the body size. */
+  .site-footer-about { max-width: none; }
+  /* Stacked as on phones even from 1000px wide: three columns do not fit in the column
+     (the contact cards broke the address and the e-mail). Undoes the desktop footer. */
+  .site-footer-main { grid-template-columns: none; gap: 40px; }
+  .site-footer-main > * { padding: 0; }
+  .site-footer-main > * + * { padding-top: 40px; border-top: 1px solid var(--line); border-left: 0; }
+  .site-footer-explore a:first-child { padding-top: 16px; }
+  .site-footer-bar { grid-template-columns: none; margin-top: 40px; border-bottom: 1px solid var(--line); }
+  .site-footer-fine { grid-template-columns: auto 1fr; padding-top: 28px; align-items: stretch; }
+  /* The designer's picture as tall as the credit beside it, square: it adds no height of
+     its own to the row (height 0) and is stretched to the row the text sets. */
+  .site-footer-fine img { width: auto; height: 0; min-height: 100%; aspect-ratio: 1; }
+  .site-footer-fine > div { max-width: none; font-size: max(16px, var(--hero-u) * .33); align-self: start; } /* the credit, bigger */
+  /* «Diseño visual por encargo», the name and «— Cayi» each on a line of its own: the
+     line break replaces the colon. */
+  .site-footer-fine strong::before, .site-footer-alias::before { content: '\A'; white-space: pre; }
+  .site-footer-colon { display: none; }
+  .site-footer-author { grid-column: 1 / -1; justify-items: start; }
+  .site-footer-about p, .site-footer-explore a, .site-footer-contact li { font-size: var(--t-body); }
 }

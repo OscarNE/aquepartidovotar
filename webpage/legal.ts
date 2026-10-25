@@ -11,7 +11,8 @@ export const LEGAL = {
 
 // Who did the visual design, commissioned: credited in the footer, not the holder. Real.
 export const DESIGNER = {
-  name: 'Claudia Rodríguez Mayán — Cayi',
+  name: 'Claudia Rodríguez Mayán',
+  alias: 'Cayi',
   email: 'claudia.rmayan@gmail.com',
   linkedin: 'https://www.linkedin.com/in/cayi',
   github: 'https://github.com/ElCayi',
