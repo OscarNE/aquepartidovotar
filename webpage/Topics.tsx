@@ -1,6 +1,7 @@
 import { Arrow } from './Arrow'
 import { pageHref } from './App'
 import { InfoPage } from './Pages'
+import { SourceNote, longDate as date, type Source } from './SourceNote'
 
 // The topic pages, generated from what the pipeline releases (public/data/README.md,
 // "Topic pages"): one template, every topic. Static, read without JavaScript.
@@ -9,10 +10,6 @@ type Position = { effect: number, confidence: 'documented' | 'estimated' | 'not_
 type Answer = { id: string, label: string, positions: Record<string, Position> }
 type Question = { id: string, prompt: string, context?: string, answers: Answer[] }
 type Test = { title: string, description: string, parties: string[], questions: Question[] }
-type Source = {
-  type: string, title: string, url: string, date?: string
-  meaning?: string, quote?: string, quoteUrl?: string, votes?: Record<string, 'yes' | 'no' | 'abstain'>
-}
 export type TopicData = {
   election: { id: string, name: string, date: string }
   topic: { id: string, name: string, description: string }
@@ -31,25 +28,9 @@ export type TopicIndexData = {
 
 // The order the tests are shown in: what was voted, then what was promised.
 const TESTS = ['votaciones', 'programas'] as const
-const VOTE = { yes: 'votó sí', no: 'votó no', abstain: 'se abstuvo' } as const
 const letter = (index: number) => String.fromCharCode(65 + index)
-const date = (iso: string) => new Date(`${iso}T12:00:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })
 export const topicHref = (id: string) => pageHref(`/dist/temas/${id}/index.html`)
 
-// One source, as the reader needs it: what it is, the literal text when there is one,
-// and the way to the original.
-function SourceNote({ source, party }: { source: Source, party: string }) {
-  const vote = source.type === 'vote' ? source.votes?.[party] : undefined
-  return (
-    <li>
-      <small>{source.type === 'vote' ? `Votación del Congreso${source.date ? `, ${date(source.date)}` : ''}` : source.title}</small>
-      {source.type === 'vote' && <strong>{source.title}</strong>}
-      {source.meaning && <span>{source.meaning}{vote && <b> Este partido {VOTE[vote]}.</b>}</span>}
-      {source.quote && <blockquote>«{source.quote}»</blockquote>}
-      <a href={source.quoteUrl ?? source.url} target="_blank" rel="noopener noreferrer">Ver el original<Arrow /></a>
-    </li>
-  )
-}
 
 // Where each party stands on a question: the answer (or answers) it scores highest, if
 // that is above zero; its sources open below.

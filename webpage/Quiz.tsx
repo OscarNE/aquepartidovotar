@@ -2,6 +2,7 @@ import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type C
 import { AnswerDebug } from './AnswerDebug'
 import { Arrow } from './Arrow'
 import { GatherSquares } from './GatherSquares'
+import { ResultReview } from './ResultReview'
 import { ShareResult } from './ShareResult'
 
 export type TestId = 'votaciones' | 'programas'
@@ -737,6 +738,8 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
 
         {/* Sharing first, by the thumb: the result as a card with the brand. */}
         <ShareResult results={results} testTitle={data.metadata.test?.title ?? test} />
+        {/* Why: each answer, what it added to each party and the original behind it. */}
+        <ResultReview questions={questions} answers={answers} parties={results} sources={data.sources} />
         <p className="quiz-result-note">
           Este resultado compara afinidad política; no predice qué partido deberías votar.
           {data.metadata.status !== 'published' && ' La metodología y los datos siguen en revisión.'}

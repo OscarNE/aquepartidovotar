@@ -182,15 +182,20 @@ claro y gris oscuro con el oscuro; nunca blanco.
 - **Rutas limpias.** `/metodologia/` etc. necesitan reescritura en CloudFront a
   `index.html` (`defaultRootObject` solo resuelve la raíz). Los enlaces usan `pageHref`
   (`/dist/…` en desarrollo, `/…` en producción).
-- **Páginas por hacer.** Menú y pie comparten `NAV_ITEMS` (App.tsx). Programas,
-  Votaciones, Vivienda e Inmigración aún apuntan a anclas del boceto SEO: al crear cada
-  página, cambiar su ruta ahí. Contacto y las legales solo están en el pie.
+- **Páginas de tema (hechas, 25 oct.).** Generadas desde los datos de la pipeline
+  (`public/data/elecciones.json` y `<elección>/temas*.json`) con una plantilla,
+  `webpage/Topics.tsx`; `renderTopicPages()` (prerender.tsx) escribe `/temas/<tema>/`,
+  `/<elección>/temas/<tema>/` (canónica a la vigente) y el índice `/temas/`, con
+  `index` solo donde `indexable`. El menú (`NAV_ITEMS`) enlaza Temas, Vivienda e
+  Inmigración. Falta: sitemap, y las rutas limpias en CloudFront.
+- **Revisión de respuestas en el resultado (hecha).** «Tus respuestas, una a una»
+  (`webpage/ResultReview.tsx`): qué sumó o restó cada respuesta a cada partido y su
+  fuente original (`SourceNote.tsx`, compartida con las páginas de tema).
 - **Datos de los tests.** Los periodos de cada test están escritos a mano en
   `TESTS` de `webpage/Quiz.tsx` (TODO: sacarlos de `metadata.test`, lo que exige tocar
   `curated/` con permiso). `metadata.test.levels` y el pipeline siguen en 10/30/50
   mientras la web usa 20/50 (ver `public/data/README.md`).
-- **Metodología.** Promete «Pronto podrás ver, para cada respuesta, la votación o la
-  cita en la que se apoya»: falta implementarlo o quitar la frase. La sección «Qué ha
+- **Metodología.** La sección «Qué ha
   revisado una persona» debe confirmarla la persona propietaria. Falta revisión visual en
   escritorio.
 - **Fuentes.** Se genera de los datos (programas agrupados por documento, con número de

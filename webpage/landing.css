@@ -1273,6 +1273,41 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 @media (hover: hover) { .quiz-result-more:hover .arrow { transform: translateX(8px); } }
 .quiz-result-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 
+/* The review of the answers (ResultReview.tsx): a question per line, opening to the
+   parties the answer moved, each opening to its sources. No cards: lines, like the
+   ranking. */
+.quiz-review { margin-top: 40px; padding-top: 24px; border-top: 1.5px solid var(--line); }
+.quiz-review h2 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(26px, 6.5vw, 34px); line-height: 1.1; letter-spacing: -.03em; }
+.quiz-review-lede { margin: 10px 0 14px; color: var(--muted); font-size: 15px; line-height: 1.45; }
+.quiz-review-list, .quiz-review-parties, .quiz-review-sources { margin: 0; padding: 0; list-style: none; }
+.quiz-review-list > li { border-top: 1px solid var(--line); }
+.quiz-review-list > li > details > summary {
+  position: relative; display: grid; grid-template-columns: 26px 1fr; gap: 10px; padding: 14px 24px 14px 0; cursor: pointer; list-style: none;
+}
+.quiz-review summary::-webkit-details-marker { display: none; }
+.quiz-review summary::after { content: '+'; position: absolute; top: 50%; right: 2px; translate: 0 -50%; color: var(--muted); font-weight: 700; }
+.quiz-review details[open] > summary::after { content: '−'; }
+.quiz-review-number { color: var(--muted); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.quiz-review-question { display: grid; gap: 6px; }
+.quiz-review-question strong { font-size: 16px; line-height: 1.35; }
+.quiz-review-question span { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.quiz-review-question b { color: var(--fg); }
+.quiz-review-none { margin: 0 0 14px 36px; color: var(--muted); font-size: 14px; }
+.quiz-review-parties { margin: 0 0 14px 36px; }
+.quiz-review-parties > li { border-top: 1px solid var(--line); }
+.quiz-review-parties summary, .quiz-review-row { position: relative; display: grid; grid-template-columns: 12px 1fr auto auto; align-items: center; gap: 10px; min-height: 42px; padding-right: 24px; }
+.quiz-review-parties summary { cursor: pointer; list-style: none; }
+.quiz-review-parties i { width: 12px; height: 12px; border-radius: 3px; }
+.quiz-review-party { font-size: 15px; font-weight: 700; }
+.quiz-review-parties em { color: var(--muted); font-size: 13px; font-style: normal; }
+.quiz-review-parties b { min-width: 2.2em; text-align: right; font-size: 15px; font-variant-numeric: tabular-nums; }
+.quiz-review-parties b.down { color: var(--muted); }
+.quiz-review-sources { display: grid; gap: 14px; padding: 4px 0 14px 22px; }
+.quiz-review-sources li { display: grid; gap: 4px; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+.quiz-review-sources small { color: var(--muted); font-size: 12px; }
+.quiz-review-sources blockquote { margin: 2px 0; padding-left: 10px; border-left: 2px solid var(--line); font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+.quiz-review-sources a { display: inline-flex; align-items: center; gap: 6px; color: var(--fg); font-weight: 700; }
+.quiz-review-note { margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 /* Sharing (ShareResult.tsx): the main key, then the other ways in a row of small chips. */
 .quiz-share { display: grid; justify-items: center; gap: 14px; margin-top: 28px; }
 .landing .quiz-share .quiz-share-main { width: 100%; max-width: 360px; border: 1.5px solid var(--fg); background: var(--bg); font-weight: 750; }
