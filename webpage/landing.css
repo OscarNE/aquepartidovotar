@@ -650,6 +650,54 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .method-more summary { cursor: pointer; font-weight: 700; padding: 8px 0 12px; }
 .method a { color: var(--fg); text-underline-offset: 3px; }
 
+/* Topic pages (Topics.tsx): the method page's column; each question with its answers
+   lettered, and below, party by party, the answer it stands closest to; its sources
+   open under it (details, no JavaScript needed). */
+.topic-updated { margin: 0; color: var(--muted); font-size: 14px; }
+.method .topic-test h2 { margin-bottom: 6px; }
+.method .topic-test > p { color: var(--muted); font-size: 15px; text-align: left; }
+.topic-question { padding: 22px 0 8px; border-top: 1.5px solid var(--line); margin-top: 22px; }
+.method .topic-question h3 { margin: 0 0 8px; font-family: Georgia, 'Times New Roman', serif; font-size: 22px; line-height: 1.25; letter-spacing: -.02em; }
+.method .topic-context { color: var(--muted); font-size: 15px; }
+.method .topic-answers { display: grid; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
+.method .topic-answers li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; font-size: 16px; line-height: 1.4; text-align: left; hyphens: manual; }
+.topic-answers b, .topic-choice b {
+  display: inline-grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid var(--fg); border-radius: 7px; font-size: 13px;
+}
+.method .topic-stances-title { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.method .topic-stances { margin: 0; padding: 0; list-style: none; }
+.method .topic-stances > li { padding: 0; border-top: 1px solid var(--line); font-size: 16px; text-align: left; }
+.topic-stances summary, .topic-row { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; min-height: 44px; }
+.topic-stances summary { cursor: pointer; list-style: none; }
+.topic-stances summary::-webkit-details-marker { display: none; }
+.topic-stances summary::after { content: '+'; position: absolute; right: -18px; color: var(--muted); }
+.topic-stances summary { position: relative; margin-right: 18px; }
+.topic-stances details[open] summary::after { content: '−'; }
+.topic-swatch { width: 12px; height: 12px; border-radius: 3px; }
+.topic-party { font-weight: 700; }
+/* Phones: the parties by their short names; the full one for screen readers. */
+.topic-short { display: none; }
+@media (max-width: 820px) {
+  .topic-short { display: inline; }
+  .topic-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+.topic-choice { display: inline-flex; align-items: center; gap: 4px; }
+.topic-choice em { margin-left: 4px; color: var(--muted); font-size: 13px; font-style: normal; }
+.topic-none { color: var(--muted); font-size: 14px; }
+.method .topic-sources { display: grid; gap: 14px; margin: 0 0 14px 22px; padding: 4px 0 0; list-style: none; }
+.method .topic-sources li { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; text-align: left; hyphens: manual; overflow-wrap: anywhere; }
+.topic-sources small { color: var(--muted); font-size: 13px; }
+.topic-sources blockquote { margin: 2px 0; padding-left: 10px; border-left: 2px solid var(--line); font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+.topic-sources a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+.topic-end { padding-top: 40px; }
+.method .topic-note { color: var(--muted); font-size: 15px; text-align: left; }
+.topic-cta { margin: 18px 0 8px; }
+.method .topic-list { display: grid; margin: 0; padding: 0; list-style: none; }
+.method .topic-list li { border-top: 1px solid var(--line); text-align: left; }
+.topic-list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; font-weight: 700; text-decoration: none; }
+.topic-list a span { display: grid; gap: 2px; }
+.topic-list small { color: var(--muted); font-size: 14px; font-weight: 400; }
+
 /* Under the methodology, party cubes roll by on a floor seen in perspective, with the
    brand written on it, faintly (RollingCubes.tsx). Each lane crosses the floor; inside
    it the cube rises as it tips over an edge and comes down as it lands, once per quarter

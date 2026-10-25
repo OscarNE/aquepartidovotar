@@ -21,10 +21,10 @@ export function Brand() {
 const NAV_ITEMS = [
   ['Inicio', '/'],
   ['Test político', '/test/index.html'],
-  ['Programas electorales', '/dist/boceto-seo/index.html#programas'],
-  ['Votaciones del Congreso', '/dist/boceto-seo/index.html#votaciones'],
-  ['Vivienda', '/dist/boceto-seo/index.html#vivienda'],
-  ['Inmigración', '/dist/boceto-seo/index.html#inmigracion'],
+  // The topic pages, generated from the pipeline's data (Topics.tsx); two of them by name.
+  ['Temas', '/dist/temas/index.html'],
+  ['Vivienda', '/dist/temas/vivienda/index.html'],
+  ['Inmigración', '/dist/temas/inmigracion/index.html'],
   ['Metodología', '/dist/metodologia/index.html'],
   ['Fuentes', '/dist/fuentes/index.html'],
 ] as const

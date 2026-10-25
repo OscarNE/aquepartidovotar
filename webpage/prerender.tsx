@@ -91,3 +91,45 @@ export async function renderPages() {
     { dir: 'privacidad', title: 'Política de privacidad', description: 'Qué datos tratamos: hoy, ninguno tuyo.', markup: renderToString(<Privacy />) },
   ]
 }
+
+// The topic pages: one per topic with questions, from the pipeline's release
+// (public/data/elecciones.json and the current election's folder), the current election
+// at /temas/<topic>/ and every election at /<election>/temas/<topic>/, whose canonical
+// is the former while it is current. Plus the index, /temas/.
+export async function renderTopicPages() {
+  const { TopicIndex, TopicPage } = await import('./Topics')
+  // Build time only (vite's SSR loader): the browser bundle never includes these files.
+  const files = import.meta.glob(['../public/data/elecciones.json', '../public/data/*/temas.json', '../public/data/*/temas/*.json'], { eager: true, import: 'default' })
+  const read = async <T,>(path: string): Promise<T> => {
+    const file = files[`../public/data/${path}`]
+    if (!file) throw new Error(`Missing public/data/${path}`)
+    return file as T
+  }
+  const elections = await read<{ current: string, elections: { id: string }[] }>('elecciones.json')
+  const site = 'https://aquepartidovotar.es'
+  const pages = []
+  for (const { id: election } of elections.elections) {
+    const index = await read<import('./Topics').TopicIndexData>(`${election}/temas.json`)
+    const current = election === elections.current
+    for (const topic of index.topics.filter((item) => item.page)) {
+      const data = await read<import('./Topics').TopicData>(`${election}/temas/${topic.id}.json`)
+      const page = {
+        title: `${data.topic.name}: qué han votado y qué proponen los partidos`,
+        description: data.intro?.summary ?? data.topic.description,
+        indexable: data.indexable && current,
+        canonical: `${site}/temas/${topic.id}/`,
+        markup: renderToString(<TopicPage data={data} index={index} />),
+      }
+      if (current) pages.push({ ...page, dir: `temas/${topic.id}` })
+      pages.push({ ...page, dir: `${election}/temas/${topic.id}`, indexable: false })
+    }
+    if (current) {
+      pages.push({
+        dir: 'temas', title: 'Temas', description: 'Qué ha votado y qué propone cada partido, tema a tema, con sus fuentes.',
+        indexable: false, canonical: `${site}/temas/`, markup: renderToString(<TopicIndex index={index} />),
+      })
+    }
+  }
+  return pages
+}
+

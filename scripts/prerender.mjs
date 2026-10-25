@@ -9,7 +9,7 @@ const server = await createServer({
   appType: 'custom',
 })
 try {
-  const { render, renderSketch, renderPages } = await server.ssrLoadModule('/webpage/prerender.tsx')
+  const { render, renderSketch, renderPages, renderTopicPages } = await server.ssrLoadModule('/webpage/prerender.tsx')
   const markup = render()
   const template = await readFile('dist/index.html', 'utf8')
   const placeholder = '<div id="root"></div>'
@@ -59,17 +59,21 @@ try {
   // (these pages are not hydrated, so the extra script costs nothing).
   const THEME = `<script>document.currentScript.parentElement.dataset.theme=document.documentElement.dataset.theme||'light'</script>`
   const withTheme = (markup) => markup.replace(/<div class="landing[^"]*"[^>]*>/, (open) => open + THEME)
-  for (const page of await renderPages()) {
+  // Topic pages (from the pipeline's release): indexable only where the data says so,
+  // with their canonical. The stylesheet's path goes up as many folders as they are deep.
+  const escape = (text) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
+  for (const page of [...await renderPages(), ...await renderTopicPages()]) {
     assert.equal((page.markup.match(/<h1[\s>]/g) ?? []).length, 1, `Expected one h1 in ${page.dir}`)
     await mkdir(`dist/${page.dir}`, { recursive: true })
+    const up = '../'.repeat(page.dir.split('/').length)
     await writeFile(`dist/${page.dir}/index.html`, `<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><title>${page.title} | ¿A qué partido votar?</title>
-<meta name="description" content="${page.description}">
+<meta name="robots" content="${page.indexable ? 'index, follow' : 'noindex, nofollow'}"><title>${escape(page.title)} | ¿A qué partido votar?</title>
+<meta name="description" content="${escape(page.description)}">${page.canonical ? `\n<link rel="canonical" href="${page.canonical}">` : ''}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="theme-color" content="#ffffff">
 ${HEAD_THEME}
-${styles.join('\n')}</head><body>${withTheme(page.markup)}</body></html>`)
+${styles.map((link) => link.replace('href="../assets/', `href="${up}assets/`)).join('\n')}</head><body>${withTheme(page.markup)}</body></html>`)
   }
   // The legal data are placeholders until someone fills them in: say so on every build.
   const { LEGAL, PLACEHOLDER } = await server.ssrLoadModule('/webpage/legal.ts')
