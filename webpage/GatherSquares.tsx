@@ -1,28 +1,26 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react'
 
-// The answers just given, gathered: one rounded square per answer. They come in small
-// and scattered, a chaos, then gather, still small, into one tidy block; once together
-// the whole block draws in a little, taking a run-up, swells to its size and trembles,
-// and a bow drops on top: the answers, wrapped as a present, the result inside; and a slow wave runs over it while it
-// waits. The colours are the parties', shuffled: the order is not the result yet, which
-// only shows on the next screen. Positions are computed here; the moves are CSS
-// transitions (landing.css).
-// The squares come and go one after another over this long, however many they are.
+// The answers just given, gathered: one rounded square per answer, already at its full
+// size, flies in from off the screen and lands in its place in one tidy block; landed,
+// each trembles and a bow drops on top: the answers, wrapped as a present, the result
+// inside; then a slow wave runs over it while it waits. The colours are the parties',
+// shuffled: the order is not the result yet, which only shows on the next screen.
+// Positions are computed here; the moves are CSS transitions (landing.css).
+// The squares set off one after another over this long, however many they are.
 const STAGGER_MS = 250
-// Scattered, they keep drifting (landing.css) until they gather, no standing still.
-const GATHER_AFTER_MS = 380
-// Gathered (the last one arrives after the stagger and its .5s trip), the block draws
-// in, then swells (and trembles, landing.css).
-const SQUEEZE_AFTER_MS = 1150
-const SWELL_AFTER_MS = 1270
-// Small (scattered and gathered), the squares are this big.
-const SMALL = 14
+// Their trip (landing.css), and the first frame drawn off the screen before it.
+const TRIP_MS = 550
+const SET_OFF_MS = 40
 
 // `colors`: one per square, chosen once by the caller, so the present looks the same each
 // time. `settled`: already seen, it shows wrapped at once, only the wave running.
-export function GatherSquares({ colors, settled }: { colors: string[], settled: boolean }) {
+// `opening`: Ver mi resultado pressed, the bow flies off and the squares swell, about to
+// burst into the result's wall (Quiz.tsx).
+export function GatherSquares({ colors, settled, opening = false }: { colors: string[], settled: boolean, opening?: boolean }) {
   const count = colors.length
-  const [phase, setPhase] = useState<'scattered' | 'gathered' | 'squeezed' | 'swollen'>(settled ? 'swollen' : 'scattered')
+  // Away (off the screen), flying in, landed ('swollen': the bow and the trembling).
+  const [phase, setPhase] = useState<'scattered' | 'gathered' | 'swollen'>(() =>
+    settled || (typeof window !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'swollen' : 'scattered')
 
   const { squares, height, size, width } = useMemo(() => {
     // The block as square as it gets: 20 is 5 × 4, 50 is 8 × 7 with the last row short.
@@ -42,13 +40,13 @@ export function GatherSquares({ colors, settled }: { colors: string[], settled: 
         color: colors[index],
         x: col * (size + gap) - width / 2,
         y: row * (size + gap),
-        sx: (Math.random() - 0.5) * 300,
-        sy: Math.random() * (height + 60) - 40,
-        turn: (Math.random() - 0.5) * 70,
-        // Where it drifts in from, and how much it spins on the way.
-        dx: (Math.random() - 0.5) * 90,
-        dy: (Math.random() - 0.5) * 90,
-        spin: (Math.random() - 0.5) * 180,
+        // Off the screen, in any direction, a little turned.
+        ...(() => {
+          const angle = Math.random() * 2 * Math.PI
+          const away = typeof window === 'undefined' ? 600 : Math.hypot(innerWidth, innerHeight) * 0.65
+          return { sx: Math.cos(angle) * away, sy: height / 2 + Math.sin(angle) * away }
+        })(),
+        turn: (Math.random() - 0.5) * 240,
         delay: Math.round((index / count) * STAGGER_MS),
         // The wave's timing: along the diagonal.
         wave: (col + row) * 90,
@@ -61,35 +59,28 @@ export function GatherSquares({ colors, settled }: { colors: string[], settled: 
   }, [count, colors])
 
   useEffect(() => {
-    if (settled) return
+    if (phase === 'swollen') return
     const timers = [
-      setTimeout(() => setPhase('gathered'), GATHER_AFTER_MS),
-      setTimeout(() => setPhase('squeezed'), SQUEEZE_AFTER_MS),
-      setTimeout(() => setPhase('swollen'), SWELL_AFTER_MS),
+      setTimeout(() => setPhase('gathered'), SET_OFF_MS),
+      setTimeout(() => setPhase('swollen'), SET_OFF_MS + STAGGER_MS + TRIP_MS),
     ]
     return () => timers.forEach(clearTimeout)
-  }, [settled])
-  const k = phase === 'swollen' ? 1 : (SMALL / size) * (phase === 'squeezed' ? 0.72 : 1)
+    // Once, as it comes.
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <div className="gather" data-phase={phase} data-settled={settled || undefined} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px` } as CSSProperties} aria-hidden="true">
+    <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px` } as CSSProperties} aria-hidden="true">
       {squares.map((square, index) => (
         <i
           key={index}
           style={{
             '--c': square.color,
-            // Gathered small, the block's places scaled about its middle.
-            '--x': `${phase === 'scattered' ? square.sx : square.x * k}px`,
-            '--y': `${phase === 'scattered' ? square.sy : height / 2 + (square.y - height / 2) * k}px`,
+            '--x': `${phase === 'scattered' ? square.sx : square.x}px`,
+            '--y': `${phase === 'scattered' ? square.sy : square.y}px`,
             '--turn': `${phase === 'scattered' ? square.turn : 0}deg`,
-            '--k': k,
-            // Drawing in and swelling, all of them at once.
-            '--delay': `${phase === 'squeezed' || phase === 'swollen' ? 0 : square.delay}ms`,
+            '--delay': `${phase === 'swollen' ? 0 : square.delay}ms`,
             '--wave': `${square.wave}ms`,
             '--jitter': `${square.jitter}ms`,
-            '--dx': `${square.dx}px`,
-            '--dy': `${square.dy}px`,
-            '--spin': `${square.spin}deg`,
             '--flip': square.flip,
           } as CSSProperties}
         />

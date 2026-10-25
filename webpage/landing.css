@@ -1051,22 +1051,23 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   padding: var(--page-top) var(--page-x) calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
 }
 .quiz-end .gather { margin: auto 0; }
+/* The squares fly in from off the screen: clipped at its edges, no scrollbar meanwhile. */
+.quiz-end { overflow: clip; }
 /* The answers' squares (GatherSquares.tsx): placed from the middle top of their box by
-   --x/--y; scattered and small (--k) they pop in one by one, glide into a small block,
-   which then swells to its size, over which a slow
-   wave runs corner to corner while it waits. */
+   --x/--y; from off the screen they fly in, one after another, and land in the block
+   with a little overshoot; landed, they tremble, the bow drops, and a slow wave runs
+   corner to corner while it waits. */
 .gather { --bow: calc(var(--w) * .46); position: relative; width: min(100%, 300px); height: calc(var(--h) + var(--bow)); }
 .gather i {
   position: absolute; top: var(--bow); left: 50%; display: grid; width: var(--s); height: var(--s);
-  translate: var(--x) var(--y); rotate: var(--turn); transform: scale(var(--k)); transform-origin: 0 0;
-  transition: translate .5s cubic-bezier(.45, 0, .25, 1.15) var(--delay), rotate .5s cubic-bezier(.45, 0, .25, 1) var(--delay),
-    transform .5s cubic-bezier(.45, 0, .25, 1.2) var(--delay);
+  translate: var(--x) var(--y); rotate: var(--turn);
+  transition: translate .55s cubic-bezier(.25, .7, .3, 1.12) var(--delay), rotate .55s cubic-bezier(.25, .7, .3, 1) var(--delay);
 }
 /* The square itself is drawn inside its place, so it can tremble without moving it. */
 .gather i::before { content: ''; border-radius: 26%; background: var(--c); }
-/* Swollen, once settled, each square trembles on its own, a little out of step. */
+/* Landed, each square trembles on its own, a little out of step. */
 @media (prefers-reduced-motion: no-preference) {
-  .gather[data-phase="swollen"] i::before { animation: gather-tremble .33s linear calc(.36s + var(--jitter)) var(--flip) both; }
+  .gather[data-phase="swollen"] i::before { animation: gather-tremble .33s linear calc(.05s + var(--jitter)) var(--flip) both; }
 }
 @keyframes gather-tremble {
   0%, 100% { translate: 0 0; rotate: 0deg; }
@@ -1097,33 +1098,29 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .landing[data-theme="dark"] .gather-bow-ribbon rect { fill: var(--fg); }
 .gather[data-phase="swollen"] .gather-bow { opacity: 1; }
 @media (prefers-reduced-motion: no-preference) {
-  .gather[data-phase="swollen"] .gather-bow { animation: bow-in .55s cubic-bezier(.3, 1.6, .5, 1) .38s both; transform-origin: 50% 70%; }
+  .gather[data-phase="swollen"] .gather-bow { animation: bow-in .55s cubic-bezier(.3, 1.6, .5, 1) .12s both; transform-origin: 50% 70%; }
 }
 @keyframes bow-in {
   0% { opacity: 0; translate: 0 -24px; scale: .4; rotate: -20deg; }
   60% { opacity: 1; rotate: 8deg; }
   100% { translate: 0 0; scale: 1; rotate: 0deg; }
 }
-/* The run-up: a quick draw-in, then the swell, springy. */
-.gather[data-phase="squeezed"] i { transition-duration: .12s; transition-timing-function: cubic-bezier(.5, 0, .9, .6); }
-.gather[data-phase="swollen"] i { transition-duration: .34s; transition-timing-function: cubic-bezier(.25, 1.5, .5, 1); }
 @media (prefers-reduced-motion: no-preference) {
-  .gather i { animation: gather-in .25s cubic-bezier(.3, 1.6, .5, 1) calc(var(--delay) * .5) both; }
-  /* Scattered they are never still: each drifts in from a little way off, spinning,
-     slowing down just as the gathering takes it, which starts gently (ease-in-out). */
-  .gather i::before { animation: gather-drift .8s cubic-bezier(.2, .7, .3, 1) calc(var(--delay) * .5) both; }
-  .gather[data-phase="swollen"] i {
-    animation: gather-in .25s cubic-bezier(.3, 1.6, .5, 1) calc(var(--delay) * .5) both,
-      gather-wave 2.6s ease-in-out calc(1s + var(--wave)) infinite;
-  }
+  .gather[data-phase="swollen"] i { animation: gather-wave 2.6s ease-in-out calc(1s + var(--wave)) infinite; }
 }
 /* Already unwrapped (settled): no entrance, no tremble, no bow drop; just the wave. */
 @media (prefers-reduced-motion: no-preference) {
   .gather[data-settled] i { animation: gather-wave 2.6s ease-in-out var(--wave) infinite; }
   .gather[data-settled] i::before, .gather[data-settled] .gather-bow { animation: none; }
 }
-@keyframes gather-in { from { opacity: 0; scale: .2; } }
-@keyframes gather-drift { from { translate: var(--dx) var(--dy); rotate: var(--spin); } }
+/* Opening (Ver mi resultado): the bow flies up and away, the squares swell a moment;
+   the result's wall then bursts out of them (ResultWall in Quiz.tsx). */
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-opening] .gather-bow { animation: bow-off .22s cubic-bezier(.5, 0, .8, .5) both; }
+  .gather[data-opening] i { animation: none; }
+  .gather[data-opening] i::before { animation: none; scale: 1.18; /* GIFT_SWELL in Quiz.tsx */ transition: scale .2s cubic-bezier(.3, 1.6, .5, 1); }
+}
+@keyframes bow-off { from { opacity: 1; } to { opacity: 0; translate: 0 -40px; rotate: 24deg; scale: 1.3; } }
 @keyframes gather-wave { 0%, 30%, 100% { scale: 1; } 12% { scale: .72; } }
 .quiz-end h1 {
   margin: 10px 0 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 8vw, 46px);
@@ -1239,18 +1236,18 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-ranking-bar i { animation: result-bar .8s cubic-bezier(.2, .7, .2, 1) calc(var(--after-wall) + .4s + var(--i) * .08s) both; }
 }
 @keyframes result-bar { from { transform: scaleX(0); } }
-/* The wall of party colours over the result, crumbling corner to corner (ResultWall in
-   Quiz.tsx): each square shrinks, turns and drops away. The result's own entrance starts
-   as it goes (--after-wall). */
+/* The wall of party colours over the result (ResultWall in Quiz.tsx, drawn on a canvas,
+   each tile the page's colour with a rounded square inside): coming from the
+   end screen it bursts out of the present's squares first; then it crumbles corner to
+   corner, each square shrinking, turning and dropping away. The result's own entrance
+   starts as it goes (--after-wall, later after the present). */
 .quiz-result { --after-wall: 0s; }
 @media (prefers-reduced-motion: no-preference) { .quiz-result { --after-wall: .35s; } }
 .result-wall {
-  position: fixed; inset: calc(var(--notice-h) + var(--header-h)) 0 0; z-index: 4; display: grid; grid-template-columns: repeat(var(--cols), 1fr);
-  align-content: start; overflow: hidden; pointer-events: none;
+  position: fixed; inset: calc(var(--notice-h) + var(--header-h)) 0 0; z-index: 4; display: block;
+  width: 100%; height: calc(100% - var(--notice-h) - var(--header-h)); pointer-events: none;
 }
-/* Each tile is the page's background with a rounded square of colour inside, like the
-   site's squares: the tiles hide the result, the gaps between the squares never show it. */
-/* The 1px spread covers the hairline seams between fractional tiles. */
-.result-wall i { display: grid; aspect-ratio: 1; padding: 2px; background: var(--bg); box-shadow: 0 0 0 1px var(--bg); animation: wall-out .38s cubic-bezier(.5, 0, .75, .4) both; }
-.result-wall i::before { content: ''; border-radius: 26%; background: currentColor; }
-@keyframes wall-out { to { transform: translateY(40%) rotate(25deg) scale(0); opacity: .4; } }
+/* While the present opens, the rest of the end screen (and the progress) fades away:
+   only the present is left to burst. */
+.quiz-end > :not(.gather) { transition: opacity .2s ease-in; }
+.quiz-end:has(.gather[data-opening]) > :not(.gather), .quiz-page:has(.gather[data-opening]) .quiz-progress { opacity: 0; animation: none; }
