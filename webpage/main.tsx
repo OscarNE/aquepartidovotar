@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
+import { fitWidth } from './fitWidth'
 import { paceRollingFloor } from './RollingCubes'
 
 const root = document.getElementById('root')
@@ -14,6 +15,11 @@ if (root) {
     createRoot(root).render(app)
   }
 } else {
+  // Lines that fill their column (data-fit), now and when the fonts or the width change.
+  const fit = () => fitWidth()
+  fit()
+  document.fonts?.ready.then(fit)
+  addEventListener('resize', fit)
   // A static page with the rolling cubes (Metodología): their pace, from the floor's width.
   for (const floor of document.querySelectorAll<HTMLElement>('.rolling-floor')) {
     paceRollingFloor(floor)

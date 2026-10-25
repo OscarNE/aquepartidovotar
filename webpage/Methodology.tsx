@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { Arrow } from './Arrow'
 import { InfoPage } from './Pages'
 import { RollingCubes } from './RollingCubes'
@@ -21,8 +22,11 @@ const date = (iso: string) =>
 function Parties({ stats }: { stats: TestStats }) {
   return (
     <ul className="method-parties" aria-label="Partidos">
+      {/* A space between them: the row is justified like text (landing.css). */}
       {stats.parties.map((party) => (
-        <li key={party.shortName} title={party.name}><i style={{ background: party.color }} aria-hidden="true" />{party.shortName}</li>
+        <Fragment key={party.shortName}>
+          <li title={party.name}><i style={{ background: party.color }} aria-hidden="true" />{party.shortName}</li>{' '}
+        </Fragment>
       ))}
     </ul>
   )
@@ -60,8 +64,9 @@ const SCALE: [string, number, string][] = [
 export function Methodology({ votaciones, programas }: { votaciones: TestStats; programas: TestStats }) {
   return (
     <InfoPage path="/dist/metodologia/index.html">
-      <p className="method-kicker">Metodología · versión alfa</p>
-      <h1>Cómo funciona el test</h1>
+      <p className="method-kicker">Metodología</p>
+      {/* On one line, as wide as the column (data-fit, fitted in main.tsx). */}
+      <h1 data-fit><span>¿Cómo funciona el test?</span></h1>
       <p className="method-lede">
         De dónde salen las preguntas, cómo se decide qué respuesta encaja con cada partido y cómo se calcula tu
         afinidad. También lo que todavía no está bien resuelto.
