@@ -1356,3 +1356,47 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
    only the present is left to burst. */
 .quiz-end > :not(.gather) { transition: opacity .2s ease-in; }
 .quiz-end:has(.gather[data-opening]) > :not(.gather), .quiz-page:has(.gather[data-opening]) .quiz-progress { opacity: 0; animation: none; }
+
+/* Tablets only: portrait from 600px wide, or landscape with a touch screen (a laptop's
+   window of the same size keeps the desktop layout). Phones and desktops untouched.
+   Last in the file so it wins over the general rules without changing them. */
+@media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait),
+  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse) {
+  /* The first screen's composition (headline, cube, button and the room between them)
+     is drawn in one unit, --hero-u, the size of a cubie: it grows with the width and is
+     held down by the height (the composition is 11 units tall, 14 leave it room), so on every
+     tablet, portrait or landscape, it keeps the same proportions and fits the screen.
+     Proportions set on 712×1138. --hero-k scales the whole composition. */
+  .landing { --hero-k: 1.07; --hero-u: min(var(--hero-k) * clamp(52px, 3vw + 36px, 64px), (100svh - 120px) / 14); }
+  .landing-visual .cube-figure { --s: var(--hero-u); }
+  .landing-intro .landing-headline .landing-kicker { font-size: calc(var(--hero-u) * .68); }
+  .landing-intro .landing-headline .landing-title { font-size: calc(var(--hero-u) * .634); }
+  /* The button keeps a readable type and a finger-sized target on the lowest screens. */
+  .landing-cta .start-test-link {
+    min-height: max(48px, var(--hero-u) * 1.046); padding: calc(var(--hero-u) * .279) calc(var(--hero-u) * .628);
+    font-size: max(16px, var(--hero-u) * .383);
+  }
+  /* Gathered towards the middle of the screen (a little above: more room below),
+     instead of the phone's button down at the thumb. */
+  .landing-hero { justify-content: center; padding-bottom: 4svh; }
+  .landing-intro { padding-top: 0; }
+  .landing-visual { flex: 0 0 auto; }
+  .landing-visual .cube-figure { flex: 0 0 auto; padding-block: calc(var(--hero-u) * 1.2); }
+  /* The notice: its type grows with the screen and the strip with the type (every
+     full-screen height counts --notice-h); a lighter grey for contrast. */
+  .landing { --notice-fs: clamp(14px, 1.1vw + 9px, 17px); --notice-h: calc(var(--notice-fs) * 2.3); }
+  .election-notice { font-size: var(--notice-fs); color: color-mix(in srgb, var(--bg) 88%, var(--fg)); }
+  .landing[data-theme="dark"] .election-notice { color: color-mix(in srgb, var(--fg) 88%, var(--bg)); }
+  /* Floor: no secondary text under 14px (short uppercase labels stay at 12px). */
+  .site-navigation nav small, .test-source-start button, .test-modes-chips span, .quiz-context-hint,
+  .quiz-result-meta, .quiz-result-note, .site-footer-copy { font-size: 14px; }
+  /* The header grows with the screen too: its height (every full-screen height counts
+     --header-h), the brand, and the icons inside their touch targets. */
+  .landing { --header-h: clamp(64px, 2.5vw + 48px, 76px); }
+  .landing-brand .brand-logo { width: clamp(32px, 1.2vw + 23px, 38px); height: clamp(32px, 1.2vw + 23px, 38px); }
+  .landing-brand .brand { gap: 12px; font-size: clamp(23px, 1vw + 16px, 27px); }
+  .header-actions .theme-toggle, .header-actions .quiz-exit { width: 48px; height: 48px; }
+  .theme-icon { width: clamp(24px, .6vw + 20px, 28px); height: clamp(24px, .6vw + 20px, 28px); }
+  .quiz-exit svg { width: clamp(26px, .6vw + 22px, 30px); height: clamp(26px, .6vw + 22px, 30px); }
+  .hamburger { width: clamp(26px, .6vw + 22px, 30px); }
+}
