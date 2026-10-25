@@ -515,6 +515,8 @@ export function App({ page = 'landing' }: { page?: Page }) {
           onExit={exitTest}
           notice={<ElectionNotice />}
           header={header}
+          resultHeader={<SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />}
+          footer={<SiteFooter />}
         />
       </div>
     )

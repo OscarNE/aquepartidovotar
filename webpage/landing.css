@@ -1244,7 +1244,10 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-result-score { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
 .quiz-result-score strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 10vw, 56px); line-height: 1; }
 .quiz-result-score span { margin-left: 2px; color: var(--muted); font-size: 15px; font-weight: 700; }
-.quiz-result-meta { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+.quiz-result-meta { margin: 14px 0 0; color: var(--muted); font-size: 16px; text-align: center; }
+/* Lines that fill their column edge to edge (data-fit, fitWidth.ts): one line, measured. */
+[data-fit] { white-space: nowrap; }
+[data-fit] > * { display: inline-block; }
 .quiz-result-swatch { flex-shrink: 0; display: block; width: 12px; height: 12px; border-radius: 3px; }
 
 .quiz-ranking { display: grid; gap: 14px; margin: 24px 0 0; padding: 20px 0 0; border-top: 1.5px solid var(--line); list-style: none; }
@@ -1276,7 +1279,24 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 /* The review of the answers (ResultReview.tsx): a question per line, opening to the
    parties the answer moved, each opening to its sources. No cards: lines, like the
    ranking. */
-.quiz-review { margin-top: 40px; padding-top: 24px; border-top: 1.5px solid var(--line); }
+/* A band of the other colour, edge to edge, like the landing's sections: the change of
+   section shows at a glance, and its top edge peeking in says there is more below. */
+.quiz-review {
+  margin-top: 36px; padding: 40px 0 32px; background: var(--bg); color: var(--fg);
+  box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); scroll-margin-top: var(--header-h); /* under the header */
+}
+/* With the dark theme the test is on the lifted black already: the band, the deep one. */
+.landing.quiz-page[data-theme="dark"] .quiz-review.inverted { --bg: #000; }
+/* The hook to it, under sharing: words and an arrow pointing down, hopping now and then. */
+.landing .quiz-why {
+  display: inline-flex; align-self: center; align-items: center; gap: 8px; margin-top: 18px; padding: 6px 0;
+  font-size: 17px; font-weight: 750; -webkit-tap-highlight-color: transparent;
+}
+.quiz-why .arrow { rotate: 90deg; }
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-why .arrow { animation: why-hop 2.8s ease-in-out calc(var(--after-wall) + 1.6s) infinite; }
+}
+@keyframes why-hop { 0%, 30%, 100% { translate: 0 0; } 10% { translate: 0 6px; } 20% { translate: 0 -1px; } }
 .quiz-review h2 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(26px, 6.5vw, 34px); line-height: 1.1; letter-spacing: -.03em; }
 .quiz-review-lede { margin: 10px 0 14px; color: var(--muted); font-size: 15px; line-height: 1.45; }
 .quiz-review-list, .quiz-review-parties, .quiz-review-sources { margin: 0; padding: 0; list-style: none; }

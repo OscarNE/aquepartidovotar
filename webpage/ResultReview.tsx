@@ -15,7 +15,7 @@ export function ResultReview({ questions, answers, parties, sources }: {
   sources: Record<string, Source>
 }) {
   return (
-    <section className="quiz-review" aria-labelledby="quiz-review-title">
+    <section id="quiz-review" className="quiz-review inverted" aria-labelledby="quiz-review-title">
       <h2 id="quiz-review-title">Tus respuestas, una a una</h2>
       <p className="quiz-review-lede">Qué sumó o restó cada respuesta a cada partido, y en qué se basa. Toca un partido para ver la fuente original.</p>
       <ol className="quiz-review-list">

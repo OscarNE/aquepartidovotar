@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { AnswerDebug } from './AnswerDebug'
 import { Arrow } from './Arrow'
+import { fitWidth } from './fitWidth'
 import { GatherSquares } from './GatherSquares'
 import { ResultReview } from './ResultReview'
 import { ShareResult } from './ShareResult'
@@ -181,12 +182,6 @@ function PartyName({ party }: { party: Party }) {
       <span className="party-name-short" aria-hidden="true">{party.shortName}</span>
     </>
   )
-}
-
-function datasetLabel(data: QuizData) {
-  if (data.metadata.status === 'published') return `Versión ${data.metadata.version}`
-  if (data.metadata.status === 'dummy-data') return 'Datos de demostración'
-  return 'Datos alfa en revisión'
 }
 
 // A question must fit on the screen, never scrolled: the text's sizes are tried in this
@@ -486,12 +481,16 @@ function useFit(key: string | undefined) {
 
 // `notice` and `header` are the site's (App.tsx), on every screen of the quiz: the data
 // predate the election, and a screenshot must say where the test is.
-export function QuizExperience({ test, length, onExit, notice, header }: {
+// The result, the test over, has the site's own header (the menu in the ✕'s place,
+// on to the topics, the method, the sources) and footer: `resultHeader`, `footer`.
+export function QuizExperience({ test, length, onExit, notice, header, resultHeader, footer }: {
   test: TestId
   length: QuizLength
   onExit: () => void
   notice: ReactNode
   header: ReactNode
+  resultHeader?: ReactNode
+  footer?: ReactNode
 }) {
   const chrome = <>{notice}{header}</>
   const [data, setData] = useState<QuizData | null>(null)
@@ -596,7 +595,8 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
   }, [questions])
 
   // In the ranking, each party's full name when it fits on its line, its short one when
-  // not (data-short, landing.css); the headline is short on phones regardless.
+  // not (data-short, landing.css); the headline is short on phones regardless. And the
+  // lines over and under the winner as wide as the headline, edge to edge (data-fit).
   useLayoutEffect(() => {
     if (!finished) return
     const fit = () => {
@@ -604,6 +604,7 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
         delete name.dataset.short
         if (name.scrollWidth > name.clientWidth) name.dataset.short = ''
       }
+      fitWidth()
     }
     fit()
     document.fonts?.ready.then(fit)
@@ -692,13 +693,17 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
     const visibleResults = showAllResults ? results : results.slice(0, 5)
     const best = results[0]
     const wallColors = results.map((party) => party.color)
+    // Under the winner, what its score means: in how many of your answers you agree with
+    // it (they add to it).
+    const agreed = best ? questions.filter((item) => (item.answers.find((answer) => answer.id === answers[item.id])?.effects[best.id] ?? 0) > 0).length : 0
+    const standing = `Coincides en ${agreed} de tus ${questions.length} respuestas`
 
     // The result, in the site's language: the closest party as the headline, then the
     // ranking, each party with its colour, bar and score on its own line; the bars grow
     // one after the other. Repeating is the main key, by the thumb.
     return (
       <>
-      {chrome}
+      {notice}{resultHeader ?? header}
       <main className="quiz-stage">
       <section
         className="quiz-result"
@@ -707,7 +712,8 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
         style={giftFrom.current ? { '--after-wall': '.8s' } as CSSProperties : undefined}
       >
         <ResultWall colors={wallColors} from={giftFrom.current} />
-        <p className="quiz-result-eyebrow">Tu coincidencia más cercana</p>
+        {/* What the result is measured against, the test's own words. */}
+        <p className="quiz-result-eyebrow" data-fit><span>{test === 'programas' ? 'Según sus programas electorales' : 'Según las votaciones del Congreso'}</span></p>
         <div className="quiz-result-head">
           <h1 id="quiz-result-title">
             <i className="quiz-result-swatch" style={{ backgroundColor: best?.color }} aria-hidden="true" />
@@ -715,7 +721,7 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
           </h1>
           <p className="quiz-result-score"><strong>{best?.similarity}</strong><span>/100</span></p>
         </div>
-        <p className="quiz-result-meta">{data.metadata.test?.title ?? test} · {datasetLabel(data)}</p>
+        <p className="quiz-result-meta" data-fit><span>{standing}</span></p>
 
         <ol className="quiz-ranking" aria-label="Afinidad con cada partido">
           {visibleResults.map((party, index) => (
@@ -738,6 +744,14 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
 
         {/* Sharing first, by the thumb: the result as a card with the brand. */}
         <ShareResult results={results} testTitle={data.metadata.test?.title ?? test} />
+        {/* The hook to what is below, on the first screen: the question everyone asks. */}
+        <button
+          className="quiz-why"
+          type="button"
+          onClick={() => document.getElementById('quiz-review')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}
+        >
+          ¿Por qué te ha salido {best?.shortName}?<Arrow />
+        </button>
         {/* Why: each answer, what it added to each party and the original behind it. */}
         <ResultReview questions={questions} answers={answers} parties={results} sources={data.sources} />
         <p className="quiz-result-note">
@@ -750,6 +764,7 @@ export function QuizExperience({ test, length, onExit, notice, header }: {
         </div>
       </section>
       </main>
+      {footer}
       </>
     )
   }
