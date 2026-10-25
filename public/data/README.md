@@ -163,3 +163,59 @@ Things the data now provides that the interface does not use yet:
      not 50 %.
    - **Coverage** = share of the answered questions where the party's effects are not
      all equal ("based on 12 of your 30 answers").
+
+## Topic pages
+
+With both tests, `aqpv release` also writes what the site needs to render one page
+per topic from a single template. JSON Schemas: `pipeline/schemas/`
+(`elecciones`, `temas`, `tema`); the pipeline validates against them before writing.
+Every file carries `format: 1`.
+
+- `elecciones.json`: `{ format, current, elections: [{ id, name, date }] }`, newest
+  first. `current` is served at `/temas/<topic>`; every election (current included) at
+  `/<election>/temas/<topic>`, whose canonical is `/temas/<topic>` while it is current.
+  A past election's folder is never rewritten: it is its archive.
+- `<election>/temas.json`: the index. `parties` (in display order), `tests` (title and
+  description of each) and `topics`: `{ id, name, description, questions: { <test>: n },
+  page, indexable, updated, intro }`. `page: false` means the topic has no questions and
+  no file.
+- `<election>/temas/<topic>.json`: one page.
+
+```json
+{
+  "format": 1,
+  "election": { "id": "generales-2026", "name": "…", "date": "2026-11-29" },
+  "topic": { "id": "vivienda", "name": "Vivienda", "description": "Alquiler, precios, …" },
+  "parties": [{ "id": "pp", "name": "Partido Popular", "shortName": "PP", "color": "#1D84CE" }],
+  "tests": {
+    "votaciones": {
+      "title": "…", "description": "…", "parties": ["pp", "psoe", "…"],
+      "questions": [{
+        "id": "…", "level": 10, "prompt": "…", "context": "…",
+        "answers": [{ "id": "…", "label": "…", "positions": {
+          "pp": { "effect": 2, "confidence": "documented", "sources": ["congreso:…"] },
+          "bng": { "effect": 0, "confidence": "not_stated", "sources": [] }
+        } }]
+      }]
+    },
+    "programas": { "…": "same shape; questions may be []" }
+  },
+  "sources": { "congreso:…": { "type": "vote", "title": "…", "url": "…" } },
+  "intro": { "text": "One paragraph, 50–110 words.", "summary": "80–160 chars, for the meta description." },
+  "indexable": false,
+  "updated": "2026-10-25",
+  "hash": "00148efb4c9c5849"
+}
+```
+
+Guarantees the template can rely on:
+
+- Every answer has a position for every party of its test (`tests.<test>.parties`), in
+  the order of `parties`; `not_stated` when unknown. A party missing from a test (Podemos
+  in `programas`) is in `parties` but not in that test's `parties`.
+- Both tests are always present; a test with nothing on the topic has `questions: []`.
+- Questions keep the tests' order; `sources` holds only what the page cites, already
+  resolved (same shape as in the quiz files).
+- `intro` is optional: it is there only if it was written for the current content.
+- `indexable: false` → `noindex` and out of the sitemap. `updated` changes only when the
+  page's content does: use it for `lastmod` and "updated on".

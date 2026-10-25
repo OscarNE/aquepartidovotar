@@ -107,6 +107,7 @@ def cmd_llm(args: argparse.Namespace) -> int:
     from aqpv.stages import (
         corrientes,
         efectos,
+        entradillas,
         mejora,
         posiciones,
         preguntas,
@@ -126,6 +127,7 @@ def cmd_llm(args: argparse.Namespace) -> int:
         "revision-preguntas": lambda model, limit, jobs, _: (
             1 if revision.revisar_preguntas(model, limit, jobs) else 0
         ),
+        "entradillas-temas": entradillas.run,
     }
     batch = args.batch_size or {
         "temas-votaciones": 20,
@@ -133,6 +135,7 @@ def cmd_llm(args: argparse.Namespace) -> int:
         "mejorar-preguntas": 10,
         "posiciones-programas": posiciones.TEMAS_POR_LLAMADA,
         "efectos-corrientes": corrientes.PREGUNTAS_POR_LLAMADA,
+        "entradillas-temas": entradillas.TEMAS_POR_LLAMADA,
     }.get(args.stage, 1)
     from aqpv import llm
 
@@ -154,6 +157,10 @@ def cmd_adopt(args: argparse.Namespace) -> int:
         from aqpv.stages import corrientes
 
         return corrientes.adopt()
+    if args.entradillas:
+        from aqpv.stages import entradillas
+
+        return entradillas.adopt()
     if args.seleccion:
         return preguntas.adopt_seleccion()
     if not args.id:
@@ -245,6 +252,7 @@ def main(argv: list[str] | None = None) -> int:
             "posiciones-programas",
             "efectos-corrientes",
             "revision-preguntas",
+            "entradillas-temas",
         ],
     )
     m.add_argument("--model", help="sustituye al de pipeline/modelos.toml en esta ejecución")
@@ -278,6 +286,8 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("--efectos", action="store_true", help="añade los efectos propuestos")
     a.add_argument("--efectos-corrientes", action="store_true",
                    help="añade los efectos de las corrientes propuestos")  # fmt: skip
+    a.add_argument("--entradillas", action="store_true",
+                   help="lleva a curated las entradillas de los temas al día")  # fmt: skip
     a.set_defaults(func=cmd_adopt)
 
     se = sub.add_parser("select", help="selección determinista -> data/proposals/seleccion_*")

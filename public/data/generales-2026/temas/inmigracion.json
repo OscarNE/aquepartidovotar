@@ -1,0 +1,2432 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "inmigracion",
+    "name": "Inmigración",
+    "description": "Fronteras, regularización, asilo, menores no acompañados"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "inmigracion-regularizacion-irregulares",
+          "level": 10,
+          "prompt": "¿Qué debería hacerse con las personas extranjeras que están en España en situación irregular?",
+          "context": "En la legislatura el Congreso ha votado propuestas distintas sobre este asunto: un proceso extraordinario de residencia, restricciones a la regularización por arraigo y la petición de ejecutar más retornos y expulsiones.",
+          "answers": [
+            {
+              "id": "regularizacion-extraordinaria",
+              "label": "Abrir un proceso extraordinario de residencia para quienes ya estén en España en una fecha fijada.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-vias-actuales",
+              "label": "Mantener las vías individuales actuales, como el arraigo, sin proceso extraordinario ni cambios.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "restringir-vias",
+              "label": "Endurecer los requisitos de las vías individuales, como el arraigo, y regularizar solo casos excepcionales.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s131-20250916-v001",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "retorno-expulsion",
+              "label": "No regularizar a nadie y ejecutar el retorno o la expulsión de quienes estén en situación irregular.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003",
+                    "congreso:leg15-s174-20260422-v013"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "inmigracion-expulsiones-retornos",
+          "level": 30,
+          "prompt": "¿Qué peso deberían tener las expulsiones de extranjeros sin permiso para quedarse en España?",
+          "context": "Acelerar las expulsiones exige más medios y acuerdos con los países de origen, a los que se podría presionar con medidas diplomáticas o económicas. Darles menos prioridad pone el foco en otras vías, como la integración.",
+          "answers": [
+            {
+              "id": "expulsion-general",
+              "label": "Expulsar de inmediato a toda persona que esté en España sin permiso",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s174-20260422-v013",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "acelerar-ordenes",
+              "label": "Cumplir rápido las órdenes de expulsión y presionar a los países que no colaboren",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s164-20260226-v007"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "solo-delitos-graves",
+              "label": "Hacer de la expulsión la norma solo para quien cometa delitos graves o reincida",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s148-20251119-v004",
+                    "congreso:leg15-s164-20260226-v003",
+                    "congreso:leg15-s164-20260226-v019",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "no-prioridad",
+              "label": "No dar prioridad a las expulsiones y centrarse en la integración",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s202-20260930-v006"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002",
+                    "congreso:leg15-s166-20260318-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s142-20251028-v019",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s056-20240723-v063",
+                    "congreso:leg15-s095-20250226-v007",
+                    "congreso:leg15-s164-20260226-v002"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "inmigracion-requisitos-nacionalidad",
+          "level": 50,
+          "prompt": "¿Deberían cambiar los requisitos para obtener la nacionalidad española y, en tal caso, en qué sentido?",
+          "context": "La nacionalidad española se concede a las personas extranjeras que cumplen los plazos y requisitos que fija la ley. Esos requisitos determinan cuántas personas pueden acceder a ella y con qué rapidez.",
+          "answers": [
+            {
+              "id": "mas-exigentes",
+              "label": "Hacerlos más exigentes que los actuales.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantenerlos tal como están ahora.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "menos-exigentes",
+              "label": "Hacerlos menos exigentes que los actuales.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s142-20251028-v025"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "inmigracion-irregulares-situacion",
+          "level": 10,
+          "prompt": "¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?",
+          "context": "Las propuestas de los partidos difieren en si debe abrirse algún camino para obtener la residencia legal, a quién se aplicaría y qué papel deben tener los retornos y las expulsiones.",
+          "answers": [
+            {
+              "id": "regularizar-todas",
+              "label": "Crear un procedimiento de regularización abierto a todas, sin exigir contrato de trabajo",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-inmigracion-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-2",
+                    "programa:vox-inmigracion-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-inmigracion-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-inmigracion-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-6"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "regularizar-contrato",
+              "label": "Regularizar a quienes tengan contrato de trabajo, sin otros trámites previos",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-inmigracion-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-inmigracion-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-inmigracion-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-inmigracion-6"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-inmigracion-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "retornos-delitos",
+              "label": "Agilizar las órdenes de retorno ya dictadas y la expulsión de quienes hayan delinquido",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-inmigracion-2",
+                    "programa:sumar-inmigracion-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-1",
+                    "programa:erc-inmigracion-3",
+                    "programa:erc-inmigracion-4",
+                    "programa:erc-inmigracion-9"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-inmigracion-1",
+                    "programa:bildu-inmigracion-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-3"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-2",
+                    "programa:bng-inmigracion-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "expulsar-todas",
+              "label": "Expulsar a todas y suprimir las vías de regularización por permanencia en España",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-inmigracion-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-1",
+                    "programa:psoe-inmigracion-2",
+                    "programa:psoe-inmigracion-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-2",
+                    "programa:vox-inmigracion-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-inmigracion-1",
+                    "programa:sumar-inmigracion-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-2",
+                    "programa:erc-inmigracion-3",
+                    "programa:erc-inmigracion-4"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-1",
+                    "programa:junts-inmigracion-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-inmigracion-1",
+                    "programa:bildu-inmigracion-2",
+                    "programa:bildu-inmigracion-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-4",
+                    "programa:pnv-inmigracion-6"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-1",
+                    "programa:bng-inmigracion-2"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "inmigracion-control-fronteras",
+          "level": 30,
+          "prompt": "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?",
+          "context": "Los programas de los partidos difieren en cómo gestionar la frontera: unos proponen reforzar el control y las expulsiones, otros reformar el rechazo en frontera y otros cambiar los acuerdos con terceros países.",
+          "answers": [
+            {
+              "id": "control-militar",
+              "label": "Reforzar la frontera con medios militares y navales, y expulsar de inmediato a quienes hayan entrado de forma irregular.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-inmigracion-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-2",
+                    "programa:vox-inmigracion-5",
+                    "programa:vox-inmigracion-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-inmigracion-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-4",
+                    "programa:erc-inmigracion-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-2",
+                    "programa:junts-inmigracion-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-2",
+                    "programa:bildu-inmigracion-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-1",
+                    "programa:pnv-inmigracion-3"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-2",
+                    "programa:bng-inmigracion-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "control-y-retornos",
+              "label": "Reforzar la inspección y los sistemas de control fronterizo europeos, y agilizar los retornos mediante acuerdos con países de origen o tránsito.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-1",
+                    "programa:pp-inmigracion-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-1",
+                    "programa:psoe-inmigracion-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-inmigracion-2",
+                    "programa:sumar-inmigracion-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-1",
+                    "programa:erc-inmigracion-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-inmigracion-1",
+                    "programa:bildu-inmigracion-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "rechazo-con-registro",
+              "label": "Mantener el control y los acuerdos con otros países, y reformar la ley para que cada rechazo en frontera quede registrado y se pueda comprobar que respeta los tratados.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-inmigracion-1",
+                    "programa:pp-inmigracion-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-1",
+                    "programa:psoe-inmigracion-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-inmigracion-2",
+                    "programa:vox-inmigracion-5",
+                    "programa:vox-inmigracion-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-inmigracion-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-4",
+                    "programa:erc-inmigracion-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-inmigracion-3"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "fin-rechazos-sumarios",
+              "label": "Prohibir los rechazos inmediatos en frontera sin examinar cada caso, y poner fin a los acuerdos para que otros países contengan la migración.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-inmigracion-1",
+                    "programa:pp-inmigracion-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-2",
+                    "programa:vox-inmigracion-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-inmigracion-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-4",
+                    "programa:erc-inmigracion-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-inmigracion-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-2",
+                    "programa:bildu-inmigracion-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-3",
+                    "programa:bng-inmigracion-4"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "inmigracion-ayudas-empadronamiento",
+          "level": 50,
+          "prompt": "¿Qué papel debería tener la situación administrativa de una persona migrante para acceder a las ayudas sociales y a los servicios públicos?",
+          "context": "Los programas discrepan sobre si el acceso a ayudas y servicios públicos, como la sanidad, debe depender de la residencia legal o debe garantizarse también a quienes están en situación irregular, y sobre qué papel debe tener el empadronamiento.",
+          "answers": [
+            {
+              "id": "residencia-legal",
+              "label": "El acceso debe depender de la residencia legal, y el empadronamiento por sí solo no debe darlo",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-6"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-11",
+                    "programa:vox-inmigracion-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-inmigracion-7"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-2",
+                    "programa:erc-inmigracion-7",
+                    "programa:erc-inmigracion-9"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-condicion-administrativa",
+              "label": "El acceso debe garantizarse a todas las personas migrantes, con independencia de su situación administrativa",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-6"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-11",
+                    "programa:vox-inmigracion-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-inmigracion-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-2",
+                    "programa:erc-inmigracion-7",
+                    "programa:erc-inmigracion-9"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-1"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s056-20240723-v063": {
+      "type": "vote",
+      "title": "Proposición de Ley de los Grupos Parlamentarios Socialista, Plurinacional SUMAR y Mixto, de modificación de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion056/20240723/Votacion063/VOT_20240723221735.json",
+      "date": "2024-07-23",
+      "meaning": "Permite iniciar la tramitación parlamentaria de la reforma de la ley de extranjería para modificar los derechos y libertades de los extranjeros en España y su integración social.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s095-20250226-v007": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la regularización de personas migrantes. Se vota en los términos de la enmienda presentada por los Grupos Parlamentarios Mixto (Sra. Belarra Urteaga y Sr. Rego Candamil), Euskal Herria Bildu, Republicano y Plurinacional SUMAR.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000296",
+      "date": "2025-02-26",
+      "meaning": "Se insta al Gobierno a aprobar en seis meses un procedimiento de residencia por circunstancias excepcionales para las personas extranjeras presentes en España antes del 20/05/2025, con flexibilización de requisitos y sin obligar a desistir del asilo.",
+      "quote": "1. Aprobar, en el plazo de seis meses, mediante Real Decreto o Acuerdo del Consejo de Ministros, un procedimiento e instrucciones para solicitar una autorización de residencia legal por circunstancias excepcionales de carácter extraordinario tras la cual sea posible modificar hacia otras autorizaciones de residencia contempladas en la normativa general de extranjería.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-296.PDF#page=2:~:text=1.%20Aprobar%2C%20en%20el,normativa%20general%20de%20extranjer%C3%ADa.",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s131-20250916-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, para restringir la regularización de inmigrantes ilegales a través del arraigo.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion131/20250916/Votacion001/VOT_20250916211204.json",
+      "date": "2025-09-16",
+      "meaning": "Apoyar que se tramite la propuesta para restringir la regularización de inmigrantes en situación irregular a través del arraigo.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s142-20251028-v019": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000132",
+      "date": "2025-10-28",
+      "meaning": "Pide retornos y expulsiones rápidos, con el Reglamento de Retorno de la UE y consecuencias para países que incumplan los acuerdos.",
+      "quote": "3. Garantizar retornos y expulsiones rápidos y efectivos mediante la aplicación del futuro Reglamento de Retorno de la UE",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-426.PDF#page=13:~:text=3.%20Garantizar%20retornos%20y,Retorno%20de%20la%20UE",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "abstain",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s142-20251028-v025": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las prioridades del Gobierno en materia de cooperación territorial y el desarrollo de los compromisos multilaterales y bilaterales con las Comunidades Autónomas. — Punto 9.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000132",
+      "date": "2025-10-28",
+      "meaning": "Pide reformar la concesión de la nacionalidad española para que sea un reconocimiento al compromiso con España y no un mero trámite.",
+      "quote": "9. Reformar el régimen de concesión de la nacionalidad española para que deje de ser un mero trámite administrativo",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-426.PDF#page=13:~:text=9.%20Reformar%20el%20r%C3%A9gimen,un%20mero%20tr%C3%A1mite%20administrativo",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s148-20251119-v004": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuál es la política del Gobierno para garantizar la seguridad de las mujeres en nuestras calles.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000138",
+      "date": "2025-11-19",
+      "meaning": "Se insta al Gobierno a repatriar a los inmigrantes ilegales, deportar a los que delincan, suspender cooperación al desarrollo con países que no colaboren, suprimir el Ministerio de Igualdad y perseguir prácticas como la mutilación genital femenina.",
+      "quote": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: 1. Repatriar a todos los inmigrantes que se encuentran de forma ilegal en nuestro país.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-440.PDF#page=16:~:text=El%20Congreso%20de%20los%20Diputados%20insta%20al%20Gobierno%20a%20promover%20las%20siguientes%20medidas%3A%201.%20Repatriar%20a%20todos%20los%20inmigrantes%20que%20se%20encuentran%20de%20forma%20ilegal%20en%20nuestro%20pa%C3%ADs.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s164-20260226-v002": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en la Unión Europea. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000684",
+      "date": "2026-02-26",
+      "meaning": "Apoya que el Gobierno garantice la ejecución efectiva de las órdenes de expulsión de extranjeros de terceros países sin derecho a permanecer en España.",
+      "quote": "1. Garantizar la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en España.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-467.PDF#page=42:~:text=1.%20Garantizar%20la%20ejecuci%C3%B3n,a%20permanecer%20en%20Espa%C3%B1a.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s164-20260226-v003": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en la Unión Europea. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000684",
+      "date": "2026-02-26",
+      "meaning": "Apoya instar los cambios legislativos para expulsar a extranjeros de terceros países condenados por delitos graves o reincidencia dolosa, impidiendo su retorno y residencia.",
+      "quote": "2. Instar los cambios legislativos necesarios para expulsar a los extranjeros nacionales de terceros países sin derecho a permanecer en la UE condenados por",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-467.PDF#page=42:~:text=2.%20Instar%20los%20cambios,la%20UE%20condenados%20por",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s164-20260226-v007": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la ejecución efectiva de las órdenes de expulsión de extranjeros nacionales de terceros países sin derecho a permanecer en la Unión Europea. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000684",
+      "date": "2026-02-26",
+      "meaning": "Apoya revisar los acuerdos con países de origen y tránsito de inmigración ilegal, con consecuencias diplomáticas y/o económicas para quienes los incumplan.",
+      "quote": "4. Impulsar la revisión de acuerdos con países de origen y tránsito de inmigración ilegal para asegurar su cumplimiento, introduciendo para quienes los incumplan consecuencias diplomáticas y/o económicas.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-467.PDF#page=43:~:text=4.%20Impulsar%20la%20revisi%C3%B3n,consecuencias%20diplom%C3%A1ticas%20y%2Fo%20econ%C3%B3micas.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s164-20260226-v019": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la política migratoria del Gobierno de España.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000153",
+      "date": "2026-02-26",
+      "meaning": "Apoya la moción de VOX: repatriar a quienes entren ilegalmente, deportar a quienes delincan, suprimir el arraigo, dar prioridad nacional en ayudas y suspender cooperación con países que no colaboren en migración.",
+      "quote": "1. Repatriar a todos los inmigrantes que accedan ilegalmente a nuestra Nación e impedir que puedan acceder a cualquier tipo de ayuda social o servicio público.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-489.PDF#page=86:~:text=1.%20Repatriar%20a%20todos,social%20o%20servicio%20p%C3%BAblico.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s166-20260318-v003": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la política en materia de migración del Gobierno.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000154",
+      "date": "2026-03-18",
+      "meaning": "Instar al Gobierno a renunciar a la regularización masiva de inmigrantes, ejecutar las órdenes de retorno, revisar acuerdos migratorios con terceros países y garantizar la expulsión de extranjeros que cometan delitos graves o reincidentes.",
+      "quote": "1. Renunciar con carácter inmediato al proyecto normativo de regularización masiva que carece de requisitos, por ir en contra de los principios europeos y de los objetivos fijados en el Pacto Europeo de Migración y Asilo.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-502.PDF#page=15:~:text=1.%20Renunciar%20con%20car%C3%A1cter,de%20Migraci%C3%B3n%20y%20Asilo.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s174-20260422-v013": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuáles van a ser las prioridades del Gobierno en el desarrollo de las políticas públicas lo que queda de legislatura.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000164",
+      "date": "2026-04-22",
+      "meaning": "Se pide repatriar a los inmigrantes en situación irregular, dar prioridad nacional en ayudas, vivienda y prestaciones, y derogar la regularización y la atención sanitaria a irregulares.",
+      "quote": "Repatriar a todos los inmigrantes que se encuentren de forma ilegal en nuestra Nación",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-522.PDF#page=18:~:text=Repatriar%20a%20todos%20los,ilegal%20en%20nuestra%20Naci%C3%B3n",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s202-20260930-v006": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas adoptadas en relación con la situación de interés para la seguridad nacional en la ciudad de Ceuta.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000195",
+      "date": "2026-09-30",
+      "meaning": "Instar al Gobierno a expulsar de inmediato a inmigrantes ilegales, retornar a los menores, paralizar su reparto, suspender el tratado con Marruecos y reforzar Fuerzas Armadas y cuerpos de seguridad en Ceuta y Melilla.",
+      "quote": "Proceder a la expulsión inmediata de cualquier inmigrante que entre o se encuentre ilegalmente en territorio nacional.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-599.PDF#page=20:~:text=Proceder%20a%20la%20expulsi%C3%B3n,ilegalmente%20en%20territorio%20nacional.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "programa:bildu-inmigracion-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 11",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11",
+      "quote": "Exigiremos la derogación de la Ley de Extranjería, sustituyéndola por una nueva legislación que respete y garantice todos los derechos humanos y civiles",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11:~:text=Exigiremos%20la%20derogaci%C3%B3n%20de,derechos%20humanos%20y%20civiles"
+    },
+    "programa:bildu-inmigracion-2": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 11",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11",
+      "quote": "Trabajaremos por el establecimiento de corredores y vías seguras para todas las personas migrantes, comenzando por la reapertura de los pasos entre Irun y Hendaia",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11:~:text=Trabajaremos%20por%20el%20establecimiento,entre%20Irun%20y%20Hendaia"
+    },
+    "programa:bildu-inmigracion-3": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 11",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11",
+      "quote": "Exigiremos el fin de las devoluciones en caliente ya sean por vía terrestre o marítima.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11:~:text=Exigiremos%20el%20fin%20de,v%C3%ADa%20terrestre%20o%20mar%C3%ADtima."
+    },
+    "programa:bng-inmigracion-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 19",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=19",
+      "quote": "Impulsar as reformas lexislativas necesarias para garantir os dereitos da poboación migrante (vivenda, traballo, atención sanitaria, educación...)",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=19:~:text=Impulsar%20as%20reformas%20lexislativas,traballo%2C%20atenci%C3%B3n%20sanitaria%2C%20educaci%C3%B3n...%29"
+    },
+    "programa:bng-inmigracion-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 20",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20",
+      "quote": "Peche dos Centros de Internamento para Estranxeiros (CIEs) no Estado español e fin das deportacións",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20:~:text=Peche%20dos%20Centros%20de,e%20fin%20das%20deportaci%C3%B3ns"
+    },
+    "programa:bng-inmigracion-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 20",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20",
+      "quote": "Garantía de cumprimento do dereito internacional en materia de protección da poboación migrante, refuxiada e/ou solicitante de asilo.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20:~:text=Garant%C3%ADa%20de%20cumprimento%20do,e%2Fou%20solicitante%20de%20asilo."
+    },
+    "programa:bng-inmigracion-4": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 27",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27",
+      "quote": "debe tamén prohibirse o uso de pelotas de goma, as devolucións en quente",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27:~:text=debe%20tam%C3%A9n%20prohibirse%20o,as%20devoluci%C3%B3ns%20en%20quente"
+    },
+    "programa:erc-inmigracion-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 37",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=37",
+      "quote": "Derogar la llei d’estrangeria i promoure la llei de mobilitat humana que garanteixi el tracte digne per a totes les persones",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=37"
+    },
+    "programa:erc-inmigracion-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 41",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=41",
+      "quote": "Regularitzar a les persones en situació administrativa irregular, incloses les persones inexpulsables, en base a la Iniciativa Legislativa Popular portada a terme pel moviment Regularització Ja!",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=41:~:text=Regularitzar%20a%20les%20persones,pel%20moviment%20Regularitzaci%C3%B3%20Ja%21"
+    },
+    "programa:erc-inmigracion-3": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 40",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=40",
+      "quote": "Tancament dels Centres d’Internament d’Estrangers (CIE).",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=40"
+    },
+    "programa:erc-inmigracion-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 38",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38",
+      "quote": "Posar fi a la pràctica il·legal de les devolucions en calent. Cal eliminar el mecanisme específic de devolucions i expulsions a Ceuta i Melilla",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38:~:text=Posar%20fi%20a%20la%20pr%C3%A0ctica%20il%C2%B7legal%20de%20les,de%20devolucions%20i%20expulsions%20a%20Ceuta%20i%20Melilla"
+    },
+    "programa:erc-inmigracion-5": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 38",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38",
+      "quote": "Posar fi als acords d'externalització de fronteres (Marroc, Mauritània, Mali, Senegal)",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38:~:text=Posar%20fi%20als%20acords,%28Marroc%2C%20Maurit%C3%A0nia%2C%20Mali%2C%20Senegal%29"
+    },
+    "programa:erc-inmigracion-7": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 42",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=42",
+      "quote": "Reconèixer el dret a vot actiu i passiu a tota la ciutadania, i que sigui inherent a la persona i, en tot cas, vinculat a la residència reconeguda mitjançant l’empadronament",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=42"
+    },
+    "programa:erc-inmigracion-9": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 43",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=43",
+      "quote": "sense que se'ls derivi per aquesta causa la incoació d'un procediment d'expulsió del territori nacional",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=43"
+    },
+    "programa:junts-inmigracion-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 107",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107",
+      "quote": "Treballar per articular vies legals i segures de migració regular i mobilitat.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107:~:text=Treballar%20per%20articular%20vies,migraci%C3%B3%20regular%20i%20mobilitat."
+    },
+    "programa:junts-inmigracion-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 107",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107",
+      "quote": "L’eliminació de les devolucions en calent derogant la Disposició Addicional 10a de la Llei Orgànica 4/2000",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107"
+    },
+    "programa:junts-inmigracion-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 108",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=108",
+      "quote": "Garantir el ple respecte als drets humans de les persones demandants de protecció internacional d’acord amb la Convenció de Ginebra del 1951.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=108:~:text=Garantir%20el%20ple%20respecte,de%20Ginebra%20del%201951."
+    },
+    "programa:pnv-inmigracion-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 10",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10",
+      "quote": "reclama, por su naturaleza, dimensión y globalización, un tratamiento comunitario tanto en los países de origen como en los de tránsito y destino",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10:~:text=reclama%2C%20por%20su%20naturaleza%2C,de%20tr%C3%A1nsito%20y%20destino"
+    },
+    "programa:pnv-inmigracion-3": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 10",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10",
+      "quote": "se volverá a plantear la reforma de la legislación de extranjería a fi n de establecer procedimientos que permitan la trazabilidad del cumplimiento de esos tratados internacionales",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10:~:text=se%20volver%C3%A1%20a%20plantear,de%20esos%20tratados%20internacionales"
+    },
+    "programa:pnv-inmigracion-4": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 11",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=11",
+      "quote": "velaremos por la aplicación de alternativas a la privación de libertad en los Centros de Internamiento de Extranjeros (CIE), por la reforma del Reglamento de los CIE",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=11:~:text=velaremos%20por%20la%20aplicaci%C3%B3n,Reglamento%20de%20los%20CIE"
+    },
+    "programa:pnv-inmigracion-6": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 34",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34",
+      "quote": "proponemos que aquellas personas migrantes que cuenten con contrato de trabajo no necesiten pasar por el proceso de arraigo actualmente vigente.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34:~:text=proponemos%20que%20aquellas%20personas,de%20arraigo%20actualmente%20vigente."
+    },
+    "programa:pp-inmigracion-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 81",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81",
+      "quote": "AGILIZAREMOS EL CUMPLIMIENTO DE LAS ÓRDENES DE RETORNO de inmigrantes irregulares o expulsión de los que hayan cometido un delito",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81:~:text=AGILIZAREMOS%20EL%20CUMPLIMIENTO%20DE,hayan%20cometido%20un%20delito"
+    },
+    "programa:pp-inmigracion-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 81",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81",
+      "quote": "POTENCIAREMOS LA INSPECCIÓN FRONTERIZA, incrementando el número y formación del personal, impulsando la implantación del nuevo Sistema Europeo de Registro de Entradas y Salidas",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81:~:text=POTENCIAREMOS%20LA%20INSPECCI%C3%93N%20FRONTERIZA%2C,de%20Entradas%20y%20Salidas"
+    },
+    "programa:pp-inmigracion-3": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 81",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81",
+      "quote": "ESTABLECEREMOS UNA RED DE EQUIPOS CONJUNTOS DE INVESTIGACIÓN EN MA TERIA MIGRA TORIA con países africanos.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81:~:text=ESTABLECEREMOS%20UNA%20RED%20DE,TORIA%20con%20pa%C3%ADses%20africanos."
+    },
+    "programa:psoe-inmigracion-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 239",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=239",
+      "quote": "Aplicaremos una política migratoria que reduzca llegadas irregulares y que salve vidas.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=239:~:text=Aplicaremos%20una%20pol%C3%ADtica%20migratoria,y%20que%20salve%20vidas."
+    },
+    "programa:psoe-inmigracion-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 256",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256",
+      "quote": "Habilitaremos mejores vías para la migración regular y ordenada",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256:~:text=Habilitaremos%20mejores%20v%C3%ADas%20para,migraci%C3%B3n%20regular%20y%20ordenada"
+    },
+    "programa:psoe-inmigracion-4": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 260",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=260",
+      "quote": "la adopción de un nuevo Pacto de Migración y Asilo, que esté en línea con los valores de dignidad humana y solidaridad",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=260:~:text=la%20adopci%C3%B3n%20de%20un,dignidad%20humana%20y%20solidaridad"
+    },
+    "programa:psoe-inmigracion-5": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 256",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256",
+      "quote": "Mejoraremos el sistema de gestión de la política migratoria",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256:~:text=Mejoraremos%20el%20sistema%20de,de%20la%20pol%C3%ADtica%20migratoria"
+    },
+    "programa:psoe-inmigracion-6": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 257",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=257",
+      "quote": "Reforzaremos los programas de acogida educativa para paliar las carencias y necesidades del alumnado extranjero",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=257:~:text=Reforzaremos%20los%20programas%20de%20acogida%20educativa%20para%20paliar%20las%20carencias%20y%20necesidades%20del%20alumnado%20extranjero"
+    },
+    "programa:sumar-inmigracion-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 104",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=104",
+      "quote": "Reforma de la Ley Orgánica sobre Derechos y Libertades de los Extranjeros en España y su Integración Social (LOEX) que prime los criterios de reconocimiento de derechos y que introduzca un procedimiento de regularización permanente.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=104:~:text=Reforma%20de%20la%20Ley%20Org%C3%A1nica%20sobre%20Derechos%20y,y%20que%20introduzca%20un%20procedimiento%20de%20regularizaci%C3%B3n%20permanente."
+    },
+    "programa:sumar-inmigracion-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 105",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105",
+      "quote": "Cierre de los Centros de Internamiento para Extranjeros (CIEs) en todo el territorio nacional.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105:~:text=Cierre%20de%20los%20Centros,todo%20el%20territorio%20nacional."
+    },
+    "programa:sumar-inmigracion-3": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 149",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=149",
+      "quote": "Tipificaremos el delito de devolución sumaria en frontera y eliminaremos la disposición adicional de la Ley de Extranjería que legitima esta práctica",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=149:~:text=Tipificaremos%20el%20delito%20de,que%20legitima%20esta%20pr%C3%A1ctica"
+    },
+    "programa:sumar-inmigracion-7": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 105",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105",
+      "quote": "Garantizar el acceso universal al Sistema Nacional de Salud eliminando las barreras administrativas y legales que impiden la cobertura sanitaria universal",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105:~:text=Garantizar%20el%20acceso%20universal%20al%20Sistema%20Nacional%20de,y%20legales%20que%20impiden%20la%20cobertura%20sanitaria%20universal"
+    },
+    "programa:vox-inmigracion-11": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 102",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102",
+      "quote": "Los inmigrantes ilegales no podrán empadronarse ni adqui - rir con ello los beneficios y las ayudas correspondientes.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102:~:text=Los%20inmigrantes%20ilegales%20no,y%20las%20ayudas%20correspondientes."
+    },
+    "programa:vox-inmigracion-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 100",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100",
+      "quote": "Inmediata expulsión de todos los inmigrantes que acce - dan ilegalmente a nuestro país.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100:~:text=Inmediata%20expulsi%C3%B3n%20de%20todos,ilegalmente%20a%20nuestro%20pa%C3%ADs."
+    },
+    "programa:vox-inmigracion-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 103",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=103",
+      "quote": "Supresión de la institución del arraigo como forma de regu - lar la inmigración ilegal y revocación de las pasarelas rápidas para adquirir la nacionalidad española.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=103:~:text=Supresi%C3%B3n%20de%20la%20instituci%C3%B3n,adquirir%20la%20nacionalidad%20espa%C3%B1ola."
+    },
+    "programa:vox-inmigracion-4": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 100",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100",
+      "quote": "Exigiremos que las ayudas sociales estén vinculadas a la residencia legal y no al mero empadronamiento.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100:~:text=Exigiremos%20que%20las%20ayudas,no%20al%20mero%20empadronamiento."
+    },
+    "programa:vox-inmigracion-5": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 102",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102",
+      "quote": "Impulsaremos un bloqueo naval que proteja nuestras cos - tas de la llegada masiva de inmigrantes ilegales",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102:~:text=Impulsaremos%20un%20bloqueo%20naval,masiva%20de%20inmigrantes%20ilegales"
+    },
+    "programa:vox-inmigracion-7": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 91",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=91",
+      "quote": "Despliegue militar en las fronteras de Ceuta, Melilla y Canarias",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=91:~:text=Despliegue%20militar%20en%20las,Ceuta%2C%20Melilla%20y%20Canarias"
+    }
+  },
+  "intro": {
+    "text": "Se trata de qué hacer con las personas extranjeras en situación irregular, el peso de las expulsiones, los requisitos para obtener la nacionalidad, la gestión de la frontera y el acceso a ayudas y servicios públicos. En el Congreso, Sumar, Podemos, ERC, Bildu y BNG votaron abrir un proceso extraordinario de residencia, y PP, Vox y Junts, en contra; PP y Vox también apoyaron hacer más exigentes los requisitos de la nacionalidad. En sus programas de 2023, Sumar, Bildu y BNG proponen garantizar ayudas y servicios con independencia de la situación administrativa, y Vox, que dependan de la residencia legal.",
+    "summary": "Preguntas sobre inmigración: personas en situación irregular, expulsiones, nacionalidad, control de fronteras y acceso a ayudas y servicios."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "a708e35efc7cbb5c"
+}

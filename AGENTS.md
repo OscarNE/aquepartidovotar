@@ -42,5 +42,6 @@ Léelo antes de tocar `pipeline/` o `data/`.
 - No edites a mano `data/raw/**/manifest.jsonl` ni `data/proposals/*.jsonl`: los
   generan `aqpv fetch` y `aqpv llm`.
 - Una etapa LLM no puede pedir al modelo datos de memoria: solo lo que va en su entrada.
-- `public/data/quiz-<test>.json` (un fichero por test: `votaciones`, `programas`) lo
-  genera `aqpv release` desde `data/curated/`; no lo edites a mano.
+- `public/data/quiz-<test>.json` (un fichero por test: `votaciones`, `programas`), las
+  páginas de tema (`public/data/elecciones.json`, `public/data/<elección>/`) los genera
+  `aqpv release` desde `data/curated/`; no los edites a mano.

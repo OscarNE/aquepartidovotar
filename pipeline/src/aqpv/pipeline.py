@@ -15,7 +15,8 @@ test:
 3. Adoptar: la selección (con lo que la revisión final decidió sobre lo ya adoptado) y
    los efectos.
 
-Después las corrientes (los dos tests a la vez) y la release. Un paso que falla para la
+Después las corrientes (los dos tests a la vez), las entradillas de las páginas de tema
+y la release (que escribe también las páginas de tema). Un paso que falla para la
 pipeline: lo que ya está hecho queda guardado y relanzar sigue desde ahí.
 
 Lo que decide la revisión final queda en data/proposals/revision*.{jsonl,md} y en la
@@ -127,12 +128,21 @@ def corrientes(descargar: bool) -> None:
         revision.escribir_vista()
 
 
+def entradillas() -> None:
+    from aqpv.stages import entradillas as etapa
+
+    _paso("entradillas de los temas",
+          lambda: etapa.run(None, None, JOBS, etapa.TEMAS_POR_LLAMADA))  # fmt: skip
+    _paso("adoptar entradillas", etapa.adopt)
+
+
 def run(descargar: bool = True, tests: list[str] | None = None) -> int:
     try:
         fuentes(descargar)
         for t in tests or TESTS:
             test(t)
         corrientes(descargar)
+        entradillas()
         _paso("release", _cli("release"))
     except Fallo as e:
         print(f"\nLa pipeline se ha parado: {e}. Lo hecho queda guardado; relanzar sigue "

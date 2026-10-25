@@ -33,7 +33,7 @@ fuentes ─fetch─▶ raw/ ─clean─▶ clean/ ─packs─▶ packs/ ─llm�
 | `data/clean/<fuente>/` | Tablas normalizadas (Parquet) | `aqpv clean`, determinista | No: se regenera |
 | `data/packs/` | Contexto exacto que recibe el LLM por pregunta | determinista | Sí |
 | `data/proposals/` | Salidas del LLM, con hashes de entrada y prompt | `aqpv llm` | Sí |
-| `data/curated/` | Lo adoptado para los tests: partidos, temas, preguntas, efectos | `aqpv adopt` (la pipeline, tras la revisión final) o a mano | Sí |
+| `data/curated/` | Lo adoptado para los tests: partidos, temas, preguntas, efectos, entradillas | `aqpv adopt` (la pipeline, tras la revisión final) o a mano | Sí |
 | `data/release/` | Lo que lee la web, versionado | determinista desde curated | Sí |
 
 ### raw: capturas inmutables
@@ -113,7 +113,8 @@ La web ofrece **dos tests** con preguntas propias, cada uno en `tests/<test>/`
   la legislatura ya está votada.
 - **`programas`**: las pruebas son los programas electorales. Mientras no se publiquen
   los del 29-N se trabaja con los de las generales de 2023; al salir los nuevos se
-  capturan como versión nueva y se recodifican los efectos. Las preguntas se mantienen.
+  capturan como versión nueva y **se regeneran las preguntas** del test (decisión del
+  2026-10-25), no solo los efectos. Ver [Actualizar](#actualizar-y-sacar-una-versión).
 
 En cada test el usuario elige 10, 30 o 50 preguntas: son las N primeras de
 `seleccion.csv`, que ordena las preguntas repartiendo los temas por igual (ver
@@ -133,6 +134,9 @@ En cada test el usuario elige 10, 30 o 50 preguntas: son las N primeras de
 | `tests/<test>/test.toml` | Título y descripción del test en la web |
 | `pruebas.csv` | Pruebas que no son votaciones del Congreso: programas, declaraciones |
 | `corrientes.csv` | Corrientes ideológicas del perfil paralelo y la declaración de principios de cada una (ver [Corrientes](#corrientes-ideológicas)) |
+| `eleccion.toml` | La elección para la que se preparan los tests: su `id` es la carpeta `public/data/<id>/` y el slug de las URLs de archivo de las páginas de tema (ver [Páginas de tema](#páginas-de-tema)) |
+| `paginas.toml` | Reglas de publicación de las páginas de tema: `min_preguntas` para que una página sea indexable |
+| `entradillas.csv` | La entradilla y la descripción para buscadores de cada página de tema, con la huella del contenido para el que se escribieron y la decisión de la que salen |
 
 `partidos.csv` decide también qué partidos salen en el test (`en_test`) y cómo se
 muestran (`siglas`, `color`, `descripcion`).
@@ -159,6 +163,8 @@ valor. Desde el 2026-10-25 la última revisión la hace Opus en la pipeline (`aq
 | `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline: posiciones con cita verificada (2026-10-18); banco regenerado y selección de 50 con la revisión final de Opus (2026-10-25: 7 adoptadas reescritas, 1 mantenida; 3 de solo dos respuestas); 2.340 efectos, sin `DUDOSO` | No |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
 | `corrientes.csv` | El agente (2026-10-25), aplicando la regla de inclusión a una búsqueda web de organizaciones y sus declaraciones: 26, con la IV Internacional a petición de una persona | La regla, sí; la lista y las URLs, no |
+| `eleccion.toml`, `paginas.toml` | El agente (2026-10-25), a petición de una persona: `generales-2026` para el 29-N, `min_preguntas = 2` | El id de la elección y el umbral, sí |
+| `entradillas.csv` | `aqpv llm entradillas-temas` (Opus, 2026-10-25) y `aqpv adopt --entradillas`: 20 temas, con su decisión en `proposals/entradillas_temas.jsonl` | No |
 | `tests/*/efectos_corrientes.csv` | Doble codificación LLM, árbitro y revisión final de Opus de las dudosas (`aqpv pipeline`, 2026-10-25) para las 26 corrientes, con columna `version`: 5.850 filas en votaciones y 6.760 en programas. Sin `DUDOSO` en preguntas del test (20 y 25, de preguntas fuera); 11 preguntas de votaciones y 6 de programas sin postura de ninguna corriente | No |
 
 **Revisión del agente (2026-10-18)**, a petición de una persona (en votaciones, ya
@@ -384,6 +390,7 @@ aprobar su propio estilo); un juez de otro modelo queda para más adelante.
 | `posiciones-programas` | Sonnet | Leer un programa entero (hasta ~175.000 tokens) y elegir lo concreto; las citas las verifica la entrega |
 | `efectos-corrientes-a`, `-b`, `-arbitro` | Sonnet, Haiku, Sonnet | Como los efectos de partidos: dos modelos distintos para que el acuerdo signifique algo, más aquí, donde una deducción solo cuenta si coinciden |
 | `revision-preguntas`, `revision-efectos`, `revision-corrientes` | Opus | La revisión final: sustituye a la revisión de una persona antes de publicar. Solo ve lo dudoso o defectuoso (decenas de llamadas por test) |
+| `entradillas-temas` | Opus | Texto que se publica sin que lo revise nadie; ~20 temas en 5 llamadas (2026-10-25: $1,96) |
 
 ## Lista de etapas
 
@@ -420,6 +427,7 @@ las de otras iniciativas) lo resuelve `release` (ver abajo).
 | `efectos` | selección propuesta (`proposals/seleccion_preguntas.json`) + packs | Doble codificación (A y B), arbitraje de los conflictos, revisión final de las dudosas y la propuesta combinada en `proposals/efectos.csv` |
 | `efectos-corrientes` | preguntas de los dos tests + `clean/corrientes/paginas.parquet` | Lo mismo por corriente (explícita, deducida o no consta, con cita comprobada), con su revisión final de dudosas, en `proposals/efectos_corrientes[_programas].csv` |
 | `revision-preguntas` | preguntas con efectos codificados y defectos sin revisar + packs | Mantener, reescribir o excluir, con la razón (ver [Revisión final](#revisión-final-y-adopción)) |
+| `entradillas-temas` | por tema, sus preguntas de los dos tests con el valor de cada respuesta para cada partido | Entradilla, descripción para buscadores y las afirmaciones que respaldan lo que dice de cada partido (ver [Páginas de tema](#páginas-de-tema)) |
 
 `aqpv.significado` junta las dos primeras: para cada votación, la de
 `puntos-iniciativas` si existe; si no, la de `temas-votaciones`.
@@ -650,15 +658,26 @@ aqpv llm posiciones-programas && aqpv packs programas
 aqpv llm preguntas --test <test>
 #   hasta 3 vueltas: revisión final de defectuosas, mejorar, agrupar, select, llm efectos
 aqpv adopt --seleccion --test <test> && aqpv adopt --efectos --test <test>
-# Corrientes (los dos tests a la vez) y release
+# Corrientes (los dos tests a la vez), entradillas de las páginas de tema y release
 aqpv fetch corrientes && aqpv clean corrientes && aqpv llm efectos-corrientes
 aqpv adopt --efectos-corrientes --test votaciones && aqpv adopt --efectos-corrientes --test programas
+aqpv llm entradillas-temas && aqpv adopt --entradillas
 aqpv release
 ```
 
 Cada paso se puede lanzar suelto para depurar (`aqpv llm revision-preguntas` es la
-revisión final de preguntas sola). Cuando salgan los programas del 29-N: nueva fila en
-`curated/programas.csv` y `ELECCION` en `stages/posiciones.py`, y relanzar.
+revisión final de preguntas sola).
+
+**Cuando salgan los programas del 29-N** se regeneran las preguntas del test de
+programas, no solo sus efectos. Nueva fila en `curated/programas.csv` y `ELECCION` en
+`stages/posiciones.py`; con eso cambian las posiciones, los packs y la entrada de cada
+tema, así que el banco se genera de nuevo. **Pendiente antes de relanzar:** las
+preguntas de programas ya adoptadas (las de 2023) siguen en
+`curated/tests/programas/` y cuentan para la cuota de cada tema y para la selección, y
+sus efectos citan propuestas de 2023. Hay que decidir cómo retirarlas (archivarlas
+aparte, por ejemplo) para que el test se rehaga entero con los programas nuevos. Las
+páginas de tema y sus entradillas no necesitan nada: release las rehace y la etapa
+solo repaga los temas que cambian.
 
 Y para la web:
 
@@ -691,6 +710,59 @@ comprobaron, sin distinguir mayúsculas, comillas ni espacios, en su página o l
 siguiente. La cita sale del registro de
 `puntos-iniciativas` solo si su entrada sigue siendo la misma (mismo `input_sha`); si
 no, la release la deja fuera y avisa de que hay que relanzar la etapa.
+
+### Páginas de tema
+
+Con los dos tests, `release` escribe también lo que la web necesita para generar una
+página por tema con una sola plantilla (`pipeline/src/aqpv/temas.py`; formato en
+`public/data/README.md`, esquemas en `pipeline/schemas/`):
+
+- `public/data/elecciones.json`: las elecciones con páginas y la vigente.
+- `public/data/<elección>/temas.json`: el índice.
+- `public/data/<elección>/temas/<tema>.json`: una página por tema con alguna pregunta.
+
+Las páginas dicen lo mismo que los tests: salen de los quiz recién construidos. Cada
+respuesta lleva la postura de todos los partidos del test, en el orden de
+`partidos.csv` (`not_stated` si no consta), con sus fuentes ya resueltas. Así todas
+las páginas tienen la misma forma y la plantilla no tiene casos especiales.
+
+**URLs (decisión del 2026-10-25).** La web sirve la elección vigente en
+`/temas/<tema>` y cada elección en `/<elección>/temas/<tema>`, con canónica a
+`/temas/<tema>` mientras es la vigente. Al pasar a otra elección se cambia
+`curated/eleccion.toml`: la carpeta de la anterior se queda como archivo (release no
+la toca) y `elecciones.json` la sigue listando. Release solo borra páginas de la
+elección vigente que ya no se generan.
+
+**Indexable.** Un tema es indexable si tiene `min_preguntas` (`curated/paginas.toml`)
+en algún test. No hay que aprobar nada a mano (decisión del 2026-10-25): la pipeline
+deja las páginas listas para publicar, como el resto de los datos, y una persona las
+revisa después buscando cosas raras.
+
+**`updated`** es la fecha en que cambió el contenido del tema: release compara la
+huella con la de la página ya publicada y, si es la misma, conserva la fecha. Sirve
+para el `lastmod` del sitemap y para el «actualizado el…» de la página. Es lo único no
+determinista de la release.
+
+**Entradillas** (`aqpv llm entradillas-temas`, `pipeline/src/aqpv/stages/entradillas.py`).
+Por tema, un párrafo de 50 a 110 palabras y una descripción para buscadores de 80 a 160
+caracteres. Las escribe Opus a partir solo de las preguntas y los valores del tema. Cada
+cosa que el texto atribuye a un partido va además como afirmación estructurada
+(test, pregunta, respuesta, apoya o rechaza), y la entrega comprueba, devolviéndole los
+errores al modelo:
+
+- longitudes, un solo párrafo, texto plano y sin partidos en la descripción;
+- que cada afirmación cuadre con los valores: `apoya` pide +2 y `rechaza` -2 (un ±1,
+  «en parte», no basta para afirmarlo), y nunca un valor estimado;
+- que cada partido nombrado tenga una afirmación válida;
+- que no use etiquetas que no salen de la entrada (izquierda, derecha, gobierno,
+  nacionalista…), salvo si aparecen en las preguntas.
+
+Lo que no comprueba: que cada frase concreta corresponda a su afirmación. Solo que
+cada partido nombrado tenga al menos una afirmación válida.
+
+`adopt --entradillas` las lleva a `curated/entradillas.csv` con la huella de su
+entrada; release solo usa una entradilla si esa huella es la del contenido actual del
+tema, y si no avisa. Como toda etapa, relanzarla solo manda los temas que cambiaron.
 
 Lo que cambió aparece como diff en git: manifiestos (qué capturas nuevas hay),
 proposals (qué dice ahora el LLM) y, tras adoptar, curated. Una release congela los

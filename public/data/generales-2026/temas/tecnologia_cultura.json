@@ -1,0 +1,1291 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "tecnologia_cultura",
+    "name": "Tecnología y cultura",
+    "description": "Digital, IA, cultura, medios, deporte"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "tecnologia_cultura-menores-verificacion-edad",
+          "level": 30,
+          "prompt": "¿Cómo debería controlarse el acceso de los menores a contenidos en Internet?",
+          "context": "En junio de 2024 el Congreso votó por separado dos cuestiones: exigir procedimientos de verificación de edad y promover la colaboración con grandes empresas tecnológicas para controlar el acceso de menores. Hay quien destaca la protección de los menores y quien destaca la privacidad y el tratamiento de datos personales.",
+          "answers": [
+            {
+              "id": "verificacion-con-tecnologicas",
+              "label": "Exigir a las plataformas verificar la edad, con la colaboración de las grandes empresas tecnológicas.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "verificacion-sin-tecnologicas",
+              "label": "Exigir a las plataformas verificar la edad, sin que dependa de las grandes empresas tecnológicas.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-verificacion-obligatoria",
+              "label": "No exigir a las plataformas ningún sistema obligatorio de verificación de edad.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s046-20240613-v004",
+                    "congreso:leg15-s046-20240613-v007"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tecnologia_cultura-tauromaquia",
+          "level": 50,
+          "prompt": "¿Qué debería hacerse con la ley que regula la tauromaquia como patrimonio cultural?",
+          "context": "Una ley vigente regula la tauromaquia como patrimonio cultural. El Congreso votó si tramitar una proposición de ley para derogarla, es decir, para dejarla sin efecto.",
+          "answers": [
+            {
+              "id": "derogar",
+              "label": "Derogarla: la ley debería dejar de estar vigente.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantenerla: la ley debería seguir vigente tal como está.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "abrir-debate",
+              "label": "Abrir el debate sobre ella sin decidir aún si derogarla o mantenerla.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s135-20251007-v001"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "tecnologia_cultura-apoyo-fiscal-cultura",
+          "level": 30,
+          "prompt": "Si el Estado apoya la cultura, ¿cuál debería ser su instrumento principal?",
+          "context": "Los programas electorales proponen distintas vías para apoyar la cultura: rebajar impuestos sobre bienes y servicios culturales, incentivar fiscalmente las aportaciones privadas o aumentar el gasto público directo.",
+          "answers": [
+            {
+              "id": "iva-reducido",
+              "label": "Bajar el IVA de los bienes y servicios culturales hasta el tipo mínimo.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-tecnologia_cultura-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-tecnologia_cultura-9"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-tecnologia_cultura-6"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "incentivos-privados",
+              "label": "Dar ventajas fiscales a quienes aportan dinero privado a la cultura.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-tecnologia_cultura-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-tecnologia_cultura-6"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-tecnologia_cultura-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-tecnologia_cultura-6",
+                    "programa:junts-tecnologia_cultura-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "gasto-directo",
+              "label": "Subir el gasto público directo, con más presupuesto y ayudas a la cultura.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-tecnologia_cultura-10",
+                    "programa:psoe-tecnologia_cultura-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-tecnologia_cultura-3",
+                    "programa:vox-tecnologia_cultura-7",
+                    "programa:vox-tecnologia_cultura-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-tecnologia_cultura-5",
+                    "programa:sumar-tecnologia_cultura-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-tecnologia_cultura-10"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-tecnologia_cultura-7",
+                    "programa:junts-tecnologia_cultura-8"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-tecnologia_cultura-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-tecnologia_cultura-7"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tecnologia_cultura-competencias-cultura",
+          "level": 50,
+          "prompt": "¿Qué nivel de gobierno debería gestionar las políticas y el presupuesto de cultura y deporte?",
+          "context": "Hoy buena parte de la política cultural y deportiva depende de ministerios estatales. Los programas difieren sobre si debe mantenerse esa gestión estatal, repartirse con las comunidades o transferirse a ellas.",
+          "answers": [
+            {
+              "id": "estado",
+              "label": "El Estado debe mantener la gestión y el presupuesto, con leyes y pactos estatales para todo el país.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-tecnologia_cultura-5",
+                    "programa:pp-tecnologia_cultura-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-tecnologia_cultura-5",
+                    "programa:psoe-tecnologia_cultura-7",
+                    "programa:psoe-tecnologia_cultura-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-tecnologia_cultura-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-tecnologia_cultura-5",
+                    "programa:sumar-tecnologia_cultura-6",
+                    "programa:sumar-tecnologia_cultura-8"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-tecnologia_cultura-1",
+                    "programa:erc-tecnologia_cultura-4"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-tecnologia_cultura-7",
+                    "programa:junts-tecnologia_cultura-8"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-tecnologia_cultura-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-tecnologia_cultura-3",
+                    "programa:pnv-tecnologia_cultura-4"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-tecnologia_cultura-3",
+                    "programa:bng-tecnologia_cultura-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "transferir-todo",
+              "label": "Las comunidades deben asumir íntegramente las competencias y el presupuesto de cultura y deporte.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-tecnologia_cultura-5",
+                    "programa:pp-tecnologia_cultura-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-tecnologia_cultura-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-tecnologia_cultura-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-tecnologia_cultura-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-tecnologia_cultura-1",
+                    "programa:erc-tecnologia_cultura-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-tecnologia_cultura-5",
+                    "programa:junts-tecnologia_cultura-8"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-tecnologia_cultura-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-tecnologia_cultura-3",
+                    "programa:bng-tecnologia_cultura-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "fondos-territorializados",
+              "label": "El Estado debe conservar sus competencias, pero entregar a las comunidades los fondos estatales para que los gestionen.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-tecnologia_cultura-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-tecnologia_cultura-8"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-tecnologia_cultura-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-tecnologia_cultura-7"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s046-20240613-v004": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000179",
+      "date": "2024-06-13",
+      "meaning": "Instar al Gobierno a exigir procedimientos eficaces y fiables de verificación de edad, en la línea de eIDAS2.",
+      "quote": "4. Exigir procedimientos de verificación de edad eficaces y de confianza, en la línea de los certificados electrónicos del Reglamento europeo elDAS2.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-165.PDF#page=10:~:text=exige%20una%20responsabilidad%20%28Ley%20de%20telecomunicaciones%2C%20Ley%20de%20Ciberseguridad%205G%2C%20Ley%20de%20Comunicaci%C3%B3n%20audiovisual%2C%20DSA%2C%20DMA...%29.-,4.%20Exigir%20procedimientos%20de,del%20Reglamento%20europeo%20elDAS2.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "abstain",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "abstain",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s046-20240613-v007": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los menores en el entorno digital. — Punto 7.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000179",
+      "date": "2024-06-13",
+      "meaning": "Instar a promover la colaboración con grandes tecnológicas y plataformas para controlar el acceso de menores a Internet con verificación fiable.",
+      "quote": "7. Promover mecanismos de colaboración con las grandes empresas tecnológicas y plataformas de contenidos para posibilitar el control del acceso de los menores a Internet, utilizando algoritmos y procedimientos que permitan verificar los requisitos exigibles para la autenticación fiable y la protección de datos.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-165.PDF#page=10",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "abstain",
+        "podemos": "yes",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s135-20251007-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley para la derogación de la Ley 18/2013, de 12 de noviembre, para la regulación de la Tauromaquia como patrimonio cultural.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion135/20251007/Votacion001/VOT_20251007214328.json",
+      "date": "2025-10-07",
+      "meaning": "Apoyar que se tramite la derogación de la ley que regula la tauromaquia como patrimonio cultural.",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "programa:bildu-tecnologia_cultura-3": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 15",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15",
+      "quote": "Exigiremos la transferencia de todas las competencias pendientes contempladas en el Estatuto Vasco y el Amejoramiento Navarro",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15:~:text=Exigiremos%20la%20transferencia%20de,y%20el%20Amejoramiento%20Navarro"
+    },
+    "programa:bng-tecnologia_cultura-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 65",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=65",
+      "quote": "Garantir a participación das seleccións galegas con pleno dereito, en todas as disciplinas, nas competicións deportivas internacionais oficiais.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=65:~:text=Garantir%20a%20participaci%C3%B3n%20das,competici%C3%B3ns%20deportivas%20internacionais%20oficiais."
+    },
+    "programa:bng-tecnologia_cultura-6": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 40",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=40",
+      "quote": "Reducir a imposición do IVE de bens e servizos esenciais, así como os bens de carácter cultural, para que tributen no tramo superreducido.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=40:~:text=Reducir%20a%20imposici%C3%B3n%20do,tributen%20no%20tramo%20superreducido."
+    },
+    "programa:bng-tecnologia_cultura-7": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 12",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=12",
+      "quote": "traspaso dos fondos e competencias relacionadas co fomento da industria cinematográfica e audiovisual galega.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=12:~:text=traspaso%20dos%20fondos%20e,cinematogr%C3%A1fica%20e%20audiovisual%20galega."
+    },
+    "programa:erc-tecnologia_cultura-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 117",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=117",
+      "quote": "Transferir íntegrament les competències del Ministeri de Cultura i dels seus organismes, i la corresponent dotació pressupostària, a la Generalitat de Catalunya",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=117:~:text=Transferir%20%C3%ADntegrament%20les%20compet%C3%A8ncies,la%20Generalitat%20de%20Catalunya"
+    },
+    "programa:erc-tecnologia_cultura-10": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 118",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=118",
+      "quote": "Augmentar la quantia i durada de la prestació especial d’atur per a persones artistes fins als 6 mesos i el 125% del IPREM",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=118:~:text=Augmentar%20la%20quantia%20i,el%20125%25%20del%20IPREM"
+    },
+    "programa:erc-tecnologia_cultura-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 117",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=117",
+      "quote": "Reduir l’IVA al 4% a tots els productes, serveis i esdeveniments culturals, amb independència del seu suport físic o digital.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=117"
+    },
+    "programa:erc-tecnologia_cultura-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 64",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=64",
+      "quote": "Dissolució del Ministeri d’Esports i transferència de les seves competències i recursos a la Generalitat de Catalunya",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=64"
+    },
+    "programa:junts-tecnologia_cultura-5": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 134",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=134",
+      "quote": "Seguir impulsant la participació oficial internacional de les seleccions i dels esportistes catalans sense haver de comptar amb l’autorització del CSD.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=134"
+    },
+    "programa:junts-tecnologia_cultura-6": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 135",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=135",
+      "quote": "Aplicar un IVA reduït a la prestació de serveis esportius per part de les entitats i activitats esportives.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=135:~:text=Aplicar%20un%20IVA%20redu%C3%AFt,entitats%20i%20activitats%20esportives."
+    },
+    "programa:junts-tecnologia_cultura-7": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 139",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=139",
+      "quote": "Reprendre la Llei del Cinema defensant la presència del català, garantint mecanismes fiscals i subvencions",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=139:~:text=Reprendre%20la%20Llei%20del%20Cinema%20defensant%20la%20pres%C3%A8ncia%20del%20catal%C3%A0%2C%20garantint%20mecanismes%20fiscals%20i%20subvencions"
+    },
+    "programa:junts-tecnologia_cultura-8": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 136",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=136",
+      "quote": "El govern espanyol també hauria de territorialitzar els fons estatals destinats a llengua i cultura, aportant-los directament al govern de Catalunya per a la seva gestió.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=136:~:text=El%20govern%20espanyol%20tamb%C3%A9,a%20la%20seva%20gesti%C3%B3."
+    },
+    "programa:junts-tecnologia_cultura-9": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 60",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=60",
+      "quote": "s’ha de baixar l’IVA dels serveis funeraris o l’IVA de la prestació de serveis amb elevada capacitat d’ocupació com són els serveis de perruqueria o els serveis vinculats a la pràctica de l’esport o reduir al 4% els de la cultura.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=60"
+    },
+    "programa:pnv-tecnologia_cultura-3": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 8",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=8",
+      "quote": "Mantener y aumentar progresivamente la dotación presupuestaria establecida en la Ley de Cine",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=8:~:text=Mantener%20y%20aumentar%20progresivamente,la%20Ley%20de%20Cine"
+    },
+    "programa:pnv-tecnologia_cultura-4": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 9",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9",
+      "quote": "contribuyan efectivamente al impulso de la digitalización de la lengua vasca",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9:~:text=contribuyan%20efectivamente%20al%20impulso,de%20la%20lengua%20vasca"
+    },
+    "programa:pp-tecnologia_cultura-5": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 106",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=106",
+      "quote": "APROBAREMOS UNA NUEVA LEY DE MECENAZGO para impulsar las industrias e instituciones culturales.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=106:~:text=APROBAREMOS%20UNA%20NUEVA%20LEY%20DE%20MECENAZGO%20para%20impulsar%20las%20industrias%20e%20instituciones%20culturales."
+    },
+    "programa:pp-tecnologia_cultura-6": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 107",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=107",
+      "quote": "VAMOS A COMPLETAR Y MEJORAR EL ESTATUTO DEL ARTISTA, con medidas como la simplificación del nuevo régimen de prestación de desempleo",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=107:~:text=VAMOS%20A%20COMPLETAR%20Y,de%20prestaci%C3%B3n%20de%20desempleo"
+    },
+    "programa:psoe-tecnologia_cultura-10": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 127",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=127",
+      "quote": "Promoveremos el papel de RTVE y (y entes públicos de tv) como motor de la creación y producción audiovisual",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=127:~:text=Promoveremos%20el%20papel%20de,creaci%C3%B3n%20y%20producci%C3%B3n%20audiovisual"
+    },
+    "programa:psoe-tecnologia_cultura-5": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 123",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=123",
+      "quote": "Trabajaremos para alcanzar un Pacto de Estado por la Cultura con el resto de las fuerzas políticas",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=123:~:text=Trabajaremos%20para%20alcanzar%20un,de%20las%20fuerzas%20pol%C3%ADticas"
+    },
+    "programa:psoe-tecnologia_cultura-6": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 125",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=125",
+      "quote": "Equipararemos las deducciones a las artes escénicas y la música con las que actualmente se han aprobado para el cine y las series.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=125:~:text=Equipararemos%20las%20deducciones%20a,cine%20y%20las%20series."
+    },
+    "programa:psoe-tecnologia_cultura-7": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 127",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=127",
+      "quote": "Volveremos a tramitar la reforma de la Ley del cine",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=127:~:text=Volveremos%20a%20tramitar%20la,la%20Ley%20del%20cine"
+    },
+    "programa:psoe-tecnologia_cultura-9": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 220",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=220",
+      "quote": "Desarrollaremos un Estatuto del Deportista.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=220:~:text=Desarrollaremos%20un%20Estatuto%20del%20Deportista."
+    },
+    "programa:sumar-tecnologia_cultura-5": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 167",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=167",
+      "quote": "haremos la cultura más accesible mediante la extensión del Bono Cultural Joven a toda la población entre 16 y 30 años.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=167:~:text=haremos%20la%20cultura%20m%C3%A1s,16%20y%2030%20a%C3%B1os."
+    },
+    "programa:sumar-tecnologia_cultura-6": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 169",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=169",
+      "quote": "hasta alcanzar un horizonte del 1% en los Presupuestos Generales del Estado",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=169:~:text=hasta%20alcanzar%20un%20horizonte,Presupuestos%20Generales%20del%20Estado"
+    },
+    "programa:sumar-tecnologia_cultura-8": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 178",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=178",
+      "quote": "eleve la irrisoria inversión en deporte desde el 0,06% actual hasta el 0,25% del PIB a medio plazo",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=178:~:text=eleve%20la%20irrisoria%20inversi%C3%B3n,PIB%20a%20medio%20plazo"
+    },
+    "programa:vox-tecnologia_cultura-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 157",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=157",
+      "quote": "Prohibición de las ayudas directas públicas a medios priva - dos de información .",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=157:~:text=Prohibici%C3%B3n%20de%20las%20ayudas,dos%20de%20informaci%C3%B3n%20."
+    },
+    "programa:vox-tecnologia_cultura-7": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 151",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151",
+      "quote": "Apoyaremos con medidas fiscales y crediticias la tauroma - quia y los espectáculos taurinos.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151:~:text=Apoyaremos%20con%20medidas%20fiscales,y%20los%20espect%C3%A1culos%20taurinos."
+    },
+    "programa:vox-tecnologia_cultura-8": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 151",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151",
+      "quote": "mediante un plan nacional de catalogación, restauración, conservación y difusión de este, con el apoyo de una nueva ley de me - cenazgo.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151:~:text=mediante%20un%20plan%20nacional,de%20me%20%2D%20cenazgo."
+    }
+  },
+  "intro": {
+    "text": "Este tema reúne el control del acceso de los menores a Internet, el futuro de la ley que regula la tauromaquia como patrimonio cultural y cómo apoyar la cultura. En el Congreso, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron por derogar esa ley, y PP y Vox, por mantenerla. En el Congreso, PP, Vox y Podemos apoyaron exigir la verificación de edad con la colaboración de las grandes empresas tecnológicas. En sus programas de 2023, ERC, Junts y BNG proponen bajar el IVA cultural al tipo mínimo, y PP, ventajas fiscales a quien aporte dinero privado a la cultura.",
+    "summary": "Preguntas sobre la verificación de edad de los menores en Internet, la ley de tauromaquia y las vías de apoyo y gestión de la cultura."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "4bd490df58f025e5"
+}

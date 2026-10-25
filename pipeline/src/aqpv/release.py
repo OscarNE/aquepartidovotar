@@ -12,6 +12,8 @@ y, si es una PNL o moción, el texto votado con un enlace a su página del BOCG:
 ``data/proposals/puntos_iniciativas`` (o ``temas_votaciones``), y la cita se sitúa con
 ``aqpv.citas`` sobre el texto que vio el modelo.
 
+Si se generan los dos tests, también las páginas de tema (``aqpv.temas``).
+
 - Sin ``--version``: borrador (``status: "draft"``), solo ``public/data/``.
 - Con ``--version``: además congela una copia en ``data/release/<versión>/`` junto a
   las huellas de los manifiestos de raw usados. Una versión congelada no se reescribe.
@@ -572,6 +574,20 @@ def run(version: str | None, tests: list[str] | None = None) -> int:
     if not builds:
         print("No hay ningún test con preguntas.")
         return 1
+    # Las páginas de tema juntan los dos tests: solo si se generan todos.
+    paginas: dict[str, str] = {}
+    if set(builds) == set(TESTS):
+        from aqpv import temas
+
+        paginas, problemas, avisos = temas.generar({t: b.quiz for t, b in builds.items()})
+        for line in avisos:
+            print(f"  {line}")
+        if problemas:
+            print("Las páginas de tema no cumplen su esquema (pipeline/schemas/):")
+            print("\n".join(f"  {x}" for x in problemas))
+            return 1
+    else:
+        print("No genero las páginas de tema: necesitan todos los tests.")
     if version:
         if any(b.problems for b in builds.values()):
             print("Una versión publicada necesita todos los efectos y los niveles completos.")
@@ -583,6 +599,9 @@ def run(version: str | None, tests: list[str] | None = None) -> int:
         out.mkdir(parents=True)
         for test, b in builds.items():
             (out / quiz_path(test).name).write_text(dumps(b.quiz))
+        for rel, texto in paginas.items():
+            (out / rel).parent.mkdir(parents=True, exist_ok=True)
+            (out / rel).write_text(texto)
         (out / "fuentes.json").write_text(json.dumps(fuentes(), indent=2) + "\n")
         from aqpv import archivo
 
@@ -600,4 +619,11 @@ def run(version: str | None, tests: list[str] | None = None) -> int:
         por_nivel = ", ".join(f"{sum(q['level'] <= n for q in qs)} en el de {n}" for n in NIVELES)
         print(f"{path.relative_to(REPO)}: {len(qs)} preguntas ({por_nivel}), "
               f"{len(b.quiz['parties'])} partidos")  # fmt: skip
+    if paginas:
+        from aqpv import temas
+
+        for f in temas.escribir(paginas):
+            print(f"{f.relative_to(REPO)}: borrada (el tema ya no tiene página)")
+        n = sum("/temas/" in r for r in paginas)
+        print(f"public/data/: {n} páginas de tema, su índice y elecciones.json")
     return 0

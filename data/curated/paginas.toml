@@ -1,0 +1,6 @@
+# Reglas de publicación de las páginas de tema (aqpv release).
+#
+# Un tema tiene página si tiene alguna pregunta en algún test, y es indexable si tiene
+# al menos `min_preguntas` en algún test. No hay que aprobar nada a mano: la pipeline
+# deja las páginas listas y una persona las revisa después.
+min_preguntas = 2

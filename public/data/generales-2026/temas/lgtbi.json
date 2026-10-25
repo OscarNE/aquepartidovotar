@@ -1,0 +1,1162 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "lgtbi",
+    "name": "Derechos LGTBI",
+    "description": "Ley trans, matrimonio, discriminación"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "lgtbi-estrategia-victimas-pseudoterapias",
+          "level": 30,
+          "prompt": "¿Qué debería hacer el Estado ante las llamadas terapias de conversión, dirigidas a cambiar la orientación sexual o la identidad de género de una persona?",
+          "context": "El Congreso votó una reforma del Código Penal sobre estas prácticas y, aparte, una moción que pedía al Gobierno una estrategia estatal con prevención, asistencia y reparación a las víctimas, protocolos, control de entidades con fondos públicos y prohibición de su promoción.",
+          "answers": [
+            {
+              "id": "penal-y-estrategia",
+              "label": "Castigarlas en el Código Penal y aprobar además una estrategia estatal de prevención y apoyo a las víctimas.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "solo-penal",
+              "label": "Castigarlas en el Código Penal, sin aprobar además una estrategia estatal específica.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-medidas-especificas",
+              "label": "No crear medidas específicas contra ellas, ni penales ni de estrategia estatal.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s122-20250624-v002",
+                    "congreso:leg15-s191-20260625-v015",
+                    "congreso:leg15-s191-20260625-v021",
+                    "congreso:leg15-s191-20260625-v022"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "lgtbi-protocolos-formacion-profesionales",
+          "level": 50,
+          "prompt": "¿Deberían los profesionales de la sanidad, la educación y los servicios sociales recibir formación y protocolos para detectar casos de terapias de conversión?",
+          "context": "Esto supondría obligaciones de formación y coordinación entre administraciones, con el fin de identificar antes los casos.",
+          "answers": [
+            {
+              "id": "formacion-obligatoria",
+              "label": "Sí, con protocolos de detección y formación específica para estos profesionales.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "formacion-voluntaria",
+              "label": "Ofrecer formación voluntaria, sin protocolos obligatorios de detección.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-medidas-nuevas",
+              "label": "No añadir protocolos ni formación; basta con la deontología profesional actual.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v015"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "lgtbi-menores-tratamientos",
+          "level": 30,
+          "prompt": "¿Qué postura debería recoger la ley sobre el acceso de los menores de edad a tratamientos hormonales y cirugías de transición de género?",
+          "context": "Se debate cómo conciliar la protección de los menores ante decisiones de efectos duraderos con su autonomía y su acceso a la atención sanitaria. Esta pregunta se refiere solo a los tratamientos médicos, no al reconocimiento legal de la identidad.",
+          "answers": [
+            {
+              "id": "prohibir",
+              "label": "Prohibir por ley estos tratamientos y cirugías a todos los menores de edad",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-lgtbi-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-lgtbi-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-lgtbi-3",
+                    "programa:sumar-lgtbi-5"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-lgtbi-3",
+                    "programa:erc-lgtbi-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-lgtbi-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "legislar-limites",
+              "label": "Regular el acceso a estos tratamientos con una ley nueva que fije condiciones y límites, sin prohibirlos ni garantizarlos",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-lgtbi-1",
+                    "programa:pp-lgtbi-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-lgtbi-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-lgtbi-1",
+                    "programa:sumar-lgtbi-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-lgtbi-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "acceso-sanidad-publica",
+              "label": "Garantizar a los menores el acceso a estos tratamientos dentro de la cartera común de la sanidad pública",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-lgtbi-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-lgtbi-1",
+                    "programa:vox-lgtbi-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-lgtbi-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-lgtbi-3",
+                    "programa:erc-lgtbi-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-lgtbi-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "lgtbi-deporte-femenino",
+          "level": 50,
+          "prompt": "¿Qué criterio debería determinar quién puede competir en las categorías deportivas femeninas?",
+          "context": "Se debate cómo encajar la participación de las personas trans con las reglas de las competiciones deportivas.",
+          "answers": [
+            {
+              "id": "sexo-biologico",
+              "label": "El sexo biológico de cada deportista, también para las personas trans",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-lgtbi-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-lgtbi-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-lgtbi-1",
+                    "programa:sumar-lgtbi-5"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-lgtbi-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "inclusion-trans",
+              "label": "La inclusión de las personas trans, sin exigir el sexo biológico para competir",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-lgtbi-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-lgtbi-2",
+                    "programa:vox-lgtbi-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-lgtbi-1",
+                    "programa:sumar-lgtbi-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-lgtbi-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s122-20250624-v002": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion122/20250624/Votacion002/VOT_20250624202325.json",
+      "date": "2025-06-24",
+      "meaning": "Votar sí implica apoyar que se tramite una reforma del Código Penal para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual o identidad de género.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s191-20260625-v015": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Micó Micó), sobre el apoyo a las víctimas de las pseudoterapias de conversión contra las personas LGTBIQ+.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000181",
+      "date": "2026-06-25",
+      "meaning": "Apoya instar al Gobierno a impulsar una estrategia estatal integral contra las pseudoterapias de conversión, con reparación a las víctimas, protocolos, control de entidades con fondos públicos y prohibición de su promoción.",
+      "quote": "Impulsar, en el marco de la tramitación de la futura regulación penal de las pseudoterapias de conversión y de sus competencias en materia de derechos de las personas LGTBI, una estrategia estatal integral para la erradicación de las pseudoterapias de conversión basada en la prevención, la detección precoz, la protección, la asistencia, la reparación integral de las víctimas y las garantías de no repetición:",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-562.PDF#page=27",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s191-20260625-v021": {
+      "type": "vote",
+      "title": "Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género. — Votación del dictamen.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/Votacion021/VOT_20260625150815.json",
+      "date": "2026-06-25",
+      "meaning": "Vota sí quien apoya penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s191-20260625-v022": {
+      "type": "vote",
+      "title": "Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género. — Votación de conjunto de la Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, para penalizar las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género, por tener la misma carácter orgánico.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/Votacion022/VOT_20260625150816.json",
+      "date": "2026-06-25",
+      "meaning": "Vota sí quien apoya, en su conjunto, penalizar en el Código Penal las terapias de conversión dirigidas a eliminar o negar la orientación sexual, identidad sexual o expresión de género.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "programa:bildu-lgtbi-3": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 10",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10",
+      "quote": "Defenderemos todos y cada uno de los avances y conquistas logradas para las personas LGTBIQ+, que amplían derechos y libertades.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10:~:text=Defenderemos%20todos%20y%20cada,ampl%C3%ADan%20derechos%20y%20libertades."
+    },
+    "programa:erc-lgtbi-3": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 51",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51",
+      "quote": "Reconèixer legalment als menors trans de menys de dotze anys i proveir de mecanismes per rectificar-ne el sexe registral.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51:~:text=Recon%C3%A8ixer%20legalment%20als%20menors,rectificar%2Dne%20el%20sexe%20registral."
+    },
+    "programa:erc-lgtbi-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 51",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51",
+      "quote": "Incloure a la cartera de serveis comuns del Sistema Nacional de Salud",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51:~:text=Incloure%20a%20la%20cartera,Sistema%20Nacional%20de%20Salud"
+    },
+    "programa:erc-lgtbi-5": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 51",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51",
+      "quote": "Modificar la Llei 19/2007 contra la violència, el racisme, la xenofòbia i la intolerància en l’esport per tal d’incloure les persones trans",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51"
+    },
+    "programa:pp-lgtbi-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 64",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=64",
+      "quote": "APROBAREMOS UNA NUEVA LEY QUE GARANTICE LOS DERECHOS DE LAS PERSONAS TRANSEXUALES, una ley que nacerá del diálogo con todos los sectores sociales y profesionales, buscando el consenso.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=64:~:text=APROBAREMOS%20UNA%20NUEVA%20LEY%20QUE%20GARANTICE%20LOS%20DERECHOS,los%20sectores%20sociales%20y%20profesionales%2C%20buscando%20el%20consenso."
+    },
+    "programa:pp-lgtbi-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 42",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=42",
+      "quote": "rechazamos también la asunción de las posiciones más extremas ante la transexualidad: legislaremos con la máxima prudencia para conciliar la expresión de la identidad personal con el cuidado a las mujeres, a la infancia y a las familias.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=42:~:text=rechazamos%20tambi%C3%A9n%20la%20asunci%C3%B3n,y%20a%20las%20familias."
+    },
+    "programa:pp-lgtbi-4": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 109",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=109",
+      "quote": "Garantizaremos en las competiciones femeninas que el sexo biológico ordene las categorías deportivas",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=109:~:text=Garantizaremos%20en%20las%20competiciones,ordene%20las%20categor%C3%ADas%20deportivas"
+    },
+    "programa:sumar-lgtbi-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 114",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=114",
+      "quote": "Para Sumar, es una prioridad dar cumplimiento efectivo a las disposiciones contenidas en la Ley 4/2023 para la Igualdad Real y Efectiva de las Personas Trans",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=114:~:text=Para%20Sumar%2C%20es%20una,de%20las%20Personas%20Trans"
+    },
+    "programa:sumar-lgtbi-3": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 115",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=115",
+      "quote": "Debemos conseguir la completa erradicación de las mal llamadas «terapias de conversión»",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=115"
+    },
+    "programa:sumar-lgtbi-5": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 116",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=116",
+      "quote": "Defender el principio de autodeterminación y libre desarrollo de la personalidad y autonomía corporal de las personas trans, intersex y no binarias.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=116:~:text=Defender%20el%20principio%20de,intersex%20y%20no%20binarias."
+    },
+    "programa:vox-lgtbi-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 11",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11",
+      "quote": "Garantizaremos la imposibilidad de los tratamientos hormonales y la cirugía de «cambio de sexo» en los",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11"
+    },
+    "programa:vox-lgtbi-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 173",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=173",
+      "quote": "Derogaremos la ley Trans, Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=173:~:text=Derogaremos%20la%20ley%20Trans%2C,de%20las%20personas%20trans"
+    },
+    "programa:vox-lgtbi-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 11",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11",
+      "quote": "se vigilará que no se discrimine a ninguna mujer ante hombres que se autoperciban mujeres",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11:~:text=se%20vigilar%C3%A1%20que%20no,que%20se%20autoperciban%20mujeres"
+    }
+  },
+  "intro": {
+    "text": "Este tema trata de qué hacer ante las llamadas terapias de conversión, cómo regular el acceso de los menores a tratamientos de transición de género y qué criterio decide quién compite en las categorías deportivas femeninas. En el Congreso, PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG votaron por castigar esas terapias en el Código Penal y aprobar además una estrategia estatal, y Vox, en contra de crear cualquier medida específica. En sus programas de 2023, Vox propone prohibir por ley esos tratamientos a todos los menores, y el PP, que en las categorías femeninas se compita según el sexo biológico.",
+    "summary": "Terapias de conversión, tratamientos de transición en menores y deporte femenino: qué han votado y qué proponen los partidos."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "84455d4459ea458c"
+}

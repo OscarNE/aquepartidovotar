@@ -1,0 +1,1461 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "sanidad",
+    "name": "Sanidad",
+    "description": "Sistema sanitario, sanidad pública/privada, salud mental, farmacia"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "sanidad-atencion-extranjeros-sin-residencia",
+          "level": 30,
+          "prompt": "¿Qué debería hacerse con el real decreto que regula la atención sanitaria con fondos públicos a las personas extranjeras sin residencia legal en España?",
+          "context": "Un real decreto de marzo de 2026 regula cómo se reconoce la atención sanitaria con cargo a fondos públicos a las personas extranjeras que están en España sin residencia legal. El Congreso votó dos iniciativas que pedían derogarlo.",
+          "answers": [
+            {
+              "id": "mantener",
+              "label": "Mantenerlo, de modo que esas personas conserven el derecho a atención sanitaria con cargo a fondos públicos.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "derogar",
+              "label": "Derogarlo, de modo que deje de estar vigente la norma que regula ese derecho para esas personas.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v051",
+                    "congreso:leg15-s177-20260430-v001"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "sanidad-salud-mental-recursos",
+          "level": 50,
+          "prompt": "¿Debería aumentarse ya el dinero para salud mental en la sanidad pública, por ejemplo para atención en colegios o para afectados por catástrofes?",
+          "context": "En 2024 el Congreso votó dos mociones que pedían más recursos para salud mental: una para prevenir y atender problemas de salud mental y suicidio en el ámbito educativo, y otra para ejecutar un fondo de 15 millones para los afectados por la DANA. Las dos incluían además otras medidas. El presupuesto sanitario es limitado, de modo que lo que se dé a un área influye en lo que reciben otras.",
+          "answers": [
+            {
+              "id": "aumentar",
+              "label": "Sí, hay que aumentar ya los recursos para salud mental.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "No, ahora no hace falta aumentar los recursos para salud mental.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s043-20240530-v025",
+                    "congreso:leg15-s079-20241121-v054"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "sanidad-cartera-copagos",
+          "level": 10,
+          "prompt": "¿Qué alcance debería tener la cartera de servicios de la sanidad pública?",
+          "context": "La cartera de servicios es el conjunto de prestaciones que cubre la sanidad pública. Los programas difieren en si debe incluir prestaciones hoy poco o nada cubiertas, como la salud bucodental, la óptica o la psicoterapia, en si debe cambiar a un ritmo y para unos colectivos determinados, o en si debe mantenerse o reducirse.",
+          "answers": [
+            {
+              "id": "ampliar-toda-poblacion",
+              "label": "Ampliarla con prestaciones como dental, óptica o psicoterapia, para toda la población.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-sanidad-8"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-sanidad-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-sanidad-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-sanidad-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-sanidad-2",
+                    "programa:bildu-sanidad-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-sanidad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-sanidad-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ampliar-gradual-colectivos",
+              "label": "Ampliarla por fases, con esas prestaciones dirigidas primero a ciertos colectivos.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-sanidad-8"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-sanidad-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-sanidad-2",
+                    "programa:sumar-sanidad-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-sanidad-6"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-sanidad-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-sanidad-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-cartera",
+              "label": "Mantenerla como está, sin añadir prestaciones y destinando los recursos a lo ya cubierto.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-sanidad-8"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-sanidad-2",
+                    "programa:vox-sanidad-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-sanidad-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-sanidad-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-sanidad-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-sanidad-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reducir-cartera",
+              "label": "Reducirla, sacando de la cobertura pública algunas intervenciones que hoy incluye.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-sanidad-6",
+                    "programa:psoe-sanidad-8"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-sanidad-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-sanidad-1",
+                    "programa:sumar-sanidad-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-sanidad-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-sanidad-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-sanidad-1",
+                    "programa:bildu-sanidad-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-sanidad-4",
+                    "programa:pnv-sanidad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-sanidad-1",
+                    "programa:bng-sanidad-4"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "sanidad-competencias",
+          "level": 30,
+          "prompt": "¿Quién debería tener las competencias sanitarias: el Estado o las comunidades autónomas?",
+          "context": "La sanidad la gestionan hoy las comunidades. Centralizarla busca igualdad de servicios; ampliar la gestión autonómica busca decisiones más cercanas.",
+          "answers": [
+            {
+              "id": "recentralizar",
+              "label": "Devolver al Estado las competencias para tener un sistema único e igual en toda España.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-sanidad-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-sanidad-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-sanidad-1",
+                    "programa:vox-sanidad-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-sanidad-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-sanidad-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-sanidad-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-sanidad-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantener el reparto actual y mejorar la coordinación del sistema con las comunidades.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-sanidad-1",
+                    "programa:pp-sanidad-3",
+                    "programa:pp-sanidad-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-sanidad-1",
+                    "programa:psoe-sanidad-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-sanidad-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-sanidad-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-sanidad-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-sanidad-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-sanidad-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mas-autonomia",
+              "label": "Transferir a las comunidades las competencias y los centros sanitarios que aún dependen del Estado.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-sanidad-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-sanidad-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-sanidad-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-sanidad-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-sanidad-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-sanidad-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-sanidad-5"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "sanidad-modelo-gestion",
+          "level": 50,
+          "prompt": "¿Qué papel debería tener la provisión privada en la sanidad financiada con dinero público?",
+          "context": "Hoy parte de la atención sanitaria pública se presta mediante conciertos con centros privados. Hay quien sostiene que esa colaboración puede reducir las esperas y quien sostiene que puede restar recursos a los centros públicos.",
+          "answers": [
+            {
+              "id": "solo-publica",
+              "label": "Ninguno: la gestión y la prestación deben ser exclusivamente públicas, revirtiendo la externalización ya existente.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-sanidad-6"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-sanidad-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-sanidad-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-sanidad-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-sanidad-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-sanidad-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "publica-sin-ampliar",
+              "label": "Limitado: la sanidad debe seguir siendo pública, gratuita y universal, sin ampliar la gestión privada de servicios.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-sanidad-6"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-sanidad-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-sanidad-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-sanidad-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-sanidad-1",
+                    "programa:junts-sanidad-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-sanidad-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-sanidad-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-sanidad-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mas-conciertos",
+              "label": "Mayor: debe ampliarse el recurso a centros privados mediante conciertos para reducir las listas de espera.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-sanidad-6"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-sanidad-3",
+                    "programa:vox-sanidad-4"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-sanidad-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-sanidad-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-sanidad-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-sanidad-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-sanidad-1"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s043-20240530-v025": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las medidas que piensa adoptar el Gobierno para favorecer las condiciones de vida de los jóvenes en España. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000028",
+      "date": "2024-05-30",
+      "meaning": "Se pide al Gobierno aplicar ya las iniciativas aprobadas sobre salud mental y prevención del suicidio en el ámbito educativo y aumentar los recursos para salud mental.",
+      "quote": "Implementar de inmediato las iniciativas aprobadas para la prevención, detección y atención a problemas de salud mental y conducta suicida en el ámbito educativo como consecuencia de la moción de interpelación urgente del Grupo Popular,",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-155.PDF#page=10:~:text=Implementar%20de%20inmediato%20las,urgente%20del%20Grupo%20Popular%2C",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "abstain",
+        "podemos": "abstain",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s079-20241121-v054": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las responsabilidades y actuaciones del Ministerio del Interior durante la crisis provocada por la DANA. — Punto 9.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000064",
+      "date": "2024-11-21",
+      "meaning": "Pide asegurar la ejecución del fondo de 15 millones de salud mental y crear un gabinete psicológico para los afectados.",
+      "quote": "9. Asegurar la eficaz y ágil ejecución del fondo de 15 millones incluido en el Real Decreto Ley 7/2024 en materia de salud mental",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-249.PDF#page=57:~:text=9.%20Asegurar%20la%20eficaz,materia%20de%20salud%20mental",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s169-20260326-v051": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar la asistencia sanitaria de los españoles.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000158",
+      "date": "2026-03-26",
+      "meaning": "Apoya instar al Gobierno a derogar el RD 180/2026 sobre atención sanitaria a extranjeros sin residencia legal, priorizar a nacionales, combatir el turismo sanitario y crear un Estatuto Médico propio.",
+      "quote": "1. Derogar el Real Decreto 180/2026, de 11 de marzo, por el que se regula el reconocimiento del derecho a la protección de la salud y a la atención sanitaria con cargo a fondos públicos de las personas extranjeras que encontrándose en España no tengan su residencia legal en el territorio español.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-507.PDF#page=48:~:text=1.%20Derogar%20el%20Real,en%20el%20territorio%20espa%C3%B1ol.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s177-20260430-v001": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al colapso del Sistema Nacional de Salud provocado por el Gobierno de España.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000745",
+      "date": "2026-04-30",
+      "meaning": "Apoyar la PNL de VOX: derogar el Real Decreto 180/2026 sobre atención sanitaria a extranjeros sin residencia legal, establecer la prioridad nacional en el acceso a la sanidad, combatir el turismo sanitario y reforzar personal y financiación del sistema.",
+      "quote": "1. Derogar el Real Decreto 180/2026, de 11 de marzo, por el que se regula el reconocimiento del derecho a la protección de la salud y a la atención sanitaria con cargo a fondos públicos de las personas extranjeras que encontrándose en España no tengan su residencia legal en el territorio español.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-503.PDF#page=13:~:text=1.%20Derogar%20el%20Real,en%20el%20territorio%20espa%C3%B1ol.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "programa:bildu-sanidad-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 6",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=6",
+      "quote": "Derogar la Ley 15/1997 de Gestión del Sistema de Salud aprobada por el PP, que permite la privatización y externalización de los servicios sanitarios.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=6:~:text=Derogar%20la%20Ley%2015%2F1997,de%20los%20servicios%20sanitarios."
+    },
+    "programa:bildu-sanidad-2": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 6",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=6",
+      "quote": "Multiplicar el presupuesto dedicado a la Salud Mental y aumentar las plazas PIR, asegurando el acceso a los servicios psicológicos públicos y gratuitos",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=6:~:text=Multiplicar%20el%20presupuesto%20dedicado,psicol%C3%B3gicos%20p%C3%BAblicos%20y%20gratuitos"
+    },
+    "programa:bildu-sanidad-4": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 6",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=6",
+      "quote": "Incluir servicios oftalmológicos y dentales básicos en la cartera de servicios públicos sanitarios.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=6:~:text=Incluir%20servicios%20oftalmol%C3%B3gicos%20y,de%20servicios%20p%C3%BAblicos%20sanitarios."
+    },
+    "programa:bng-sanidad-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 35",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=35",
+      "quote": "Garantir o carácter público da sanidade e reducir as súas posibilidades de privatización, mediante unha modificación da Lei 15/97",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=35:~:text=Garantir%20o%20car%C3%A1cter%20p%C3%BAblico,modificaci%C3%B3n%20da%20Lei%2015%2F97"
+    },
+    "programa:bng-sanidad-4": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 36",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=36",
+      "quote": "Ampliar a Carteira de Servizos comúns do sistema público de saúde, coa transferencia económica precisa ás CC. AA.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=36:~:text=Ampliar%20a%20Carteira%20de,precisa%20%C3%A1s%20CC.%20AA."
+    },
+    "programa:bng-sanidad-5": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 36",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=36",
+      "quote": "Eliminar a taxa de reposición de persoal como norma básica de obrigado cumprimento en todo o Estado",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=36:~:text=Eliminar%20a%20taxa%20de,en%20todo%20o%20Estado"
+    },
+    "programa:erc-sanidad-5": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 61",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=61",
+      "quote": "Exigir el traspàs dels equipaments d’assistència sanitària",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=61"
+    },
+    "programa:erc-sanidad-7": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 61",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=61",
+      "quote": "Un sistema públic, universal, de qualitat, sostenible i equitatiu, que sigui considerat una inversió de benestar i capaç de generar prosperitat.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=61:~:text=Un%20sistema%20p%C3%BAblic%2C%20universal%2C,capa%C3%A7%20de%20generar%20prosperitat."
+    },
+    "programa:junts-sanidad-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 109",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=109",
+      "quote": "Reclamar més recursos per a la sanitat catalana davant la situació d’infrafinançament crònic que aquesta pateix i tenint en compte el dèficit fiscal que hi ha amb l’estat.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=109"
+    },
+    "programa:junts-sanidad-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 110",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=110",
+      "quote": "Poder ampliar el nombre de places MIR per poder abastir de metges especialitzats els sistema públic de salut a Catalunya.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=110:~:text=Poder%20ampliar%20el%20nombre,de%20salut%20a%20Catalunya."
+    },
+    "programa:junts-sanidad-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 109",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=109",
+      "quote": "Reclamar la transferència a la Generalitat d’aquells immobles destinats a hospitals, ambulatoris o serveis socials, com ara els Hospitals de la Vall d’Hebron i de Bellvitge a Barcelona",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=109:~:text=Reclamar%20la%20transfer%C3%A8ncia%20a,de%20Bellvitge%20a%20Barcelona"
+    },
+    "programa:junts-sanidad-6": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 110",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=110",
+      "quote": "Reactivar les iniciatives legislatives destinades a reclamar més prestacions pels malalts d’ELA i altres malalties amb un alt grau de dependència",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=110:~:text=Reactivar%20les%20iniciatives%20legislatives,alt%20grau%20de%20depend%C3%A8ncia"
+    },
+    "programa:pnv-sanidad-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 46",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46",
+      "quote": "Transferencia de las competencias pendientes: formación/uni00A0sanitaria especializada, acreditación de plazas, control sanitario de incapacidades laborales y sanidad exterior.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46:~:text=Transferencia%20de%20las%20competencias%20pendientes%3A%20formaci%C3%B3n%2Funi00A0sanitaria%20especializada%2C%20acreditaci%C3%B3n,control%20sanitario%20de%20incapacidades%20laborales%20y%20sanidad%20exterior."
+    },
+    "programa:pnv-sanidad-4": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 46",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46",
+      "quote": "Impulso a la investigación y mejora en prestaciones y servicios en el caso de enfermedades raras y medicamentos huérfanos, así como en enfermedades neurodegenerativas como el Alzheimer.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46:~:text=Impulso%20a%20la%20investigaci%C3%B3n,neurodegenerativas%20como%20el%20Alzheimer."
+    },
+    "programa:pnv-sanidad-7": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 46",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46",
+      "quote": "También defendemos el acceso universal al sistema sanitario basado en los principios de equidad e igualdad.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46:~:text=Tambi%C3%A9n%20defendemos%20el%20acceso,de%20equidad%20e%20igualdad."
+    },
+    "programa:pp-sanidad-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 45",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=45",
+      "quote": "Impulsaremos, en colaboración con las Comunidades Autónomas, la incorporación de 1.000 plazas formativas más de medicina familiar a la oferta de 2024.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=45:~:text=Impulsaremos%2C%20en%20colaboraci%C3%B3n%20con%20las%20Comunidades%20Aut%C3%B3nomas%2C%20la,de%20medicina%20familiar%20a%20la%20oferta%20de%202024."
+    },
+    "programa:pp-sanidad-3": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 46",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=46",
+      "quote": "APROBAREMOS UNA NUEVA LEY GENERAL DE SANIDAD que incorpore las mejores prácticas, elimine regulaciones obsoletas, actualice la gobernanza del SNS y aborde la integración entre los sistemas sanitario y sociosanitario.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=46:~:text=APROBAREMOS%20UNA%20NUEVA%20LEY,sistemas%20sanitario%20y%20sociosanitario."
+    },
+    "programa:pp-sanidad-4": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 47",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=47",
+      "quote": "RETOMAREMOS LA CREACIÓN DE LA AGENCIA ESTATAL DE SALUD PÚBLICA, garantizando la participación de las Comunidades Autónomas en la gobernanza de la misma y la fijación de sus prioridades.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=47:~:text=RETOMAREMOS%20LA%20CREACI%C3%93N%20DE,fijaci%C3%B3n%20de%20sus%20prioridades."
+    },
+    "programa:psoe-sanidad-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 201",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=201",
+      "quote": "estableciendo por ley unos tiempos máximos de espera en el SNS de 120 días para intervenciones quirúrgicas, 60 días para consultas externas especializadas, y 30 días para pruebas complementarias",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=201:~:text=estableciendo%20por%20ley%20unos,d%C3%ADas%20para%20pruebas%20complementarias"
+    },
+    "programa:psoe-sanidad-3": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 200",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=200",
+      "quote": "Continuaremos impulsando la creación de la Agencia Estatal de Salud Pública, que concentrará los recursos técnicos y científicos",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=200:~:text=Continuaremos%20impulsando%20la%20creaci%C3%B3n,recursos%20t%C3%A9cnicos%20y%20cient%C3%ADficos"
+    },
+    "programa:psoe-sanidad-6": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 196",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=196",
+      "quote": "haremos todo lo posible para defender una sanidad pública, gratuita y universal.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=196:~:text=haremos%20todo%20lo%20posible,p%C3%BAblica%2C%20gratuita%20y%20universal."
+    },
+    "programa:psoe-sanidad-8": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 204",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=204",
+      "quote": "promoveremos la incorporación progresiva de servicios como las obturaciones (empastes) o los implantes dentales a más colectivos, comenzando por personas mayores de 75 años",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=204:~:text=promoveremos%20la%20incorporaci%C3%B3n%20progresiva,mayores%20de%2075%20a%C3%B1os"
+    },
+    "programa:sumar-sanidad-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 89",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=89",
+      "quote": "El gasto sanitario público aumentará anualmente medio punto del PIB hasta igualar el porcentaje promedio de los diez países europeos con mayor participación de gasto sanitario público sobre el PIB.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=89:~:text=El%20gasto%20sanitario%20p%C3%BAblico,p%C3%BAblico%20sobre%20el%20PIB."
+    },
+    "programa:sumar-sanidad-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 89",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=89",
+      "quote": "Proponemos incorporar a los servicios sanitarios públicos nuevas prestaciones, como la salud bucodental, la nutrición, la salud óptica, la audioprótesis, la psicoterapia, la terapia ocupacional y la fisioterapia.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=89:~:text=Proponemos%20incorporar%20a%20los,ocupacional%20y%20la%20fisioterapia."
+    },
+    "programa:sumar-sanidad-6": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 92",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=92",
+      "quote": "Integraremos a dicha población, de forma paulatina, escalonada y programada, bajo la prestación sanitaria del sistema sanitario público.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=92:~:text=Integraremos%20a%20dicha%20poblaci%C3%B3n%2C,del%20sistema%20sanitario%20p%C3%BAblico."
+    },
+    "programa:vox-sanidad-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 56",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=56",
+      "quote": "Implementaremos un verdadero Sistema Nacional de Salud mediante la recuperación de las competencias en materia sanitaria transferidas a las regiones",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=56:~:text=Implementaremos%20un%20verdadero%20Sistema,transferidas%20a%20las%20regiones"
+    },
+    "programa:vox-sanidad-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 56",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=56",
+      "quote": "elaboraremos un Plan Nacional de Sanidad que subsane progresivamente el caos de gestión sanitaria",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=56:~:text=elaboraremos%20un%20Plan%20Nacional%20de%20Sanidad%20que%20subsane%20progresivamente%20el%20caos%20de%20gesti%C3%B3n%20sanitaria"
+    },
+    "programa:vox-sanidad-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 57",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=57",
+      "quote": "reforzando los conciertos con la sanidad privada",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=57:~:text=reforzando%20los%20conciertos%20con%20la%20sanidad%20privada"
+    },
+    "programa:vox-sanidad-4": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 56",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=56",
+      "quote": "la libertad de elección de médico y centro",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=56:~:text=la%20libertad%20de%20elecci%C3%B3n%20de%20m%C3%A9dico%20y%20centro"
+    },
+    "programa:vox-sanidad-6": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 58",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=58",
+      "quote": "suprimiremos de la Sanidad Pública aquellas intervenciones quirúrgicas y hormonales ajenas a la salud (cambio de sexo, aborto, eutanasia, etc.)",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=58:~:text=suprimiremos%20de%20la%20Sanidad,sexo%2C%20aborto%2C%20eutanasia%2C%20etc.%29"
+    }
+  },
+  "intro": {
+    "text": "Aquí se decide qué cubre la sanidad pública y cómo se organiza: la atención a extranjeros sin residencia legal, los recursos para salud mental, el alcance de la cartera de servicios, el papel de los centros privados concertados y quién tiene las competencias. En el Congreso, PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron mantener el real decreto sobre esa atención, y Vox, derogarlo. En sus programas de 2023, Sumar, Bildu y BNG proponen una sanidad de gestión exclusivamente pública y Vox, más conciertos con centros privados. También en sus programas, ERC, Junts y PNV piden transferir más competencias a las comunidades, y Vox, devolverlas al Estado.",
+    "summary": "Preguntas sobre la sanidad pública: atención a extranjeros sin residencia, salud mental, cartera de servicios, conciertos privados y competencias."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "8fec0e71fe28dfd8"
+}

@@ -1,0 +1,1984 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "medio_ambiente",
+    "name": "Medio ambiente y energía",
+    "description": "Clima, renovables, nuclear, agua, transición energética"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "medio_ambiente-energia-publica",
+          "level": 10,
+          "prompt": "¿Qué intervención, si alguna, debería tener el Estado en la generación de electricidad?",
+          "context": "En el Congreso se han votado propuestas sobre el papel del Estado en la generación eléctrica, desde crear una empresa pública hasta limitar los dividendos de las generadoras o no cambiar el modelo actual.",
+          "answers": [
+            {
+              "id": "empresa-publica",
+              "label": "Crear una empresa pública de generación eléctrica que dé al Estado control sobre el sector.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "limitar-dividendos",
+              "label": "Mantener la generación privada y restringir por ley el reparto de dividendos de las eléctricas.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-intervencion",
+              "label": "Mantener la generación privada y el modelo actual, sin empresa pública ni límites a dividendos.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v003",
+                    "congreso:leg15-s111-20250514-v004",
+                    "congreso:leg15-s202-20260930-v005"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "medio_ambiente-nuclear-futuro",
+          "level": 30,
+          "prompt": "¿Qué debería hacer España con el calendario de cierre de sus centrales nucleares?",
+          "context": "España tiene un calendario previsto para el cierre de sus centrales nucleares. Quienes defienden mantenerlo señalan cuestiones como los residuos, la seguridad y el impulso a otras fuentes de energía; quienes defienden retrasarlo o revertirlo apuntan a la estabilidad del suministro y a la descarbonización. ¿Qué postura se acerca más a la tuya?",
+          "answers": [
+            {
+              "id": "mantener-calendario",
+              "label": "Mantener el calendario de cierre actual y no ampliar la vida útil de ninguna central.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "prorrogar-algunas",
+              "label": "Prorrogar solo algunas centrales, según informes técnicos, y cerrar el resto.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "prorrogar-todas",
+              "label": "Prorrogar la vida útil de todas las centrales existentes, sin construir nuevas.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "prorrogar-y-nuevas",
+              "label": "Prorrogar las centrales existentes y planificar la construcción de otras nuevas.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s118-20250612-v009",
+                    "congreso:leg15-s119-20250617-v001"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "medio_ambiente-pacto-verde-clima",
+          "level": 50,
+          "prompt": "¿Qué debería hacer España con los compromisos europeos e internacionales contra el cambio climático?",
+          "context": "El Pacto Verde Europeo y el Acuerdo de París fijan objetivos para reducir emisiones hasta alcanzar la neutralidad climática en 2050. Suponen inversiones y cambios en la industria, el transporte y el campo, y algunos sectores se quejan de que les cuestan caros.",
+          "answers": [
+            {
+              "id": "mantener",
+              "label": "Mantenerlos y seguir aplicando las políticas para cumplirlos",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "suavizar",
+              "label": "Conservar el objetivo, pero rebajar las exigencias al campo y la industria",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s111-20250514-v005"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s118-20250612-v008",
+                    "congreso:leg15-s142-20251028-v007"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s142-20251028-v007"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s142-20251028-v007"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s142-20251028-v007"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s091-20250212-v001",
+                    "congreso:leg15-s111-20250514-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "abandonar",
+              "label": "Rechazarlos y revertir las políticas que se han derivado de ellos",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s142-20251028-v007",
+                    "congreso:leg15-s169-20260326-v052"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s118-20250612-v008"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s118-20250612-v008",
+                    "congreso:leg15-s169-20260326-v052"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s111-20250514-v005"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s111-20250514-v005"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v001",
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s169-20260326-v052"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s118-20250612-v008",
+                    "congreso:leg15-s169-20260326-v052"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s118-20250612-v008"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s118-20250612-v008",
+                    "congreso:leg15-s169-20260326-v052"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s111-20250514-v005",
+                    "congreso:leg15-s118-20250612-v008",
+                    "congreso:leg15-s169-20260326-v052"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "medio_ambiente-gestion-agua",
+          "level": 30,
+          "prompt": "¿Qué medida debería ser la principal en la política del agua en España?",
+          "context": "La disponibilidad de agua varía mucho entre zonas y épocas del año. Los programas electorales proponen medidas distintas para abordarlo.",
+          "answers": [
+            {
+              "id": "infraestructuras-conexion",
+              "label": "Modernizar presas y canales y conectar cuencas para llevar agua de unas zonas a otras.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-medio_ambiente-2",
+                    "programa:pp-medio_ambiente-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "desalacion-reutilizacion",
+              "label": "Aumentar el agua disponible con más plantas desaladoras y más reutilización de agua depurada.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "ahorro-caudales",
+              "label": "Reducir el consumo y fijar caudales mínimos en los ríos, adaptando los usos al agua disponible.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-8"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-medio_ambiente-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-medio_ambiente-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-medio_ambiente-9"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-medio_ambiente-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-5"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-medio_ambiente-9"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "medio_ambiente-politica-climatica",
+          "level": 30,
+          "prompt": "¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?",
+          "context": "España cuenta con una ley de cambio climático y transición energética y es parte del Acuerdo de París. Los partidos proponen cosas distintas sobre esa ley: modificar sus objetivos de inmediato, revisarlos más adelante o suprimirla.",
+          "answers": [
+            {
+              "id": "endurecer-ya",
+              "label": "Modificar ahora la ley para fijar objetivos más exigentes en 2030 y la neutralidad climática en 2040.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-medio_ambiente-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-medio_ambiente-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "revisar-periodicamente",
+              "label": "Conservar los objetivos actuales de la ley y revisarlos más adelante a intervalos periódicos, solo al alza.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-medio_ambiente-1"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-medio_ambiente-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "derogar-ley",
+              "label": "Suprimir la ley y los objetivos que fija, y retirar a España del Acuerdo de París.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-1",
+                    "programa:vox-medio_ambiente-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-medio_ambiente-1"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-medio_ambiente-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "medio_ambiente-centrales-nucleares",
+          "level": 50,
+          "prompt": "¿Qué debería pasar con las centrales nucleares que hay en España?",
+          "context": "La energía nuclear aporta electricidad estable y sin emisiones de CO2 en su producción, pero genera residuos radiactivos y requiere inversiones y garantías de seguridad.",
+          "answers": [
+            {
+              "id": "ampliar-vida",
+              "label": "Alargar la vida de las centrales actuales y apoyar su inversión y actualización.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-medio_ambiente-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-medio_ambiente-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-8"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-medio_ambiente-6"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-medio_ambiente-9"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cierre-ordenado",
+              "label": "Cerrarlas de forma ordenada y progresiva según el calendario previsto, gestionando sus residuos.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-medio_ambiente-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-medio_ambiente-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-8"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-medio_ambiente-6"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-medio_ambiente-9"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cierre-moratoria",
+              "label": "Mantener el calendario de cierre y prohibir además cualquier nueva iniciativa nuclear.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-medio_ambiente-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-medio_ambiente-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-8"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-medio_ambiente-6"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-medio_ambiente-9"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s091-20250212-v001": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, sobre el cierre programado de la generación nuclear en España.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000359",
+      "date": "2025-02-12",
+      "meaning": "Se insta al Gobierno a extender la vida útil de las centrales nucleares, facilitar su sostenibilidad económica, derogar el artículo 10 de la Ley de Cambio Climático y revisar el protocolo de cierre nuclear.",
+      "quote": "1.º Extienda la vida útil de las centrales nucleares existentes en nuestro país, en el marco de la normativa europea, de acuerdo con el Consejo de Seguridad Nuclear y los titulares de las instalaciones y atendiendo a criterios técnicos y económicos.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-286.PDF#page=5:~:text=1.%C2%BA%20Extienda%20la%20vida,criterios%20t%C3%A9cnicos%20y%20econ%C3%B3micos.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s111-20250514-v001": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Socialista, en defensa del Pacto Verde europeo.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000478",
+      "date": "2025-05-14",
+      "meaning": "Apoya los objetivos del Acuerdo de París y la neutralidad climática de 2050 del Pacto Verde europeo, e insta al Gobierno a seguir desplegándolo, trabajar por una transición justa y acelerar la adaptación al cambio climático.",
+      "quote": "El Congreso de los Diputados respalda los objetivos de descarbonización establecidos en el Acuerdo de París contra el cambio climático, que este Congreso ratificó en Pleno por unanimidad en el año 2016. También respalda el objetivo del Pacto Verde europeo de alcanzar la neutralidad climática para 2050, e insta al Gobierno a: 1. Seguir desplegando las políticas que deben desarrollar el Pacto Verde europeo, garantizando que España continúe impulsando la transición energética, reafirmándose en la descarbonización y en la lucha contra el cambio climático. 2. Seguir trabajando en el ámbito de la Unión Europea para lograr una transición justa en un contexto de emergencia climática y pérdida de biodiversidad.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-341.PDF#page=5:~:text=El%20Congreso%20de%20los%20Diputados%20respalda%20los%20objetivos%20de%20descarbonizaci%C3%B3n%20establecidos%20en%20el%20Acuerdo%20de%20Par%C3%ADs%20contra%20el%20cambio%20clim%C3%A1tico%2C%20que%20este%20Congreso%20ratific%C3%B3%20en%20Pleno%20por%20unanimidad%20en%20el%20a%C3%B1o%202016.%20Tambi%C3%A9n%20respalda%20el%20objetivo%20del%20Pacto%20Verde%20europeo%20de%20alcanzar%20la%20neutralidad%20clim%C3%A1tica%20para%202050%2C%20e%20insta%20al%20Gobierno%20a%3A%201.%20Seguir%20desplegando%20las%20pol%C3%ADticas%20que%20deben%20desarrollar%20el%20Pacto%20Verde%20europeo%2C%20garantizando%20que%20Espa%C3%B1a%20contin%C3%BAe%20impulsando%20la%20transici%C3%B3n%20energ%C3%A9tica%2C%20reafirm%C3%A1ndose%20en%20la%20descarbonizaci%C3%B3n%20y%20en%20la%20lucha%20contra%20el%20cambio%20clim%C3%A1tico.%202.%20Seguir%20trabajando%20en%20el%20%C3%A1mbito%20de%20la%20Uni%C3%B3n%20Europea%20para%20lograr%20una%20transici%C3%B3n%20justa%20en%20un%20contexto%20de%20emergencia%20clim%C3%A1tica%20y%20p%C3%A9rdida%20de%20biodiversidad.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s111-20250514-v003": {
+      "type": "vote",
+      "title": "Moción consecuencia de Interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre el control público de los sectores estratégicos. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000096",
+      "date": "2025-05-14",
+      "meaning": "Instar al Gobierno a prohibir el reparto de dividendos a las generadoras de energía hasta que aporten la información sobre el apagón y adopten las medidas de estabilidad de la red.",
+      "quote": "1. Impulsar las reformas normativas pertinentes para prohibir el reparto de dividendos a las empresas generadoras de energía hasta el momento que hayan puesto a disposición de los poderes públicos toda la información de la que disponen sobre las causas de del apagón y hayan adoptado, a su coste, las medidas que señale la administración para garantizar la estabilidad de la red.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-341.PDF#page=7:~:text=1.%20Impulsar%20las%20reformas,estabilidad%20de%20la%20red.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s111-20250514-v004": {
+      "type": "vote",
+      "title": "Moción consecuencia de Interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre el control público de los sectores estratégicos. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000096",
+      "date": "2025-05-14",
+      "meaning": "Instar al Gobierno a impulsar la creación de una empresa pública de energía que genere electricidad, acabe con el oligopolio y garantice el suministro.",
+      "quote": "2. Impulse la creación de una empresa pública de energía que se encargue de la generación, acabe con el oligopolio actual, abarate los precios y garantice el suministro eléctrico a cualquier persona que no pueda afrontar los costes de la energía.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-341.PDF#page=8:~:text=2.%20Impulse%20la%20creaci%C3%B3n,costes%20de%20la%20energ%C3%ADa.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "abstain",
+        "junts": "no",
+        "bildu": "abstain",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s111-20250514-v005": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que pretende adoptar el Gobierno para garantizar el suministro eléctrico en España.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000097",
+      "date": "2025-05-14",
+      "meaning": "Apoya la moción de VOX completa: derogar el Pacto Verde Europeo, denunciar el Acuerdo de París, derogar la ley de cambio climático, mantener y ampliar la energía nuclear y un Plan Nacional de Soberanía Energética.",
+      "quote": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: 1. Derogar el Pacto Verde Europeo y revertir todas las políticas que prioricen criterios ideológicos sobre la seguridad y estabilidad del suministro eléctrico.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-341.PDF#page=11:~:text=El%20Congreso%20de%20los%20Diputados%20insta%20al%20Gobierno%20a%20promover%20las%20siguientes%20medidas%3A%201.%20Derogar%20el,revertir%20todas%20las%20pol%C3%ADticas%20que%20prioricen%20criterios%20ideol%C3%B3gicos%20sobre%20la%20seguridad%20y%20estabilidad%20del%20suministro%20el%C3%A9ctrico.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s118-20250612-v008": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cómo va a recuperar el Gobierno una política energética que garantice el bienestar de los españoles. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000104",
+      "date": "2025-06-12",
+      "meaning": "Se insta al Gobierno a denunciar el Acuerdo de París, derogar el Pacto Verde Europeo y la Ley 7/2021 de cambio climático, suprimir el comercio de derechos de emisión y revisar el PNIEC y el Convenio de Albufeira.",
+      "quote": "1. Recuperar el control estratégico de la política energética nacional, priorizando el interés general frente a imposiciones externas e ideológicas, mediante:",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-360.PDF#page=10:~:text=1.%20Recuperar%20el%20control,externas%20e%20ideol%C3%B3gicas%2C%20mediante%3A",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s118-20250612-v009": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cómo va a recuperar el Gobierno una política energética que garantice el bienestar de los españoles. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000104",
+      "date": "2025-06-12",
+      "meaning": "Se insta al Gobierno a crear un Plan Nacional de Soberanía Energética con todas las fuentes, prórroga y nuevas centrales nucleares, almacenamiento y un Plan Nacional del Agua con nuevos embalses.",
+      "quote": "2. Establecer un modelo energético basado en un mix energético diversificado, estable y tecnológicamente viable, centrado en el interés estratégico de España, mediante la elaboración y aplicación de un Plan Nacional de Soberanía Energética con los siguientes pilares:",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-360.PDF#page=11:~:text=2.%20Establecer%20un%20modelo,con%20los%20siguientes%20pilares%3A",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s119-20250617-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, para garantizar la aportación de la energía nuclear en la descarbonización del sistema energético.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion119/20250617/Votacion001/VOT_20250617203251.json",
+      "date": "2025-06-17",
+      "meaning": "Votar sí implica apoyar que se tramite una ley para garantizar el papel de la energía nuclear en la descarbonización del sistema energético.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s142-20251028-v007": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al rechazo de la integración de la Política Agraria Común (PAC) en un fondo presupuestario único de la Unión Europea en defensa de su carácter estratégico, autónomo y nacionalmente gestionable. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000606",
+      "date": "2025-10-28",
+      "meaning": "Se pide oponerse a supeditar la PAC al Pacto Verde Europeo o la Agenda 2030, destinando sus fondos solo a fines agrarios y no a estrategias climáticas.",
+      "quote": "Oponerse a cualquier intento de supeditar la PAC a los objetivos ideológicos del Pacto Verde Europeo o la Agenda 2030, garantizando que sus fondos se orienten exclusivamente a fines agrarios y no a estrategias climáticas o de transición",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-412.PDF#page=27:~:text=Oponerse%20a%20cualquier%20intento,clim%C3%A1ticas%20o%20de%20transici%C3%B3n",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s169-20260326-v052": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la estrategia energética del Gobierno para garantizar la supervivencia de la industria y el crecimiento del país.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000159",
+      "date": "2026-03-26",
+      "meaning": "Apoya un Plan de Soberanía Energética: mantener y ampliar la nuclear, derogar la ley de cambio climático, bajar impuestos a la energía y pedir derogar el Pacto Verde y denunciar el Acuerdo de París.",
+      "quote": "2. Derogar la Ley 7/2021, de 20 de mayo, de cambio climático y transición energética, con el fin de permitir el aprovechamiento de los recursos naturales y minerales del territorio nacional.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-507.PDF#page=52:~:text=2.%20Derogar%20la%20Ley%207%2F2021%2C%20de%2020%20de,los%20recursos%20naturales%20y%20minerales%20del%20territorio%20nacional.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s202-20260930-v005": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a las medidas que va a adoptar el Gobierno para evitar las subidas desorbitadas de los precios de los productos energéticos y su impacto directo sobre el coste de la vida de las familias. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000194",
+      "date": "2026-09-30",
+      "meaning": "Instar al Gobierno a impulsar las reformas para crear una empresa pública de generación de energía con control público del sector.",
+      "quote": "Impulsar las reformas normativas que sean necesarias para la constitución de una empresa pública de generación de energía, que garantice el control público sobre el sector energético en la integridad del proceso, desde la generación de la energía hasta que llegue a los consumidores.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-599.PDF#page=16:~:text=Impulsar%20las%20reformas%20normativas,llegue%20a%20los%20consumidores.",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "abstain",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "programa:bildu-medio_ambiente-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 9",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9",
+      "quote": "Revisar la Ley de Cambio Climático y Transición Energética ampliando y aumentando los objetivos de descarbonización y reducción de emisiones para 2030 para alcanzar la neutralidad climática en 2040.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9:~:text=Revisar%20la%20Ley%20de,neutralidad%20clim%C3%A1tica%20en%202040."
+    },
+    "programa:bildu-medio_ambiente-5": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 9",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9",
+      "quote": "Deberán endurecerse asimismo los mecanismos de control y sanción sobre las empresas energéticas que hacen una utilización irregular de los pantanos",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9:~:text=Deber%C3%A1n%20endurecerse%20asimismo%20los,irregular%20de%20los%20pantanos"
+    },
+    "programa:bng-medio_ambiente-9": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 50",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=50",
+      "quote": "Impulso de concursos de transición xusta para a Galiza respecto dos megavatios liberados no peche das centrais",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=50:~:text=Impulso%20de%20concursos%20de,no%20peche%20das%20centrais"
+    },
+    "programa:erc-medio_ambiente-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 99",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=99",
+      "quote": "Incrementar els objectiu s de descarbonització previstos a la Llei 7/2021 fins al 55% l’any 2030 en relació amb les emissions de 1990",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=99:~:text=Incrementar%20els%20objectiu%20s,les%20emissions%20de%201990"
+    },
+    "programa:erc-medio_ambiente-8": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 103",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=103",
+      "quote": "Exigir la contribució de l’Estat al Fons de Transició Nuclear de la Generalitat de Catalunya, amb el mateix import que aporta anualment l’administració catalana",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=103"
+    },
+    "programa:erc-medio_ambiente-9": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 100",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=100",
+      "quote": "Modificar el Pla Hidrològic de l’Ebre per garantir els cabals ecològic s, l’equilibri mediambiental i fer un ús eficient de l’aigua.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=100"
+    },
+    "programa:junts-medio_ambiente-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 46",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=46",
+      "quote": "Exigir a l’Estat espanyol la derogació del Real Decret que fixa els cabals mínims a la desembocadura de l’Ebre",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=46"
+    },
+    "programa:junts-medio_ambiente-6": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 88",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=88",
+      "quote": "Treure a la nuclear i la gran hidràulica de la subhasta elèctrica i tancar contractes a llarg termini.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=88:~:text=Treure%20a%20la%20nuclear,contractes%20a%20llarg%20termini."
+    },
+    "programa:pnv-medio_ambiente-9": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 24",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=24",
+      "quote": "la seguridad del abastecimiento y su suministro siempre deben quedar en manos de la gestión pública.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=24:~:text=la%20seguridad%20del%20abastecimiento,de%20la%20gesti%C3%B3n%20p%C3%BAblica."
+    },
+    "programa:pp-medio_ambiente-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 38",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=38",
+      "quote": "PROPONDREMOS, CON EL VISTO BUENO DEL CONSEJO DE SEGURIDAD NUCLEAR, LA EXTENSIÓN DE LA VIDA ÚTIL DE LAS CENTRALES NUCLEARES EXISTENTES",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=38:~:text=PROPONDREMOS%2C%20CON%20EL%20VISTO,LAS%20CENTRALES%20NUCLEARES%20EXISTENTES"
+    },
+    "programa:pp-medio_ambiente-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 37",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37",
+      "quote": "crearemos una Autoridad Nacional del Agua para el conjunto del territorio.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37:~:text=crearemos%20una%20Autoridad%20Nacional,el%20conjunto%20del%20territorio."
+    },
+    "programa:pp-medio_ambiente-3": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 37",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37",
+      "quote": "IMPULSAREMOS UN PLAN DE MODERNIZACIÓN DE LAS INFRAESTRUCTURAS DEL ESTADO, PRESAS Y CANALES",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37:~:text=IMPULSAREMOS%20UN%20PLAN%20DE%20MODERNIZACI%C3%93N%20DE%20LAS%20INFRAESTRUCTURAS%20DEL%20ESTADO%2C%20PRESAS%20Y%20CANALES"
+    },
+    "programa:psoe-medio_ambiente-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 74",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=74",
+      "quote": "Este nuevo plan integrará las necesidades para la gestión de residuos radioactivos y las futuras",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=74:~:text=Este%20nuevo%20plan%20integrar%C3%A1,radioactivos%20y%20las%20futuras"
+    },
+    "programa:psoe-medio_ambiente-3": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 88",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=88",
+      "quote": "nos comprometemos a revisar periódicamente , siempre al alza, los compromisos climáticos marcados en la Ley de Cambio Climático y Transición Energética",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=88:~:text=nos%20comprometemos%20a%20revisar,Clim%C3%A1tico%20y%20Transici%C3%B3n%20Energ%C3%A9tica"
+    },
+    "programa:psoe-medio_ambiente-5": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 91",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91",
+      "quote": "Nos hemos comprometido a duplicar en 2027 la capacidad de las desaladoras, dotándolas de fuentes de energía renovable",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91:~:text=Nos%20hemos%20comprometido%20a,fuentes%20de%20energ%C3%ADa%20renovable"
+    },
+    "programa:psoe-medio_ambiente-8": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 91",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91",
+      "quote": "Reformaremos la Ley de Aguas, para blindar el derecho ciudadano de acceso al agua.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91:~:text=Reformaremos%20la%20Ley%20de,de%20acceso%20al%20agua."
+    },
+    "programa:sumar-medio_ambiente-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 41",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=41",
+      "quote": "90% de energía renovable en la generación de electricidad en 2030.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=41:~:text=90%25%20de%20energ%C3%ADa%20renovable,de%20electricidad%20en%202030."
+    },
+    "programa:sumar-medio_ambiente-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 48",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=48",
+      "quote": "Sumar se compromete a mantener el calendario de cierre del parque nuclear español, aplicando una moratoria a cualquier nueva iniciativa nuclear",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=48:~:text=Sumar%20se%20compromete%20a,cualquier%20nueva%20iniciativa%20nuclear"
+    },
+    "programa:sumar-medio_ambiente-7": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 49",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=49",
+      "quote": "Estableceremos el carácter público de la gestión del ciclo integral del agua a través de una ley orgánica, evitando cualquier atisbo de privatización del recurso o su gestión.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=49:~:text=Estableceremos%20el%20car%C3%A1cter%20p%C3%BAblico,recurso%20o%20su%20gesti%C3%B3n."
+    },
+    "programa:vox-medio_ambiente-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 119",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119",
+      "quote": "Derogación inmediata de la ley de cambio climático y transición energética",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119:~:text=Derogaci%C3%B3n%20inmediata%20de%20la,clim%C3%A1tico%20y%20transici%C3%B3n%20energ%C3%A9tica"
+    },
+    "programa:vox-medio_ambiente-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 119",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119",
+      "quote": "Abandonaremos todos los acuerdos lesivos para la",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119:~:text=Abandonaremos%20todos%20los%20acuerdos%20lesivos%20para%20la"
+    },
+    "programa:vox-medio_ambiente-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 117",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=117",
+      "quote": "Fomentaremos la inversión y actualización del parque de generación nuclear",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=117:~:text=Fomentaremos%20la%20inversi%C3%B3n%20y,parque%20de%20generaci%C3%B3n%20nuclear"
+    },
+    "programa:vox-medio_ambiente-6": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 109",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=109",
+      "quote": "Plan Nacional del Agua bajo los principios de solidaridad y bien común",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=109:~:text=Plan%20Nacional%20del%20Agua,solidaridad%20y%20bien%20com%C3%BAn"
+    }
+  },
+  "intro": {
+    "text": "El tema reúne el papel del Estado en la producción de electricidad, el futuro de las centrales nucleares, los compromisos contra el cambio climático y la política del agua. En el Congreso, Sumar, Podemos y BNG votaron por crear una empresa pública de generación eléctrica, que PP, Vox, Junts y PNV rechazaron. También en el Congreso, PSOE, Sumar, Podemos, Bildu, PNV y BNG apoyaron mantener el calendario de cierre nuclear, frente a PP y Vox; Vox fue el único que votó por abandonar los compromisos climáticos. En sus programas de 2023, PP y Vox proponen alargar la vida de las centrales, y PSOE y Sumar lo rechazan.",
+    "summary": "Empresa pública de electricidad, calendario de cierre nuclear, compromisos contra el cambio climático y política del agua en España."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "92bb878a8a37fba3"
+}

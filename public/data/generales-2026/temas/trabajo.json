@@ -1,0 +1,2236 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "trabajo",
+    "name": "Trabajo",
+    "description": "Salario mínimo, reforma laboral, jornada, sindicatos, autónomos"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "trabajo-jornada-maxima",
+          "level": 10,
+          "prompt": "¿Qué debería hacerse con la duración máxima de la jornada laboral semanal?",
+          "context": "El Congreso ha votado varias iniciativas sobre la jornada máxima legal, entre ellas una ley para fijarla en 35 horas semanales y un proyecto de ley que la reducía y regulaba el registro de jornada y la desconexión. Unos grupos defienden fijar el límite por ley; otros votaron en contra de esas iniciativas.",
+          "answers": [
+            {
+              "id": "reducir-35-ley",
+              "label": "Reducir por ley el límite de jornada a 35 horas semanales, para todos los sectores.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reducir-pactada",
+              "label": "Reducir la jornada solo mediante acuerdos sectoriales o de empresa, sin cambiar el límite legal.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantener el límite legal de jornada actual y no impulsar su reducción.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s058-20240911-v010",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s023-20240222-v002",
+                    "congreso:leg15-s130-20250910-v010",
+                    "congreso:leg15-s137-20251014-v001"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "trabajo-indemnizacion-despido",
+          "level": 50,
+          "prompt": "¿Qué debería hacerse con la indemnización que cobra un trabajador cuando su despido se declara improcedente?",
+          "context": "Cuando un despido se declara improcedente, la empresa debe pagar una indemnización al trabajador. Las iniciativas votadas en el Congreso plantearon modificar su cuantía; modificarla afecta tanto a la protección del trabajador despedido como al coste del despido para la empresa.",
+          "answers": [
+            {
+              "id": "aumentar",
+              "label": "Aumentarla, para que repare el perjuicio del trabajador y el coste disuada a la empresa de despedir.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantenerla como está, sin modificar la cuantía que fija ahora la legislación.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reducir",
+              "label": "Reducirla, para que el despido improcedente suponga un coste menor para la empresa.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s088-20241219-v056",
+                    "congreso:leg15-s132-20250917-v003"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "trabajo-cuota-autonomos",
+          "level": 50,
+          "prompt": "Si los ingresos netos de un autónomo no llegan al salario mínimo, ¿cómo debería tratarse su situación respecto a la Seguridad Social y los impuestos?",
+          "context": "En el Congreso se han votado propuestas sobre la carga que soportan los autónomos: una pedía eliminar la cuota para quienes ingresan menos que el salario mínimo y otra, medidas fiscales como deducciones o devolución trimestral del IVA.",
+          "answers": [
+            {
+              "id": "exonerar",
+              "label": "Eximirlos de la cuota mientras sus ingresos netos estén por debajo del salario mínimo.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cuota-con-rebaja-fiscal",
+              "label": "Mantener su cuota y aliviar su carga con medidas fiscales, como deducciones o devolución del IVA.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantener su cuota y las medidas actuales, sin eximirlos ni añadir nuevas rebajas fiscales.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s049-20240620-v011",
+                    "congreso:leg15-s146-20251113-v061",
+                    "congreso:leg15-s169-20260326-v040"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "trabajo-despido-reforma",
+          "level": 10,
+          "prompt": "¿Qué haría con las reformas laborales y las indemnizaciones por despido?",
+          "context": "Los cambios en la normativa laboral afectan a la facilidad de despedir, al coste del despido y a la estabilidad del empleo.",
+          "answers": [
+            {
+              "id": "derogar-45",
+              "label": "Derogar las reformas y recuperar la indemnización de 45 días por año trabajado",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-trabajo-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-trabajo-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-trabajo-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-trabajo-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-trabajo-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-trabajo-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantener la reforma laboral actual sin nuevos cambios de fondo",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-4",
+                    "programa:pp-trabajo-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-trabajo-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-trabajo-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-4"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-trabajo-1"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-trabajo-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-trabajo-2"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-trabajo-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reforzar-garantias",
+              "label": "Mantener la base actual pero reforzar las garantías frente al despido",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-trabajo-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-trabajo-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-trabajo-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-trabajo-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mochila",
+              "label": "Sustituir parte de la indemnización por un fondo de capitalización individual para cada trabajador",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-trabajo-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-4"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-trabajo-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-trabajo-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "derogar-actual",
+              "label": "Derogar la reforma actual para aplicar otra orientada a reducir cargas a las empresas",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-6",
+                    "programa:pp-trabajo-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-trabajo-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-trabajo-1",
+                    "programa:vox-trabajo-2",
+                    "programa:vox-trabajo-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-4",
+                    "programa:sumar-trabajo-9"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-trabajo-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-trabajo-6"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-trabajo-6"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-trabajo-1"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "trabajo-jornada-laboral",
+          "level": 30,
+          "prompt": "¿Qué debería hacerse con la duración máxima de la jornada laboral?",
+          "context": "La duración máxima de la jornada se fija por ley y se concreta en convenios colectivos. Los programas electorales plantean opciones distintas: modificar ese máximo por ley, probar fórmulas nuevas en algunas empresas, cambiar la organización de los horarios o no tocar la regulación actual.",
+          "answers": [
+            {
+              "id": "reducir-por-ley",
+              "label": "Reducir por ley el máximo de horas semanales para todos los sectores, manteniendo el salario",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-trabajo-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-trabajo-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-trabajo-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-trabajo-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "pilotos-voluntarios",
+              "label": "Mantener el máximo legal y probar reducciones de jornada o semanas de cuatro días en empresas concretas",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-trabajo-4",
+                    "programa:psoe-trabajo-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-trabajo-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-trabajo-2",
+                    "programa:bng-trabajo-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "flexibilizar-horarios",
+              "label": "Mantener el máximo legal y permitir a las empresas repartir las horas con más flexibilidad en el año",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-trabajo-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-trabajo-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-trabajo-10"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-trabajo-6"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-trabajo-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-cambios",
+              "label": "Mantener la regulación actual del máximo legal y de los horarios, sin nuevas reducciones ni fórmulas",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-trabajo-4",
+                    "programa:psoe-trabajo-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-trabajo-1"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-trabajo-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-trabajo-2"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "trabajo-salario-minimo",
+          "level": 50,
+          "prompt": "¿Con qué criterio debería actualizarse el salario mínimo interprofesional?",
+          "context": "El salario mínimo fija la retribución mínima legal. Su nivel afecta tanto a los ingresos de quienes lo cobran como a los costes de las empresas, y existen distintas fórmulas para actualizarlo.",
+          "answers": [
+            {
+              "id": "ref-60",
+              "label": "Fijarlo por ley en el 60 % del salario medio",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-trabajo-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-trabajo-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-trabajo-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-trabajo-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sobre-ipc",
+              "label": "Subirlo cada año por encima de la inflación",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-trabajo-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-trabajo-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-trabajo-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-trabajo-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-trabajo-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cifra-ley",
+              "label": "Establecer por ley una cifra concreta en euros",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-trabajo-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-trabajo-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-trabajo-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-trabajo-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-trabajo-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-trabajo-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "dialogo-social",
+              "label": "Decidirlo con sindicatos, empresarios y expertos",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-trabajo-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-trabajo-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-trabajo-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-trabajo-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-trabajo-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-trabajo-4"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-trabajo-3"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s023-20240222-v002": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario SUMAR, relativa a la reducción de la jornada máxima legal de trabajo ordinario.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion023/20240222/Votacion002/VOT_20240222110733.json",
+      "date": "2024-02-22",
+      "meaning": "Votar sí supone apoyar la reducción de la jornada máxima legal de trabajo ordinario.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s049-20240620-v011": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar el empleo estable y de calidad en España. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000033",
+      "date": "2024-06-20",
+      "meaning": "Pide exonerar de cuota a autónomos con ingresos por debajo del SMI y bonificar totalmente a los autónomos de baja médica.",
+      "quote": "3. Promover la exoneración de la cuota de los trabajadores autónomos a aquellos cuyos ingresos netos no lleguen al Salario Mínimo Interprofesional, y la bonificación total a los autónomos que estén de baja médica.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-170.PDF#page=14:~:text=3.%20Promover%20la%20exoneraci%C3%B3n,est%C3%A9n%20de%20baja%20m%C3%A9dica.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s058-20240911-v010": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la necesidad de reducir el tiempo de trabajo durante toda la vida laboral.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000042",
+      "date": "2024-09-11",
+      "meaning": "Apoya instar al Gobierno a reducir la jornada máxima semanal sin bajar el salario, mejorar el reparto del tiempo de trabajo y volver a fijar la jubilación ordinaria en 65 años.",
+      "quote": "1. Llevar a cabo la necesaria modificación del artículo 34 del Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores, así como de todos aquellos otros preceptos que resulten oportunos a fin de reducir la duración de la jornada máxima semanal sin reducción del salario de las personas trabajadoras.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-198.PDF#page=21:~:text=1.%20Llevar%20a%20cabo,de%20las%20personas%20trabajadoras.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s088-20241219-v056": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Euskal Herria Bildu, relativa al aumento de la indemnización por despido improcedente.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000382",
+      "date": "2024-12-19",
+      "meaning": "Apoya instar al Gobierno a aumentar la indemnización por despido improcedente para que proteja a los trabajadores y sea disuasoria para el empresario, recuperando la suficiencia previa a la reforma laboral de 2012.",
+      "quote": "Aumentar, en consonancia con el requerimiento realizado por el Consejo de Europa, la indemnización por despido improcedente de manera que garantice la protección de las personas trabajadoras y sea disuasoria para el empresario, recuperando la suficiencia previa a la Reforma Laboral del 2012 mediante modificación de la legislación laboral en materia de despidos.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-249.PDF#page=32:~:text=Aumentar%2C%20en%20consonancia%20con,en%20materia%20de%20despidos.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s130-20250910-v010": {
+      "type": "vote",
+      "title": "Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de Ley para la reducción de la duración máxima de la jornada ordinaria de trabajo y la garantía del registro de jornada y el derecho a la desconexión, presentadas por los Grupos Parlamentarios Junts per Catalunya, VOX y Popular en el Congreso.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion130/20250910/Votacion010/VOT_20250910213544.json",
+      "date": "2025-09-10",
+      "meaning": "Rechazar el proyecto de ley que reduce la jornada laboral máxima y refuerza el registro de jornada y el derecho a la desconexión, devolviéndolo al Gobierno.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s132-20250917-v003": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Plurinacional SUMAR, relativa al establecimiento por ley de un despido realmente restaurativo y disuasorio.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000253",
+      "date": "2025-09-17",
+      "meaning": "Se insta al Gobierno a regular una indemnización por despido improcedente realmente disuasoria y restaurativa, conforme a la Carta Social Europea y el Convenio 158 de la OIT.",
+      "quote": "El Congreso de los Diputados insta al Gobierno a adoptar las medidas necesarias para que la legislación española dé cumplimiento a lo dispuesto por los instrumentos internacionales ratificados, en particular la Carta Social Europea, en la interpretación que de ella hace el Comité Europeo de Derechos Sociales, y el Convenio 158 de la Organización Internacional del Trabajo, regulando una indemnización en caso de despido improcedente que sea realmente disuasoria y restaurativa.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-398.PDF#page=4:~:text=El%20Congreso%20de%20los%20Diputados%20insta%20al%20Gobierno%20a%20adoptar%20las%20medidas%20necesarias%20para%20que%20la,del%20Trabajo%2C%20regulando%20una%20indemnizaci%C3%B3n%20en%20caso%20de%20despido%20improcedente%20que%20sea%20realmente%20disuasoria%20y%20restaurativa.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s137-20251014-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Mixto, para la reducción de la duración máxima de la jornada ordinaria de trabajo a 35 horas semanales.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion137/20251014/Votacion001/VOT_20251014202757.json",
+      "date": "2025-10-14",
+      "meaning": "Apoyar que se tramite una ley para reducir la jornada laboral máxima a 35 horas semanales.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s146-20251113-v061": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la estrategia fiscal del Gobierno para evitar que los trabajadores autónomos se extingan en España.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000135",
+      "date": "2025-11-13",
+      "meaning": "Se insta al Gobierno a aliviar la carga fiscal y de cotización de los autónomos: eliminar la cuota para ingresos bajo el SMI, rebajar el IRPF, ampliar plazos de pago, bonificar contrataciones y derogar el nuevo sistema de cotización, entre otras medidas.",
+      "quote": "El Congreso de los Diputados, insta al Gobierno a: 1. Eliminar la cuota de autónomos para quienes ingresen menos que el Salario Mínimo.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-435.PDF#page=15:~:text=El%20Congreso%20de%20los%20Diputados%2C%20insta%20al%20Gobierno,para%20quienes%20ingresen%20menos%20que%20el%20Salario%20M%C3%ADnimo.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s169-20260326-v040": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Junts per Catalunya, sobre las dificultades fiscales y económicas de la clase media y trabajadora. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000156",
+      "date": "2026-03-26",
+      "meaning": "Aprobar las medidas para autónomos: deflactar impuestos, más deducciones, devolución trimestral del IVA, rebaja del impuesto de sociedades y reforma del trabajo autónomo.",
+      "quote": "4. Para los autónomos:",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-507.PDF#page=19:~:text=4.%20Para%20los%20aut%C3%B3nomos%3A",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "abstain",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "programa:bildu-trabajo-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 3",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=3",
+      "quote": "Indemnización por despido de 45 días. • Salarios de tramitación",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=3:~:text=Indemnizaci%C3%B3n%20por%20despido%20de,%E2%80%A2%20Salarios%20de%20tramitaci%C3%B3n"
+    },
+    "programa:bildu-trabajo-2": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 3",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=3",
+      "quote": "Reducción de la jornada laboral hasta las 32 horas semanales sin reducción salarial ni modificación de condiciones",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=3:~:text=Reducci%C3%B3n%20de%20la%20jornada,ni%20modificaci%C3%B3n%20de%20condiciones"
+    },
+    "programa:bildu-trabajo-4": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 3",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=3",
+      "quote": "Exigiremos el aumento del SMI hasta los 1.200€, asumiendo además la capacidad para establecer un SMI propio acorde a nuestra realidad",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=3:~:text=Exigiremos%20el%20aumento%20del,acorde%20a%20nuestra%20realidad"
+    },
+    "programa:bng-trabajo-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 16",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16",
+      "quote": "derrogación íntegra das contrarreformas laborais que consolidaron a mudanza aprobada en 2021 e impulso dunha modificación integral do Estatuto do traballo",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16:~:text=derrogaci%C3%B3n%20%C3%ADntegra%20das%20contrarreformas,do%20Estatuto%20do%20traballo"
+    },
+    "programa:bng-trabajo-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 16",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16",
+      "quote": "Promover a implantación da xornada laboral de 35 horas semanais sen redución salarial.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16:~:text=Promover%20a%20implantaci%C3%B3n%20da,semanais%20sen%20reduci%C3%B3n%20salarial."
+    },
+    "programa:bng-trabajo-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 16",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16",
+      "quote": "Incremento do Salario Mínimo Interprofesional até o situar no 60 % do salario medio, tal e como fixa a Carta Social Europea.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16:~:text=Incremento%20do%20Salario%20M%C3%ADnimo,a%20Carta%20Social%20Europea."
+    },
+    "programa:bng-trabajo-7": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 17",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=17",
+      "quote": "a redución obrigatoria da xornada laboral nas actividades máis perigosas, entre outras medidas.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=17:~:text=a%20reduci%C3%B3n%20obrigatoria%20da,perigosas%2C%20entre%20outras%20medidas."
+    },
+    "programa:erc-trabajo-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 89",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=89",
+      "quote": "Recuperació d’una indemnització mínima de 45 dies de salari per any treballat amb un topall de 42 mensualitats per acomiadaments improcedents",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=89"
+    },
+    "programa:erc-trabajo-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 90",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=90",
+      "quote": "amb l’increment del salari mínim interprofessional a 1.250 euros i amb l’establiment d’una escala salarial 1/12",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=90"
+    },
+    "programa:erc-trabajo-6": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 92",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=92",
+      "quote": "Millorar la llei de treball a distància i plantejar la setmana de 4 dies com a eines per conciliar la vida personal amb la laboral.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=92:~:text=Millorar%20la%20llei%20de%20treball%20a%20dist%C3%A0ncia%20i,per%20conciliar%20la%20vida%20personal%20amb%20la%20laboral."
+    },
+    "programa:junts-trabajo-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 90",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=90",
+      "quote": "El salari mínim interprofessional ha d’augmentar dels 1080€ actuals fins als 1319€ del salari mig europeu. La Generalitat ha de poder-lo fixar per Catalunya.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=90:~:text=%E2%97%8F-,El%20salari%20m%C3%ADnim%20interprofessional,poder%2Dlo%20fixar%20per%20Catalunya."
+    },
+    "programa:junts-trabajo-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 63",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=63",
+      "quote": "Per crear més ocupació estable, proposem articular l’anomenada “motxilla austríaca”",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=63"
+    },
+    "programa:junts-trabajo-6": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 63",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=63",
+      "quote": "Impulsar un nou marc de relacions laboral que permeti la creació d’un marc propi de relacions laboral així com l’impuls de pactes d’empresa.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=63"
+    },
+    "programa:pnv-trabajo-2": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 29",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=29",
+      "quote": "hacen absolutamente imprescindible contar con un marco autónomo propio de relaciones laborales que permita estructurar un mercado vasco de trabajo",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=29:~:text=hacen%20absolutamente%20imprescindible%20contar,mercado%20vasco%20de%20trabajo"
+    },
+    "programa:pnv-trabajo-6": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 30",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=30",
+      "quote": "impulsar mecanismos que permitan vincular los salarios a la productividad para permitir que las empresas sean más competitivas",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=30:~:text=impulsar%20mecanismos%20que%20permitan,empresas%20sean%20m%C3%A1s%20competitivas"
+    },
+    "programa:pp-trabajo-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 19",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=19",
+      "quote": "ACTUALIZAREMOS EL SALARIO MÍNIMO INTERPROFESIONAL EN EL MARCO DEL DIÁLOGO SOCIAL. Involucraremos a sindicatos, empresarios y expertos en la toma de decisiones sobre el SMI.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=19:~:text=ACTUALIZAREMOS%20EL%20SALARIO%20M%C3%8DNIMO,decisiones%20sobre%20el%20SMI."
+    },
+    "programa:pp-trabajo-3": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 20",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=20",
+      "quote": "Introduciremos cuentas individuales para los trabajadores, portables, que puedan usar ante diversas contingencias de su vida laboral",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=20:~:text=Introduciremos%20cuentas%20individuales%20para,de%20su%20vida%20laboral"
+    },
+    "programa:pp-trabajo-4": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 19",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=19",
+      "quote": "APROBAREMOS UNA REFORMA INTEGRAL DE LAS POLÍTICAS ACTIVAS DE EMPLEO, basada en la ampliación y mejora de la calidad de la oferta de formación, otorgando mayor libertad de elección al trabajador desempleado.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=19:~:text=APROBAREMOS%20UNA%20REFORMA%20INTEGRAL,elecci%C3%B3n%20al%20trabajador%20desempleado."
+    },
+    "programa:pp-trabajo-6": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 53",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=53",
+      "quote": "POTENCIAREMOS LA FLEXIBILIDAD DEL HORARIO LABORAL Y UN BANCO DE HORAS, para que las empresas ofrezcan más flexibilidad a los trabajadores sin afectar ni a las horas trabajadas ni al salario.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=53:~:text=POTENCIAREMOS%20LA%20FLEXIBILIDAD%20DEL,trabajadas%20ni%20al%20salario."
+    },
+    "programa:pp-trabajo-7": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 32",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=32",
+      "quote": "REDUCIREMOS LOS COSTES LABORALES PARA LA CONTRATACIÓN en las provincias autorizadas por la Unión Europea por su escasa población –Soria, Cuenca y Teruel.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=32"
+    },
+    "programa:psoe-trabajo-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 26",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=26",
+      "quote": "Garantizaremos en el Estatuto de los trabajadores que el SMI se acompase al 60% del salario medio",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=26:~:text=Garantizaremos%20en%20el%20Estatuto,60%25%20del%20salario%20medio"
+    },
+    "programa:psoe-trabajo-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 21",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=21",
+      "quote": "No es momento de parar o volver atrás, de derogar las reformas en marcha y generar incertidumbre e inseguridad jurídica",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=21:~:text=No%20es%20momento%20de,incertidumbre%20e%20inseguridad%20jur%C3%ADdica"
+    },
+    "programa:psoe-trabajo-4": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 33",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=33",
+      "quote": "Pondremos en marcha un Plan Nacional para que las empresas ofrezcan una mejor conciliación mediante jornadas híbridas que combinen lo presencial con lo remoto, horarios más adaptables, y la posibilidad de concentrar en cuatro días su semana laboral",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=33:~:text=Pondremos%20en%20marcha%20un,d%C3%ADas%20su%20semana%20laboral"
+    },
+    "programa:psoe-trabajo-5": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 50",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=50",
+      "quote": "Continuaremos impulsando el proyecto piloto de reducción de jornada laboral para empresas industriales con medidas destinadas a la reducción de las jornadas laborales sin merma salarial.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=50:~:text=Continuaremos%20impulsando%20el%20proyecto,laborales%20sin%20merma%20salarial."
+    },
+    "programa:sumar-trabajo-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 7",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=7",
+      "quote": "En 2024 se establecerá por ley una jornada laboral máxima de 37 ,5 horas y se abrirá un proceso de diálogo social para seguir reduciendo la jornada hasta alcanzar las 32 horas semanales.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=7:~:text=En%202024%20se%20establecer%C3%A1,las%2032%20horas%20semanales."
+    },
+    "programa:sumar-trabajo-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 7",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=7",
+      "quote": "Subiremos el salario mínimo interprofesional por encima del IPC anual para mantener la ganancia de poder adquisitivo de las personas que lo cobran.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=7:~:text=Subiremos%20el%20salario%20m%C3%ADnimo,personas%20que%20lo%20cobran."
+    },
+    "programa:sumar-trabajo-4": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 27",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=27",
+      "quote": "Estableceremos garantías para las personas trabajadoras frente al despido mediante un sistema restaurativo y disuasorio",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=27:~:text=Estableceremos%20garant%C3%ADas%20para%20las,sistema%20restaurativo%20y%20disuasorio"
+    },
+    "programa:sumar-trabajo-9": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 27",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=27",
+      "quote": "no podrán adoptar medidas de despido colectivo, modificación sustancial de las condiciones de trabajo o inaplicación de condiciones de trabajo previstas en convenio",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=27:~:text=no%20podr%C3%A1n%20adoptar%20medidas,trabajo%20previstas%20en%20convenio"
+    },
+    "programa:vox-trabajo-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 24",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=24",
+      "quote": "Derogaremos la reforma laboral de Yolanda Díaz que ha maquillado las cifras de temporalidad sin adoptar medidas reales contra la precariedad",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=24:~:text=Derogaremos%20la%20reforma%20laboral,reales%20contra%20la%20precariedad"
+    },
+    "programa:vox-trabajo-10": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 24",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=24",
+      "quote": "Avanzaremos hacia un marco jurídico y laboral adaptado a las cada vez más comunes circunstancias de teletrabajo",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=24:~:text=Avanzaremos%20hacia%20un%20marco,comunes%20circunstancias%20de%20teletrabajo"
+    },
+    "programa:vox-trabajo-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 22",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=22",
+      "quote": "Impulsaremos la subida de todos los salarios , especialmente los más bajos.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=22:~:text=Impulsaremos%20la%20subida%20de,especialmente%20los%20m%C3%A1s%20bajos."
+    },
+    "programa:vox-trabajo-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 22",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=22",
+      "quote": "bonificando al 100% los nuevos empleos creados durante el primer año para cualquier edad, y al 50% en el segundo año",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=22:~:text=bonificando%20al%20100%25%20los,en%20el%20segundo%20a%C3%B1o"
+    }
+  },
+  "intro": {
+    "text": "Este tema trata de las condiciones laborales: la jornada máxima, la indemnización por despido improcedente, la reforma laboral, el salario mínimo y la carga de los autónomos con ingresos bajos. En el Congreso, PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron por reducir por ley la jornada a 35 horas semanales, y PP, Vox y Junts, en contra. En sus programas de 2023, ERC y BNG proponen derogar las reformas y recuperar la indemnización de 45 días por año, el PSOE mantener la reforma actual y Vox sustituirla por otra orientada a reducir cargas a las empresas.",
+    "summary": "Jornada laboral, despido, reforma laboral, salario mínimo y autónomos: cómo se posicionan los partidos en votaciones y programas."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "69709d30a03e40e7"
+}
