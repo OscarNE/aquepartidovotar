@@ -181,6 +181,15 @@ function shuffledQuiz(all: Question[], length: number): Question[] {
 // (answers at 15px, the site's floor for reading). The context is always folded into
 // the + on the topic's line, so every question looks the same.
 const FIT_STEPS = [1, 0.94]
+// Where the CSS gives the answers a fixed size and lets only the question shrink (tablets,
+// landing.css), it says how far with --fit-floor: the steps then go down to it.
+const fitSteps = (el: HTMLElement) => {
+  const floor = parseFloat(getComputedStyle(el).getPropertyValue('--fit-floor'))
+  if (!(floor < FIT_STEPS[FIT_STEPS.length - 1])) return FIT_STEPS
+  const steps: number[] = []
+  for (let scale = 1; scale > floor + 0.001; scale -= 0.05) steps.push(Math.round(scale * 100) / 100)
+  return [...steps, floor]
+}
 
 const ADVANCE_MS = 380
 
@@ -455,7 +464,7 @@ function useFit(key: string | undefined) {
     const fit = () => {
       delete el.dataset.overflow
       el.querySelector('.quiz-scroll')?.scrollTo(0, 0)
-      for (const scale of FIT_STEPS) {
+      for (const scale of fitSteps(el)) {
         el.style.setProperty('--fit', String(scale))
         if (fits()) return justifyWhereItReads(el)
       }

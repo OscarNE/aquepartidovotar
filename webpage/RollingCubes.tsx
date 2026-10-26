@@ -13,7 +13,7 @@ const CUBES = [
 ]
 
 // The space under the methodology, where party cubes roll by, each side a different
-// party, on a floor with the brand written on it. Pure CSS (landing.css); the only
+// party, on a bare floor. Pure CSS (landing.css); the only
 // measuring here is the floor's width, and from it how long each trip takes, so that a
 // cube moves one side per quarter turn and never slides.
 // Also called on the static pages (main.tsx), where the component is not hydrated.
@@ -41,7 +41,6 @@ export function RollingCubes() {
   return (
     <div className="rolling-cubes" aria-hidden="true">
       <div ref={ref} className="rolling-floor">
-        <p className="rolling-word"><img src="/logo-vota-mejor.svg" alt="" />Vota Mejor</p>
         {CUBES.map((cube, i) => (
           <div
             key={i}

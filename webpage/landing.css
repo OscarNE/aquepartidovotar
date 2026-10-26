@@ -826,8 +826,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .topic-list a span { display: grid; gap: 2px; }
 .topic-list small { color: var(--muted); font-size: 15px; font-weight: 400; }
 
-/* Under the methodology, party cubes roll by on a floor seen in perspective, with the
-   brand written on it, faintly (RollingCubes.tsx). Each lane crosses the floor; inside
+/* Under the methodology, party cubes roll by on a bare floor seen in perspective
+   (RollingCubes.tsx). Each lane crosses the floor; inside
    it the cube rises as it tips over an edge and comes down as it lands, once per quarter
    turn, while it turns about the axis that rolls it forward. --w (the floor's width) and
    --trip come from JS, so a cube moves one side per quarter turn and never slides. */
@@ -843,13 +843,6 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   transform-origin: 50% 100%; transform: rotateX(74deg); transform-style: preserve-3d;
   container-type: inline-size;
 }
-.rolling-word {
-  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: .25em; margin: 0;
-  color: color-mix(in srgb, var(--fg) 20%, var(--bg)); font-size: max(8cqw, 52px);
-  font-weight: 800; letter-spacing: -.05em; line-height: 1; white-space: nowrap; user-select: none;
-}
-/* The logo as faint as the words: drawn on the floor, not shown off. */
-.rolling-word img { width: 1.1em; height: 1.1em; filter: grayscale(1); opacity: .3; }
 .rolling-lane {
   --trip: 20s;
   position: absolute; left: 0; top: calc(var(--depth) * 100%);
@@ -1709,7 +1702,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   /* The footer, as wide as the header (its brand to its menu): it closes the page. */
   .site-footer { padding-inline: var(--page-x); }
   .method, .test-modes, .quiz-result { max-width: calc(var(--col) + 2 * var(--page-x)); margin-inline: auto; }
-  .quiz-question { max-width: calc(var(--col) + 2 * var(--quiz-x)); }
+  /* The test is read hard: its column wider than the pages' (8.5 units), still centred and inside the margins. */
+  .quiz-question { max-width: calc(max(var(--col), var(--hero-u) * 8.5) + 2 * var(--quiz-x)); }
 
   /* Landing, after the first screen: the texts fill the column. */
   .test-sources-lede { max-width: none; font-size: var(--t-lede); }
@@ -1851,10 +1845,44 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
     .test-modes .test-modes-switch { margin-top: calc(var(--hero-u) * .4); }
   }
 
-  /* The test: the question and the answers (still shrunk by --fit when they do not fit). */
-  .quiz-topic { font-size: var(--t-label); }
-  .quiz-copy h1 { font-size: calc(var(--hero-u) * .5 * var(--fit)); }
-  .landing .quiz-answer { font-size: calc(var(--t-body) * var(--fit)); }
+  /* The test in the test page's sizes, all in the unit: the topic like the period, the
+     question like the panel's title, the answers like the keys' texts, the arrows, the
+     count and the + in proportion. Reading the answers comes first: they keep their size
+     always; where a question would not fit, useFit (Quiz.tsx) takes the question and the
+     room around it smaller (--fit), down to 80 % (--fit-floor), never under 20px; only
+     then do the answers scroll. */
+  .quiz-question { --fit-floor: .8; } /* the questions' sizes stay close to each other */
+  .quiz-topic { font-size: max(12px, var(--hero-u) * .25); }
+  .quiz-copy h1 { margin-top: calc(var(--hero-u) * .25); font-size: max(20px, var(--hero-u) * .6 * var(--fit)); } /* a fixed gap: the question starts in the same place */
+  .landing .quiz-answer { padding: calc(var(--hero-u) * .25) calc(var(--hero-u) * .3); font-size: max(16px, var(--hero-u) * .36); }
+  .quiz-answers { gap: calc(var(--hero-u) * .2); }
+  .landing .quiz-nav button { width: max(52px, var(--hero-u) * 1.3); height: max(48px, var(--hero-u) * 1.15); border-radius: 14px; }
+  .quiz-nav svg { width: max(24px, var(--hero-u) * .55); height: max(24px, var(--hero-u) * .55); }
+  .quiz-nav { gap: calc(var(--hero-u) * .2); }
+  .quiz-count { min-width: calc(var(--hero-u) * 1.5); font-size: max(18px, var(--hero-u) * .42); }
+  .landing .quiz-context-open { width: max(30px, var(--hero-u) * .75); height: max(27px, var(--hero-u) * .68); border-radius: 10px; }
+  .quiz-context-open svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
+  /* The note by the + and the context's sheet in the same scale: the note at the
+     secondary size, the context at the answers' size, «Cerrar» like the page's buttons
+     and the sheet's × like the +. */
+  .quiz-context-hint { max-width: calc(var(--hero-u) * 4.2); padding: calc(var(--hero-u) * .18) calc(var(--hero-u) * .28); border-radius: 12px; font-size: max(14px, var(--hero-u) * .3); }
+  .quiz-context-sheet { gap: calc(var(--hero-u) * .35); padding: calc(var(--hero-u) * .45); border-radius: 14px; }
+  .quiz-context-sheet p { font-size: max(16px, var(--hero-u) * .36); }
+  .landing .quiz-context-done { min-height: max(44px, var(--hero-u) * .85); padding: 0 calc(var(--hero-u) * .45); border-radius: 14px; font-size: max(16px, var(--hero-u) * .33); }
+  .landing .quiz-context-sheet .quiz-context-close { width: calc(max(30px, var(--hero-u) * .75) - 3px); height: calc(max(27px, var(--hero-u) * .68) - 3px); }
+  .quiz-context-close svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
+  /* Composed like the other pages, the room between the parts in the unit. If a question
+     does not fit, it shrinks (--fit) and, if still needed, only the answers scroll. */
+  /* Nothing moves from one question to the next where it is read or pressed: the topic and
+     the question start at the page's room under the header (--page-top, as every page's
+     first title), the answers under them at the scale's gap, and the arrows, the count
+     and the + stay near the bottom (the auto margin above them takes what is left). */
+  .quiz-question { justify-content: flex-start; padding: var(--page-top) 0 11svh; }
+  @media (orientation: landscape) { .quiz-question { padding-bottom: 6svh; } } /* short: less room under them */
+  .quiz-question > .quiz-scroll { flex: 0 1 auto; }
+  .quiz-answers { margin-block: 0; padding-top: calc(var(--hero-u) * .55 * var(--fit)); }
+  .quiz-nav { margin-top: auto; padding-top: calc(var(--hero-u) * .6); }
+  .quiz-context-dock { position: relative; left: auto; bottom: auto; translate: none; align-self: center; margin-top: calc(var(--hero-u) * .25); }
 
   /* The result. */
   .quiz-result-eyebrow { font-size: var(--t-label); }
