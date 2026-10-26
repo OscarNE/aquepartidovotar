@@ -29,9 +29,11 @@ export function GatherSquares({ colors, settled, opening = false }: { colors: st
     // A good part of the middle of the screen without filling it: up to 210px wide, 55 %
     // of the width, or a fifth of the height (shorter phones, a smaller present), airy:
     // the gap is 45 % of a square.
-    const room = typeof window === 'undefined' ? 210 : Math.min(210, innerWidth * 0.55, (innerHeight * 0.2 * cols) / rows)
+    // --gather-k (landing.css) makes all of it larger where there is room (ordenador).
+    const k = typeof window === 'undefined' ? 1 : parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--gather-k')) || 1
+    const room = typeof window === 'undefined' ? 210 : Math.min(210 * k, innerWidth * 0.55, (innerHeight * 0.2 * k * cols) / rows)
     // Never bigger than the 20-question present's squares: a short test, a small present.
-    const size = Math.min(34, Math.floor(room / (cols + (cols - 1) * 0.45)))
+    const size = Math.min(34 * k, Math.floor(room / (cols + (cols - 1) * 0.45)))
     const gap = Math.round(size * 0.45)
     const width = cols * (size + gap) - gap
     const height = rows * (size + gap) - gap

@@ -811,6 +811,15 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         {DEBUG_TOOL && debugEnabled && <code className="debug-id">{question.id} · nivel {question.level ?? '—'}</code>}
       </div>
 
+      {/* On ordenador there is room: the context always in view under the question, with
+          its label (landing.css); the + and its sheet are the phone's and tablet's. */}
+      {question.context && (
+        <div className="quiz-context-inline" key={`context-${question.id}`}>
+          <p className="quiz-context-eyebrow">Contexto</p>
+          <p>{question.context}</p>
+        </div>
+      )}
+
       {DEBUG_TOOL && (
         <label className="quiz-debug-toggle">
           <input
