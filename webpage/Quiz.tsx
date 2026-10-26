@@ -618,7 +618,39 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
       removeEventListener('resize', fit)
       document.removeEventListener('toggle', fit, true)
     }
+  }, [finished])
+  const rankingRef = useRef<HTMLOListElement>(null)
+  // Unfolding the ranking only adds names there: only those are fitted again, not the
+  // review's hundreds.
+  useLayoutEffect(() => {
+    const list = rankingRef.current
+    if (finished && list) fitPartyNames(list)
   }, [finished, showAllResults])
+
+  // Unfolding or folding the ranking slides: the list's height goes from the old to the
+  // new one, and what is under it follows, instead of jumping (the new rows' own entrance
+  // is landing.css). Measured before the change (toggleRanking) and after it (here).
+  const rankingFrom = useRef<number | null>(null)
+  const toggleRanking = () => {
+    rankingFrom.current = rankingRef.current?.offsetHeight ?? null
+    setShowAllResults((value) => !value)
+  }
+  useLayoutEffect(() => {
+    const list = rankingRef.current
+    const from = rankingFrom.current
+    rankingFrom.current = null
+    if (!list || from === null || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const to = list.offsetHeight
+    if (from === to) return
+    list.style.height = `${from}px`
+    list.style.overflow = 'hidden'
+    list.getBoundingClientRect() // the old height drawn first, so the change transitions
+    list.style.transition = 'height .45s cubic-bezier(.25, .8, .25, 1)'
+    list.style.height = `${to}px`
+    const done = () => { list.style.removeProperty('height'); list.style.removeProperty('overflow'); list.style.removeProperty('transition') }
+    const timer = setTimeout(done, 480)
+    return () => { clearTimeout(timer); done() }
+  }, [showAllResults])
 
   const results = useMemo(
     () => (data ? calculateResults(data, questions, answers) : []),
@@ -720,6 +752,9 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         style={giftFrom.current ? { '--after-wall': '.8s' } as CSSProperties : undefined}
       >
         <ResultWall colors={wallColors} from={giftFrom.current} />
+        {/* The first screen's part: no box of its own on phones and desktops (display:
+            contents); on tablets it fills the screen, its content centred (landing.css). */}
+        <div className="quiz-result-first">
         {/* What the result is measured against, the test's own words. */}
         <p className="quiz-result-eyebrow" data-fit><span>{test === 'programas' ? 'Según sus programas electorales' : 'Según las votaciones del Congreso'}</span></p>
         <div className="quiz-result-head">
@@ -731,7 +766,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         </div>
         <p className="quiz-result-meta" data-fit><span>{standing}</span></p>
 
-        <ol className="quiz-ranking" aria-label="Afinidad con cada partido">
+        <ol ref={rankingRef} className="quiz-ranking" aria-label="Afinidad con cada partido">
           {visibleResults.map((party, index) => (
             <li key={party.id} style={{ '--i': index } as CSSProperties}>
               <i className="quiz-result-swatch" style={{ backgroundColor: party.color }} aria-hidden="true" />
@@ -745,7 +780,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         </ol>
 
         {results.length > 5 && (
-          <button className="quiz-result-more" type="button" onClick={() => setShowAllResults((value) => !value)}>
+          <button className="quiz-result-more" type="button" onClick={toggleRanking}>
             {showAllResults ? 'Ver solo los primeros' : `Ver los ${results.length} partidos`}<Arrow />
           </button>
         )}
@@ -766,6 +801,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         >
           ¿Por qué te ha salido {best?.shortName}?<Arrow />
         </button>
+        </div>
         {/* Why: each answer, what it added to each party and the original behind it. */}
         <ResultReview questions={questions} answers={answers} parties={results} sources={data.sources}>
           {/* At the foot of the band, right before the footer: the two ways on, as keys. */}

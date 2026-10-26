@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { memo, useEffect, useRef, useState, type ReactNode } from 'react'
 import type { Party, QuizAnswer } from './Quiz'
 import { PartyName } from './PartyName'
 import { ReviewCoach } from './ReviewCoach'
@@ -15,7 +15,10 @@ const signed = (effect: number) => (effect > 0 ? `+${effect}` : `−${-effect}`)
 // from each party (the ranking's order) and, under each party, the original it rests
 // on. Built from the evidence the pipeline releases with every answer.
 // `children`: what closes the band, at its foot (the result's last keys, Quiz.tsx).
-export function ResultReview({ questions, answers, parties, sources, children }: {
+// Drawn again only when its data changes: it is most of the result's page (some two
+// thousand elements), and redrawing it on every change above (unfolding the ranking)
+// held the screen ~140ms. Its children are not compared: they are the same keys each time.
+export const ResultReview = memo(function ResultReview({ questions, answers, parties, sources, children }: {
   questions: Question[]
   answers: Record<string, string>
   parties: Party[]
@@ -158,4 +161,5 @@ export function ResultReview({ questions, answers, parties, sources, children }:
       {children}
     </section>
   )
-}
+}, (before, after) => before.questions === after.questions && before.answers === after.answers
+  && before.parties === after.parties && before.sources === after.sources)

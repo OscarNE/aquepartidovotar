@@ -8,9 +8,8 @@ import { useEffect, useMemo, useState, type CSSProperties } from 'react'
 // Positions are computed here; the moves are CSS transitions (landing.css).
 // The squares set off one after another over this long, however many they are.
 const STAGGER_MS = 250
-// Their trip (landing.css), and the first frame drawn off the screen before it.
+// Their trip (landing.css).
 const TRIP_MS = 550
-const SET_OFF_MS = 40
 
 // `colors`: one per square, chosen once by the caller, so the present looks the same each
 // time. `settled`: already seen, it shows wrapped at once, only the wave running.
@@ -61,15 +60,22 @@ export function GatherSquares({ colors, settled, opening = false }: { colors: st
     return { squares, height, size, width }
   }, [count, colors])
 
+  // They set off once the screen, with them off it, has really been drawn (two frames),
+  // not after a fixed wait: on a slow device the first frame can take long, and a fixed
+  // wait would start the flight before it, its first steps lost (a jolt as it loads).
   useEffect(() => {
-    if (phase === 'swollen') return
-    const timers = [
-      setTimeout(() => setPhase('gathered'), SET_OFF_MS),
-      setTimeout(() => setPhase('swollen'), SET_OFF_MS + STAGGER_MS + TRIP_MS),
-    ]
-    return () => timers.forEach(clearTimeout)
-    // Once, as it comes.
-  }, []) // eslint-disable-line react-hooks/exhaustive-deps
+    if (phase !== 'scattered') return
+    let second = 0
+    const first = requestAnimationFrame(() => { second = requestAnimationFrame(() => setPhase('gathered')) })
+    return () => { cancelAnimationFrame(first); cancelAnimationFrame(second) }
+  }, [phase])
+  // Before the last one has quite landed (its trip eases out a long way): the bow and the
+  // trembling take over without a still moment between them.
+  useEffect(() => {
+    if (phase !== 'gathered') return
+    const timer = setTimeout(() => setPhase('swollen'), STAGGER_MS + TRIP_MS * 0.7)
+    return () => clearTimeout(timer)
+  }, [phase])
 
   return (
     <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px` } as CSSProperties} aria-hidden="true">
