@@ -832,7 +832,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
    turn, while it turns about the axis that rolls it forward. --w (the floor's width) and
    --trip come from JS, so a cube moves one side per quarter turn and never slides. */
 .rolling-cubes {
-  --w: 1400px;
+  --w: 1400px; --roll-k: 1;
   position: relative; height: clamp(220px, 34vw, 380px); margin-top: clamp(40px, 8vw, 96px);
   /* Clipped only at the sides, where the floor runs on: a cube at the back may rise above the band. */
   overflow-x: clip; overflow-y: visible;
@@ -844,7 +844,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   container-type: inline-size;
 }
 .rolling-lane {
-  --trip: 20s;
+  --trip: 20s; --s: calc(var(--size) * var(--roll-k)); /* its size, scaled (--roll-k) */
   position: absolute; left: 0; top: calc(var(--depth) * 100%);
   width: var(--s); height: var(--s);
   transform: translateX(calc(var(--at) * var(--w))); transform-style: preserve-3d;
@@ -1009,6 +1009,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .test-modes-start button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
 /* The mode's card inside the key: only on tablets (the tablet block, at the end). */
 .keycap-mode { display: none; }
+.test-modes-panel-title { display: none; } /* ordenador only (its block) */
 
 /* Buttons with softly rounded corners, like the test page's (trying it out). */
 .start-test-link, .test-source-start button { border-radius: 12px; }
@@ -1718,6 +1719,129 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .landing-method h2 { max-width: none; font-size: var(--t-display); }
   .landing-method p { max-width: none; font-size: var(--t-body); }
 
+  /* The test in the test page's sizes, all in the unit: the topic like the period, the
+     question like the panel's title, the answers like the keys' texts, the arrows, the
+     count and the + in proportion. Reading the answers comes first: they keep their size
+     always; where a question would not fit, useFit (Quiz.tsx) takes the question and the
+     room around it smaller (--fit), down to 80 % (--fit-floor), never under 20px; only
+     then do the answers scroll. */
+  .quiz-question { --fit-floor: .8; } /* the questions' sizes stay close to each other */
+  .quiz-topic { font-size: max(12px, var(--hero-u) * .25); }
+  .quiz-copy h1 { margin-top: calc(var(--hero-u) * .25); font-size: max(20px, var(--hero-u) * .6 * var(--fit)); } /* a fixed gap: the question starts in the same place */
+  .landing .quiz-answer { padding: calc(var(--hero-u) * .25) calc(var(--hero-u) * .3); font-size: max(16px, var(--hero-u) * .36); }
+  .quiz-answers { gap: calc(var(--hero-u) * .2); }
+  .landing .quiz-nav button { width: max(52px, var(--hero-u) * 1.3); height: max(48px, var(--hero-u) * 1.15); border-radius: 14px; }
+  .quiz-nav svg { width: max(24px, var(--hero-u) * .55); height: max(24px, var(--hero-u) * .55); }
+  .quiz-nav { gap: calc(var(--hero-u) * .2); }
+  .quiz-count { min-width: calc(var(--hero-u) * 1.5); font-size: max(18px, var(--hero-u) * .42); }
+  .landing .quiz-context-open { width: max(30px, var(--hero-u) * .75); height: max(27px, var(--hero-u) * .68); border-radius: 10px; }
+  .quiz-context-open svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
+  /* The note by the + and the context's sheet in the same scale: the note at the
+     secondary size, the context at the answers' size, «Cerrar» like the page's buttons
+     and the sheet's × like the +. */
+  .quiz-context-hint { max-width: calc(var(--hero-u) * 4.2); padding: calc(var(--hero-u) * .18) calc(var(--hero-u) * .28); border-radius: 12px; font-size: max(14px, var(--hero-u) * .3); }
+  .quiz-context-sheet { gap: calc(var(--hero-u) * .35); padding: calc(var(--hero-u) * .45); border-radius: 14px; }
+  .quiz-context-sheet p { font-size: max(16px, var(--hero-u) * .36); }
+  .landing .quiz-context-done { min-height: max(44px, var(--hero-u) * .85); padding: 0 calc(var(--hero-u) * .45); border-radius: 14px; font-size: max(16px, var(--hero-u) * .33); }
+  .landing .quiz-context-sheet .quiz-context-close { width: calc(max(30px, var(--hero-u) * .75) - 3px); height: calc(max(27px, var(--hero-u) * .68) - 3px); }
+  .quiz-context-close svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
+  /* Composed like the other pages, the room between the parts in the unit. If a question
+     does not fit, it shrinks (--fit) and, if still needed, only the answers scroll. */
+  /* Nothing moves from one question to the next where it is read or pressed: the topic and
+     the question start at the page's room under the header (--page-top, as every page's
+     first title), the answers under them at the scale's gap, and the arrows, the count
+     and the + stay near the bottom (the auto margin above them takes what is left). */
+  .quiz-question { justify-content: flex-start; padding: var(--page-top) 0 11svh; }
+  @media (orientation: landscape) { .quiz-question { padding-bottom: 6svh; } } /* short: less room under them */
+  .quiz-question > .quiz-scroll { flex: 0 1 auto; }
+  .quiz-answers { margin-block: 0; padding-top: calc(var(--hero-u) * .55 * var(--fit)); }
+  .quiz-nav { margin-top: auto; padding-top: calc(var(--hero-u) * .6); }
+  .quiz-context-dock { position: relative; left: auto; bottom: auto; translate: none; align-self: center; margin-top: calc(var(--hero-u) * .25); }
+
+  /* The result. */
+  .quiz-result-eyebrow { font-size: var(--t-label); }
+  .quiz-result-head h1 { font-size: calc(var(--hero-u) * .78); }
+  .quiz-result-score strong { font-size: calc(var(--hero-u) * .9); }
+  .quiz-result-score span, .quiz-result-meta, .quiz-result-note, .quiz-review-lede, .quiz-review-question span,
+  .quiz-review-number, .quiz-review-party, .quiz-review-parties b, .quiz-review-sources li, .quiz-review-none { font-size: var(--t-small); }
+  .quiz-ranking-name, .quiz-ranking b, .landing .quiz-result-more, .quiz-review-question strong { font-size: var(--t-body); }
+  .quiz-review h2 { font-size: var(--t-h2); }
+  .quiz-review-parties em, .quiz-review-sources small { font-size: var(--t-label); }
+
+  /* Methodology, sources, legal and topic pages. */
+  .method .method-kicker, .method .topic-stances-title { font-size: var(--t-label); }
+  .method h1 { font-size: var(--t-display); }
+  .method .method-lede { font-size: var(--t-lede); text-align: left; } /* justified, the narrow column leaves gaps */
+  .method h2 { font-size: var(--t-h2); }
+  .method h3 { font-size: var(--t-h3); }
+  .method .topic-question h3 { font-size: calc(var(--hero-u) * .36); }
+  .method p, .method li, .method-table, .method-facts, .method .topic-answers li, .method .topic-stances > li { font-size: var(--t-body); }
+  .method-table th { font-size: var(--t-h3); }
+  .method-sources small, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
+
+  /* Footer: the column, and its reading texts at the body size. */
+  /* The footer opens like any other section: the page's room above a section. */
+  .site-footer { padding-top: var(--section-top); }
+  .site-footer-about { max-width: none; }
+  /* Stacked as on phones even from 1000px wide: three columns do not fit in the column
+     (the contact cards broke the address and the e-mail). Undoes the desktop footer. */
+  .site-footer-main { grid-template-columns: none; gap: 40px; }
+  .site-footer-main > * { padding: 0; }
+  .site-footer-main > * + * { padding-top: 40px; border-top: 1px solid var(--line); border-left: 0; }
+  .site-footer-explore a:first-child { padding-top: 16px; }
+  .site-footer-bar { grid-template-columns: none; margin-top: 40px; border-bottom: 1px solid var(--line); }
+  .site-footer-fine { grid-template-columns: auto 1fr; padding-top: 28px; align-items: stretch; row-gap: 12px; }
+  /* The designer's picture as tall as the credit beside it, square: it adds no height of
+     its own to the row (height 0) and is stretched to the row the text sets. */
+  .site-footer-fine img { width: auto; height: 0; min-height: 100%; aspect-ratio: 1; }
+  .site-footer-fine > div { max-width: none; font-size: max(16px, var(--hero-u) * .33); align-self: start; } /* the credit, bigger */
+  /* «Diseño visual por encargo» on its own line, then the name with «— Cayi»: the line
+     break replaces the colon. The picture follows the two lines' height. */
+  .site-footer-fine strong::before { content: '\A'; white-space: pre; }
+  .site-footer-fine strong { white-space: nowrap; }
+  .site-footer-colon { display: none; }
+  /* The picture beside a block of the credit and, under it, the designer's links; the ©
+     under both, across. The author's box gives its two parts to the footer's grid. */
+  .site-footer-fine > .site-footer-author { display: contents; }
+  .site-footer-fine img { grid-area: 1 / 1 / 3 / 2; }
+  .site-footer-fine > div:not(.site-footer-author) { grid-area: 1 / 2; }
+  /* Spread out to the side margin: the first under the credit, the last at the edge. */
+  .site-footer-author nav { grid-area: 2 / 2; column-gap: 1.2em; justify-content: space-between; }
+  /* LinkedIn, GitHub and the e-mail on one line: the row is about 25 times its type, so
+     the type is the smaller of its size and what fits beside the picture (the footer's
+     width, a container, less ~140px for the picture and the gap). It may still wrap. */
+  .site-footer-fine { container-type: inline-size; }
+  .site-footer .site-footer-author nav { font-size: max(15px, min(max(17px, var(--hero-u) * .33), (100cqi - 140px) / 25.5)); }
+  .site-footer .site-footer-copy { grid-area: 3 / 1 / 4 / 3; }
+  .site-footer-about p { font-size: max(17px, var(--hero-u) * .33); }
+  /* The links and the contact cards a step bigger, their arrows and icons with the text
+     and the arrows in the text's colour: muted and small they hardly showed. */
+  .site-footer-explore a, .site-footer-contact li { font-size: max(18px, var(--hero-u) * .4); }
+  .site-footer-explore .arrow { width: 1em; height: 1em; color: var(--fg); }
+  .site-footer-contact li { gap: .8em; padding: .8em 1em; }
+  .site-footer-icon { width: 1.1em; height: 1.1em; }
+  /* The legal bar: its line centred. */
+  .site-footer-bar { justify-items: center; text-align: center; }
+  /* One column as wide as its line (never wider than the footer), centred, and the links
+     spread across that same width: they start and end where the line does. */
+  .site-footer-bar { grid-template-columns: fit-content(100%); justify-content: center; }
+  .site-footer-bar nav { justify-self: stretch; justify-content: space-between; }
+  /* Its titles and brand grow too, so they stay above the texts; the legal bar and the
+     designer's links at the texts' size, the © a step under. All a step over the pages' scale:
+     the footer's short lines read from further away. The credit keeps its own size. */
+  .site-footer h2, .site-footer-brand .brand { font-size: max(22px, var(--hero-u) * .42); }
+  .site-footer-bar, .site-footer-author nav { font-size: max(17px, var(--hero-u) * .33); line-height: 1.45; }
+  /* The ©, apart from the designer's links by a line, like the footer's other parts. */
+  .site-footer .site-footer-copy { justify-self: stretch; font-size: max(15px, var(--hero-u) * .28); margin-top: 20px; padding-top: 28px; border-top: 1px solid var(--line); }
+}
+
+/* The test page's first screen, the tablet's (a grey panel with the test's name, its
+   period and long keys carrying each mode) on tablets and on ordenador too; ordenador
+   then lays it out in two columns (its block, below). Drawn in --hero-u and the type
+   scale (--t-*), set in each one's block. */
+@media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait),
+  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse),
+  (min-width: 900px) and (orientation: landscape) and (not (pointer: coarse)) {
   /* The test page. */
   .test-modes h1 { font-size: var(--t-display); }
   /* The subtitle as big as the first screen's; the title and it a little wider than the
@@ -1845,121 +1969,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
     .test-modes .test-modes-switch { margin-top: calc(var(--hero-u) * .4); }
   }
 
-  /* The test in the test page's sizes, all in the unit: the topic like the period, the
-     question like the panel's title, the answers like the keys' texts, the arrows, the
-     count and the + in proportion. Reading the answers comes first: they keep their size
-     always; where a question would not fit, useFit (Quiz.tsx) takes the question and the
-     room around it smaller (--fit), down to 80 % (--fit-floor), never under 20px; only
-     then do the answers scroll. */
-  .quiz-question { --fit-floor: .8; } /* the questions' sizes stay close to each other */
-  .quiz-topic { font-size: max(12px, var(--hero-u) * .25); }
-  .quiz-copy h1 { margin-top: calc(var(--hero-u) * .25); font-size: max(20px, var(--hero-u) * .6 * var(--fit)); } /* a fixed gap: the question starts in the same place */
-  .landing .quiz-answer { padding: calc(var(--hero-u) * .25) calc(var(--hero-u) * .3); font-size: max(16px, var(--hero-u) * .36); }
-  .quiz-answers { gap: calc(var(--hero-u) * .2); }
-  .landing .quiz-nav button { width: max(52px, var(--hero-u) * 1.3); height: max(48px, var(--hero-u) * 1.15); border-radius: 14px; }
-  .quiz-nav svg { width: max(24px, var(--hero-u) * .55); height: max(24px, var(--hero-u) * .55); }
-  .quiz-nav { gap: calc(var(--hero-u) * .2); }
-  .quiz-count { min-width: calc(var(--hero-u) * 1.5); font-size: max(18px, var(--hero-u) * .42); }
-  .landing .quiz-context-open { width: max(30px, var(--hero-u) * .75); height: max(27px, var(--hero-u) * .68); border-radius: 10px; }
-  .quiz-context-open svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
-  /* The note by the + and the context's sheet in the same scale: the note at the
-     secondary size, the context at the answers' size, «Cerrar» like the page's buttons
-     and the sheet's × like the +. */
-  .quiz-context-hint { max-width: calc(var(--hero-u) * 4.2); padding: calc(var(--hero-u) * .18) calc(var(--hero-u) * .28); border-radius: 12px; font-size: max(14px, var(--hero-u) * .3); }
-  .quiz-context-sheet { gap: calc(var(--hero-u) * .35); padding: calc(var(--hero-u) * .45); border-radius: 14px; }
-  .quiz-context-sheet p { font-size: max(16px, var(--hero-u) * .36); }
-  .landing .quiz-context-done { min-height: max(44px, var(--hero-u) * .85); padding: 0 calc(var(--hero-u) * .45); border-radius: 14px; font-size: max(16px, var(--hero-u) * .33); }
-  .landing .quiz-context-sheet .quiz-context-close { width: calc(max(30px, var(--hero-u) * .75) - 3px); height: calc(max(27px, var(--hero-u) * .68) - 3px); }
-  .quiz-context-close svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
-  /* Composed like the other pages, the room between the parts in the unit. If a question
-     does not fit, it shrinks (--fit) and, if still needed, only the answers scroll. */
-  /* Nothing moves from one question to the next where it is read or pressed: the topic and
-     the question start at the page's room under the header (--page-top, as every page's
-     first title), the answers under them at the scale's gap, and the arrows, the count
-     and the + stay near the bottom (the auto margin above them takes what is left). */
-  .quiz-question { justify-content: flex-start; padding: var(--page-top) 0 11svh; }
-  @media (orientation: landscape) { .quiz-question { padding-bottom: 6svh; } } /* short: less room under them */
-  .quiz-question > .quiz-scroll { flex: 0 1 auto; }
-  .quiz-answers { margin-block: 0; padding-top: calc(var(--hero-u) * .55 * var(--fit)); }
-  .quiz-nav { margin-top: auto; padding-top: calc(var(--hero-u) * .6); }
-  .quiz-context-dock { position: relative; left: auto; bottom: auto; translate: none; align-self: center; margin-top: calc(var(--hero-u) * .25); }
-
-  /* The result. */
-  .quiz-result-eyebrow { font-size: var(--t-label); }
-  .quiz-result-head h1 { font-size: calc(var(--hero-u) * .78); }
-  .quiz-result-score strong { font-size: calc(var(--hero-u) * .9); }
-  .quiz-result-score span, .quiz-result-meta, .quiz-result-note, .quiz-review-lede, .quiz-review-question span,
-  .quiz-review-number, .quiz-review-party, .quiz-review-parties b, .quiz-review-sources li, .quiz-review-none { font-size: var(--t-small); }
-  .quiz-ranking-name, .quiz-ranking b, .landing .quiz-result-more, .quiz-review-question strong { font-size: var(--t-body); }
-  .quiz-review h2 { font-size: var(--t-h2); }
-  .quiz-review-parties em, .quiz-review-sources small { font-size: var(--t-label); }
-
-  /* Methodology, sources, legal and topic pages. */
-  .method .method-kicker, .method .topic-stances-title { font-size: var(--t-label); }
-  .method h1 { font-size: var(--t-display); }
-  .method .method-lede { font-size: var(--t-lede); text-align: left; } /* justified, the narrow column leaves gaps */
-  .method h2 { font-size: var(--t-h2); }
-  .method h3 { font-size: var(--t-h3); }
-  .method .topic-question h3 { font-size: calc(var(--hero-u) * .36); }
-  .method p, .method li, .method-table, .method-facts, .method .topic-answers li, .method .topic-stances > li { font-size: var(--t-body); }
-  .method-table th { font-size: var(--t-h3); }
-  .method-sources small, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
-
-  /* Footer: the column, and its reading texts at the body size. */
-  /* The footer opens like any other section: the page's room above a section. */
-  .site-footer { padding-top: var(--section-top); }
-  .site-footer-about { max-width: none; }
-  /* Stacked as on phones even from 1000px wide: three columns do not fit in the column
-     (the contact cards broke the address and the e-mail). Undoes the desktop footer. */
-  .site-footer-main { grid-template-columns: none; gap: 40px; }
-  .site-footer-main > * { padding: 0; }
-  .site-footer-main > * + * { padding-top: 40px; border-top: 1px solid var(--line); border-left: 0; }
-  .site-footer-explore a:first-child { padding-top: 16px; }
-  .site-footer-bar { grid-template-columns: none; margin-top: 40px; border-bottom: 1px solid var(--line); }
-  .site-footer-fine { grid-template-columns: auto 1fr; padding-top: 28px; align-items: stretch; row-gap: 12px; }
-  /* The designer's picture as tall as the credit beside it, square: it adds no height of
-     its own to the row (height 0) and is stretched to the row the text sets. */
-  .site-footer-fine img { width: auto; height: 0; min-height: 100%; aspect-ratio: 1; }
-  .site-footer-fine > div { max-width: none; font-size: max(16px, var(--hero-u) * .33); align-self: start; } /* the credit, bigger */
-  /* «Diseño visual por encargo» on its own line, then the name with «— Cayi»: the line
-     break replaces the colon. The picture follows the two lines' height. */
-  .site-footer-fine strong::before { content: '\A'; white-space: pre; }
-  .site-footer-fine strong { white-space: nowrap; }
-  .site-footer-colon { display: none; }
-  /* The picture beside a block of the credit and, under it, the designer's links; the ©
-     under both, across. The author's box gives its two parts to the footer's grid. */
-  .site-footer-fine > .site-footer-author { display: contents; }
-  .site-footer-fine img { grid-area: 1 / 1 / 3 / 2; }
-  .site-footer-fine > div:not(.site-footer-author) { grid-area: 1 / 2; }
-  /* Spread out to the side margin: the first under the credit, the last at the edge. */
-  .site-footer-author nav { grid-area: 2 / 2; column-gap: 1.2em; justify-content: space-between; }
-  /* LinkedIn, GitHub and the e-mail on one line: the row is about 25 times its type, so
-     the type is the smaller of its size and what fits beside the picture (the footer's
-     width, a container, less ~140px for the picture and the gap). It may still wrap. */
-  .site-footer-fine { container-type: inline-size; }
-  .site-footer .site-footer-author nav { font-size: max(15px, min(max(17px, var(--hero-u) * .33), (100cqi - 140px) / 25.5)); }
-  .site-footer .site-footer-copy { grid-area: 3 / 1 / 4 / 3; }
-  .site-footer-about p { font-size: max(17px, var(--hero-u) * .33); }
-  /* The links and the contact cards a step bigger, their arrows and icons with the text
-     and the arrows in the text's colour: muted and small they hardly showed. */
-  .site-footer-explore a, .site-footer-contact li { font-size: max(18px, var(--hero-u) * .4); }
-  .site-footer-explore .arrow { width: 1em; height: 1em; color: var(--fg); }
-  .site-footer-contact li { gap: .8em; padding: .8em 1em; }
-  .site-footer-icon { width: 1.1em; height: 1.1em; }
-  /* The legal bar: its line centred. */
-  .site-footer-bar { justify-items: center; text-align: center; }
-  /* One column as wide as its line (never wider than the footer), centred, and the links
-     spread across that same width: they start and end where the line does. */
-  .site-footer-bar { grid-template-columns: fit-content(100%); justify-content: center; }
-  .site-footer-bar nav { justify-self: stretch; justify-content: space-between; }
-  /* Its titles and brand grow too, so they stay above the texts; the legal bar and the
-     designer's links at the texts' size, the © a step under. All a step over the pages' scale:
-     the footer's short lines read from further away. The credit keeps its own size. */
-  .site-footer h2, .site-footer-brand .brand { font-size: max(22px, var(--hero-u) * .42); }
-  .site-footer-bar, .site-footer-author nav { font-size: max(17px, var(--hero-u) * .33); line-height: 1.45; }
-  /* The ©, apart from the designer's links by a line, like the footer's other parts. */
-  .site-footer .site-footer-copy { justify-self: stretch; font-size: max(15px, var(--hero-u) * .28); margin-top: 20px; padding-top: 28px; border-top: 1px solid var(--line); }
 }
+
 
 /* Justified with hyphens, the site's way with running text: the result's review and note,
    and the topic pages' questions, answers and sources (the method page's paragraphs
@@ -2000,3 +2011,108 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .landing .quiz-why:is(:active, [data-pressed]) { translate: 0 -3px; }
 .quiz-review-sources a, .topic-sources a { text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
 
+/* Ordenador: landscape screens with a mouse (from 900px wide; touch landscape screens
+   are the tablet's, above). Last in the file, like the tablet's block.
+   The first screen in two columns: the headline, large and left-aligned, with the button
+   under it; the cube, larger, on the other side. All of it held down by the height, so it
+   fits a laptop's browser window (1024×768, about 680px seen). The button lives with the
+   cube in the markup (.landing-visual): that box steps aside (display: contents) so the
+   grid can place them apart. */
+@media (min-width: 900px) and (orientation: landscape) and (not (pointer: coarse)) {
+  /* Wider side margins than the phone's and tablet's, for the whole page (the header's
+     brand and menu, and every block, follow --page-x). */
+  .landing { --page-x: clamp(104px, 13.5vw, 280px); }
+  /* The unit of the tablet's composition (its block), held down by the height. */
+  .landing { --hero-k: 1.07; --hero-u: min(var(--hero-k) * clamp(52px, 3vw + 36px, 64px), (100svh - 120px) / 13); }
+  .landing-hero {
+    display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); grid-template-areas: "copy cube" "cta cube";
+    grid-template-rows: auto auto; align-content: center; column-gap: clamp(32px, 5vw, 96px);
+    padding-bottom: 6svh; /* the sides: --page-x, as the header (copy under its brand) */
+  }
+  .landing-intro { grid-area: copy; align-self: end; justify-items: start; padding-top: 0; }
+  .landing-visual { display: contents; }
+  .landing-visual .cube-figure {
+    grid-area: cube; align-self: center; justify-self: center; padding: 0;
+    --s: min(110px, 6.9vw, 11svh);
+  }
+  .landing-cta { grid-area: cta; justify-self: start; align-self: start; margin-top: clamp(28px, 5svh, 48px); }
+  /* The headline, the question on one line, the subtitle under it (a little narrower
+     than the column: the cube keeps room). */
+  .landing-headline { width: 100%; }
+  .landing-intro .landing-headline .landing-kicker {
+    font-size: min(100cqw / 7.6, 10svh); text-align: left; margin-bottom: .3em;
+  }
+  .landing-intro .landing-headline .landing-title {
+    font-size: min(100cqw / 12.6, 5.8svh); max-width: 10.5em; margin-inline: 0; text-align: left; text-wrap: balance; /* «…está / más cerca…» */
+  }
+  /* Section 1 (the tests' band): on the page's margins, as the hero; its statement
+     smaller than the hero's question and the paragraph a reading size. */
+  .test-sources { padding-inline: var(--page-x); }
+  /* The statement on the page's left margin, in a block a little wider, left-aligned (justified,
+     even with hyphens, its few words per line leave holes); the stickers' frame
+     under it as wide (--lede-w, both). */
+  .test-sources { --lede-w: min(100%, clamp(520px, 42vw, 720px)); }
+  .test-sources-lede {
+    width: var(--lede-w); max-width: none; text-align: left; hyphens: manual;
+    font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25;
+  }
+  .test-sources-lede p:first-child { font-size: clamp(32px, 2.9vw, 50px); line-height: 1.1; text-align: left; }
+  .test-sources-lede p + p { margin-top: .9em; }
+  .test-sources[data-sorting] .sticker-cloud { width: var(--lede-w); }
+  /* The rolling cubes, larger (RollingCubes.tsx reads --roll-k to pace them). */
+  .rolling-cubes { --roll-k: 1.5; }
+
+  /* The test page: the tablet's panel (the block above), in two columns that fit the
+     screen whatever its size. On the left the title, the subtitle and «Otros tests»; on
+     the right the grey panel with the test's name, its period and the long keys. All
+     in --hero-u, held down by the height like the first screen. */
+  .test-page {
+    --t-display: calc(var(--hero-u) * 1.05); --t-sub: calc(var(--hero-u) * .6); --t-h2: calc(var(--hero-u) * .62);
+    --t-h3: calc(var(--hero-u) * .33); --t-body: max(16px, var(--hero-u) * .32);
+    --t-small: max(14px, var(--hero-u) * .27); --t-label: max(12px, var(--hero-u) * .22);
+  }
+  .test-page .test-modes {
+    --panel-pad: calc(var(--hero-u) * .75); --panel-pad-x: calc(var(--hero-u) * .65);
+    max-width: none; min-height: calc(100svh - var(--header-h) - var(--notice-h));
+    padding: calc(var(--hero-u) * .6) var(--page-x) 6svh;
+    grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto auto; /* the intro as wide as it needs, the panel the rest */
+    column-gap: clamp(48px, 7vw, 140px); align-content: center; align-items: center;
+  }
+  /* The intro, one block again (on tablets its parts go to the grid). */
+  /* Its top level with the panel's title, as the first screen's headline sits high by the cube. */
+  .test-modes hgroup { display: block; grid-area: 1 / 1 / 4 / 2; align-self: start; padding-top: calc(var(--panel-pad) * .6); text-align: left; margin: 0; }
+  .test-modes hgroup .test-modes-current {
+    --fit-current: 0; /* no fitting to the keys here (useCurrentLineFit) */
+    display: grid; justify-content: start; justify-items: start; margin-top: calc(var(--hero-u) * .7);
+  }
+  .test-modes h1, .test-modes hgroup > p:not(.test-modes-current) { margin-inline: 0; text-align: left; }
+  .test-modes h1 { font-size: var(--t-display); line-height: 1; }
+  .test-modes hgroup > p:not(.test-modes-current) { margin-top: calc(var(--hero-u) * .3); max-width: 13em; text-wrap: balance; }
+  /* The test's name heads the panel (its copy, .test-modes-panel-title); the intro keeps
+     only the way to the other test. */
+  .test-modes hgroup .test-modes-heading { display: none; }
+  .test-modes-panel-title { display: block; grid-area: 1 / 2; margin: 0 var(--panel-pad-x); padding-top: var(--panel-pad); }
+  .test-modes-panel-title .test-modes-heading {
+    grid-row: auto; justify-items: start; margin: 0; padding: 0; font-size: var(--t-h2); color: var(--fg);
+  }
+  /* As big as the first screen's «Realizar test político». */
+  .test-modes .test-modes-switch { grid-row: auto; justify-self: start; margin: 0; padding: .5em 1.1em; font-size: max(17px, var(--hero-u) * .44); }
+  /* The panel on the right: the period on top, the keys under it. */
+  /* Inside the page's margins (its right edge under the header's menu), the period and
+     the keys inset in it. */
+  .test-modes::before { grid-area: 1 / 2 / 4 / 3; align-self: stretch; margin: 0; }
+  .test-modes > .test-modes-source {
+    grid-area: 2 / 2; justify-self: start; margin: calc(var(--hero-u) * .2) var(--panel-pad-x) 0; font-size: var(--t-label);
+  }
+  .test-modes-start { grid-area: 3 / 2; margin: calc(var(--hero-u) * .5) var(--panel-pad-x) 0; }
+  /* Roomy keys: larger type, more room inside them and between them. */
+  .test-modes-start .keycap-mode { gap: .5em; font-size: var(--mode-fs, calc(var(--hero-u) * .38)); line-height: 1.35; }
+  .test-modes-start .keycap { column-gap: calc(var(--hero-u) * .45); padding: calc(var(--hero-u) * .42) calc(var(--hero-u) * .5); }
+  .test-modes-start { row-gap: calc(var(--hero-u) * .3); padding-bottom: var(--panel-pad); }
+  /* Each mode's text stays on low screens too (the tablet hides it under 700px high):
+     the two columns leave the room. */
+  .test-modes-start .keycap-mode span { display: block; text-align: left; } /* justified, its few words per line leave holes */
+  .test-modes-start .keycap strong { font-size: calc(var(--hero-u) * 1.15); }
+  .test-modes-start .keycap { font-size: max(16px, var(--hero-u) * .36); }
+
+}

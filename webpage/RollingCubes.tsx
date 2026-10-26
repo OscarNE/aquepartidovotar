@@ -17,11 +17,14 @@ const CUBES = [
 // measuring here is the floor's width, and from it how long each trip takes, so that a
 // cube moves one side per quarter turn and never slides.
 // Also called on the static pages (main.tsx), where the component is not hydrated.
+// The sizes are scaled by --roll-k (landing.css: larger on ordenador), here too.
 export function paceRollingFloor(floor: HTMLElement) {
   const width = floor.clientWidth
+  const scale = parseFloat(getComputedStyle(floor).getPropertyValue('--roll-k')) || 1
   floor.style.setProperty('--w', `${width}px`)
   for (const lane of floor.querySelectorAll<HTMLElement>('.rolling-lane')) {
-    const { size, turn } = CUBES[Number(lane.dataset.cube)]
+    const { turn } = CUBES[Number(lane.dataset.cube)]
+    const size = CUBES[Number(lane.dataset.cube)].size * scale
     lane.style.setProperty('--trip', `${((width + 3 * size) / size) * turn}s`)
   }
 }
@@ -46,7 +49,7 @@ export function RollingCubes() {
             key={i}
             className="rolling-lane"
             data-cube={i}
-            style={{ '--s': `${cube.size}px`, '--depth': cube.depth, '--turn': `${cube.turn}s`, '--at': cube.at } as CSSProperties}
+            style={{ '--size': `${cube.size}px`, '--depth': cube.depth, '--turn': `${cube.turn}s`, '--at': cube.at } as CSSProperties}
           >
             <i className="rolling-shadow" />
             <div className="rolling-lift">

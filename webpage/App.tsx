@@ -429,6 +429,15 @@ function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
             <button type="button" className="test-modes-switch" onClick={switchTest}><span>Otros tests</span><Arrow /></button>
           </p>
         </hgroup>
+        {/* The test's name again, as the panel's title, for ordenador's two columns
+            (landing.css): there the intro's own, above, is hidden and this one shown. */}
+        <p className="test-modes-panel-title">
+          <span className="test-modes-heading">
+            {TESTS.map((item) => (
+              <span key={item.id} data-current={item.id === test.id || undefined} aria-hidden={item.id !== test.id || undefined}>{item.heading}</span>
+            ))}
+          </span>
+        </p>
         <dl className="test-modes-info">
           {MODES.map((mode) => (
             <div key={mode.length}>
