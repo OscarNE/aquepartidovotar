@@ -2,9 +2,9 @@ import type { CSSProperties } from 'react'
 import { CUBE_PARTIES } from './Cube'
 
 // The methodology's figure: a block of three by three by three cubes, all of one plain
-// tone, one missing from its front; a piece with sides of every colour slides into the gap,
-// and as it fits every cube takes the colour of its side. Static (prerender.mjs): main.tsx plays it once the page is shown and
-// again on a click. Only where landing.css shows it (ordenador).
+// tone, one missing from its front; a piece with sides of every colour slides into the gap
+// (the block stays plain: in colour it would be the landing's cube). Static (prerender.mjs):
+// main.tsx plays it once the page is shown and again on a click. Only where landing.css shows it (ordenador).
 
 // Its sides' colours, in the order of a cube's sides (landing.css): front, back, right,
 // left, top, bottom.

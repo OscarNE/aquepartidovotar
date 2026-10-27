@@ -84,11 +84,10 @@ if (root) {
     }, { threshold: 1 })
     seen.observe(slots)
   }
-  // The methodology's figure (MergeCube.tsx): the piece slides in, the cubes take their
-  // sides' colours; again on a click. Shown done with reduced motion.
+  // The methodology's figure (MergeCube.tsx): the piece slides into its gap; again on a click. Shown done with reduced motion.
   for (const merge of document.querySelectorAll<HTMLElement>('.merge')) {
     let timers: number[] = []
-    const steps = ['in', 'fused']
+    const steps = ['in']
     const play = () => {
       timers.forEach(clearTimeout)
       merge.dataset.reset = ''
@@ -99,7 +98,7 @@ if (root) {
         for (const step of steps) merge.dataset[step] = ''
         return
       }
-      timers = [300, 1400].map((at, index) => window.setTimeout(() => { merge.dataset[steps[index]] = '' }, at))
+      timers = [300].map((at, index) => window.setTimeout(() => { merge.dataset[steps[index]] = '' }, at))
     }
     play()
     merge.addEventListener('click', play)

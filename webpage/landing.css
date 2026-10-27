@@ -98,7 +98,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 }
 
 /* Editorial controls: typography and spacing, without enclosing shapes. */
-.site-navigation nav a { border: 0; border-radius: 0; padding: 14px 0; font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: clamp(25px, 3.5vw, 42px); font-weight: 650; line-height: 1.15; letter-spacing: -.035em; }
+.site-navigation nav a { border: 0; border-radius: 0; padding: 14px 0; font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: clamp(20px, 1.2vw + 14px, 28px); font-weight: 650; line-height: 1.15; letter-spacing: -.035em; }
 .site-navigation nav small { font-family: Inter, Arial, sans-serif; font-size: 13px; font-weight: 500; }
 .header-actions .theme-toggle, .header-actions .site-navigation summary { border-radius: 0; }
 @media (hover: hover) {
@@ -108,7 +108,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 }
 
 /* Large, quiet sans-serif navigation, following the visual reference. */
-.site-navigation nav a { display: flex; align-items: baseline; gap: 10px; padding: 10px 0; color: var(--muted); }
+.site-navigation nav a { display: flex; align-items: baseline; gap: 10px; padding: 8px 0; color: var(--muted); }
 .site-navigation nav a[aria-current="page"] { color: var(--fg); }
 .site-navigation nav small { flex-shrink: 0; letter-spacing: 0; }
 @media (hover: hover) { .site-navigation nav a:hover { color: var(--fg); } }
@@ -2514,11 +2514,11 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
     grid-template-rows: minmax(4svh, 1fr) auto auto minmax(4svh, 1fr) auto; /* the two columns in the middle of the height, never against its edges */
   }
   .quiz-result-main, .quiz-result-side { display: flex; flex-direction: column; min-width: 0; }
-  .quiz-result-main { grid-area: 2 / 1; }
-  /* The ranking level with the winner's column; showing all the parties, it centres on its
-     own in the height (the spacers' rows too), a little up: only it moves (sliding,
-     Quiz.tsx), the winner's column stays. */
-  .quiz-result-side { grid-area: 2 / 2 / 4 / 3; align-self: start; }
+  .quiz-result-main { grid-area: 2 / 1; align-self: end; } /* with the share keys under it (start of row 3): the left column centred on the rows' boundary, the middle of what the ranking spans */
+  /* The ranking and the winner's column centred on each other; showing all the parties, it
+     centres on its own in the height (the spacers' rows too), a little up: only it moves
+     (sliding, Quiz.tsx), the winner's column stays. */
+  .quiz-result-side { grid-area: 2 / 2 / 4 / 3; align-self: center; } /* the two columns centred on each other, whichever is taller */
   .quiz-result-side:has(.quiz-ranking > li:nth-child(6)) { grid-area: 1 / 2 / 5 / 3; align-self: center; margin-bottom: 5svh; } /* centred, a little up (the room under it counts less) */
   .quiz-result-side .quiz-ranking { margin-top: 0; padding-top: 0; border-top: 0; } /* no rule: beside the winner, not under it */
   /* The ranking a step bigger, in the screen's unit: names, scores, bars, squares, the key. */
@@ -2645,7 +2645,30 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
      the left, the figure on the right), filling the screen, no further (type in --hero-u);
      the rest after it in a reading column in the middle, its bands still edge to edge. */
   .method:has(.method-share) { max-width: none; }
-  .method:has(.method-share) > :not(.method-hero, .rolling-cubes) { max-width: calc(68ch); margin-inline: auto; }
+  .method:has(.method-share) { --read: 40rem; }
+  .method:has(.method-share) > :not(.method-hero, .rolling-cubes) { max-width: var(--read); margin-inline: auto; }
+  /* After the first screen its sections take turns, dark then light, as the landing's: so the
+     last, right over the dark footer, is light (then «Hacer el test» and the cubes, light too).
+     The dark ones in the bands' colours (.inverted's, .method-band's), edge to edge. */
+  .method:has(.method-share) > section.method-step { margin-top: 0; padding: var(--band-top) 0; }
+  .landing[data-theme] .method:has(.method-share) > section.method-step:nth-of-type(odd) {
+    --bg: #161616; --fg: #fff; --muted: #9a9a9a; --line: #383838; --cube-body: var(--bg);
+    background: var(--bg); color: var(--fg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax);
+  }
+  .landing[data-theme="dark"] .method:has(.method-share) > section.method-step:nth-of-type(odd) { --bg: #000; --muted: #a3a3a3; --line: #333; }
+  /* Fuentes (the page with the votes' search): as the methodology's rest, its reading column
+     in the middle (its band still edge to edge), no label over its title, and the landing
+     sections' room above it (--band-top), not a page's narrow top. */
+  .method:has([data-filter="votes"]) { --read: 40rem; max-width: none; padding-top: var(--band-top); }
+  .method:has([data-filter="votes"]) > * { max-width: var(--read); margin-inline: auto; }
+  .method:has([data-filter="votes"]) > .method-kicker { display: none; }
+  /* The rolling cubes in its band, edge to edge of the screen (not cut at the column's). */
+  .method:has([data-filter="votes"]) .rolling-cubes { margin-inline: calc(50% - 50vw); }
+  /* Its lede as a subtitle, as the landing's sections' (.test-sources-lede). */
+  .method:has([data-filter="votes"]) > .method-lede { margin: .5em auto 0; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25; text-align: left; hyphens: manual; }
+  .method:has([data-filter="votes"]) > section { padding-top: var(--band-top); }
+  /* «Hacer el test», as wide as its words, on the column's left edge as the text above. */
+  .method:has(.method-share) > .landing-method-link { display: flex; width: fit-content; margin-left: max(0px, (100% - var(--read)) / 2); }
   .method-hero {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(48px, 6vw, 120px);
     grid-template-rows: auto auto auto; align-content: center;
@@ -2672,7 +2695,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
     position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
     background: var(--cube-body); backface-visibility: hidden;
   }
-  .merge-bit > span::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--plain); transition: background-color .6s ease; }
+  .merge-bit > span::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--plain); }
   .merge-bit > span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
   .merge-bit > span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
   .merge-bit > span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
@@ -2682,8 +2705,8 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   /* The piece, out on the right until it slides in (data-in, main.tsx); its sides in colour. */
   .merge-piece { transform: translate3d(calc((var(--x) + 2.6) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); transition: transform .9s cubic-bezier(.3, .1, .2, 1); }
   .merge[data-in] .merge-piece { transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); }
-  .merge-piece > span::after, .merge[data-fused] .merge-bit > span::after { background: var(--side); }
-  .merge[data-reset] .merge-piece, .merge[data-reset] .merge-bit > span::after { transition: none; }
+  .merge-piece > span::after { background: var(--side); }
+  .merge[data-reset] .merge-piece { transition: none; }
 
   /* A topic page (Topics.tsx): the page's whole width, in two columns like the result's
      answers. Its head in the left column: the name, the date, what it rests on and the lede
