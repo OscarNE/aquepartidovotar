@@ -1982,7 +1982,13 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
     .test-modes { --tm-gap: min(var(--hero-u) * .8, 2svh); }
     .test-modes .test-modes-switch { margin-top: calc(var(--hero-u) * .4); }
   }
+}
 
+/* Tablets only (the tablet's block's query): the test, the gift, the result and the
+   review in the tablet's scale. Apart from the block above, shared with ordenador, which
+   lays these screens out its own way (its block, at the end). */
+@media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait),
+  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse) {
   /* The result's first screen fills the screen under the header, always: its content
      centred (a little above, like every page), and «Tus respuestas» starts at its edge. */
   .quiz-result-first {
