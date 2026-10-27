@@ -14,7 +14,7 @@
   "author": "Oscar y Anton",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "pnpm build && vite",
     "build": "pnpm run validate:data && tsc --noEmit && vite build && node scripts/prerender.mjs",
     "validate:data": "node scripts/validate-quiz-data.mjs",
     "typecheck": "tsc --noEmit",
