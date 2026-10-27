@@ -101,10 +101,10 @@ const AlertIcon = () => (
   <svg className="site-footer-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7.5v5.5M12 16v.5" /></svg>
 )
 
-// Static pages are generated into dist/ at build time: the dev server serves them from
-// there, the published site from the root. Their addresses are clean (/metodologia/):
-// CloudFront serves each folder's index.html (infra/lib/clean-urls.ts).
-export const pageHref = (href: string) => href.replace('/dist/', !import.meta.env.SSR && import.meta.env.DEV ? '/dist/' : '/')
+// A static page's address, the same on the dev server (vite.config.js renders it there) and
+// the published site (built into dist/, served by CloudFront: infra/lib/clean-urls.ts).
+// The hrefs say /dist/… for where the build writes them; the address drops it.
+export const pageHref = (href: string) => href.replace('/dist/', '/')
 
 // `current` is the href of the page being shown, marked as such in the menu.
 export function Navigation({ current }: { current: string }) {

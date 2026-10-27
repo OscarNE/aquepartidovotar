@@ -207,7 +207,8 @@ claro y gris oscuro con el oscuro; nunca blanco.
 - **Rutas limpias.** `/metodologia/`, `/temas/vivienda/`, `/test/`… sin `index.html`
   (aprobado por el responsable del proyecto): CloudFront las sirve con una función de
   reescritura (`infra/lib/clean-urls.ts`) y redirige (301) las antiguas con `index.html`.
-  Los enlaces usan `pageHref` (`/dist/…/` en desarrollo, `/…/` en producción).
+  Las mismas direcciones en desarrollo: el servidor de Vite genera cada página estática
+  al pedirla, con el código y los datos actuales (`vite.config.js`), sin leer `dist/`.
 - **Páginas de tema: preparadas; en la v0.1, solo Vivienda e Inmigración en el menú.** Ver la sección «Páginas de tema»
   al final de este documento.
 - **Revisión de respuestas en el resultado (hecha).** «Tus respuestas, una a una»
@@ -246,8 +247,8 @@ y `<elección>/temas/<tema>.json` (formato en `public/data/README.md`, «Topic p
 `renderTopicPages()` (`webpage/prerender.tsx`) escribe:
 
 - `/temas/<tema>/` para la elección vigente y `/<elección>/temas/<tema>/` como archivo,
-  con canónica a la primera; y el índice `/temas/`. En desarrollo:
-  `/dist/temas/vivienda/index.html`.
+  con canónica a la primera; y el índice `/temas/`. En desarrollo, las mismas
+  direcciones (`/temas/vivienda/`), generadas al pedirlas.
 - Cada página: «Tema», el nombre, la entradilla de la pipeline (`intro.text`, escrita
   por Opus y adoptada) o, si no hay, la descripción; debajo, en qué se basa y la fecha
   de actualización. Después, por test (primero votaciones, luego programas) cada

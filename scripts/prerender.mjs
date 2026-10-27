@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { createServer } from 'vite'
+import { headThemeOf, pageDocument } from './page-document.mjs'
 
 // Use Vite's TSX/CSS transforms to render the same component as the browser.
 // No server is required in production: the result ships in dist/index.html.
@@ -50,33 +51,20 @@ try {
   const styles = (template.match(/<link rel="stylesheet"[^>]*>/g) ?? []).map((link) => link.replace('href="/assets/', 'href="../assets/'))
   assert.ok(styles.length, 'Expected the stylesheet link in the template')
   // The theme the visitor chose on the landing (or their system's), applied before the
-  // page is painted, so a static page is never white with the dark theme.
-  // The page's background from the head (the template's own snippet, index.html), the
-  // page's root once it is parsed.
-  const HEAD_THEME = template.match(/<style>html\[data-theme="dark"\][\s\S]*?<\/script>/)?.[0]
-  assert.ok(HEAD_THEME, 'Expected the theme snippet in the template head')
-  // The root's theme from its very first child, before anything inside it is parsed
-  // (these pages are not hydrated, so the extra script costs nothing).
-  const THEME = `<script>document.currentScript.parentElement.dataset.theme=document.documentElement.dataset.theme||'light'</script>`
-  const withTheme = (markup) => markup.replace(/<div class="landing[^"]*"[^>]*>/, (open) => open + THEME)
+  // page is painted, so a static page is never white with the dark theme (page-document.mjs).
+  const headTheme = headThemeOf(template)
   // Topic pages (from the pipeline's release): indexable only where the data says so,
   // with their canonical. The stylesheet's path goes up as many folders as they are deep.
   // The app's module script, for the pages that need it (a topic page's tests).
   const SCRIPT = template.match(/<script type="module"[^>]*><\/script>/)?.[0]
   assert.ok(SCRIPT, 'Expected the app script in the template')
-  const escape = (text) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
   for (const page of [...await renderPages(), ...await renderTopicPages()]) {
     assert.equal((page.markup.match(/<h1[\s>]/g) ?? []).length, 1, `Expected one h1 in ${page.dir}`)
     await mkdir(`dist/${page.dir}`, { recursive: true })
     const up = '../'.repeat(page.dir.split('/').length)
-    await writeFile(`dist/${page.dir}/index.html`, `<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="${page.indexable ? 'index, follow' : 'noindex, nofollow'}"><title>${escape(page.title)} | ¿A qué partido votar?</title>
-<meta name="description" content="${escape(page.description)}">${page.canonical ? `\n<link rel="canonical" href="${page.canonical}">` : ''}
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta name="theme-color" content="#ffffff">
-${HEAD_THEME}
-${styles.map((link) => link.replace('href="../assets/', `href="${up}assets/`)).join('\n')}${page.script ? `\n${SCRIPT.replace('src="/assets/', `src="${up}assets/`)}` : ''}</head><body>${withTheme(page.markup)}</body></html>`)
+    const assets = styles.map((link) => link.replace('href="../assets/', `href="${up}assets/`)).join('\n')
+      + (page.script ? `\n${SCRIPT.replace('src="/assets/', `src="${up}assets/`)}` : '')
+    await writeFile(`dist/${page.dir}/index.html`, pageDocument(page, { headTheme, assets }))
   }
   // The legal data are placeholders until someone fills them in: say so on every build.
   const { LEGAL, PLACEHOLDER } = await server.ssrLoadModule('/webpage/legal.ts')
