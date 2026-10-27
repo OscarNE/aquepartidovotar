@@ -58,7 +58,7 @@
   }
   .keycap strong { grid-area: 1 / 1; justify-self: center; }
   /* Up to a step over the text size (what helps choose), but never more than two lines for either key:
-     useModeTextFit (App.tsx) sets --mode-fs smaller when one would pass them. */
+     useModeTextFit (TestPage.tsx) sets --mode-fs smaller when one would pass them. */
   .keycap-mode { grid-area: 1 / 2 / 3 / 3; display: grid; gap: .6em; font-size: var(--mode-fs, calc(var(--hero-u) * .36)); font-weight: 400; line-height: 1.4; }
   .keycap-mode span { text-align: justify; hyphens: auto; } /* justified, like the site's other texts */
   .keycap-mode b { font-weight: 700; white-space: nowrap; }
@@ -91,7 +91,7 @@
   }
   .test-modes > .test-modes-source {
     grid-row: 4; justify-self: center; inset: auto; margin-top: calc(var(--hero-u) * .3); font-size: max(12px, var(--hero-u) * .25); /* none of the phone's anchoring to the bottom */
-    /* As wide as the keys: useCurrentLineFit (App.tsx) scales its type, letters at their usual spacing. */
+    /* As wide as the keys: useCurrentLineFit (TestPage.tsx) scales its type, letters at their usual spacing. */
   }
   .test-modes-start { grid-row: 5; margin-top: calc(var(--hero-u) * .75); padding: 0 0 var(--panel-pad); background: none; }
   .test-modes::before {

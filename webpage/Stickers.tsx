@@ -39,7 +39,7 @@ const randomSpot = (): Spot => ({
 })
 
 // The room under the statement where the stickers of every test float about, mixed up,
-// fading in after the statement (data-reveal, see useReveal in App.tsx),
+// fading in after the statement (data-reveal, see useReveal in Landing.tsx),
 // with one more of each colour that stays there for good, so the room never empties.
 // As the tests scroll in they show up folded (title only); then their stickers fly home
 // to their rows, one after another, at a fixed pace that no longer depends on the

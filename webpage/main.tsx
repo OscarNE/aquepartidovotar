@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
-import { App, followHeaderHidden, themeLabel } from './App'
+import { App } from './App'
+import { followHeaderHidden, themeLabel } from './SiteChrome'
 import { fitWidth } from './fitWidth'
 import { LANGUAGES, storeLanguage, storedLanguage, type LanguageCode } from './language'
 import { paceRollingFloor } from './RollingCubes'
@@ -37,7 +38,7 @@ if (root) {
   // The header hides while scrolling down, as on the landing (SiteHeader).
   const header = document.querySelector<HTMLElement>('.landing-header')
   if (header) followHeaderHidden((hidden) => header.toggleAttribute('data-hidden', hidden))
-  // The theme switch (StaticThemeToggle): as on the landing (App.tsx, useTheme), the
+  // The theme switch (StaticThemeToggle): as on the landing (SiteChrome.tsx, useTheme), the
   // choice remembered, the page and the browser's bar in the other theme, cross-faded.
   for (const toggle of document.querySelectorAll<HTMLElement>('[data-theme-toggle]')) {
     const page = toggle.closest<HTMLElement>('.landing')

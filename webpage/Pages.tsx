@@ -1,6 +1,6 @@
 import { Arrow } from './Arrow'
 import type { ReactNode } from 'react'
-import { ElectionNotice, SiteFooter, SiteHeader } from './App'
+import { ElectionNotice, SiteFooter, SiteHeader } from './SiteChrome'
 import { LEGAL } from './legal'
 import { RollingCubes } from './RollingCubes'
 

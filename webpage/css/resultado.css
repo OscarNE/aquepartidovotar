@@ -271,7 +271,7 @@
 }
 @keyframes result-bar { from { transform: scaleX(0); } }
 @keyframes rank-unfold { from { opacity: 0; transform: translateY(-10px); } }
-/* The wall of party colours over the result (ResultWall in Quiz.tsx, drawn on a canvas,
+/* The wall of party colours over the result (ResultWall.tsx, drawn on a canvas,
    each tile the page's colour with a rounded square inside): coming from the
    end screen it bursts out of the present's squares first; then it crumbles corner to
    corner, each square shrinking, turning and dropping away. The result's own entrance

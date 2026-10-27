@@ -1,4 +1,4 @@
-/* The landing (Landing in App.tsx): its first screen, the two tests, the way to the method. */
+/* The landing (Landing.tsx): its first screen, the two tests, the way to the method. */
 
 /* Asymmetric editorial introduction, with the supporting copy beside the headline. */
 .landing-intro {
@@ -333,7 +333,7 @@
   .landing-headline > :nth-child(2) { animation-delay: .45s; }
   .landing-cta { animation-delay: .8s; }
   /* The test page: the title and what goes with it, then the keys, both together in the
-     middle of the screen (--meet-*, useMeetIntro in App.tsx); then they part, to their
+     middle of the screen (--meet-*, useMeetIntro in TestPage.tsx); then they part, to their
      places, and the modes appear in the blank left between them; the line last. Paused
      until the distances are measured. */
   .test-modes hgroup > *, .test-modes > :not(hgroup) { animation: landing-in .8s cubic-bezier(.2, .6, .2, 1) both; }
@@ -368,7 +368,7 @@
 @keyframes item-in-a { from { opacity: 0; transform: translateY(24px); } }
 @keyframes item-in-b { from { opacity: 0; transform: translateY(24px); } }
 
-/* Fading in as they come on screen (data-reveal; useReveal in App.tsx), one after
+/* Fading in as they come on screen (data-reveal; useReveal in Landing.tsx), one after
    another within each section. */
 .landing[data-reveals] [data-reveal] { transition: opacity .8s ease, transform .8s ease; }
 .landing[data-reveals] [data-reveal]:not([data-shown]) { opacity: 0; transform: translateY(24px); }

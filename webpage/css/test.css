@@ -1,7 +1,7 @@
-/* The test page (TestPage in App.tsx), the questions (Quiz.tsx) and the stop before
+/* The test page (TestPage.tsx), the questions (Quiz.tsx) and the stop before
    the result, with its present (GatherSquares.tsx). */
 
-/* The test page (TestPage in App.tsx). Mobile first: the page fills the screen; title
+/* The test page (TestPage.tsx). Mobile first: the page fills the screen; title
    and what each length is up top, the two buttons side by side at the bottom, where the
    thumb reaches. The page's own background: white with the light theme. */
 .test-modes {
@@ -440,7 +440,7 @@
   .gather[data-settled] i::before, .gather[data-settled] .gather-bow { animation: none; }
 }
 /* Opening (Ver mi resultado): the bow flies up and away, the squares swell a moment;
-   the result's wall then bursts out of them (ResultWall in Quiz.tsx). */
+   the result's wall then bursts out of them (ResultWall.tsx). */
 @media (prefers-reduced-motion: no-preference) {
   .gather[data-opening] .gather-bow { animation: bow-off .22s cubic-bezier(.5, 0, .8, .5) both; }
   .gather[data-opening] i { animation: none; }

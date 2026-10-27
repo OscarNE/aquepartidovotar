@@ -1,7 +1,7 @@
 import { Arrow } from './Arrow'
 import { FallingBlocks } from './FallingBlocks'
 import { TopicFigure } from './TopicFigure'
-import { pageHref } from './App'
+import { pageHref } from './SiteChrome'
 import { InfoPage } from './Pages'
 import { TESTS as QUIZ_TESTS } from './Quiz'
 import { longDate as date, type Source } from './SourceNote'
@@ -38,7 +38,7 @@ const TESTS = ['votaciones', 'programas'] as const
 // then, change it with them when the 29N manifestos come in.
 const BASIS = 'Programas de las generales de 2023 y votaciones del Congreso de la XV legislatura (2023–2026)'
 
-// The topics already reviewed and open (the same two as the menu, NAV_ITEMS in App.tsx);
+// The topics already reviewed and open (the same two as the menu, NAV_ITEMS in SiteChrome.tsx);
 // the rest show as coming.
 const READY = ['vivienda', 'inmigracion']
 
