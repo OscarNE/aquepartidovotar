@@ -63,7 +63,7 @@ const SCALE: [string, number, string][] = [
 // calculateResults in Quiz.tsx): no claims of verification, authorship or review dates.
 export function Methodology({ votaciones, programas }: { votaciones: TestStats; programas: TestStats }) {
   return (
-    <InfoPage path="/dist/metodologia/index.html">
+    <InfoPage path="/dist/metodologia/">
       <p className="method-kicker">Metodología</p>
       {/* On one line, as wide as the column (data-fit, fitted in main.tsx). */}
       <h1 data-fit><span>¿Cómo funciona el test?</span></h1>

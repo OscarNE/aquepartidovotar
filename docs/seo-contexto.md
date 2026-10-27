@@ -22,8 +22,9 @@ corresponde a la persona titular del proyecto y a quien lleve lo legal:
    debe coincidir.
 3. **Nada de recoger respuestas** (estadísticas, envío de datos): son opiniones
    políticas, categoría especial (ver `docs/proteccion-datos.md`). Hoy no se envía nada.
-4. **Servidor de producción**: rutas limpias (`/temas/vivienda/` → `index.html`) y 404
-   en CloudFront; los enlaces de la web llevan `index.html`, así que no se rompen.
+4. **Servidor de producción**: rutas limpias hechas (`infra/lib/clean-urls.ts`, una
+   CloudFront Function: `/temas/vivienda/` sirve su `index.html`, y `…/index.html` o la
+   carpeta sin barra redirigen, 301, a la dirección limpia). Falta la página 404.
 5. **Indexación**: todas las páginas salvo la portada llevan `noindex`; no hay
    sitemap. Quitarlo página a página cuando se revisen (ver «Páginas de tema»).
 
@@ -88,8 +89,8 @@ ese fichero si se publica todo dist. No se ha desplegado durante este trabajo.
   proponer una extensión del contrato de release, siguiendo las reglas del pipeline.
 - Confirmar dominio, DNS, certificado y redirecciones: el stack revisado solo declara
   dominio CloudFront, mientras los metadatos usan aquepartidovotar.es.
-- Las rutas limpias requieren reescritura en CloudFront y tratamiento de 404.
-  `defaultRootObject` solo resuelve la raíz; el boceto usa su ruta explícita HTML.
+- Rutas limpias: hechas con una CloudFront Function (`infra/lib/clean-urls.ts`); falta el
+  tratamiento de 404. Se activan al desplegar el stack del frontend.
 - Aún no hay sitemap multipágina, páginas informativas finales, datos estructurados,
   integración Search Console ni medición de Core Web Vitals como parte de esta fase.
 
@@ -203,9 +204,10 @@ claro y gris oscuro con el oscuro; nunca blanco.
   portada, prerenderizado como `TestPage` (`render('test')` en prerender.mjs); `main.tsx`
   elige la página por la ruta. Allí se elige test y longitud y el test se hace en la misma
   página. En desarrollo la sirve el fallback de Vite a `index.html`.
-- **Rutas limpias.** `/metodologia/` etc. necesitan reescritura en CloudFront a
-  `index.html` (`defaultRootObject` solo resuelve la raíz). Los enlaces usan `pageHref`
-  (`/dist/…` en desarrollo, `/…` en producción).
+- **Rutas limpias.** `/metodologia/`, `/temas/vivienda/`, `/test/`… sin `index.html`
+  (aprobado por el responsable del proyecto): CloudFront las sirve con una función de
+  reescritura (`infra/lib/clean-urls.ts`) y redirige (301) las antiguas con `index.html`.
+  Los enlaces usan `pageHref` (`/dist/…/` en desarrollo, `/…/` en producción).
 - **Páginas de tema: preparadas; en la v0.1, solo Vivienda e Inmigración en el menú.** Ver la sección «Páginas de tema»
   al final de este documento.
 - **Revisión de respuestas en el resultado (hecha).** «Tus respuestas, una a una»
@@ -272,7 +274,7 @@ para esas elecciones. Ahora dice en qué se basa (constante `BASIS` en `Topics.t
    iteración visual que el test (tamaños, modo oscuro y tablet sin revisar a fondo).
 4. **Indexación**: volver a `indexable: data.indexable && current` en `prerender.tsx`
    (hoy `false` a la fuerza), añadir un sitemap y datos estructurados.
-5. **Rutas limpias** en CloudFront (`/temas/vivienda/` → `index.html`) y 404.
+5. **Rutas limpias**: hechas (`infra/lib/clean-urls.ts`); falta la página 404.
 6. **Enlazar el índice y el resto**: en `NAV_ITEMS` (`App.tsx`) está comentado cómo; y desde el
    resultado del test, donde encajan («¿Quieres ver este tema entero?»).
 

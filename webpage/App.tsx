@@ -20,13 +20,13 @@ export function Brand() {
 
 const NAV_ITEMS = [
   ['Inicio', '/'],
-  ['Test político', '/test/index.html'],
+  ['Test político', '/test/'],
   // Two topic pages (Topics.tsx) by name. Their index is left out for the v0.1, not
-  // finished; to bring it back: ['Temas', '/dist/temas/index.html'].
-  ['Vivienda', '/dist/temas/vivienda/index.html'],
-  ['Inmigración', '/dist/temas/inmigracion/index.html'],
-  ['Metodología', '/dist/metodologia/index.html'],
-  ['Fuentes', '/dist/fuentes/index.html'],
+  // finished; to bring it back: ['Temas', '/dist/temas/'].
+  ['Vivienda', '/dist/temas/vivienda/'],
+  ['Inmigración', '/dist/temas/inmigracion/'],
+  ['Metodología', '/dist/metodologia/'],
+  ['Fuentes', '/dist/fuentes/'],
 ] as const
 
 
@@ -56,7 +56,7 @@ export function SiteFooter() {
           <h2>Contacto</h2>
           <ul>
             <li><MailIcon /><a href={`mailto:${SUPPORT.email}`}>{SUPPORT.email}</a></li>
-            <li><AlertIcon /><a href={pageHref('/dist/contacto/index.html')}>Avísanos de un error en los datos</a></li>
+            <li><AlertIcon /><a href={pageHref('/dist/contacto/')}>Avísanos de un error en los datos</a></li>
           </ul>
         </div>
       </div>
@@ -64,10 +64,10 @@ export function SiteFooter() {
       <div className="site-footer-bar">
         <p><strong>Vota Mejor</strong> · Proyecto independiente de información política.</p>
         <nav aria-label="Información legal">
-          <a href={pageHref('/dist/aviso-legal/index.html')}>Aviso legal</a>
-          <a href={pageHref('/dist/privacidad/index.html')}>Privacidad</a>
-          <a href={pageHref('/dist/cookies/index.html')}>Cookies</a>
-          <a href={pageHref('/dist/contacto/index.html')}>Contacto</a>
+          <a href={pageHref('/dist/aviso-legal/')}>Aviso legal</a>
+          <a href={pageHref('/dist/privacidad/')}>Privacidad</a>
+          <a href={pageHref('/dist/cookies/')}>Cookies</a>
+          <a href={pageHref('/dist/contacto/')}>Contacto</a>
         </nav>
       </div>
 
@@ -102,7 +102,8 @@ const AlertIcon = () => (
 )
 
 // Static pages are generated into dist/ at build time: the dev server serves them from
-// there, the published site from the root.
+// there, the published site from the root. Their addresses are clean (/metodologia/):
+// CloudFront serves each folder's index.html (infra/lib/clean-urls.ts).
 export const pageHref = (href: string) => href.replace('/dist/', !import.meta.env.SSR && import.meta.env.DEV ? '/dist/' : '/')
 
 // `current` is the href of the page being shown, marked as such in the menu.
@@ -543,7 +544,7 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
           </p>
           {/* Wrapped: the reveal must not take over the button's own transitions. */}
           <div data-reveal>
-            <a className="start-test-link landing-method-link" href={pageHref('/dist/metodologia/index.html')}>Metodología<Arrow /></a>
+            <a className="start-test-link landing-method-link" href={pageHref('/dist/metodologia/')}>Metodología<Arrow /></a>
           </div>
         </section>
 
@@ -555,9 +556,9 @@ function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
   )
 }
 
-// The test page's address. Not a clean route yet (see pageHref): the dev server falls
-// back to index.html for it, the published site has the file at that path.
-export const TEST_PAGE = '/test/index.html'
+// The test page's address, clean as every page's (the dev server falls back to index.html
+// for it; the published site serves test/index.html there, infra/lib/clean-urls.ts).
+export const TEST_PAGE = '/test/'
 export type Page = 'landing' | 'test'
 
 // Pressing a button should feel like pressing a key (landing.css): it stays down at

@@ -49,7 +49,7 @@ const inSentence = (name: string) => {
   return first.length > 1 && first === first.toUpperCase() ? name : name.charAt(0).toLowerCase() + name.slice(1)
 }
 
-export const topicHref = (id: string) => pageHref(`/dist/temas/${id}/index.html`)
+export const topicHref = (id: string) => pageHref(`/dist/temas/${id}/`)
 
 
 export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexData }) {
@@ -60,7 +60,7 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
     .filter((other) => other.page && other.id !== topic.id)
     .sort((a, b) => Number(READY.includes(b.id)) - Number(READY.includes(a.id)))
   return (
-    <InfoPage path={`/dist/temas/${topic.id}/index.html`}>
+    <InfoPage path={`/dist/temas/${topic.id}/`}>
       {/* Before anything, where the reader stands: under the name, when it was last
           updated (the subtitle) and what it rests on; then the lede. */}
       <h1>{topic.name}</h1>
@@ -108,7 +108,7 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
         })}
       </ol>
       {/* And the whole test, closing the band. */}
-      <a className="start-test-link topic-cta" href={pageHref('/test/index.html')}>Haz el test completo</a>
+      <a className="start-test-link topic-cta" href={pageHref('/test/')}>Haz el test completo</a>
       </div>
       {others.length > 0 && (
         <section className="topic-end">
@@ -119,7 +119,7 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
             este: preguntas concretas y, detrás de cada postura, la votación del Congreso o la cita del programa en
             la que se apoya.
           </p>
-          <a className="topic-method-link" href={pageHref('/dist/metodologia/index.html')}>Cómo lo hacemos<Arrow /></a>
+          <a className="topic-method-link" href={pageHref('/dist/metodologia/')}>Cómo lo hacemos<Arrow /></a>
           {/* The reviewed ones lead on; the others say so, with no link. */}
           <ul className="topic-list">
             {others.map((other) => (
@@ -139,7 +139,7 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
 export function TopicIndex({ index }: { index: TopicIndexData }) {
   const topics = index.topics.filter((topic) => topic.page)
   return (
-    <InfoPage path="/dist/temas/index.html">
+    <InfoPage path="/dist/temas/">
       <p className="method-kicker">{BASIS}</p>
       <h1>Temas</h1>
       <p className="method-lede">

@@ -5,6 +5,7 @@ import { Match, Template } from 'aws-cdk-lib/assertions'
 import { BackendStack } from '../lib/backend-stack'
 import { readConfig } from '../lib/config'
 import { FrontendStack } from '../lib/frontend-stack'
+import { CLEAN_URLS_CODE } from '../lib/clean-urls'
 
 test('configuration supports offline synthesis, account overrides and Spain', () => {
   assert.deepEqual(readConfig(() => undefined, {}), {
@@ -105,6 +106,15 @@ test('frontend uses private S3, signed OAC, HTTPS and distinct cache policies', 
       CacheBehaviors: Match.arrayWith([Match.objectLike({ PathPattern: '/assets/*' })]),
     }),
   })
+  // Clean addresses: a CloudFront Function on the pages' viewer requests.
+  template.resourceCountIs('AWS::CloudFront::Function', 1)
+  template.hasResourceProperties('AWS::CloudFront::Distribution', {
+    DistributionConfig: Match.objectLike({
+      DefaultCacheBehavior: Match.objectLike({
+        FunctionAssociations: [Match.objectLike({ EventType: 'viewer-request' })],
+      }),
+    }),
+  })
   // Publishing happens after CDK in the release script, without a deployment Lambda.
   template.resourceCountIs('Custom::CDKBucketDeployment', 0)
   template.resourceCountIs('AWS::Lambda::Function', 0)
@@ -119,4 +129,22 @@ test('a European frontend stack can attach an existing global WAF ACL', () => {
     DistributionConfig: Match.objectLike({ WebACLId: webAclArn }),
   })
   template.resourceCountIs('AWS::WAFv2::WebACL', 0)
+})
+
+test('clean addresses: folders serve their index, old and bare addresses redirect, files pass', () => {
+  const handler = new Function(`${CLEAN_URLS_CODE}; return handler`)() as (event: unknown) => {
+    uri?: string, statusCode?: number, headers?: { location: { value: string } }
+  }
+  const run = (uri: string, querystring: Record<string, { value: string }> = {}) => handler({ request: { uri, querystring } })
+  assert.equal(run('/').uri, '/index.html')
+  assert.equal(run('/metodologia/').uri, '/metodologia/index.html')
+  assert.equal(run('/temas/vivienda/').uri, '/temas/vivienda/index.html')
+  for (const [from, to] of [['/metodologia/index.html', '/metodologia/'], ['/index.html', '/'], ['/metodologia', '/metodologia/']] as const) {
+    const answer = run(from)
+    assert.equal(answer.statusCode, 301)
+    assert.equal(answer.headers?.location.value, to)
+  }
+  assert.equal(run('/test/index.html', { final: { value: '' } }).headers?.location.value, '/test/?final')
+  assert.equal(run('/assets/index-abc.js').uri, '/assets/index-abc.js')
+  assert.equal(run('/data/quiz-votaciones.json').uri, '/data/quiz-votaciones.json')
 })

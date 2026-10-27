@@ -21,7 +21,7 @@ const Email = () => <a href={`mailto:${LEGAL.email}`}>{LEGAL.email}</a>
 
 export function Contact() {
   return (
-    <InfoPage path="/dist/contacto/index.html">
+    <InfoPage path="/dist/contacto/">
       {/* As Metodología and Fuentes: a small label, the title on one line (data-fit, by
           main.tsx; "shrink": a short title keeps its size). */}
       <p className="method-kicker">Vota Mejor</p>
@@ -39,7 +39,7 @@ export function Contact() {
 
 export function Cookies() {
   return (
-    <InfoPage path="/dist/cookies/index.html">
+    <InfoPage path="/dist/cookies/">
       <p className="method-kicker">Información legal</p>
       <h1 data-fit="shrink"><span>Política de cookies</span></h1>
       <p className="method-lede">Esta web no usa cookies.</p>
@@ -56,7 +56,7 @@ export function Cookies() {
 
 export function LegalNotice() {
   return (
-    <InfoPage path="/dist/aviso-legal/index.html">
+    <InfoPage path="/dist/aviso-legal/">
       <p className="method-kicker">Información legal</p>
       <h1 data-fit="shrink"><span>Aviso legal</span></h1>
       <section>
@@ -74,7 +74,7 @@ export function LegalNotice() {
           Vota Mejor es un proyecto independiente de información política. Su test compara tus respuestas con
           las posiciones de cada partido, según sus programas electorales y sus votaciones en el Congreso. El
           resultado es orientativo: no recomienda a quién votar. Cómo se calcula está explicado en la{' '}
-          <a href="../metodologia/index.html">metodología</a>.
+          <a href="../metodologia/">metodología</a>.
         </p>
       </section>
       <section>
@@ -90,7 +90,7 @@ export function LegalNotice() {
 
 export function Privacy() {
   return (
-    <InfoPage path="/dist/privacidad/index.html">
+    <InfoPage path="/dist/privacidad/">
       <p className="method-kicker">Información legal</p>
       <h1 data-fit="shrink"><span>Política de privacidad</span></h1>
       <p className="method-lede">
@@ -149,7 +149,7 @@ const number = new Intl.NumberFormat('es')
 
 export function Sources({ programs, votes }: SourceList) {
   return (
-    <InfoPage path="/dist/fuentes/index.html">
+    <InfoPage path="/dist/fuentes/">
       {/* As Metodología: the page's name small, the question it answers on one line. */}
       <p className="method-kicker">Fuentes</p>
       <h1 data-fit><span>¿En qué se basa el test?</span></h1>

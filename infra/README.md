@@ -107,6 +107,10 @@ dura un año en CloudFront; HTML y JSON no se cachean allí. Los navegadores rev
 el contenido mediante `Cache-Control`. Los errores de datos o de assets siguen
 siendo errores HTTP: no se sustituyen por `index.html`.
 
+Direcciones limpias: una CloudFront Function (`lib/clean-urls.ts`) en las peticiones de
+páginas sirve `/carpeta/` como `/carpeta/index.html` y redirige (301) `/carpeta/index.html`
+y `/carpeta` a `/carpeta/`, conservando la query. Los ficheros con extensión pasan tal cual.
+
 ## Backend pendiente
 
 Antes de habilitar la entrada de respuestas:
