@@ -80,7 +80,11 @@
   box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); scroll-margin-top: var(--header-h); /* under the header */
 }
 /* With the dark theme the test is on the lifted black already: the band, the deep one. */
-.landing.quiz-page[data-theme="dark"] .quiz-review.inverted { --bg: #000; }
+/* Dark theme, the result page: the darkest first (the result), the lighter black in the
+   middle (the review's band), then the footer's black: each part apart from the next. */
+.landing.quiz-page[data-theme="dark"] .quiz-stage:has(.quiz-result) { --bg: #000; --line: #333; }
+.landing.quiz-page[data-theme="dark"] .quiz-review.inverted { --bg: #161616; --line: #383838; }
+.landing.quiz-page[data-theme="dark"] .quiz-review-list { --bg: #000; --line: #333; background: var(--bg); border-color: var(--bg); } /* the questions' box the darkest again, inside the band, as the light theme's white one */
 /* With the light theme the footer under it is black: the band, the lifted black, apart. */
 .landing[data-theme="light"] .quiz-review.inverted { --bg: #161616; --line: #383838; }
 /* The hook to it, under sharing: words and an arrow pointing down, hopping now and then. */
@@ -253,9 +257,19 @@
 .landing[data-theme="light"] .quiz-result-actions .start-test-link:is(:active, [data-pressed]) { box-shadow: 0 0 0 #8a8a8a; }
 /* With the dark theme the band is the deep black: the keys a lifted grey on it, apart. */
 .landing[data-theme="dark"] .quiz-result-actions .start-test-link { background: #262626; }
+/* Dark theme, the result page: a dark key is always the other black from what it stands
+   on: the share keys (on the result's #000) in #161616, the last two keys (on the band's
+   #161616) in #000, the review's keys (in the questions' #000 box) in #161616. */
+.landing.quiz-page[data-theme="dark"] .quiz-stage:has(.quiz-result) .quiz-share-key { background: #161616; }
+.landing.quiz-page[data-theme="dark"] .quiz-result-actions .start-test-link { background: #000; }
+.landing.quiz-page[data-theme="dark"] .quiz-review-list .quiz-review-open,
+.landing.quiz-page[data-theme="dark"] .quiz-review-list .quiz-review-parties summary::after { background: #161616; }
 /* Under the last keys, apart from them: a line, «¿Te ha sido útil?», and the coffee's key. */
 .quiz-review-coffee { display: grid; justify-items: center; gap: 12px; margin: 40px 0 0; text-align: center; }
 .quiz-review-coffee p { margin: 0; color: var(--muted); font-size: 15px; }
+/* The coffee by the note: ordenador's (its block); elsewhere the box steps aside. */
+.quiz-review-aside { display: contents; }
+.quiz-review-aside-coffee { display: none; }
 
 @media (prefers-reduced-motion: no-preference) {
   .quiz-result-eyebrow, .quiz-result-head, .quiz-result-meta { animation: landing-in .6s cubic-bezier(.2, .6, .2, 1) var(--after-wall) both; }

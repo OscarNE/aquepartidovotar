@@ -1,6 +1,8 @@
 import { memo, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { Party, QuizAnswer } from './Quiz'
 import { AnswerDice } from './AnswerDice'
+import { CoffeeIcon } from './SiteChrome'
+import { KOFI } from './legal'
 import { PartyName } from './PartyName'
 import { ReviewCoach } from './ReviewCoach'
 import { SourceNote, type Source } from './SourceNote'
@@ -173,7 +175,12 @@ export const ResultReview = memo(function ResultReview({ questions, answers, par
           )
         })}
       </ol>
-      <p className="quiz-review-note">«Estimada»: ninguna fuente lo dice de forma explícita; es una deducción a partir de lo que el partido sí ha votado o escrito. A los partidos que no aparecen, esa respuesta no les suma ni les resta.</p>
+      {/* With the note, on ordenador (landing.css): the coffee, up here by the search, not
+          at the very end of the page (there on the other screens, Quiz.tsx). */}
+      <div className="quiz-review-aside">
+        <a className="coffee-key quiz-review-aside-coffee" href={KOFI.url} target="_blank" rel="noopener noreferrer"><CoffeeIcon className="coffee-key-icon" />Invítanos a un café</a>
+        <p className="quiz-review-note">«Estimada»: ninguna fuente lo dice de forma explícita; es una deducción a partir de lo que el partido sí ha votado o escrito. A los partidos que no aparecen, esa respuesta no les suma ni les resta.</p>
+      </div>
       {children}
     </section>
   )

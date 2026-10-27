@@ -192,7 +192,7 @@
   .quiz-review > h2 { grid-area: 1 / 1; scroll-margin-top: calc(var(--header-h) + var(--band-top)); }
   .quiz-review-lede { grid-area: 2 / 1; margin-top: .7em; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25; text-align: left; hyphens: manual; } /* a subtitle, as the landing's */
   .quiz-review-tools { grid-area: 3 / 1; margin-top: calc(var(--hero-u) * .9); }
-  .quiz-review-note { grid-area: 3 / 2; align-self: end; margin: 0; padding-inline: 4px; }
+  .quiz-review-note { margin: 0; padding-inline: 4px; }
   /* Beside the title and lede, your answers as dice (AnswerDice.tsx): all the room
      there, the floor turned to show three sides of them. Thrown, each falls from above the room tumbling (its whole turns undone on
      the way down), a small bounce as it lands. */
@@ -244,8 +244,13 @@
   /* The two keys after the questions, in the right column: to the white box's edge. */
   .quiz-review > .quiz-result-actions { grid-area: 5 / 2; justify-self: stretch; width: auto; max-width: none; margin: calc(var(--hero-u) * .9) 0 0; gap: 20px; }
   .landing .quiz-review > .quiz-result-actions .start-test-link { padding-inline: 8px; font-size: clamp(14px, .9vw + 5px, 17px); white-space: nowrap; } /* one line, even in a narrow column */
-  .quiz-review > .quiz-review-coffee { grid-area: 6 / 2; } /* under the two keys, in their column */
-  .quiz-review > .rolling-cubes { grid-area: 7 / 1 / 8 / 3; }
+  /* The coffee up here, not at the very end: its key right over the note on «estimada»,
+     the two at the foot of the search's row (ResultReview.tsx's .quiz-review-aside); the
+     one at the end (Quiz.tsx) not here. */
+  .quiz-review > .quiz-review-coffee { display: none; }
+  .quiz-review-aside { display: block; position: relative; grid-area: 3 / 2; align-self: end; }
+  .quiz-review-aside-coffee { display: inline-flex; position: absolute; left: 4px; bottom: calc(100% + 14px); z-index: 3; } /* standing on the note, taking no room: nothing moves */
+  .quiz-review > .rolling-cubes { grid-area: 6 / 1 / 7 / 3; }
 
   /* The gift's squares larger here (GatherSquares.tsx reads it). */
   :root { --gather-k: .88; }
