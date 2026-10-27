@@ -2569,3 +2569,13 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .test-modes-start .keycap { font-size: max(16px, var(--hero-u) * .36); }
 
 }
+
+/* Móvil: what is neither tablet nor ordenador (narrow portrait, phones in landscape). */
+@media (max-width: 599px), (orientation: landscape) and (max-width: 899px) {
+  /* The result a little lower on the screen, as one block, where the screen has room to
+     spare under it (tall phones); on short ones it stays where it was. */
+  .quiz-result { padding-top: calc(28px + clamp(0px, (100svh - 736px) * .5, 48px)); } /* up to half the room under the link to «¿Por qué…?» */
+  /* The note and the keys closer under «Ver los N partidos»: the room there was more than
+     anywhere else on the screen. */
+  .quiz-share { margin-top: 16px; }
+}
