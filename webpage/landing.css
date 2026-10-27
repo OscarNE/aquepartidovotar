@@ -2174,9 +2174,6 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .method-band .method-more summary { gap: .45em; font-size: max(17px, var(--hero-u) * .33); }
   /* The rolling cubes from edge to edge of the screen, not of the page's narrower column. */
   .method-band .rolling-cubes, .method > .rolling-cubes { margin-inline: calc(50% - 50vw); }
-  /* Dark theme: the band (Fuentes, Metodología) in the lighter black, apart from the page's
-     black above it, as the light theme sets it apart from the white. */
-  .landing[data-theme="dark"] .method-band.inverted { --bg: #161616; --line: #383838; }
   .method-table th { font-size: var(--t-h3); }
   .method-sources small, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
 
