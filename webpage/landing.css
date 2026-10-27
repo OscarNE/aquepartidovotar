@@ -2028,8 +2028,15 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
      the label «estimada» and the score in fixed columns, so the scores line up whether a
      row has the label or not. */
   .quiz-review-tray { justify-content: flex-start; padding-left: calc(var(--hero-u) * .4); }
-  .quiz-review-parties summary, .quiz-review-row { grid-template-columns: 12px minmax(0, 1fr) 5.4em 2.6em; padding-right: 0; padding-left: 44px; }
-  .quiz-review-parties summary::after { right: auto; left: 0; }
+  .quiz-review-parties summary, .quiz-review-row { grid-template-columns: 12px minmax(0, 1fr) 5.4em 2.6em; min-height: 52px; padding-right: 0; padding-left: 58px; }
+  /* Each party's key the question's size (44 × 36, its 3px shadow): one column of equal keys. */
+  .quiz-review-parties summary::after { right: auto; left: 0; width: 44px; height: 36px; margin-top: -19.5px; border-radius: 10px; box-shadow: 0 3px 0 var(--fg); font-size: 20px; }
+  .quiz-review-parties summary:active::after { translate: 0 3px; }
+  /* The sources under a party, comfortable to read: the quote at the text's size, its
+     reference at the secondary one, the link like the quote. */
+  .quiz-review .quiz-review-sources li, .quiz-review .quiz-review-sources blockquote { font-size: max(17px, var(--hero-u) * .33); line-height: 1.45; }
+  .quiz-review .quiz-review-sources small { font-size: max(14px, var(--hero-u) * .245); }
+  .quiz-review .quiz-review-sources a { font-size: max(16px, var(--hero-u) * .3); }
   .quiz-review-parties em { grid-column: 3; justify-self: end; }
   .quiz-review-parties b { grid-column: 4; }
 
