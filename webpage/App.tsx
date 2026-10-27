@@ -2,7 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { Arrow } from './Arrow'
 import { Cube } from './Cube'
-import { DESIGNER, LEGAL, SUPPORT } from './legal'
+import { DESIGNER, KOFI, LEGAL, SUPPORT } from './legal'
+import { LANGUAGES } from './language'
 import { RollingCubes } from './RollingCubes'
 import { StickerCloud, StickerSlots } from './Stickers'
 import { JUMP_TO_END, JUMP_TO_RESULT, QUIZ_LENGTHS, QuizExperience, TESTS, type QuizLength, type TestId } from './Quiz'
@@ -57,6 +58,7 @@ export function SiteFooter() {
           <ul>
             <li><MailIcon /><a href={`mailto:${SUPPORT.email}`}>{SUPPORT.email}</a></li>
             <li><AlertIcon /><a href={pageHref('/dist/contacto/')}>Avísanos de un error en los datos</a></li>
+            <li className="site-footer-coffee"><a className="coffee-key" href={KOFI.url} target="_blank" rel="noopener noreferrer"><CoffeeIcon className="coffee-key-icon" />Invítanos a un café</a></li>
           </ul>
         </div>
       </div>
@@ -100,6 +102,10 @@ const OutIcon = () => (
 const AlertIcon = () => (
   <svg className="site-footer-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7.5v5.5M12 16v.5" /></svg>
 )
+// A cup with its steam: the coffee for the project (Ko-fi).
+export const CoffeeIcon = ({ className = 'site-footer-icon' }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h13v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z" /><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16.5" /><path d="M8 3.5c-.8 1 .8 2 0 3M12 3.5c-.8 1 .8 2 0 3" /></svg>
+)
 
 // A static page's address, the same on the dev server (vite.config.js renders it there) and
 // the published site (built into dist/, served by CloudFront: infra/lib/clean-urls.ts).
@@ -116,6 +122,19 @@ export function Navigation({ current }: { current: string }) {
           <small>{String(index + 1).padStart(2, '0')}</small> {label}
         </a>,
       )}
+      {/* Under the pages, apart: the site's language (language.ts; main.tsx keeps the
+          choice), each named in itself; and last and quiet, a coffee for the project. */}
+      <div className="site-language" role="group" aria-label="Idioma">
+        {LANGUAGES.map((language) => (
+          <button key={language.code} type="button" lang={language.code} data-language={language.code} aria-pressed={language.code === 'es'}>
+            {language.name}
+          </button>
+        ))}
+        <p className="site-language-soon" aria-live="polite" />
+      </div>
+      <a className="site-navigation-coffee coffee-key" href={KOFI.url} target="_blank" rel="noopener noreferrer">
+        <CoffeeIcon className="coffee-key-icon" />Invítanos a un café
+      </a>
     </nav>
   </details>
 }

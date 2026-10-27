@@ -253,6 +253,9 @@
 .landing[data-theme="light"] .quiz-result-actions .start-test-link:is(:active, [data-pressed]) { box-shadow: 0 0 0 #8a8a8a; }
 /* With the dark theme the band is the deep black: the keys a lifted grey on it, apart. */
 .landing[data-theme="dark"] .quiz-result-actions .start-test-link { background: #262626; }
+/* Under the last keys, apart from them: a line, «¿Te ha sido útil?», and the coffee's key. */
+.quiz-review-coffee { display: grid; justify-items: center; gap: 12px; margin: 40px 0 0; text-align: center; }
+.quiz-review-coffee p { margin: 0; color: var(--muted); font-size: 15px; }
 
 @media (prefers-reduced-motion: no-preference) {
   .quiz-result-eyebrow, .quiz-result-head, .quiz-result-meta { animation: landing-in .6s cubic-bezier(.2, .6, .2, 1) var(--after-wall) both; }

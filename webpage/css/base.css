@@ -114,6 +114,38 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .site-navigation nav a[aria-current="page"] { color: var(--fg); }
 .site-navigation nav small { flex-shrink: 0; letter-spacing: 0; }
 @media (hover: hover) { .site-navigation nav a:hover { color: var(--fg); } }
+/* Under the pages, apart by a rule: the site's language, the four names in a row (the
+   chosen one in ink, underlined), a note under them while its translation is to come; and
+   last, quieter than the pages, the coffee for the project. */
+.site-language { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+.site-language button {
+  padding: 6px 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: 15px; font-weight: 650; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.site-language button[aria-pressed="true"] { color: var(--fg); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+@media (hover: hover) { .site-language button:hover { color: var(--fg); } }
+.site-language button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+.site-language-soon { flex-basis: 100%; margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.site-language-soon:empty { display: none; }
+/* The coffee (Ko-fi), wherever it is: a key like the site's, in a coffee brown (no party's
+   colour: it takes no side), white words and a cup; it rises hovered and sinks pressed,
+   as the others. */
+.coffee-key {
+  --coffee: #7a4a2b; --coffee-edge: #4a2a15;
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em; padding: .6em 1.1em;
+  border: 1.5px solid var(--coffee-edge); border-radius: 12px; background: var(--coffee); color: #fff;
+  font-size: 16px; font-weight: 750; line-height: 1.2; text-decoration: none; white-space: nowrap;
+  box-shadow: 0 4px 0 var(--coffee-edge);
+  transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+@media (hover: hover) { .coffee-key:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--coffee-edge); } }
+.coffee-key:active { transform: translateY(4px); box-shadow: 0 0 0 var(--coffee-edge); transition-duration: 70ms; }
+.coffee-key:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+.coffee-key-icon { width: 1.25em; height: 1.25em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+/* In the menu, under the languages; the menu's link styles undone. */
+.site-navigation nav a.site-navigation-coffee { display: inline-flex; align-items: center; align-self: flex-start; margin-top: 18px; padding: .6em 1.1em; border: 1.5px solid var(--coffee-edge); border-radius: 12px; color: #fff; font-size: 16px; letter-spacing: 0; }
+@media (hover: hover) { .site-navigation nav a.site-navigation-coffee:hover { background: var(--coffee); color: #fff; } } /* the menu's links lose their fill hovered: not this one */
 
 .landing-title { grid-column: 1 / -1; padding-top: 28px; text-align: left; justify-self: start; }
 @media (max-width: 820px) {

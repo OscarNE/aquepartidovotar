@@ -3,6 +3,8 @@ import { AnswerDebug } from './AnswerDebug'
 import { Arrow } from './Arrow'
 import { fitWidth } from './fitWidth'
 import { GatherSquares } from './GatherSquares'
+import { CoffeeIcon } from './App'
+import { KOFI } from './legal'
 import { PartyName, fitPartyNames } from './PartyName'
 import { ResultReview } from './ResultReview'
 import { RollingCubes } from './RollingCubes'
@@ -871,6 +873,11 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           <div className="quiz-result-actions">
             <button className="start-test-link" type="button" onClick={restart}>Repetir el test</button>
             <button className="start-test-link" type="button" onClick={onExit}>Volver al inicio</button>
+          </div>
+          {/* A quiet word under them, not a key: the coffee, for whoever found it useful. */}
+          <div className="quiz-review-coffee">
+            <p>¿Te ha sido útil?</p>
+            <a className="coffee-key" href={KOFI.url} target="_blank" rel="noopener noreferrer"><CoffeeIcon className="coffee-key-icon" />Invítanos a un café</a>
           </div>
           {/* And the landing's party cubes rolling across the brand, to close. */}
           <RollingCubes />

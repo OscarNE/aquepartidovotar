@@ -244,7 +244,8 @@
   /* The two keys after the questions, in the right column: to the white box's edge. */
   .quiz-review > .quiz-result-actions { grid-area: 5 / 2; justify-self: stretch; width: auto; max-width: none; margin: calc(var(--hero-u) * .9) 0 0; gap: 20px; }
   .landing .quiz-review > .quiz-result-actions .start-test-link { padding-inline: 8px; font-size: clamp(14px, .9vw + 5px, 17px); white-space: nowrap; } /* one line, even in a narrow column */
-  .quiz-review > .rolling-cubes { grid-area: 6 / 1 / 7 / 3; }
+  .quiz-review > .quiz-review-coffee { grid-area: 6 / 2; } /* under the two keys, in their column */
+  .quiz-review > .rolling-cubes { grid-area: 7 / 1 / 8 / 3; }
 
   /* The gift's squares larger here (GatherSquares.tsx reads it). */
   :root { --gather-k: .88; }

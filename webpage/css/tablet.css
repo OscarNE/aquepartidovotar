@@ -226,6 +226,9 @@
   .quiz-review .quiz-result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--hero-u) * .25); max-width: none; }
   .quiz-review .quiz-review-note { padding-inline: 0; } /* its words on the block's edges too */
   .landing .quiz-review .quiz-result-actions .start-test-link { max-width: none; }
+  .quiz-review .quiz-review-coffee { margin-top: calc(var(--hero-u) * .7); }
+  .quiz-review .quiz-review-coffee p { font-size: max(15px, var(--hero-u) * .27); }
+  .coffee-key { font-size: max(16px, var(--hero-u) * .3); }
   /* The white box of the cards wider than the block, its content not: it reaches out on
      each side halfway into the page's margins (--card-out) and its inner room grows by the same,
      so the text stays where it was. No scroll of its own: the whole list in the page. */

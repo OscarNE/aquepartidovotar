@@ -74,6 +74,8 @@
   border-radius: 14px; background: var(--card); font-size: 16px; overflow-wrap: anywhere;
 }
 .site-footer-contact li a { text-decoration: none; }
+.site-footer-contact li.site-footer-coffee { padding: 6px 0 0; background: none; } /* the coffee: its own key, not a card */
+.site-footer-contact li.site-footer-coffee a:hover { text-decoration: none; }
 .site-footer-contact li a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .site-footer-icon { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
