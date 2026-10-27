@@ -632,7 +632,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .site-footer-bar nav a:hover { color: var(--fg); }
 
 .site-footer-fine { display: grid; grid-template-columns: auto 1fr; gap: 20px; padding-top: 28px; align-items: start; }
-.site-footer-fine img { width: 96px; height: 96px; }
+.site-footer-fine img { width: 68px; height: 68px; } /* the designer's mark: a signature's weight, under the project's own */
 .site-footer-fine > div { display: grid; gap: 8px; color: var(--muted); font-size: 15px; line-height: 1.6; }
 .site-footer-fine strong { color: var(--fg); }
 .site-footer-author { grid-column: 1 / -1; display: grid; gap: 12px; }
@@ -653,7 +653,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .site-footer-explore a:first-child { padding-top: 4px; }
   .site-footer-bar { grid-template-columns: 1fr auto; align-items: center; margin-top: clamp(56px, 8vw, 88px); border-bottom: 0; }
   .site-footer-fine { grid-template-columns: auto 1fr auto; padding-top: 32px; align-items: center; }
-  .site-footer-fine img { width: 104px; height: 104px; } /* the designer's picture, a step smaller than the credit's block calls for */
+  .site-footer-fine img { width: 72px; height: 72px; }
   .site-footer-fine > div { max-width: 62ch; }
   .site-footer-author { grid-column: auto; justify-items: end; }
 }
@@ -1864,7 +1864,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .site-footer-fine { grid-template-columns: auto 1fr; padding-top: 28px; align-items: stretch; row-gap: 12px; }
   /* The designer's picture as tall as the credit beside it, square: it adds no height of
      its own to the row (height 0) and is stretched to the row the text sets. */
-  .site-footer-fine img { width: auto; height: 0; min-height: 100%; aspect-ratio: 1; }
+  .site-footer-fine img { width: auto; height: 0; min-height: 68%; aspect-ratio: 1; align-self: center; } /* a little under the credit's height, centred on it */
   .site-footer-fine > div { max-width: none; font-size: max(16px, var(--hero-u) * .33); align-self: start; } /* the credit, bigger */
   /* «Diseño visual por encargo» on its own line, then the name with «— Cayi»: the line
      break replaces the colon. The picture follows the two lines' height. */
@@ -2246,7 +2246,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .site-footer-fine { grid-template-columns: auto 1fr; padding-top: 28px; align-items: stretch; row-gap: 12px; }
   /* The designer's picture as tall as the credit beside it, square: it adds no height of
      its own to the row (height 0) and is stretched to the row the text sets. */
-  .site-footer-fine img { width: auto; height: 0; min-height: 100%; aspect-ratio: 1; }
+  .site-footer-fine img { width: auto; height: 0; min-height: 68%; aspect-ratio: 1; align-self: center; } /* a little under the credit's height, centred on it */
   .site-footer-fine > div { max-width: none; font-size: max(16px, var(--hero-u) * .33); align-self: start; } /* the credit, bigger */
   /* «Diseño visual por encargo» on its own line, then the name with «— Cayi»: the line
      break replaces the colon. The picture follows the two lines' height. */
