@@ -2026,6 +2026,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
     margin-inline: calc(min(0px, (var(--col) - var(--review-w)) / 2) - var(--card-out));
     padding-inline: calc(var(--hero-u) * .4 + var(--card-out));
     padding-block: calc(var(--hero-u) * .45); /* room over the first card and under the last */
+    margin-top: calc(var(--hero-u) * .7); /* apart from the search above it */
   }
   /* The grey that opens under a question (its parties and their sources) with more room
      inside, in the unit. */
@@ -2214,7 +2215,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
      all the parties unfolded the list reaches down to it. */
   .quiz-result-first .quiz-result-meta { font-size: var(--t-lede); }
   .quiz-result-first .quiz-result-note { font-size: max(14px, var(--hero-u) * .26); }
-  .quiz-result-first .quiz-ranking { gap: calc(var(--hero-u) * .45); margin-top: calc(var(--hero-u) * .4); padding-top: calc(var(--hero-u) * .4); }
+  .quiz-result-first .quiz-ranking { gap: calc(var(--hero-u) * .45); margin-top: calc(var(--hero-u) * .55); padding-top: 0; border-top: 0; } /* the frame above already sets it apart: no rule */
   .quiz-result-first .quiz-ranking li { row-gap: calc(var(--hero-u) * .14); } /* the name a little apart from its bar */
   .quiz-result-first .quiz-ranking-name, .quiz-result-first .quiz-ranking b, .quiz-result-first .quiz-result-more { font-size: max(15px, var(--hero-u) * .33); }
   .quiz-result-first .quiz-ranking-bar { height: max(8px, var(--hero-u) * .15); border-radius: 999px; }
