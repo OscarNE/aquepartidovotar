@@ -660,7 +660,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 
 /* Ordenador under 1520px, the footer one part under another: on a wide screen, as a
    column of its own, at most 760px wide and centred; narrower screens squeeze it. */
-@media (min-width: 900px) and (max-width: 1519px) and (orientation: landscape) and (not (pointer: coarse)) {
+@media (min-width: 1024px) and (max-width: 1519px) and (orientation: landscape) and (not (pointer: coarse)) {
   .site-footer > * { max-width: 760px; margin-inline: auto; }
   /* Its last lines centred in it: the project and the legal links, the designer's credit
      (picture and words together), their links and the ©. */
@@ -1711,7 +1711,8 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
    window of the same size keeps the desktop layout). Phones and desktops untouched.
    Last in the file so it wins over the general rules without changing them. */
 @media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait),
-  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse) {
+  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse),
+  (min-width: 600px) and (max-width: 1023px) and (orientation: landscape) and (not (pointer: coarse)) {
   /* The first screen's composition (headline, cube, button and the room between them)
      is drawn in one unit, --hero-u, the size of a cubie: it grows with the width and is
      held down by the height (the composition is 11 units tall, 14 leave it room), so on every
@@ -1911,7 +1912,8 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
    scale (--t-*), set in each one's block. */
 @media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait),
   (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse),
-  (min-width: 900px) and (orientation: landscape) and (not (pointer: coarse)) {
+  (min-width: 600px) and (max-width: 1023px) and (orientation: landscape) and (not (pointer: coarse)),
+  (min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse)) {
   /* The test page. */
   .test-modes h1 { font-size: var(--t-display); }
   /* The subtitle as big as the first screen's; the title and it a little wider than the
@@ -2044,7 +2046,8 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
    review in the tablet's scale. Apart from the block above, shared with ordenador, which
    lays these screens out its own way (its block, at the end). */
 @media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait),
-  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse) {
+  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse),
+  (min-width: 600px) and (max-width: 1023px) and (orientation: landscape) and (not (pointer: coarse)) {
   /* The result's first screen fills the screen under the header, always: its content
      centred (a little above, like every page), and «Tus respuestas» starts at its edge. */
   .quiz-result-first {
@@ -2368,14 +2371,14 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .landing .quiz-why:is(:active, [data-pressed]) { translate: 0 -3px; }
 .quiz-review-sources a, .topic-sources a { text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
 
-/* Ordenador: landscape screens with a mouse (from 900px wide; touch landscape screens
+/* Ordenador: landscape screens with a mouse (from 1024px wide; touch landscape screens
    are the tablet's, above). Last in the file, like the tablet's block.
    The first screen in two columns: the headline, large and left-aligned, with the button
    under it; the cube, larger, on the other side. All of it held down by the height, so it
    fits a laptop's browser window (1024×768, about 680px seen). The button lives with the
    cube in the markup (.landing-visual): that box steps aside (display: contents) so the
    grid can place them apart. */
-@media (min-width: 900px) and (orientation: landscape) and (not (pointer: coarse)) {
+@media (min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse)) {
   /* Wider side margins than the phone's and tablet's, for the whole page (the header's
      brand and menu, and every block, follow --page-x). */
   .landing { --page-x: clamp(104px, 13.5vw, 280px); }
@@ -2496,7 +2499,8 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   /* The end screen (the gift): centred, as on the other screens (two columns did not sit
      well here), the copy at the test page's intro sizes, the gift larger (--gather-k,
      below) and its keys centred under it. */
-  .quiz-end { max-width: none; padding-bottom: 4svh; }
+  .quiz-end { max-width: none; padding-top: calc(var(--page-top) + 3svh); padding-bottom: 5svh; } /* its keys where the questions' were (.quiz-question's 5svh); its head a little lower */
+  .landing .quiz-end-nav .quiz-end-go { font-size: max(17px, var(--hero-u) * .38); } /* «Ver mi resultado» in the screen's unit, as the other keys' words */
   .quiz-end .quiz-result-eyebrow { font-size: max(13px, var(--hero-u) * .28); }
   .quiz-end h1 { margin-top: calc(var(--hero-u) * .2); font-size: max(28px, var(--hero-u) * .9); line-height: 1.05; }
   .quiz-end-note {
@@ -2514,12 +2518,14 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
     grid-template-rows: minmax(4svh, 1fr) auto auto minmax(4svh, 1fr) auto; /* the two columns in the middle of the height, never against its edges */
   }
   .quiz-result-main, .quiz-result-side { display: flex; flex-direction: column; min-width: 0; }
-  .quiz-result-main { grid-area: 2 / 1; align-self: end; } /* with the share keys under it (start of row 3): the left column centred on the rows' boundary, the middle of what the ranking spans */
-  /* The ranking and the winner's column centred on each other; showing all the parties, it
-     centres on its own in the height (the spacers' rows too), a little up: only it moves
-     (sliding, Quiz.tsx), the winner's column stays. */
-  .quiz-result-side { grid-area: 2 / 2 / 4 / 3; align-self: center; } /* the two columns centred on each other, whichever is taller */
-  .quiz-result-side:has(.quiz-ranking > li:nth-child(6)) { grid-area: 1 / 2 / 5 / 3; align-self: center; margin-bottom: 5svh; } /* centred, a little up (the room under it counts less) */
+  .quiz-result-main { grid-area: 2 / 1; }
+  /* Both columns centred on one axis, the middle of the screen: the left one (the winner,
+     the note, the sharing; rows 2 and 3, between two equal spacers) sets it, and the
+     ranking is centred on it, beside it, taking no room in the grid (absolutely placed in
+     the left column's rows): unfolding, it grows up and down alike and never moves the
+     left column. */
+  .quiz-result-first { position: relative; }
+  .quiz-result-side { position: absolute; inset: 0; grid-area: 2 / 2 / 4 / 3; justify-content: center; }
   .quiz-result-side .quiz-ranking { margin-top: 0; padding-top: 0; border-top: 0; } /* no rule: beside the winner, not under it */
   /* The ranking a step bigger, in the screen's unit: names, scores, bars, squares, the key. */
   .quiz-result-side .quiz-ranking { gap: calc(var(--hero-u) * .36); }
@@ -2798,7 +2804,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 }
 
 /* Móvil: what is neither tablet nor ordenador (narrow portrait, phones in landscape). */
-@media (max-width: 599px), (orientation: landscape) and (max-width: 899px) {
+@media (max-width: 599px), (orientation: landscape) and (max-width: 899px) and (pointer: coarse) {
   /* The result a little lower on the screen, as one block, where the screen has room to
      spare under it (tall phones); on short ones it stays where it was. */
   .quiz-result { padding-top: calc(28px + clamp(0px, (100svh - 736px) * .5, 48px)); } /* up to half the room under the link to «¿Por qué…?» */
@@ -2816,7 +2822,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 /* Móvil and tablet (all but ordenador): your answers as dice (AnswerDice.tsx) between the
    lede and the search, as on ordenador but in the column, a wide, low room across it. The
    dice's own rules as in ordenador's block (kept apart: each viewport its own). */
-@media (max-width: 899px), (orientation: portrait), (pointer: coarse) {
+@media (max-width: 1023px), (orientation: portrait), (pointer: coarse) {
   .quiz-review-dice { display: flex; margin-top: clamp(36px, 9vw, 72px); } /* well apart from the lede */
   .quiz-review-dice .dice-room { aspect-ratio: 5 / 1.6; } /* the floor seen aslant, smaller (below): a wide, low room */
   .quiz-review-dice .dice-floor { scale: .78; } /* the dice smaller than ordenador's for this room, the throw with them */
@@ -2896,11 +2902,18 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 /* Móvil and ordenador (tablet has its own, in its block): the designer's credit in two
    lines, «Diseño visual por encargo» then the name with «— Cayi» (the line break replaces
    the colon), a step bigger. */
-@media (max-width: 599px), (orientation: landscape) and (max-width: 899px), (min-width: 900px) and (orientation: landscape) and (not (pointer: coarse)) {
+@media (max-width: 599px), (orientation: landscape) and (max-width: 899px) and (pointer: coarse), (min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse)) {
   .site-footer-fine > div { font-size: 17px; }
   .site-footer-fine strong::before { content: '\A'; white-space: pre; }
   .site-footer-alias { white-space: nowrap; } /* «— Cayi» kept together; the name may go on, on a narrow phone */
   .site-footer-colon { display: none; }
+}
+
+/* Ordenador under 1400px: the test page's panel got too narrow beside the intro (its
+   modes' words squeezed small). The panel takes more of the row and the intro less (its
+   title on two lines if need be), closer together. */
+@media (min-width: 1024px) and (max-width: 1399px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .test-page .test-modes { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: clamp(32px, 4vw, 64px); }
 }
 
 /* Pantallas grandes: ordenador from 1600px on. Its own block, apart from ordenador's. The
@@ -2913,4 +2926,14 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   /* The unit (the type and the room in it) held at 60px: a tall screen no longer swells
      the titles, the ranking, the topic pages' heads. */
   .landing { --hero-u: min(var(--hero-k) * clamp(52px, 3vw + 36px, 64px), (100svh - 120px) / 13, 60px); }
+  /* The notice over the header grows a little with the screen: 13px at 1600px (as on
+     ordenador: no jump), 17px from about 2560px; the bar as tall in proportion. */
+  .landing { --notice-fs: clamp(13px, 13px + (100vw - 1600px) * .0042, 17px); --notice-h: calc(var(--notice-fs) * 2.46); }
+  .election-notice { font-size: var(--notice-fs); }
+  /* Metodología, Fuentes and the other pages of reading: the text a little bigger and the
+     column a little wider as the screen grows (from 1600px, so no jump), to 20px and
+     140px more at about 2560px. */
+  .method { --read-grow: clamp(0px, (100vw - 1600px) / 960 * 140, 140px); max-width: calc(68ch + var(--read-grow) + 2 * var(--page-x)); }
+  .method p, .method li { font-size: calc(17px + var(--read-grow) / 140 * 3); }
+  .method:has(.method-share), .method:has([data-filter="votes"]) { --read: calc(40rem + var(--read-grow)); } /* Metodología's and Fuentes' column (ordenador's 40rem), the same growth */
 }

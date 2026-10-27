@@ -111,7 +111,7 @@ if (root) {
     const page = document.querySelector<HTMLElement>('.method:has(> .topic-tests)')
     const lede = page?.querySelector<HTMLElement>(':scope > .method-lede')
     const band = page?.querySelector<HTMLElement>(':scope > .topic-tests')
-    if (!page || !lede || !band || !matchMedia('(min-width: 900px) and (orientation: landscape) and (not (pointer: coarse))').matches) return
+    if (!page || !lede || !band || !matchMedia('(min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse))').matches) return
     const fits = (k: number) => {
       page.style.setProperty('--lede-k', String(k))
       page.style.setProperty('--head-rest', '0px')

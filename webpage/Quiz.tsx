@@ -8,9 +8,9 @@ import { ResultReview } from './ResultReview'
 import { RollingCubes } from './RollingCubes'
 import { ShareResult } from './ShareResult'
 
-// The site's ordenador screens (landing.css, its last block): landscape, from 900px wide,
+// The site's ordenador screens (landing.css, its last block): landscape, from 1024px wide,
 // no touch screen.
-const ORDENADOR = '(min-width: 900px) and (orientation: landscape) and (not (pointer: coarse))'
+const ORDENADOR = '(min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse))'
 
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 20 | 50
