@@ -2149,11 +2149,29 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   /* Methodology, sources, legal and topic pages. */
   .method .method-kicker, .method .topic-stances-title { font-size: var(--t-label); }
   .method h1 { font-size: var(--t-display); }
-  .method .method-lede { font-size: var(--t-lede); text-align: left; } /* justified, the narrow column leaves gaps */
+  .method .method-lede { font-size: var(--t-lede); text-align: justify; text-align-last: left; hyphens: auto; hyphenate-limit-chars: 5 2 2; } /* justified, with hyphens, like the site's other texts */
   .method h2 { font-size: var(--t-h2); }
-  .method h3 { font-size: var(--t-h3); }
-  .method .topic-question h3 { font-size: calc(var(--hero-u) * .36); }
-  .method p, .method li, .method-table, .method-facts, .method .topic-answers li, .method .topic-stances > li { font-size: var(--t-body); }
+  /* Long reading (Metodología, the topic pages): the text a step over the body's size, the
+     headings over it in turn. */
+  .method h3 { font-size: calc(var(--hero-u) * .38); }
+  .method .topic-question h3 { font-size: calc(var(--hero-u) * .4); }
+  .method p, .method li, .method-table, .method-facts, .method .topic-answers li, .method .topic-stances > li { font-size: max(17px, var(--hero-u) * .32); }
+  /* The parties under each test, a step bigger with the text: names, squares, the room between. */
+  .method .method-parties li { gap: calc(var(--hero-u) * .1); margin-right: calc(var(--hero-u) * .14); font-size: max(15px, var(--hero-u) * .28); }
+  .method .method-parties i { width: max(12px, var(--hero-u) * .23); height: max(12px, var(--hero-u) * .23); }
+  /* A topic page's small print, readable: the tests' descriptions and the period under
+     their keys, the «Próximamente» badges, the note on the other topics and its link. */
+  .topic-tests .test-source p:not([class]) { font-size: max(16px, var(--hero-u) * .32); }
+  .topic-tests .test-source-period { font-size: max(13px, var(--hero-u) * .24); }
+  .topic-end .topic-soon b { padding: .3em .75em; font-size: max(13px, var(--hero-u) * .23); }
+  .method .topic-end .topic-note, .topic-end .topic-method-link { font-size: max(16px, var(--hero-u) * .3); }
+  /* Fuentes: «Ver las N votaciones», a link of the body's large size, like «Ver los N partidos». */
+  .method-band .method-more summary { gap: .45em; font-size: max(17px, var(--hero-u) * .33); }
+  /* The rolling cubes from edge to edge of the screen, not of the page's narrower column. */
+  .method-band .rolling-cubes, .method > .rolling-cubes { margin-inline: calc(50% - 50vw); }
+  /* Dark theme: the band (Fuentes, Metodología) in the lighter black, apart from the page's
+     black above it, as the light theme sets it apart from the white. */
+  .landing[data-theme="dark"] .method-band.inverted { --bg: #161616; --line: #383838; }
   .method-table th { font-size: var(--t-h3); }
   .method-sources small, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
 
