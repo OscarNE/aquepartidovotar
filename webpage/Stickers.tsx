@@ -24,6 +24,7 @@ export function StickerSlots({ test }: { test: number }) {
 const SHOW_AT = 0.5 // the tests show up, folded
 const SET_OFF_AT = 0.45 // their stickers set off from the cloud
 const HURRY_AT = 0.1 // scrolled on this far before they are done: no waiting, all at once
+const IN_SECTION_AT = 0.15 // the section's top this far up: it fills the screen, the tests set off wherever they are
 const FLIGHT_MS = 800 // each sticker's flight home, at its own steady pace
 const STAGGER_MS = 70 // between one sticker setting off and the next
 const SETTLE_MS = 150 // after the last sticker lands, the rows are done
@@ -110,11 +111,15 @@ export function StickerCloud() {
       const box = cloud.getBoundingClientRect()
       const rowBoxes = new Map(rows.map((row) => [row, row.getBoundingClientRect()]))
       const top = list.getBoundingClientRect().top
+      const sectionTop = section.getBoundingClientRect().top
       // The tests may never get far up the screen: reaching the bottom counts too.
       const atBottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2
       const cloudShown = cloud.hasAttribute('data-shown')
 
-      const reached = (at: number) => top < at * innerHeight || atBottom
+      // Once the section fills the screen you are in it: the tests come, even where they sit
+      // low (wide screens, under the cloud).
+      const inSection = sectionTop < IN_SECTION_AT * innerHeight
+      const reached = (at: number) => top < at * innerHeight || atBottom || inSection
       const sorting = FLIGHT_MS + (rows[0].children.length - 1) * STAGGER_MS + SETTLE_MS
       if (reached(SHOW_AT)) list.setAttribute('data-shown', '')
       if (setOff === null && reached(SET_OFF_AT)) setOff = now

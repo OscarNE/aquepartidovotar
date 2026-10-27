@@ -539,7 +539,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 
 /* A glimpse of the method after the tests, linking to the methodology page.
    Mobile first: one column; wider screens only get more room. */
-.landing-method { padding: var(--section-top) max(var(--page-x), (100% - 1100px) / 2) clamp(56px, 10vw, 112px); }
+.landing-method { padding: var(--section-top) var(--page-x) clamp(56px, 10vw, 112px); } /* on the page's side margin, as every other section (not centred on a column of its own) */
 .landing-method h2 {
   margin: 0 0 16px; max-width: 18ch; font-family: Georgia, 'Times New Roman', serif;
   font-size: var(--statement); font-weight: 700; line-height: 1.15; letter-spacing: -.03em;
@@ -597,9 +597,11 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .site-footer-brand { text-decoration: none; }
 .site-footer-brand .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; letter-spacing: -.03em; }
 .site-footer-brand .brand-logo { width: 30px; height: 30px; }
-.site-footer-about { max-width: 34ch; }
+/* The project's words across their whole column (no reading measure of their own: the
+   column already is one), at a size that grows a little with the screen. */
+.site-footer-about { max-width: none; }
 .site-footer-about .site-footer-brand { margin-bottom: 4px; }
-.site-footer-about p { color: var(--muted); font-size: 18px; line-height: 1.55; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+.site-footer-about p { color: var(--muted); font-size: clamp(18px, .9vw + 6px, 22px); line-height: 1.55; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
 
 .site-footer-explore ul, .site-footer-contact ul { margin: 0; padding: 0; list-style: none; }
 .site-footer-explore a {
@@ -640,7 +642,9 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .site-footer-out { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; }
 .site-footer-copy { color: var(--muted); font-size: 13px; }
 
-@media (min-width: 1000px) {
+/* The footer in three columns once they are wide enough for the support address in one
+   line (about 1520px); under that, one under another. */
+@media (min-width: 1520px) {
   .site-footer-main { grid-template-columns: 1.15fr 1fr 1fr; gap: 0; }
   .site-footer-main > * { padding: 0 clamp(32px, 4vw, 64px); }
   .site-footer-main > :first-child { padding-left: 0; }
@@ -649,9 +653,22 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .site-footer-explore a:first-child { padding-top: 4px; }
   .site-footer-bar { grid-template-columns: 1fr auto; align-items: center; margin-top: clamp(56px, 8vw, 88px); border-bottom: 0; }
   .site-footer-fine { grid-template-columns: auto 1fr auto; padding-top: 32px; align-items: center; }
-  .site-footer-fine img { width: 132px; height: 132px; }
+  .site-footer-fine img { width: 104px; height: 104px; } /* the designer's picture, a step smaller than the credit's block calls for */
   .site-footer-fine > div { max-width: 62ch; }
   .site-footer-author { grid-column: auto; justify-items: end; }
+}
+
+/* Ordenador under 1520px, the footer one part under another: on a wide screen, as a
+   column of its own, at most 760px wide and centred; narrower screens squeeze it. */
+@media (min-width: 900px) and (max-width: 1519px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .site-footer > * { max-width: 760px; margin-inline: auto; }
+  /* Its last lines centred in it: the project and the legal links, the designer's credit
+     (picture and words together), their links and the ©. */
+  .site-footer-bar { justify-items: center; text-align: center; }
+  .site-footer-bar nav { justify-content: center; }
+  .site-footer-fine { grid-template-columns: auto auto; justify-content: center; align-items: center; }
+  .site-footer-author { justify-items: center; }
+  .site-footer-author nav { justify-content: center; }
 }
 
 /* The other static pages share the methodology's column. */
@@ -2205,6 +2222,10 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .method-band .method-more summary { gap: .45em; font-size: max(17px, var(--hero-u) * .33); }
   /* The rolling cubes from edge to edge of the screen, not of the page's narrower column. */
   .method-band .rolling-cubes, .method > .rolling-cubes { margin-inline: calc(50% - 50vw); }
+  /* A topic's figure over the name (the rules for it in the block for all but ordenador):
+     its room's height and the room under it, and the falling cubes' size, in the unit. */
+  .method > .topic-house { --fig-h: calc(var(--hero-u) * 2.6); --fig-gap: calc(var(--hero-u) * .3); }
+  .method > .topic-flow { --cube: max(14px, var(--hero-u) * .3); }
   .method-table th { font-size: var(--t-h3); }
   .method-sources small, .method .topic-context, .method .topic-sources li, .method .topic-note { font-size: var(--t-small); }
 
@@ -2763,6 +2784,10 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .quiz-share { margin-top: 16px; }
   /* «Tus respuestas»: no scroll of its own, the whole list in the page. */
   .quiz-review-list { max-height: none; overflow: visible; scrollbar-gutter: auto; padding-block: 12px; } /* a little room over the first question and under the last */
+  /* A topic's figure over the name (Vivienda's house, Inmigración's falling cubes): a low
+     room across the column, the cubes small. */
+  .method > .topic-house { --fig-h: clamp(110px, 36vw, 160px); --fig-gap: 12px; }
+  .method > .topic-flow { --cube: 14px; }
 }
 
 /* Móvil and tablet (all but ordenador): your answers as dice (AnswerDice.tsx) between the
@@ -2798,4 +2823,71 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .die i { position: absolute; top: 0; left: 0; transform-origin: 0 0; backface-visibility: hidden; }
   .die b { position: absolute; inset: 0; border-radius: 22%; background: var(--tile); } /* a side's tile, as big as the side: only its rounded corners show the side under it */
   @media (prefers-reduced-motion: reduce) { .die { transition: none !important; } }
+  /* A topic's figure, small, in a low room over the name, across the column (its sizes in
+     móvil's and tablet's blocks). Inmigración's falling cubes (FallingBlocks.tsx), quicker
+     for the shorter fall. */
+  .method > .topic-flow {
+    display: block; position: relative; height: var(--fig-h); margin: 0 0 var(--fig-gap);
+    overflow: clip; perspective: 2600px;
+  }
+  .method > .topic-flow .flow-block, .method > .topic-flow .flow-block span { animation-duration: calc(var(--fall) * .6); }
+  /* Vivienda's house (TopicFigure.tsx) the same: small, in a low room over the name; main.tsx
+     fits it in it (--house-lift: its foot on the room's). Its blocks as on ordenador (the
+     rules as in its block, kept apart). */
+  .method > .topic-house:not(.topic-flow) {
+    display: block; position: relative; height: var(--fig-h); margin: 0 0 var(--fig-gap);
+    overflow: clip; perspective: 2600px; cursor: pointer; --house-lift: 0;
+  }
+  .house-floor {
+    position: absolute; left: var(--house-x, 50%); top: var(--house-y, 50%);
+    transform-style: preserve-3d; transform: rotateX(-20deg) rotateY(-28deg); scale: var(--house-k, 1);
+  }
+  .house-floor[data-measuring] .house-block { transition: none !important; }
+  .house-block {
+    position: absolute; transform-style: preserve-3d; visibility: hidden;
+    transform: translate3d(calc(var(--x) * var(--cube)), -620px, calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(var(--tx));
+    transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear; transition-duration: 0ms;
+  }
+  .house-floor[data-landed] .house-block {
+    visibility: visible; transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube) * -1 + var(--cube) * .4), calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(0deg);
+    transition-delay: var(--at); transition-duration: 420ms, 0ms;
+  }
+  @media (prefers-reduced-motion: reduce) { .house-block { transition: none !important; } }
+  /* Its cubes as the rolling ones: each side the body's colour, a rounded sticker on it. */
+  .house-block span {
+    position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+    background: var(--cube-body); backface-visibility: hidden;
+  }
+  .house-block span::after, .house-roof i::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--c); }
+  .house-block span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+  /* The roof's sides, placed by TopicFigure.tsx; a gable end's sticker a smaller triangle. */
+  .house-roof i { position: absolute; top: 0; left: 0; transform-origin: 0 0; background: var(--cube-body); backface-visibility: hidden; }
+  .house-roof i[data-gable]::after { inset: 0; border-radius: 0; clip-path: var(--sticker); }
+}
+
+/* Móvil and ordenador (tablet has its own, in its block): the designer's credit in two
+   lines, «Diseño visual por encargo» then the name with «— Cayi» (the line break replaces
+   the colon), a step bigger. */
+@media (max-width: 599px), (orientation: landscape) and (max-width: 899px), (min-width: 900px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .site-footer-fine > div { font-size: 17px; }
+  .site-footer-fine strong::before { content: '\A'; white-space: pre; }
+  .site-footer-alias { white-space: nowrap; } /* «— Cayi» kept together; the name may go on, on a narrow phone */
+  .site-footer-colon { display: none; }
+}
+
+/* Pantallas grandes: ordenador from 1600px on. Its own block, apart from ordenador's. The
+   content stops widening at 1200px, the rest going to the margins (--page-x): everything
+   sized from the column's width (the hero's lines, the titles fitted to it) or capped by
+   the screen stays as on a 1650px screen, not growing on. It sets in smoothly: until the
+   margins reach 280px (about 1760px) nothing changes. */
+@media (min-width: 1600px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .landing { --page-x: max(clamp(104px, 13.5vw, 280px), (100vw - 1200px) / 2); }
+  /* The unit (the type and the room in it) held at 60px: a tall screen no longer swells
+     the titles, the ranking, the topic pages' heads. */
+  .landing { --hero-u: min(var(--hero-k) * clamp(52px, 3vw + 36px, 64px), (100svh - 120px) / 13, 60px); }
 }

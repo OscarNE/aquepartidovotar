@@ -145,7 +145,10 @@ if (root) {
       const landed = 'landed' in floor.dataset
       floor.dataset.measuring = ''
       floor.dataset.landed = ''
-      const lift = lede ? parseFloat(getComputedStyle(lede).lineHeight) || 0 : 0
+      // Its foot that far over the room's (beside the lede: a line of it), unless landing.css
+      // says otherwise (--house-lift: over the name on tablet, none).
+      const own = getComputedStyle(house).getPropertyValue('--house-lift').trim()
+      const lift = own ? parseFloat(own) || 0 : lede ? parseFloat(getComputedStyle(lede).lineHeight) || 0 : 0
       // The scale changes how it is seen (the perspective): a few rounds settle it.
       for (let round = 0; round < 3; round++) {
         const room = house.getBoundingClientRect()
