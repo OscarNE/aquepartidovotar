@@ -1048,6 +1048,8 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .quiz-result-first, .quiz-result-main, .quiz-result-side { display: contents; } /* boxes only on ordenador (its block) */
 .quiz-share-wide { display: none; } /* the extra ways to share: ordenador only (its block) */
 .quiz-review-dice { display: none; } /* the dice beside «Tus respuestas» (AnswerDice.tsx): ordenador only (its block) */
+.method-hero { display: contents; } /* ordenador lays out the methodology's first screen (its block) */
+.merge { display: none; }
 
 /* Buttons with softly rounded corners, like the test page's (trying it out). */
 .start-test-link, .test-source-start button { border-radius: 12px; }
@@ -2617,6 +2619,51 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .test-modes-start .keycap strong { font-size: calc(var(--hero-u) * 1.15); }
   .test-modes-start .keycap { font-size: max(16px, var(--hero-u) * .36); }
 
+  /* The methodology page (Methodology.tsx, the one with .method-share): its first screen
+     as a topic page's, the page's whole width in two columns (the title and the lede on
+     the left, the figure on the right), filling the screen, no further (type in --hero-u);
+     the rest after it in a reading column in the middle, its bands still edge to edge. */
+  .method:has(.method-share) { max-width: none; }
+  .method:has(.method-share) > :not(.method-hero, .rolling-cubes) { max-width: calc(68ch); margin-inline: auto; }
+  .method-hero {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: auto auto auto; align-content: center;
+    min-height: calc(100svh - var(--header-h) - var(--notice-h) - var(--page-top)); padding-bottom: 4svh;
+  }
+  .method-hero .method-kicker { display: none; } /* the title says it already */
+  /* The title as the topic pages' (not fitted to one line: in two, larger), the lede right under it. */
+  .method-hero h1 { grid-area: 1 / 1; align-self: end; margin-bottom: .3em; font-size: calc(var(--hero-u) * 1.3) !important; white-space: normal; text-wrap: balance; line-height: 1.02; }
+  .method-hero .method-lede {
+    grid-area: 2 / 1; align-self: start; margin: 0; font-size: max(17px, var(--hero-u) * .44); line-height: 1.4;
+    text-align: justify; hyphens: auto; hyphenate-limit-chars: 6 3 3;
+  }
+  .method-hero .merge { grid-area: 1 / 2 / 3 / 3; align-self: center; }
+  /* The figure (MergeCube.tsx): cubes as the rolling ones (--cube big each: the body's
+     colour, a rounded sticker), in one 3D scene. */
+  .merge {
+    --cube: clamp(30px, min(7.5svh, 4.2vw), 72px); --plain: color-mix(in srgb, var(--fg) 22%, var(--bg));
+    display: grid; place-items: center; width: 100%; height: calc(var(--cube) * 5.6);
+    perspective: 1800px; cursor: pointer;
+  }
+  .merge-scene { position: relative; transform-style: preserve-3d; transform: rotateX(-24deg) rotateY(-34deg); }
+  .merge-bit { position: absolute; transform-style: preserve-3d; transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); }
+  .merge-bit > span {
+    position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+    background: var(--cube-body); backface-visibility: hidden;
+  }
+  .merge-bit > span::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--plain); transition: background-color .6s ease; }
+  .merge-bit > span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+  /* The piece, out on the right until it slides in (data-in, main.tsx); its sides in colour. */
+  .merge-piece { transform: translate3d(calc((var(--x) + 2.6) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); transition: transform .9s cubic-bezier(.3, .1, .2, 1); }
+  .merge[data-in] .merge-piece { transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); }
+  .merge-piece > span::after, .merge[data-fused] .merge-bit > span::after { background: var(--side); }
+  .merge[data-reset] .merge-piece, .merge[data-reset] .merge-bit > span::after { transition: none; }
+
   /* A topic page (Topics.tsx): the page's whole width, in two columns like the result's
      answers. Its head in the left column: the name, the date, what it rests on and the lede
      under them, at the size of a subtitle; its figure on the right. */
@@ -2643,9 +2690,6 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
     transform-style: preserve-3d; transform: rotateX(-20deg) rotateY(-28deg); scale: var(--house-k, 1);
   }
   .house-floor[data-measuring] .house-block { transition: none !important; }
-  /* The two groups on the floor (inmigración): seen more from above and more from the front,
-     one on each side. */
-  .topic-house[data-figure="inmigracion"] .house-floor { transform: rotateX(-38deg) rotateY(-8deg); }
   .house-block {
     position: absolute; transform-style: preserve-3d; visibility: hidden;
     transform: translate3d(calc(var(--x) * var(--cube)), -620px, calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(var(--tx));
@@ -2681,7 +2725,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
      title and paragraph as the landing's statement, the two tests side by side under them,
      «Haz el test completo» centred closing it. */
   .method > .topic-tests {
-    grid-column: 1 / -1; margin-top: var(--band-top); padding: var(--band-top) 0 clamp(80px, 8vw, 128px);
+    grid-column: 1 / -1; margin-top: calc(clamp(40px, 3.5vw, 64px) + var(--head-rest, 0px)); /* a little room: the head fills the screen, its lede grown into the rest and what is left under it (--head-rest, main.tsx), so the band starts at the screen's foot */ padding: var(--band-top) 0 clamp(80px, 8vw, 128px);
   }
   .method .topic-tests .topic-tests-intro { width: min(100%, clamp(520px, 42vw, 720px)); }
   .method .topic-tests-intro h2 { margin-bottom: .45em; font-size: clamp(32px, 2.9vw, 50px); line-height: 1.1; }

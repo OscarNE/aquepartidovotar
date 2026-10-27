@@ -1,5 +1,6 @@
 import { Fragment } from 'react'
 import { Arrow } from './Arrow'
+import { MergeCube } from './MergeCube'
 import { InfoPage } from './Pages'
 import { RollingCubes } from './RollingCubes'
 
@@ -64,13 +65,18 @@ const SCALE: [string, number, string][] = [
 export function Methodology({ votaciones, programas }: { votaciones: TestStats; programas: TestStats }) {
   return (
     <InfoPage path="/dist/metodologia/">
-      <p className="method-kicker">Metodología</p>
-      {/* On one line, as wide as the column (data-fit, fitted in main.tsx). */}
-      <h1 data-fit><span>¿Cómo funciona el test?</span></h1>
-      <p className="method-lede">
-        De dónde salen las preguntas, cómo se decide qué respuesta encaja con cada partido y cómo se calcula tu
-        afinidad. También lo que todavía no está bien resuelto.
-      </p>
+      {/* The first screen (ordenador: the figure over the copy, filling the screen; elsewhere
+          the box steps aside, landing.css). */}
+      <div className="method-hero">
+        <MergeCube />
+        <p className="method-kicker">Metodología</p>
+        {/* On one line, as wide as the column (data-fit, fitted in main.tsx). */}
+        <h1 data-fit><span>¿Cómo funciona el test?</span></h1>
+        <p className="method-lede">
+          De dónde salen las preguntas, cómo se decide qué respuesta encaja con cada partido y cómo se calcula tu
+          afinidad. También lo que todavía no está bien resuelto.
+        </p>
+      </div>
 
       <section className="method-step">
         <h2>Dos tests, dos fuentes</h2>

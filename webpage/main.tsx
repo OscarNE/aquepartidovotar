@@ -84,8 +84,30 @@ if (root) {
     }, { threshold: 1 })
     seen.observe(slots)
   }
+  // The methodology's figure (MergeCube.tsx): the piece slides in, the cubes take their
+  // sides' colours; again on a click. Shown done with reduced motion.
+  for (const merge of document.querySelectorAll<HTMLElement>('.merge')) {
+    let timers: number[] = []
+    const steps = ['in', 'fused']
+    const play = () => {
+      timers.forEach(clearTimeout)
+      merge.dataset.reset = ''
+      for (const step of steps) delete merge.dataset[step]
+      void merge.offsetWidth
+      delete merge.dataset.reset
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        for (const step of steps) merge.dataset[step] = ''
+        return
+      }
+      timers = [300, 1400].map((at, index) => window.setTimeout(() => { merge.dataset[steps[index]] = '' }, at))
+    }
+    play()
+    merge.addEventListener('click', play)
+    addEventListener('pageshow', (event) => { if (event.persisted) play() })
+  }
   // A topic page's head is its first screen: its lede grows (--lede-k, landing.css) until
-  // the head and the room before the tests' band fill the screen, no further.
+  // the head and the room before the tests' band fill the screen, no further; the band
+  // starts at the screen's foot (--head-rest).
   const fitLede = () => {
     const page = document.querySelector<HTMLElement>('.method:has(> .topic-tests)')
     const lede = page?.querySelector<HTMLElement>(':scope > .method-lede')
@@ -93,6 +115,7 @@ if (root) {
     if (!page || !lede || !band || !matchMedia('(min-width: 900px) and (orientation: landscape) and (not (pointer: coarse))').matches) return
     const fits = (k: number) => {
       page.style.setProperty('--lede-k', String(k))
+      page.style.setProperty('--head-rest', '0px')
       return band.getBoundingClientRect().top + scrollY <= innerHeight
     }
     if (!fits(1)) return
@@ -104,6 +127,8 @@ if (root) {
       else high = mid
     }
     fits(low)
+    // The lede grows a line at a time: what is left of the screen under it goes above the band.
+    page.style.setProperty('--head-rest', `${Math.max(0, innerHeight - band.getBoundingClientRect().top - scrollY)}px`)
   }
   fitLede()
   document.fonts?.ready.then(fitLede)
@@ -146,45 +171,6 @@ if (root) {
     const drop = () => requestAnimationFrame(() => requestAnimationFrame(() => { floor.dataset.landed = '' }))
     drop()
     const again = () => { delete floor.dataset.landed; drop() }
-    // A figure whose cubes move on (data-spots, TopicFigure.tsx): every little while one
-    // hops over to a free spot of the other group, up in an arc and turning a whole turn on
-    // its way (back in its pose as it lands), while the page is in view. Not with reduced motion.
-    const spots = floor.dataset.spots ? JSON.parse(floor.dataset.spots) as { x: number, z: number }[] : null
-    if (spots && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const cube = parseFloat(getComputedStyle(floor).getPropertyValue('--cube')) || 100
-      const side = (spot: number) => (spots[spot].x < 0 ? 0 : 1)
-      let hopping = false
-      setInterval(() => {
-        if (hopping || document.hidden || !('landed' in floor.dataset)) return
-        const blocks = [...floor.querySelectorAll<HTMLElement>('.house-block[data-spot]')]
-        const taken = new Set(blocks.map((block) => Number(block.dataset.spot)))
-        const block = blocks[Math.floor(Math.random() * blocks.length)]
-        const from = Number(block.dataset.spot)
-        const free = spots.map((_, spot) => spot).filter((spot) => side(spot) !== side(from) && !taken.has(spot))
-        if (!free.length) return
-        const to = free[Math.floor(Math.random() * free.length)]
-        const [a, b] = [spots[from], spots[to]]
-        const yaw = block.style.getPropertyValue('--yaw')
-        const turn = Math.sign(b.x - a.x)
-        const start = performance.now()
-        hopping = true
-        block.dataset.spot = String(to)
-        block.style.transition = 'none'
-        const frame = (now: number) => {
-          const t = Math.min(1, (now - start) / 800)
-          const e = t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2
-          const [x, z, y] = [a.x + (b.x - a.x) * e, a.z + (b.z - a.z) * e, Math.sin(Math.PI * t) * 1.8]
-          block.style.transform = `translate3d(${x * cube}px, ${(-y + 0.4) * cube}px, ${z * cube}px) rotateY(${yaw}) rotateZ(${-360 * e * turn}deg)`
-          if (t < 1) return requestAnimationFrame(frame)
-          block.style.setProperty('--x', String(b.x))
-          block.style.setProperty('--z', String(b.z))
-          block.style.transform = ''
-          block.style.transition = ''
-          hopping = false
-        }
-        requestAnimationFrame(frame)
-      }, 1600)
-    }
     house.addEventListener('click', again)
     // Back on the page from another (the browser keeps it as it was left): built again.
     addEventListener('pageshow', (event) => { if (event.persisted) again() })

@@ -4,8 +4,8 @@ import { CUBE_PARTIES } from './Cube'
 
 // A topic's figure, of toy blocks standing on the floor. Vivienda: a little house, eight
 // cubes two by two by two and a roof on them, two prisms one behind the other, their gable
-// ends to the front; a few cubes left over around it. Inmigración: two groups of cubes, one
-// hopping over from one to the other every little while. Cubes like the rolling ones (a body in the
+// ends to the front; a few cubes left over around it. (Inmigración has its own,
+// FallingBlocks.tsx.) Cubes like the rolling ones (a body in the
 // page's colour, a rounded sticker on each side), each block in one party's colour.
 // Static (the topic pages are, Topics.tsx): built here, at a cube of SIZE px (landing.css
 // scales it to the column); main.tsx drops the blocks into place, one on another, once the
@@ -16,8 +16,7 @@ const SIZE = 100
 const PEAK = 1
 const color = (name: string) => CUBE_PARTIES.find((party) => party.name === name)!.color
 
-// `mixed`: each side another party's colour (as the rolling cubes), starting from `c`'s.
-type Block = { x: number, y: number, z: number, c: string, yaw?: number, roof?: boolean, mixed?: boolean, spot?: number }
+type Block = { x: number, y: number, z: number, c: string, yaw?: number, roof?: boolean }
 // x to the right, y up, z towards the viewer, in cubes (a cube's centre; a roof's base
 // middle): set down in this order, from the back and the ground up (main.tsx centres it).
 const HOUSE: Block[] = [
@@ -38,21 +37,7 @@ const HOUSE: Block[] = [
   { x: 3.6, y: 0, z: 1.4, c: color('Junts'), yaw: 25 },
 ]
 
-// Cubes with each side of another colour (as the rolling ones).
-const MIXED: string[] = CUBE_PARTIES.map((party) => party.color)
-const MIXED_FROM = (first: string, side: number) => MIXED[(MIXED.indexOf(first) + side) % MIXED.length]
-
-// Two groups of cubes on the floor, one each side, a few spots free in each: every little
-// while one of them hops over to the other group (main.tsx), and so on, back and forth.
-// The spots, left then right (x, z in cubes), and which ones the cubes start on.
-const SPOTS = [-4.3, -2.7, 2.7, 4.3].flatMap((x) => [-2, 0, 2].map((z) => ({ x, z })))
-const TWO_GROUPS: Block[] = [0, 1, 2, 4, 6, 9, 11].map((spot, at) => ({
-  ...SPOTS[spot], y: 0, c: MIXED[(at * 5) % MIXED.length], mixed: true, spot, yaw: [10, -15, 22, -8, 30, 5, -25][at],
-}))
-
-const FIGURES: Record<string, Block[]> = { vivienda: HOUSE, inmigracion: TWO_GROUPS }
-// Where the cubes of a figure that moves on may go (in the floor's units, as --x and --z).
-const MOVES: Record<string, { x: number, z: number }[]> = { inmigracion: SPOTS.map(({ x, z }) => ({ x: x - 0.5, z: z - 0.5 })) }
+const FIGURES: Record<string, Block[]> = { vivienda: HOUSE }
 
 // A roof's sides, around the middle of its base (CSS axes: y down, z towards the viewer;
 // its ridge from front to back, two cubes wide, one deep): its two slopes, left and right,
@@ -86,12 +71,11 @@ export function TopicFigure({ topic }: { topic: string }) {
   if (!blocks) return null
   return (
     <div className="topic-house" data-figure={topic} aria-hidden="true">
-      <div className="house-floor" data-spots={MOVES[topic] && JSON.stringify(MOVES[topic])} style={{ '--cube': `${SIZE}px` } as CSSProperties}>
+      <div className="house-floor" style={{ '--cube': `${SIZE}px` } as CSSProperties}>
         {blocks.map((block, index) => (
           <div
             key={index}
             className={block.roof ? 'house-block house-roof' : 'house-block'}
-            data-spot={block.spot}
             style={{
               '--x': block.x - 0.5, '--y': block.y, '--z': block.z - 0.5, '--yaw': `${block.yaw ?? 0}deg`, '--c': block.c,
               '--at': `${index * 55}ms`, '--tx': `${block.roof ? 0 : index % 2 ? 180 : -90}deg`,
@@ -99,7 +83,7 @@ export function TopicFigure({ topic }: { topic: string }) {
           >
             {block.roof
               ? roof.map((side, at) => <i key={at} style={side.style} data-gable={side.gable || undefined} />)
-              : Array.from({ length: 6 }, (_, side) => <span key={side} style={block.mixed ? { '--c': MIXED_FROM(block.c, side) } as CSSProperties : undefined} />)}
+              : Array.from({ length: 6 }, (_, side) => <span key={side} />)}
           </div>
         ))}
       </div>
