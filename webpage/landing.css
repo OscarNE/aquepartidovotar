@@ -2578,4 +2578,41 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   /* The note and the keys closer under «Ver los N partidos»: the room there was more than
      anywhere else on the screen. */
   .quiz-share { margin-top: 16px; }
+  /* «Tus respuestas»: no scroll of its own, the whole list in the page. */
+  .quiz-review-list { max-height: none; overflow: visible; scrollbar-gutter: auto; padding-block: 12px; } /* a little room over the first question and under the last */
+}
+
+/* Móvil and tablet (all but ordenador): your answers as dice (AnswerDice.tsx) between the
+   lede and the search, as on ordenador but in the column, a wide, low room across it. The
+   dice's own rules as in ordenador's block (kept apart: each viewport its own). */
+@media (max-width: 899px), (orientation: portrait), (pointer: coarse) {
+  .quiz-review-dice { display: flex; margin-top: clamp(36px, 9vw, 72px); } /* well apart from the lede */
+  .quiz-review-dice .dice-room { aspect-ratio: 5 / 1.6; } /* the floor seen aslant, smaller (below): a wide, low room */
+  .quiz-review-dice .dice-floor { scale: .78; } /* the dice smaller than ordenador's for this room, the throw with them */
+  /* Thrown from behind the title and the lede: their letters over the dice as they fall. */
+  .quiz-review > h2, .quiz-review .quiz-review-lede { position: relative; z-index: 3; }
+  /* A quicker fall than ordenador's (AnswerDice.tsx's 1.4 s, set inline: hence !important). */
+  .quiz-review-dice .dice-floor[data-landed] .die { transition-duration: 900ms, 0ms !important; }
+  .dice-room {
+    position: relative; z-index: 2; flex: 1; display: grid; place-items: center; padding: 0; border: 0; border-radius: 16px; background: none;
+    overflow: visible; cursor: pointer; outline-offset: 4px;
+  }
+  .dice-room:focus-visible { outline: 2px solid var(--fg); }
+  /* The floor is not a 3D scene: each die is its own, seen from the same place
+     (perspective, then the floor's turn: as AnswerDice.tsx keeps the dice apart as seen, change both).
+     A browser sorts all the planes of a scene by depth each frame; one scene of 20 dice
+     is 500 planes, and the fall stutters. Apart, a die never covers another but in the
+     order they are drawn in (the back ones first). */
+  .dice-floor { position: relative; top: 0; --view: perspective(1400px) rotateX(-36deg) rotateY(-28deg); } /* not up, as on ordenador: the lede is right above */
+  .die {
+    position: absolute; transform-style: preserve-3d;
+    transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), var(--lift), calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(var(--tx)) rotateZ(var(--tz));
+    visibility: hidden; will-change: transform; transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear;
+  } /* unseen up there until it sets off: the room does not hide it (not opacity: below 1 it flattens the die, and the fall stutters) */
+  .dice-floor[data-landed] .die { visibility: visible; transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), 0px, calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(0deg) rotateZ(0deg); }
+  /* A die's parts (AnswerDice.tsx's bevelledCube): each placed and cut out there, its
+     corner at the die's centre to start from. */
+  .die i { position: absolute; top: 0; left: 0; transform-origin: 0 0; backface-visibility: hidden; }
+  .die b { position: absolute; inset: 0; border-radius: 22%; background: var(--tile); } /* a side's tile, as big as the side: only its rounded corners show the side under it */
+  @media (prefers-reduced-motion: reduce) { .die { transition: none !important; } }
 }
