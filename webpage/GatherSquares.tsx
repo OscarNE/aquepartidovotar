@@ -23,26 +23,35 @@ export function GatherSquares({ colors, settled, opening = false, onOpen }: { co
   const [phase, setPhase] = useState<'scattered' | 'gathered' | 'swollen'>(() =>
     settled || (typeof window !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'swollen' : 'scattered')
 
-  const { squares, height, size, width } = useMemo(() => {
-    // The block as square as it gets: 20 is 5 × 4, 50 is 8 × 7 with the last row short.
-    const cols = Math.ceil(Math.sqrt(count))
+  const { squares, height, size, width, bow } = useMemo(() => {
+    // A box: a full rectangle, as square as one gets (20 is 5 × 4, 50 is 10 × 5, not 8 × 7
+    // with the last row short). A count with none (a prime) keeps the squarest block, its
+    // last row centred under the others.
+    const squarest = Math.ceil(Math.sqrt(count))
+    const cols = Array.from({ length: squarest + 1 }, (_, more) => squarest + more)
+      .find((each) => count % each === 0 && each <= 2 * Math.sqrt(count)) ?? squarest
     const rows = Math.ceil(count / cols)
     // A good part of the middle of the screen without filling it: up to 210px wide, 55 %
     // of the width, or a fifth of the height (shorter phones, a smaller present), airy:
-    // the gap is 45 % of a square.
+    // the gap is 45 % of a square. A block of more than 5 × 4 gets more room in step, so
+    // its squares stay the 20-question present's size where the screen allows.
     // --gather-k (landing.css) makes all of it larger where there is room (ordenador).
     const k = typeof window === 'undefined' ? 1 : parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--gather-k')) || 1
-    const room = typeof window === 'undefined' ? 210 : Math.min(210 * k, innerWidth * 0.55, (innerHeight * 0.2 * k * cols) / rows)
+    const [wider, taller] = [Math.max(1, cols / 5), Math.max(1, rows / 4)]
+    const room = typeof window === 'undefined' ? 210 : Math.min(210 * k * wider, innerWidth * 0.55, (innerHeight * 0.2 * k * taller * cols) / rows)
     // Never bigger than the 20-question present's squares: a short test, a small present.
     const size = Math.min(34 * k, Math.floor(room / (cols + (cols - 1) * 0.45)))
     const gap = Math.round(size * 0.45)
     const width = cols * (size + gap) - gap
     const height = rows * (size + gap) - gap
+    // The bow sized as on a block five squares wide at most: a wide present, the same bow.
+    const bow = Math.min(width, 5 * (size + gap) - gap)
+    const last = count - (rows - 1) * cols
     const squares = Array.from({ length: count }, (_, index) => {
       const [col, row] = [index % cols, Math.floor(index / cols)]
       return {
         color: colors[index],
-        x: col * (size + gap) - width / 2,
+        x: col * (size + gap) - width / 2 + (row === rows - 1 ? ((cols - last) * (size + gap)) / 2 : 0),
         y: row * (size + gap),
         // Off the screen, in any direction, a little turned.
         ...(() => {
@@ -59,7 +68,7 @@ export function GatherSquares({ colors, settled, opening = false, onOpen }: { co
         flip: Math.random() < 0.5 ? 'normal' : 'reverse',
       }
     })
-    return { squares, height, size, width }
+    return { squares, height, size, width, bow }
   }, [count, colors])
 
   // They set off once the screen, with them off it, has really been drawn (two frames),
@@ -80,7 +89,7 @@ export function GatherSquares({ colors, settled, opening = false, onOpen }: { co
   }, [phase])
 
   return (
-    <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} data-openable={onOpen ? '' : undefined} onClick={opening ? undefined : onOpen} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px` } as CSSProperties} aria-hidden="true">
+    <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} data-openable={onOpen ? '' : undefined} onClick={opening ? undefined : onOpen} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px`, '--b': `${bow}px` } as CSSProperties} aria-hidden="true">
       {squares.map((square, index) => (
         <i
           key={index}
