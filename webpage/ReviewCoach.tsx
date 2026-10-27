@@ -13,6 +13,14 @@ const NOTES = [
 
 type Box = { left: number, top: number, width: number, height: number }
 
+// Once seen, not again: a mark in the browser's own storage (like the theme), only "seen",
+// nothing about the answers or the result; it never leaves the device (Pages.tsx, the
+// cookies and privacy pages, say so).
+const SEEN = 'coach-seen'
+const seenBefore = () => {
+  try { return localStorage.getItem(SEEN) === '1' } catch { return false }
+}
+
 export function ReviewCoach({ list }: { list: RefObject<HTMLOListElement | null> }) {
   // 0 waiting to be seen, 1 and 2 the notes, 3 done.
   const [step, setStep] = useState(0)
@@ -27,6 +35,8 @@ export function ReviewCoach({ list }: { list: RefObject<HTMLOListElement | null>
   }
 
   useEffect(() => {
+    if (step === 0 && seenBefore()) return setStep(3)
+    if (step === 1) try { localStorage.setItem(SEEN, '1') } catch { /* Storage may be disabled. */ }
     const key = target(1)
     if (step !== 0 || !key) return
     const seen = new IntersectionObserver(([entry]) => {

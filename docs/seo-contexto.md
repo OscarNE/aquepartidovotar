@@ -14,8 +14,10 @@ corresponde a la persona titular del proyecto y a quien lleve lo legal:
    Cada `pnpm build` avisa mientras queden («Aviso: datos legales de prueba sin
    sustituir…»). Al ponerlos, `pending: false`.
 2. **Revisión jurídica** de Aviso legal, Privacidad y Cookies: son borradores. En
-   especial, confirmar que guardar solo la preferencia de tema (claro/oscuro) en el
-   navegador no exige banner ni consentimiento (en principio exento) y si el alojamiento
+   especial, confirmar que guardar en el navegador (localStorage) solo la preferencia de
+   tema (claro/oscuro) y las marcas `coach-seen` y `context-hint-seen` (ya vio las
+   indicaciones del resultado o del test; ReviewCoach.tsx, Quiz.tsx) no exige banner ni consentimiento (en principio exento: son
+   funcionales y no salen del dispositivo) y si el alojamiento
    (CloudFront/WAF) guarda registros de acceso y cuánto tiempo: lo que diga Privacidad
    debe coincidir.
 3. **Nada de recoger respuestas** (estadísticas, envío de datos): son opiniones

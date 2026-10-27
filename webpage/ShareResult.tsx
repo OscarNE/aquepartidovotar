@@ -172,6 +172,26 @@ export function ShareResult({ results, testTitle, children }: { results: Ranked[
             <span className="sr-only">X</span>
           </a>
         </li>
+        {/* On ordenador, where there is room and seldom a share sheet, three more (landing.css
+            shows them only there). */}
+        <li className="quiz-share-wide">
+          <a title="Telegram" href={`https://t.me/share/url?url=${encodeURIComponent(TEST_URL)}&text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
+            <span className="quiz-share-key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11.2l6.2 2.1L18 7.5l-6.6 7.1 7 5.4z" /></svg></span>
+            <span className="sr-only">Telegram</span>
+          </a>
+        </li>
+        <li className="quiz-share-wide">
+          <a title="Bluesky" href={`https://bsky.app/intent/compose?text=${encoded}`} target="_blank" rel="noopener noreferrer">
+            <span className="quiz-share-key"><svg viewBox="0 0 24 24" aria-hidden="true"><path className="fill" d="M6.3 4.5C8.6 6.2 11.1 9.7 12 11.6c.9-1.9 3.4-5.4 5.7-7.1 1.7-1.2 4.3-2.2 4.3.8 0 .6-.3 5-.5 5.7-.7 2.5-3.3 3.2-5.6 2.8 4 .7 5 3 2.8 5.2-4.2 4.3-6-1.1-6.5-2.5L12 16l-.2.5c-.5 1.4-2.3 6.8-6.5 2.5-2.2-2.2-1.2-4.5 2.8-5.2-2.3.4-4.9-.3-5.6-2.8C2.3 10.3 2 5.9 2 5.3c0-3 2.6-2 4.3-.8z" /></svg></span>
+            <span className="sr-only">Bluesky</span>
+          </a>
+        </li>
+        <li className="quiz-share-wide">
+          <a title="LinkedIn" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(TEST_URL)}`} target="_blank" rel="noopener noreferrer">
+            <span className="quiz-share-key"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" /><path d="M8 11v5.5M8 7.8v.01M11.5 16.5V11m0 2.8a2.6 2.6 0 0 1 5.2 0v2.7" /></svg></span>
+            <span className="sr-only">LinkedIn</span>
+          </a>
+        </li>
         <li>
           <button type="button" title="Compartir" onClick={share}>
             <span className="quiz-share-key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" /><path d="M6 11v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-8" /></svg></span>

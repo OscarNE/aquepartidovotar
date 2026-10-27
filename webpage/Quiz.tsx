@@ -8,6 +8,10 @@ import { ResultReview } from './ResultReview'
 import { RollingCubes } from './RollingCubes'
 import { ShareResult } from './ShareResult'
 
+// The site's ordenador screens (landing.css, its last block): landscape, from 900px wide,
+// no touch screen.
+const ORDENADOR = '(min-width: 900px) and (orientation: landscape) and (not (pointer: coarse))'
+
 export type TestId = 'votaciones' | 'programas'
 export type QuizLength = 20 | 50
 
@@ -534,7 +538,11 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
   const [debugEnabled, setDebugEnabled] = useState(false)
   const [contextOpen, setContextOpen] = useState(false)
   const [contextSheet, closeContext] = useContextSheet(contextOpen, () => setContextOpen(false))
-  const [contextHint, setContextHint] = useState(true)
+  // The note by the + (phones and tablets), once per browser: a mark in its own storage,
+  // only "seen", like the result's notes (ReviewCoach.tsx); never leaves the device.
+  const [contextHint, setContextHint] = useState(() => {
+    try { return localStorage.getItem('context-hint-seen') !== '1' } catch { return true }
+  })
   const advance = useRef<ReturnType<typeof setTimeout>>(undefined)
   useEffect(() => () => clearTimeout(advance.current), [])
 
@@ -554,6 +562,11 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     return shuffled(data.questions.filter((question) => only.includes(question.id)))
       .map((question) => ({ ...question, answers: shuffled(question.answers) }))
   }, [data, length, only])
+  // Marked as seen once it is really on the screen (the first question has a context).
+  const hintShown = contextHint && currentIndex === 0 && !finished && !atEnd && !!questions[0]?.context
+  useEffect(() => {
+    if (hintShown) try { localStorage.setItem('context-hint-seen', '1') } catch { /* Storage may be disabled. */ }
+  }, [hintShown])
   // The present's squares: the parties' colours at random, one per question, chosen once.
   const giftColors = useMemo(() => {
     const colors = data?.parties.map((party) => party.color) ?? []
@@ -627,7 +640,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     if (finished && list) fitPartyNames(list)
   }, [finished, showAllResults])
 
-  // Unfolding or folding the ranking slides: the list's height goes from the old to the
+  // Unfolding or folding the ranking slides (not on ordenador: below): the list's height goes from the old to the
   // new one, and what is under it follows, instead of jumping (the new rows' own entrance
   // is landing.css). Measured before the change (toggleRanking) and after it (here).
   const rankingFrom = useRef<number | null>(null)
@@ -639,7 +652,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     const list = rankingRef.current
     const from = rankingFrom.current
     rankingFrom.current = null
-    if (!list || from === null || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (!list || from === null || matchMedia(ORDENADOR).matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const to = list.offsetHeight
     if (from === to) return
     list.style.height = `${from}px`
@@ -651,6 +664,52 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     const timer = setTimeout(done, 480)
     return () => { clearTimeout(timer); done() }
   }, [showAllResults])
+
+  // Showing all the parties or only the first, the ranking's column (on ordenador, centred
+  // on its own: landing.css) slides from where it was to its new place, instead of jumping.
+  // Only on ordenador (landing.css's block of the same name), where the list sits beside the
+  // winner; elsewhere the list grows in place, as it was.
+  // Its key («Ver los 9 partidos») glides too, inside it, to where the list now ends, and
+  // its words change with a fade.
+  const rankingSide = useRef<HTMLDivElement>(null)
+  const rankingTop = useRef<{ side: number, key: number } | null>(null)
+  useLayoutEffect(() => {
+    const side = rankingSide.current
+    const key = side?.querySelector<HTMLElement>('.quiz-result-more')
+    const before = rankingTop.current
+    rankingTop.current = null
+    if (!side || !before || !matchMedia(ORDENADOR).matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const timing = { duration: 420, easing: 'cubic-bezier(.2, .7, .2, 1)' }
+    // Both measured before anything moves (an animation applies at once, and the key's
+    // place would include the column's).
+    const sideTop = side.getBoundingClientRect().top
+    const keyTop = key?.getBoundingClientRect().top
+    const shift = before.side - sideTop
+    if (Math.abs(shift) > 1) side.animate([{ translate: `0 ${shift}px` }, { translate: '0 0' }], timing)
+    if (!key || keyTop === undefined) return
+    const keyShift = before.key - (keyTop - sideTop)
+    key.animate([{ translate: `0 ${keyShift}px` }, { translate: '0 0' }], timing)
+    key.animate([{ opacity: .35 }, { opacity: 1 }], { duration: 320, easing: 'ease-out' })
+  }, [showAllResults])
+
+  // Folding them back, the parties after the fifth leave (fading up, the last first)
+  // before the list shrinks; unfolding, they come in from the CSS.
+  const toggleAllResults = () => {
+    const fold = () => {
+      const side = rankingSide.current
+      const top = side?.getBoundingClientRect().top ?? 0
+      const key = side?.querySelector('.quiz-result-more')?.getBoundingClientRect().top ?? top
+      rankingTop.current = side ? { side: top, key: key - top } : null
+      toggleRanking()
+    }
+    const leaving = showAllResults ? [...(rankingSide.current?.querySelectorAll<HTMLElement>('.quiz-ranking > li:nth-child(n + 6)') ?? [])] : []
+    if (!leaving.length || !matchMedia(ORDENADOR).matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return fold()
+    const outs = leaving.reverse().map((item, index) => item.animate(
+      [{ opacity: 1, translate: '0 0' }, { opacity: 0, translate: '0 -8px' }],
+      { duration: 200, delay: index * 40, easing: 'ease-in', fill: 'forwards' },
+    ))
+    Promise.all(outs.map((out) => out.finished)).then(fold, fold)
+  }
 
   const results = useMemo(
     () => (data ? calculateResults(data, questions, answers) : []),
@@ -752,9 +811,10 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         style={giftFrom.current ? { '--after-wall': '.8s' } as CSSProperties : undefined}
       >
         <ResultWall colors={wallColors} from={giftFrom.current} />
-        {/* The first screen's part: no box of its own on phones and desktops (display:
-            contents); on tablets it fills the screen, its content centred (landing.css). */}
+        {/* The first screen, together: on ordenador it fills the screen in two columns
+            (landing.css); elsewhere the box steps aside (display: contents). */}
         <div className="quiz-result-first">
+        <div className="quiz-result-main">
         {/* What the result is measured against, the test's own words. */}
         <p className="quiz-result-eyebrow" data-fit><span>{test === 'programas' ? 'Según sus programas electorales' : 'Según las votaciones del Congreso'}</span></p>
         <div className="quiz-result-head">
@@ -765,7 +825,9 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           <p className="quiz-result-score"><strong>{best?.similarity}</strong><span>/100</span></p>
         </div>
         <p className="quiz-result-meta" data-fit><span>{standing}</span></p>
+        </div>
 
+        <div ref={rankingSide} className="quiz-result-side">
         <ol ref={rankingRef} className="quiz-ranking" aria-label="Afinidad con cada partido">
           {visibleResults.map((party, index) => (
             <li key={party.id} style={{ '--i': index } as CSSProperties}>
@@ -780,10 +842,11 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         </ol>
 
         {results.length > 5 && (
-          <button className="quiz-result-more" type="button" onClick={toggleRanking}>
+          <button className="quiz-result-more" type="button" onClick={toggleAllResults}>
             {showAllResults ? 'Ver solo los primeros' : `Ver los ${results.length} partidos`}<Arrow />
           </button>
         )}
+        </div>
 
         {/* Sharing first, by the thumb: the result as a card with the brand. */}
         {/* The disclaimer where it is needed, by the result, above the ways to share it. */}

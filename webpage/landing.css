@@ -1011,6 +1011,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .keycap-mode { display: none; }
 .test-modes-panel-title { display: none; } /* ordenador only (its block) */
 .quiz-context-inline { display: none; } /* ordenador only (its block) */
+.quiz-result-first, .quiz-result-main, .quiz-result-side { display: contents; } /* boxes only on ordenador (its block) */
+.quiz-share-wide { display: none; } /* the extra ways to share: ordenador only (its block) */
 
 /* Buttons with softly rounded corners, like the test page's (trying it out). */
 .start-test-link, .test-source-start button { border-radius: 12px; }
@@ -1384,19 +1386,21 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 }
 /* The party's colour opens the name, on its first line. */
 .quiz-result-head .quiz-result-swatch { display: inline-block; width: .62em; height: .62em; margin-right: .28em; border-radius: 6px; vertical-align: -.02em; transform-origin: 50% 100%; }
-/* The winner's square hops now and then, with a little squash on landing: alive, not busy. */
+/* The winner's square hops twice, with a little squash on landing, and then stays still:
+   hopping on and on it read as a notification asking for attention (Antón). */
 @media (prefers-reduced-motion: no-preference) {
-  /* The first hop as soon as the headline is in, then one every 2.6s. */
-  .quiz-result-head .quiz-result-swatch { animation: winner-hop 2.6s cubic-bezier(.3, 0, .3, 1) calc(var(--after-wall) + .5s) infinite; }
+  /* As soon as the headline is in: a hop, a breath (.2s) and the second, then still. */
+  .quiz-result-head .quiz-result-swatch { animation: winner-hop 2.2s cubic-bezier(.3, 0, .3, 1) calc(var(--after-wall) + .5s) 1; }
 }
 @keyframes winner-hop {
-  0%, 35%, 100% { transform: none; }
-  4% { transform: scale(1.12, .86); }
-  12% { transform: translateY(-38%) scale(.94, 1.08); }
-  20% { transform: translateY(-46%) rotate(8deg); }
-  28% { transform: none; }
-  31% { transform: scale(1.1, .88); }
-  34% { transform: scale(.98, 1.03); }
+  /* Two hops, each as long as before (.9s), .2s apart. */
+  0%, 41.4%, 50%, 91.4%, 100% { transform: none; }
+  4.7%, 54.7% { transform: scale(1.12, .86); }
+  14.2%, 64.2% { transform: translateY(-38%) scale(.94, 1.08); }
+  23.6%, 73.6% { transform: translateY(-46%) rotate(8deg); }
+  33.1%, 83.1% { transform: none; }
+  36.6%, 86.6% { transform: scale(1.1, .88); }
+  40.2%, 90.2% { transform: scale(.98, 1.03); }
 }
 .quiz-result-score { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
 .quiz-result-score strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 10vw, 56px); line-height: 1; }
@@ -2342,6 +2346,64 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
     max-width: 22em; margin-top: calc(var(--hero-u) * .3); font-size: max(19px, var(--hero-u) * .5); line-height: 1.2;
     text-align: center; text-align-last: center; text-wrap: balance; /* centred like its title, two even lines */
   }
+  /* The result's first screen fills the screen, in two columns: on the left the winner,
+     its score, how many answers matched, the note and the ways to share; on the right the
+     ranking; «¿Por qué te ha salido…?» across, at the bottom. */
+  .quiz-result { max-width: none; padding-top: 0; }
+  .quiz-result-first {
+    display: grid; min-height: calc(100svh - var(--notice-h) - var(--header-h));
+    padding: var(--page-top) 0 4svh; align-content: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: minmax(4svh, 1fr) auto auto minmax(4svh, 1fr) auto; /* the two columns in the middle of the height, never against its edges */
+  }
+  .quiz-result-main, .quiz-result-side { display: flex; flex-direction: column; min-width: 0; }
+  .quiz-result-main { grid-area: 2 / 1; }
+  /* The ranking level with the winner's column; showing all the parties, it centres on its
+     own in the height (the spacers' rows too): only it moves (sliding, Quiz.tsx), the
+     winner's column stays. */
+  .quiz-result-side { grid-area: 2 / 2 / 4 / 3; align-self: start; }
+  .quiz-result-side:has(.quiz-ranking > li:nth-child(6)) { grid-area: 1 / 2 / 5 / 3; align-self: center; }
+  .quiz-result-side .quiz-ranking { margin-top: 0; padding-top: 0; border-top: 0; } /* no rule: beside the winner, not under it */
+  /* All the parties shown: the rows closer, so the block stays in the middle of the screen. */
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) { gap: 9px; }
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) li { row-gap: 6px; }
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) + .quiz-result-more { margin-top: 14px; }
+  @media (prefers-reduced-motion: no-preference) {
+    /* The rest of the parties, shown later («Ver los 9 partidos»): straight away, one
+       after the other, not after the result's own entrance. */
+    .quiz-ranking li:nth-child(n + 6) { animation-duration: .35s; animation-delay: calc((var(--i) - 5) * .05s); }
+    .quiz-ranking li:nth-child(n + 6) .quiz-ranking-bar i { animation-duration: .5s; animation-delay: calc((var(--i) - 5) * .05s + .05s); }
+  }
+  .quiz-result-side .quiz-result-more { align-self: flex-start; }
+  .quiz-result-first > .quiz-share { grid-area: 3 / 1; align-self: start; }
+  /* The ways to share from the left margin, three more here (Telegram, Bluesky, LinkedIn). */
+  .quiz-share-wide { display: block; }
+  /* One row always: the keys give a little on narrow columns (down to 36px wide). */
+  .quiz-result-first .quiz-share-links { justify-content: center; gap: min(12px, 1.2vw); max-width: none; }
+  .quiz-result-first .quiz-share-links li { flex: 1 1 0; min-width: 36px; } /* the keys grow to fill the column */
+  .quiz-result-first .quiz-share-key { width: 100%; }
+  .quiz-result-first > .quiz-why { grid-area: 5 / 1 / 6 / 3; justify-self: center; align-self: end; }
+
+  /* «Tus respuestas, una a una» in two columns too, the whole of it on the screen once
+     the hook brings it in: on the left the title, the lede, the search and the note on
+     «estimada» and the two keys, at reading sizes; on the right the questions' box, as
+     tall as the screen leaves it. The rolling cubes across, under them. */
+  .quiz-review {
+    display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: auto auto auto auto 1fr auto; align-items: start;
+    --review-h: calc(100svh - var(--header-h) - 2 * var(--page-top)); /* the box as tall as the screen leaves it */
+    padding-top: var(--page-top); /* the band's top edge is where this screen starts: little room above */
+  }
+  .quiz-review > h2 { grid-area: 1 / 1; scroll-margin-top: calc(var(--header-h) + var(--page-top)); }
+  .quiz-review-lede { grid-area: 2 / 1; margin-top: calc(var(--hero-u) * .35); font-size: max(19px, var(--hero-u) * .48); line-height: 1.25; text-align-last: left; }
+  .quiz-review-tools { grid-area: 3 / 1; margin-top: calc(var(--hero-u) * .7); }
+  .quiz-review-note { grid-area: 4 / 1; margin-top: calc(var(--hero-u) * .5); padding-inline: 4px; }
+  .quiz-review-list { grid-area: 1 / 2 / 6 / 3; margin-top: 0; height: var(--review-h); max-height: none; padding: 8px clamp(20px, 2.4vw, 36px); } /* roomier inside */
+  /* The two keys in the left column, under the note: the whole section on one screen. */
+  .quiz-review > .quiz-result-actions { grid-area: 5 / 1; justify-self: start; width: min(100%, 440px); margin: calc(var(--hero-u) * .7) 0 0; }
+  .landing .quiz-review > .quiz-result-actions .start-test-link { padding-inline: 8px; font-size: clamp(14px, .9vw + 5px, 17px); white-space: nowrap; } /* one line, even in a narrow column */ /* its own width: auto margins in a grid would shrink it */
+  .quiz-review > .rolling-cubes { grid-area: 6 / 1 / 7 / 3; }
+
   /* The gift's squares larger here (GatherSquares.tsx reads it). */
   :root { --gather-k: .88; }
   /* The context always in view under the question, a small label over it: no + to open
