@@ -1,12 +1,14 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 
-// Your answers as dice: one cube per answer, in the colour of the party it added most to,
-// its edges bevelled round, shaded by a light; they are thrown into the room, tumbling as they fall,
+// Your answers as dice: one cube per answer, like the landing cube's pieces, its tiles in
+// the colour of the party it added most to; they are thrown into the room, tumbling as they fall,
 // and each comes to rest somewhere on the floor clear of the others, turned any way
 // round, a small bounce as it lands. Once in view, once; a click throws them again,
 // elsewhere. Only where landing.css shows it (ordenador).
 
 const FALL_MS = 1400
+// A side's tile, inset on it as the landing cube's (.face's padding and radius).
+const TILE: CSSProperties = { inset: '12%', borderRadius: '11%' }
 // Over this long they set off: the front ones first, then on to the back, each falling
 // over the empty floor behind it, never past one already down (seen from the front and
 // above, a die falls past the ones further back).
@@ -70,6 +72,29 @@ export function polygon(points: Point[], outward: Point, tile = false) {
       '--tile': shade(0.35),
     } as CSSProperties,
   }
+}
+
+// A die like the landing cube's pieces (Cube.tsx): six flat sides in the page's colour
+// (--cube-body), each with a rounded tile in the die's one colour inset on it, no light.
+export function tiledCube(size: number) {
+  const half = size / 2
+  const parts = []
+  for (const axis of [0, 1, 2])
+    for (const sign of [-1, 1]) {
+      const corner = (a: number, b: number): Point => {
+        const point: Point = [0, 0, 0]
+        point[axis] = sign * half
+        const [first, second] = [0, 1, 2].filter((each) => each !== axis)
+        point[first] = a
+        point[second] = b
+        return point
+      }
+      const outward: Point = [0, 0, 0]
+      outward[axis] = sign
+      const part = polygon([corner(-half, -half), corner(half, -half), corner(half, half), corner(-half, half)], outward, true)
+      parts.push({ ...part, style: { ...part.style, background: 'var(--cube-body)', '--tile': 'var(--c)' } as CSSProperties })
+    }
+  return parts
 }
 
 // A die of side `size` with rounded edges: its six sides a little smaller (each with a
@@ -200,8 +225,8 @@ export function AnswerDice({ colors }: { colors: string[] }) {
   // room; a die over its edge is drawn over the page, not cut (landing.css).
   const { wide: FLOOR_W, deep: FLOOR_D } = floorFor(colors.length)
   const die = Math.max(8, (size.width / 14.5) * (11 / FLOOR_W))
-  // Its shape, the same for all (in this size): sides, bevels and corners.
-  const shape = useMemo(() => bevelledCube(Math.round(die * 10) / 10), [die])
+  // Its shape, the same for all (in this size): six sides, each with its tile.
+  const shape = useMemo(() => tiledCube(Math.round(die * 10) / 10), [die])
 
   return (
     <div className="quiz-review-dice">
@@ -212,7 +237,7 @@ export function AnswerDice({ colors }: { colors: string[] }) {
         aria-label={`Tus ${colors.length} respuestas como dados, del color del partido al que más sumó cada una. Pulsa para tirarlos otra vez.`}
         onClick={() => { if (landed) { setLanded(false); setRound((each) => each + 1) } }}
       >
-        <div className="dice-floor" data-landed={landed ? '' : undefined} style={{ '--s': `${die}px`, '--w': FLOOR_W, '--d': FLOOR_D, '--lift': `${-size.height * 1.3}px` } as CSSProperties}>
+        <div className="dice-floor" data-landed={landed ? '' : undefined} style={{ '--s': `${die}px`, '--w': FLOOR_W, '--d': FLOOR_D, '--lift': `${-size.height * 1.3}px`, '--cube-body': 'var(--bg)' } as CSSProperties}>
           {size.width > 0 && dice.map((each, index) => ({ each, index })).sort((a, b) => a.each.z - b.each.z).map(({ each, index }) => (
             <div
               key={`${round}-${index}`}
@@ -223,7 +248,7 @@ export function AnswerDice({ colors }: { colors: string[] }) {
               } as CSSProperties}
             >
               {/* Its sides carry a rounded tile, in their own plane (landing.css). */}
-              {shape.map((part, at) => <i key={at} style={part.style}>{part.tile && <b />}</i>)}
+              {shape.map((part, at) => <i key={at} style={part.style}>{part.tile && <b style={TILE} />}</i>)}
             </div>
           ))}
         </div>

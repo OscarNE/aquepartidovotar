@@ -15,7 +15,9 @@ const TRIP_MS = 550
 // time. `settled`: already seen, it shows wrapped at once, only the wave running.
 // `opening`: Ver mi resultado pressed, the bow flies off and the squares swell, about to
 // burst into the result's wall (Quiz.tsx).
-export function GatherSquares({ colors, settled, opening = false }: { colors: string[], settled: boolean, opening?: boolean }) {
+// `onOpen`: a click on the present opens it too, as «Ver mi resultado» (that key stays the
+// way for the keyboard and screen readers: the present is not announced).
+export function GatherSquares({ colors, settled, opening = false, onOpen }: { colors: string[], settled: boolean, opening?: boolean, onOpen?: () => void }) {
   const count = colors.length
   // Away (off the screen), flying in, landed ('swollen': the bow and the trembling).
   const [phase, setPhase] = useState<'scattered' | 'gathered' | 'swollen'>(() =>
@@ -78,7 +80,7 @@ export function GatherSquares({ colors, settled, opening = false }: { colors: st
   }, [phase])
 
   return (
-    <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px` } as CSSProperties} aria-hidden="true">
+    <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} data-openable={onOpen ? '' : undefined} onClick={opening ? undefined : onOpen} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px` } as CSSProperties} aria-hidden="true">
       {squares.map((square, index) => (
         <i
           key={index}

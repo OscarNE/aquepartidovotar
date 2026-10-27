@@ -770,7 +770,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         <p className="quiz-end-note">Puedes ver ya tu resultado o volver atrás para cambiar alguna respuesta.</p>
         {/* The answers just given, gathered (not sorted: that is the result), in the middle
             as the landing's cube. */}
-        <GatherSquares colors={giftColors} settled={giftSeen.current} opening={opening} />
+        <GatherSquares colors={giftColors} settled={giftSeen.current} opening={opening} onOpen={openGift} />
         {/* Where the arrows were: back, to the last question, and the rest of the row for
             the result. */}
         <nav className="quiz-nav quiz-end-nav" aria-label="Final del test">

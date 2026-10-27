@@ -742,6 +742,34 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .method .topic-basis { text-align: justify; text-align-last: left; hyphens: auto; }
 .method .topic-basis { margin: 0 0 18px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; font-weight: 600; line-height: 1.4; }
 .topic-house { display: none; } /* ordenador only (its block) */
+/* Inmigración's figure (FallingBlocks.tsx), in the house's room (shown where it is): cubes
+   falling through it without end, each in its lane, turning, appearing under its top and
+   fading, smaller, as they reach its foot: none cut at its edges. Faded side by side (a cube's own opacity would flatten it). */
+.topic-flow { container-type: size; cursor: default; --cube: clamp(22px, 2.4vw, 40px); }
+.flow-block {
+  position: absolute; top: 0; left: calc(var(--cube) * 1.2 + (100% - var(--cube) * 2.4) * var(--x)); transform-style: preserve-3d; /* its lane, clear of the room's sides */
+  animation: flow-fall var(--fall) linear var(--at) infinite;
+}
+.flow-block span {
+  position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+  background: var(--cube-body); backface-visibility: hidden;
+  animation: flow-fade var(--fall) linear var(--at) infinite;
+}
+.flow-block span::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--c); }
+.flow-block span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+/* Each seen the same way all through (a little above, turned on the upright: --yaw), only
+   spinning in the page's plane: its sides are seen as squares, never stretched. */
+@keyframes flow-fall {
+  from { transform: translateY(calc(var(--cube) * 1.2)) rotate(0deg) scale(var(--k)) rotateX(-24deg) rotateY(var(--yaw)); }
+  to { transform: translateY(100cqh) rotate(var(--spin)) scale(calc(var(--k) * .55)) rotateX(-24deg) rotateY(var(--yaw)); }
+}
+@keyframes flow-fade { 0% { opacity: 0; } 12%, 55% { opacity: 1; } 90%, 100% { opacity: 0; } } /* appearing inside the room, as it fades out: never cut at its edges */
+@media (prefers-reduced-motion: reduce) { .flow-block, .flow-block span { animation-play-state: paused; } }
 /* Each test's announcement ends in its key, like the test page's: how many questions, then
    «Comenzar test», which opens the site's test on them (main.tsx). */
 /* The tests' band: the other colour, edge to edge, the room of the landing's sections;
@@ -1262,6 +1290,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   padding: var(--page-top) var(--page-x) calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
 }
 .quiz-end .gather { margin: auto 0; }
+.gather[data-openable] { cursor: pointer; -webkit-tap-highlight-color: transparent; } /* a click on it opens it (Quiz.tsx) */
 /* The squares fly in from off the screen: clipped at its edges, no scrollbar meanwhile. */
 .quiz-end { overflow: clip; }
 /* The answers' squares (GatherSquares.tsx): placed from the middle top of their box by
