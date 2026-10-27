@@ -1,0 +1,21 @@
+/* Pantallas grandes: ordenador from 1600px on. Its own block, apart from ordenador's. The
+   content stops widening at 1200px, the rest going to the margins (--page-x): everything
+   sized from the column's width (the hero's lines, the titles fitted to it) or capped by
+   the screen stays as on a 1650px screen, not growing on. It sets in smoothly: until the
+   margins reach 280px (about 1760px) nothing changes. */
+@media (min-width: 1600px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .landing { --page-x: max(clamp(104px, 13.5vw, 280px), (100vw - 1200px) / 2); }
+  /* The unit (the type and the room in it) held at 60px: a tall screen no longer swells
+     the titles, the ranking, the topic pages' heads. */
+  .landing { --hero-u: min(var(--hero-k) * clamp(52px, 3vw + 36px, 64px), (100svh - 120px) / 13, 60px); }
+  /* The notice over the header grows a little with the screen: 13px at 1600px (as on
+     ordenador: no jump), 17px from about 2560px; the bar as tall in proportion. */
+  .landing { --notice-fs: clamp(13px, 13px + (100vw - 1600px) * .0042, 17px); --notice-h: calc(var(--notice-fs) * 2.46); }
+  .election-notice { font-size: var(--notice-fs); }
+  /* Metodología, Fuentes and the other pages of reading: the text a little bigger and the
+     column a little wider as the screen grows (from 1600px, so no jump), to 20px and
+     140px more at about 2560px. */
+  .method { --read-grow: clamp(0px, (100vw - 1600px) / 960 * 140, 140px); max-width: calc(68ch + var(--read-grow) + 2 * var(--page-x)); }
+  .method p, .method li { font-size: calc(17px + var(--read-grow) / 140 * 3); }
+  .method:has(.method-share), .method:has([data-filter="votes"]) { --read: calc(40rem + var(--read-grow)); } /* Metodología's and Fuentes' column (ordenador's 40rem), the same growth */
+}

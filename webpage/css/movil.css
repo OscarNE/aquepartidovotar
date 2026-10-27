@@ -1,0 +1,17 @@
+/* Móvil: phones, upright, or on their side with a touch screen. */
+
+/* Móvil: what is neither tablet nor ordenador (narrow portrait, phones in landscape). */
+@media (max-width: 599px), (orientation: landscape) and (max-width: 899px) and (pointer: coarse) {
+  /* The result a little lower on the screen, as one block, where the screen has room to
+     spare under it (tall phones); on short ones it stays where it was. */
+  .quiz-result { padding-top: calc(28px + clamp(0px, (100svh - 736px) * .5, 48px)); } /* up to half the room under the link to «¿Por qué…?» */
+  /* The note and the keys closer under «Ver los N partidos»: the room there was more than
+     anywhere else on the screen. */
+  .quiz-share { margin-top: 16px; }
+  /* «Tus respuestas»: no scroll of its own, the whole list in the page. */
+  .quiz-review-list { max-height: none; overflow: visible; scrollbar-gutter: auto; padding-block: 12px; } /* a little room over the first question and under the last */
+  /* A topic's figure over the name (Vivienda's house, Inmigración's falling cubes): a low
+     room across the column, the cubes small. */
+  .method > .topic-house { --fig-h: clamp(110px, 36vw, 160px); --fig-gap: 12px; }
+  .method > .topic-flow { --cube: 14px; }
+}

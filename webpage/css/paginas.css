@@ -1,0 +1,264 @@
+/* The static pages (prerender.mjs): Metodología, Fuentes, the topic pages, the legal
+   ones; and the rolling cubes under them. */
+
+/* The methodology page: static HTML (prerender.mjs), with the landing's header and footer.
+   Mobile first: a single readable column. */
+.method-page { grid-template-rows: auto 1fr auto; }
+.method { padding: var(--page-top) var(--page-x) 72px; max-width: calc(68ch + 2 * var(--page-x)); }
+.method-kicker { margin: 0 0 12px; color: var(--muted); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; }
+.method h1 {
+  margin: 0 0 16px; font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(34px, 6vw, 56px); font-weight: 700; line-height: 1.08; letter-spacing: -.035em;
+}
+.method-lede { margin: 0 0 8px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(20px, 2.6vw, 26px); line-height: 1.35; }
+.method section { padding-top: clamp(36px, 6vw, 56px); }
+.method h2 {
+  margin: 0 0 14px; font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(25px, 3.4vw, 34px); font-weight: 700; line-height: 1.15; letter-spacing: -.03em;
+}
+.method h3 { margin: 24px 0 8px; font-size: 18px; font-weight: 750; }
+.method p, .method li { font-size: 17px; line-height: 1.6; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+.method p { margin: 0 0 14px; }
+.method ul { margin: 0 0 14px; padding-left: 1.2em; }
+.method-table { border-collapse: collapse; margin: 4px 0 18px; font-size: 16px; }
+.method-table th { padding: 6px 16px 6px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 20px; text-align: right; white-space: nowrap; }
+.method-table td { padding: 6px 0; line-height: 1.4; }
+.method-table tr + tr { border-top: 1px solid var(--line); }
+.method > .landing-method-link { margin-top: 40px; }
+
+/* The other static pages share the methodology's column. */
+.method-facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; margin: 0 0 14px; font-size: 17px; line-height: 1.5; }
+.method-facts dt { font-weight: 700; }
+.method-facts dd { margin: 0; }
+.method .method-sources { margin: 0 0 14px; padding-left: 0; list-style: none; }
+.method .method-sources li { padding: 10px 0; border-top: 1px solid var(--line); text-align: left; hyphens: manual; line-height: 1.45; overflow-wrap: anywhere; }
+.method-sources li strong { display: block; }
+.method-sources small { display: block; color: var(--muted); font-size: 14px; }
+.method-more summary { cursor: pointer; font-weight: 700; padding: 8px 0 12px; }
+.method a { color: var(--fg); text-underline-offset: 5px; text-decoration-thickness: 1.5px; } /* the underline clear of the letters */
+
+/* Methodology (Methodology.tsx): one of its sections, the score, a band of the other
+   colour; the parties as their chips; the scale and the share of documented values drawn. */
+/* Fuentes: each programme under its party's colour; in the band, the votes' paragraph in
+   the type of the landing's statements, and «Ver las…» as the site's arrow links (the
+   arrow turns down when open). */
+.method-swatch { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 3px; vertical-align: .05em; }
+.method .method-band-lede {
+  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 3.6vw, 34px); line-height: 1.2; letter-spacing: -.03em;
+  text-align: justify; text-align-last: left; hyphens: auto;
+}
+.method-band-lede a { color: inherit; }
+.method-band .method-more summary {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; padding: 8px 0; font-weight: 700; list-style: none; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.method-band .method-more summary::-webkit-details-marker { display: none; }
+.method-band .method-more summary .arrow { transition: transform .25s cubic-bezier(.3, 0, .2, 1); }
+.method-band .method-more[open] summary .arrow { transform: rotate(90deg); }
+/* The 131 votes in a box of their own that scrolls, like the result's review: most of
+   the screen, framed; white with black words with the light theme. */
+.method-band .method-search { margin-top: 18px; }
+.method .method-search .quiz-review-count { margin: 0 4px; font-size: 13px; text-align: left; } /* not the column's paragraph */
+.method-band .method-search + .method-sources { margin-top: 12px; }
+.method-sources li[hidden] { display: none; }
+.method-band .method-sources {
+  max-height: 64svh; margin-top: 18px; padding: 0 16px; overflow-y: auto; overscroll-behavior: contain;
+  border: 1.5px solid var(--line); border-radius: 20px; scrollbar-width: thin; scrollbar-gutter: stable;
+}
+.method-band .method-sources li:first-child { border-top: 0; }
+.landing[data-theme="light"] .method-band .method-sources {
+  --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4; background: var(--bg); color: var(--fg); border-color: var(--bg);
+}
+/* The cubes inside the band: its black their edges, well under the link, edge to edge. */
+.method-band .rolling-cubes { --cube-body: var(--bg); margin: clamp(140px, 26vw, 220px) calc(-1 * var(--page-x)) 0; }
+/* A page that ends in its band goes straight into the footer, no white strip between. */
+.method:has(> .method-band:last-child) { padding-bottom: 0; }
+.method > .rolling-cubes { margin: clamp(140px, 26vw, 220px) calc(-1 * var(--page-x)) 0; } /* edge to edge, as on the landing, well under the key */
+.method .method-band {
+  margin-top: 72px; /* the standard end of a stretch of page before a band, as on the topic pages */
+  padding: var(--section-top) 0 clamp(64px, 10vw, 128px);
+  background: var(--bg); color: var(--fg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax);
+}
+.landing[data-theme="light"] .method-band.inverted { --bg: #161616; --line: #383838; }
+.landing[data-theme="dark"] .method-band.inverted { --bg: #000; }
+.method .method-band + .method-step { padding-top: var(--section-top); }
+/* The parties justified like a line of text: spread edge to edge, the last line from the left. */
+.method .method-parties { margin: 4px 0 18px; padding: 0; list-style: none; text-align: justify; text-align-last: left; line-height: 2; }
+.method .method-parties li { display: inline-flex; align-items: center; gap: 6px; margin-right: 6px; font-size: 15px; font-weight: 700; }
+.method-parties i { width: 12px; height: 12px; border-radius: 3px; }
+.method .method-aside { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
+.method-scale td { display: grid; gap: 6px; padding: 10px 0; }
+.method-scale-bar { display: block; width: 120px; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--fg) 12%, var(--bg)); overflow: hidden; }
+.method-scale-bar i { display: block; height: 100%; border-radius: 3px; background: var(--fg); }
+.method-scale-bar i[data-side="down"] { background: repeating-linear-gradient(-45deg, var(--fg) 0 3px, transparent 3px 6px); }
+.method .method-share { margin: 18px 0 22px; }
+.method .method-share p { margin: 0; text-align: left; }
+.method .method-share p:first-child { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+.method-share p:first-child span { color: var(--muted); font-size: 14px; }
+.method-share-bar {
+  height: 14px; border-radius: 7px; overflow: hidden;
+  background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--fg) 40%, var(--bg)) 0 3px, transparent 3px 7px);
+  border: 1.5px solid var(--fg);
+}
+.method-share-bar i { display: block; height: 100%; background: var(--fg); }
+.method .method-share-figures { display: flex; justify-content: space-between; gap: 12px; margin-top: 8px; font-size: 14px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); }
+.method-share-figures span { white-space: nowrap; }
+.method-share-figures span:last-child { text-align: right; }
+
+/* Topic pages (Topics.tsx): the method page's column; each question with its answers
+   lettered, and below, party by party, the answer it stands closest to; its sources
+   open under it (details, no JavaScript needed). */
+/* A topic page's head: the name, then as its subtitle the date of the last update, then
+   what it rests on, justified (its last line from the left), like the lede under it. */
+.method .topic-updated { margin: 0 0 8px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 17px; text-align: left; }
+.method .topic-basis { text-align: justify; text-align-last: left; hyphens: auto; }
+.method .topic-basis { margin: 0 0 18px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; font-weight: 600; line-height: 1.4; }
+.topic-house { display: none; } /* ordenador only (its block) */
+/* Inmigración's figure (FallingBlocks.tsx), in the house's room (shown where it is): cubes
+   falling through it without end, each in its lane, turning, appearing under its top and
+   fading, smaller, as they reach its foot: none cut at its edges. Faded side by side (a cube's own opacity would flatten it). */
+.topic-flow { container-type: size; cursor: default; --cube: clamp(22px, 2.4vw, 40px); }
+.flow-block {
+  position: absolute; top: 0; left: calc(var(--cube) * 1.2 + (100% - var(--cube) * 2.4) * var(--x)); transform-style: preserve-3d; /* its lane, clear of the room's sides */
+  animation: flow-fall var(--fall) linear var(--at) infinite;
+}
+.flow-block span {
+  position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+  background: var(--cube-body); backface-visibility: hidden;
+  animation: flow-fade var(--fall) linear var(--at) infinite;
+}
+.flow-block span::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--c); }
+.flow-block span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+.flow-block span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+/* Each seen the same way all through (a little above, turned on the upright: --yaw), only
+   spinning in the page's plane: its sides are seen as squares, never stretched. */
+@keyframes flow-fall {
+  from { transform: translateY(calc(var(--cube) * 1.2)) rotate(0deg) scale(var(--k)) rotateX(-24deg) rotateY(var(--yaw)); }
+  to { transform: translateY(100cqh) rotate(var(--spin)) scale(calc(var(--k) * .55)) rotateX(-24deg) rotateY(var(--yaw)); }
+}
+@keyframes flow-fade { 0% { opacity: 0; } 12%, 55% { opacity: 1; } 90%, 100% { opacity: 0; } } /* appearing inside the room, as it fades out: never cut at its edges */
+@media (prefers-reduced-motion: reduce) { .flow-block, .flow-block span { animation-play-state: paused; } }
+/* Each test's announcement ends in its key, like the test page's: how many questions, then
+   «Comenzar test», which opens the site's test on them (main.tsx). */
+/* The tests' band: the other colour, edge to edge, the room of the landing's sections;
+   the lifted black with the light theme (as the result's review), the deep one with the
+   dark. Its keys white inside with the light theme, as the result's last keys. */
+.topic-tests {
+  margin-top: 72px; /* the room every page leaves at its end (.method), before the band */
+  padding: var(--section-top) 0 clamp(64px, 10vw, 128px);
+  background: var(--bg); color: var(--fg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax);
+}
+.landing[data-theme="light"] .topic-tests.inverted { --bg: #161616; --line: #383838; }
+.landing[data-theme="dark"] .topic-tests.inverted { --bg: #000; }
+/* «Haz el test completo», set apart from the topic's tests: black, a white edge and
+   shadow, the inverted keys' way. */
+.landing .topic-tests .topic-cta { border-color: #fff; background: #000; color: #fff; box-shadow: 0 4px 0 #fff; }
+.landing .topic-tests .topic-cta:is(:active, [data-pressed]) { box-shadow: 0 0 0 #fff; }
+.method .topic-tests .topic-tests-intro { padding-top: 0; }
+/* The tests in the band, as on the landing (.test-source…): the method column's own
+   type for headings and list items set back to the landing's. */
+.method .topic-sources-list { margin: 8px 0 0; }
+.method .test-source { font-size: inherit; text-align: left; hyphens: manual; }
+.method .test-source h2 { margin: 0 0 14px; padding: 0; font-size: clamp(25px, 3vw, 34px); }
+/* Their party squares: waiting off the right edge (--from, main.tsx) until the test is in
+   view, then each falls sideways into its place, tumbling, one after another (--at),
+   landing with a small bounce. The page clips what is off the screen meanwhile. */
+.method-page { overflow-x: clip; }
+@media (prefers-reduced-motion: no-preference) {
+  .topic-sources-list .sticker-slots:not([data-in]) i { opacity: 0; }
+  .topic-sources-list .sticker-slots[data-in] i { animation: square-fall .8s cubic-bezier(.3, .6, .3, 1) var(--at) both; }
+}
+@keyframes square-fall {
+  0% { opacity: 1; translate: var(--from) -18px; rotate: 200deg; }
+  70% { translate: -5px 0; rotate: -10deg; }
+  85% { translate: 2px 0; rotate: 4deg; }
+  100% { translate: 0 0; rotate: 0deg; }
+}
+/* A topic's test key: the number and the word on one line, a little bigger. */
+.topic-sources-list .test-source-start button { display: flex; align-items: baseline; justify-content: center; gap: .3em; font-size: 18px; }
+.topic-sources-list .test-source-start strong { font-size: 34px; }
+.landing .topic-tests .topic-cta { display: flex; width: fit-content; margin: 72px auto 0; }
+/* Under «Otros temas»: what the project is, and the way to its method. */
+.method .topic-method-link { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; font-weight: 700; text-decoration: none; }
+/* Topics not open yet: their name, and a black chip saying so instead of the arrow. */
+.topic-soon { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; color: var(--muted); font-weight: 700; }
+.topic-soon b {
+  flex-shrink: 0; padding: 4px 10px; border-radius: 999px; background: #000; color: #fff;
+  font-size: 13px; font-weight: 700; letter-spacing: .02em;
+}
+.landing[data-theme="dark"] .topic-soon b { background: #262626; color: var(--fg); }
+/* The tests' introduction: the section's title and a short paragraph; the tests under it
+   as its parts, closer together. */
+.method .topic-tests-intro h2 { margin-top: 0; }
+/* After the band, a section like the landing's: --section-top above it (the page's own end
+   below it, .method). */
+.topic-end { padding-top: var(--section-top); }
+.method .topic-note { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
+.topic-cta { margin: 18px 0 8px; }
+.method .topic-list { display: grid; margin: 0; padding: 0; list-style: none; }
+.method .topic-list li { border-top: 1px solid var(--line); text-align: left; }
+.topic-list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; font-weight: 700; text-decoration: none; }
+.topic-list a span { display: grid; gap: 2px; }
+.topic-list small { color: var(--muted); font-size: 15px; font-weight: 400; }
+
+/* Under the methodology, party cubes roll by on a bare floor seen in perspective
+   (RollingCubes.tsx). Each lane crosses the floor; inside
+   it the cube rises as it tips over an edge and comes down as it lands, once per quarter
+   turn, while it turns about the axis that rolls it forward. --w (the floor's width) and
+   --trip come from JS, so a cube moves one side per quarter turn and never slides. */
+.rolling-cubes {
+  --w: 1400px; --roll-k: 1;
+  position: relative; height: clamp(220px, 34vw, 380px); margin-top: clamp(40px, 8vw, 96px);
+  /* Clipped only at the sides, where the floor runs on: a cube at the back may rise above the band. */
+  overflow-x: clip; overflow-y: visible;
+  perspective: 900px; perspective-origin: 50% -30%;
+}
+.rolling-floor {
+  position: absolute; left: -25%; right: -25%; bottom: 0; height: clamp(520px, 70vw, 900px);
+  transform-origin: 50% 100%; transform: rotateX(74deg); transform-style: preserve-3d;
+  container-type: inline-size;
+}
+.rolling-lane {
+  --trip: 20s; --s: calc(var(--size) * var(--roll-k)); /* its size, scaled (--roll-k) */
+  position: absolute; left: 0; top: calc(var(--depth) * 100%);
+  width: var(--s); height: var(--s);
+  transform: translateX(calc(var(--at) * var(--w))); transform-style: preserve-3d;
+}
+.rolling-shadow {
+  position: absolute; inset: -12%; border-radius: 30%; transform: translateZ(1px);
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--fg) 16%, transparent), transparent);
+}
+.rolling-lift { width: 100%; height: 100%; transform: translateZ(calc(var(--s) / 2)); transform-style: preserve-3d; }
+.rolling-cube { width: 100%; height: 100%; transform-style: preserve-3d; }
+/* Only the faces turned towards you: through the gaps at the rounded edges, the back
+   faces would show as slivers of colour. */
+.rolling-cube i { position: absolute; inset: 0; background: var(--cube-body); backface-visibility: hidden; }
+/* Proportioned like a piece of the hero's cube (.face): the colour 12% in from the edge. */
+.rolling-cube i::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--s) * .08); background: var(--c); }
+.rolling-cube i:nth-child(1) { transform: translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
+.rolling-cube i:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+@media (prefers-reduced-motion: no-preference) {
+  .rolling-lane { animation: rolling-trip var(--trip) linear infinite; animation-delay: calc(var(--trip) * var(--at) * -1); }
+  .rolling-lift { animation: rolling-lift var(--turn) infinite; animation-delay: calc(var(--trip) * var(--at) * -1); }
+  .rolling-cube { animation: rolling-turn calc(var(--turn) * 4) linear infinite; animation-delay: calc(var(--trip) * var(--at) * -1); }
+}
+@keyframes rolling-trip {
+  from { transform: translateX(calc(var(--s) * -2)); }
+  to { transform: translateX(calc(var(--w) + var(--s))); }
+}
+/* Tipping over an edge, the centre rises (√2 − 1) / 2 of a side, then comes down. */
+@keyframes rolling-lift {
+  0% { transform: translateZ(calc(var(--s) / 2)); animation-timing-function: cubic-bezier(.3, .6, .6, 1); }
+  50% { transform: translateZ(calc(var(--s) * .707)); animation-timing-function: cubic-bezier(.4, 0, .7, .4); }
+  100% { transform: translateZ(calc(var(--s) / 2)); }
+}
+/* Rolling towards +x on a floor whose up is +z: a turn about y. */
+@keyframes rolling-turn { to { transform: rotateY(360deg); } }

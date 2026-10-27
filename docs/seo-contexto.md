@@ -151,7 +151,7 @@ y el subtítulo, un `<p>`, «Descubre qué partido está más cerca de tus ideas
 columna (`cqw`): la frase siempre en dos líneas equilibradas, el titular un poco
 mayor y sin partirse. Son ajustes visuales iterados con la persona propietaria,
 aún sujetos a revisión en distintos tamaños de pantalla. Hay reglas sucesivas de prueba en
-landing.css: al consolidarlas, preservar el resultado de la cascada actual.
+`webpage/css/portada.css`: al consolidarlas, preservar el resultado de la cascada actual.
 
 Se retiró la leyenda de partidos debajo del cubo. En su lugar está el enlace
 «Realizar test político», con borde redondeado, hover y pulsación animada; lleva
