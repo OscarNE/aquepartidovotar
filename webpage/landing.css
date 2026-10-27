@@ -2017,26 +2017,49 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-review .quiz-result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--hero-u) * .25); max-width: none; }
   .quiz-review .quiz-review-note { padding-inline: 0; } /* its words on the block's edges too */
   .landing .quiz-review .quiz-result-actions .start-test-link { max-width: none; }
-  .quiz-review-list { padding-inline: calc(var(--hero-u) * .4); } /* more room inside the white box, at its sides */
+  /* The white box of the cards wider than the block, its content not: it reaches out on
+     each side halfway into the page's margins (--card-out) and its inner room grows by the same,
+     so the text stays where it was. No scroll of its own: the whole list in the page. */
+  .quiz-review-list {
+    max-height: none; overflow: visible;
+    --card-out: max(0px, (100vw - var(--page-x) - var(--review-w)) / 2); /* into half of the page's side margin */
+    margin-inline: calc(min(0px, (var(--col) - var(--review-w)) / 2) - var(--card-out));
+    padding-inline: calc(var(--hero-u) * .4 + var(--card-out));
+    padding-block: calc(var(--hero-u) * .45); /* room over the first card and under the last */
+  }
   /* The grey that opens under a question (its parties and their sources) with more room
      inside, in the unit. */
   .quiz-review-list > li > details > .quiz-review-parties { padding: calc(var(--hero-u) * .1) calc(var(--hero-u) * .4) calc(var(--hero-u) * .3); }
   .quiz-review-list > li > details > .quiz-review-none { padding: calc(var(--hero-u) * .3) calc(var(--hero-u) * .4); }
   .quiz-review-sources { padding-left: calc(var(--hero-u) * .4); }
+  /* The rolling cubes from edge to edge of the screen, not of the review's narrower column. */
+  .quiz-review .rolling-cubes { margin-inline: calc(50% - 50vw); }
   /* The keys at the left margin, in one column under the thumb: the question's + at the
      start of its bar, each party's + at the start of its row, both at the parties' inset;
      the label «estimada» and the score in fixed columns, so the scores line up whether a
      row has the label or not. */
   .quiz-review-tray { justify-content: flex-start; padding-left: calc(var(--hero-u) * .4); }
+  .quiz-review-tray .quiz-review-open { width: 50px; height: 40px; margin: calc(34px - 40px - 3px) 0 0 -7px; } /* clearly bigger than the parties' keys (36 × 30), centred on their column; its shadow still on the bar's bottom edge */
   .quiz-review-parties summary, .quiz-review-row { grid-template-columns: 12px minmax(0, 1fr) 5.4em 2.6em; min-height: 52px; padding-right: 0; padding-left: 58px; }
-  /* Each party's key the question's size (44 × 36, its 3px shadow): one column of equal keys. */
-  .quiz-review-parties summary::after { right: auto; left: 0; width: 44px; height: 36px; margin-top: -19.5px; border-radius: 10px; box-shadow: 0 3px 0 var(--fg); font-size: 20px; }
-  .quiz-review-parties summary:active::after { translate: 0 3px; }
+  /* Each party's key a step smaller than the question's (36 × 30 against 50 × 40), on the
+     same axis: one straight column, the question's key leading. */
+  .quiz-review-parties summary::after { right: auto; left: 0; width: 36px; height: 30px; margin-top: -16px; border-radius: 9px; box-shadow: 0 2px 0 var(--fg); font-size: 18px; }
+  .quiz-review-parties summary:active::after { translate: 0 2px; }
   /* The sources under a party, comfortable to read: the quote at the text's size, its
      reference at the secondary one, the link like the quote. */
-  .quiz-review .quiz-review-sources li, .quiz-review .quiz-review-sources blockquote { font-size: max(17px, var(--hero-u) * .33); line-height: 1.45; }
-  .quiz-review .quiz-review-sources small { font-size: max(14px, var(--hero-u) * .245); }
-  .quiz-review .quiz-review-sources a { font-size: max(16px, var(--hero-u) * .3); }
+  .quiz-review .quiz-review-sources li, .quiz-review .quiz-review-sources blockquote { font-size: var(--t-body); line-height: 1.45; }
+  .quiz-review .quiz-review-sources small { font-size: max(14px, var(--hero-u) * .22); }
+  .quiz-review .quiz-review-sources a { font-size: max(15px, var(--hero-u) * .27); }
+  /* Each card's head a step bigger: the question like the test's answers, the chosen
+     answer at the text's size. */
+  .quiz-review .quiz-review-list > li > details > summary > strong { font-size: max(18px, var(--hero-u) * .36); line-height: 1.3; }
+  .quiz-review .quiz-review-answer { font-size: max(16px, var(--hero-u) * .29); line-height: 1.45; }
+  .quiz-review .quiz-review-number { font-size: max(24px, var(--hero-u) * .5); } /* the big serif figure it is on phones, in the unit */
+  /* More air between a card's parts (number, question, answer) and between each source's
+     (reference, quote, link) and the sources themselves. */
+  .quiz-review .quiz-review-list > li > details > summary { gap: calc(var(--hero-u) * .3); }
+  .quiz-review .quiz-review-sources { gap: calc(var(--hero-u) * .5); }
+  .quiz-review .quiz-review-sources li { gap: calc(var(--hero-u) * .15); }
   .quiz-review-parties em { grid-column: 3; justify-self: end; }
   .quiz-review-parties b { grid-column: 4; }
 
@@ -2196,12 +2219,25 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-result-first .quiz-ranking-name, .quiz-result-first .quiz-ranking b, .quiz-result-first .quiz-result-more { font-size: max(15px, var(--hero-u) * .33); }
   .quiz-result-first .quiz-ranking-bar { height: max(8px, var(--hero-u) * .15); border-radius: 999px; }
   .quiz-result-first .quiz-ranking .quiz-result-swatch { width: max(12px, var(--hero-u) * .22); height: max(12px, var(--hero-u) * .22); }
-  /* The share keys across the column, in equal parts, its edges the ranking's. */
-  .quiz-result-first .quiz-share-key { width: 100%; height: max(44px, var(--hero-u) * 1.05); }
-  .quiz-result-first .quiz-share-key svg { width: max(22px, var(--hero-u) * .48); height: max(22px, var(--hero-u) * .48); }
-  .quiz-result-first .quiz-share-links { display: grid; grid-template-columns: repeat(5, 1fr); max-width: none; gap: calc(var(--hero-u) * .25); }
+  /* The share keys across the column, in equal parts, its edges the ranking's: all eight
+     (Telegram, Bluesky and LinkedIn too), so the row is filled by more ways to share rather
+     than by wider keys. */
+  .quiz-share-wide { display: block; }
+  .quiz-result-first .quiz-share-key { width: 100%; height: auto; min-height: 40px; aspect-ratio: 9 / 8; } /* their height from their width: the same shape at every size */
+  .quiz-result-first .quiz-share-key svg { width: max(22px, var(--hero-u) * .42); height: max(22px, var(--hero-u) * .42); }
+  .quiz-result-first .quiz-share-links { display: grid; grid-template-columns: repeat(8, 1fr); max-width: none; gap: calc(var(--hero-u) * .25); }
+  @media (orientation: landscape) { .quiz-result-first .quiz-share-links { gap: calc(var(--hero-u) * .12); } } /* the narrower column of two: the keys keep their width */
   .quiz-result-first { padding-bottom: calc(var(--hero-u) * .6); }
   .quiz-result-first .quiz-result-eyebrow { margin-top: auto; }
+  /* The winner's lines (what it is measured against, the party and its score, the answers
+     matched) narrower than the ranking and the keys under them, centred over them. */
+  .quiz-result-first :is(.quiz-result-eyebrow, .quiz-result-head, .quiz-result-meta) { width: 80%; margin-inline: auto; }
+  /* …in a box as wide as the rest, only its outline, the ranking's rule. */
+  .quiz-result-first .quiz-result-main {
+    display: flex; flex-direction: column; margin-top: auto; padding-block: calc(var(--hero-u) * .5);
+    border: 1px solid var(--line); border-radius: 16px;
+  }
+  .quiz-result-first .quiz-result-main .quiz-result-eyebrow { margin-top: 0; }
   .landing .quiz-result-first .quiz-why { margin-top: auto; padding-top: calc(var(--hero-u) * .8); gap: .4em; font-size: max(16px, var(--hero-u) * .42); }
   /* It never moves: held where it first is (its bottom room is the first screen's) on its
      own band of the page's colour; where unfolding the parties would push it (short
