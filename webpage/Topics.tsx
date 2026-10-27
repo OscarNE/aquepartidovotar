@@ -1,5 +1,5 @@
 import { Arrow } from './Arrow'
-import { HouseBlocks } from './HouseBlocks'
+import { TopicFigure } from './TopicFigure'
 import { pageHref } from './App'
 import { InfoPage } from './Pages'
 import { TESTS as QUIZ_TESTS } from './Quiz'
@@ -64,7 +64,7 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
           updated (the subtitle) and what it rests on; then the lede. */}
       <h1>{topic.name}</h1>
       {/* A topic's figure beside its head, where it has one (ordenador only, landing.css). */}
-      {topic.id === 'vivienda' && <HouseBlocks />}
+      <TopicFigure topic={topic.id} />
       <p className="topic-updated">Actualizado el {date(data.updated)}</p>
       <p className="topic-basis">{BASIS}.</p>
       <p className="method-lede">{intro?.text ?? topic.description}</p>

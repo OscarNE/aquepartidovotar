@@ -2599,7 +2599,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   /* Its head is its first screen and fits in it, as the landing's: its type in the
      first screen's unit (--hero-u, held down by the height). */
   .method:has(> .topic-tests) > h1 { grid-area: 1 / 1; margin-bottom: .25em; font-size: calc(var(--hero-u) * 1.45); }
-  /* Beside the head, the topic's figure (HouseBlocks.tsx), over the page where it stands
+  /* Beside the head, the topic's figure (TopicFigure.tsx), over the page where it stands
      out of its room (nothing cuts it). It is built at a fixed size: main.tsx measures it
      and sets its scale (--house-k) and place (--house-x, --house-y) so it fits the room
      beside the head, its lowest block level with the lede's last line but one. */
@@ -2614,6 +2614,9 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
     transform-style: preserve-3d; transform: rotateX(-20deg) rotateY(-28deg); scale: var(--house-k, 1);
   }
   .house-floor[data-measuring] .house-block { transition: none !important; }
+  /* The two groups on the floor (inmigración): seen more from above and more from the front,
+     one on each side. */
+  .topic-house[data-figure="inmigracion"] .house-floor { transform: rotateX(-38deg) rotateY(-8deg); }
   .house-block {
     position: absolute; transform-style: preserve-3d; visibility: hidden;
     transform: translate3d(calc(var(--x) * var(--cube)), -620px, calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(var(--tx));
@@ -2636,7 +2639,7 @@ html[data-theme="dark"] { background: #161616; color-scheme: dark; }
   .house-block span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
   .house-block span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
   .house-block span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
-  /* The roof's sides, placed by HouseBlocks.tsx; a gable end's sticker a smaller triangle. */
+  /* The roof's sides, placed by TopicFigure.tsx; a gable end's sticker a smaller triangle. */
   .house-roof i { position: absolute; top: 0; left: 0; transform-origin: 0 0; background: var(--cube-body); backface-visibility: hidden; }
   .house-roof i[data-gable]::after { inset: 0; border-radius: 0; clip-path: var(--sticker); }
   .method:has(> .topic-tests) > .topic-updated { grid-area: 2 / 1; font-size: max(15px, var(--hero-u) * .34); }
