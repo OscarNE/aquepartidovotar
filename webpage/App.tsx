@@ -145,7 +145,7 @@ export function ElectionNotice() {
 
 // `only`: the questions to ask, by id (a topic page's test), instead of the first `length`.
 type QuizChoice = { test: TestId; length: QuizLength; only?: string[] }
-type Theme = 'dark' | 'light'
+export type Theme = 'dark' | 'light'
 
 // The system's preference until the person picks one; the pick is remembered.
 // The theme is already on the page before React (the scripts in index.html, so the dark
@@ -175,7 +175,7 @@ function useTheme() {
     const next = theme === 'dark' ? 'light' : 'dark'
     try { localStorage.setItem('theme', next) } catch { /* Storage may be disabled. */ }
     document.documentElement.dataset.theme = next
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', next === 'dark' ? '#000000' : '#ffffff')
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', next === 'dark' ? '#161616' : '#ffffff')
     // A brief cross-fade between themes where the browser supports it; instant otherwise.
     if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) setTheme(next)
     else document.startViewTransition(() => flushSync(() => setTheme(next)))
@@ -185,22 +185,26 @@ function useTheme() {
 
 // Hides the header while scrolling down and brings it back on any scroll up, so it
 // never covers the content but is always one flick away. Not while the menu is open.
+// Calls `onChange` with whether it should be hidden; returns how to stop. The same on the
+// app's pages (useHeaderHidden) and on the static ones (main.tsx).
+export function followHeaderHidden(onChange: (hidden: boolean) => void) {
+  let last = scrollY
+  const onScroll = () => {
+    const y = scrollY
+    if (Math.abs(y - last) < 8) return // ignore jitter
+    const header = document.querySelector<HTMLElement>('.landing-header')
+    const menuOpen = !!header?.querySelector('details[open]')
+    // Past its own height it is already stuck to the top, so sliding it away uncovers nothing odd.
+    onChange(y > last && y > (header?.offsetHeight ?? 0) && !menuOpen)
+    last = y
+  }
+  addEventListener('scroll', onScroll, { passive: true })
+  return () => removeEventListener('scroll', onScroll)
+}
+
 function useHeaderHidden() {
   const [hidden, setHidden] = useState(false)
-  useEffect(() => {
-    let last = scrollY
-    const onScroll = () => {
-      const y = scrollY
-      if (Math.abs(y - last) < 8) return // ignore jitter
-      const header = document.querySelector<HTMLElement>('.landing-header')
-      const menuOpen = !!header?.querySelector('details[open]')
-      // Past its own height it is already stuck to the top, so sliding it away uncovers nothing odd.
-      setHidden(y > last && y > (header?.offsetHeight ?? 0) && !menuOpen)
-      last = y
-    }
-    addEventListener('scroll', onScroll, { passive: true })
-    return () => removeEventListener('scroll', onScroll)
-  }, [])
+  useEffect(() => followHeaderHidden(setHidden), [])
   return hidden
 }
 
@@ -229,31 +233,52 @@ function useReveal() {
   return ref
 }
 
-// The header of the pages with the app (landing, test): brand, theme switch and menu.
-// Hidden while scrolling down where `hidden` says so.
+// The switch's icon: the sun with the dark theme on (to go light), the moon otherwise.
+export function ThemeIcon({ theme }: { theme: Theme }) {
+  return (
+    <svg className="theme-icon" data-for={theme} width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
+        : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
+    </svg>
+  )
+}
+
+export const themeLabel = (theme: Theme) => theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'
+
 function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
-  const label = theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'
+  const label = themeLabel(theme)
   return (
     <button className="theme-toggle" type="button" onClick={onToggle} aria-label={label} title={label}>
-      <svg className="theme-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        {theme === 'dark' ? <><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></>
-          : <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />}
-      </svg>
+      <ThemeIcon theme={theme} />
     </button>
   )
 }
 
-function SiteHeader({ current, theme, onToggleTheme, hidden }: {
+// The same switch on the static pages (InfoPage), where the theme is not known when they
+// are built: both icons, the one for the theme on shown by landing.css; main.tsx switches.
+export function StaticThemeToggle() {
+  return (
+    <button className="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar el tema claro u oscuro" title="Cambiar el tema claro u oscuro">
+      <ThemeIcon theme="dark" />
+      <ThemeIcon theme="light" />
+    </button>
+  )
+}
+
+// The site's header, on every page. On the app's pages React keeps its theme and hides it
+// (`theme`, `onToggleTheme`, `hidden`); on the static ones (InfoPage), without them, main.tsx
+// does the same to the same markup.
+export function SiteHeader({ current, theme, onToggleTheme, hidden }: {
   current: string
-  theme: Theme
-  onToggleTheme: () => void
+  theme?: Theme
+  onToggleTheme?: () => void
   hidden?: boolean
 }) {
   return (
     <header className="landing-header" data-hidden={hidden || undefined}>
       <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
       <div className="header-actions">
-        <ThemeToggle theme={theme} onToggle={onToggleTheme} />
+        {theme && onToggleTheme ? <ThemeToggle theme={theme} onToggle={onToggleTheme} /> : <StaticThemeToggle />}
         <Navigation current={current} />
       </div>
     </header>

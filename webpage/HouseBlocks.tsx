@@ -1,0 +1,87 @@
+import type { CSSProperties } from 'react'
+import { polygon, type Point } from './AnswerDice'
+import { CUBE_PARTIES } from './Cube'
+
+// Vivienda's figure: a little house of toy blocks standing on the floor, eight cubes two
+// by two by two and a roof on them, two prisms one behind the other, their gable ends to
+// the front; a few cubes left over around it. Cubes like the rolling ones (a body in the
+// page's colour, a rounded sticker on each side), each block in one party's colour.
+// Static (the topic pages are, Topics.tsx): built here, at a cube of SIZE px (landing.css
+// scales it to the column); main.tsx drops the blocks into place, one on another, once the
+// page is shown, and again on a click. Only where landing.css shows it (ordenador).
+
+const SIZE = 100
+// The roof's height, of a cube.
+const PEAK = 1
+const color = (name: string) => CUBE_PARTIES.find((party) => party.name === name)!.color
+
+type Block = { x: number, y: number, z: number, c: string, yaw?: number, roof?: boolean }
+// x to the right, y up, z towards the viewer, in cubes (a cube's centre; a roof's base
+// middle): set down in this order, the house from the back and the ground up.
+const BLOCKS: Block[] = [
+  { x: 0, y: 0, z: 0, c: color('Vox') },
+  { x: 1, y: 0, z: 0, c: color('ERC') },
+  { x: 0, y: 0, z: 1, c: color('PSOE') },
+  { x: 1, y: 0, z: 1, c: color('PP') },
+  { x: 0, y: 1, z: 0, c: color('Sumar') },
+  { x: 1, y: 1, z: 0, c: color('Vox') },
+  { x: 0, y: 1, z: 1, c: color('ERC') },
+  { x: 1, y: 1, z: 1, c: color('Sumar') },
+  { x: 0.5, y: 1.5, z: 0, c: color('Junts'), roof: true },
+  { x: 0.5, y: 1.5, z: 1, c: color('Junts'), roof: true },
+  // Left over on the floor.
+  { x: -2.5, y: 0, z: 0.9, c: color('ERC'), yaw: 12 },
+  { x: -2.6, y: 0, z: -1.9, c: color('PP'), yaw: -20 },
+  { x: 3.1, y: 0, z: -2.0, c: color('PSOE'), yaw: 8 },
+  { x: 3.6, y: 0, z: 1.4, c: color('Junts'), yaw: 25 },
+]
+
+// A roof's sides, around the middle of its base (CSS axes: y down, z towards the viewer;
+// its ridge from front to back, two cubes wide, one deep): its two slopes, left and right,
+// its two gable ends, front and back, and its base. Each in the page's colour with its
+// sticker (landing.css): rounded on the slopes, a smaller triangle on the ends.
+const roof = (() => {
+  const [w, h, d] = [SIZE, SIZE * PEAK, SIZE / 2]
+  const sides: [Point[], Point][] = [
+    [[[-w, 0, -d], [-w, 0, d], [0, -h, d], [0, -h, -d]], [-h, -w, 0]],
+    [[[w, 0, d], [w, 0, -d], [0, -h, -d], [0, -h, d]], [h, -w, 0]],
+    [[[-w, 0, d], [w, 0, d], [0, -h, d]], [0, 0, 1]],
+    [[[w, 0, -d], [-w, 0, -d], [0, -h, -d]], [0, 0, -1]],
+    [[[-w, 0, -d], [w, 0, -d], [w, 0, d], [-w, 0, d]], [0, 1, 0]],
+  ]
+  return sides.map(([points, outward]) => {
+    const length = Math.hypot(...outward)
+    const { style } = polygon(points, outward.map((v) => v / length) as Point)
+    // A gable end's sticker: its triangle drawn in towards its middle.
+    const corners = style.clipPath?.toString().match(/[\d.]+px [\d.]+px/g)?.map((pair) => pair.split(' ').map(parseFloat))
+    let sticker: string | undefined
+    if (corners) {
+      const [mx, my] = [corners.reduce((s, p) => s + p[0], 0) / 3, corners.reduce((s, p) => s + p[1], 0) / 3]
+      sticker = `polygon(${corners.map(([x, y]) => `${(mx + (x - mx) * 0.66).toFixed(1)}px ${(my + (y - my) * 0.66).toFixed(1)}px`).join(',')})`
+    }
+    return { style: { ...style, background: undefined, '--tile': undefined, '--sticker': sticker } as CSSProperties, gable: !!corners }
+  })
+})()
+
+export function HouseBlocks() {
+  return (
+    <div className="topic-house" aria-hidden="true">
+      <div className="house-floor" style={{ '--cube': `${SIZE}px` } as CSSProperties}>
+        {BLOCKS.map((block, index) => (
+          <div
+            key={index}
+            className={block.roof ? 'house-block house-roof' : 'house-block'}
+            style={{
+              '--x': block.x - 0.5, '--y': block.y, '--z': block.z - 0.5, '--yaw': `${block.yaw ?? 0}deg`, '--c': block.c,
+              '--at': `${index * 55}ms`, '--tx': `${block.roof ? 0 : index % 2 ? 180 : -90}deg`,
+            } as CSSProperties}
+          >
+            {block.roof
+              ? roof.map((side, at) => <i key={at} style={side.style} data-gable={side.gable || undefined} />)
+              : Array.from({ length: 6 }, (_, side) => <span key={side} />)}
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}

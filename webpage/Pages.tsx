@@ -1,6 +1,6 @@
 import { Arrow } from './Arrow'
 import type { ReactNode } from 'react'
-import { Brand, ElectionNotice, Navigation, SiteFooter } from './App'
+import { ElectionNotice, SiteFooter, SiteHeader } from './App'
 import { LEGAL } from './legal'
 import { RollingCubes } from './RollingCubes'
 
@@ -10,10 +10,7 @@ export function InfoPage({ path, children }: { path: string; children: ReactNode
   return (
     <div className="landing method-page" data-theme="light">
       <ElectionNotice />
-      <header className="landing-header">
-        <a className="landing-brand" href="/" aria-label="Vota Mejor, inicio"><Brand /></a>
-        <div className="header-actions"><Navigation current={path} /></div>
-      </header>
+      <SiteHeader current={path} />
       <main className="method">{children}</main>
       <SiteFooter />
     </div>

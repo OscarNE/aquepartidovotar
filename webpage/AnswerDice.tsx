@@ -23,7 +23,7 @@ const floorFor = (count: number) => {
   return { wide: Math.round(11 * grow), deep: Math.round(10 * grow) }
 }
 
-type Point = [number, number, number]
+export type Point = [number, number, number]
 const sub = (a: Point, b: Point): Point => [a[0] - b[0], a[1] - b[1], a[2] - b[2]]
 const dot = (a: Point, b: Point) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
 const cross = (a: Point, b: Point): Point => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]
@@ -36,7 +36,7 @@ const LIGHT = unit([-0.5, -1, 0.6])
 // the first edge, its z the outward normal), the polygon cut out of it by clip-path (but rectangles), and
 // its shade by the light: lighter facing it, darker away (mixed: a filter would take the
 // element out of the 3D scene).
-function polygon(points: Point[], outward: Point, tile = false) {
+export function polygon(points: Point[], outward: Point, tile = false) {
   if (dot(cross(sub(points[1], points[0]), sub(points[2], points[0])), outward) < 0) points = [...points].reverse()
   const normal = unit(cross(sub(points[1], points[0]), sub(points[2], points[0])))
   const across = unit(sub(points[1], points[0]))
@@ -75,7 +75,7 @@ function polygon(points: Point[], outward: Point, tile = false) {
 // A die of side `size` with rounded edges: its six sides a little smaller (each with a
 // rounded tile), a bevel along each of its twelve edges and a triangle at each of its
 // eight corners closing it, all of it solid (no gap to see through). `bevel`: how far in from each edge, of the side.
-function bevelledCube(size: number, bevel = 0.16) {
+export function bevelledCube(size: number, bevel = 0.16) {
   const half = size / 2
   const inner = half - size * bevel
   const at = (axis: number, value: number, rest: [number, number]): Point => {

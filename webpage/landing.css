@@ -7,7 +7,10 @@
    stays dark, never white: another black, a little lifted, sets it apart. */
 .landing, .landing[data-theme="light"] .inverted { --bg: #000; --fg: #fff; --muted: #9a9a9a; --line: #333; --cube-body: #0a0a0a; }
 .landing[data-theme="light"] { --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4; --cube-body: #fff; }
-.landing[data-theme="dark"] .inverted { --bg: #161616; --fg: #fff; --muted: #a3a3a3; --line: #383838; --cube-body: #0a0a0a; }
+/* With the dark theme the page is the lifted black, and the bands and the footer the deep
+   one, as the footer always is: each dark section apart from the page. */
+.landing[data-theme="dark"] { --bg: #161616; --line: #383838; --cube-body: #161616; }
+.landing[data-theme="dark"] .inverted { --bg: #000; --fg: #fff; --muted: #a3a3a3; --line: #333; --cube-body: #000; }
 .landing {
   min-height: 100vh; min-height: 100dvh;
   display: grid; grid-template-rows: auto 1fr auto;
@@ -18,7 +21,7 @@
 /* The scrollbar's room always kept: pages with and without one line up (the header doesn't shift). */
 html { scrollbar-gutter: stable; }
 /* Set before the first paint (index.html), so the dark theme never flashes white. */
-html[data-theme="dark"] { background: #000; color-scheme: dark; }
+html[data-theme="dark"] { background: #161616; color-scheme: dark; }
 .landing ::selection { color: var(--bg); background: var(--fg); }
 .landing button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 .landing button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
@@ -434,13 +437,15 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .calendar-icon { width: 1.5em; height: 1.5em; flex-shrink: 0; fill: currentColor; }
 .notice-label { font-size: .8em; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; color: var(--bg); }
 /* With the dark theme, the lifted black of .inverted instead of white. */
-.landing[data-theme="dark"] .election-notice { background: #161616; color: color-mix(in srgb, var(--fg) 75%, var(--bg)); }
+.landing[data-theme="dark"] .election-notice { background: #000; color: color-mix(in srgb, var(--fg) 75%, var(--bg)); }
 .landing[data-theme="dark"] .notice-label { color: var(--fg); }
 
 /* Theme switch: the page cross-fades (view transition) and the new icon turns in. */
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
 /* Only during the switch: the icon has its own transition group. */
 .theme-icon { view-transition-name: theme-icon; }
+/* The static pages' switch carries both icons: only the one for the theme on shows. */
+.landing[data-theme="light"] [data-theme-toggle] .theme-icon[data-for="dark"], .landing[data-theme="dark"] [data-theme-toggle] .theme-icon[data-for="light"] { display: none; }
 ::view-transition-old(theme-icon) { animation: none; opacity: 0; }
 ::view-transition-new(theme-icon) { animation: theme-icon-in .35s ease-out; }
 @keyframes theme-icon-in { from { opacity: 0; transform: rotate(-60deg) scale(.7); } }
@@ -572,15 +577,14 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .method-table tr + tr { border-top: 1px solid var(--line); }
 .method > .landing-method-link { margin-top: 40px; }
 
-/* The footer. Never white: black with the light theme, a dark grey with the dark one,
-   so it still stands apart from the page. Mobile first: everything stacked; from 1000px
+/* The footer. Never white: black with both themes (with the dark one the page is the
+   lifted black, so it still stands apart). Mobile first: everything stacked; from 1000px
    the top part in three columns split by lines, and the bar and small print side by side. */
 .site-footer {
   --bg: #000; --fg: #fff; --muted: #9a9a9a; --line: #2e2e2e; --card: #121212;
   padding: clamp(56px, 8vw, 96px) var(--page-x) 32px;
   background: var(--bg); color: var(--fg); font-size: 15px;
 }
-.landing[data-theme="dark"] .site-footer { --bg: #1a1a1a; --muted: #a3a3a3; --line: #383838; --card: #242424; }
 .site-footer p { margin: 0; }
 .site-footer a { color: var(--fg); }
 .site-footer a:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
@@ -737,6 +741,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .method .topic-updated { margin: 0 0 8px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 17px; text-align: left; }
 .method .topic-basis { text-align: justify; text-align-last: left; hyphens: auto; }
 .method .topic-basis { margin: 0 0 18px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; font-weight: 600; line-height: 1.4; }
+.topic-house { display: none; } /* ordenador only (its block) */
 /* Each test's announcement ends in its key, like the test page's: how many questions, then
    «Comenzar test», which opens the site's test on them (main.tsx). */
 /* The tests' band: the other colour, edge to edge, the room of the landing's sections;
@@ -2585,6 +2590,93 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-count { min-width: calc(var(--hero-u) * 1.5); font-size: max(18px, var(--hero-u) * .42); }
   .test-modes-start .keycap strong { font-size: calc(var(--hero-u) * 1.15); }
   .test-modes-start .keycap { font-size: max(16px, var(--hero-u) * .36); }
+
+  /* A topic page (Topics.tsx): the page's whole width, in two columns like the result's
+     answers. Its head in the left column: the name, the date, what it rests on and the lede
+     under them, at the size of a subtitle; its figure on the right. */
+  .method:has(> .topic-tests) {
+    --topic-gap: clamp(48px, 6vw, 120px);
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--topic-gap);
+    align-content: start; max-width: none;
+  }
+  /* Its head is its first screen and fits in it, as the landing's: its type in the
+     first screen's unit (--hero-u, held down by the height). */
+  .method:has(> .topic-tests) > h1 { grid-area: 1 / 1; margin-bottom: .25em; font-size: calc(var(--hero-u) * 1.45); }
+  /* Beside the head, the topic's figure (HouseBlocks.tsx), over the page where it stands
+     out of its room (nothing cuts it). It is built at a fixed size: main.tsx measures it
+     and sets its scale (--house-k) and place (--house-x, --house-y) so it fits the room
+     beside the head, its lowest block level with the lede's last line but one. */
+  .method:has(> .topic-tests) > .topic-house {
+    display: block; grid-area: 1 / 2 / 5 / 3; align-self: stretch; position: relative; cursor: pointer; perspective: 2600px;
+    overflow: clip; /* the blocks come in falling from its top edge, not from over the header (it fits in it, main.tsx) */
+  }
+  /* One 3D scene (a few planes: the browser sorts them), seen from a little above and
+     aside; each block falls from up there onto the one under it, turning, and lands. */
+  .house-floor {
+    position: absolute; left: var(--house-x, 50%); top: var(--house-y, 50%);
+    transform-style: preserve-3d; transform: rotateX(-20deg) rotateY(-28deg); scale: var(--house-k, 1);
+  }
+  .house-floor[data-measuring] .house-block { transition: none !important; }
+  .house-block {
+    position: absolute; transform-style: preserve-3d; visibility: hidden;
+    transform: translate3d(calc(var(--x) * var(--cube)), -620px, calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(var(--tx));
+    transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear; transition-duration: 0ms;
+  }
+  .house-floor[data-landed] .house-block {
+    visibility: visible; transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube) * -1 + var(--cube) * .4), calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(0deg);
+    transition-delay: var(--at); transition-duration: 420ms, 0ms;
+  }
+  @media (prefers-reduced-motion: reduce) { .house-block { transition: none !important; } }
+  /* Its cubes as the rolling ones: each side the body's colour, a rounded sticker on it. */
+  .house-block span {
+    position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+    background: var(--cube-body); backface-visibility: hidden;
+  }
+  .house-block span::after, .house-roof i::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--c); }
+  .house-block span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+  /* The roof's sides, placed by HouseBlocks.tsx; a gable end's sticker a smaller triangle. */
+  .house-roof i { position: absolute; top: 0; left: 0; transform-origin: 0 0; background: var(--cube-body); backface-visibility: hidden; }
+  .house-roof i[data-gable]::after { inset: 0; border-radius: 0; clip-path: var(--sticker); }
+  .method:has(> .topic-tests) > .topic-updated { grid-area: 2 / 1; font-size: max(15px, var(--hero-u) * .34); }
+  .method:has(> .topic-tests) > .topic-basis { grid-area: 3 / 1; max-width: 30em; font-size: max(14px, var(--hero-u) * .32); text-align: left; hyphens: manual; }
+  .method:has(> .topic-tests) > .method-lede {
+    grid-area: 4 / 1; margin: .6em 0 0;
+    font-size: max(16px, var(--hero-u) * .4 * var(--lede-k, 1)); line-height: 1.4; text-align: justify; /* --lede-k: main.tsx grows it to fill the first screen */ hyphens: auto; hyphenate-limit-chars: 6 3 3;
+  }
+  /* The tests' band, across both columns, the landing's room above and inside it: its
+     title and paragraph as the landing's statement, the two tests side by side under them,
+     «Haz el test completo» centred closing it. */
+  .method > .topic-tests {
+    grid-column: 1 / -1; margin-top: var(--band-top); padding: var(--band-top) 0 clamp(80px, 8vw, 128px);
+  }
+  .method .topic-tests .topic-tests-intro { width: min(100%, clamp(520px, 42vw, 720px)); }
+  .method .topic-tests-intro h2 { margin-bottom: .45em; font-size: clamp(32px, 2.9vw, 50px); line-height: 1.1; }
+  .method .topic-tests-intro p { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25; text-align: left; hyphens: manual; }
+  /* Side by side, each as wide as it needs, close together from the left (half columns left a gap between them). */
+  .method .topic-sources-list { grid-template-columns: repeat(2, minmax(0, max-content)); justify-content: start; column-gap: clamp(64px, 7vw, 120px); margin-top: clamp(24px, 3vw, 48px); }
+  .method .topic-sources-list .test-source-details p:not(.test-source-period) { font-size: 18px; text-align: left; hyphens: manual; }
+  /* Each test's text, key and period as wide as its paragraph (its one key, short, does not stretch across the column). */
+  .method .topic-sources-list .test-source-details > div { width: min(100%, 19em); font-size: 20px; }
+  .landing .method .topic-tests .topic-cta { margin-left: 0; } /* on the left, as all the band */
+  /* «Otros temas»: its title, what the project is and the way to its method under it, in
+     the left column; the topics under them in the page's two columns. */
+  .method > .topic-end {
+    grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--topic-gap);
+    align-items: start; padding-top: var(--band-top);
+  }
+  .method .topic-end > h2 { grid-area: 1 / 1; margin: 0; font-size: clamp(32px, 2.9vw, 50px); line-height: 1.1; }
+  .method .topic-end > .topic-note { grid-area: 2 / 1; margin: 1.1em 0 0; font-size: 18px; text-align: left; hyphens: manual; }
+  .method .topic-end > .topic-method-link { grid-area: 3 / 1; justify-self: start; margin: 18px 0 0; font-size: 18px; }
+  .method .topic-end > .topic-list {
+    grid-area: 4 / 1 / 5 / 3; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--topic-gap); /* the page's two columns */
+    margin-top: clamp(40px, 4vw, 64px);
+  }
+  .method .topic-end .topic-list li { font-size: 17px; }
 
 }
 
