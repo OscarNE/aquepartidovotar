@@ -32,7 +32,8 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 
 
 .cube-figure { --s: 72px; display: grid; justify-items: center; gap: 48px; margin: 0; }
-.cube-scene { width: calc(var(--s) * 5); height: calc(var(--s) * 5); display: grid; place-items: center; perspective: calc(var(--s) * 18); }
+.cube-scene { width: calc(var(--s) * 5); height: calc(var(--s) * 5); display: grid; place-items: center; perspective: calc(var(--s) * 18); cursor: grab; touch-action: pan-y; } /* dragged round (Cube.tsx); on a touch screen, up and down still scroll the page */
+.cube-scene:active { cursor: grabbing; }
 .cube, .cubie { position: absolute; transform-style: preserve-3d; }
 .face { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2); padding: calc(var(--s) * .12); background: var(--cube-body); backface-visibility: hidden; }
 .face i { display: block; width: 100%; height: 100%; border-radius: calc(var(--s) * .08); }
@@ -1013,6 +1014,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-context-inline { display: none; } /* ordenador only (its block) */
 .quiz-result-first, .quiz-result-main, .quiz-result-side { display: contents; } /* boxes only on ordenador (its block) */
 .quiz-share-wide { display: none; } /* the extra ways to share: ordenador only (its block) */
+.quiz-review-dice { display: none; } /* the dice beside «Tus respuestas» (AnswerDice.tsx): ordenador only (its block) */
 
 /* Buttons with softly rounded corners, like the test page's (trying it out). */
 .start-test-link, .test-source-start button { border-radius: 12px; }
@@ -1516,10 +1518,11 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-review-list summary > strong { font-size: 17px; line-height: 1.35; }
 .quiz-review-answer { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.4; }
 .quiz-review-answer b { color: var(--fg); }
-/* Its tray: a long, low rounded bar in a very light grey; the key centred on it, its
-   bottom (and shadow) on the bar's, standing out of it above. */
+/* Its tray: a long, low rounded bar in a very light grey; the key at its left, over the
+   parties' keys (the same inset as their rows), its bottom (and shadow) on the bar's,
+   standing out of it above. On the left, the thumb's side and the eye's start. */
 .quiz-review-tray {
-  display: flex; justify-content: center; align-items: flex-start; justify-self: stretch; height: 34px; margin: 14px 0 4px; border-radius: 12px;
+  display: flex; justify-content: flex-start; padding-inline: 14px; align-items: flex-start; justify-self: stretch; height: 34px; margin: 14px 0 4px; border-radius: 12px;
   background: color-mix(in srgb, var(--fg) 6%, var(--bg));
 }
 /* The key that opens it: like the test's + key, bigger; − once open. */
@@ -1531,10 +1534,10 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 .quiz-review-open svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; transition: rotate .25s ease; }
 .quiz-review details[open] > summary .quiz-review-open .vertical { display: none; }
 .quiz-review-open:active { transform: translateY(3px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; }
-/* The parties' rows keep a small + at their right edge. */
-/* Each party's way to its sources: a small key, like the question's, its + turning −. */
+/* Each party's way to its sources: a small key, like the question's, its + turning −, at
+   the row's left edge, under the question's key. */
 .quiz-review-parties summary::after {
-  content: '+'; position: absolute; top: 50%; right: 0; display: grid; place-items: center; width: 28px; height: 24px; margin-top: -13px;
+  content: '+'; position: absolute; top: 50%; left: 8px; /* centred under the question's key: (44 − 28) / 2 */ display: grid; place-items: center; width: 28px; height: 24px; margin-top: -13px;
   border: 1.5px solid var(--fg); border-radius: 7px; background: var(--bg); box-shadow: 0 2px 0 var(--fg);
   color: var(--fg); font-size: 16px; font-weight: 700; line-height: 1;
   transition: translate 200ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 200ms cubic-bezier(.3, 1.8, .5, 1);
@@ -1565,12 +1568,12 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
 }
 @keyframes tray-unfold { from { clip-path: inset(0 0 100% 0 round 0 0 12px 12px); } to { clip-path: inset(0 0 0 0 round 0 0 12px 12px); } }
 .quiz-review-parties > li { border-top: 1px solid var(--line); }
-.quiz-review-parties summary, .quiz-review-row { position: relative; display: grid; grid-template-columns: 12px 1fr auto auto; align-items: center; gap: 10px; min-height: 46px; padding-right: 40px; }
+.quiz-review-parties summary, .quiz-review-row { position: relative; display: grid; grid-template-columns: 12px 1fr auto auto; align-items: center; gap: 10px; min-height: 46px; padding-left: 48px; } /* rows without a key keep its room: the colours stay in a column */
 .quiz-review-parties summary { cursor: pointer; list-style: none; }
 .quiz-review-parties i { width: 12px; height: 12px; border-radius: 3px; }
 .quiz-review-party { min-width: 0; font-size: 15px; font-weight: 700; } /* min-width: its name can be measured and cut, never push the score out */
 .quiz-review-parties em { color: var(--muted); font-size: 13px; font-style: normal; }
-.quiz-review-parties b { min-width: 2.2em; text-align: right; font-size: 15px; font-variant-numeric: tabular-nums; }
+.quiz-review-parties b { grid-column: 4; min-width: 2.2em; text-align: right; font-size: 15px; font-variant-numeric: tabular-nums; } /* the last column, «estimada» or not: the scores line up */
 .quiz-review-parties b.down { color: var(--muted); }
 .quiz-review-sources { display: grid; gap: 22px; padding: 10px 0 18px 22px; }
 .quiz-review-sources li { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
@@ -2031,6 +2034,7 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   /* The grey that opens under a question (its parties and their sources) with more room
      inside, in the unit. */
   .quiz-review-list > li > details > .quiz-review-parties { padding: calc(var(--hero-u) * .1) calc(var(--hero-u) * .4) calc(var(--hero-u) * .3); }
+  .quiz-review-tray { padding-inline: calc(var(--hero-u) * .4); } /* its key over the parties' keys */
   .quiz-review-list > li > details > .quiz-review-none { padding: calc(var(--hero-u) * .3) calc(var(--hero-u) * .4); }
   .quiz-review-sources { padding-left: calc(var(--hero-u) * .4); }
   /* The rolling cubes from edge to edge of the screen, not of the review's narrower column. */
@@ -2304,6 +2308,10 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
      brand and menu, and every block, follow --page-x). */
   .landing { --page-x: clamp(104px, 13.5vw, 280px); }
   /* The unit of the tablet's composition (its block), held down by the height. */
+  /* The room above a section after the first screen (the landing's tests and method, the
+     result's answers): more than a page's top, less than the phone's --section-top. */
+  .landing { --band-top: clamp(80px, 7vw, 112px); }
+  .test-sources, .landing-method { padding-top: var(--band-top); }
   .landing { --hero-k: 1.07; --hero-u: min(var(--hero-k) * clamp(52px, 3vw + 36px, 64px), (100svh - 120px) / 13); }
   .landing-hero {
     display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); grid-template-areas: "copy cube" "cta cube";
@@ -2436,14 +2444,21 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-result-main, .quiz-result-side { display: flex; flex-direction: column; min-width: 0; }
   .quiz-result-main { grid-area: 2 / 1; }
   /* The ranking level with the winner's column; showing all the parties, it centres on its
-     own in the height (the spacers' rows too): only it moves (sliding, Quiz.tsx), the
-     winner's column stays. */
+     own in the height (the spacers' rows too), a little up: only it moves (sliding,
+     Quiz.tsx), the winner's column stays. */
   .quiz-result-side { grid-area: 2 / 2 / 4 / 3; align-self: start; }
-  .quiz-result-side:has(.quiz-ranking > li:nth-child(6)) { grid-area: 1 / 2 / 5 / 3; align-self: center; }
+  .quiz-result-side:has(.quiz-ranking > li:nth-child(6)) { grid-area: 1 / 2 / 5 / 3; align-self: center; margin-bottom: 5svh; } /* centred, a little up (the room under it counts less) */
   .quiz-result-side .quiz-ranking { margin-top: 0; padding-top: 0; border-top: 0; } /* no rule: beside the winner, not under it */
+  /* The ranking a step bigger, in the screen's unit: names, scores, bars, squares, the key. */
+  .quiz-result-side .quiz-ranking { gap: calc(var(--hero-u) * .36); }
+  .quiz-result-side .quiz-ranking li { column-gap: .6em; row-gap: calc(var(--hero-u) * .16); }
+  .quiz-result-side .quiz-ranking-name, .quiz-result-side .quiz-ranking b { font-size: max(16px, var(--hero-u) * .4); }
+  .quiz-result-side .quiz-ranking .quiz-result-swatch { width: max(12px, var(--hero-u) * .3); height: max(12px, var(--hero-u) * .3); border-radius: 3px; }
+  .quiz-result-side .quiz-ranking-bar { height: max(8px, var(--hero-u) * .2); }
+  .landing .quiz-result-side .quiz-result-more { margin-top: calc(var(--hero-u) * .45); font-size: max(16px, var(--hero-u) * .4); }
   /* All the parties shown: the rows closer, so the block stays in the middle of the screen. */
-  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) { gap: 9px; }
-  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) li { row-gap: 6px; }
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) { gap: calc(var(--hero-u) * .2); }
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) li { row-gap: calc(var(--hero-u) * .12); }
   .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) + .quiz-result-more { margin-top: 14px; }
   @media (prefers-reduced-motion: no-preference) {
     /* The rest of the parties, shown later («Ver los 9 partidos»): straight away, one
@@ -2461,24 +2476,69 @@ html[data-theme="dark"] { background: #000; color-scheme: dark; }
   .quiz-result-first .quiz-share-key { width: 100%; }
   .quiz-result-first > .quiz-why { grid-area: 5 / 1 / 6 / 3; justify-self: center; align-self: end; }
 
-  /* «Tus respuestas, una a una» in two columns too, the whole of it on the screen once
-     the hook brings it in: on the left the title, the lede, the search and the note on
-     «estimada» and the two keys, at reading sizes; on the right the questions' box, as
-     tall as the screen leaves it. The rolling cubes across, under them. */
+  /* «Tus respuestas, una a una»: a first row in two columns, the title and its lede on
+     the left; the search under the lede and the note on «estimada» beside it, their feet
+     level; under all that the questions' box across the page, and the two keys after it. */
   .quiz-review {
-    display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); column-gap: clamp(48px, 6vw, 120px);
-    grid-template-rows: auto auto auto auto 1fr auto; align-items: start;
-    --review-h: calc(100svh - var(--header-h) - 2 * var(--page-top)); /* the box as tall as the screen leaves it */
-    padding-top: var(--page-top); /* the band's top edge is where this screen starts: little room above */
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: auto 1fr; /* the dice's room, if taller than the title and lede, goes under the lede */
+    align-items: start; padding-top: var(--band-top);
   }
-  .quiz-review > h2 { grid-area: 1 / 1; scroll-margin-top: calc(var(--header-h) + var(--page-top)); }
-  .quiz-review-lede { grid-area: 2 / 1; margin-top: calc(var(--hero-u) * .35); font-size: max(19px, var(--hero-u) * .48); line-height: 1.25; text-align-last: left; }
-  .quiz-review-tools { grid-area: 3 / 1; margin-top: calc(var(--hero-u) * .7); }
-  .quiz-review-note { grid-area: 4 / 1; margin-top: calc(var(--hero-u) * .5); padding-inline: 4px; }
-  .quiz-review-list { grid-area: 1 / 2 / 6 / 3; margin-top: 0; height: var(--review-h); max-height: none; padding: 8px clamp(20px, 2.4vw, 36px); } /* roomier inside */
-  /* The two keys in the left column, under the note: the whole section on one screen. */
-  .quiz-review > .quiz-result-actions { grid-area: 5 / 1; justify-self: start; width: min(100%, 440px); margin: calc(var(--hero-u) * .7) 0 0; }
-  .landing .quiz-review > .quiz-result-actions .start-test-link { padding-inline: 8px; font-size: clamp(14px, .9vw + 5px, 17px); white-space: nowrap; } /* one line, even in a narrow column */ /* its own width: auto margins in a grid would shrink it */
+  .quiz-review > h2 { grid-area: 1 / 1; scroll-margin-top: calc(var(--header-h) + var(--band-top)); }
+  .quiz-review-lede { grid-area: 2 / 1; margin-top: .7em; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25; text-align: left; hyphens: manual; } /* a subtitle, as the landing's */
+  .quiz-review-tools { grid-area: 3 / 1; margin-top: calc(var(--hero-u) * .9); }
+  .quiz-review-note { grid-area: 3 / 2; align-self: end; margin: 0; padding-inline: 4px; }
+  /* Beside the title and lede, your answers as dice (AnswerDice.tsx): all the room
+     there, the floor turned to show three sides of them. Thrown, each falls from above the room tumbling (its whole turns undone on
+     the way down), a small bounce as it lands. */
+  .quiz-review-dice { grid-area: 1 / 2 / 3 / 3; align-self: stretch; display: flex; min-height: 0; } /* as tall as the title and lede beside it, no taller (the dice may stand out of it: nothing cuts them) */
+  /* Over the rest of the page, not cut at its edges: a die that lands over one is drawn
+     over what is there. */
+  .dice-room {
+    position: relative; z-index: 2; flex: 1; display: grid; place-items: center; padding: 0; border: 0; border-radius: 16px; background: none;
+    overflow: visible; cursor: pointer; outline-offset: 4px;
+  }
+  .dice-room:focus-visible { outline: 2px solid var(--fg); }
+  /* The floor is not a 3D scene: each die is its own, seen from the same place
+     (perspective, then the floor's turn: as AnswerDice.tsx keeps the dice apart as seen, change both).
+     A browser sorts all the planes of a scene by depth each frame; one scene of 20 dice
+     is 500 planes, and the fall stutters. Apart, a die never covers another but in the
+     order they are drawn in (the back ones first). */
+  .dice-floor { position: relative; top: -24px; --view: perspective(1400px) rotateX(-36deg) rotateY(-28deg); } /* a little up: they stand out of the room, over the note below less */
+  .die {
+    position: absolute; transform-style: preserve-3d;
+    transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), var(--lift), calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(var(--tx)) rotateZ(var(--tz));
+    visibility: hidden; will-change: transform; transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear;
+  } /* unseen up there until it sets off: the room does not hide it (not opacity: below 1 it flattens the die, and the fall stutters) */
+  .dice-floor[data-landed] .die { visibility: visible; transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), 0px, calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(0deg) rotateZ(0deg); }
+  /* A die's parts (AnswerDice.tsx's bevelledCube): each placed and cut out there, its
+     corner at the die's centre to start from. */
+  .die i { position: absolute; top: 0; left: 0; transform-origin: 0 0; backface-visibility: hidden; }
+  .die b { position: absolute; inset: 0; border-radius: 22%; background: var(--tile); } /* a side's tile, as big as the side: only its rounded corners show the side under it */
+  @media (prefers-reduced-motion: reduce) { .die { transition: none !important; } }
+  /* The grey that opens under a question, roomier inside; the question's key keeps over
+     the parties' keys (the same inset). */
+  .quiz-review-list > li > details > .quiz-review-parties { padding: 20px clamp(32px, 3.4vw, 56px) 28px; }
+  .quiz-review-list > li > details > .quiz-review-none { padding: 28px clamp(32px, 3.4vw, 56px); }
+  .quiz-review-tray { padding-inline: clamp(32px, 3.4vw, 56px); }
+  .quiz-review-sources { padding: 16px 0 24px 24px; }
+  /* Larger than the phone's, to read comfortably at a desk's distance: each question and
+     the answer chosen, and what opens under it (the parties, their sources and quotes). */
+  .quiz-review-list summary > strong { font-size: 21px; line-height: 1.3; }
+  .quiz-review-answer { font-size: 18px; line-height: 1.45; }
+  .quiz-review-party, .quiz-review-parties b, .quiz-review-none { font-size: 17px; }
+  .quiz-review-parties em { font-size: 14px; }
+  .quiz-review-sources li { gap: 8px; font-size: 17px; line-height: 1.5; }
+  .quiz-review-sources small { font-size: 14px; }
+  .quiz-review-sources blockquote { font-size: 19px; line-height: 1.45; padding-left: 14px; }
+  /* No scroll of its own: the questions are what this section is for, the page scrolls them. */
+  .quiz-review-list {
+    grid-area: 4 / 1 / 5 / 3; margin-top: calc(var(--hero-u) * 1.3);
+    padding: clamp(28px, 3.2vw, 56px) clamp(120px, 15.5vw, 248px); max-height: none; overflow: visible; scrollbar-gutter: auto;
+  }
+  /* The two keys after the questions, in the right column: to the white box's edge. */
+  .quiz-review > .quiz-result-actions { grid-area: 5 / 2; justify-self: stretch; width: auto; max-width: none; margin: calc(var(--hero-u) * .9) 0 0; gap: 20px; }
+  .landing .quiz-review > .quiz-result-actions .start-test-link { padding-inline: 8px; font-size: clamp(14px, .9vw + 5px, 17px); white-space: nowrap; } /* one line, even in a narrow column */
   .quiz-review > .rolling-cubes { grid-area: 6 / 1 / 7 / 3; }
 
   /* The gift's squares larger here (GatherSquares.tsx reads it). */

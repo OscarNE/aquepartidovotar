@@ -1,5 +1,6 @@
-import { memo, useEffect, useRef, useState, type ReactNode } from 'react'
+import { memo, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { Party, QuizAnswer } from './Quiz'
+import { AnswerDice } from './AnswerDice'
 import { PartyName } from './PartyName'
 import { ReviewCoach } from './ReviewCoach'
 import { SourceNote, type Source } from './SourceNote'
@@ -26,6 +27,19 @@ export const ResultReview = memo(function ResultReview({ questions, answers, par
   children?: ReactNode
 }) {
   const [query, setQuery] = useState('')
+  // One colour per answer, in the test's order: the party it added most to (none if it
+  // added to nobody: one cube fewer). The dice (AnswerDice).
+  const answerColors = useMemo(() => {
+    const picks: Party[] = []
+    for (const question of questions) {
+      const effects = question.answers.find((answer) => answer.id === answers[question.id])?.effects
+      if (!effects) continue
+      let best: Party | undefined
+      for (const party of parties) if ((effects[party.id] ?? 0) > 0 && (!best || effects[party.id] > effects[best.id])) best = party
+      if (best) picks.push(best)
+    }
+    return picks.map((party) => party.color)
+  }, [questions, answers, parties])
   const list = useRef<HTMLOListElement>(null)
   // Whatever opens (a question, a party's sources) is brought into view, the list and the
   // page scrolling as little as needed, and never past its top: a panel taller than the
@@ -83,6 +97,8 @@ export const ResultReview = memo(function ResultReview({ questions, answers, par
       {/* Edge to edge, as the lede under it, justified (data-fit). */}
       <h2 id="quiz-review-title" data-fit><span>Tus respuestas, una a una</span></h2>
       <p className="quiz-review-lede">Qué sumó o restó cada respuesta a cada partido, y en qué se basa. Toca un partido para ver la fuente original.</p>
+      {/* Your answers as dice thrown beside the title (ordenador only, landing.css). */}
+      <AnswerDice colors={answerColors} />
       {/* Search first, then the questions in a box of their own that scrolls: the rest
           of the page (and its footer) is one flick away, not fifty questions. */}
       <div className="quiz-review-tools">

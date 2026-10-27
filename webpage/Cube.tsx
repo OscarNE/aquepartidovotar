@@ -86,11 +86,15 @@ function buildCubie(position: number[]) {
 }
 
 // A cube that arrives scrambled and solves itself, floating. Clicking it
-// scrambles it again. With reduced motion it is shown still and solved.
+// scrambles it again; dragging it turns it round (it spins on a moment once let go, then
+// eases back to its pose), and a drag is not a click. With reduced motion it is shown
+// still and solved.
 export function Cube() {
   const sceneRef = useRef<HTMLButtonElement>(null)
   const cubeRef = useRef<HTMLDivElement>(null)
   const rescrambleRef = useRef<() => void>(() => {})
+  // The last press dragged the cube round: its click does not count.
+  const dragged = useRef(false)
 
   useEffect(() => {
     const scene = sceneRef.current
@@ -150,17 +154,56 @@ export function Cube() {
       solve(900)
     }
 
+    // Turned by the pointer, and how fast (degrees, per second).
+    let [turnX, turnY, speedX, speedY] = [0, 0, 0, 0]
+    let drag: { x: number, y: number, at: number } | null = null
+    const down = (event: PointerEvent) => {
+      if (reduceMotion) return
+      drag = { x: event.clientX, y: event.clientY, at: event.timeStamp }
+      dragged.current = false
+    }
+    const move = (event: PointerEvent) => {
+      if (!drag) return
+      const [dx, dy] = [event.clientX - drag.x, event.clientY - drag.y]
+      if (!dragged.current && Math.hypot(dx, dy) > 4) { dragged.current = true; scene.setPointerCapture(event.pointerId) }
+      if (!dragged.current) return
+      const dt = Math.max(1, event.timeStamp - drag.at)
+      turnY += dx * 0.5
+      turnX -= dy * 0.5
+      ;[speedY, speedX] = [(dx * 500) / dt, (-dy * 500) / dt]
+      drag = { x: event.clientX, y: event.clientY, at: event.timeStamp }
+    }
+    const up = () => { drag = null }
+    scene.addEventListener('pointerdown', down)
+    scene.addEventListener('pointermove', move)
+    scene.addEventListener('pointerup', up)
+    scene.addEventListener('pointercancel', up)
+
     let frameId = 0
+    let last = 0
     const frame = (now: number) => {
       const t = now / 1000
+      const dt = last ? Math.min(0.05, (now - last) / 1000) : 0
+      last = now
       const float = reduceMotion ? 0 : 1
+      // Let go: its spin dies down, then it eases back to its pose (the shorter way round).
+      if (!drag) {
+        const keep = Math.exp(-dt * 3)
+        ;[speedX, speedY] = [speedX * keep, speedY * keep]
+        turnX += speedX * dt
+        turnY += speedY * dt
+        const home = Math.exp(-dt * 1.2 * Math.max(0, 1 - Math.hypot(speedX, speedY) / 60))
+        turnY = (((turnY % 360) + 540) % 360) - 180
+        turnX = (((turnX % 360) + 540) % 360) - 180
+        ;[turnX, turnY] = [turnX * home, turnY * home]
+      }
       // The scene is 5 × --s wide; --s itself may be a min() the browser never resolves to px.
       const unit = scene.clientWidth / 5
       // The camera tilt is outermost, so the cube bobs vertically in the world.
       cubeEl.style.transform =
-        `rotateX(${-28 + float * Math.sin(t * 0.5) * 4}deg) ` +
+        `rotateX(${-28 + turnX + float * Math.sin(t * 0.5) * 4}deg) ` +
         `translateY(${float * Math.sin(t * 0.9) * 10}px) ` + // bobs around its rest position, not above it
-        `rotateY(${-38 + float * Math.sin(t * 0.3) * 14}deg)`
+        `rotateY(${-38 + turnY + float * Math.sin(t * 0.3) * 14}deg)`
 
       if (!current && queue.length) {
         const next = queue.shift()!
@@ -201,6 +244,10 @@ export function Cube() {
 
     return () => {
       cancelAnimationFrame(frameId)
+      scene.removeEventListener('pointerdown', down)
+      scene.removeEventListener('pointermove', move)
+      scene.removeEventListener('pointerup', up)
+      scene.removeEventListener('pointercancel', up)
       cubeEl.replaceChildren()
     }
   }, [])
@@ -212,7 +259,7 @@ export function Cube() {
         className="cube-scene"
         type="button"
         aria-label="Desordenar el cubo"
-        onClick={() => rescrambleRef.current()}
+        onClick={() => { if (!dragged.current) rescrambleRef.current() }}
       >
         <div ref={cubeRef} className="cube" />
       </button>
