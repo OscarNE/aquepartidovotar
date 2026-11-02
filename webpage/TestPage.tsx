@@ -1,17 +1,20 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Arrow } from './Arrow'
-import { TESTS, type QuizChoice, type QuizLength, type TestId } from './Quiz'
+import { TESTS, quizLengths, type QuizChoice, type TestId } from './Quiz'
 import { ElectionNotice, SiteFooter, SiteHeader, TEST_PAGE, useTheme } from './SiteChrome'
 
 // The test page, where «Realizar test político» leads: one test (the programs) in two
 // lengths. What each length is goes up top, in the room there is; the two buttons, only
 // the length in them, side by side down where the thumb reaches. Then the test itself,
 // on the same page.
-const MODES: { length: QuizLength; title: string; time: string; text: string }[] = [
-  // The times are a rough estimate: about half a minute a question.
-  { length: 20, title: 'Rápido', time: '~10 min', text: 'Una pregunta por tema para obtener un primer resultado.' },
-  { length: 50, title: 'Completo', time: '~25 min', text: 'Más preguntas por tema para afinar el resultado.' },
-]
+// The lengths are the test's (quizLengths): the shortest one question per topic, the last
+// the complete one. The times are a rough estimate: about half a minute a question.
+const QUICK = { title: 'Rápido', text: 'Una pregunta por tema para obtener un primer resultado.' }
+const FULL = { title: 'Completo', text: 'Más preguntas por tema para afinar el resultado.' }
+const modesOf = (test: TestId): { length: number; title: string; time: string; text: string }[] =>
+  quizLengths(test).map((length, index, all) => ({
+    length, time: `~${Math.round(length / 2)} min`, ...(index === all.length - 1 ? FULL : QUICK),
+  }))
 
 // The test page's entrance (landing.css): the title and the keys first appear together in
 // the middle, then they part to their places and the modes appear between them. Where that
@@ -151,7 +154,7 @@ export function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void })
           </span>
         </p>
         <dl className="test-modes-info">
-          {MODES.map((mode) => (
+          {modesOf(test.id).map((mode) => (
             <div key={mode.length}>
               <dt>
                 <strong>{mode.title}</strong>
@@ -163,7 +166,7 @@ export function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void })
         </dl>
         <p className="test-modes-motto">Mismo criterio, distinta profundidad.</p>
         <div ref={modeTexts} className="test-modes-start" role="group" aria-label="Elige cuántas preguntas">
-          {MODES.map((mode) => (
+          {modesOf(test.id).map((mode) => (
             <button key={mode.length} type="button" onClick={() => onStart({ test: test.id, length: mode.length })}>
               {/* The key's top, on its base (landing.css): a computer key. On tablets the
                   mode's card goes into the key (keycap-mode), hidden elsewhere. */}

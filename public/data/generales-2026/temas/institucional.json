@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "institucional-responsabilidad-gobierno-corrupcion",
-          "level": 10,
+          "level": 20,
           "prompt": "Cuando hay investigaciones judiciales sobre presunta corrupción que afectan a cargos o personas vinculadas a un Gobierno, ¿qué consecuencias políticas, si las hay, debería asumir ese Gobierno?",
           "context": "En el Congreso se votaron mociones que pedían al Gobierno o a su presidente asumir responsabilidades políticas, dimitir o plantear una cuestión de confianza. Los grupos discrepan sobre cuándo y de qué forma deben exigirse esas responsabilidades, y si deben esperar a decisiones judiciales.",
           "answers": [
@@ -367,7 +367,7 @@
         },
         {
           "id": "institucional-oficina-anticorrupcion-lobbies",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Debería el Estado crear nuevos organismos y normas para prevenir la corrupción y controlar la actividad de los grupos de presión (lobbies)?",
           "context": "Se han planteado una Oficina de prevención de la corrupción y un registro con reglas de transparencia para quienes intentan influir en las decisiones públicas. Hay quien lo ve como una garantía necesaria y quien lo ve como más burocracia o como una medida insuficiente o mal planteada.",
           "answers": [
@@ -738,7 +738,7 @@
       "questions": [
         {
           "id": "institucional-monarquia-republica",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué debería hacerse respecto a la monarquía como forma de Estado?",
           "context": "Las posturas van desde mantener la institución con su régimen actual hasta reformar su estatuto jurídico o someter la forma de Estado a consulta.",
           "answers": [
@@ -1494,6 +1494,6 @@
     "summary": "Preguntas sobre responsabilidades políticas por corrupción, control de los lobbies, elección del Consejo General del Poder Judicial y monarquía."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "1141435c34cf0599"
+  "updated": "2026-11-02",
+  "hash": "eb1814409be835d2"
 }

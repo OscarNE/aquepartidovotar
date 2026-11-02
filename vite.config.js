@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { extname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { headThemeOf, pageDocument } from './scripts/page-document.mjs'
 
 // Development only. The static pages (Metodología, Fuentes, the topic pages…) are built
@@ -55,4 +56,26 @@ function serveBuilt() {
   }
 }
 
-export default { plugins: [renderStaticPages(), serveBuilt()] }
+// The lengths each test offers (metadata.test.levels in its quiz file, from `aqpv release`:
+// one question per topic, then 50), for the landing and the test page, which show them
+// without downloading the files: `import QUIZ_LEVELS from 'virtual:quiz-levels'`. Read
+// again when a file changes.
+function quizLevels() {
+  const id = 'virtual:quiz-levels'
+  return {
+    name: 'quiz-levels',
+    resolveId: (source) => (source === id ? `\0${id}` : undefined),
+    load(resolved) {
+      if (resolved !== `\0${id}`) return
+      const levels = {}
+      for (const test of ['programas', 'votaciones']) {
+        const file = fileURLToPath(new URL(`public/data/quiz-${test}.json`, import.meta.url))
+        this.addWatchFile(file)
+        levels[test] = JSON.parse(readFileSync(file, 'utf8')).metadata.test.levels
+      }
+      return `export default ${JSON.stringify(levels)}`
+    },
+  }
+}
+
+export default { plugins: [quizLevels(), renderStaticPages(), serveBuilt()] }

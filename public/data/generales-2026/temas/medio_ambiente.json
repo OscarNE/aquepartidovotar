@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "medio_ambiente-energia-publica",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué intervención, si alguna, debería tener el Estado en la generación de electricidad?",
           "context": "En el Congreso se han votado propuestas sobre el papel del Estado en la generación eléctrica, desde crear una empresa pública hasta limitar los dividendos de las generadoras o no cambiar el modelo actual.",
           "answers": [
@@ -357,7 +357,7 @@
         },
         {
           "id": "medio_ambiente-nuclear-futuro",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué debería hacer España con el calendario de cierre de sus centrales nucleares?",
           "context": "España tiene un calendario previsto para el cierre de sus centrales nucleares. Quienes defienden mantenerlo señalan cuestiones como los residuos, la seguridad y el impulso a otras fuentes de energía; quienes defienden retrasarlo o revertirlo apuntan a la estabilidad del suministro y a la descarbonización. ¿Qué postura se acerca más a la tuya?",
           "answers": [
@@ -1004,7 +1004,7 @@
       "questions": [
         {
           "id": "medio_ambiente-gestion-agua",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué medida debería ser la principal en la política del agua en España?",
           "context": "La disponibilidad de agua varía mucho entre zonas y épocas del año. Los programas electorales proponen medidas distintas para abordarlo.",
           "answers": [
@@ -1186,7 +1186,7 @@
         },
         {
           "id": "medio_ambiente-politica-climatica",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?",
           "context": "España cuenta con una ley de cambio climático y transición energética y es parte del Acuerdo de París. Los partidos proponen cosas distintas sobre esa ley: modificar sus objetivos de inmediato, revisarlos más adelante o suprimirla.",
           "answers": [
@@ -1979,6 +1979,6 @@
     "summary": "Empresa pública de electricidad, calendario de cierre nuclear, compromisos contra el cambio climático y política del agua en España."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "92bb878a8a37fba3"
+  "updated": "2026-11-02",
+  "hash": "2f990f5a5c8c6c35"
 }

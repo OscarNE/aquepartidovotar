@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "ue_exterior-israel-medidas",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué medidas, si alguna, debería adoptar España respecto a Israel por su ofensiva militar en Gaza y Cisjordania?",
           "context": "En 2024 y 2025 el Congreso votó varias propuestas sobre las relaciones de España con Israel: suspender la venta de armas, promover sanciones en la Unión Europea, prohibir todo el comercio de material militar y de bienes de uso civil y militar, y suspender las relaciones diplomáticas.",
           "answers": [
@@ -517,7 +517,7 @@
         },
         {
           "id": "ue_exterior-ucrania-gasto-militar",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Debería España enviar ayuda militar a Ucrania?",
           "context": "Desde la invasión rusa de Ucrania, los países de la UE y la OTAN discuten cuánta ayuda militar enviar al Gobierno ucraniano. Unos la consideran necesaria para la defensa de Ucrania y para cumplir con los aliados. Otros prefieren limitar el apoyo a la ayuda humanitaria y diplomática por el riesgo de escalada y por su coste.",
           "answers": [
@@ -1080,7 +1080,7 @@
       "questions": [
         {
           "id": "ue_exterior-ayuda-militar-ucrania",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?",
           "context": "España forma parte de la UE y la OTAN. Los programas de los partidos difieren en si la ayuda a Ucrania debe incluir el envío de armas, en si se mantienen las sanciones a Rusia y en qué peso se da a la ayuda humanitaria y a la vía negociada.",
           "answers": [
@@ -1938,6 +1938,6 @@
     "summary": "Medidas de España ante Israel, ayuda militar a Ucrania, relación con Venezuela y reconocimiento del Estado palestino."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "4cb210df826c1d48"
+  "updated": "2026-11-02",
+  "hash": "fa2acf53bc15f59a"
 }

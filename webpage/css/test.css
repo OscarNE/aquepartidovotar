@@ -252,6 +252,17 @@
 }
 .quiz-topic-row { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 var(--quiz-x); }
 .quiz-topic-row .quiz-topic { min-width: 0; padding: 0; }
+/* «Otra pregunta»: quiet, as the topic beside it; greyed where the topic has no other. */
+.landing .quiz-swap {
+  flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; position: relative; padding: 0;
+  border: 0; background: none; color: var(--muted); font: inherit; font-size: 13px; font-weight: 700;
+  cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.landing .quiz-swap::after { content: ''; position: absolute; inset: -12px -8px; } /* a bigger target than it looks */
+.quiz-swap svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.landing .quiz-swap:disabled { opacity: .35; cursor: default; }
+@media (hover: hover) { .landing .quiz-swap:not(:disabled):hover { color: var(--fg); } }
+.quiz-swap:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; border-radius: 4px; }
 .landing .quiz-context-open {
   flex-shrink: 0; display: grid; place-items: center; width: 30px; height: 27px;
   border: 1.5px solid currentColor; border-radius: 7px; box-shadow: 0 2px 0 currentColor; color: var(--muted);

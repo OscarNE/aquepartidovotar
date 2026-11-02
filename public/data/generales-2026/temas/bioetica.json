@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "bioetica-instrucciones-previas",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Debería regularse con una nueva ley el derecho a dejar por escrito qué atención sanitaria quieres recibir si un día no puedes decidir por ti mismo?",
           "context": "Son las llamadas instrucciones previas o testamento vital. Una ley estatal podría unificar y reforzar este derecho; quienes se oponen consideran que no hace falta una nueva ley o que invade competencias autonómicas.",
           "answers": [
@@ -656,7 +656,7 @@
       "questions": [
         {
           "id": "bioetica-aborto-regimen",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué regulación del aborto te parece más adecuada?",
           "context": "Hoy hay una ley que permite abortar dentro de ciertos plazos. Hay quien quiere derogarla, quien quiere añadirle requisitos y quien quiere reforzar que se cumpla en todas partes.",
           "answers": [
@@ -1181,6 +1181,6 @@
     "summary": "Testamento vital, aborto y eutanasia: qué han votado en el Congreso y qué proponen en sus programas los partidos sobre bioética."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "f4d359cf1893e400"
+  "updated": "2026-11-02",
+  "hash": "4b517702c2efad92"
 }

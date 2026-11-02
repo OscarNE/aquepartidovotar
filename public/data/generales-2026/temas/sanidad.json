@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "sanidad-atencion-extranjeros-sin-residencia",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con el real decreto que regula la atención sanitaria con fondos públicos a las personas extranjeras sin residencia legal en España?",
           "context": "Un real decreto de marzo de 2026 regula cómo se reconoce la atención sanitaria con cargo a fondos públicos a las personas extranjeras que están en España sin residencia legal. El Congreso votó dos iniciativas que pedían derogarlo.",
           "answers": [
@@ -468,7 +468,7 @@
       "questions": [
         {
           "id": "sanidad-cartera-copagos",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué alcance debería tener la cartera de servicios de la sanidad pública?",
           "context": "La cartera de servicios es el conjunto de prestaciones que cubre la sanidad pública. Los programas difieren en si debe incluir prestaciones hoy poco o nada cubiertas, como la salud bucodental, la óptica o la psicoterapia, en si debe cambiar a un ritmo y para unos colectivos determinados, o en si debe mantenerse o reducirse.",
           "answers": [
@@ -742,7 +742,7 @@
         },
         {
           "id": "sanidad-competencias",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Quién debería tener las competencias sanitarias: el Estado o las comunidades autónomas?",
           "context": "La sanidad la gestionan hoy las comunidades. Centralizarla busca igualdad de servicios; ampliar la gestión autonómica busca decisiones más cercanas.",
           "answers": [
@@ -1456,6 +1456,6 @@
     "summary": "Preguntas sobre la sanidad pública: atención a extranjeros sin residencia, salud mental, cartera de servicios, conciertos privados y competencias."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "8fec0e71fe28dfd8"
+  "updated": "2026-11-02",
+  "hash": "9fa8bdcfb6abfc76"
 }

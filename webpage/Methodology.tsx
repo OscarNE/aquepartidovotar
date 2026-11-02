@@ -116,7 +116,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         </p>
         <p>
           Qué preguntas entran lo decide un algoritmo fijo: va por rondas y en cada una toma la mejor pregunta de
-          cada tema, evitando repetir el mismo asunto. Por eso el test de 20 preguntas tiene una de cada tema, y
+          cada tema, evitando repetir el mismo asunto. Por eso el test de {votaciones.topics} preguntas tiene una de cada tema, y
           el de {votaciones.questions} añade más rondas.
         </p>
       </section>

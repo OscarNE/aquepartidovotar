@@ -12,15 +12,16 @@ import { GIFT_OPEN_MS, GIFT_SWELL, ResultWall, type GiftSquare } from './ResultW
 import { RollingCubes } from './RollingCubes'
 import { ShareResult } from './ShareResult'
 import { useContextSheet } from './useContextSheet'
+import QUIZ_LEVELS from 'virtual:quiz-levels'
 
 // The site's ordenador screens (landing.css, its last block): landscape, from 1024px wide,
 // no touch screen.
 const ORDENADOR = '(min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse))'
 
 export type TestId = 'votaciones' | 'programas'
-export type QuizLength = 20 | 50
-// `only`: the questions to ask, by id (a topic page's test), instead of the first `length`.
-export type QuizChoice = { test: TestId; length: QuizLength; only?: string[] }
+// `length`: one of the test's lengths (quizLengths). `only`: the questions to ask, by id (a
+// topic page's test), instead of the first `length`.
+export type QuizChoice = { test: TestId; length: number; only?: string[] }
 
 // How the landing presents each test, in this order. Kept here so the landing does
 // not download both quiz files just to show them.
@@ -48,8 +49,10 @@ export const TESTS: {
   },
 ]
 
-// 20 is one question per topic: the selection takes one from each of the 20 topics per round.
-export const QUIZ_LENGTHS: QuizLength[] = [20, 50]
+// The lengths a test offers, shortest first: metadata.test.levels of its file, read at build
+// time (vite.config.js). The short one is one question per topic: the selection takes one
+// from each topic per round.
+export const quizLengths = (test: TestId): number[] => QUIZ_LEVELS[test]
 
 export type Party = {
   id: string
@@ -185,6 +188,16 @@ function shuffledQuiz(all: Question[], length: number): Question[] {
   return order.map((question) => ({ ...question, answers: shuffled(question.answers) }))
 }
 
+// What «Otra pregunta» puts in a question's place: one of its topic the test does not ask,
+// the next after it in the file's order and round the topic again, so pressing on goes
+// through them all and back to the first. None if every question of the topic is asked.
+function spareFor(all: Question[], asked: Question[], question: Question): Question | undefined {
+  const topic = all.filter((item) => item.topic === question.topic)
+  const at = topic.findIndex((item) => item.id === question.id)
+  const inTest = new Set(asked.map((item) => item.id))
+  return [...topic.slice(at + 1), ...topic.slice(0, at)].find((item) => !inTest.has(item.id))
+}
+
 // A question must fit on the screen, never scrolled: the text's sizes are tried in this
 // order, from the most comfortable, until it fits (landing.css reads --fit). If nothing
 // fits, only the answers scroll, in their own box (.quiz-scroll, data-overflow); the
@@ -252,7 +265,7 @@ function useFit(key: string | undefined) {
 // on to the topics, the method, the sources) and footer: `resultHeader`, `footer`.
 export function QuizExperience({ test, length, only, onExit, notice, header, resultHeader, footer }: {
   test: TestId
-  length: QuizLength
+  length: number
   // A topic page's test: just these questions (ids), in an order of their own.
   only?: string[]
   onExit: () => void
@@ -319,11 +332,14 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
       .catch(() => setLoadError(true))
   }, [test])
 
-  const questions = useMemo(() => {
-    if (!data) return []
-    if (!only) return shuffledQuiz(data.questions, length)
-    return shuffled(data.questions.filter((question) => only.includes(question.id)))
-      .map((question) => ({ ...question, answers: shuffled(question.answers) }))
+  // State, not derived: «Otra pregunta» swaps one for another of its topic.
+  const [questions, setQuestions] = useState<Question[]>([])
+  useEffect(() => {
+    if (!data) return
+    setQuestions(only
+      ? shuffled(data.questions.filter((question) => only.includes(question.id)))
+        .map((question) => ({ ...question, answers: shuffled(question.answers) }))
+      : shuffledQuiz(data.questions, length))
   }, [data, length, only])
   // Marked as seen once it is really on the screen (the first question has a context).
   const hintShown = contextHint && currentIndex === 0 && !finished && !atEnd && !!questions[0]?.context
@@ -333,8 +349,8 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
   // The present's squares: the parties' colours at random, one per question, chosen once.
   const giftColors = useMemo(() => {
     const colors = data?.parties.map((party) => party.color) ?? []
-    return questions.map(() => colors[Math.floor(Math.random() * colors.length)])
-  }, [data, questions])
+    return Array.from({ length: questions.length }, () => colors[Math.floor(Math.random() * colors.length)])
+  }, [data, questions.length])
 
   useLayoutEffect(() => {
     const from = navFrom.current
@@ -507,6 +523,16 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
 
   const question = questions[currentIndex]
   const selectedAnswer = answers[question.id]
+  // «Otra pregunta» only where the test leaves questions out (not the complete one, which
+  // asks them all), and pressable only where this one's topic has one to give.
+  const spare = spareFor(data.questions, questions, question)
+  const swappable = questions.some((item) => spareFor(data.questions, questions, item))
+  const swap = () => {
+    if (!spare) return
+    clearTimeout(advance.current)
+    setQuestions((current) => current.map((item) => (item.id === question.id ? { ...spare, answers: shuffled(spare.answers) } : item)))
+    setAnswers(({ [question.id]: _dropped, ...rest }) => rest)
+  }
   const progress = ((currentIndex + 1) / questions.length) * 100
 
   const restart = () => {
@@ -671,6 +697,18 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     <section ref={fit} className="quiz-question" aria-labelledby="quiz-prompt">
       <div className="quiz-topic-row">
         <p className="quiz-topic">{question.topic}</p>
+        {swappable && (
+          <button
+            type="button"
+            className="quiz-swap"
+            disabled={!spare}
+            onClick={swap}
+            title={spare ? 'Cambiar por otra pregunta del mismo tema' : 'No hay otra pregunta de este tema'}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13l-4-4M20 15H7l4 4" /></svg>
+            Otra pregunta
+          </button>
+        )}
       </div>
 
       <div className="quiz-copy" key={`question-${question.id}`}>

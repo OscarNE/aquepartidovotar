@@ -216,8 +216,8 @@ claro y gris oscuro con el oscuro; nunca blanco.
   fuente original (`SourceNote.tsx`, compartida con las páginas de tema).
 - **Datos de los tests.** Los periodos de cada test están escritos a mano en
   `TESTS` de `webpage/Quiz.tsx` (TODO: sacarlos de `metadata.test`, lo que exige tocar
-  `curated/` con permiso). `metadata.test.levels` y el pipeline siguen en 10/30/50
-  mientras la web usa 20/50 (ver `public/data/README.md`).
+  `curated/` con permiso). Las longitudes sí salen ya de `metadata.test.levels`
+  (ver `public/data/README.md`).
 - **Metodología.** La sección «Qué ha
   revisado una persona» debe confirmarla la persona propietaria. Falta revisión visual en
   escritorio.

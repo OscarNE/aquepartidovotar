@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "economia-rebaja-iva-alimentos",
-          "level": 10,
+          "level": 20,
           "prompt": "Ante la evolución de los precios de los alimentos, ¿qué actuación pública, si alguna, te parece más adecuada?",
           "context": "En el Congreso se han votado distintas propuestas sobre los precios de los alimentos: rebajar el IVA de los alimentos básicos, o que el sector público intervenga en la distribución limitando los márgenes de las grandes distribuidoras o creando un supermercado público. También hay posiciones que no apoyan ninguna de ellas.",
           "answers": [
@@ -397,7 +397,7 @@
         },
         {
           "id": "economia-empresa-publica-supermercado",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué debería hacer el Estado ante los precios de la energía: limitar los precios, gravar los beneficios extraordinarios de las grandes energéticas, ambas cosas o ninguna?",
           "context": "En septiembre de 2026 el Congreso votó dos propuestas: crear mecanismos para intervenir y limitar los precios de los carburantes y la electricidad, y crear un impuesto permanente sobre los beneficios extraordinarios de las grandes empresas energéticas y petroleras. Ninguna de las dos salió adelante.",
           "answers": [
@@ -940,7 +940,7 @@
       "questions": [
         {
           "id": "economia-impuesto-grandes-fortunas",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con el impuesto estatal a las grandes fortunas?",
           "context": "Es un impuesto que grava los patrimonios de mayor valor. Los programas plantean opciones distintas sobre su continuidad: eliminarlo, revisar caso por caso su prórroga o convertirlo en un impuesto estable.",
           "answers": [
@@ -1150,7 +1150,7 @@
         },
         {
           "id": "economia-irpf-modelo",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Cuál de estos cambios en el IRPF, el impuesto que pagan las personas según sus ingresos, debería tener prioridad?",
           "context": "El IRPF se calcula sobre los ingresos anuales de cada persona. El porcentaje que se paga aumenta por escalones de renta y puede ser distinto si los ingresos vienen del trabajo o de inversiones y ahorros. Los partidos plantean cambios distintos.",
           "answers": [
@@ -2136,6 +2136,6 @@
     "summary": "Impuestos, precios de alimentos y energía, IRPF, impuesto a las grandes fortunas y déficit: qué propone y qué ha votado cada partido."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "ce7f71c774024c89"
+  "updated": "2026-11-02",
+  "hash": "a21d26b3062afece"
 }

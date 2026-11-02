@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "territorial-inversion-estatal-modelo",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Cómo debería decidir el Estado sus inversiones en infraestructuras en cada comunidad autónoma, por ejemplo en ferrocarril o carreteras?",
           "context": "Las inversiones estatales en infraestructuras pueden repartirse con un mismo criterio para todo el territorio o decidirse con acuerdos específicos con cada gobierno autonómico. En el Congreso se han votado, por ejemplo, la creación de un consorcio de inversiones entre el Estado y la Generalitat de Cataluña y una moción para atender las reclamaciones de infraestructuras del Gobierno de Castilla y León.",
           "answers": [
@@ -1002,7 +1002,7 @@
       "questions": [
         {
           "id": "territorial-encaje-cataluna",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con el encaje de Cataluña en España?",
           "context": "Los programas de los partidos proponen caminos distintos sobre el nivel de autogobierno de las comunidades autónomas y el modo de decidir el estatus de Cataluña.",
           "answers": [
@@ -1309,7 +1309,7 @@
         },
         {
           "id": "territorial-autodeterminacion",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué debería ocurrir con las consultas de autodeterminación en una parte de España?",
           "context": "Actualmente la Constitución no regula referendos de autodeterminación en una parte del territorio. Los partidos discrepan sobre si debe existir algún cauce legal para votar sobre la relación de un territorio con el Estado y sobre cómo tratar las consultas no autorizadas.",
           "answers": [
@@ -2518,6 +2518,6 @@
     "summary": "Preguntas sobre el modelo territorial: competencias autonómicas, inversiones del Estado, ley de amnistía, encaje de Cataluña y referendos."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "18a75a3b0743abeb"
+  "updated": "2026-11-02",
+  "hash": "3c53089d6fe40a97"
 }

@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "social-natalidad-educacion-infantil",
-          "level": 30,
+          "level": 20,
           "prompt": "Si el Estado tuviera que elegir una sola medida para apoyar a las familias con hijos pequeños, ¿cuál debería ser?",
           "context": "El Congreso votó tres tipos de medidas distintas: una prestación económica por hijo, la gratuidad de la educación infantil de 0 a 3 años y la fijación de ratios máximas de alumnos por aula en esa etapa.",
           "answers": [
@@ -514,7 +514,7 @@
       "questions": [
         {
           "id": "social-ayuda-hijos",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Cuál debería ser el instrumento principal del Estado para apoyar a las familias con hijos?",
           "context": "Los programas plantean apoyar a las familias con hijos por vías distintas: pagos mensuales, servicios públicos o tiempo de permiso laboral. Cada vía tiene un coste y llega a un número distinto de hogares.",
           "answers": [
@@ -1295,6 +1295,6 @@
     "summary": "Preguntas sobre el apoyo a las familias con hijos, la educación infantil de 0 a 3 años y las condiciones del Ingreso Mínimo Vital."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "303d5aa7d2519070"
+  "updated": "2026-11-02",
+  "hash": "e60ac685ff9c0cad"
 }

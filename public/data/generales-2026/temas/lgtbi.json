@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "lgtbi-estrategia-victimas-pseudoterapias",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué debería hacer el Estado ante las llamadas terapias de conversión, dirigidas a cambiar la orientación sexual o la identidad de género de una persona?",
           "context": "El Congreso votó una reforma del Código Penal sobre estas prácticas y, aparte, una moción que pedía al Gobierno una estrategia estatal con prevención, asistencia y reparación a las víctimas, protocolos, control de entidades con fondos públicos y prohibición de su promoción.",
           "answers": [
@@ -656,7 +656,7 @@
       "questions": [
         {
           "id": "lgtbi-menores-tratamientos",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué postura debería recoger la ley sobre el acceso de los menores de edad a tratamientos hormonales y cirugías de transición de género?",
           "context": "Se debate cómo conciliar la protección de los menores ante decisiones de efectos duraderos con su autonomía y su acceso a la atención sanitaria. Esta pregunta se refiere solo a los tratamientos médicos, no al reconocimiento legal de la identidad.",
           "answers": [
@@ -1157,6 +1157,6 @@
     "summary": "Terapias de conversión, tratamientos de transición en menores y deporte femenino: qué han votado y qué proponen los partidos."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "84455d4459ea458c"
+  "updated": "2026-11-02",
+  "hash": "e3dbbd7ec8e89cc2"
 }

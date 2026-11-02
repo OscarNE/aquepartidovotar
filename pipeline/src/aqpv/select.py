@@ -4,8 +4,9 @@ Misma entrada (candidatas, adoptadas, notas, packs), misma selección. Escribe u
 PROPUESTA (data/proposals/seleccion_preguntas.{json,md}); pasa al test con
 ``aqpv adopt --seleccion``.
 
-El usuario elige 10, 30 o 50 preguntas (``release.NIVELES``): el test de N son las N
-primeras de la selección. Una sola regla para las tres longitudes:
+El usuario elige el test corto, una pregunta por tema, o el largo de 50
+(``release.niveles``): el test de N son las N primeras de la selección. Una sola regla
+para las dos longitudes:
 
 1. Filtro: la mejor versión está puntuada y es apta (claridad, neutralidad y
    distinguibles >= 3) y se apoya en al menos una votación del pack. Las adoptadas
@@ -44,7 +45,7 @@ from collections import Counter
 
 from aqpv import banco, packs
 from aqpv.paths import DATA
-from aqpv.release import NIVELES, nivel
+from aqpv.release import LARGO, nivel, niveles
 from aqpv.stages import mejora
 
 
@@ -56,7 +57,7 @@ PENALIZACION = (
     0.1  # por pregunta ya elegida que comparte un asunto (las puntuaciones van de ~0,5 a ~0,9)
 )
 BINARIA = 0.1  # se resta a la puntuación de una pregunta con solo dos respuestas
-N = NIVELES[-1]
+N = LARGO
 MIN_CALIDAD = mejora.MIN_APTA
 
 
@@ -141,8 +142,9 @@ def seleccionar(evals: list[dict], temas: list[str], n: int = N) -> list[dict]:
     for e in aptas:
         if not e["descartada"] and e not in elegidas:
             e["descartada"] = "fuera de cupo"
+    cortes = niveles(len({e["tema"] for e in elegidas}))
     for i, e in enumerate(elegidas, 1):
-        e["posicion"], e["nivel"] = i, nivel(i)
+        e["posicion"], e["nivel"] = i, nivel(i, cortes)
     return elegidas
 
 
@@ -185,7 +187,7 @@ def run() -> int:
     result = {
         "parametros": {
             "n": N,
-            "niveles": list(NIVELES),
+            "niveles": list(niveles(len({e["tema"] for e in elegidas}))),
             "min_calidad": MIN_CALIDAD,
             "penalizacion": PENALIZACION,
             "binaria": BINARIA,
@@ -233,7 +235,7 @@ def render(result: dict, estados: dict) -> str:
                  f"{e.get('ajustada', '')}")  # fmt: skip
         temas_q = ", ".join(e["asuntos"])
         lines.append(f"| {i} | `{qid}`{marca}<br>{texto} | {e['tema']} | {temas_q} | {notas} |")
-        if i in NIVELES[:-1]:
+        if i in p["niveles"][:-1]:
             lines.append(f"| | **— fin del test de {i} —** | | | | | | | |")
     lines += ["", "## Descartadas", "", "| Pregunta | Motivo | Problemas según la revisión |",
               "|---|---|---|"]  # fmt: skip

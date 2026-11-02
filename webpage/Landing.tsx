@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Arrow } from './Arrow'
 import { Cube } from './Cube'
-import { QUIZ_LENGTHS, TESTS, type QuizChoice } from './Quiz'
+import { TESTS, quizLengths, type QuizChoice } from './Quiz'
 import { RollingCubes } from './RollingCubes'
 import { ElectionNotice, pageHref, SiteFooter, SiteHeader, TEST_PAGE, useHeaderHidden, useTheme } from './SiteChrome'
 import { StickerCloud, StickerSlots } from './Stickers'
@@ -47,7 +47,7 @@ export function TestList({ onStart }: { onStart: (choice: QuizChoice) => void })
               <p>{item.pitch}</p>
               <div className="test-source-start" role="group" aria-labelledby={`start-${item.id}`}>
                 <span id={`start-${item.id}`}>Hacer test de {item.shortTitle.toLowerCase()}</span>
-                {QUIZ_LENGTHS.map((length) => (
+                {quizLengths(item.id).map((length) => (
                   <button key={length} type="button" onClick={() => onStart({ test: item.id, length })}>
                     <strong>{length}</strong> preguntas
                   </button>

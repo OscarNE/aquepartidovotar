@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "inmigracion-regularizacion-irregulares",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con las personas extranjeras que están en España en situación irregular?",
           "context": "En la legislatura el Congreso ha votado propuestas distintas sobre este asunto: un proceso extraordinario de residencia, restricciones a la regularización por arraigo y la petición de ejecutar más retornos y expulsiones.",
           "answers": [
@@ -490,7 +490,7 @@
         },
         {
           "id": "inmigracion-expulsiones-retornos",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué peso deberían tener las expulsiones de extranjeros sin permiso para quedarse en España?",
           "context": "Acelerar las expulsiones exige más medios y acuerdos con los países de origen, a los que se podría presionar con medidas diplomáticas o económicas. Darles menos prioridad pone el foco en otras vías, como la integración.",
           "answers": [
@@ -1131,7 +1131,7 @@
       "questions": [
         {
           "id": "inmigracion-irregulares-situacion",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?",
           "context": "Las propuestas de los partidos difieren en si debe abrirse algún camino para obtener la residencia legal, a quién se aplicaría y qué papel deben tener los retornos y las expulsiones.",
           "answers": [
@@ -1431,7 +1431,7 @@
         },
         {
           "id": "inmigracion-control-fronteras",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?",
           "context": "Los programas de los partidos difieren en cómo gestionar la frontera: unos proponen reforzar el control y las expulsiones, otros reformar el rechazo en frontera y otros cambiar los acuerdos con terceros países.",
           "answers": [
@@ -2427,6 +2427,6 @@
     "summary": "Preguntas sobre inmigración: personas en situación irregular, expulsiones, nacionalidad, control de fronteras y acceso a ayudas y servicios."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "a708e35efc7cbb5c"
+  "updated": "2026-11-02",
+  "hash": "442c51e4a759f99d"
 }

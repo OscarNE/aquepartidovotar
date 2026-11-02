@@ -41,21 +41,18 @@ A test with no questions yet has no file; the UI and the validator expect both.
 
 Besides the shape above, each file has:
 
-- `metadata.test`: `{ "id", "title", "description", "levels": [10, 30, 50] }`, to
-  present the test and let the visitor choose it.
-- `questions[].level`: `10`, `30` or `50`. The visitor picks a length N, and the quiz
-  is the first N questions, in file order (the 30 include the 10). `level` says the
+- `metadata.test`: `{ "id", "title", "description", "levels": [20, 50] }`, to
+  present the test and let the visitor choose it. The first level is the number of
+  topics: the short test is one question per topic (the selection's first round),
+  and `aqpv release` reports a problem if those first questions repeat a topic. The
+  last is 50. The web reads `levels` at build time (`virtual:quiz-levels` in
+  `vite.config.js`) to offer the lengths.
+- `questions[].level`: one of `levels`. The visitor picks a length N, and the quiz
+  is the first N questions, in file order (the 50 include the 20). `level` says the
   shortest quiz a question is in, so "the first N" and "`level <= N`" are the same.
   The order already spreads topics evenly, so do not reorder or shuffle before
-  cutting. A draft may have fewer than 50.
-
-> **Pending in the pipeline:** the web now offers 20 or 50 questions
-> (`QUIZ_LENGTHS` in `webpage/Quiz.tsx`), not 10, 30 or 50. Twenty is exactly one
-> question per topic: the selection's first round over the 20 topics. Still to
-> align: `NIVELES` in `pipeline/src/aqpv/release.py` (and the 10/30/50 it feeds into
-> `levels` and `level` in these files) and the lengths in
-> [`docs/data-architecture.md`](../../docs/data-architecture.md). Meanwhile the UI
-> ignores `level` and cuts by position, so nothing breaks.
+  cutting. A draft may have fewer than 50. The questions after the first N are what
+  the quiz's «Otra pregunta» offers in a question's place (same topic).
 
 ## Optional evidence
 

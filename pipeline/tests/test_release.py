@@ -92,12 +92,12 @@ def test_builds_web_format_with_evidence(curated):
     assert q["sources"]["prog-x"]["type"] == "program"
     assert "evidence" in bb and bb["evidence"]["y"] == {"confidence": "estimated", "sources": []}
     assert b.problems == []
-    assert q["questions"][0]["level"] == 10
+    assert q["questions"][0]["level"] == 1  # un tema: el test corto, una pregunta
     assert q["metadata"]["test"] == {
         "id": "votaciones",
         "title": "Votos",
         "description": "Lo que votaron",
-        "levels": [10, 30, 50],
+        "levels": [1, 50],
     }
 
 
@@ -144,8 +144,29 @@ def test_test_is_the_selection_in_order_with_levels_by_position(curated):
     efectos(curated, ["fuera,a,x,1,estimada,,"])  # efectos de una que no está: se ignoran
     b = build(curated)
     assert [q["id"] for q in b.quiz["questions"]] == ids
-    assert [q["level"] for q in b.quiz["questions"]] == [10] * 10 + [30] * 2
+    assert [q["level"] for q in b.quiz["questions"]] == [1] + [50] * 11
     assert "12 preguntas, no 50" in b.warnings
+
+
+def test_the_short_test_must_have_one_question_per_topic(curated):
+    temas = "tema,nombre,descripcion\nvivienda,Vivienda,x\nempleo,Empleo,x\n"
+    (curated / "temas.csv").write_text(temas)
+    d = curated / "tests" / "votaciones"
+    for qid, tema in (("v2", "vivienda"), ("e1", "empleo")):
+        (d / "preguntas" / f"{qid}.toml").write_text(
+            PREGUNTA.replace('id = "vivienda"', f'id = "{qid}"').replace(
+                'tema = "vivienda"', f'tema = "{tema}"'
+            )
+        )
+    seleccion = d / "seleccion.csv"
+    seleccion.write_text("posicion,pregunta\n1,vivienda\n2,e1\n3,v2\n")
+    efectos(curated, [])
+    b = build(curated)
+    assert [q["level"] for q in b.quiz["questions"]] == [2, 2, 50]
+    assert not [p for p in b.problems if "test corto" in p]
+    seleccion.write_text("posicion,pregunta\n1,vivienda\n2,v2\n3,e1\n")
+    problema = "el test corto (2) no tiene una pregunta por tema: repite vivienda"
+    assert problema in build(curated).problems
 
 
 def test_rejects_selection_of_unknown_question(curated):

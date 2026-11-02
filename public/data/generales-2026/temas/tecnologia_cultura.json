@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "tecnologia_cultura-menores-verificacion-edad",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Cómo debería controlarse el acceso de los menores a contenidos en Internet?",
           "context": "En junio de 2024 el Congreso votó por separado dos cuestiones: exigir procedimientos de verificación de edad y promover la colaboración con grandes empresas tecnológicas para controlar el acceso de menores. Hay quien destaca la protección de los menores y quien destaca la privacidad y el tratamiento de datos personales.",
           "answers": [
@@ -610,7 +610,7 @@
       "questions": [
         {
           "id": "tecnologia_cultura-apoyo-fiscal-cultura",
-          "level": 30,
+          "level": 20,
           "prompt": "Si el Estado apoya la cultura, ¿cuál debería ser su instrumento principal?",
           "context": "Los programas electorales proponen distintas vías para apoyar la cultura: rebajar impuestos sobre bienes y servicios culturales, incentivar fiscalmente las aportaciones privadas o aumentar el gasto público directo.",
           "answers": [
@@ -1286,6 +1286,6 @@
     "summary": "Preguntas sobre la verificación de edad de los menores en Internet, la ley de tauromaquia y las vías de apoyo y gestión de la cultura."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "4bd490df58f025e5"
+  "updated": "2026-11-02",
+  "hash": "84d496afddd5f1e3"
 }

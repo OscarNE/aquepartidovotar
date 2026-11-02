@@ -218,7 +218,7 @@ if (root) {
     // Hidden by its style (the .landing grid would override the hidden attribute).
     page.style.display = 'none'
     scrollTo(0, 0)
-    quiz.render(<StrictMode><App start={{ test, length: 20, only }} onLeave={leave} /></StrictMode>)
+    quiz.render(<StrictMode><App start={{ test, length: only.length, only }} onLeave={leave} /></StrictMode>)
   })
 }
 

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Landing } from './Landing'
-import { JUMP_TO_END, JUMP_TO_RESULT, QuizExperience, type QuizChoice } from './Quiz'
+import { JUMP_TO_END, JUMP_TO_RESULT, QuizExperience, quizLengths, type QuizChoice, type TestId } from './Quiz'
 import { Brand, ElectionNotice, SiteFooter, SiteHeader, TEST_PAGE, ThemeToggle, useTheme } from './SiteChrome'
 import { TestPage } from './TestPage'
 import './styles.css'
@@ -39,9 +39,11 @@ function usePressFeel() {
 // `start` and `onLeave`: the app opened on a test from a static page (a topic page,
 // main.tsx), handed back to it when the test is left.
 export function App({ page = 'landing', start, onLeave }: { page?: Page, start?: QuizChoice, onLeave?: () => void }) {
-  const [choice, setChoice] = useState<QuizChoice | null>(() => start ?? (JUMP_TO_RESULT || JUMP_TO_END
-    ? { test: location.hash === '#votaciones' ? 'votaciones' : 'programas', length: 20 }
-    : null))
+  const [choice, setChoice] = useState<QuizChoice | null>(() => {
+    if (start || !(JUMP_TO_RESULT || JUMP_TO_END)) return start ?? null
+    const test: TestId = location.hash === '#votaciones' ? 'votaciones' : 'programas'
+    return { test, length: quizLengths(test)[0] }
+  })
   useEffect(() => { if (start && !choice) onLeave?.() }, [choice]) // eslint-disable-line react-hooks/exhaustive-deps
   // The test starts when the pressed button has come back up, so the press is felt.
   const startTest = (next: QuizChoice) => setTimeout(() => setChoice(next), PRESS_MS + 60)

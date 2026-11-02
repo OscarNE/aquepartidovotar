@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "educacion-educacion-afectivo-sexual",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué papel debería tener la educación afectivo-sexual en los colegios e institutos?",
           "context": "Se debate si las administraciones deben garantizar esta formación a todo el alumnado, impulsarla dejando margen a cada comunidad o centro, o no promoverla y dejar que decidan las familias.",
           "answers": [
@@ -357,7 +357,7 @@
         },
         {
           "id": "educacion-libros-material",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué papel debería tener el Estado en la financiación de libros de texto y material escolar?",
           "context": "En el Congreso se han votado propuestas distintas: ampliar la dotación que el Estado transfiere a las comunidades autónomas o crear un plan estatal de gratuidad.",
           "answers": [
@@ -906,7 +906,7 @@
       "questions": [
         {
           "id": "educacion-competencias-curriculo",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Cómo debería repartirse entre el Estado y las comunidades autónomas la decisión sobre los contenidos y el modelo educativo?",
           "context": "Hoy las competencias en educación se reparten entre el Estado y las comunidades autónomas, y algunas comunidades tienen lengua propia además del castellano.",
           "answers": [
@@ -1194,7 +1194,7 @@
         },
         {
           "id": "educacion-concertada-papel",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué papel debería tener la financiación pública de los centros concertados en el sistema educativo?",
           "context": "Los centros concertados son de titularidad privada y reciben fondos públicos mediante conciertos con las administraciones educativas. Los partidos difieren en si esos conciertos deben suprimirse, limitarse, mantenerse o sustituirse por otras fórmulas de financiación.",
           "answers": [
@@ -1990,6 +1990,6 @@
     "summary": "Preguntas sobre educación: educación afectivo-sexual, libros de texto, centros concertados, prueba de acceso a la universidad y competencias."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "99c42fbda86089eb"
+  "updated": "2026-11-02",
+  "hash": "b752534b16904107"
 }

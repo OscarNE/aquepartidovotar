@@ -8,8 +8,7 @@
       "title": "Según sus programas",
       "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
       "levels": [
-        10,
-        30,
+        20,
         50
       ]
     }
@@ -87,7 +86,7 @@
     {
       "id": "territorial-encaje-cataluna",
       "topic": "Modelo territorial",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con el encaje de Cataluña en España?",
       "context": "Los programas de los partidos proponen caminos distintos sobre el nivel de autogobierno de las comunidades autónomas y el modo de decidir el estatus de Cataluña.",
       "answers": [
@@ -600,7 +599,7 @@
     {
       "id": "trabajo-despido-reforma",
       "topic": "Trabajo",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué haría con las reformas laborales y las indemnizaciones por despido?",
       "context": "Los cambios en la normativa laboral afectan a la facilidad de despedir, al coste del despido y a la estabilidad del empleo.",
       "answers": [
@@ -1194,7 +1193,7 @@
     {
       "id": "memoria-ley-vigente",
       "topic": "Memoria histórica",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con la Ley de Memoria Democrática de 2022?",
       "context": "La ley regula aspectos como las exhumaciones, los símbolos y el reconocimiento de las víctimas de la Guerra Civil y la dictadura. Los partidos proponen desde derogarla hasta aplicarla o modificarla.",
       "answers": [
@@ -1621,7 +1620,7 @@
     {
       "id": "sanidad-cartera-copagos",
       "topic": "Sanidad",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué alcance debería tener la cartera de servicios de la sanidad pública?",
       "context": "La cartera de servicios es el conjunto de prestaciones que cubre la sanidad pública. Los programas difieren en si debe incluir prestaciones hoy poco o nada cubiertas, como la salud bucodental, la óptica o la psicoterapia, en si debe cambiar a un ritmo y para unos colectivos determinados, o en si debe mantenerse o reducirse.",
       "answers": [
@@ -2078,7 +2077,7 @@
     {
       "id": "ue_exterior-ayuda-militar-ucrania",
       "topic": "UE y política exterior",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?",
       "context": "España forma parte de la UE y la OTAN. Los programas de los partidos difieren en si la ayuda a Ucrania debe incluir el envío de armas, en si se mantienen las sanciones a Rusia y en qué peso se da a la ayuda humanitaria y a la vía negociada.",
       "answers": [
@@ -2491,7 +2490,7 @@
     {
       "id": "vivienda-control-alquileres",
       "topic": "Vivienda",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacer el Estado respecto a los precios de los alquileres?",
       "context": "Hay quien sostiene que fijar límites a los precios abarata el alquiler y quien sostiene que reduce la oferta disponible. También se debate si el Estado debe actuar sobre los precios, sobre la oferta de vivienda o no intervenir.",
       "answers": [
@@ -3075,7 +3074,7 @@
     {
       "id": "igualdad-ley-violencia-genero",
       "topic": "Igualdad y feminismo",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con la actual ley integral contra la violencia de género, que se centra en la violencia ejercida contra las mujeres por sus parejas o exparejas?",
       "context": "La ley vigente regula la violencia contra las mujeres en el ámbito de la pareja. Los partidos proponen mantenerla con el Pacto de Estado, ampliar su alcance o derogarla.",
       "answers": [
@@ -3587,7 +3586,7 @@
     {
       "id": "inmigracion-irregulares-situacion",
       "topic": "Inmigración",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?",
       "context": "Las propuestas de los partidos difieren en si debe abrirse algún camino para obtener la residencia legal, a quién se aplicaría y qué papel deben tener los retornos y las expulsiones.",
       "answers": [
@@ -4135,7 +4134,7 @@
     {
       "id": "bioetica-aborto-regimen",
       "topic": "Bioética",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué regulación del aborto te parece más adecuada?",
       "context": "Hoy hay una ley que permite abortar dentro de ciertos plazos. Hay quien quiere derogarla, quien quiere añadirle requisitos y quien quiere reforzar que se cumpla en todas partes.",
       "answers": [
@@ -4530,7 +4529,7 @@
     {
       "id": "defensa-gasto-militar",
       "topic": "Defensa",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacer España con su gasto en defensa?",
       "context": "Más gasto supone reforzar equipos y personal, pero tiene un coste presupuestario que podría destinarse a otras políticas.",
       "answers": [
@@ -5165,7 +5164,7 @@
     {
       "id": "seguridad_justicia-prision-permanente",
       "topic": "Seguridad y justicia",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con la prisión permanente revisable en el Código Penal?",
       "context": "La prisión permanente revisable es una pena de cárcel de duración no fijada de antemano, que se revisa una vez cumplido un periodo mínimo. Los partidos discrepan sobre si debe mantenerse, ampliarse o suprimirse.",
       "answers": [
@@ -5459,7 +5458,7 @@
     {
       "id": "tecnologia_cultura-apoyo-fiscal-cultura",
       "topic": "Tecnología y cultura",
-      "level": 30,
+      "level": 20,
       "prompt": "Si el Estado apoya la cultura, ¿cuál debería ser su instrumento principal?",
       "context": "Los programas electorales proponen distintas vías para apoyar la cultura: rebajar impuestos sobre bienes y servicios culturales, incentivar fiscalmente las aportaciones privadas o aumentar el gasto público directo.",
       "answers": [
@@ -5772,7 +5771,7 @@
     {
       "id": "economia-impuesto-grandes-fortunas",
       "topic": "Economía y fiscalidad",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con el impuesto estatal a las grandes fortunas?",
       "context": "Es un impuesto que grava los patrimonios de mayor valor. Los programas plantean opciones distintas sobre su continuidad: eliminarlo, revisar caso por caso su prórroga o convertirlo en un impuesto estable.",
       "answers": [
@@ -6128,7 +6127,7 @@
     {
       "id": "educacion-competencias-curriculo",
       "topic": "Educación",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Cómo debería repartirse entre el Estado y las comunidades autónomas la decisión sobre los contenidos y el modelo educativo?",
       "context": "Hoy las competencias en educación se reparten entre el Estado y las comunidades autónomas, y algunas comunidades tienen lengua propia además del castellano.",
       "answers": [
@@ -6664,7 +6663,7 @@
     {
       "id": "medio_ambiente-gestion-agua",
       "topic": "Medio ambiente y energía",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué medida debería ser la principal en la política del agua en España?",
       "context": "La disponibilidad de agua varía mucho entre zonas y épocas del año. Los programas electorales proponen medidas distintas para abordarlo.",
       "answers": [
@@ -6955,7 +6954,7 @@
     {
       "id": "institucional-monarquia-republica",
       "topic": "Instituciones y democracia",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué debería hacerse respecto a la monarquía como forma de Estado?",
       "context": "Las posturas van desde mantener la institución con su régimen actual hasta reformar su estatuto jurídico o someter la forma de Estado a consulta.",
       "answers": [
@@ -7241,7 +7240,7 @@
     {
       "id": "pensiones-competencias-territorio",
       "topic": "Pensiones y Seguridad Social",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué administración debería encargarse de la Seguridad Social y las pensiones?",
       "context": "Hoy la Seguridad Social tiene una caja y una regulación estatales. Algunos partidos proponen transferir parte de su gestión a determinadas comunidades; otros defienden mantenerla como un sistema único.",
       "answers": [
@@ -7542,7 +7541,7 @@
     {
       "id": "social-ayuda-hijos",
       "topic": "Servicios sociales",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Cuál debería ser el instrumento principal del Estado para apoyar a las familias con hijos?",
       "context": "Los programas plantean apoyar a las familias con hijos por vías distintas: pagos mensuales, servicios públicos o tiempo de permiso laboral. Cada vía tiene un coste y llega a un número distinto de hogares.",
       "answers": [
@@ -7962,7 +7961,7 @@
     {
       "id": "lgtbi-menores-tratamientos",
       "topic": "Derechos LGTBI",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué postura debería recoger la ley sobre el acceso de los menores de edad a tratamientos hormonales y cirugías de transición de género?",
       "context": "Se debate cómo conciliar la protección de los menores ante decisiones de efectos duraderos con su autonomía y su acceso a la atención sanitaria. Esta pregunta se refiere solo a los tratamientos médicos, no al reconocimiento legal de la identidad.",
       "answers": [
@@ -8275,7 +8274,7 @@
     {
       "id": "rural-lobo",
       "topic": "Mundo rural y agricultura",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué estatus legal debería tener el lobo en España?",
       "context": "En España existen distintas figuras legales de protección de especies silvestres, y los partidos proponen cambiar el estatus del lobo en direcciones diferentes.",
       "answers": [
@@ -8635,7 +8634,7 @@
     {
       "id": "territorial-autodeterminacion",
       "topic": "Modelo territorial",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué debería ocurrir con las consultas de autodeterminación en una parte de España?",
       "context": "Actualmente la Constitución no regula referendos de autodeterminación en una parte del territorio. Los partidos discrepan sobre si debe existir algún cauce legal para votar sobre la relación de un territorio con el Estado y sobre cómo tratar las consultas no autorizadas.",
       "answers": [
@@ -9106,7 +9105,7 @@
     {
       "id": "sanidad-competencias",
       "topic": "Sanidad",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Quién debería tener las competencias sanitarias: el Estado o las comunidades autónomas?",
       "context": "La sanidad la gestionan hoy las comunidades. Centralizarla busca igualdad de servicios; ampliar la gestión autonómica busca decisiones más cercanas.",
       "answers": [
@@ -9457,7 +9456,7 @@
     {
       "id": "vivienda-ayudas-compra",
       "topic": "Vivienda",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Cómo debería apoyar el Estado el acceso a la primera vivienda, si debe hacerlo?",
       "context": "Los programas electorales plantean distintas vías para facilitar el acceso a la primera vivienda: ayudas económicas o fiscales a quien compra, o actuaciones sobre la oferta de vivienda pública.",
       "answers": [
@@ -9782,7 +9781,7 @@
     {
       "id": "trabajo-jornada-laboral",
       "topic": "Trabajo",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué debería hacerse con la duración máxima de la jornada laboral?",
       "context": "La duración máxima de la jornada se fija por ley y se concreta en convenios colectivos. Los programas electorales plantean opciones distintas: modificar ese máximo por ley, probar fórmulas nuevas en algunas empresas, cambiar la organización de los horarios o no tocar la regulación actual.",
       "answers": [
@@ -10302,7 +10301,7 @@
     {
       "id": "economia-irpf-modelo",
       "topic": "Economía y fiscalidad",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Cuál de estos cambios en el IRPF, el impuesto que pagan las personas según sus ingresos, debería tener prioridad?",
       "context": "El IRPF se calcula sobre los ingresos anuales de cada persona. El porcentaje que se paga aumenta por escalones de renta y puede ser distinto si los ingresos vienen del trabajo o de inversiones y ahorros. Los partidos plantean cambios distintos.",
       "answers": [
@@ -10762,7 +10761,7 @@
     {
       "id": "defensa-exportacion-armas",
       "topic": "Defensa",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué criterio debería aplicarse a la exportación de armamento desde España?",
       "context": "España fabrica material de defensa y parte de él se vende a otros países. Los partidos difieren en si deben fijarse límites a esas ventas y, en su caso, cuáles.",
       "answers": [
@@ -11147,7 +11146,7 @@
     {
       "id": "inmigracion-control-fronteras",
       "topic": "Inmigración",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?",
       "context": "Los programas de los partidos difieren en cómo gestionar la frontera: unos proponen reforzar el control y las expulsiones, otros reformar el rechazo en frontera y otros cambiar los acuerdos con terceros países.",
       "answers": [
@@ -11862,7 +11861,7 @@
     {
       "id": "educacion-concertada-papel",
       "topic": "Educación",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué papel debería tener la financiación pública de los centros concertados en el sistema educativo?",
       "context": "Los centros concertados son de titularidad privada y reciben fondos públicos mediante conciertos con las administraciones educativas. Los partidos difieren en si esos conciertos deben suprimirse, limitarse, mantenerse o sustituirse por otras fórmulas de financiación.",
       "answers": [
@@ -12279,7 +12278,7 @@
     {
       "id": "medio_ambiente-politica-climatica",
       "topic": "Medio ambiente y energía",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?",
       "context": "España cuenta con una ley de cambio climático y transición energética y es parte del Acuerdo de París. Los partidos proponen cosas distintas sobre esa ley: modificar sus objetivos de inmediato, revisarlos más adelante o suprimirla.",
       "answers": [
@@ -12806,7 +12805,7 @@
     {
       "id": "seguridad_justicia-modelo-policial",
       "topic": "Seguridad y justicia",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Cómo debería repartirse la responsabilidad en seguridad pública entre el Estado y las comunidades autónomas?",
       "context": "En España existen cuerpos policiales estatales y cuerpos autonómicos, y las competencias de cada uno varían según el territorio.",
       "answers": [
