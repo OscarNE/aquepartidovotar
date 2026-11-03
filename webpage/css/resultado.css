@@ -36,7 +36,6 @@
 }
 .quiz-result-score { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
 .quiz-result-score strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 10vw, 56px); line-height: 1; }
-.quiz-result-score span { margin-left: 2px; color: var(--muted); font-size: 15px; font-weight: 700; }
 .quiz-result-meta { margin: 14px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; text-align: center; }
 /* Lines that fill their column edge to edge (data-fit, fitWidth.ts): one line, measured. */
 [data-fit] { white-space: nowrap; }
@@ -47,8 +46,14 @@
 .quiz-ranking li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 10px; }
 .quiz-ranking-name { min-width: 0; overflow: hidden; font-size: 15px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
 .quiz-ranking b { font-size: 16px; font-variant-numeric: tabular-nums; }
-.quiz-ranking-bar { grid-column: 1 / -1; display: block; height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--fg) 8%, var(--bg)); overflow: hidden; }
-.quiz-ranking-bar i { display: block; height: 100%; border-radius: 4px; transform-origin: left; }
+.quiz-ranking-bar { position: relative; grid-column: 1 / -1; display: block; height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--fg) 8%, var(--bg)); overflow: hidden; }
+/* From the middle (0, marked): to the right as far as it agrees, to the left as far as
+   not (calculateResults); it grows from there. */
+.quiz-ranking-bar i { position: absolute; top: 0; bottom: 0; left: 50%; border-radius: 0 4px 4px 0; transform-origin: left; }
+.quiz-ranking-bar[data-side="down"] i { right: 50%; left: auto; border-radius: 4px 0 0 4px; transform-origin: right; }
+.quiz-ranking-bar::after { content: ''; position: absolute; top: 0; bottom: 0; left: calc(50% - 1px); width: 2px; background: color-mix(in srgb, var(--fg) 30%, var(--bg)); }
+/* Under the bar of a party whose score rests on few of the answers (calculateResults). */
+.quiz-ranking-few { grid-column: 1 / -1; margin-top: -2px; color: var(--muted); font-size: 12px; }
 
 /* Parties by their initials, always, and their full name after them, quieter, where it
    fits (PartyName.tsx: data-short where it would not). Never in the big headline. */
@@ -139,6 +144,18 @@
 .landing[data-theme="light"] .quiz-review-search svg { stroke: #626262; }
 .quiz-review-search:focus-within { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--fg); }
 .quiz-review-count { margin: 0 4px; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+/* A key per party: only the answers that moved it. Down, filled. */
+.quiz-review-filter { display: flex; flex-wrap: wrap; gap: 6px; }
+.landing .quiz-review-filter button {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 4px 11px;
+  border: 1.5px solid color-mix(in srgb, var(--fg) 35%, var(--bg)); border-radius: 999px; background: none;
+  color: var(--fg); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.quiz-review-filter i { width: 10px; height: 10px; border-radius: 2px; }
+.landing .quiz-review-filter button[aria-pressed="true"] { border-color: var(--fg); background: var(--fg); color: var(--bg); }
+@media (hover: hover) { .landing .quiz-review-filter button:hover { border-color: var(--fg); } }
+.quiz-review-filter button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
 /* The questions' own scroll box: most of the screen, clean edges. */
 .quiz-review-list {
   max-height: 72svh; margin-top: 16px; padding: 0 16px; overflow-y: auto; overscroll-behavior: contain;

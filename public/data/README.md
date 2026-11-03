@@ -20,9 +20,9 @@ missing party IDs are treated as `0`.
 }
 ```
 
-Keep every `party.id`, `question.id`, and `answer.id` unique. The current UI uses
-`scoring.minEffect` and `scoring.maxEffect` to normalize the final raw totals to
-a 0–100 display score.
+Keep every `party.id`, `question.id`, and `answer.id` unique. `scoring.minEffect` and
+`scoring.maxEffect` bound the effects (the validator checks them); the UI's score is each
+party's alignment (see "Two metrics per party" below), not a fixed scale.
 
 Run `pnpm run validate:data` after regenerating the files. The normal production
 build runs the same check automatically.
@@ -139,9 +139,9 @@ were not written from those texts, so a current takes no position on most of the
   both coders reached it independently). Show the level.
 - Their sources are `principles` sources in `sources`: `quote` in the declaration's
   language and `quoteUrl` to it (PDF page or web page, highlighted where supported).
-- Show every current with at least one covered answer, sorted by alignment, but put
-  those based on few answers at the end with a note that the figure rests on few
-  questions. With a 10-question test most currents will have 0–3.
+- Show every current with at least one covered answer, sorted by alignment, as the
+  parties: those based on few answers keep their place, with a note that the figure
+  rests on few questions. With a 20-question test most currents will have 0–3.
 
 ## Pending in the UI
 
@@ -156,10 +156,11 @@ Things the data now provides that the interface does not use yet:
    entries should be visibly marked as such.
 3. **Version and date.** `metadata.version` identifies the frozen dataset; show it
    next to the results so a shared result can be traced to its data.
-4. **Two metrics per party instead of one.** Today the result normalizes each raw
-   total against the theoretical extremes (`minEffect`/`maxEffect` times the number
-   of questions), which penalizes a party that takes no position on many questions.
-   Over the questions the visitor answered, compute for each party:
+4. **Two metrics per party instead of one (done for parties, `calculateResults` in
+   `webpage/Quiz.tsx`; currents still to show).** A fixed scale (`minEffect`/`maxEffect`
+   times the number of questions) would let a party that takes a position on every
+   question outscore one the visitor agrees with on everything it says. Over the
+   questions the visitor answered, for each party:
    - **Alignment** = `(S − Smin) / (Smax − Smin)`, where `S` is the sum of the
      party's effects for the chosen answers and `Smin`/`Smax` are the sums, question
      by question, of the party's lowest and highest effect among that question's
@@ -168,6 +169,14 @@ Things the data now provides that the interface does not use yet:
      not 50 %.
    - **Coverage** = share of the answered questions where the party's effects are not
      all equal ("based on 12 of your 30 answers").
+
+   The result shows a signed variant of alignment, **affinity**, −100 to +100, so that 0
+   is where agreeing and disagreeing even out: `100 × S / Smax` when `S ≥ 0`, and
+   `−100 × S / Smin` when `S < 0` (each side against its own end; a side with no room,
+   `Smax = 0` or `Smin = 0`, stays at 0). Its bars grow from the middle. It sorts by
+   affinity and, under a party covering less than half of the answers, says it rests on
+   few questions; it does not move it down. The answers' effects are shown in words
+   (`EFFECT_WORDS` in `webpage/score.ts`), never as ±1 or ±2.
 
 ## Topic pages
 

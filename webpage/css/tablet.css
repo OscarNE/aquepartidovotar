@@ -124,7 +124,7 @@
   .quiz-result-eyebrow { font-size: var(--t-label); }
   .quiz-result-head h1 { font-size: calc(var(--hero-u) * .78); }
   .quiz-result-score strong { font-size: calc(var(--hero-u) * .9); }
-  .quiz-result-score span, .quiz-result-meta, .quiz-result-note, .quiz-review-lede,
+  .quiz-result-meta, .quiz-result-note, .quiz-review-lede,
   .quiz-review-number, .quiz-review-party, .quiz-review-parties b, .quiz-review-sources li, .quiz-review-none { font-size: var(--t-small); }
   .quiz-ranking-name, .quiz-ranking b, .landing .quiz-result-more { font-size: var(--t-body); }
   .quiz-review h2 { font-size: var(--t-h2); }
@@ -254,7 +254,7 @@
      row has the label or not. */
   .quiz-review-tray { justify-content: flex-start; padding-left: calc(var(--hero-u) * .4); }
   .quiz-review-tray .quiz-review-open { width: 50px; height: 40px; margin: calc(34px - 40px - 3px) 0 0 -7px; } /* clearly bigger than the parties' keys (36 × 30), centred on their column; its shadow still on the bar's bottom edge */
-  .quiz-review-parties summary, .quiz-review-row { grid-template-columns: 12px minmax(0, 1fr) 5.4em 2.6em; min-height: 52px; padding-right: 0; padding-left: 58px; }
+  .quiz-review-parties summary, .quiz-review-row { grid-template-columns: 12px minmax(0, 1fr) 5.4em 8.6em; min-height: 52px; padding-right: 0; padding-left: 58px; }
   /* Each party's key a step smaller than the question's (36 × 30 against 50 × 40), on the
      same axis: one straight column, the question's key leading. */
   .quiz-review-parties summary::after { right: auto; left: 0; width: 36px; height: 30px; margin-top: -16px; border-radius: 9px; box-shadow: 0 2px 0 var(--fg); font-size: 18px; }
@@ -349,7 +349,7 @@
   .quiz-result-eyebrow { font-size: var(--t-label); }
   .quiz-result-head h1 { font-size: calc(var(--hero-u) * .78); }
   .quiz-result-score strong { font-size: calc(var(--hero-u) * .9); }
-  .quiz-result-score span, .quiz-result-meta, .quiz-result-note, .quiz-review-lede,
+  .quiz-result-meta, .quiz-result-note, .quiz-review-lede,
   .quiz-review-number, .quiz-review-party, .quiz-review-parties b, .quiz-review-sources li, .quiz-review-none { font-size: var(--t-small); }
   .quiz-ranking-name, .quiz-ranking b, .landing .quiz-result-more { font-size: var(--t-body); }
   .quiz-review h2 { font-size: var(--t-h2); }
