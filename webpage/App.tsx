@@ -11,7 +11,7 @@ export type Page = 'landing' | 'test'
 // Pressing a button should feel like pressing a key (landing.css): it stays down at
 // least PRESS_MS, even on a quick tap where :active would barely show, and phones that
 // can give the lightest buzz. The test starts once the button is back up.
-const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .test-modes-switch, .quiz-nav button, .quiz-context-open, .quiz-context-done, .quiz-share-links a, .quiz-share-links button, '
+const PRESS_SELECTOR = '.start-test-link, .test-source-start button, .test-modes-start button, .test-modes-switch, .quiz-nav button, .quiz-context-open, .quiz-swap, .quiz-context-done, .quiz-share-links a, .quiz-share-links button, '
   + '.quiz-result-more, .quiz-why, .quiz-review-sources a, .topic-sources a'
 const PRESS_MS = 110
 const EXIT_MS = 300
@@ -48,6 +48,7 @@ export function App({ page = 'landing', start, onLeave }: { page?: Page, start?:
   // The test starts when the pressed button has come back up, so the press is felt.
   const startTest = (next: QuizChoice) => setTimeout(() => setChoice(next), PRESS_MS + 60)
   usePressFeel()
+  // One theme for the page and the test it starts: the choice made on one holds on the other.
   const [theme, toggleTheme] = useTheme()
   // Leaving the test is not a cut: the × turns away and the question fades and sinks,
   // then the page it came from comes in with its own entrance (landing.css).
@@ -92,5 +93,6 @@ export function App({ page = 'landing', start, onLeave }: { page?: Page, start?:
   }
 
   if (start) return null
-  return page === 'test' ? <TestPage onStart={startTest} /> : <Landing onStart={startTest} />
+  const Current = page === 'test' ? TestPage : Landing
+  return <Current onStart={startTest} theme={theme} onToggleTheme={toggleTheme} />
 }

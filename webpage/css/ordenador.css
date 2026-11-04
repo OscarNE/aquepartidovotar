@@ -256,7 +256,8 @@
   :root { --gather-k: .88; }
   /* The context always in view under the question, a small label over it: no + to open
      it, no note pointing at it. If it would not fit, it scrolls on its own. */
-  .quiz-context-dock { display: none; }
+  .quiz-context-dock { display: contents; }
+  .landing .quiz-context-open, .quiz-context-hint { display: none; }
   .quiz-context-inline {
     display: block; grid-area: 3 / 1 / 6 / 2; min-height: 0; overflow-y: auto; margin-top: calc(var(--hero-u) * .4); /* down to the bottom: the arrows are on the right */
     font-size: max(15px, var(--hero-u) * .31); line-height: 1.5; color: color-mix(in srgb, var(--fg) 80%, var(--bg));
@@ -266,6 +267,17 @@
     margin-bottom: .5em; color: var(--muted); font-size: max(13px, var(--hero-u) * .24); font-weight: 700;
     letter-spacing: .06em; text-align: left; text-transform: uppercase;
   }
+  /* «Otra pregunta» under it, level with the arrows and the same key (always in the same
+     place: the context above it scrolls if it has to); the context takes its room if the
+     test has no such key. */
+  .quiz-question:has(.quiz-swap) .quiz-context-inline { grid-row-end: 5; }
+  .landing .quiz-swap {
+    position: relative; top: auto; right: auto; grid-area: 5 / 1; justify-self: start;
+    gap: .4em; height: max(48px, var(--hero-u) * 1.15); margin-top: calc(var(--hero-u) * .5); padding: 0 calc(var(--hero-u) * .45);
+    border: 2px solid var(--fg); border-radius: 14px; box-shadow: 0 3px 0 var(--fg); color: var(--fg); font-size: max(16px, var(--hero-u) * .36);
+  }
+  .landing .quiz-swap:is(:active, [data-pressed]) { transform: translateY(3px); }
+  .quiz-swap svg { width: 1.2em; height: 1.2em; }
   @media (prefers-reduced-motion: no-preference) {
     .quiz-context-inline { animation: landing-in .35s cubic-bezier(.2, .6, .2, 1) .03s both; }
   }

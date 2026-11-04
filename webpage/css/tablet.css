@@ -98,6 +98,8 @@
   .quiz-count { min-width: calc(var(--hero-u) * 1.5); font-size: max(18px, var(--hero-u) * .42); }
   .landing .quiz-context-open { width: max(30px, var(--hero-u) * .75); height: max(27px, var(--hero-u) * .68); border-radius: 10px; }
   .quiz-context-open svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
+  .landing .quiz-swap { height: max(27px, var(--hero-u) * .68); gap: calc(var(--hero-u) * .12); padding: 0 calc(var(--hero-u) * .2); border-radius: 10px; font-size: max(13px, var(--hero-u) * .3); }
+  .quiz-swap svg { width: max(14px, var(--hero-u) * .32); height: max(14px, var(--hero-u) * .32); }
   /* The note by the + and the context's sheet in the same scale: the note at the
      secondary size, the context at the answers' size, «Cerrar» like the page's buttons
      and the sheet's × like the +. */
@@ -323,6 +325,8 @@
   .quiz-count { min-width: calc(var(--hero-u) * 1.5); font-size: max(18px, var(--hero-u) * .42); }
   .landing .quiz-context-open { width: max(30px, var(--hero-u) * .75); height: max(27px, var(--hero-u) * .68); border-radius: 10px; }
   .quiz-context-open svg { width: max(17px, var(--hero-u) * .38); height: max(17px, var(--hero-u) * .38); }
+  .landing .quiz-swap { height: max(27px, var(--hero-u) * .68); gap: calc(var(--hero-u) * .12); padding: 0 calc(var(--hero-u) * .2); border-radius: 10px; font-size: max(13px, var(--hero-u) * .3); }
+  .quiz-swap svg { width: max(14px, var(--hero-u) * .32); height: max(14px, var(--hero-u) * .32); }
   /* The note by the + and the context's sheet in the same scale: the note at the
      secondary size, the context at the answers' size, «Cerrar» like the page's buttons
      and the sheet's × like the +. */

@@ -12,6 +12,10 @@ type Question = { id: string, topic?: string, prompt: string, answers: QuizAnswe
 // For the search: lower case, no accents ("energia" finds "energía").
 const plain = (text: string) => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
 
+// The way out of a question the test has no other for (Quiz.tsx): an answer like the rest,
+// but it moves no party and does not count in the result.
+export const UNSURE: QuizAnswer = { id: '__unsure', label: 'No lo tengo claro', effects: {}, evidence: {} }
+
 const signed = (effect: number) => (effect > 0 ? `+${effect}` : `−${-effect}`)
 
 // The result explained: each question with the answer chosen, what it added to or took
@@ -84,11 +88,13 @@ export const ResultReview = memo(function ResultReview({ questions, answers, par
     box.addEventListener('toggle', reveal, true)
     return () => box.removeEventListener('toggle', reveal, true)
   }, [])
+  const chosenFor = (question: Question) => question.answers.find((answer) => answer.id === answers[question.id])
+    ?? (answers[question.id] === UNSURE.id ? UNSURE : undefined)
   const words = plain(query).split(/\s+/).filter(Boolean)
   // A question shows if every word is in its topic, its prompt or the answer chosen.
   const shown = (question: Question) => {
     if (!words.length) return true
-    const chosen = question.answers.find((answer) => answer.id === answers[question.id])
+    const chosen = chosenFor(question)
     const text = plain(`${question.topic ?? ''} ${question.prompt} ${chosen?.label ?? ''}`)
     return words.every((word) => text.includes(word))
   }
@@ -117,7 +123,7 @@ export const ResultReview = memo(function ResultReview({ questions, answers, par
         {questions.map((question, number) => {
           if (!shown(question)) return null
           const index = question.answers.findIndex((answer) => answer.id === answers[question.id])
-          const chosen = question.answers[index]
+          const chosen = chosenFor(question)
           if (!chosen) return null
           const evidence = chosen.evidence ?? {}
           const moved = parties.filter((party) => (chosen.effects[party.id] ?? 0) !== 0)
@@ -138,7 +144,7 @@ export const ResultReview = memo(function ResultReview({ questions, answers, par
                 }}>
                   <span className="quiz-review-number">{String(number + 1).padStart(2, '0')}</span>
                   <strong>{question.prompt}</strong>
-                  <span className="quiz-review-answer"><b>{String.fromCharCode(65 + index)}</b> {chosen.label}</span>
+                  <span className="quiz-review-answer"><b>{String.fromCharCode(65 + (index >= 0 ? index : question.answers.length))}</b> {chosen.label}</span>
                   {/* The key on a long light tray, edge to edge, centred on it. */}
                   <span className="quiz-review-tray" aria-hidden="true">
                     <span className="quiz-review-open"><svg viewBox="0 0 24 24"><path d="M5 12h14" /><path className="vertical" d="M12 5v14" /></svg></span>

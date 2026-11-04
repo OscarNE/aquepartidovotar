@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Arrow } from './Arrow'
 import { TESTS, quizLengths, type QuizChoice, type TestId } from './Quiz'
-import { ElectionNotice, SiteFooter, SiteHeader, TEST_PAGE, useTheme } from './SiteChrome'
+import { ElectionNotice, SiteFooter, SiteHeader, TEST_PAGE, type Theme } from './SiteChrome'
 
 // The test page, where «Realizar test político» leads: one test (the programs) in two
 // lengths. What each length is goes up top, in the room there is; the two buttons, only
@@ -100,8 +100,7 @@ function useCurrentLineFit() {
   return ref
 }
 
-export function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void }) {
-  const [theme, toggleTheme] = useTheme()
+export function TestPage({ onStart, theme, onToggleTheme }: { onStart: (choice: QuizChoice) => void, theme: Theme, onToggleTheme: () => void }) {
   // The programs' test by default; the link under the intro swaps to the other one, kept in
   // the hash (#votaciones) so it survives a reload. After mount: the prerender has no hash.
   const [testId, setTestId] = useState<TestId>('programas')
@@ -124,7 +123,7 @@ export function TestPage({ onStart }: { onStart: (choice: QuizChoice) => void })
   return (
     <div className="landing test-page" data-theme={theme} suppressHydrationWarning>
       <ElectionNotice />
-      <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={toggleTheme} />
+      <SiteHeader current={TEST_PAGE} theme={theme} onToggleTheme={onToggleTheme} />
       <main ref={intro} className="test-modes" data-swap={swaps ? (swaps % 2 ? 'a' : 'b') : undefined}>
         {/* Copy after JT's proposal: a clearer intro, the modes between rules, a line in
             the middle of the spare room, and the two keys grouped as one selector. */}

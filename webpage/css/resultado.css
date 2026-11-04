@@ -309,7 +309,7 @@
   text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2;
 }
 
-/* The review's first-time notes (ReviewCoach.tsx): the screen dimmed but for the key
+/* The first-time notes (ReviewCoach.tsx, SwapCoach.tsx): the screen dimmed but for the key
    (a hole made of a huge shadow), the note next to it, its arrow on the key. */
 .coach { position: fixed; inset: 0; z-index: 8; pointer-events: none; }
 .coach-spot {

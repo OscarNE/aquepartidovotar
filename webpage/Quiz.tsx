@@ -7,10 +7,11 @@ import { justifyWhereItReads } from './justify'
 import { CoffeeIcon } from './SiteChrome'
 import { KOFI } from './legal'
 import { PartyName, fitPartyNames } from './PartyName'
-import { ResultReview } from './ResultReview'
+import { ResultReview, UNSURE } from './ResultReview'
 import { GIFT_OPEN_MS, GIFT_SWELL, ResultWall, type GiftSquare } from './ResultWall'
 import { RollingCubes } from './RollingCubes'
 import { ShareResult } from './ShareResult'
+import { SwapCoach } from './SwapCoach'
 import { useContextSheet } from './useContextSheet'
 import QUIZ_LEVELS from 'virtual:quiz-levels'
 
@@ -140,8 +141,11 @@ type QuizData = {
 
 type AnswerMap = Record<string, string>
 
+const countedAnswers = (questions: Question[], answers: AnswerMap) =>
+  questions.filter((question) => answers[question.id] !== UNSURE.id).length
+
 function calculateResults(data: QuizData, questions: Question[], answers: AnswerMap) {
-  const maximum = questions.length * Math.max(
+  const maximum = countedAnswers(questions, answers) * Math.max(
     Math.abs(data.scoring.minEffect),
     Math.abs(data.scoring.maxEffect),
   )
@@ -523,10 +527,9 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
 
   const question = questions[currentIndex]
   const selectedAnswer = answers[question.id]
-  // «Otra pregunta» only where the test leaves questions out (not the complete one, which
-  // asks them all), and pressable only where this one's topic has one to give.
+  // «Otra pregunta» only where this one's topic has one to give: never in the complete test,
+  // which asks them all.
   const spare = spareFor(data.questions, questions, question)
-  const swappable = questions.some((item) => spareFor(data.questions, questions, item))
   const swap = () => {
     if (!spare) return
     clearTimeout(advance.current)
@@ -584,7 +587,10 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     // Under the winner, what its score means: in how many of your answers you agree with
     // it (they add to it).
     const agreed = best ? questions.filter((item) => (item.answers.find((answer) => answer.id === answers[item.id])?.effects[best.id] ?? 0) > 0).length : 0
-    const standing = `Coincides en ${agreed} de tus ${questions.length} respuestas`
+    const counted = countedAnswers(questions, answers)
+    const standing = counted === 1
+      ? `${agreed ? 'Coincides' : 'No coincides'} en tu única respuesta`
+      : `Coincides en ${agreed} de tus ${counted} respuestas`
 
     // The result, in the site's language: the closest party as the headline, then the
     // ranking, each party with its colour, bar and score on its own line; the bars grow
@@ -697,18 +703,6 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     <section ref={fit} className="quiz-question" aria-labelledby="quiz-prompt">
       <div className="quiz-topic-row">
         <p className="quiz-topic">{question.topic}</p>
-        {swappable && (
-          <button
-            type="button"
-            className="quiz-swap"
-            disabled={!spare}
-            onClick={swap}
-            title={spare ? 'Cambiar por otra pregunta del mismo tema' : 'No hay otra pregunta de este tema'}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13l-4-4M20 15H7l4 4" /></svg>
-            Otra pregunta
-          </button>
-        )}
       </div>
 
       <div className="quiz-copy" key={`question-${question.id}`}>
@@ -758,6 +752,21 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           {DEBUG_TOOL && debugEnabled && <AnswerDebug answer={answer} parties={data.parties} sources={data.sources} />}
           </Fragment>
         ))}
+        {/* With no other question to swap it for, a way past it. */}
+        {!spare && (
+          <button
+            className="quiz-answer"
+            type="button"
+            role="radio"
+            aria-checked={selectedAnswer === UNSURE.id}
+            onClick={() => choose(UNSURE.id)}
+          >
+            <span>
+              <b className="quiz-answer-key" aria-hidden="true">{String.fromCharCode(65 + question.answers.length)}</b>
+              {UNSURE.label}
+            </span>
+          </button>
+        )}
       </div>
       </div>
 
@@ -787,7 +796,8 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
 
       {/* The context's key under the arrows, by the thumb, in the room left below them;
           on the first question a note over it points at it until it is used or the
-          question is answered. */}
+          question is answered. «Otra pregunta» beside it; on ordenador, where this key
+          does not exist, under the context in view (landing.css). */}
       <div className="quiz-context-dock">
         {question.context && (
           <button
@@ -800,12 +810,24 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
           </button>
         )}
+        {spare && (
+          <button
+            type="button"
+            className="quiz-swap"
+            onClick={swap}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13l-4-4M20 15H7l4 4" /></svg>
+            Otra pregunta
+          </button>
+        )}
         {contextHint && currentIndex === 0 && question.context && (
           <p className="quiz-context-hint" onClick={() => setContextHint(false)}>
             El contexto de cada pregunta, aquí
           </p>
         )}
       </div>
+
+      <SwapCoach ready={currentIndex > 0 && !!spare && !contextOpen} />
 
       {contextOpen && question.context && <div className="quiz-context-scrim" onClick={closeContext} aria-hidden="true" />}
       {contextOpen && question.context && (

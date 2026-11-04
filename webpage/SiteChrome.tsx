@@ -170,7 +170,7 @@ let hydrated = false
 
 export function useTheme() {
   // Keep the build render and the first browser render identical: light while hydrating
-  // the built page. Otherwise (the dev server, or a page mounted later, as on leaving the
+  // the built page. Otherwise (the dev server, or an app mounted later, as a topic page's
   // test) the theme already on <html>, kept in step by toggle, or it would paint light.
   const [theme, setTheme] = useState<Theme>(() =>
     typeof document !== 'undefined' && (hydrated || !document.getElementById('root')?.hasChildNodes())

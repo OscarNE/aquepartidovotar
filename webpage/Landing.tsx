@@ -3,7 +3,7 @@ import { Arrow } from './Arrow'
 import { Cube } from './Cube'
 import { TESTS, quizLengths, type QuizChoice } from './Quiz'
 import { RollingCubes } from './RollingCubes'
-import { ElectionNotice, pageHref, SiteFooter, SiteHeader, TEST_PAGE, useHeaderHidden, useTheme } from './SiteChrome'
+import { ElectionNotice, pageHref, SiteFooter, SiteHeader, TEST_PAGE, useHeaderHidden, type Theme } from './SiteChrome'
 import { StickerCloud, StickerSlots } from './Stickers'
 
 // Elements marked data-reveal fade in as they come on screen (CSS), once. Only armed
@@ -62,15 +62,14 @@ export function TestList({ onStart }: { onStart: (choice: QuizChoice) => void })
   )
 }
 
-export function Landing({ onStart }: { onStart: (choice: QuizChoice) => void }) {
-  const [theme, toggleTheme] = useTheme()
+export function Landing({ onStart, theme, onToggleTheme }: { onStart: (choice: QuizChoice) => void, theme: Theme, onToggleTheme: () => void }) {
   const headerHidden = useHeaderHidden()
   const revealRef = useReveal()
 
   return (
     <div ref={revealRef} className="landing" data-theme={theme} suppressHydrationWarning>
       <ElectionNotice />
-      <SiteHeader current="/" theme={theme} onToggleTheme={toggleTheme} hidden={headerHidden} />
+      <SiteHeader current="/" theme={theme} onToggleTheme={onToggleTheme} hidden={headerHidden} />
 
       <main className="landing-main">
         {/* The first screen: on mobile it fills the viewport and leaves the button in the thumb zone. */}
