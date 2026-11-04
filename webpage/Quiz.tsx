@@ -8,7 +8,7 @@ import { CoffeeIcon } from './SiteChrome'
 import { KOFI } from './legal'
 import { PartyName, fitPartyNames } from './PartyName'
 import { ResultReview, UNSURE } from './ResultReview'
-import { GIFT_OPEN_MS, GIFT_SWELL, ResultWall, type GiftSquare } from './ResultWall'
+import { GIFT_EMPTY_MS, GIFT_OPEN_MS, GIFT_SWELL, ResultWall, type GiftSquare } from './ResultWall'
 import { RollingCubes } from './RollingCubes'
 import { ShareResult } from './ShareResult'
 import { SwapCoach } from './SwapCoach'
@@ -299,6 +299,8 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
   const openGift = () => {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return setFinished(true)
     setOpening(true)
+    // Nothing inside: it loses its colours and falls, and no wall comes.
+    if (noWinner) return void setTimeout(() => { setOpening(false); setFinished(true) }, GIFT_EMPTY_MS)
     setTimeout(() => {
       // Where its squares are at the last moment (the wave stopped as it opened), swollen
       // (GIFT_SWELL, drawn inside their boxes): where the wall starts from.
@@ -498,6 +500,9 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     () => (data ? calculateResults(data, questions, answers) : []),
     [data, questions, answers],
   )
+  // No party gained anything (all «No lo tengo claro», say): no winner to name; the first in
+  // the file would be it only by being first.
+  const noWinner = results.every((party) => party.rawScore <= 0)
 
   if (loadError) {
     return (
@@ -562,7 +567,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         <p className="quiz-end-note">Puedes ver ya tu resultado o volver atrás para cambiar alguna respuesta.</p>
         {/* The answers just given, gathered (not sorted: that is the result), in the middle
             as the landing's cube. */}
-        <GatherSquares colors={giftColors} settled={giftSeen.current} opening={opening} onOpen={openGift} />
+        <GatherSquares colors={giftColors} settled={giftSeen.current} opening={opening} empty={noWinner} onOpen={openGift} />
         {/* Where the arrows were: back, to the last question, and the rest of the row for
             the result. */}
         <nav className="quiz-nav quiz-end-nav" aria-label="Final del test">
@@ -576,6 +581,25 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         </nav>
       </section>
       </main>
+      </>
+    )
+  }
+
+  if (finished && noWinner) {
+    return (
+      <>
+      {notice}{resultHeader ?? header}
+      <main className="quiz-stage">
+      <section className="quiz-end" aria-labelledby="quiz-end-title">
+        <h1 id="quiz-end-title">Sin resultado</h1>
+        <p className="quiz-end-note">Tus respuestas no suman a ningún partido, así que no hay con quién compararte.</p>
+        <div className="quiz-end-actions">
+          <button className="start-test-link" type="button" onClick={restart}>Repetir el test</button>
+          <button className="start-test-link" type="button" onClick={onExit}>Volver al inicio</button>
+        </div>
+      </section>
+      </main>
+      {footer}
       </>
     )
   }

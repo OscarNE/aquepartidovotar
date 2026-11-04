@@ -7,6 +7,9 @@ import { useLayoutEffect, useRef, useState } from 'react'
 // them; then the wall crumbles. Then it is gone from the page. Nothing with reduced motion.
 export type GiftSquare = { x: number, y: number, size: number, color: string }
 export const GIFT_OPEN_MS = 220
+// With no result inside, how long the present takes to lose its colours and fall (test.css,
+// `.gather[data-empty]`).
+export const GIFT_EMPTY_MS = 950
 // How much the present's squares swell as it opens: `.gather[data-opening] i::before` in landing.css.
 export const GIFT_SWELL = 1.18
 const WALL_EXPAND_MS = 460

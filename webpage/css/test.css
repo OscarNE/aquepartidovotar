@@ -391,6 +391,12 @@
   padding: var(--page-top) var(--page-x) calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
 }
 .quiz-end .gather { margin: auto 0; }
+/* No result to show (Quiz.tsx): the words and the two ways on, in the middle of the screen. */
+.quiz-end:has(.quiz-end-actions) { justify-content: center; }
+.quiz-end-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: min(100%, 440px); margin-top: 28px; }
+.landing .quiz-end-actions .start-test-link { width: 100%; padding-inline: 10px; border: 1.5px solid var(--fg); background: var(--bg); color: var(--fg); font-weight: 750; }
+.landing.quiz-page[data-theme="dark"] .quiz-end-actions .start-test-link { background: #000; }
+.quiz-end:has(.quiz-end-actions) .quiz-end-note { text-align: center; text-align-last: center; text-wrap: balance; }
 .gather[data-openable] { cursor: pointer; -webkit-tap-highlight-color: transparent; } /* a click on it opens it (Quiz.tsx) */
 /* The squares fly in from off the screen: clipped at its edges, no scrollbar meanwhile. */
 .quiz-end { overflow: clip; }
@@ -461,8 +467,14 @@
   .gather[data-opening] .gather-bow { animation: bow-off .22s cubic-bezier(.5, 0, .8, .5) both; }
   .gather[data-opening] i { animation: none; }
   .gather[data-opening] i::before { animation: none; scale: 1.18; /* GIFT_SWELL in Quiz.tsx */ transition: scale .2s cubic-bezier(.3, 1.6, .5, 1); }
+  /* No result inside (GIFT_EMPTY_MS in ResultWall.tsx): no party's colour outlasts another's,
+     each square goes grey and falls off the screen, one after another, the bow with them. */
+  .gather[data-empty] .gather-bow { animation: gather-fall .45s cubic-bezier(.5, 0, .9, .5) .2s both; }
+  .gather[data-empty] i { --fall-x: var(--x); --fall-y: var(--y); animation: gather-fall .45s cubic-bezier(.5, 0, .9, .5) calc(.25s + var(--order)) both; }
+  .gather[data-empty] i::before { scale: 1; background: var(--muted); transition: background-color .15s linear var(--order); }
 }
 @keyframes bow-off { from { opacity: 1; } to { opacity: 0; translate: 0 -40px; rotate: 24deg; scale: 1.3; } }
+@keyframes gather-fall { to { translate: var(--fall-x, 0) calc(var(--fall-y, 0px) + 110vh); rotate: var(--spin, 0deg); } }
 @keyframes gather-wave { 0%, 30%, 100% { scale: 1; } 12% { scale: .72; } }
 .quiz-end h1 {
   margin: 10px 0 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 8vw, 46px);

@@ -15,9 +15,10 @@ const TRIP_MS = 550
 // time. `settled`: already seen, it shows wrapped at once, only the wave running.
 // `opening`: Ver mi resultado pressed, the bow flies off and the squares swell, about to
 // burst into the result's wall (Quiz.tsx).
+// `empty`: no result inside: opening, they go grey one after another and fall instead.
 // `onOpen`: a click on the present opens it too, as «Ver mi resultado» (that key stays the
 // way for the keyboard and screen readers: the present is not announced).
-export function GatherSquares({ colors, settled, opening = false, onOpen }: { colors: string[], settled: boolean, opening?: boolean, onOpen?: () => void }) {
+export function GatherSquares({ colors, settled, opening = false, empty = false, onOpen }: { colors: string[], settled: boolean, opening?: boolean, empty?: boolean, onOpen?: () => void }) {
   const count = colors.length
   // Away (off the screen), flying in, landed ('swollen': the bow and the trembling).
   const [phase, setPhase] = useState<'scattered' | 'gathered' | 'swollen'>(() =>
@@ -60,6 +61,8 @@ export function GatherSquares({ colors, settled, opening = false, onOpen }: { co
           return { sx: Math.cos(angle) * away, sy: height / 2 + Math.sin(angle) * away }
         })(),
         turn: (Math.random() - 0.5) * 240,
+        // The way it turns if it falls (`empty`).
+        spin: (Math.random() - 0.5) * 90,
         delay: Math.round((index / count) * STAGGER_MS),
         // The wave's timing: along the diagonal.
         wave: (col + row) * 90,
@@ -89,7 +92,7 @@ export function GatherSquares({ colors, settled, opening = false, onOpen }: { co
   }, [phase])
 
   return (
-    <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} data-openable={onOpen ? '' : undefined} onClick={opening ? undefined : onOpen} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px`, '--b': `${bow}px` } as CSSProperties} aria-hidden="true">
+    <div className="gather" data-phase={phase} data-settled={settled || undefined} data-opening={opening || undefined} data-empty={(opening && empty) || undefined} data-openable={onOpen ? '' : undefined} onClick={opening ? undefined : onOpen} style={{ '--h': `${height}px`, '--s': `${size}px`, '--w': `${width}px`, '--b': `${bow}px` } as CSSProperties} aria-hidden="true">
       {squares.map((square, index) => (
         <i
           key={index}
@@ -99,6 +102,8 @@ export function GatherSquares({ colors, settled, opening = false, onOpen }: { co
             '--y': `${phase === 'scattered' ? square.sy : square.y}px`,
             '--turn': `${phase === 'scattered' ? square.turn : 0}deg`,
             '--delay': `${phase === 'swollen' ? 0 : square.delay}ms`,
+            '--order': `${STAGGER_MS - square.delay}ms`, // falling, the bottom ones first: none passes through another
+            '--spin': `${square.spin}deg`,
             '--wave': `${square.wave}ms`,
             '--jitter': `${square.jitter}ms`,
             '--flip': square.flip,
