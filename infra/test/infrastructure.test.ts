@@ -7,6 +7,7 @@ import { BackendStack } from '../lib/backend-stack'
 import { readConfig } from '../lib/config'
 import { FrontendStack } from '../lib/frontend-stack'
 import { CLEAN_URLS_CODE } from '../lib/clean-urls'
+import { canonicalRedirectCode } from '../lib/canonical-redirect'
 
 test('configuration supports offline synthesis, account overrides and Spain', () => {
   assert.deepEqual(readConfig(() => undefined, {}), {
@@ -52,6 +53,7 @@ test('custom domain uses the existing zone, a DNS-validated certificate and dual
     }]),
   })
   template.resourceCountIs('AWS::CloudFront::Distribution', 1)
+  template.resourceCountIs('AWS::CloudFront::Function', 1)
   template.hasResourceProperties('AWS::CloudFront::Distribution', {
     DistributionConfig: Match.objectLike({
       Aliases: ['votamejor.es', 'www.votamejor.es'], IPV6Enabled: true,
@@ -71,6 +73,19 @@ test('custom domain uses the existing zone, a DNS-validated certificate and dual
   }
   template.hasOutput('SiteUrl', { Value: 'https://votamejor.es' })
   template.resourceCountIs('AWS::Lambda::Function', 0)
+  // Exercise the function actually attached by CDK, including both routing rules.
+  const functions = template.findResources('AWS::CloudFront::Function')
+  const code = Object.values(functions)[0]?.Properties.FunctionCode as string
+  const route = (uri: string, host = 'votamejor.es') => runInNewContext(`${code}; handler({ request })`, {
+    request: { uri, headers: { host: { value: host } }, querystring: { debug: { value: '' } } },
+  }) as { uri?: string; statusCode?: number; headers?: { location: { value: string } } }
+  assert.equal(route('/temas/vivienda/').uri, '/temas/vivienda/index.html')
+  assert.equal(route('/temas/vivienda').headers?.location.value, '/temas/vivienda/?debug')
+  assert.equal(route('/test/index.html').headers?.location.value, '/test/?debug')
+  assert.equal(route('/temas/vivienda/', 'www.votamejor.es').headers?.location.value, 'https://votamejor.es/temas/vivienda/?debug=')
+  assert.equal(route('/assets/app.js', 'www.votamejor.es').headers?.location.value, 'https://votamejor.es/assets/app.js?debug=')
+  assert.equal(route('/data/generales-2026/temas.json').uri, '/data/generales-2026/temas.json')
+  assert.equal(route('/test/', 'example.cloudfront.net').uri, '/test/index.html')
   assert.throws(() => new FrontendStack(new App(), 'WrongRegion', {
     env: { region: 'eu-west-1' }, domain: { name: 'votamejor.es', hostedZoneId: 'Z123' },
   }), /us-east-1/)

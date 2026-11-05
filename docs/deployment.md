@@ -7,13 +7,15 @@ ramas no lo activan. Tiene dos jobs:
 
 1. **Build**, sin credenciales AWS: instala la web y `infra/` por separado con sus
    lockfiles, construye la web, ejecuta tests y sintetiza CDK sin consultas AWS.
-   Verifica HTML, JavaScript y los dos JSON de preguntas. Guarda `dist/` como
+   Verifica las páginas estáticas, sus referencias a JavaScript y CSS, los dos JSON
+   de preguntas y los datos y páginas de temas de cada elección publicada. Guarda `dist/` como
    `frontend-<sha>` y `infra/cdk.out/` como `infrastructure-<sha>` durante tres días.
 2. **Deploy**, en el environment `prod`: obtiene una sesión temporal por OIDC.
    Descarga ambos artefactos en sus directorios y verifica de nuevo los ficheros de
    la web. **Deploy frontend infrastructure** despliega solo el stack en `us-east-1`.
    Después, **Upload frontend artifacts to S3 and invalidate CloudFront** sube
-   assets, datos y finalmente `index.html`, e invalida la caché. Otro paso despliega
+   assets, datos, HTML de las páginas interiores y finalmente `index.html`, e invalida
+   la caché. Otro paso despliega
    el backend en `eu-west-1`, deshabilitado por defecto. Se activa con la variable
    `DEPLOY_BACKEND=true` o la casilla manual `deploy_backend`.
 
@@ -21,7 +23,14 @@ No se reconstruye ni se sintetiza en deploy. Se comprueba que cuenta, regiones y
 stage coincidan con el build y que las credenciales pertenezcan a esa cuenta. Si
 CDK falla, no se publica la web; si falla la subida de assets o datos, no se
 reemplaza el HTML. S3 no ofrece una transacción para toda la publicación: un fallo
-parcial puede haber actualizado algunos datos. No se borran assets antiguos.
+parcial puede haber actualizado algunos datos o páginas interiores. No se borran assets antiguos.
+
+CloudFront usa una sola función por petición para combinar la redirección de `www`
+con las rutas de las páginas estáticas: `/test/`, `/metodologia/`, `/temas/<tema>/`
+y `/<elección>/temas/<tema>/` sirven su propio `index.html`. Las rutas sin barra
+final o con `index.html` redirigen a la dirección con barra final, conservando los
+parámetros. Los assets y los JSON se sirven sin reescribir su ruta. El build de CI
+usa los datos publicados en `public/data/`; no ejecuta la pipeline de datos.
 
 La publicación usa AWS CLI, sin una Lambda de `BucketDeployment`. CDK puede
 desplegarse sin contenido. El consumidor de respuestas sigue como TODO y la

@@ -1,3 +1,5 @@
+import { canonicalRedirectCode } from './canonical-redirect'
+
 // The site's clean addresses (/metodologia/, /temas/vivienda/), on CloudFront: the bucket
 // has each page as <folder>/index.html and, behind CloudFront, answers only exact keys
 // (defaultRootObject covers the root alone). A CloudFront Function on viewer requests:
@@ -31,3 +33,19 @@ function handler(event) {
   return request
 }
 `
+
+// CloudFront allows only one function per viewer-request event. Redirect the host
+// before rewriting the URI, so www redirects never expose S3's index.html keys.
+export function viewerRequestCode(domainName?: string): string {
+  if (!domainName) return CLEAN_URLS_CODE
+  return `var canonicalRedirect = (${canonicalRedirectCode(domainName)});
+var cleanUrls = (function () {
+${CLEAN_URLS_CODE}
+return handler;
+})();
+function handler(event) {
+  var result = canonicalRedirect(event);
+  if (result.statusCode) return result;
+  return cleanUrls(event);
+}`
+}
