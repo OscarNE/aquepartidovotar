@@ -10,6 +10,7 @@ import { PartyName, fitPartyNames } from './PartyName'
 import { ResultReview, UNSURE } from './ResultReview'
 import { GIFT_EMPTY_MS, GIFT_OPEN_MS, GIFT_SWELL, ResultWall, type GiftSquare } from './ResultWall'
 import { RollingCubes } from './RollingCubes'
+import { signedScore } from './score'
 import { namesList, ShareResult, winnersOf } from './ShareResult'
 import { SwapCoach } from './SwapCoach'
 import { useContextSheet } from './useContextSheet'
@@ -141,30 +142,45 @@ type QuizData = {
 
 type AnswerMap = Record<string, string>
 
-const countedAnswers = (questions: Question[], answers: AnswerMap) =>
-  questions.filter((question) => answers[question.id] !== UNSURE.id).length
+// A party's score rests on few answers below this share of them: the result says so.
+const FEW_ANSWERS = 0.5
 
+// Affinity and coverage (public/data/README.md), each party against itself: not every
+// party takes a position on every question, so a fixed scale (±2 a question) would let
+// one that speaks on all of them outscore one you agree with on everything it says.
+// - similarity (affinity), −100 to +100: your total with that party, 0 where what adds
+//   and what takes away even out; above it, the share of the most you could have added
+//   on these questions (always choosing what it agrees with most: +100); below it, the
+//   share of the most you could have taken away (−100). Each side against its own end,
+//   so both ends are known. A question whose answers are all worth the same to it does
+//   not count; a side it has no room for (no answer adds to it, say) stays at 0. null:
+//   none of the questions tells its answers apart.
+// - covered: the questions that count for it; `few` below FEW_ANSWERS of them.
+// Sorted by affinity; the ones based on few answers say so, they are not moved. «No lo
+// tengo claro» counts for nobody. Shuffled first: where two are level in everything the sort
+// keeps this order, so none comes ahead by coming first in the file.
 function calculateResults(data: QuizData, questions: Question[], answers: AnswerMap) {
-  const maximum = countedAnswers(questions, answers) * Math.max(
-    Math.abs(data.scoring.minEffect),
-    Math.abs(data.scoring.maxEffect),
-  )
-
-  // Shuffled first: on a tie the sort keeps this order, so none comes ahead by coming first
-  // in the file.
+  const counted = questions.filter((question) => answers[question.id] !== UNSURE.id).length
   return shuffled(data.parties
     .map((party) => {
-      const rawScore = questions.reduce((total, question) => {
-        const answer = question.answers.find((item) => item.id === answers[question.id])
-        return total + (answer?.effects[party.id] ?? 0)
-      }, 0)
-      const similarity = maximum === 0
-        ? 50
-        : Math.round(((rawScore + maximum) / (maximum * 2)) * 100)
-
-      return { ...party, rawScore, similarity }
+      let score = 0, lowest = 0, highest = 0, covered = 0
+      for (const question of questions) {
+        if (answers[question.id] === UNSURE.id) continue
+        const values = question.answers.map((answer) => answer.effects[party.id] ?? 0)
+        const low = Math.min(...values), high = Math.max(...values)
+        if (low === high) continue
+        covered++
+        lowest += low
+        highest += high
+        score += question.answers.find((answer) => answer.id === answers[question.id])?.effects[party.id] ?? low
+      }
+      const similarity = !covered ? null
+        : score > 0 ? Math.round((score / highest) * 100)
+        : score < 0 ? -Math.round((score / lowest) * 100)
+        : 0
+      return { ...party, similarity, covered, few: covered < counted * FEW_ANSWERS }
     }))
-    .sort((a, b) => b.rawScore - a.rawScore)
+    .sort((a, b) => (b.similarity ?? -1) - (a.similarity ?? -1) || b.covered - a.covered)
 }
 
 function shuffled<T>(items: T[]): T[] {
@@ -194,14 +210,14 @@ function shuffledQuiz(all: Question[], length: number): Question[] {
   return order.map((question) => ({ ...question, answers: shuffled(question.answers) }))
 }
 
-// What «Otra pregunta» puts in a question's place: one of its topic the test does not ask,
-// the next after it in the file's order and round the topic again, so pressing on goes
-// through them all and back to the first. None if every question of the topic is asked.
-function spareFor(all: Question[], asked: Question[], question: Question): Question | undefined {
+// What «Otra pregunta» can put in a question's place: those of its topic the test does not
+// ask, the next after it in the file's order first and round the topic again, so pressing on
+// goes through them all and back to the first. None if every question of the topic is asked.
+function sparesFor(all: Question[], asked: Question[], question: Question): Question[] {
   const topic = all.filter((item) => item.topic === question.topic)
   const at = topic.findIndex((item) => item.id === question.id)
   const inTest = new Set(asked.map((item) => item.id))
-  return [...topic.slice(at + 1), ...topic.slice(0, at)].find((item) => !inTest.has(item.id))
+  return [...topic.slice(at + 1), ...topic.slice(0, at)].filter((item) => !inTest.has(item.id))
 }
 
 // A question must fit on the screen, never scrolled: the text's sizes are tried in this
@@ -342,6 +358,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
 
   // State, not derived: «Otra pregunta» swaps one for another of its topic.
   const [questions, setQuestions] = useState<Question[]>([])
+  const [swappedAway, setSwappedAway] = useState<string[]>([])
   useEffect(() => {
     if (!data) return
     setQuestions(only
@@ -502,9 +519,9 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     () => (data ? calculateResults(data, questions, answers) : []),
     [data, questions, answers],
   )
-  // No party gained anything (all «No lo tengo claro», say): no winner to name; the first in
-  // the file would be it only by being first.
-  const noWinner = results.every((party) => party.rawScore <= 0)
+  // The first has nothing to go on, at 0 or with no score (all «No lo tengo claro», say): no
+  // winner to name. Below 0 it is still the closest: the scale says how far.
+  const noWinner = !results[0]?.similarity
 
   if (loadError) {
     return (
@@ -536,9 +553,13 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
   const selectedAnswer = answers[question.id]
   // «Otra pregunta» only where this one's topic has one to give: never in the complete test,
   // which asks them all.
-  const spare = spareFor(data.questions, questions, question)
+  const spares = sparesFor(data.questions, questions, question)
+  const spare = spares[0]
+  // «No lo tengo claro» once there is no other to try: none to swap it for, or all seen.
+  const unsureOffered = spares.every((item) => swappedAway.includes(item.id))
   const swap = () => {
     if (!spare) return
+    setSwappedAway((current) => [...current, question.id])
     clearTimeout(advance.current)
     setQuestions((current) => current.map((item) => (item.id === question.id ? { ...spare, answers: shuffled(spare.answers) } : item)))
     setAnswers(({ [question.id]: _dropped, ...rest }) => rest)
@@ -547,6 +568,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
 
   const restart = () => {
     setAnswers({})
+    setSwappedAway([])
     setCurrentIndex(0)
     setFinished(false)
     setAtEnd(false)
@@ -613,13 +635,15 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     // Under the winner, what its score means: in how many of your answers you agree with
     // it (they add to it).
     const agreed = best ? questions.filter((item) => (item.answers.find((answer) => answer.id === answers[item.id])?.effects[best.id] ?? 0) > 0).length : 0
-    const counted = countedAnswers(questions, answers)
     const winners = winnersOf(results)
-    const standing = winners.length > 1
+    // Below 0 there is no affinity to speak of: the closest is only the one you are least far from.
+    const standing = (best?.similarity ?? 0) < 0
+      ? (winners.length > 1 ? 'Empate: los que menos se alejan de ti' : 'El que menos se aleja de ti')
+      : winners.length > 1
       ? `Empate: coincides lo mismo con los ${['dos', 'tres', 'cuatro'][winners.length - 2] ?? winners.length}`
-      : counted === 1
-        ? `${agreed ? 'Coincides' : 'No coincides'} en tu única respuesta`
-        : `Coincides en ${agreed} de tus ${counted} respuestas`
+      : best?.few
+        ? `Basado en solo ${best.covered} de tus ${questions.length} respuestas`
+        : `Coincides en ${agreed} de tus ${questions.length} respuestas`
 
     // The result, in the site's language: the closest party as the headline, then the
     // ranking, each party with its colour, bar and score on its own line; the bars grow
@@ -650,7 +674,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
               </span>
             ))}
           </h1>
-          <p className="quiz-result-score"><strong>{best?.similarity}</strong><span>/100</span></p>
+          <p className="quiz-result-score"><strong>{signedScore(best?.similarity ?? null)}</strong></p>
         </div>
         <p className="quiz-result-meta" data-fit><span>{standing}</span></p>
         </div>
@@ -661,10 +685,14 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
             <li key={party.id} style={{ '--i': index } as CSSProperties}>
               <i className="quiz-result-swatch" style={{ backgroundColor: party.color }} aria-hidden="true" />
               <span className="quiz-ranking-name"><PartyName party={party} /></span>
-              <b>{party.similarity}</b>
-              <span className="quiz-ranking-bar" aria-hidden="true">
-                <i style={{ width: `${party.similarity}%`, backgroundColor: party.color }} />
+              <b>{signedScore(party.similarity)}</b>
+              {/* From the middle (0): to the right as far as it agrees, to the left as far as not. */}
+              <span className="quiz-ranking-bar" data-side={(party.similarity ?? 0) < 0 ? 'down' : 'up'} aria-hidden="true">
+                <i style={{ width: `${Math.abs(party.similarity ?? 0) / 2}%`, backgroundColor: party.color }} />
               </span>
+              {party.similarity === null
+                ? <small className="quiz-ranking-few">Ninguna de tus respuestas dice nada de este partido</small>
+                : party.few && <small className="quiz-ranking-few">Basado en pocas preguntas: {party.covered} de {questions.length}</small>}
             </li>
           ))}
         </ol>
@@ -785,8 +813,8 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           {DEBUG_TOOL && debugEnabled && <AnswerDebug answer={answer} parties={data.parties} sources={data.sources} />}
           </Fragment>
         ))}
-        {/* With no other question to swap it for, a way past it. */}
-        {!spare && (
+        {/* With no other question left to swap it for, a way past it. */}
+        {unsureOffered && (
           <button
             className="quiz-answer"
             type="button"
