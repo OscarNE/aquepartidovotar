@@ -157,28 +157,28 @@ const FEW_ANSWERS = 0.5
 //   none of the questions tells its answers apart.
 // - covered: the questions that count for it; `few` below FEW_ANSWERS of them.
 // Sorted by affinity; the ones based on few answers say so, they are not moved. «No lo
-// tengo claro» counts for nobody. Shuffled first: where two are level in everything the sort
+// tengo claro» is worth 0 but keeps its place in the most you could have added or taken away,
+// so the less clear you are, the nearer 0; it tells of no party (not in `covered`). Shuffled first: where two are level in everything the sort
 // keeps this order, so none comes ahead by coming first in the file.
 function calculateResults(data: QuizData, questions: Question[], answers: AnswerMap) {
-  const counted = questions.filter((question) => answers[question.id] !== UNSURE.id).length
   return shuffled(data.parties
     .map((party) => {
       let score = 0, lowest = 0, highest = 0, covered = 0
       for (const question of questions) {
-        if (answers[question.id] === UNSURE.id) continue
         const values = question.answers.map((answer) => answer.effects[party.id] ?? 0)
         const low = Math.min(...values), high = Math.max(...values)
         if (low === high) continue
-        covered++
         lowest += low
         highest += high
+        if (answers[question.id] === UNSURE.id) continue
+        covered++
         score += question.answers.find((answer) => answer.id === answers[question.id])?.effects[party.id] ?? low
       }
       const similarity = !covered ? null
         : score > 0 ? Math.round((score / highest) * 100)
         : score < 0 ? -Math.round((score / lowest) * 100)
         : 0
-      return { ...party, similarity, covered, few: covered < counted * FEW_ANSWERS }
+      return { ...party, similarity, covered, few: covered < questions.length * FEW_ANSWERS }
     }))
     .sort((a, b) => (b.similarity ?? -1) - (a.similarity ?? -1) || b.covered - a.covered)
 }
