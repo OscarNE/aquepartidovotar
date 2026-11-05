@@ -1,0 +1,485 @@
+/* Ordenador: landscape screens with a mouse (from 1024px wide; touch landscape screens
+   are the tablet's). After the tablet's file, and only pantalla grande's after it.
+   The first screen in two columns: the headline, large and left-aligned, with the button
+   under it; the cube, larger, on the other side. All of it held down by the height, so it
+   fits a laptop's browser window (1024×768, about 680px seen). The button lives with the
+   cube in the markup (.landing-visual): that box steps aside (display: contents) so the
+   grid can place them apart. */
+@media (min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse)) {
+  /* Wider side margins than the phone's and tablet's, for the whole page (the header's
+     brand and menu, and every block, follow --page-x). */
+  .landing { --page-x: clamp(104px, 13.5vw, 280px); }
+  /* The unit of the tablet's composition (its block), held down by the height. */
+  /* The room above a section after the first screen (the landing's tests and method, the
+     result's answers): more than a page's top, less than the phone's --section-top. */
+  .landing { --band-top: clamp(80px, 7vw, 112px); }
+  .test-sources, .landing-method { padding-top: var(--band-top); }
+  .landing { --hero-k: 1.07; --hero-u: min(var(--hero-k) * clamp(52px, 3vw + 36px, 64px), (100svh - 120px) / 13); }
+  .landing-hero {
+    display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); grid-template-areas: "copy cube" "cta cube";
+    grid-template-rows: auto auto; align-content: center; column-gap: clamp(32px, 5vw, 96px);
+    padding-bottom: 6svh; /* the sides: --page-x, as the header (copy under its brand) */
+  }
+  .landing-intro { grid-area: copy; align-self: end; justify-items: start; padding-top: 0; }
+  .landing-visual { display: contents; }
+  .landing-visual .cube-figure {
+    grid-area: cube; align-self: center; justify-self: center; padding: 0;
+    --s: min(110px, 6.9vw, 11svh);
+  }
+  .landing-cta { grid-area: cta; justify-self: start; align-self: start; margin-top: clamp(28px, 5svh, 48px); }
+  /* The headline, the question on one line, the subtitle under it (a little narrower
+     than the column: the cube keeps room). */
+  .landing-headline { width: 100%; }
+  .landing-intro .landing-headline .landing-kicker {
+    font-size: min(100cqw / 7.6, 10svh); text-align: left; margin-bottom: .3em;
+  }
+  .landing-intro .landing-headline .landing-title {
+    font-size: min(100cqw / 12.6, 5.8svh); max-width: 10.5em; margin-inline: 0; text-align: left; text-wrap: balance; /* «…está / más cerca…» */
+  }
+  /* Section 1 (the tests' band): on the page's margins, as the hero; its statement
+     smaller than the hero's question and the paragraph a reading size. */
+  .test-sources { padding-inline: var(--page-x); }
+  /* The statement on the page's left margin, in a block a little wider, left-aligned (justified,
+     even with hyphens, its few words per line leave holes); the stickers' frame
+     under it as wide (--lede-w, both). */
+  .test-sources { --lede-w: min(100%, clamp(520px, 42vw, 720px)); }
+  .test-sources-lede {
+    width: var(--lede-w); max-width: none; text-align: left; hyphens: manual;
+    font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25;
+  }
+  .test-sources-lede p:first-child { font-size: clamp(32px, 2.9vw, 50px); line-height: 1.1; text-align: left; }
+  .test-sources-lede p + p { margin-top: .9em; }
+  .test-sources[data-sorting] .sticker-cloud { width: var(--lede-w); }
+  /* The rolling cubes, larger (RollingCubes.tsx reads --roll-k to pace them). */
+  .rolling-cubes { --roll-k: 1.5; }
+
+  /* The test page: the tablet's panel (its block in compartido.css), in two columns that fit the
+     screen whatever its size. On the left the title, the subtitle and «Otros tests»; on
+     the right the grey panel with the test's name, its period and the long keys. All
+     in --hero-u, held down by the height like the first screen. */
+  .test-page {
+    --t-display: calc(var(--hero-u) * 1.05); --t-sub: calc(var(--hero-u) * .6); --t-h2: calc(var(--hero-u) * .62);
+    --t-h3: calc(var(--hero-u) * .33); --t-body: max(16px, var(--hero-u) * .32);
+    --t-small: max(14px, var(--hero-u) * .27); --t-label: max(12px, var(--hero-u) * .22);
+  }
+  .test-page .test-modes {
+    --panel-pad: calc(var(--hero-u) * .75); --panel-pad-x: calc(var(--hero-u) * .65);
+    max-width: none; min-height: calc(100svh - var(--header-h) - var(--notice-h));
+    padding: calc(var(--hero-u) * .6) var(--page-x) 6svh;
+    grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto auto; /* the intro as wide as it needs, the panel the rest */
+    column-gap: clamp(48px, 7vw, 140px); align-content: center; align-items: center;
+  }
+  /* The intro, one block again (on tablets its parts go to the grid). */
+  /* Its top level with the panel's title, as the first screen's headline sits high by the cube. */
+  .test-modes hgroup { display: block; grid-area: 1 / 1 / 4 / 2; align-self: start; padding-top: calc(var(--panel-pad) * .6); text-align: left; margin: 0; }
+  .test-modes hgroup .test-modes-current {
+    --fit-current: 0; /* no fitting to the keys here (useCurrentLineFit) */
+    display: grid; justify-content: start; justify-items: start; margin-top: calc(var(--hero-u) * .7);
+  }
+  .test-modes h1, .test-modes hgroup > p:not(.test-modes-current) { margin-inline: 0; text-align: left; }
+  .test-modes h1 { font-size: var(--t-display); line-height: 1; }
+  .test-modes hgroup > p:not(.test-modes-current) { margin-top: calc(var(--hero-u) * .3); max-width: 13em; text-wrap: balance; }
+  /* The test's name heads the panel (its copy, .test-modes-panel-title); the intro keeps
+     only the way to the other test. */
+  .test-modes hgroup .test-modes-heading { display: none; }
+  .test-modes-panel-title { display: block; grid-area: 1 / 2; margin: 0 var(--panel-pad-x); padding-top: var(--panel-pad); }
+  .test-modes-panel-title .test-modes-heading {
+    grid-row: auto; justify-items: start; margin: 0; padding: 0; font-size: var(--t-h2); color: var(--fg);
+  }
+  /* As big as the first screen's «Realizar test político». */
+  .test-modes .test-modes-switch { grid-row: auto; justify-self: start; margin: 0; padding: .5em 1.1em; font-size: max(17px, var(--hero-u) * .44); }
+  /* The panel on the right: the period on top, the keys under it. */
+  /* Inside the page's margins (its right edge under the header's menu), the period and
+     the keys inset in it. */
+  .test-modes::before { grid-area: 1 / 2 / 4 / 3; align-self: stretch; margin: 0; }
+  .test-modes > .test-modes-source {
+    grid-area: 2 / 2; justify-self: start; margin: calc(var(--hero-u) * .2) var(--panel-pad-x) 0; font-size: var(--t-label);
+  }
+  .test-modes-start { grid-area: 3 / 2; margin: calc(var(--hero-u) * .5) var(--panel-pad-x) 0; }
+  /* Roomy keys: larger type, more room inside them and between them. */
+  .test-modes-start .keycap-mode { gap: .5em; font-size: var(--mode-fs, calc(var(--hero-u) * .38)); line-height: 1.35; }
+  .test-modes-start .keycap { column-gap: calc(var(--hero-u) * .45); padding: calc(var(--hero-u) * .42) calc(var(--hero-u) * .5); }
+  .test-modes-start { row-gap: calc(var(--hero-u) * .3); padding-bottom: var(--panel-pad); }
+  /* Each mode's text stays on low screens too (the tablet hides it under 700px high):
+     the two columns leave the room. */
+  .test-modes-start .keycap-mode span { display: block; text-align: left; } /* justified, its few words per line leave holes */
+
+  /* The test, in two columns like the test page: on the left the topic, the question and
+     the context; on the right the answers, level with the question, larger and on lines
+     of a comfortable length; the arrows and the count under them, at the bottom right. Everything
+     in --hero-u, so it fits the screen; where the answers would not fit they shrink (--fit,
+     useFit) and only then scroll, in their own column. */
+  .quiz-question {
+    --quiz-x: 0px; --fit-floor: .72;
+    display: grid; max-width: none; padding: var(--page-top) var(--page-x) 5svh;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: auto auto auto 1fr auto;
+  }
+  .quiz-topic-row { grid-area: 1 / 1; }
+  .quiz-copy { grid-area: 2 / 1; }
+  /* The answers start level with the question (nothing moves from one to the next). */
+  .quiz-question > .quiz-scroll { grid-area: 2 / 2 / 5 / 3; min-height: 0; }
+  .quiz-question[data-overflow] > .quiz-scroll { margin-top: 0; }
+  .quiz-answers { margin-block: calc(var(--hero-u) * .25) auto; padding-top: 0; gap: calc(var(--hero-u) * .22 * var(--fit)); }
+  /* The arrows and the count at the bottom right, under the answers, on the margin. */
+  .quiz-nav { grid-area: 5 / 2; justify-self: end; margin-top: calc(var(--hero-u) * .5); gap: calc(var(--hero-u) * .2); }
+  /* The end screen (the gift): centred, as on the other screens (two columns did not sit
+     well here), the copy at the test page's intro sizes, the gift larger (--gather-k,
+     below) and its keys centred under it. */
+  .quiz-end { max-width: none; padding-top: calc(var(--page-top) + 3svh); padding-bottom: 5svh; } /* its keys where the questions' were (.quiz-question's 5svh); its head a little lower */
+  .landing .quiz-end-nav .quiz-end-go { font-size: max(17px, var(--hero-u) * .38); } /* «Ver mi resultado» in the screen's unit, as the other keys' words */
+  .quiz-end .quiz-result-eyebrow { font-size: max(13px, var(--hero-u) * .28); }
+  .quiz-end h1 { margin-top: calc(var(--hero-u) * .2); font-size: max(28px, var(--hero-u) * .9); line-height: 1.05; }
+  .quiz-end-note {
+    max-width: 22em; margin-top: calc(var(--hero-u) * .3); font-size: max(19px, var(--hero-u) * .5); line-height: 1.2;
+    text-align: center; text-align-last: center; text-wrap: balance; /* centred like its title, two even lines */
+  }
+  /* The result's first screen fills the screen, in two columns: on the left the winner,
+     its score, how many answers matched, the note and the ways to share; on the right the
+     ranking; «¿Por qué te ha salido…?» across, at the bottom. */
+  .quiz-result { max-width: none; padding-top: 0; }
+  .quiz-result-first {
+    display: grid; min-height: calc(100svh - var(--notice-h) - var(--header-h));
+    padding: var(--page-top) 0 4svh; align-content: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: minmax(4svh, 1fr) auto auto minmax(4svh, 1fr) auto; /* the two columns in the middle of the height, never against its edges */
+  }
+  .quiz-result-main, .quiz-result-side { display: flex; flex-direction: column; min-width: 0; }
+  .quiz-result-main { grid-area: 2 / 1; }
+  /* Both columns centred on one axis, the middle of the screen: the left one (the winner,
+     the note, the sharing; rows 2 and 3, between two equal spacers) sets it, and the
+     ranking is centred on it, beside it, taking no room in the grid (absolutely placed in
+     the left column's rows): unfolding, it grows up and down alike and never moves the
+     left column. */
+  .quiz-result-first { position: relative; }
+  .quiz-result-side { position: absolute; inset: 0; grid-area: 2 / 2 / 4 / 3; justify-content: center; }
+  .quiz-result-side .quiz-ranking { margin-top: 0; padding-top: 0; border-top: 0; } /* no rule: beside the winner, not under it */
+  /* The ranking a step bigger, in the screen's unit: names, scores, bars, squares, the key. */
+  .quiz-result-side .quiz-ranking { gap: calc(var(--hero-u) * .36); }
+  .quiz-result-side .quiz-ranking li { column-gap: .6em; row-gap: calc(var(--hero-u) * .16); }
+  .quiz-result-side .quiz-ranking-name, .quiz-result-side .quiz-ranking b { font-size: max(16px, var(--hero-u) * .4); }
+  .quiz-result-side .quiz-ranking .quiz-result-swatch { width: max(12px, var(--hero-u) * .3); height: max(12px, var(--hero-u) * .3); border-radius: 3px; }
+  .quiz-result-side .quiz-ranking-bar { height: max(8px, var(--hero-u) * .2); }
+  .landing .quiz-result-side .quiz-result-more { margin-top: calc(var(--hero-u) * .45); font-size: max(16px, var(--hero-u) * .4); }
+  /* All the parties shown: the rows closer, so the block stays in the middle of the screen. */
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) { gap: calc(var(--hero-u) * .2); }
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) li { row-gap: calc(var(--hero-u) * .12); }
+  .quiz-result-side .quiz-ranking:has(> li:nth-child(6)) + .quiz-result-more { margin-top: 14px; }
+  @media (prefers-reduced-motion: no-preference) {
+    /* The rest of the parties, shown later («Ver los 9 partidos»): straight away, one
+       after the other, not after the result's own entrance. */
+    .quiz-ranking li:nth-child(n + 6) { animation-duration: .35s; animation-delay: calc((var(--i) - 5) * .05s); }
+    .quiz-ranking li:nth-child(n + 6) .quiz-ranking-bar i { animation-duration: .5s; animation-delay: calc((var(--i) - 5) * .05s + .05s); }
+  }
+  .quiz-result-side .quiz-result-more { align-self: flex-start; }
+  .quiz-result-first > .quiz-share { grid-area: 3 / 1; align-self: start; }
+  /* The ways to share from the left margin, three more here (Telegram, Bluesky, LinkedIn). */
+  .quiz-share-wide { display: block; }
+  /* One row always: the keys give a little on narrow columns (down to 36px wide). */
+  .quiz-result-first .quiz-share-links { justify-content: center; gap: min(12px, 1.2vw); max-width: none; }
+  .quiz-result-first .quiz-share-links li { flex: 1 1 0; min-width: 36px; } /* the keys grow to fill the column */
+  .quiz-result-first .quiz-share-key { width: 100%; }
+  .quiz-result-first > .quiz-why { grid-area: 5 / 1 / 6 / 3; justify-self: center; align-self: end; }
+
+  /* «Tus respuestas, una a una»: a first row in two columns, the title and its lede on
+     the left; the search under the lede and the note on «estimada» beside it, their feet
+     level; under all that the questions' box across the page, and the two keys after it. */
+  .quiz-review {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: auto 1fr; /* the dice's room, if taller than the title and lede, goes under the lede */
+    align-items: start; padding-top: var(--band-top);
+  }
+  .quiz-review > h2 { grid-area: 1 / 1; scroll-margin-top: calc(var(--header-h) + var(--band-top)); }
+  .quiz-review-lede { grid-area: 2 / 1; margin-top: .7em; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25; text-align: left; hyphens: manual; } /* a subtitle, as the landing's */
+  .quiz-review-tools { grid-area: 3 / 1; margin-top: calc(var(--hero-u) * .9); }
+  .quiz-review-note { margin: 0; padding-inline: 4px; }
+  /* Beside the title and lede, your answers as dice (AnswerDice.tsx): all the room
+     there, the floor turned to show three sides of them. Thrown, each falls from above the room tumbling (its whole turns undone on
+     the way down), a small bounce as it lands. */
+  .quiz-review-dice { grid-area: 1 / 2 / 3 / 3; align-self: stretch; display: flex; min-height: 0; } /* as tall as the title and lede beside it, no taller (the dice may stand out of it: nothing cuts them) */
+  /* Over the rest of the page, not cut at its edges: a die that lands over one is drawn
+     over what is there. */
+  .dice-room {
+    position: relative; z-index: 2; flex: 1; display: grid; place-items: center; padding: 0; border: 0; border-radius: 16px; background: none;
+    overflow: visible; cursor: pointer; outline-offset: 4px;
+  }
+  .dice-room:focus-visible { outline: 2px solid var(--fg); }
+  /* The floor is not a 3D scene: each die is its own, seen from the same place
+     (perspective, then the floor's turn: as AnswerDice.tsx keeps the dice apart as seen, change both).
+     A browser sorts all the planes of a scene by depth each frame; one scene of 20 dice
+     is 500 planes, and the fall stutters. Apart, a die never covers another but in the
+     order they are drawn in (the back ones first). */
+  .dice-floor { position: relative; top: -24px; --view: perspective(1400px) rotateX(-36deg) rotateY(-28deg); } /* a little up: they stand out of the room, over the note below less */
+  .die {
+    position: absolute; transform-style: preserve-3d;
+    transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), var(--lift), calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(var(--tx)) rotateZ(var(--tz));
+    visibility: hidden; will-change: transform; transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear;
+  } /* unseen up there until it sets off: the room does not hide it (not opacity: below 1 it flattens the die, and the fall stutters) */
+  .dice-floor[data-landed] .die { visibility: visible; transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), 0px, calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(0deg) rotateZ(0deg); }
+  /* A die's parts (AnswerDice.tsx's bevelledCube): each placed and cut out there, its
+     corner at the die's centre to start from. */
+  .die i { position: absolute; top: 0; left: 0; transform-origin: 0 0; backface-visibility: hidden; }
+  .die b { position: absolute; inset: 0; border-radius: 22%; background: var(--tile); } /* a side's tile, as big as the side: only its rounded corners show the side under it */
+  @media (prefers-reduced-motion: reduce) { .die { transition: none !important; } }
+  /* The grey that opens under a question, roomier inside; the question's key keeps over
+     the parties' keys (the same inset). */
+  .quiz-review-list > li > details > .quiz-review-parties { padding: 20px clamp(32px, 3.4vw, 56px) 28px; }
+  .quiz-review-list > li > details > .quiz-review-none { padding: 28px clamp(32px, 3.4vw, 56px); }
+  .quiz-review-tray { padding-inline: clamp(32px, 3.4vw, 56px); }
+  .quiz-review-sources { padding: 16px 0 24px 24px; }
+  /* Larger than the phone's, to read comfortably at a desk's distance: each question and
+     the answer chosen, and what opens under it (the parties, their sources and quotes). */
+  .quiz-review-list summary > strong { font-size: 21px; line-height: 1.3; }
+  .quiz-review-answer { font-size: 18px; line-height: 1.45; }
+  .quiz-review-party, .quiz-review-parties b, .quiz-review-none { font-size: 17px; }
+  .quiz-review-parties em { font-size: 14px; }
+  .quiz-review-sources li { gap: 8px; font-size: 17px; line-height: 1.5; }
+  .quiz-review-sources small { font-size: 14px; }
+  .quiz-review-sources blockquote { font-size: 19px; line-height: 1.45; padding-left: 14px; }
+  /* No scroll of its own: the questions are what this section is for, the page scrolls them. */
+  .quiz-review-list {
+    grid-area: 4 / 1 / 5 / 3; margin-top: calc(var(--hero-u) * 1.3);
+    padding: clamp(28px, 3.2vw, 56px) clamp(120px, 15.5vw, 248px); max-height: none; overflow: visible; scrollbar-gutter: auto;
+  }
+  /* The two keys after the questions, in the right column: to the white box's edge. */
+  .quiz-review > .quiz-result-actions { grid-area: 5 / 2; justify-self: stretch; width: auto; max-width: none; margin: calc(var(--hero-u) * .9) 0 0; gap: 20px; }
+  .landing .quiz-review > .quiz-result-actions .start-test-link { padding-inline: 8px; font-size: clamp(14px, .9vw + 5px, 17px); white-space: nowrap; } /* one line, even in a narrow column */
+  /* The coffee up here, not at the very end: its key right over the note on «estimada»,
+     the two at the foot of the search's row (ResultReview.tsx's .quiz-review-aside); the
+     one at the end (Quiz.tsx) not here. */
+  .quiz-review > .quiz-review-coffee { display: none; }
+  .quiz-review-aside { display: block; position: relative; grid-area: 3 / 2; align-self: end; }
+  .quiz-review-aside-coffee { display: inline-flex; position: absolute; left: 4px; bottom: calc(100% + 14px); z-index: 3; } /* standing on the note, taking no room: nothing moves */
+  .quiz-review > .rolling-cubes { grid-area: 6 / 1 / 7 / 3; }
+
+  /* The gift's squares larger here (GatherSquares.tsx reads it). */
+  :root { --gather-k: .88; }
+  /* The context always in view under the question, a small label over it: no + to open
+     it, no note pointing at it. If it would not fit, it scrolls on its own. */
+  .quiz-context-dock { display: contents; }
+  .landing .quiz-context-open, .quiz-context-hint { display: none; }
+  .quiz-context-inline {
+    display: block; grid-area: 3 / 1 / 6 / 2; min-height: 0; overflow-y: auto; margin-top: calc(var(--hero-u) * .4); /* down to the bottom: the arrows are on the right */
+    font-size: max(15px, var(--hero-u) * .31); line-height: 1.5; color: color-mix(in srgb, var(--fg) 80%, var(--bg));
+  }
+  .quiz-context-inline p { margin: 0; text-align: justify; hyphens: auto; }
+  .quiz-context-inline .quiz-context-eyebrow {
+    margin-bottom: .5em; color: var(--muted); font-size: max(13px, var(--hero-u) * .24); font-weight: 700;
+    letter-spacing: .06em; text-align: left; text-transform: uppercase;
+  }
+  /* «Otra pregunta» under it, level with the arrows and the same key (always in the same
+     place: the context above it scrolls if it has to); the context takes its room if the
+     test has no such key. */
+  .quiz-question:has(.quiz-swap) .quiz-context-inline { grid-row-end: 5; }
+  .landing .quiz-swap {
+    position: relative; top: auto; right: auto; grid-area: 5 / 1; justify-self: start;
+    gap: .4em; height: max(48px, var(--hero-u) * 1.15); margin-top: calc(var(--hero-u) * .5); padding: 0 calc(var(--hero-u) * .45);
+    border: 2px solid var(--fg); border-radius: 14px; box-shadow: 0 3px 0 var(--fg); color: var(--fg); font-size: max(16px, var(--hero-u) * .36);
+  }
+  .landing .quiz-swap:is(:active, [data-pressed]) { transform: translateY(3px); }
+  .quiz-swap svg { width: 1.2em; height: 1.2em; }
+  @media (prefers-reduced-motion: no-preference) {
+    .quiz-context-inline { animation: landing-in .35s cubic-bezier(.2, .6, .2, 1) .03s both; }
+  }
+  .quiz-topic { font-size: max(13px, var(--hero-u) * .26); }
+  .quiz-copy h1 { margin-top: calc(var(--hero-u) * .25); font-size: max(22px, var(--hero-u) * .68); line-height: 1.2; }
+  /* Here the answers are what --fit shrinks (the question has its own column), to 72 %. */
+  .landing .quiz-answer { padding: calc(var(--hero-u) * .3 * var(--fit)) calc(var(--hero-u) * .36); font-size: max(15px, var(--hero-u) * .4 * var(--fit)); line-height: 1.4; }
+  .landing .quiz-nav button { width: max(52px, var(--hero-u) * 1.3); height: max(48px, var(--hero-u) * 1.15); border-radius: 14px; }
+  .quiz-nav svg { width: max(24px, var(--hero-u) * .55); height: max(24px, var(--hero-u) * .55); }
+  .quiz-count { min-width: calc(var(--hero-u) * 1.5); font-size: max(18px, var(--hero-u) * .42); }
+  .test-modes-start .keycap strong { font-size: calc(var(--hero-u) * 1.15); }
+  .test-modes-start .keycap { font-size: max(16px, var(--hero-u) * .36); }
+
+  /* The methodology page (Methodology.tsx, the one with .method-share): its first screen
+     as a topic page's, the page's whole width in two columns (the title and the lede on
+     the left, the figure on the right), filling the screen, no further (type in --hero-u);
+     the rest after it in a reading column in the middle, its bands still edge to edge. */
+  .method:has(.method-share) { max-width: none; }
+  .method:has(.method-share) { --read: 40rem; }
+  .method:has(.method-share) > :not(.method-hero, .rolling-cubes) { max-width: var(--read); margin-inline: auto; }
+  /* After the first screen its sections take turns, dark then light, as the landing's: so the
+     last, right over the dark footer, is light (then «Hacer el test» and the cubes, light too).
+     The dark ones in the bands' colours (.inverted's, .method-band's), edge to edge. */
+  .method:has(.method-share) > section.method-step { margin-top: 0; padding: var(--band-top) 0; }
+  .landing[data-theme] .method:has(.method-share) > section.method-step:nth-of-type(odd) {
+    --bg: #161616; --fg: #fff; --muted: #9a9a9a; --line: #383838; --cube-body: var(--bg);
+    background: var(--bg); color: var(--fg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax);
+  }
+  .landing[data-theme="dark"] .method:has(.method-share) > section.method-step:nth-of-type(odd) { --bg: #000; --muted: #a3a3a3; --line: #333; }
+  /* Fuentes (the page with the votes' search): as the methodology's rest, its reading column
+     in the middle (its band still edge to edge), no label over its title, and the landing
+     sections' room above it (--band-top), not a page's narrow top. */
+  .method:has([data-filter="votes"]) { --read: 40rem; max-width: none; padding-top: var(--band-top); }
+  .method:has([data-filter="votes"]) > * { max-width: var(--read); margin-inline: auto; }
+  .method:has([data-filter="votes"]) > .method-kicker { display: none; }
+  /* The rolling cubes in its band, edge to edge of the screen (not cut at the column's). */
+  .method:has([data-filter="votes"]) .rolling-cubes { margin-inline: calc(50% - 50vw); }
+  /* Its lede as a subtitle, as the landing's sections' (.test-sources-lede). */
+  .method:has([data-filter="votes"]) > .method-lede { margin: .5em auto 0; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25; text-align: left; hyphens: manual; }
+  .method:has([data-filter="votes"]) > section { padding-top: var(--band-top); }
+  /* «Hacer el test», as wide as its words, on the column's left edge as the text above. */
+  .method:has(.method-share) > .landing-method-link { display: flex; width: fit-content; margin-left: max(0px, (100% - var(--read)) / 2); }
+  .method-hero {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(48px, 6vw, 120px);
+    grid-template-rows: auto auto auto; align-content: center;
+    min-height: calc(100svh - var(--header-h) - var(--notice-h) - var(--page-top)); padding-bottom: 4svh;
+  }
+  .method-hero .method-kicker { display: none; } /* the title says it already */
+  /* The title as the topic pages' (not fitted to one line: in two, larger), the lede right under it. */
+  .method-hero h1 { grid-area: 1 / 1; align-self: end; margin-bottom: .3em; font-size: calc(var(--hero-u) * 1.3) !important; white-space: normal; text-wrap: balance; line-height: 1.02; }
+  .method-hero .method-lede {
+    grid-area: 2 / 1; align-self: start; margin: 0; font-size: max(17px, var(--hero-u) * .44); line-height: 1.4;
+    text-align: justify; hyphens: auto; hyphenate-limit-chars: 6 3 3;
+  }
+  .method-hero .merge { grid-area: 1 / 2 / 3 / 3; align-self: center; }
+  /* The figure (MergeCube.tsx): cubes as the rolling ones (--cube big each: the body's
+     colour, a rounded sticker), in one 3D scene. */
+  .merge {
+    --cube: clamp(30px, min(7.5svh, 4.2vw), 72px); --plain: color-mix(in srgb, var(--fg) 22%, var(--bg));
+    display: grid; place-items: center; width: 100%; height: calc(var(--cube) * 5.6);
+    perspective: 1800px; cursor: pointer;
+  }
+  .merge-scene { position: relative; transform-style: preserve-3d; transform: rotateX(-24deg) rotateY(-34deg); }
+  .merge-bit { position: absolute; transform-style: preserve-3d; transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); }
+  .merge-bit > span {
+    position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+    background: var(--cube-body); backface-visibility: hidden;
+  }
+  .merge-bit > span::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--plain); }
+  .merge-bit > span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+  .merge-bit > span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+  /* The piece, out on the right until it slides in (data-in, main.tsx); its sides in colour. */
+  .merge-piece { transform: translate3d(calc((var(--x) + 2.6) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); transition: transform .9s cubic-bezier(.3, .1, .2, 1); }
+  .merge[data-in] .merge-piece { transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube)), calc(var(--z) * var(--cube))); }
+  .merge-piece > span::after { background: var(--side); }
+  .merge[data-reset] .merge-piece { transition: none; }
+
+  /* A topic page (Topics.tsx): the page's whole width, in two columns like the result's
+     answers. Its head in the left column: the name, the date, what it rests on and the lede
+     under them, at the size of a subtitle; its figure on the right. */
+  .method:has(> .topic-tests) {
+    --topic-gap: clamp(48px, 6vw, 120px);
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--topic-gap);
+    align-content: start; max-width: none;
+  }
+  /* Its head is its first screen and fits in it, as the landing's: its type in the
+     first screen's unit (--hero-u, held down by the height). */
+  .method:has(> .topic-tests) > h1 { grid-area: 1 / 1; margin-bottom: .25em; font-size: calc(var(--hero-u) * 1.45); }
+  /* Beside the head, the topic's figure (TopicFigure.tsx), over the page where it stands
+     out of its room (nothing cuts it). It is built at a fixed size: main.tsx measures it
+     and sets its scale (--house-k) and place (--house-x, --house-y) so it fits the room
+     beside the head, its lowest block level with the lede's last line but one. */
+  .method:has(> .topic-tests) > .topic-house {
+    display: block; grid-area: 1 / 2 / 5 / 3; align-self: stretch; position: relative; cursor: pointer; perspective: 2600px;
+    overflow: clip; /* the blocks come in falling from its top edge, not from over the header (it fits in it, main.tsx) */
+  }
+  /* One 3D scene (a few planes: the browser sorts them), seen from a little above and
+     aside; each block falls from up there onto the one under it, turning, and lands. */
+  .house-floor {
+    position: absolute; left: var(--house-x, 50%); top: var(--house-y, 50%);
+    transform-style: preserve-3d; transform: rotateX(-20deg) rotateY(-28deg); scale: var(--house-k, 1);
+  }
+  .house-floor[data-measuring] .house-block { transition: none !important; }
+  .house-block {
+    position: absolute; transform-style: preserve-3d; visibility: hidden;
+    transform: translate3d(calc(var(--x) * var(--cube)), -620px, calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(var(--tx));
+    transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear; transition-duration: 0ms;
+  }
+  .house-floor[data-landed] .house-block {
+    visibility: visible; transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube) * -1 + var(--cube) * .4), calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(0deg);
+    transition-delay: var(--at); transition-duration: 420ms, 0ms;
+  }
+  @media (prefers-reduced-motion: reduce) { .house-block { transition: none !important; } }
+  /* Its cubes as the rolling ones: each side the body's colour, a rounded sticker on it. */
+  .house-block span {
+    position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+    background: var(--cube-body); backface-visibility: hidden;
+  }
+  .house-block span::after, .house-roof i::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--c); }
+  .house-block span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+  /* The roof's sides, placed by TopicFigure.tsx; a gable end's sticker a smaller triangle. */
+  .house-roof i { position: absolute; top: 0; left: 0; transform-origin: 0 0; background: var(--cube-body); backface-visibility: hidden; }
+  .house-roof i[data-gable]::after { inset: 0; border-radius: 0; clip-path: var(--sticker); }
+  .method:has(> .topic-tests) > .topic-updated { grid-area: 2 / 1; font-size: max(15px, var(--hero-u) * .34); }
+  .method:has(> .topic-tests) > .topic-basis { grid-area: 3 / 1; max-width: 30em; font-size: max(14px, var(--hero-u) * .32); text-align: left; hyphens: manual; }
+  .method:has(> .topic-tests) > .method-lede {
+    grid-area: 4 / 1; margin: .6em 0 0;
+    font-size: max(16px, var(--hero-u) * .4 * var(--lede-k, 1)); line-height: 1.4; text-align: justify; /* --lede-k: main.tsx grows it to fill the first screen */ hyphens: auto; hyphenate-limit-chars: 6 3 3;
+  }
+  /* The tests' band, across both columns, the landing's room above and inside it: its
+     title and paragraph as the landing's statement, the two tests side by side under them,
+     «Haz el test completo» centred closing it. */
+  .method > .topic-tests {
+    grid-column: 1 / -1; margin-top: calc(clamp(40px, 3.5vw, 64px) + var(--head-rest, 0px)); /* a little room: the head fills the screen, its lede grown into the rest and what is left under it (--head-rest, main.tsx), so the band starts at the screen's foot */ padding: var(--band-top) 0 clamp(80px, 8vw, 128px);
+  }
+  .method .topic-tests .topic-tests-intro { width: min(100%, clamp(520px, 42vw, 720px)); }
+  .method .topic-tests-intro h2 { margin-bottom: .45em; font-size: clamp(32px, 2.9vw, 50px); line-height: 1.1; }
+  .method .topic-tests-intro p { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(21px, 1.75vw, 30px); line-height: 1.25; text-align: left; hyphens: manual; }
+  /* Side by side, each as wide as it needs, close together from the left (half columns left a gap between them). */
+  .method .topic-sources-list { grid-template-columns: repeat(2, minmax(0, max-content)); justify-content: start; column-gap: clamp(64px, 7vw, 120px); margin-top: clamp(24px, 3vw, 48px); }
+  .method .topic-sources-list .test-source-details p:not(.test-source-period) { font-size: 18px; text-align: left; hyphens: manual; }
+  /* Each test's text, key and period as wide as its paragraph (its one key, short, does not stretch across the column). */
+  .method .topic-sources-list .test-source-details > div { width: min(100%, 19em); font-size: 20px; }
+  .landing .method .topic-tests .topic-cta { margin-left: 0; } /* on the left, as all the band */
+  /* «Otros temas»: its title, what the project is and the way to its method under it, in
+     the left column; the topics under them in the page's two columns. */
+  .method > .topic-end {
+    grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--topic-gap);
+    align-items: start; padding-top: var(--band-top);
+  }
+  .method .topic-end > h2 { grid-area: 1 / 1; margin: 0; font-size: clamp(32px, 2.9vw, 50px); line-height: 1.1; }
+  .method .topic-end > .topic-note { grid-area: 2 / 1; margin: 1.1em 0 0; font-size: 18px; text-align: left; hyphens: manual; }
+  .method .topic-end > .topic-method-link { grid-area: 3 / 1; justify-self: start; margin: 18px 0 0; font-size: 18px; }
+  .method .topic-end > .topic-list {
+    grid-area: 4 / 1 / 5 / 3; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--topic-gap); /* the page's two columns */
+    margin-top: clamp(40px, 4vw, 64px);
+  }
+  .method .topic-end .topic-list li { font-size: 17px; }
+
+}
+
+/* The footer in three columns once they are wide enough for the support address in one
+   line (about 1520px); under that, one under another. */
+@media (min-width: 1520px) {
+  .site-footer-main { grid-template-columns: 1.15fr 1fr 1fr; gap: 0; }
+  .site-footer-main > * { padding: 0 clamp(32px, 4vw, 64px); }
+  .site-footer-main > :first-child { padding-left: 0; }
+  .site-footer-main > :last-child { padding-right: 0; }
+  .site-footer-main > * + * { padding-top: 0; border-top: 0; border-left: 1px solid var(--line); }
+  .site-footer-explore a:first-child { padding-top: 4px; }
+  .site-footer-bar { grid-template-columns: 1fr auto; align-items: center; margin-top: clamp(56px, 8vw, 88px); border-bottom: 0; }
+  .site-footer-fine { grid-template-columns: auto 1fr auto; padding-top: 32px; align-items: center; }
+  .site-footer-fine img { width: 72px; height: 72px; }
+  .site-footer-fine > div { max-width: 62ch; }
+  .site-footer-author { grid-column: auto; justify-items: end; }
+}
+
+/* Ordenador under 1520px, the footer one part under another: on a wide screen, as a
+   column of its own, at most 760px wide and centred; narrower screens squeeze it. */
+@media (min-width: 1024px) and (max-width: 1519px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .site-footer > * { max-width: 760px; margin-inline: auto; }
+  /* Its last lines centred in it: the project and the legal links, the designer's credit
+     (picture and words together), their links and the ©. */
+  .site-footer-bar { justify-items: center; text-align: center; }
+  .site-footer-bar nav { justify-content: center; }
+  .site-footer-fine { grid-template-columns: auto auto; justify-content: center; align-items: center; }
+  .site-footer-author { justify-items: center; }
+  .site-footer-author nav { justify-content: center; }
+}
+
+/* Ordenador under 1400px: the test page's panel got too narrow beside the intro (its
+   modes' words squeezed small). The panel takes more of the row and the intro less (its
+   title on two lines if need be), closer together. */
+@media (min-width: 1024px) and (max-width: 1399px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .test-page .test-modes { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: clamp(32px, 4vw, 64px); }
+}

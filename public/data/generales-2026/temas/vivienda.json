@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "vivienda-ocupacion-desalojo",
-          "level": 10,
+          "level": 20,
           "prompt": "Cuando una vivienda es ocupada sin permiso del propietario, ¿qué debería hacer la ley?",
           "context": "Las posturas difieren en si hace falta una nueva ley y en si esta debe fijar un plazo muy corto para recuperar la vivienda.",
           "answers": [
@@ -337,7 +337,7 @@
         },
         {
           "id": "vivienda-regulacion-alquiler",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Hasta dónde debería intervenir la ley en los precios y las condiciones de los alquileres?",
           "context": "Más regulación protege más al inquilino frente a subidas y a contratos cortos. Pero puede hacer que algunos propietarios dejen de alquilar o se pasen a otras modalidades.",
           "answers": [
@@ -992,7 +992,7 @@
       "questions": [
         {
           "id": "vivienda-control-alquileres",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacer el Estado respecto a los precios de los alquileres?",
           "context": "Hay quien sostiene que fijar límites a los precios abarata el alquiler y quien sostiene que reduce la oferta disponible. También se debate si el Estado debe actuar sobre los precios, sobre la oferta de vivienda o no intervenir.",
           "answers": [
@@ -1349,7 +1349,7 @@
         },
         {
           "id": "vivienda-ayudas-compra",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Cómo debería apoyar el Estado el acceso a la primera vivienda, si debe hacerlo?",
           "context": "Los programas electorales plantean distintas vías para facilitar el acceso a la primera vivienda: ayudas económicas o fiscales a quien compra, o actuaciones sobre la oferta de vivienda pública.",
           "answers": [
@@ -2514,6 +2514,6 @@
     "summary": "Ocupación de viviendas, regulación del alquiler, vivienda pública y ayudas a la compra: posturas de los partidos en votaciones y programas."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "092673331b96b79d"
+  "updated": "2026-11-02",
+  "hash": "a8785bbb3780be15"
 }

@@ -27,10 +27,12 @@ def test_cuts_at_n_and_marks_the_rest():
     assert evals[3]["descartada"] == "fuera de cupo"
 
 
-def test_levels_follow_position():
-    evals = [ev(f"t{i}", f"t{i}", 1 - i / 100) for i in range(35)]
-    out = select.seleccionar(evals, [f"t{i}" for i in range(35)], n=35)
-    assert [e["nivel"] for e in out] == [10] * 10 + [30] * 20 + [50] * 5
+def test_levels_follow_position_the_short_test_one_per_topic():
+    temas = [f"t{t}" for t in range(5)]
+    evals = [ev(f"t{t}-{k}", f"t{t}", 1 - k / 10 - t / 100) for t in range(5) for k in range(3)]
+    out = select.seleccionar(evals, temas, n=12)
+    assert [e["nivel"] for e in out] == [5] * 5 + [50] * 7
+    assert sorted(e["tema"] for e in out[:5]) == temas
 
 
 def test_duplicates_keep_best_and_adopted_wins_ties():

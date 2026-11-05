@@ -3,17 +3,27 @@ import { AnswerDebug } from './AnswerDebug'
 import { Arrow } from './Arrow'
 import { fitWidth } from './fitWidth'
 import { GatherSquares } from './GatherSquares'
+import { justifyWhereItReads } from './justify'
+import { CoffeeIcon } from './SiteChrome'
+import { KOFI } from './legal'
 import { PartyName, fitPartyNames } from './PartyName'
-import { ResultReview } from './ResultReview'
+import { ResultReview, UNSURE } from './ResultReview'
+import { GIFT_EMPTY_MS, GIFT_OPEN_MS, GIFT_SWELL, ResultWall, type GiftSquare } from './ResultWall'
 import { RollingCubes } from './RollingCubes'
-import { ShareResult } from './ShareResult'
+import { signedScore } from './score'
+import { namesList, ShareResult, winnersOf } from './ShareResult'
+import { SwapCoach } from './SwapCoach'
+import { useContextSheet } from './useContextSheet'
+import QUIZ_LEVELS from 'virtual:quiz-levels'
 
 // The site's ordenador screens (landing.css, its last block): landscape, from 1024px wide,
 // no touch screen.
 const ORDENADOR = '(min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse))'
 
 export type TestId = 'votaciones' | 'programas'
-export type QuizLength = 20 | 50
+// `length`: one of the test's lengths (quizLengths). `only`: the questions to ask, by id (a
+// topic page's test), instead of the first `length`.
+export type QuizChoice = { test: TestId; length: number; only?: string[] }
 
 // How the landing presents each test, in this order. Kept here so the landing does
 // not download both quiz files just to show them.
@@ -41,8 +51,10 @@ export const TESTS: {
   },
 ]
 
-// 20 is one question per topic: the selection takes one from each of the 20 topics per round.
-export const QUIZ_LENGTHS: QuizLength[] = [20, 50]
+// The lengths a test offers, shortest first: metadata.test.levels of its file, read at build
+// time (vite.config.js). The short one is one question per topic: the selection takes one
+// from each topic per round.
+export const quizLengths = (test: TestId): number[] => QUIZ_LEVELS[test]
 
 export type Party = {
   id: string
@@ -130,25 +142,45 @@ type QuizData = {
 
 type AnswerMap = Record<string, string>
 
+// A party's score rests on few answers below this share of them: the result says so.
+const FEW_ANSWERS = 0.5
+
+// Affinity and coverage (public/data/README.md), each party against itself: not every
+// party takes a position on every question, so a fixed scale (±2 a question) would let
+// one that speaks on all of them outscore one you agree with on everything it says.
+// - similarity (affinity), −100 to +100: your total with that party, 0 where what adds
+//   and what takes away even out; above it, the share of the most you could have added
+//   on these questions (always choosing what it agrees with most: +100); below it, the
+//   share of the most you could have taken away (−100). Each side against its own end,
+//   so both ends are known. A question whose answers are all worth the same to it does
+//   not count; a side it has no room for (no answer adds to it, say) stays at 0. null:
+//   none of the questions tells its answers apart.
+// - covered: the questions that count for it; `few` below FEW_ANSWERS of them.
+// Sorted by affinity; the ones based on few answers say so, they are not moved. «No lo
+// tengo claro» is worth 0 but keeps its place in the most you could have added or taken away,
+// so the less clear you are, the nearer 0; it tells of no party (not in `covered`). Shuffled first: where two are level in everything the sort
+// keeps this order, so none comes ahead by coming first in the file.
 function calculateResults(data: QuizData, questions: Question[], answers: AnswerMap) {
-  const maximum = questions.length * Math.max(
-    Math.abs(data.scoring.minEffect),
-    Math.abs(data.scoring.maxEffect),
-  )
-
-  return data.parties
+  return shuffled(data.parties
     .map((party) => {
-      const rawScore = questions.reduce((total, question) => {
-        const answer = question.answers.find((item) => item.id === answers[question.id])
-        return total + (answer?.effects[party.id] ?? 0)
-      }, 0)
-      const similarity = maximum === 0
-        ? 50
-        : Math.round(((rawScore + maximum) / (maximum * 2)) * 100)
-
-      return { ...party, rawScore, similarity }
-    })
-    .sort((a, b) => b.rawScore - a.rawScore)
+      let score = 0, lowest = 0, highest = 0, covered = 0
+      for (const question of questions) {
+        const values = question.answers.map((answer) => answer.effects[party.id] ?? 0)
+        const low = Math.min(...values), high = Math.max(...values)
+        if (low === high) continue
+        lowest += low
+        highest += high
+        if (answers[question.id] === UNSURE.id) continue
+        covered++
+        score += question.answers.find((answer) => answer.id === answers[question.id])?.effects[party.id] ?? low
+      }
+      const similarity = !covered ? null
+        : score > 0 ? Math.round((score / highest) * 100)
+        : score < 0 ? -Math.round((score / lowest) * 100)
+        : 0
+      return { ...party, similarity, covered, few: covered < questions.length * FEW_ANSWERS }
+    }))
+    .sort((a, b) => (b.similarity ?? -1) - (a.similarity ?? -1) || b.covered - a.covered)
 }
 
 function shuffled<T>(items: T[]): T[] {
@@ -176,6 +208,16 @@ function shuffledQuiz(all: Question[], length: number): Question[] {
     order.push(...next)
   }
   return order.map((question) => ({ ...question, answers: shuffled(question.answers) }))
+}
+
+// What «Otra pregunta» can put in a question's place: those of its topic the test does not
+// ask, the next after it in the file's order first and round the topic again, so pressing on
+// goes through them all and back to the first. None if every question of the topic is asked.
+function sparesFor(all: Question[], asked: Question[], question: Question): Question[] {
+  const topic = all.filter((item) => item.topic === question.topic)
+  const at = topic.findIndex((item) => item.id === question.id)
+  const inTest = new Set(asked.map((item) => item.id))
+  return [...topic.slice(at + 1), ...topic.slice(0, at)].filter((item) => !inTest.has(item.id))
 }
 
 // A question must fit on the screen, never scrolled: the text's sizes are tried in this
@@ -208,250 +250,6 @@ export const JUMP_TO_END = import.meta.env.DEV && typeof location !== 'undefined
 
 const DEBUG_TOOL = import.meta.env.DEV && typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug')
 
-// The question, the answers and the context are justified, but not where it would leave holes: a text with a line
-// whose spaces would each have to grow by more than this (in em) to fill it, set ragged,
-// is left ragged (data-ragged).
-const JUSTIFY_MAX_GAP = 0.45
-
-function justifyWhereItReads(root: HTMLElement) {
-  for (const text of root.querySelectorAll<HTMLElement>('.quiz-copy h1, .quiz-answer > span, .quiz-context-sheet p')) {
-    text.dataset.ragged = ''
-    const style = getComputedStyle(text)
-    const textRight = text.getBoundingClientRect().right - parseFloat(style.paddingRight)
-    const em = parseFloat(style.fontSize)
-    // Each line's words, from where each one is drawn.
-    const lines = new Map<number, { left: number, right: number, words: number }>()
-    const walker = document.createTreeWalker(text, NodeFilter.SHOW_TEXT)
-    const range = document.createRange()
-    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-      for (const word of (node.textContent ?? '').matchAll(/\S+/g)) {
-        range.setStart(node, word.index)
-        range.setEnd(node, word.index + word[0].length)
-        for (const rect of range.getClientRects()) {
-          // The bigger letter starts a little higher: same line within half an em.
-          const top = [...lines.keys()].find((key) => Math.abs(key - rect.top) < em / 2) ?? rect.top
-          const line = lines.get(top)
-          if (line) Object.assign(line, { left: Math.min(line.left, rect.left), right: Math.max(line.right, rect.right), words: line.words + 1 })
-          else lines.set(top, { left: rect.left, right: rect.right, words: 1 })
-        }
-      }
-    }
-    const holes = [...lines.values()].slice(0, -1).some(({ right, words }) =>
-      (textRight - right) / Math.max(words - 1, 1) > JUSTIFY_MAX_GAP * em)
-    if (!holes) delete text.dataset.ragged
-  }
-}
-
-// The context's sheet is the + key itself growing: from the key's box, edge and shadow
-// to the sheet's, the text fading in once there is room for it; closing, the other way.
-// null when there is nothing to animate (reduced motion, no key).
-function morphFromKey(sheet: HTMLElement): Keyframe[] | null {
-  const key = sheet.parentElement?.querySelector<HTMLElement>('.quiz-context-open')
-  const parent = sheet.offsetParent
-  if (!key || !parent || matchMedia('(prefers-reduced-motion: reduce)').matches) return null
-  const origin = parent.getBoundingClientRect()
-  const frame = (el: HTMLElement): Keyframe => {
-    const box = el.getBoundingClientRect()
-    const style = getComputedStyle(el)
-    return {
-      top: `${box.top - origin.top}px`, left: `${box.left - origin.left}px`, right: 'auto',
-      // The padding too: the sheet's would keep it from getting as small as the key.
-      width: `${box.width}px`, height: `${box.height}px`, padding: style.padding, overflow: 'hidden',
-      borderRadius: style.borderTopLeftRadius, borderColor: style.borderTopColor, boxShadow: style.boxShadow,
-    }
-  }
-  return [frame(key), frame(sheet)]
-}
-
-const fadeIn: Keyframe[] = [{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }]
-
-// Its bottom middle is the key's, and the key's + stays there, turning into the sheet's
-// ×: the key does not move, it stretches up.
-const turnIntoClose: Keyframe[] = [{ rotate: '0deg' }, { rotate: '45deg' }]
-
-// The page dims behind the sheet, so the eye goes to it.
-const scrimOf = (sheet: HTMLElement) =>
-  sheet.previousElementSibling?.matches('.quiz-context-scrim') ? sheet.previousElementSibling : null
-
-function useContextSheet(open: boolean, onClosed: () => void) {
-  const ref = useRef<HTMLDivElement>(null)
-  useLayoutEffect(() => {
-    const sheet = ref.current
-    if (!open || !sheet) return
-    const key = sheet.parentElement?.querySelector<HTMLElement>('.quiz-context-open')
-    const parent = sheet.offsetParent
-    // Its bottom on the key's (the key under the arrows), growing up from it.
-    if (key && parent) {
-      const [box, origin] = [key.getBoundingClientRect(), parent.getBoundingClientRect()]
-      sheet.style.top = 'auto'
-      sheet.style.bottom = `${origin.bottom - box.bottom}px`
-    }
-    justifyWhereItReads(sheet)
-    const frames = morphFromKey(sheet)
-    if (!frames) return
-    const timing = { duration: 380, easing: 'cubic-bezier(.2, .8, .2, 1)' }
-    scrimOf(sheet)?.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, easing: 'ease-out' })
-    sheet.animate(frames, timing)
-    for (const child of sheet.children) {
-      if (child.matches('.quiz-context-close')) child.querySelector('svg')?.animate(turnIntoClose, timing)
-      else child.animate(fadeIn, timing)
-    }
-  }, [open])
-  // Closing lands softly into the key (it slows down at the end, not speeds up: speeding
-  // up, it was a snap), the text gone first; the key, back, gives a small pop as it
-  // takes the sheet in.
-  const close = () => {
-    const sheet = ref.current
-    const frames = sheet && morphFromKey(sheet)
-    if (!sheet || !frames) return onClosed()
-    const timing = { duration: 340, easing: 'cubic-bezier(.4, 0, .2, 1)', fill: 'forwards' as const }
-    scrimOf(sheet)?.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' })
-    for (const child of sheet.children) {
-      if (child.matches('.quiz-context-close')) child.querySelector('svg')?.animate([...turnIntoClose].reverse(), timing)
-      else child.animate([{ opacity: 1 }, { opacity: 0, offset: 0.35 }, { opacity: 0 }], timing)
-    }
-    const key = sheet.parentElement?.querySelector<HTMLElement>('.quiz-context-open')
-    const landed = () => {
-      onClosed()
-      key?.animate([{ scale: '1.12' }, { scale: '1' }], { duration: 260, easing: 'cubic-bezier(.3, 1.6, .5, 1)' })
-    }
-    sheet.animate([...frames].reverse(), timing).finished.then(landed, onClosed)
-  }
-  return [ref, close] as const
-}
-
-// The result is uncovered by a wall of squares in the parties' colours that crumbles
-// away, corner to corner. Coming from the end screen it first grows out of the present:
-// every square of the wall starts on one of the present's squares (`from`, the one in
-// the same place of the present as it is of the wall), and they burst out from the middle to their places, the page hidden behind
-// them; then the wall crumbles. Then it is gone from the page. Nothing with reduced motion.
-export type GiftSquare = { x: number, y: number, size: number, color: string }
-const GIFT_OPEN_MS = 220
-// How much the present's squares swell as it opens: `.gather[data-opening] i::before` in landing.css.
-const GIFT_SWELL = 1.18
-const WALL_EXPAND_MS = 460
-const WALL_SPREAD_MS = 120
-const WALL_CRUMBLE_MS = 380
-const WALL_DIAGONAL_MS = 440
-
-// CSS's cubic-bezier() easing, for the wall drawn by hand.
-function bezier(x1: number, y1: number, x2: number, y2: number) {
-  const at = (t: number, a: number, b: number) => 3 * a * t * (1 - t) ** 2 + 3 * b * t * t * (1 - t) + t ** 3
-  return (x: number) => {
-    if (x <= 0) return 0
-    if (x >= 1) return 1
-    let [lo, hi] = [0, 1]
-    for (let k = 0; k < 20; k++) {
-      const mid = (lo + hi) / 2
-      if (at(mid, x1, x2) < x) lo = mid
-      else hi = mid
-    }
-    return at((lo + hi) / 2, y1, y2)
-  }
-}
-const burstEase = bezier(0.2, 0.8, 0.25, 1)
-const crumbleEase = bezier(0.5, 0, 0.75, 0.4)
-
-// Drawn on one canvas, frame by frame: a few hundred squares as page elements had to be
-// styled and laid out all at once as the result came in, and the page froze for a
-// moment right there.
-function ResultWall({ colors, from }: { colors: string[], from: GiftSquare[] | null }) {
-  const [gone, setGone] = useState(false)
-  const canvas = useRef<HTMLCanvasElement>(null)
-  useLayoutEffect(() => {
-    const el = canvas.current
-    const ctx = el?.getContext('2d')
-    if (!el || !ctx) return
-    const box = el.getBoundingClientRect()
-    const ratio = devicePixelRatio || 1
-    el.width = Math.round(box.width * ratio)
-    el.height = Math.round(box.height * ratio)
-    ctx.scale(ratio, ratio)
-    const page = getComputedStyle(el).getPropertyValue('--bg').trim() || '#fff'
-    const cols = Math.max(10, Math.round(box.width / 36))
-    const size = box.width / cols
-    const rows = Math.ceil(box.height / size)
-    // The square inside its tile, airy: the page's colour shows between them.
-    const inner = size * 0.7
-    const gift = from?.length ? from : null
-    // The present's extent, to map the wall onto it.
-    const span = gift && {
-      left: Math.min(...gift.map((square) => square.x)), right: Math.max(...gift.map((square) => square.x)),
-      top: Math.min(...gift.map((square) => square.y)), bottom: Math.max(...gift.map((square) => square.y)),
-    }
-    const expand = gift ? WALL_EXPAND_MS + WALL_SPREAD_MS : 0
-    // The colours alternate: never the same as the square to the left or above.
-    const picked: string[] = []
-    const pick = (index: number) => {
-      const near = [index % cols ? picked[index - 1] : '', picked[index - cols] ?? '']
-      const free = colors.filter((color) => !near.includes(color))
-      return (picked[index] = (free.length ? free : colors)[Math.floor(Math.random() * (free.length || colors.length))])
-    }
-    const tiles = Array.from({ length: cols * rows }, (_, index) => {
-      const [col, row] = [index % cols, Math.floor(index / cols)]
-      const [x, y] = [(col + 0.5) * size, (row + 0.5) * size]
-      const crumble = expand + ((col + row) / (cols + rows)) * WALL_DIAGONAL_MS + Math.random() * 80
-      const color = pick(index)
-      if (!gift || !span) return { x, y, crumble, color, from: null }
-      // Where this tile is in the wall, in the present.
-      const [px, py] = [span.left + (x / box.width) * (span.right - span.left), span.top + (y / box.height) * (span.bottom - span.top)]
-      const source = gift.reduce((best, square) =>
-        Math.hypot(square.x - px, square.y - py) < Math.hypot(best.x - px, best.y - py) ? square : best)
-      const out = Math.hypot(x - box.width / 2, y - box.height / 2) / Math.hypot(box.width / 2, box.height / 2)
-      return { x, y, crumble, color, from: { x: source.x - box.left, y: source.y - box.top, size: source.size, at: out * WALL_SPREAD_MS } }
-    })
-    const end = Math.max(...tiles.map((tile) => tile.crumble)) + WALL_CRUMBLE_MS
-    const square = (cx: number, cy: number, side: number, fill: string) => {
-      ctx.fillStyle = fill
-      ctx.beginPath()
-      ctx.roundRect(cx - side / 2, cy - side / 2, side, side, side * 0.26)
-      ctx.fill()
-    }
-    let frame = 0
-    const start = performance.now()
-    const draw = (now: number) => {
-      const t = now - start
-      ctx.clearRect(0, 0, box.width, box.height)
-      // Bursting out of the present: the page hidden behind, the squares alone.
-      const bursting = t < expand
-      if (bursting) {
-        ctx.fillStyle = page
-        ctx.fillRect(0, 0, box.width, box.height)
-      }
-      for (const tile of tiles) {
-        let [cx, cy, side] = [tile.x, tile.y, inner]
-        if (tile.from && t < tile.from.at + WALL_EXPAND_MS) {
-          const e = burstEase((t - tile.from.at) / WALL_EXPAND_MS)
-          cx = tile.from.x + (tile.x - tile.from.x) * e
-          cy = tile.from.y + (tile.y - tile.from.y) * e
-          side = tile.from.size + (inner - tile.from.size) * e
-        }
-        const q = crumbleEase((t - tile.crumble) / WALL_CRUMBLE_MS)
-        if (q >= 1) continue
-        ctx.save()
-        // Crumbling: drops a little, turns and shrinks away, fading.
-        ctx.translate(cx, cy + 0.4 * size * q)
-        ctx.rotate((25 * Math.PI / 180) * q)
-        ctx.scale(1 - q, 1 - q)
-        ctx.globalAlpha = 1 - 0.6 * q
-        // Once tiled, its edge of page (1px over, no seams) hides the result behind.
-        if (!bursting) ctx.fillRect(-size / 2 - 1, -size / 2 - 1, size + 2, size + 2)
-        square(0, 0, side, tile.color)
-        ctx.restore()
-        ctx.fillStyle = page
-      }
-      if (t < end) frame = requestAnimationFrame(draw)
-      else setGone(true)
-    }
-    ctx.fillStyle = page
-    draw(start)
-    return () => cancelAnimationFrame(frame)
-    // Once, as it comes: the result re-rendering under it must not start it again.
-  }, []) // eslint-disable-line react-hooks/exhaustive-deps
-  if (gone || typeof window === 'undefined' || matchMedia('(prefers-reduced-motion: reduce)').matches) return null
-  return <canvas ref={canvas} className="result-wall" aria-hidden="true" />
-}
-
 function useFit(key: string | undefined) {
   const ref = useRef<HTMLElement>(null)
   useLayoutEffect(() => {
@@ -483,13 +281,13 @@ function useFit(key: string | undefined) {
   return ref
 }
 
-// `notice` and `header` are the site's (App.tsx), on every screen of the quiz: the data
+// `notice` and `header` are the site's (App.tsx, SiteChrome.tsx), on every screen of the quiz: the data
 // predate the election, and a screenshot must say where the test is.
 // The result, the test over, has the site's own header (the menu in the ✕'s place,
 // on to the topics, the method, the sources) and footer: `resultHeader`, `footer`.
 export function QuizExperience({ test, length, only, onExit, notice, header, resultHeader, footer }: {
   test: TestId
-  length: QuizLength
+  length: number
   // A topic page's test: just these questions (ids), in an order of their own.
   only?: string[]
   onExit: () => void
@@ -519,6 +317,8 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
   const openGift = () => {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return setFinished(true)
     setOpening(true)
+    // Nothing inside: it loses its colours and falls, and no wall comes.
+    if (noWinner) return void setTimeout(() => { setOpening(false); setFinished(true) }, GIFT_EMPTY_MS)
     setTimeout(() => {
       // Where its squares are at the last moment (the wave stopped as it opened), swollen
       // (GIFT_SWELL, drawn inside their boxes): where the wall starts from.
@@ -556,11 +356,15 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
       .catch(() => setLoadError(true))
   }, [test])
 
-  const questions = useMemo(() => {
-    if (!data) return []
-    if (!only) return shuffledQuiz(data.questions, length)
-    return shuffled(data.questions.filter((question) => only.includes(question.id)))
-      .map((question) => ({ ...question, answers: shuffled(question.answers) }))
+  // State, not derived: «Otra pregunta» swaps one for another of its topic.
+  const [questions, setQuestions] = useState<Question[]>([])
+  const [swappedAway, setSwappedAway] = useState<string[]>([])
+  useEffect(() => {
+    if (!data) return
+    setQuestions(only
+      ? shuffled(data.questions.filter((question) => only.includes(question.id)))
+        .map((question) => ({ ...question, answers: shuffled(question.answers) }))
+      : shuffledQuiz(data.questions, length))
   }, [data, length, only])
   // Marked as seen once it is really on the screen (the first question has a context).
   const hintShown = contextHint && currentIndex === 0 && !finished && !atEnd && !!questions[0]?.context
@@ -570,8 +374,8 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
   // The present's squares: the parties' colours at random, one per question, chosen once.
   const giftColors = useMemo(() => {
     const colors = data?.parties.map((party) => party.color) ?? []
-    return questions.map(() => colors[Math.floor(Math.random() * colors.length)])
-  }, [data, questions])
+    return Array.from({ length: questions.length }, () => colors[Math.floor(Math.random() * colors.length)])
+  }, [data, questions.length])
 
   useLayoutEffect(() => {
     const from = navFrom.current
@@ -715,6 +519,9 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     () => (data ? calculateResults(data, questions, answers) : []),
     [data, questions, answers],
   )
+  // The first has nothing to go on, at 0 or with no score (all «No lo tengo claro», say): no
+  // winner to name. Below 0 it is still the closest: the scale says how far.
+  const noWinner = !results[0]?.similarity
 
   if (loadError) {
     return (
@@ -744,10 +551,24 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
 
   const question = questions[currentIndex]
   const selectedAnswer = answers[question.id]
+  // «Otra pregunta» only where this one's topic has one to give: never in the complete test,
+  // which asks them all.
+  const spares = sparesFor(data.questions, questions, question)
+  const spare = spares[0]
+  // «No lo tengo claro» once there is no other to try: none to swap it for, or all seen.
+  const unsureOffered = spares.every((item) => swappedAway.includes(item.id))
+  const swap = () => {
+    if (!spare) return
+    setSwappedAway((current) => [...current, question.id])
+    clearTimeout(advance.current)
+    setQuestions((current) => current.map((item) => (item.id === question.id ? { ...spare, answers: shuffled(spare.answers) } : item)))
+    setAnswers(({ [question.id]: _dropped, ...rest }) => rest)
+  }
   const progress = ((currentIndex + 1) / questions.length) * 100
 
   const restart = () => {
     setAnswers({})
+    setSwappedAway([])
     setCurrentIndex(0)
     setFinished(false)
     setAtEnd(false)
@@ -770,7 +591,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         <p className="quiz-end-note">Puedes ver ya tu resultado o volver atrás para cambiar alguna respuesta.</p>
         {/* The answers just given, gathered (not sorted: that is the result), in the middle
             as the landing's cube. */}
-        <GatherSquares colors={giftColors} settled={giftSeen.current} opening={opening} onOpen={openGift} />
+        <GatherSquares colors={giftColors} settled={giftSeen.current} opening={opening} empty={noWinner} onOpen={openGift} />
         {/* Where the arrows were: back, to the last question, and the rest of the row for
             the result. */}
         <nav className="quiz-nav quiz-end-nav" aria-label="Final del test">
@@ -788,6 +609,25 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     )
   }
 
+  if (finished && noWinner) {
+    return (
+      <>
+      {notice}{resultHeader ?? header}
+      <main className="quiz-stage">
+      <section className="quiz-end" aria-labelledby="quiz-end-title">
+        <h1 id="quiz-end-title">Sin resultado</h1>
+        <p className="quiz-end-note">Tus respuestas no suman a ningún partido, así que no hay con quién compararte.</p>
+        <div className="quiz-end-actions">
+          <button className="start-test-link" type="button" onClick={restart}>Repetir el test</button>
+          <button className="start-test-link" type="button" onClick={onExit}>Volver al inicio</button>
+        </div>
+      </section>
+      </main>
+      {footer}
+      </>
+    )
+  }
+
   if (finished) {
     const visibleResults = showAllResults ? results : results.slice(0, 5)
     const best = results[0]
@@ -795,7 +635,15 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     // Under the winner, what its score means: in how many of your answers you agree with
     // it (they add to it).
     const agreed = best ? questions.filter((item) => (item.answers.find((answer) => answer.id === answers[item.id])?.effects[best.id] ?? 0) > 0).length : 0
-    const standing = `Coincides en ${agreed} de tus ${questions.length} respuestas`
+    const winners = winnersOf(results)
+    // Below 0 there is no affinity to speak of: the closest is only the one you are least far from.
+    const standing = (best?.similarity ?? 0) < 0
+      ? (winners.length > 1 ? 'Empate: los que menos se alejan de ti' : 'El que menos se aleja de ti')
+      : winners.length > 1
+      ? `Empate: coincides lo mismo con los ${['dos', 'tres', 'cuatro'][winners.length - 2] ?? winners.length}`
+      : best?.few
+        ? `Basado en solo ${best.covered} de tus ${questions.length} respuestas`
+        : `Coincides en ${agreed} de tus ${questions.length} respuestas`
 
     // The result, in the site's language: the closest party as the headline, then the
     // ranking, each party with its colour, bar and score on its own line; the bars grow
@@ -819,10 +667,14 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         <p className="quiz-result-eyebrow" data-fit><span>{test === 'programas' ? 'Según sus programas electorales' : 'Según las votaciones del Congreso'}</span></p>
         <div className="quiz-result-head">
           <h1 id="quiz-result-title">
-            <i className="quiz-result-swatch" style={{ backgroundColor: best?.color }} aria-hidden="true" />
-            {best && <PartyName party={best} />}
+            {winners.map((party) => (
+              <span className="quiz-result-winner" key={party.id}>
+                <i className="quiz-result-swatch" style={{ backgroundColor: party.color }} aria-hidden="true" />
+                <PartyName party={party} />
+              </span>
+            ))}
           </h1>
-          <p className="quiz-result-score"><strong>{best?.similarity}</strong><span>/100</span></p>
+          <p className="quiz-result-score"><strong>{signedScore(best?.similarity ?? null)}</strong></p>
         </div>
         <p className="quiz-result-meta" data-fit><span>{standing}</span></p>
         </div>
@@ -833,10 +685,14 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
             <li key={party.id} style={{ '--i': index } as CSSProperties}>
               <i className="quiz-result-swatch" style={{ backgroundColor: party.color }} aria-hidden="true" />
               <span className="quiz-ranking-name"><PartyName party={party} /></span>
-              <b>{party.similarity}</b>
-              <span className="quiz-ranking-bar" aria-hidden="true">
-                <i style={{ width: `${party.similarity}%`, backgroundColor: party.color }} />
+              <b>{signedScore(party.similarity)}</b>
+              {/* From the middle (0): to the right as far as it agrees, to the left as far as not. */}
+              <span className="quiz-ranking-bar" data-side={(party.similarity ?? 0) < 0 ? 'down' : 'up'} aria-hidden="true">
+                <i style={{ width: `${Math.abs(party.similarity ?? 0) / 2}%`, backgroundColor: party.color }} />
               </span>
+              {party.similarity === null
+                ? <small className="quiz-ranking-few">Ninguna de tus respuestas dice nada de este partido</small>
+                : party.few && <small className="quiz-ranking-few">Basado en pocas preguntas: {party.covered} de {questions.length}</small>}
             </li>
           ))}
         </ol>
@@ -862,7 +718,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           type="button"
           onClick={() => document.getElementById('quiz-review-title')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}
         >
-          ¿Por qué te ha salido {best?.shortName}?<Arrow />
+          ¿Por qué te {winners.length > 1 ? 'han' : 'ha'} salido {namesList(winners.map((party) => party.shortName))}?<Arrow />
         </button>
         </div>
         {/* Why: each answer, what it added to each party and the original behind it. */}
@@ -871,6 +727,11 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           <div className="quiz-result-actions">
             <button className="start-test-link" type="button" onClick={restart}>Repetir el test</button>
             <button className="start-test-link" type="button" onClick={onExit}>Volver al inicio</button>
+          </div>
+          {/* A quiet word under them, not a key: the coffee, for whoever found it useful. */}
+          <div className="quiz-review-coffee">
+            <p>¿Te ha sido útil?</p>
+            <a className="coffee-key" href={KOFI.url} target="_blank" rel="noopener noreferrer"><CoffeeIcon className="coffee-key-icon" />Invítanos a un café</a>
           </div>
           {/* And the landing's party cubes rolling across the brand, to close. */}
           <RollingCubes />
@@ -952,6 +813,21 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           {DEBUG_TOOL && debugEnabled && <AnswerDebug answer={answer} parties={data.parties} sources={data.sources} />}
           </Fragment>
         ))}
+        {/* With no other question left to swap it for, a way past it. */}
+        {unsureOffered && (
+          <button
+            className="quiz-answer"
+            type="button"
+            role="radio"
+            aria-checked={selectedAnswer === UNSURE.id}
+            onClick={() => choose(UNSURE.id)}
+          >
+            <span>
+              <b className="quiz-answer-key" aria-hidden="true">{String.fromCharCode(65 + question.answers.length)}</b>
+              {UNSURE.label}
+            </span>
+          </button>
+        )}
       </div>
       </div>
 
@@ -981,7 +857,8 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
 
       {/* The context's key under the arrows, by the thumb, in the room left below them;
           on the first question a note over it points at it until it is used or the
-          question is answered. */}
+          question is answered. «Otra pregunta» beside it; on ordenador, where this key
+          does not exist, under the context in view (landing.css). */}
       <div className="quiz-context-dock">
         {question.context && (
           <button
@@ -994,12 +871,24 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
           </button>
         )}
+        {spare && (
+          <button
+            type="button"
+            className="quiz-swap"
+            onClick={swap}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13l-4-4M20 15H7l4 4" /></svg>
+            Otra pregunta
+          </button>
+        )}
         {contextHint && currentIndex === 0 && question.context && (
           <p className="quiz-context-hint" onClick={() => setContextHint(false)}>
             El contexto de cada pregunta, aquí
           </p>
         )}
       </div>
+
+      <SwapCoach ready={currentIndex > 0 && !!spare && !contextOpen} />
 
       {contextOpen && question.context && <div className="quiz-context-scrim" onClick={closeContext} aria-hidden="true" />}
       {contextOpen && question.context && (

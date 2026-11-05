@@ -25,6 +25,7 @@ import csv
 import hashlib
 import json
 import tomllib
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -43,8 +44,14 @@ CONFIANZA = {"documentada": "documented", "estimada": "estimated"}
 TIPOS = {"votacion": "vote", "programa": "program", "declaracion": "statement", "otro": "other"}
 VOTO = {"si": "yes", "no": "no", "abstencion": "abstain"}
 # Longitudes del test que puede elegir el usuario: el de N son las N primeras preguntas
-# de la selección. El ``level`` de una pregunta es el test más corto en que sale.
-NIVELES = (10, 30, 50)
+# de la selección. El corto es una pregunta por tema (la primera vuelta del round robin de
+# ``aqpv.select``), así que su longitud sale del número de temas; el largo, LARGO. El
+# ``level`` de una pregunta es el test más corto en que sale.
+LARGO = 50
+
+
+def niveles(n_temas: int) -> tuple[int, ...]:
+    return (n_temas, LARGO) if 0 < n_temas < LARGO else (LARGO,)
 
 
 def quiz_path(test: str) -> Path:
@@ -105,9 +112,9 @@ def load_seleccion(dir: Path, preguntas: dict[str, dict]) -> list[dict]:
     return [preguntas[q] for q in ids]
 
 
-def nivel(posicion: int) -> int:
+def nivel(posicion: int, cortes: tuple[int, ...]) -> int:
     """El test más corto en que sale la pregunta de esa posición (1 = la primera)."""
-    return next((n for n in NIVELES if posicion <= n), NIVELES[-1])
+    return next((n for n in cortes if posicion <= n), cortes[-1])
 
 
 def defectos_pregunta(question: dict) -> list[str]:
@@ -431,10 +438,16 @@ def build(
 
     result = Build(quiz={})
     citadas: set[str] = set()
-    if len(preguntas) > NIVELES[-1]:
-        result.problems.append(f"{len(preguntas)} preguntas: el test más largo es de {NIVELES[-1]}")
-    elif len(preguntas) < NIVELES[-1]:
-        result.warnings.append(f"{len(preguntas)} preguntas, no {NIVELES[-1]}")
+    if len(preguntas) > LARGO:
+        result.problems.append(f"{len(preguntas)} preguntas: el test más largo es de {LARGO}")
+    elif len(preguntas) < LARGO:
+        result.warnings.append(f"{len(preguntas)} preguntas, no {LARGO}")
+    cortes = niveles(len({q["tema"] for q in preguntas}))
+    corto = [q["tema"] for q in preguntas[: cortes[0]]]
+    if len(cortes) > 1 and len(set(corto)) < len(corto):
+        repetidos = sorted(t for t, n in Counter(corto).items() if n > 1)
+        result.problems.append(f"el test corto ({cortes[0]}) no tiene una pregunta por tema: "
+                               f"repite {', '.join(repetidos)}")  # fmt: skip
     questions = []
     mantenidas = _mantenidas(test, proposals)
     for posicion, q in enumerate(preguntas, 1):
@@ -471,7 +484,7 @@ def build(
         question = {
             "id": q["id"],
             "topic": temas[q["tema"]],
-            "level": nivel(posicion),
+            "level": nivel(posicion, cortes),
             "prompt": q["texto"],
         }
         if q.get("contexto"):
@@ -504,7 +517,7 @@ def build(
                 "id": test,
                 "title": meta["titulo"],
                 "description": meta["descripcion"],
-                "levels": list(NIVELES),
+                "levels": list(cortes),
             },
         },
         "scoring": {"minEffect": MIN_EFFECT, "maxEffect": MAX_EFFECT},
@@ -616,7 +629,8 @@ def run(version: str | None, tests: list[str] | None = None) -> int:
         path = quiz_path(test)
         path.write_text(dumps(b.quiz))
         qs = b.quiz["questions"]
-        por_nivel = ", ".join(f"{sum(q['level'] <= n for q in qs)} en el de {n}" for n in NIVELES)
+        cortes = b.quiz["metadata"]["test"]["levels"]
+        por_nivel = ", ".join(f"{sum(q['level'] <= n for q in qs)} en el de {n}" for n in cortes)
         print(f"{path.relative_to(REPO)}: {len(qs)} preguntas ({por_nivel}), "
               f"{len(b.quiz['parties'])} partidos")  # fmt: skip
     if paginas:

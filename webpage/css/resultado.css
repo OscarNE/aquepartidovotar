@@ -1,0 +1,351 @@
+/* The result (Quiz.tsx), the review of the answers (ResultReview.tsx), sharing, the
+   wall of colours and the review's first-time notes. */
+
+/* The result: the closest party as the headline (its colour, name and score), the ranking
+   below, one line per party with its bar, and the main key, Repetir, at --thumb-bottom
+   like on every page. With every party shown it grows and the page scrolls: a page to
+   read, not to answer. */
+.quiz-result {
+  position: relative; display: flex; flex-direction: column; width: 100%; max-width: calc(720px + 2 * var(--page-x)); margin: 0 auto;
+  min-height: calc(100svh - var(--notice-h) - var(--header-h));
+  padding: 28px var(--page-x) 0;
+}
+.quiz-result-eyebrow { margin: 0; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.quiz-result-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-top: 10px; }
+.quiz-result-head h1 {
+  min-width: 0; margin: 0; text-wrap: balance;
+  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 8vw, 48px); line-height: 1.08; letter-spacing: -.03em;
+}
+/* The party's colour opens the name, on its first line. */
+/* On a tie, each with its colour, kept whole, side by side, wrapping from the left edge. */
+.quiz-result-head h1:has(.quiz-result-winner + .quiz-result-winner) { display: flex; flex-wrap: wrap; column-gap: .5em; }
+.quiz-result-winner { white-space: nowrap; }
+.quiz-result-head .quiz-result-swatch { display: inline-block; width: .62em; height: .62em; margin-right: .28em; border-radius: 6px; vertical-align: -.02em; transform-origin: 50% 100%; }
+/* The winner's square hops twice, with a little squash on landing, and then stays still:
+   hopping on and on it read as a notification asking for attention (Antón). */
+@media (prefers-reduced-motion: no-preference) {
+  /* As soon as the headline is in: a hop, a breath (.2s) and the second, then still. */
+  .quiz-result-head .quiz-result-swatch { animation: winner-hop 2.2s cubic-bezier(.3, 0, .3, 1) calc(var(--after-wall) + .5s) 1; }
+}
+@keyframes winner-hop {
+  /* Two hops, each as long as before (.9s), .2s apart. */
+  0%, 41.4%, 50%, 91.4%, 100% { transform: none; }
+  4.7%, 54.7% { transform: scale(1.12, .86); }
+  14.2%, 64.2% { transform: translateY(-38%) scale(.94, 1.08); }
+  23.6%, 73.6% { transform: translateY(-46%) rotate(8deg); }
+  33.1%, 83.1% { transform: none; }
+  36.6%, 86.6% { transform: scale(1.1, .88); }
+  40.2%, 90.2% { transform: scale(.98, 1.03); }
+}
+.quiz-result-score { flex-shrink: 0; margin: 0; font-variant-numeric: tabular-nums; }
+.quiz-result-score strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 10vw, 56px); line-height: 1; }
+.quiz-result-meta { margin: 14px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 16px; text-align: center; }
+/* Lines that fill their column edge to edge (data-fit, fitWidth.ts): one line, measured. */
+[data-fit] { white-space: nowrap; }
+[data-fit] > * { display: inline-block; }
+.quiz-result-swatch { flex-shrink: 0; display: block; width: 12px; height: 12px; border-radius: 3px; }
+
+.quiz-ranking { display: grid; gap: 14px; margin: 24px 0 0; padding: 20px 0 0; border-top: 1.5px solid var(--line); list-style: none; }
+.quiz-ranking li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 10px; }
+.quiz-ranking-name { min-width: 0; overflow: hidden; font-size: 15px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.quiz-ranking b { font-size: 16px; font-variant-numeric: tabular-nums; }
+.quiz-ranking-bar { position: relative; grid-column: 1 / -1; display: block; height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--fg) 8%, var(--bg)); overflow: hidden; }
+/* From the middle (0, marked): to the right as far as it agrees, to the left as far as
+   not (calculateResults); it grows from there. */
+.quiz-ranking-bar i { position: absolute; top: 0; bottom: 0; left: 50%; border-radius: 0 4px 4px 0; transform-origin: left; }
+.quiz-ranking-bar[data-side="down"] i { right: 50%; left: auto; border-radius: 4px 0 0 4px; transform-origin: right; }
+.quiz-ranking-bar::after { content: ''; position: absolute; top: 0; bottom: 0; left: calc(50% - 1px); width: 2px; background: color-mix(in srgb, var(--fg) 30%, var(--bg)); }
+/* Under the bar of a party whose score rests on few of the answers (calculateResults). */
+.quiz-ranking-few { grid-column: 1 / -1; margin-top: -2px; color: var(--muted); font-size: 12px; }
+
+/* Parties by their initials, always, and their full name after them, quieter, where it
+   fits (PartyName.tsx: data-short where it would not). Never in the big headline. */
+.party-name { display: flex; align-items: baseline; gap: .45em; min-width: 0; max-width: 100%; overflow: hidden; white-space: nowrap; }
+.party-short { flex-shrink: 0; }
+.party-long { color: var(--muted); font-weight: 500; }
+.party-name[data-short] .party-long, .quiz-result-head .party-long { display: none; }
+.quiz-result-head .party-name { display: inline-flex; }
+/* The way to the rest: words and the arrow, like Otros tests. */
+.landing .quiz-result-more {
+  display: inline-flex; align-self: flex-start; align-items: center; gap: 6px; margin-top: 16px; padding: 4px 0;
+  font-size: 15px; font-weight: 700; -webkit-tap-highlight-color: transparent;
+}
+/* The links that lead on: their arrow slides on as they are pressed, held long enough to
+   be seen on a quick tap (data-pressed, usePressFeel in App.tsx). */
+.quiz-result-more:active .arrow, .quiz-result-more[data-pressed] .arrow,
+.quiz-why[data-pressed] .arrow, .quiz-review-sources a[data-pressed] .arrow { transform: translateX(8px); }
+@media (hover: hover) { .quiz-result-more:hover .arrow { transform: translateX(8px); } }
+.quiz-result-note { margin: 16px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.45; }
+
+/* The review of the answers (ResultReview.tsx): a question per line, opening to the
+   parties the answer moved, each opening to its sources. No cards: lines, like the
+   ranking. */
+/* A band of the other colour, edge to edge, like the landing's sections: the change of
+   section shows at a glance, and its top edge peeking in says there is more below. */
+.quiz-review {
+  /* The room of the landing's sections: --section-top above, as much as its bands below. */
+  margin-top: 36px; padding: var(--section-top) 0 clamp(64px, 10vw, 128px); background: var(--bg); color: var(--fg);
+  box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); scroll-margin-top: var(--header-h); /* under the header */
+}
+/* With the dark theme the test is on the lifted black already: the band, the deep one. */
+/* Dark theme, the result page: the darkest first (the result), the lighter black in the
+   middle (the review's band), then the footer's black: each part apart from the next. */
+.landing.quiz-page[data-theme="dark"] .quiz-stage:has(.quiz-result) { --bg: #000; --line: #333; }
+.landing.quiz-page[data-theme="dark"] .quiz-review.inverted { --bg: #161616; --line: #383838; }
+.landing.quiz-page[data-theme="dark"] .quiz-review-list { --bg: #000; --line: #333; background: var(--bg); border-color: var(--bg); } /* the questions' box the darkest again, inside the band, as the light theme's white one */
+/* With the light theme the footer under it is black: the band, the lifted black, apart. */
+.landing[data-theme="light"] .quiz-review.inverted { --bg: #161616; --line: #383838; }
+/* The hook to it, under sharing: words and an arrow pointing down, hopping now and then. */
+.landing .quiz-why {
+  display: inline-flex; align-self: center; align-items: center; gap: 8px; margin-top: -4px; padding: 6px 0;
+  font-size: 17px; font-weight: 750; -webkit-tap-highlight-color: transparent;
+}
+.quiz-why .arrow { rotate: 90deg; }
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-why .arrow { animation: why-hop 2.8s ease-in-out calc(var(--after-wall) + 1.6s) infinite; }
+}
+@keyframes why-hop { 0%, 30%, 100% { translate: 0 0; } 10% { translate: 0 6px; } 20% { translate: 0 -1px; } }
+/* Its title and lede in the type of the landing's «Informarse no debería ser
+   complicado.» (.test-sources-lede): the statement size in bold, the serif under it,
+   justified with hyphens. */
+.quiz-review h2, .quiz-review-lede {
+  font-family: Georgia, 'Times New Roman', serif; line-height: 1.15; letter-spacing: -.03em;
+  text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2;
+}
+.quiz-review h2 { margin: 0; font-size: var(--statement); font-weight: 700; scroll-margin-top: calc(var(--header-h) + var(--page-top)); }
+.quiz-review-lede { margin: .5em 0 0; font-size: clamp(24px, 3.6vw, 44px); }
+.quiz-review-list, .quiz-review-parties, .quiz-review-sources { margin: 0; padding: 0; list-style: none; }
+.quiz-review-list > li { border-top: 1px solid var(--line); }
+/* The search and its count on a tray of their own, well apart from the title, like the
+   keys' tray of the test page; then the questions in a framed box that scrolls. */
+.quiz-review-tools {
+  /* minmax(0, 1fr): the field never wider than the tray (an input has a width of its own). */
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: clamp(36px, 8vw, 56px); padding: 12px; border-radius: 20px;
+  background: color-mix(in srgb, var(--fg) 10%, var(--bg));
+}
+/* The search, a field like the site's keys; the count under it. */
+.quiz-review-search {
+  display: flex; align-items: center; gap: 10px; min-width: 0; height: 52px; padding: 0 14px; border: 1.5px solid var(--fg); border-radius: 12px;
+  background: var(--bg); cursor: text;
+}
+.quiz-review-search svg { flex-shrink: 0; width: 20px; height: 20px; fill: none; stroke: var(--muted); stroke-width: 2.2; stroke-linecap: round; }
+.quiz-review-search input {
+  flex: 1; width: 0; min-width: 0; height: 100%; border: 0; background: none; color: var(--fg); font: inherit; font-size: 16px; outline: none;
+}
+.quiz-review-search input::placeholder { color: var(--muted); }
+/* With the light theme the questions' box is a white page inside the black band: long
+   reading (the quotes) in black on white; the band keeps them apart. Dark theme: as is. */
+.landing[data-theme="light"] .quiz-review-list {
+  --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4;
+  background: var(--bg); color: var(--fg); border-color: var(--bg);
+}
+/* With the light theme the field is white on the black band, its text black (the page's
+   colours, not the band's); with the dark one it stays dark: no white there. */
+.landing[data-theme="light"] .quiz-review-search { background: #fff; border-color: #fff; }
+.landing[data-theme="light"] .quiz-review-search input { color: #000; }
+.landing[data-theme="light"] .quiz-review-search input::placeholder { color: #626262; }
+.landing[data-theme="light"] .quiz-review-search svg { stroke: #626262; }
+.quiz-review-search:focus-within { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--fg); }
+.quiz-review-count { margin: 0 4px; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+/* A key per party: only the answers that moved it. Down, filled. */
+.quiz-review-filter { display: flex; flex-wrap: wrap; gap: 6px; }
+.landing .quiz-review-filter button {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 4px 11px;
+  border: 1.5px solid color-mix(in srgb, var(--fg) 35%, var(--bg)); border-radius: 999px; background: none;
+  color: var(--fg); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.quiz-review-filter i { width: 10px; height: 10px; border-radius: 2px; }
+.landing .quiz-review-filter button[aria-pressed="true"] { border-color: var(--fg); background: var(--fg); color: var(--bg); }
+@media (hover: hover) { .landing .quiz-review-filter button:hover { border-color: var(--fg); } }
+.quiz-review-filter button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+/* The questions' own scroll box: most of the screen, clean edges. */
+.quiz-review-list {
+  max-height: 72svh; margin-top: 16px; padding: 0 16px; overflow-y: auto; overscroll-behavior: contain;
+  border: 1.5px solid var(--line); border-radius: 20px; scrollbar-color: var(--muted) transparent; scrollbar-width: thin; scrollbar-gutter: stable;
+}
+.quiz-review-list > li:first-child { border-top: 0; }
+.quiz-review-list > li > details > summary { display: grid; justify-items: start; gap: 8px; padding: 20px 0; cursor: auto; list-style: none; -webkit-tap-highlight-color: transparent; user-select: text; }
+.quiz-review-open { cursor: pointer; }
+.quiz-review summary::-webkit-details-marker { display: none; }
+.quiz-review-number { font-family: Georgia, 'Times New Roman', serif; font-size: 30px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.quiz-review-list summary > strong { font-size: 17px; line-height: 1.35; }
+.quiz-review-answer { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.4; }
+.quiz-review-answer b { color: var(--fg); }
+/* Its tray: a long, low rounded bar in a very light grey; the key at its left, over the
+   parties' keys (the same inset as their rows), its bottom (and shadow) on the bar's,
+   standing out of it above. On the left, the thumb's side and the eye's start. */
+.quiz-review-tray {
+  display: flex; justify-content: flex-start; padding-inline: 14px; align-items: flex-start; justify-self: stretch; height: 34px; margin: 14px 0 4px; border-radius: 12px;
+  background: color-mix(in srgb, var(--fg) 6%, var(--bg));
+}
+/* The key that opens it: like the test's + key, bigger; − once open. */
+.quiz-review-open {
+  display: grid; place-items: center; width: 44px; height: 36px; border: 1.5px solid var(--fg); border-radius: 10px; background: var(--bg);
+  box-shadow: 0 3px 0 var(--fg); transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+}
+.quiz-review-tray .quiz-review-open { flex-shrink: 0; margin-top: calc(34px - 36px - 3px); } /* bar − key − its 3px shadow: the shadow ends on the bar's bottom edge, the key stands out above */
+.quiz-review-open svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; transition: rotate .25s ease; }
+.quiz-review details[open] > summary .quiz-review-open .vertical { display: none; }
+.quiz-review-open:active { transform: translateY(3px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; }
+/* Each party's way to its sources: a small key, like the question's, its + turning −, at
+   the row's left edge, under the question's key. */
+.quiz-review-parties summary::after {
+  content: '+'; position: absolute; top: 50%; left: 8px; /* centred under the question's key: (44 − 28) / 2 */ display: grid; place-items: center; width: 28px; height: 24px; margin-top: -13px;
+  border: 1.5px solid var(--fg); border-radius: 7px; background: var(--bg); box-shadow: 0 2px 0 var(--fg);
+  color: var(--fg); font-size: 16px; font-weight: 700; line-height: 1;
+  transition: translate 200ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 200ms cubic-bezier(.3, 1.8, .5, 1);
+}
+.quiz-review-parties summary:active::after { translate: 0 2px; box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; }
+.quiz-review-parties details[open] > summary::after { content: '−'; }
+.quiz-review-none { margin: 0 0 14px; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; }
+.quiz-review-parties { margin: 0 0 20px; }
+/* Open, the grey bar unfolds downwards: the summary's bottom room goes, the bar loses its
+   bottom corners, and the parties (or the note) continue it in its grey, rounded below,
+   revealed from the top down. */
+.quiz-review-list > li > details[open] > summary { padding-bottom: 0; }
+.quiz-review-list > li > details[open] .quiz-review-tray { margin-bottom: 0; border-radius: 12px 12px 0 0; }
+.quiz-review-list > li > details > .quiz-review-parties, .quiz-review-list > li > details > .quiz-review-none {
+  margin: 0 0 20px; padding: 2px 14px 8px; border-radius: 0 0 12px 12px; background: color-mix(in srgb, var(--fg) 6%, var(--bg));
+  /* On the grey, the light grey of labels is darker, so it still reads. */
+  --muted: color-mix(in srgb, var(--fg) 66%, var(--bg));
+}
+/* The sources: the label in the reading ink, the quote in full ink. */
+.quiz-review-sources small { color: color-mix(in srgb, var(--fg) 80%, var(--bg)); }
+.quiz-review-sources blockquote { color: var(--fg); }
+.quiz-review-list > li > details > .quiz-review-none { padding: 12px 14px 14px; }
+.quiz-review-list > li > details > .quiz-review-parties > li:first-child { border-top: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-review-list > li > details[open] > .quiz-review-parties, .quiz-review-list > li > details[open] > .quiz-review-none {
+    animation: tray-unfold .32s cubic-bezier(.2, .7, .2, 1) both;
+  }
+}
+@keyframes tray-unfold { from { clip-path: inset(0 0 100% 0 round 0 0 12px 12px); } to { clip-path: inset(0 0 0 0 round 0 0 12px 12px); } }
+.quiz-review-parties > li { border-top: 1px solid var(--line); }
+.quiz-review-parties summary, .quiz-review-row { position: relative; display: grid; grid-template-columns: 12px 1fr auto auto; align-items: center; gap: 10px; min-height: 46px; padding-left: 48px; } /* rows without a key keep its room: the colours stay in a column */
+.quiz-review-parties summary { cursor: pointer; list-style: none; }
+.quiz-review-parties i { width: 12px; height: 12px; border-radius: 3px; }
+.quiz-review-party { min-width: 0; font-size: 15px; font-weight: 700; } /* min-width: its name can be measured and cut, never push the score out */
+.quiz-review-parties em { color: var(--muted); font-size: 13px; font-style: normal; }
+.quiz-review-parties b { grid-column: 4; min-width: 2.2em; text-align: right; font-size: 15px; font-variant-numeric: tabular-nums; } /* the last column, «estimada» or not: the scores line up */
+.quiz-review-parties b.down { color: var(--muted); }
+.quiz-review-sources { display: grid; gap: 22px; padding: 10px 0 18px 22px; }
+.quiz-review-sources li { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
+.quiz-review-sources small { font-size: 13px; }
+.quiz-review-sources blockquote { margin: 2px 0; padding-left: 10px; border-left: 2px solid var(--line); font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+/* «Ver el original»: room around it, a target for the thumb, and the arrow sliding on
+   as it is pressed, like the site's other links that lead on. */
+.quiz-review-sources a {
+  display: inline-flex; align-items: center; justify-self: start; gap: 8px; margin-top: 6px; padding: 8px 0; min-height: 40px;
+  color: var(--fg); font-weight: 700; -webkit-tap-highlight-color: transparent;
+}
+.quiz-review-sources a:active .arrow { transform: translateX(8px); }
+@media (hover: hover) { .quiz-review-sources a:hover .arrow { transform: translateX(8px); } }
+.quiz-review-note { margin: 28px 0 0; padding-inline: 18px; /* in line with the text in the box above */ color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.45; }
+/* Sharing (ShareResult.tsx): the main key, then the other ways in a row of small chips. */
+.quiz-share { display: grid; justify-items: center; gap: 12px; margin-top: 30px; }
+/* The disclaimer, in the place of the old big share key, above the keys. */
+.quiz-share .quiz-result-note { justify-self: stretch; margin: 0 0 4px; font-size: 13px; } /* small print: the floor for supporting text */
+.quiz-share-links { display: flex; justify-content: center; gap: 12px; width: 100%; max-width: 360px; margin: 6px 0 0; padding: 0; list-style: none; }
+.quiz-share-links a, .landing .quiz-share-links button {
+  display: grid; justify-items: center; gap: 6px; width: 100%; padding: 0; color: var(--muted); font-size: 13px; font-weight: 600;
+  line-height: 1.2; text-align: center; text-decoration: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+}
+/* The key: like the arrows, smaller, the icon in ink. */
+.quiz-share-key {
+  display: grid; place-items: center; width: 48px; height: 44px; border: 1.5px solid var(--fg); border-radius: 12px; color: var(--fg);
+  background: var(--bg); box-shadow: 0 3px 0 var(--fg);
+  transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+}
+.landing.quiz-page[data-theme="dark"] .quiz-share-key { background: #000; }
+.quiz-share-links :active > .quiz-share-key, .quiz-share-links [data-pressed] > .quiz-share-key {
+  transform: translateY(3px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; transition-timing-function: ease-out;
+}
+.quiz-share-key svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.quiz-share-key svg .fill { fill: currentColor; stroke: none; }
+.quiz-share-note { min-height: 1.3em; margin: 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; font-weight: 600; }
+/* The last keys, at the foot of the review's band: two keys side by side, like the site's,
+   in the band's colours. Nothing between the band and the footer. */
+.quiz-result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 440px; margin: 56px auto 0; padding-inline: 0; }
+/* The rolling cubes at the very end of the band, edge to edge, with room above them. */
+/* Their edges in the band's own black (--cube-body), not another. */
+.quiz-review .rolling-cubes { --cube-body: var(--bg); margin: clamp(140px, 26vw, 220px) calc(-1 * var(--page-x)) 0; }
+.landing .quiz-result-actions .start-test-link { width: 100%; padding-inline: 10px; border: 1.5px solid var(--fg); background: var(--bg); color: var(--fg); font-weight: 750; }
+/* With the light theme, white keys, black words, on the dark band; their key side grey (a
+   white shadow would merge with them), as the site's filled keys do. Dark theme: as is. */
+.landing[data-theme="light"] .quiz-result-actions .start-test-link { border-color: #fff; background: #fff; color: #000; box-shadow: 0 4px 0 #8a8a8a; }
+.landing[data-theme="light"] .quiz-result-actions .start-test-link:is(:active, [data-pressed]) { box-shadow: 0 0 0 #8a8a8a; }
+/* With the dark theme the band is the deep black: the keys a lifted grey on it, apart. */
+.landing[data-theme="dark"] .quiz-result-actions .start-test-link { background: #262626; }
+/* Dark theme, the result page: a dark key is always the other black from what it stands
+   on: the share keys (on the result's #000) in #161616, the last two keys (on the band's
+   #161616) in #000, the review's keys (in the questions' #000 box) in #161616. */
+.landing.quiz-page[data-theme="dark"] .quiz-stage:has(.quiz-result) .quiz-share-key { background: #161616; }
+.landing.quiz-page[data-theme="dark"] .quiz-result-actions .start-test-link { background: #000; }
+.landing.quiz-page[data-theme="dark"] .quiz-review-list .quiz-review-open,
+.landing.quiz-page[data-theme="dark"] .quiz-review-list .quiz-review-parties summary::after { background: #161616; }
+/* Under the last keys, apart from them: a line, «¿Te ha sido útil?», and the coffee's key. */
+.quiz-review-coffee { display: grid; justify-items: center; gap: 12px; margin: 40px 0 0; text-align: center; }
+.quiz-review-coffee p { margin: 0; color: var(--muted); font-size: 15px; }
+/* The coffee by the note: ordenador's (its block); elsewhere the box steps aside. */
+.quiz-review-aside { display: contents; }
+.quiz-review-aside-coffee { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-result-eyebrow, .quiz-result-head, .quiz-result-meta { animation: landing-in .6s cubic-bezier(.2, .6, .2, 1) var(--after-wall) both; }
+  .quiz-result-head { animation-delay: calc(var(--after-wall) + .08s); }
+  .quiz-result-meta { animation-delay: calc(var(--after-wall) + .16s); }
+  .quiz-ranking li { animation: landing-in .5s cubic-bezier(.2, .6, .2, 1) calc(var(--after-wall) + .3s + var(--i) * .08s) both; }
+  .quiz-ranking-bar i { animation: result-bar .8s cubic-bezier(.2, .7, .2, 1) calc(var(--after-wall) + .4s + var(--i) * .08s) both; }
+  /* The parties unfolded with «Ver los N partidos» (from the sixth on) come in as it is
+     pressed, sliding down a little from under the ones above, a short cascade, their bars
+     right behind: not the first screen's wait. The list opens with them (Quiz.tsx). */
+  .quiz-ranking li:nth-child(n + 6) { animation: rank-unfold .45s cubic-bezier(.25, .8, .25, 1) calc((var(--i) - 5) * .06s) both; }
+  .quiz-ranking li:nth-child(n + 6) .quiz-ranking-bar i { animation-delay: calc(.15s + (var(--i) - 5) * .06s); }
+}
+@keyframes result-bar { from { transform: scaleX(0); } }
+@keyframes rank-unfold { from { opacity: 0; transform: translateY(-10px); } }
+/* The wall of party colours over the result (ResultWall.tsx, drawn on a canvas,
+   each tile the page's colour with a rounded square inside): coming from the
+   end screen it bursts out of the present's squares first; then it crumbles corner to
+   corner, each square shrinking, turning and dropping away. The result's own entrance
+   starts as it goes (--after-wall, later after the present). */
+.quiz-result { --after-wall: 0s; }
+@media (prefers-reduced-motion: no-preference) { .quiz-result { --after-wall: .35s; } }
+.result-wall {
+  position: fixed; inset: calc(var(--notice-h) + var(--header-h)) 0 0; z-index: 4; display: block;
+  width: 100%; height: calc(100% - var(--notice-h) - var(--header-h)); pointer-events: none;
+}
+/* While the present opens, the rest of the end screen (and the progress) fades away:
+   only the present is left to burst. */
+.quiz-end > :not(.gather) { transition: opacity .2s ease-in; }
+.quiz-end:has(.gather[data-opening]) > :not(.gather), .quiz-page:has(.gather[data-opening]) .quiz-progress { opacity: 0; animation: none; }
+
+
+/* Justified with hyphens, the site's way with running text: the result's review and note,
+   and the topic pages' questions, answers and sources (the method page's paragraphs
+   already are). */
+.quiz-review-list summary > strong, .quiz-review-answer, .quiz-review-sources li, .quiz-review-note, .quiz-result-note, .method .topic-note {
+  text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2;
+}
+
+/* The first-time notes (ReviewCoach.tsx, SwapCoach.tsx): the screen dimmed but for the key
+   (a hole made of a huge shadow), the note next to it, its arrow on the key. */
+.coach { position: fixed; inset: 0; z-index: 8; pointer-events: none; }
+.coach-spot {
+  /* No transition: it follows its key frame by frame as things scroll (a transition
+     lagged behind and bounced). */
+  position: fixed; border-radius: 14px; box-shadow: 0 0 0 100vmax rgb(0 0 0 / .62);
+}
+.coach-note {
+  position: fixed; margin: 0; padding: 12px 16px; border-radius: 12px; background: #fff; color: #000;
+  font-size: 15px; font-weight: 600; line-height: 1.4; text-align: center; box-shadow: 0 6px 0 rgb(0 0 0 / .25);
+}
+.coach-note::before {
+  content: ''; position: absolute; top: -6px; left: calc(var(--arrow) - 6px); width: 12px; height: 12px;
+  background: inherit; rotate: 45deg; border-radius: 2px;
+}
+.coach-note[data-above]::before { top: auto; bottom: -6px; }
+/* No white with the dark theme: the lifted grey, a light edge. */
+.landing[data-theme="dark"] .coach-note { background: #2a2a2a; color: #fff; outline: 1.5px solid #555; }
+@media (prefers-reduced-motion: no-preference) { .coach-note { animation: end-in .35s cubic-bezier(.2, .6, .2, 1) both; } }

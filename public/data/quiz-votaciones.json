@@ -8,8 +8,7 @@
       "title": "Según lo que han votado",
       "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
       "levels": [
-        10,
-        30,
+        20,
         50
       ]
     }
@@ -94,7 +93,7 @@
     {
       "id": "vivienda-ocupacion-desalojo",
       "topic": "Vivienda",
-      "level": 10,
+      "level": 20,
       "prompt": "Cuando una vivienda es ocupada sin permiso del propietario, ¿qué debería hacer la ley?",
       "context": "Las posturas difieren en si hace falta una nueva ley y en si esta debe fijar un plazo muy corto para recuperar la vivienda.",
       "answers": [
@@ -431,7 +430,7 @@
     {
       "id": "economia-rebaja-iva-alimentos",
       "topic": "Economía y fiscalidad",
-      "level": 10,
+      "level": 20,
       "prompt": "Ante la evolución de los precios de los alimentos, ¿qué actuación pública, si alguna, te parece más adecuada?",
       "context": "En el Congreso se han votado distintas propuestas sobre los precios de los alimentos: rebajar el IVA de los alimentos básicos, o que el sector público intervenga en la distribución limitando los márgenes de las grandes distribuidoras o creando un supermercado público. También hay posiciones que no apoyan ninguna de ellas.",
       "answers": [
@@ -904,7 +903,7 @@
     {
       "id": "pensiones-compatibilidad-trabajo",
       "topic": "Pensiones y Seguridad Social",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Se debería facilitar que una persona jubilada cobre su pensión y siga trabajando a la vez?",
       "context": "Permitirlo ayuda a quien quiere seguir trabajando y aporta cotizaciones al sistema. A cambio, hay quien piensa que la pensión debe ser para quien ya ha dejado de trabajar.",
       "answers": [
@@ -1263,7 +1262,7 @@
     {
       "id": "defensa-otan-permanencia",
       "topic": "Defensa",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué postura debería tener España respecto a la OTAN?",
       "context": "La pertenencia a la alianza implica compromisos de defensa conjunta y de inversión militar.",
       "answers": [
@@ -1732,7 +1731,7 @@
     {
       "id": "inmigracion-regularizacion-irregulares",
       "topic": "Inmigración",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con las personas extranjeras que están en España en situación irregular?",
       "context": "En la legislatura el Congreso ha votado propuestas distintas sobre este asunto: un proceso extraordinario de residencia, restricciones a la regularización por arraigo y la petición de ejecutar más retornos y expulsiones.",
       "answers": [
@@ -2421,7 +2420,7 @@
     {
       "id": "medio_ambiente-energia-publica",
       "topic": "Medio ambiente y energía",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué intervención, si alguna, debería tener el Estado en la generación de electricidad?",
       "context": "En el Congreso se han votado propuestas sobre el papel del Estado en la generación eléctrica, desde crear una empresa pública hasta limitar los dividendos de las generadoras o no cambiar el modelo actual.",
       "answers": [
@@ -2889,7 +2888,7 @@
     {
       "id": "ue_exterior-israel-medidas",
       "topic": "UE y política exterior",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué medidas, si alguna, debería adoptar España respecto a Israel por su ofensiva militar en Gaza y Cisjordania?",
       "context": "En 2024 y 2025 el Congreso votó varias propuestas sobre las relaciones de España con Israel: suspender la venta de armas, promover sanciones en la Unión Europea, prohibir todo el comercio de material militar y de bienes de uso civil y militar, y suspender las relaciones diplomáticas.",
       "answers": [
@@ -3528,7 +3527,7 @@
     {
       "id": "trabajo-jornada-maxima",
       "topic": "Trabajo",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con la duración máxima de la jornada laboral semanal?",
       "context": "El Congreso ha votado varias iniciativas sobre la jornada máxima legal, entre ellas una ley para fijarla en 35 horas semanales y un proyecto de ley que la reducía y regulaba el registro de jornada y la desconexión. Unos grupos defienden fijar el límite por ley; otros votaron en contra de esas iniciativas.",
       "answers": [
@@ -4013,7 +4012,7 @@
     {
       "id": "institucional-responsabilidad-gobierno-corrupcion",
       "topic": "Instituciones y democracia",
-      "level": 10,
+      "level": 20,
       "prompt": "Cuando hay investigaciones judiciales sobre presunta corrupción que afectan a cargos o personas vinculadas a un Gobierno, ¿qué consecuencias políticas, si las hay, debería asumir ese Gobierno?",
       "context": "En el Congreso se votaron mociones que pedían al Gobierno o a su presidente asumir responsabilidades políticas, dimitir o plantear una cuestión de confianza. Los grupos discrepan sobre cuándo y de qué forma deben exigirse esas responsabilidades, y si deben esperar a decisiones judiciales.",
       "answers": [
@@ -4380,7 +4379,7 @@
     {
       "id": "seguridad_justicia-multirreincidencia",
       "topic": "Seguridad y justicia",
-      "level": 10,
+      "level": 20,
       "prompt": "¿Debería la ley castigar con más dureza a quienes cometen de forma reiterada delitos como hurtos o estafas?",
       "context": "En España se debate si repetir delitos de menor gravedad debe tener penas más duras. Quienes defienden cambiar la ley creen que la reiteración merece una respuesta más firme. Quienes se oponen creen que las penas actuales son suficientes.",
       "answers": [
@@ -4681,7 +4680,7 @@
     {
       "id": "educacion-educacion-afectivo-sexual",
       "topic": "Educación",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué papel debería tener la educación afectivo-sexual en los colegios e institutos?",
       "context": "Se debate si las administraciones deben garantizar esta formación a todo el alumnado, impulsarla dejando margen a cada comunidad o centro, o no promoverla y dejar que decidan las familias.",
       "answers": [
@@ -5047,7 +5046,7 @@
     {
       "id": "territorial-inversion-estatal-modelo",
       "topic": "Modelo territorial",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Cómo debería decidir el Estado sus inversiones en infraestructuras en cada comunidad autónoma, por ejemplo en ferrocarril o carreteras?",
       "context": "Las inversiones estatales en infraestructuras pueden repartirse con un mismo criterio para todo el territorio o decidirse con acuerdos específicos con cada gobierno autonómico. En el Congreso se han votado, por ejemplo, la creación de un consorcio de inversiones entre el Estado y la Generalitat de Cataluña y una moción para atender las reclamaciones de infraestructuras del Gobierno de Castilla y León.",
       "answers": [
@@ -5544,7 +5543,7 @@
     {
       "id": "rural-modelo-explotaciones",
       "topic": "Mundo rural y agricultura",
-      "level": 30,
+      "level": 20,
       "prompt": "¿A qué tipo de explotaciones agrarias debería dirigir el Estado de forma preferente sus ayudas públicas?",
       "context": "Los fondos públicos para el campo son limitados y pueden repartirse con criterios distintos, por ejemplo según el tamaño de la explotación o su modelo de propiedad.",
       "answers": [
@@ -5953,7 +5952,7 @@
     {
       "id": "igualdad-paridad-ley",
       "topic": "Igualdad y feminismo",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Debería la ley obligar a que haya una presencia equilibrada de mujeres y hombres en listas electorales, gobiernos y órganos de dirección?",
       "context": "Una norma de paridad fija porcentajes mínimos para cada sexo en ciertos órganos. A favor se dice que corrige la infrarrepresentación de las mujeres; en contra, que limita la libertad de cada organización para elegir a sus miembros.",
       "answers": [
@@ -6494,7 +6493,7 @@
     {
       "id": "bioetica-instrucciones-previas",
       "topic": "Bioética",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Debería regularse con una nueva ley el derecho a dejar por escrito qué atención sanitaria quieres recibir si un día no puedes decidir por ti mismo?",
       "context": "Son las llamadas instrucciones previas o testamento vital. Una ley estatal podría unificar y reforzar este derecho; quienes se oponen consideran que no hace falta una nueva ley o que invade competencias autonómicas.",
       "answers": [
@@ -6821,7 +6820,7 @@
     {
       "id": "social-natalidad-educacion-infantil",
       "topic": "Servicios sociales",
-      "level": 30,
+      "level": 20,
       "prompt": "Si el Estado tuviera que elegir una sola medida para apoyar a las familias con hijos pequeños, ¿cuál debería ser?",
       "context": "El Congreso votó tres tipos de medidas distintas: una prestación económica por hijo, la gratuidad de la educación infantil de 0 a 3 años y la fijación de ratios máximas de alumnos por aula en esa etapa.",
       "answers": [
@@ -7183,7 +7182,7 @@
     {
       "id": "tecnologia_cultura-menores-verificacion-edad",
       "topic": "Tecnología y cultura",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Cómo debería controlarse el acceso de los menores a contenidos en Internet?",
       "context": "En junio de 2024 el Congreso votó por separado dos cuestiones: exigir procedimientos de verificación de edad y promover la colaboración con grandes empresas tecnológicas para controlar el acceso de menores. Hay quien destaca la protección de los menores y quien destaca la privacidad y el tratamiento de datos personales.",
       "answers": [
@@ -7540,7 +7539,7 @@
     {
       "id": "memoria-23f-desclasificacion",
       "topic": "Memoria histórica",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué debería hacer el Gobierno con la documentación oficial que conserva sobre el golpe de Estado del 23 de febrero de 1981?",
       "context": "Parte de esa documentación sigue sin ser pública. Hay quien defiende que su publicación aporta conocimiento histórico y quien señala que puede afectar a la seguridad o a datos personales.",
       "answers": [
@@ -7964,7 +7963,7 @@
     {
       "id": "lgtbi-estrategia-victimas-pseudoterapias",
       "topic": "Derechos LGTBI",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué debería hacer el Estado ante las llamadas terapias de conversión, dirigidas a cambiar la orientación sexual o la identidad de género de una persona?",
       "context": "El Congreso votó una reforma del Código Penal sobre estas prácticas y, aparte, una moción que pedía al Gobierno una estrategia estatal con prevención, asistencia y reparación a las víctimas, protocolos, control de entidades con fondos públicos y prohibición de su promoción.",
       "answers": [
@@ -8492,7 +8491,7 @@
     {
       "id": "sanidad-atencion-extranjeros-sin-residencia",
       "topic": "Sanidad",
-      "level": 30,
+      "level": 20,
       "prompt": "¿Qué debería hacerse con el real decreto que regula la atención sanitaria con fondos públicos a las personas extranjeras sin residencia legal en España?",
       "context": "Un real decreto de marzo de 2026 regula cómo se reconoce la atención sanitaria con cargo a fondos públicos a las personas extranjeras que están en España sin residencia legal. El Congreso votó dos iniciativas que pedían derogarlo.",
       "answers": [
@@ -8786,7 +8785,7 @@
     {
       "id": "vivienda-regulacion-alquiler",
       "topic": "Vivienda",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Hasta dónde debería intervenir la ley en los precios y las condiciones de los alquileres?",
       "context": "Más regulación protege más al inquilino frente a subidas y a contratos cortos. Pero puede hacer que algunos propietarios dejen de alquilar o se pasen a otras modalidades.",
       "answers": [
@@ -9345,7 +9344,7 @@
     {
       "id": "economia-empresa-publica-supermercado",
       "topic": "Economía y fiscalidad",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué debería hacer el Estado ante los precios de la energía: limitar los precios, gravar los beneficios extraordinarios de las grandes energéticas, ambas cosas o ninguna?",
       "context": "En septiembre de 2026 el Congreso votó dos propuestas: crear mecanismos para intervenir y limitar los precios de los carburantes y la electricidad, y crear un impuesto permanente sobre los beneficios extraordinarios de las grandes empresas energéticas y petroleras. Ninguna de las dos salió adelante.",
       "answers": [
@@ -9778,7 +9777,7 @@
     {
       "id": "ue_exterior-ucrania-gasto-militar",
       "topic": "UE y política exterior",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Debería España enviar ayuda militar a Ucrania?",
       "context": "Desde la invasión rusa de Ucrania, los países de la UE y la OTAN discuten cuánta ayuda militar enviar al Gobierno ucraniano. Unos la consideran necesaria para la defensa de Ucrania y para cumplir con los aliados. Otros prefieren limitar el apoyo a la ayuda humanitaria y diplomática por el riesgo de escalada y por su coste.",
       "answers": [
@@ -10243,7 +10242,7 @@
     {
       "id": "pensiones-policia-guardia-civil-jubilacion",
       "topic": "Pensiones y Seguridad Social",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Deberían poder jubilarse antes los policías nacionales y los guardias civiles por el riesgo de su trabajo?",
       "context": "Si se reconoce como profesión de riesgo, podrían jubilarse antes de la edad ordinaria, igual que otros colectivos con trabajos peligrosos. Esto tiene un coste para el sistema de pensiones.",
       "answers": [
@@ -10600,7 +10599,7 @@
     {
       "id": "inmigracion-expulsiones-retornos",
       "topic": "Inmigración",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué peso deberían tener las expulsiones de extranjeros sin permiso para quedarse en España?",
       "context": "Acelerar las expulsiones exige más medios y acuerdos con los países de origen, a los que se podría presionar con medidas diplomáticas o económicas. Darles menos prioridad pone el foco en otras vías, como la integración.",
       "answers": [
@@ -11292,7 +11291,7 @@
     {
       "id": "institucional-oficina-anticorrupcion-lobbies",
       "topic": "Instituciones y democracia",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Debería el Estado crear nuevos organismos y normas para prevenir la corrupción y controlar la actividad de los grupos de presión (lobbies)?",
       "context": "Se han planteado una Oficina de prevención de la corrupción y un registro con reglas de transparencia para quienes intentan influir en las decisiones públicas. Hay quien lo ve como una garantía necesaria y quien lo ve como más burocracia o como una medida insuficiente o mal planteada.",
       "answers": [
@@ -11964,7 +11963,7 @@
     {
       "id": "medio_ambiente-nuclear-futuro",
       "topic": "Medio ambiente y energía",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué debería hacer España con el calendario de cierre de sus centrales nucleares?",
       "context": "España tiene un calendario previsto para el cierre de sus centrales nucleares. Quienes defienden mantenerlo señalan cuestiones como los residuos, la seguridad y el impulso a otras fuentes de energía; quienes defienden retrasarlo o revertirlo apuntan a la estabilidad del suministro y a la descarbonización. ¿Qué postura se acerca más a la tuya?",
       "answers": [
@@ -12543,7 +12542,7 @@
     {
       "id": "defensa-gasto-militar",
       "topic": "Defensa",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué debería ocurrir con el nivel de gasto en defensa de España en los próximos años?",
       "context": "El gasto en defensa financia a las Fuerzas Armadas y su material. Modificar su nivel afecta al reparto del resto del presupuesto público. En el Congreso se han votado propuestas para reducirlo, para mantenerlo y para aumentarlo, con distintos criterios.",
       "answers": [
@@ -13287,7 +13286,7 @@
     {
       "id": "seguridad_justicia-prision-permanente-revisable",
       "topic": "Seguridad y justicia",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué postura defiendes sobre la prisión permanente revisable y su posible aplicación a más delitos?",
       "context": "La prisión permanente revisable es una pena de cárcel sin una duración máxima fijada de antemano, cuya continuidad se revisa tras un período mínimo de cumplimiento. El Congreso votó si admitir a trámite una propuesta para aplicarla en más supuestos de los actuales.",
       "answers": [
@@ -13614,7 +13613,7 @@
     {
       "id": "educacion-libros-material",
       "topic": "Educación",
-      "level": 30,
+      "level": 50,
       "prompt": "¿Qué papel debería tener el Estado en la financiación de libros de texto y material escolar?",
       "context": "En el Congreso se han votado propuestas distintas: ampliar la dotación que el Estado transfiere a las comunidades autónomas o crear un plan estatal de gratuidad.",
       "answers": [

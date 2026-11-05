@@ -1,0 +1,163 @@
+/* What every page and screen shares: the palette and its themes, the controls, the
+   menu, the links that lead on. The parts of the site in their own files; each
+   viewport's own rules in its file, after them (landing.css, the order). */
+
+/* The landing: black or white, and the only colour is the parties'.
+   Type floor, on every page: text to be read at least 15px; labels and supporting data
+   (eyebrows, chips, source labels, «estimada») at least 13px.
+   Ink: text to be read in the ink at 80 % (color-mix with the background), never the
+   light grey of --muted, which is for labels and supporting data only. */
+/* .inverted takes the other theme's palette with the light theme. With the dark one it
+   stays dark, never white: another black, a little lifted, sets it apart. */
+.landing, .landing[data-theme="light"] .inverted { --bg: #000; --fg: #fff; --muted: #9a9a9a; --line: #333; --cube-body: #0a0a0a; }
+.landing[data-theme="light"] { --bg: #fff; --fg: #000; --muted: #626262; --line: #d4d4d4; --cube-body: #fff; }
+/* With the dark theme the page is the lifted black, and the bands and the footer the deep
+   one, as the footer always is: each dark section apart from the page. */
+.landing[data-theme="dark"] { --bg: #161616; --line: #383838; --cube-body: #161616; }
+.landing[data-theme="dark"] .inverted { --bg: #000; --fg: #fff; --muted: #a3a3a3; --line: #333; --cube-body: #000; }
+.landing {
+  min-height: 100vh; min-height: 100dvh;
+  display: grid; grid-template-rows: auto 1fr auto;
+  color: var(--fg); background: var(--bg);
+  font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  transition: background .4s, color .4s;
+}
+/* The scrollbar's room always kept: pages with and without one line up (the header doesn't shift). */
+html { scrollbar-gutter: stable; }
+/* Set before the first paint (index.html), so the dark theme never flashes white. */
+html[data-theme="dark"] { background: #161616; color-scheme: dark; }
+.landing ::selection { color: var(--bg); background: var(--fg); }
+.landing button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.landing button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+
+.landing-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px var(--page-x); font-size: 15px; }
+.theme-toggle { text-decoration: none; }
+
+.landing-main { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 4vw; padding: 0 var(--page-x); }
+.landing-title { margin: 0 0 22px; font-size: clamp(32px, min(4.5vw, 7vh), 72px); line-height: .95; letter-spacing: -.045em; font-weight: 700; }
+
+
+
+.cube-figure { --s: 72px; display: grid; justify-items: center; gap: 48px; margin: 0; }
+.cube-scene { width: calc(var(--s) * 5); height: calc(var(--s) * 5); display: grid; place-items: center; perspective: calc(var(--s) * 18); cursor: grab; touch-action: pan-y; } /* dragged round (Cube.tsx); on a touch screen, up and down still scroll the page */
+.cube-scene:active { cursor: grabbing; }
+.cube, .cubie { position: absolute; transform-style: preserve-3d; }
+.face { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2); padding: calc(var(--s) * .12); background: var(--cube-body); backface-visibility: hidden; }
+.face i { display: block; width: 100%; height: 100%; border-radius: calc(var(--s) * .08); }
+
+@media (max-width: 1000px) {
+  .cube-figure { --s: 56px; }
+}
+
+@media (max-width: 820px) {
+  .landing-main { grid-template-columns: 1fr; gap: 0; }
+  /* The scene is 5 × --s: never wider than the column nor taller than the screen allows. */
+  .cube-figure { --s: min(48px, (100vw - 2 * var(--page-x)) / 5, 6.5dvh); order: -1; gap: 20px; padding-top: 8px; }
+}
+
+/* The small cube uses white seams on both backgrounds. */
+.landing { grid-template-rows: auto auto 1fr auto; grid-template-columns: minmax(0, 1fr); } /* the column is the screen, never its content */
+.brand-logo { display: block; flex-shrink: 0; }
+.landing-brand { color: inherit; text-decoration: none; }
+.landing-brand .brand-logo { width: 28px; height: 28px; }
+.landing-brand .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.035em; }
+.site-navigation { margin: 0 var(--page-x); border-bottom: 1px solid var(--line); }
+.site-navigation summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 48px; padding: 8px 0; cursor: pointer; list-style: none; }
+.site-navigation summary::-webkit-details-marker { display: none; }
+.hamburger { display: grid; gap: 5px; width: 23px; }
+.hamburger i {
+  display: block; height: 2px; background: var(--fg);
+  transform-origin: center;
+  transition: transform 280ms cubic-bezier(.4, 0, .2, 1), opacity 180ms ease;
+}
+.header-actions .site-navigation summary:active .hamburger { transform: scale(.9); }
+.hamburger { transition: transform 180ms ease; }
+.site-navigation[open] .hamburger i:first-child { transform: translateY(7px) rotate(45deg); }
+.site-navigation[open] .hamburger i:nth-child(2) { opacity: 0; transform: scaleX(.25); }
+.site-navigation[open] .hamburger i:last-child { transform: translateY(-7px) rotate(-45deg); }
+.site-navigation nav { display: flex; flex-direction: column; gap: 8px; padding-bottom: 14px; }
+.site-navigation nav a { display: block; min-height: 52px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; color: inherit; text-decoration: none; font-size: 16px; }
+.site-navigation nav small { color: var(--muted); font-size: 13px; margin-right: 4px; }
+.site-navigation a:focus-visible, .site-navigation summary:focus-visible, .landing-brand:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+@media (max-width: 420px) {
+  .landing-header { gap: 12px; }
+  .landing-brand .brand { font-size: 19px; gap: 7px; }
+  .theme-toggle { font-size: 13px !important; }
+}
+
+.landing-header { padding-block: 8px; position: relative; z-index: 5; border-bottom: 1px solid var(--line); }
+.header-actions { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.header-actions .theme-toggle { display: grid; place-items: center; width: 44px; height: 44px; text-decoration: none; }
+.header-actions .site-navigation { margin: 0; border: 0; }
+.header-actions .site-navigation summary { justify-content: center; min-height: 44px; width: 44px; padding: 0; }
+.header-actions .site-navigation nav { position: absolute; top: 100%; right: 0; left: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 18px var(--page-x) 26px; box-shadow: 0 16px 24px rgb(0 0 0 / .08); }
+
+/* Generous touch targets; shape and fill identify actions instead of underlines. */
+.header-actions .theme-toggle, .header-actions .site-navigation summary { border-radius: 12px; }
+@media (hover: hover) {
+  .site-navigation nav a:hover, .header-actions .theme-toggle:hover,
+  .header-actions .site-navigation summary:hover { background: color-mix(in srgb, var(--fg) 7%, var(--bg)); }
+}
+
+/* Editorial controls: typography and spacing, without enclosing shapes. */
+.site-navigation nav a { border: 0; border-radius: 0; padding: 14px 0; font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: clamp(20px, 1.2vw + 14px, 28px); font-weight: 650; line-height: 1.15; letter-spacing: -.035em; }
+.site-navigation nav small { font-family: Inter, Arial, sans-serif; font-size: 13px; font-weight: 500; }
+.header-actions .theme-toggle, .header-actions .site-navigation summary { border-radius: 0; }
+@media (hover: hover) {
+  .site-navigation nav a:hover, .header-actions .theme-toggle:hover,
+  .header-actions .site-navigation summary:hover { background: none; }
+  .site-navigation nav a:hover { color: var(--fg); }
+}
+
+/* Large, quiet sans-serif navigation, following the visual reference. */
+.site-navigation nav a { display: flex; align-items: baseline; gap: 10px; padding: 8px 0; color: var(--muted); }
+.site-navigation nav a[aria-current="page"] { color: var(--fg); }
+.site-navigation nav small { flex-shrink: 0; letter-spacing: 0; }
+@media (hover: hover) { .site-navigation nav a:hover { color: var(--fg); } }
+/* Under the pages, apart by a rule: the site's language, the four names in a row (the
+   chosen one in ink, underlined), a note under them while its translation is to come; and
+   last, quieter than the pages, the coffee for the project. */
+.site-language { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+.site-language button {
+  padding: 6px 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: 15px; font-weight: 650; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.site-language button[aria-pressed="true"] { color: var(--fg); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+@media (hover: hover) { .site-language button:hover { color: var(--fg); } }
+.site-language button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+.site-language-soon { flex-basis: 100%; margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.site-language-soon:empty { display: none; }
+/* The coffee (Ko-fi), wherever it is: a key like the site's, in a coffee brown (no party's
+   colour: it takes no side), white words and a cup; it rises hovered and sinks pressed,
+   as the others. */
+.coffee-key {
+  --coffee: #7a4a2b; --coffee-edge: #4a2a15;
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em; padding: .6em 1.1em;
+  border: 1.5px solid var(--coffee-edge); border-radius: 12px; background: var(--coffee); color: #fff;
+  font-size: 16px; font-weight: 750; line-height: 1.2; text-decoration: none; white-space: nowrap;
+  box-shadow: 0 4px 0 var(--coffee-edge);
+  transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+@media (hover: hover) { .coffee-key:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--coffee-edge); } }
+.coffee-key:active { transform: translateY(4px); box-shadow: 0 0 0 var(--coffee-edge); transition-duration: 70ms; }
+.coffee-key:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+.coffee-key-icon { width: 1.25em; height: 1.25em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+/* In the menu, under the languages; the menu's link styles undone. */
+.site-navigation nav a.site-navigation-coffee { display: inline-flex; align-items: center; align-self: flex-start; margin-top: 18px; padding: .6em 1.1em; border: 1.5px solid var(--coffee-edge); border-radius: 12px; color: #fff; font-size: 16px; letter-spacing: 0; }
+@media (hover: hover) { .site-navigation nav a.site-navigation-coffee:hover { background: var(--coffee); color: #fff; } } /* the menu's links lose their fill hovered: not this one */
+
+.landing-title { grid-column: 1 / -1; padding-top: 28px; text-align: left; justify-self: start; }
+@media (max-width: 820px) {
+  .landing-title { order: -2; padding-top: 24px; margin-bottom: 28px; }
+}
+
+/* Every link or key that leads on, an arrow after its words: pressed, the arrow goes on
+   and the words step back, the opposite way (data-pressed holds it on a quick tap where
+   usePressFeel applies). «¿Por qué…?» points down: its words step up. Underlines clear of
+   the letters. */
+:is(a, button):has(> .arrow) { transition: translate .25s cubic-bezier(.3, 0, .2, 1); }
+:is(a, button):has(> .arrow):is(:active, [data-pressed]) { translate: -4px 0; transition-duration: 70ms; }
+:is(a, button):has(> .arrow):is(:active, [data-pressed]) > .arrow { transform: translateX(12px); }
+.landing .quiz-why:is(:active, [data-pressed]) { translate: 0 -3px; }
+.quiz-review-sources a { text-underline-offset: 5px; text-decoration-thickness: 1.5px; }

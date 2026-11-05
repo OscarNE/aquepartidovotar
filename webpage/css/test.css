@@ -1,0 +1,519 @@
+/* The test page (TestPage.tsx), the questions (Quiz.tsx) and the stop before
+   the result, with its present (GatherSquares.tsx). */
+
+/* The test page (TestPage.tsx). Mobile first: the page fills the screen; title
+   and what each length is up top, the two buttons side by side at the bottom, where the
+   thumb reaches. The page's own background: white with the light theme. */
+.test-modes {
+  display: flex; flex-direction: column; gap: 36px; width: 100%; max-width: calc(640px + 2 * var(--page-x)); margin: 0 auto;
+  /* The keys' bottom, not the tray's, at --thumb-bottom: the tray's own padding is taken off. */
+  min-height: calc(100svh - var(--header-h) - var(--notice-h)); padding: var(--page-top) var(--page-x) calc(var(--thumb-bottom) - 12px);
+}
+.test-modes hgroup { text-align: center; }
+.test-modes h1 {
+  margin: 0 0 10px; font-family: Georgia, 'Times New Roman', serif;
+  font-size: var(--statement); font-weight: 700; line-height: 1.1; letter-spacing: -.035em;
+}
+/* The type of the landing's «Organizamos los datos…» (.test-sources-lede), capped so it
+   stays under the title on wide screens. */
+.test-modes hgroup p {
+  margin: 0 auto; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 3.6vw, 28px);
+  line-height: 1.15; letter-spacing: -.03em; text-wrap: balance;
+}
+/* Each mode a card, on the same light shade as the keys' tray, its length and time in chips.
+   The room left on tall screens is shared evenly above the cards, the line and the keys
+   (their auto margins), on top of the flex gap: the same space on every side of them. */
+.test-modes-info { display: grid; gap: 22px; margin: auto 0 0; }
+/* No stroke: with one they read as buttons. Just a light shade, a touch deeper. */
+.test-modes-info > div { padding: 14px 16px; border-radius: 14px; background: color-mix(in srgb, var(--fg) 6%, var(--bg)); }
+.test-modes-info dt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; font-size: 17px; }
+/* Title and chips on one line, down to the narrowest phones. */
+.test-modes-chips { display: flex; gap: 4px; }
+/* Below that, where «Completo» and its chips no longer fit on one line: both cards put
+   their chips under the title, so the two always look alike. */
+@media (max-width: 355px) { .test-modes-info dt { flex-direction: column; align-items: flex-start; } }
+.test-modes-chips span {
+  /* Tags, not buttons: a soft fill and no stroke. */
+  padding: 4px 8px; border-radius: 999px; background: color-mix(in srgb, var(--fg) 10%, var(--bg));
+  font-size: 13px; font-weight: 600; white-space: nowrap;
+}
+.test-modes-info dd { margin: 8px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; line-height: 1.4; }
+/* Just under the keys' tray, in the room left down to --thumb-bottom: out of the flow,
+   so it never moves them. One line down to the narrowest phones. */
+.test-modes { position: relative; }
+.test-modes-source {
+  position: absolute; inset-inline: 0; bottom: calc(var(--thumb-bottom) - 12px - 12px); translate: 0 100%; margin: 0;
+  text-align: center; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .04em;
+  text-transform: uppercase; white-space: nowrap;
+}
+/* Under the intro: the test the keys start and the way to the other one, only words and
+   the arrow, which slides on as in the landing's links. */
+.test-modes hgroup .test-modes-current {
+  display: flex; justify-content: center; align-items: center; gap: 8px; margin: 14px 0 0; white-space: nowrap;
+  color: var(--muted); font: 600 clamp(13px, 3.9vw, 15px)/1.3 Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0;
+}
+.test-modes .test-modes-switch {
+  display: inline-flex; align-items: center; gap: 6px; padding: 2px 0; border: 0; background: none; color: var(--fg); white-space: nowrap;
+  font: inherit; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+/* The test's name in a box as wide as the longest name (all of them in it, only the
+   current one visible), next to the dot: switching tests moves neither the dot nor the link. */
+.test-modes-heading { display: inline-grid; justify-items: end; }
+.test-modes-heading > span { grid-area: 1 / 1; }
+.test-modes-heading > span:not([data-current]) { visibility: hidden; }
+/* The period the same way: every one in one box, the current one shown. */
+.test-modes-source { display: grid; justify-items: center; }
+.test-modes-source > span { grid-area: 1 / 1; }
+.test-modes-source > span:not([data-current]) { visibility: hidden; }
+/* Under 360px the longest name, the dot and the link do not fit on one line: the name
+   above, the link under it. */
+@media (max-width: 359px) {
+  .test-modes hgroup .test-modes-current { flex-direction: column; gap: 2px; }
+  .test-modes-heading { justify-items: center; }
+  .test-modes-dot { display: none; }
+}
+/* Pressed (held a moment by usePressFeel, so a quick tap shows it) or hovered, the words
+   and the arrow pull apart: the arrow forward, the words back, with the same curve. */
+.test-modes-switch span { transition: transform .25s cubic-bezier(.3, 0, .2, 1); }
+.test-modes-switch:active .arrow, .test-modes-switch[data-pressed] .arrow { transform: translateX(8px); }
+.test-modes-switch:active span, .test-modes-switch[data-pressed] span { transform: translateX(-4px); }
+@media (hover: hover) {
+  .test-modes-switch:hover .arrow { transform: translateX(8px); }
+  .test-modes-switch:hover span { transform: translateX(-4px); }
+}
+
+.test-modes-start { margin-top: auto; }
+/* A single line, between the cards and the keys. */
+.test-modes-motto {
+  margin: auto 0 0; text-align: center;
+  font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-style: italic; line-height: 1.3;
+}
+/* Everything must fit on the screen, the keys where the thumb is: below 860px high the
+   line goes, it is only filling. */
+@media (max-height: 860px) { .test-modes-motto { display: none; } }
+@media (max-height: 760px) and (max-width: 820px) {
+  .test-modes { gap: 26px; }
+  .test-modes h1 { margin-bottom: 6px; }
+  .test-modes-info { gap: 16px; }
+  .test-modes-info > div { padding: 10px 14px; }
+  .test-modes-info dd { margin-top: 4px; }
+  .test-modes-start button { min-height: 72px; }
+}
+/* The shortest screens: each mode only its name and chips, the descriptions go. */
+@media (max-height: 680px) and (max-width: 820px) {
+  .test-modes-info dd { display: none; }
+}
+/* The two buttons: the protagonists, only the length in them, pushed to the bottom.
+   Each is a computer key: a base of another shade and, on it, the key's top, a smaller
+   rounded square, not quite centred (more base shows below, like a keycap's slope). */
+.test-modes-start { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+/* Both keys on one light tray, like a piece of keyboard: one selector, not two loose buttons. */
+.test-modes-start { padding: 8px 8px 12px; border-radius: 20px; /* 12px: see .test-modes */ background: color-mix(in srgb, var(--fg) 5%, var(--bg)); }
+.test-modes-start button {
+  --base: color-mix(in srgb, var(--fg) 14%, var(--bg));
+  display: grid; min-height: clamp(104px, 28vw, 150px); padding: 4px 5px 10px;
+  border: 2px solid var(--fg); border-radius: 16px; background: var(--base); color: var(--fg);
+  font: inherit; font-size: 16px; font-weight: 700; cursor: pointer;
+}
+.keycap {
+  display: grid; place-content: center; gap: 4px; border-radius: 10px; background: var(--bg);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--fg) 25%, transparent);
+}
+.keycap strong { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(42px, 12vw, 60px); font-weight: 700; line-height: 1; }
+/* The recommended length: a black key (white with the dark theme). */
+.test-modes-start button:first-child { --base: color-mix(in srgb, var(--fg) 62%, var(--bg)); }
+.test-modes-start button:first-child .keycap { background: var(--fg); color: var(--bg); }
+.test-modes-start button:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+/* The mode's card inside the key: only on tablets (tablet.css). */
+.keycap-mode { display: none; }
+.test-modes-panel-title { display: none; } /* ordenador only (its block) */
+.quiz-context-inline { display: none; } /* ordenador only (its block) */
+.quiz-result-first, .quiz-result-main, .quiz-result-side { display: contents; } /* boxes only on ordenador (its block) */
+.quiz-share-wide { display: none; } /* the extra ways to share: ordenador only (its block) */
+.quiz-review-dice { display: none; } /* the dice beside «Tus respuestas» (AnswerDice.tsx): ordenador only (its block) */
+.method-hero { display: contents; } /* ordenador lays out the methodology's first screen (its block) */
+.merge { display: none; }
+
+/* Buttons with softly rounded corners, like the test page's (trying it out). */
+.start-test-link, .test-source-start button { border-radius: 12px; }
+/* A small hard shadow under them, not blurred: black, and white on the dark backgrounds
+   (the text colour). The button stands on it like a key, and keeps its colours: no fill
+   on hover or press. Hovered, it rises a little; pressed, it sinks into the shadow, quickly, and
+   comes back up with a slight bounce. data-pressed (usePressFeel in App.tsx) holds the
+   press long enough to be seen on a quick tap. Replaces the earlier scale and tap
+   animations of these buttons. */
+.start-test-link, .test-source-start button, .test-modes-start button {
+  box-shadow: 0 4px 0 var(--fg);
+  transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1),
+    background-color 180ms ease, color 180ms ease;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+@media (hover: hover) {
+  .start-test-link:hover, .test-source-start button:hover, .test-modes-start button:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--fg); }
+}
+.start-test-link:active, .test-source-start button:active, .test-modes-start button:active,
+.start-test-link[data-pressed], .test-source-start button[data-pressed], .test-modes-start button[data-pressed] {
+  transform: translateY(4px); box-shadow: 0 0 0 var(--fg);
+  transition-duration: 70ms; transition-timing-function: ease-out;
+}
+/* A filled button is the colour of its shadow and would merge with it: its key side is
+   grey instead, halfway between the button and the background, so the edge shows. */
+.test-source-start button:first-of-type, .test-modes-start button:first-child { --key: color-mix(in srgb, var(--fg) 50%, var(--bg)); box-shadow: 0 4px 0 var(--key); }
+/* On the test page the filled key has a grey base around it: its shadow can be black. */
+.landing[data-theme="light"] .test-modes-start button:first-child { --key: #000; }
+@media (hover: hover) {
+  .test-source-start button:first-of-type:hover, .test-modes-start button:first-child:hover { box-shadow: 0 6px 0 var(--key); }
+}
+.test-source-start button:first-of-type:active, .test-modes-start button:first-child:active,
+.test-source-start button:first-of-type[data-pressed], .test-modes-start button:first-child[data-pressed] { box-shadow: 0 0 0 var(--key); }
+@media (prefers-reduced-motion: reduce) {
+  .start-test-link, .test-source-start button, .test-modes-start button { transition-duration: 0s; }
+}
+
+/* The quiz (QuizExperience in Quiz.tsx): the site's notice and header, then one question
+   that fills the screen, its context folded into a +. useFit tries the text a little
+   smaller (--fit) until it fits; if it still does not, only
+   the answers scroll, in their box (.quiz-scroll); the question and the arrows stay. Mobile first. */
+.quiz-page { display: block; }
+/* With the dark theme the test, under the notice, the header and the progress (which keep
+   their colours), takes the lifted black the landing's sections use (.inverted). */
+.landing.quiz-page[data-theme="dark"] .quiz-stage { --bg: #161616; --line: #383838; background: var(--bg); }
+/* The answer cards and the keys (arrows, +, Cerrar, Ver mi resultado), on it, in the
+   deep black, the header's. */
+.landing.quiz-page[data-theme="dark"] .quiz-answer:not([aria-checked="true"]),
+.landing.quiz-page[data-theme="dark"] .quiz-nav button,
+.landing.quiz-page[data-theme="dark"] .quiz-context-open,
+.landing.quiz-page[data-theme="dark"] .quiz-swap,
+.landing.quiz-page[data-theme="dark"] .quiz-context-done { background: #000; }
+@media (hover: hover) { .landing.quiz-page[data-theme="dark"] .quiz-answer:hover:not([aria-checked="true"]) { background: #222; } }
+/* Chosen, with the dark theme: not a white card (a flash, every question), but a lit grey
+   with a white edge and a thicker white side. */
+.landing.quiz-page[data-theme="dark"] .quiz-answer[aria-checked="true"] {
+  border: 2px solid var(--fg); background: #4a4a4a; color: var(--fg); box-shadow: -6px 0 0 var(--fg);
+}
+/* In the menu button's place and box (.site-navigation summary), so the theme switch stays put. */
+.header-actions .quiz-exit { display: grid; place-items: center; width: 44px; height: 44px; }
+.quiz-exit svg {
+  width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round;
+  transition: rotate 300ms cubic-bezier(.3, 1.5, .5, 1), scale 300ms cubic-bezier(.3, 1.5, .5, 1);
+}
+/* Leaving (exitTest in App.tsx): the × gives a quarter turn and shrinks, pressed it
+   already gives a little; the question and the progress fade and sink. */
+.quiz-exit:active svg { scale: .82; transition-duration: 80ms; }
+.quiz-page[data-leaving] .quiz-exit svg { rotate: 90deg; scale: .7; }
+.quiz-page .quiz-stage, .quiz-page .quiz-progress { transition: opacity 260ms ease-in, translate 260ms ease-in; }
+.quiz-page[data-leaving] .quiz-stage, .quiz-page[data-leaving] .quiz-progress { opacity: 0; translate: 0 10px; }
+.quiz-question {
+  --fit: 1; --quiz-x: var(--page-x);
+  position: relative; display: flex; flex-direction: column;
+  width: 100%; max-width: calc(720px + 2 * var(--quiz-x)); margin: 0 auto;
+  height: calc(100svh - var(--notice-h) - var(--header-h) - 5px); /* 5px: .quiz-progress */
+  /* The arrows a little lower than the main button on the other pages (--thumb-bottom):
+     the question needs the room. Never closer than 32px to the bottom edge, plus the
+     phone's own (home bar, rounded corners: safe-area), so they never clash with it;
+     svh already leaves out the browser's bars. */
+  --quiz-bottom: calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
+  padding: 16px 0 var(--quiz-bottom);
+  overflow: hidden;
+}
+.quiz-question > * { flex-shrink: 0; }
+.quiz-copy { padding: 0 var(--quiz-x); }
+/* The scroll box spans the whole width, so the finger drags it from anywhere. Hidden
+   until it is needed (the entrance's slide would flash a scrollbar); then the answers
+   are cut clean at its edges, no fade. */
+.quiz-question > .quiz-scroll {
+  position: relative; display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0;
+  padding: 0 var(--quiz-x); overflow: hidden;
+}
+.quiz-scroll > * { flex-shrink: 0; }
+/* Scrolling, the cut edge keeps the air under the question (outside the box). */
+.quiz-question[data-overflow] .quiz-answers { padding-top: 0; }
+.quiz-question[data-overflow] > .quiz-scroll {
+  overflow-y: auto; overscroll-behavior: contain; padding-bottom: 4px; margin-top: calc(16px * var(--fit));
+}
+/* Focus mode: the election notice and the site's header with the brand (always: a
+   screenshot must say where the test is), the theme and the way out; the progress as its
+   bottom edge; then the topic. Back, forth and the count at the bottom, by the thumb. */
+/* The progress: the header's bottom edge, full width, in place of its line. */
+.landing-header:has(+ .quiz-progress) { border-bottom: 0; }
+.quiz-progress { display: block; height: 5px; background: color-mix(in srgb, var(--fg) 14%, var(--bg)); }
+.quiz-progress b { display: block; height: 100%; background: var(--fg); transition: width .3s ease; }
+.quiz-topic {
+  margin: 0; overflow: hidden; color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .06em;
+  text-overflow: ellipsis; text-transform: uppercase; white-space: nowrap;
+}
+.quiz-copy h1 {
+  margin: calc(14px * var(--fit)) 0 0; font-family: Georgia, 'Times New Roman', serif;
+  font-size: calc(clamp(25px, 3.4vw, 36px) * var(--fit)); font-weight: 700; line-height: 1.25; letter-spacing: -.03em;
+}
+/* The context: a small square key with a +, like the arrows, under them in the room left
+   at the bottom (--quiz-bottom), centred, by the thumb: always in the same place. */
+.quiz-context-dock {
+  position: absolute; left: 50%; bottom: calc(var(--quiz-bottom) - 27px - 6px); translate: -50% 0; z-index: 2; /* 6px under the arrows */
+}
+.quiz-topic-row { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 var(--quiz-x); }
+.quiz-topic-row .quiz-topic { min-width: 0; padding: 0; }
+.landing .quiz-context-open {
+  flex-shrink: 0; display: grid; place-items: center; width: 30px; height: 27px;
+  border: 1.5px solid currentColor; border-radius: 7px; box-shadow: 0 2px 0 currentColor; color: var(--muted);
+  transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+/* A bigger target than it looks. */
+.landing .quiz-context-open::after { content: ''; position: absolute; inset: -11px; }
+.landing .quiz-context-open { position: relative; }
+.quiz-context-open svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.8; stroke-linecap: round; }
+.landing .quiz-context-open:active, .landing .quiz-context-open[data-pressed] {
+  transform: translateY(2px); box-shadow: 0 0 0 currentColor; transition-duration: 70ms; transition-timing-function: ease-out;
+}
+/* «Otra pregunta»: the same key as the +, with its name, to its left (the first question's
+   note is to its right). */
+.landing .quiz-swap {
+  position: absolute; top: 0; right: calc(100% + 14px); display: inline-flex; align-items: center; gap: 5px;
+  height: 27px; padding: 0 8px; border: 1.5px solid currentColor; border-radius: 7px; box-shadow: 0 2px 0 currentColor;
+  color: var(--muted); font-size: 13px; font-weight: 700; white-space: nowrap;
+  transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1), opacity .2s;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+/* A bigger target than it looks, but only downwards: over it is the back arrow. */
+.landing .quiz-swap::after { content: ''; position: absolute; inset: 0 0 -11px; }
+.quiz-swap svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.landing .quiz-swap:is(:active, [data-pressed]) {
+  transform: translateY(2px); box-shadow: 0 0 0 currentColor; transition-duration: 70ms; transition-timing-function: ease-out;
+}
+/* The first question's note: a small inverted bubble beside the +, to its right, pointing
+   at it (over it, it would hide the arrows); it goes once the + is used or the question
+   answered. */
+.quiz-context-hint {
+  position: absolute; top: 50%; left: calc(100% + 14px); translate: 0 -50%; z-index: 2; width: max-content; max-width: min(170px, 40vw); text-align: left;
+  margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--fg); color: var(--bg);
+  font-size: 14px; font-weight: 600; line-height: 1.35; cursor: pointer;
+}
+/* No white with the dark theme: the lifted black of .inverted. */
+.landing[data-theme="dark"] .quiz-context-hint { background: #3d3d3d; color: var(--fg); }
+.quiz-context-hint::before {
+  content: ''; position: absolute; top: calc(50% - 6px); left: -5px; width: 12px; height: 12px;
+  background: inherit; transform: rotate(45deg); border-radius: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-context-hint { animation: landing-in .4s cubic-bezier(.2, .6, .2, 1) .5s both; }
+}
+/* The answers: cards like the test page's modes, the letter starting the text. Always
+   centred in the room between the question and the arrows, on every question and screen,
+   so they sit the same way each time: measured from the question's last baseline, the
+   air above and below is the same. */
+.quiz-answers { display: grid; gap: calc(12px * var(--fit)); margin-block: auto; padding: calc(8px * var(--fit)) 0 0 4px; }
+/* Each answer a card with a dark edge and a hard shadow on the left side (the site's
+   buttons have it below), so the eye reads them as separate options. They do not press
+   like the buttons: chosen, it just turns dark. The list's 4px left padding keeps the shadow on the margin line. */
+.landing .quiz-answer {
+  display: block;
+  padding: calc(12px * var(--fit)) 14px; border: 1.5px solid var(--fg); border-radius: 14px;
+  background: var(--bg); box-shadow: -4px 0 0 var(--fg); text-align: left;
+  font-size: calc(16px * var(--fit)); line-height: 1.35;
+  transition: background-color .18s ease, color .18s ease;
+  -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+}
+/* Justified, the question too, except where it would leave holes between the words
+   (data-ragged, Quiz.tsx). */
+.landing .quiz-answer > span, .quiz-copy h1 { display: block; text-align: justify; hyphens: auto; }
+.landing .quiz-answer > span[data-ragged], .quiz-copy h1[data-ragged] { text-align: left; }
+.quiz-answer-key { margin-right: .4em; font-size: 1.15em; font-weight: 800; line-height: 1; }
+@media (hover: hover) { .landing .quiz-answer:hover:not([aria-checked="true"]) { background: color-mix(in srgb, var(--fg) 6%, var(--bg)); } }
+.landing .quiz-answer[aria-checked="true"] { background: var(--fg); color: var(--bg); }
+/* Back and forth: two square keys with an arrow, the count between them, together in
+   the middle, where one thumb reaches them. */
+.quiz-nav { display: flex; justify-content: center; align-items: center; gap: 6px; margin-top: calc(14px * var(--fit)); }
+.landing .quiz-nav button {
+  display: grid; place-items: center; width: 52px; height: 48px; border: 2px solid var(--fg); border-radius: 12px;
+  box-shadow: 0 3px 0 var(--fg); transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1), opacity .2s;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.landing .quiz-nav button:active:not(:disabled), .landing .quiz-nav button[data-pressed] {
+  transform: translateY(3px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; transition-timing-function: ease-out;
+}
+.landing .quiz-nav button:disabled { opacity: .25; cursor: default; }
+.quiz-nav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.quiz-count { min-width: 64px; text-align: center; font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* The context, opened over the question: the + key itself grown (useContextSheet in
+   Quiz.tsx), up from it, its bottom on the key's (bottom set there), the same corners and
+   colour (the key's grey), and the key's + turned into the × at its bottom middle. The
+   key hides meanwhile. */
+.quiz-context-sheet {
+  position: absolute; inset: 12px var(--quiz-x) auto; max-height: calc(100% - 24px); overflow: hidden auto; z-index: 7;
+  display: grid; gap: 14px; padding: 20px; border: 1.5px solid var(--muted); border-radius: 7px; background: var(--bg);
+  box-shadow: 0 4px 0 var(--muted);
+}
+.quiz-question:has(.quiz-context-sheet) .quiz-context-open { visibility: hidden; }
+/* Behind it the whole screen dims a little (the notice and header too), so the eye goes
+   to the sheet; a tap there closes it. Over the header (z-index 5). */
+.quiz-context-scrim { position: fixed; inset: 0; z-index: 6; background: rgb(0 0 0 / .22); }
+.landing[data-theme="dark"] .quiz-context-scrim { background: rgb(0 0 0 / .6); }
+.quiz-context-sheet p { margin: 0; font-size: 16px; line-height: 1.5; text-align: justify; hyphens: auto; }
+.quiz-context-sheet p[data-ragged] { text-align: left; }
+/* Closing, a key like the arrows: edge, hard shadow, the press. */
+.landing .quiz-context-done {
+  justify-self: end; min-height: 44px; padding: 0 20px; border: 2px solid var(--fg); border-radius: 12px;
+  box-shadow: 0 3px 0 var(--fg); font-weight: 700;
+  transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.landing .quiz-context-done:active, .landing .quiz-context-done[data-pressed] {
+  transform: translateY(3px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; transition-timing-function: ease-out;
+}
+/* Exactly where the key's + was (inside the same border): the bottom middle. */
+.landing .quiz-context-sheet .quiz-context-close {
+  position: absolute; bottom: 0; left: 50%; translate: -50% 0; display: grid; place-items: center;
+  width: calc(30px - 3px); height: calc(27px - 3px); min-height: 0; padding: 0; color: var(--muted);
+}
+/* A bigger target, inwards only: outwards it would make the sheet scroll sideways. */
+.landing .quiz-context-close::after { content: ''; position: absolute; inset: -12px -12px 0; }
+.quiz-context-close svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; rotate: 45deg; }
+/* Development only: over the corner, out of the layout the fit measures. */
+.quiz-question .quiz-debug-toggle { position: absolute; bottom: 4px; left: var(--quiz-x); min-height: 0; margin: 0; color: var(--muted); font-size: 11px; }
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-copy, .quiz-answers { animation: landing-in .35s cubic-bezier(.2, .6, .2, 1) both; }
+  .quiz-answers { animation-delay: .06s; }
+}
+/* Short phones: slimmer arrow keys. */
+@media (max-height: 700px) {
+  .quiz-question { padding-top: 12px; }
+  .landing .quiz-nav button { height: 44px; }
+}
+/* The stop before the result (atEnd in Quiz.tsx), composed like the landing's top: a few
+   centred words above, the site's cube putting its colours in order in the middle, and
+   at the bottom, where the arrows were and as far from the edge, back and a wide key to
+   the result. */
+.quiz-end {
+  display: flex; flex-direction: column; align-items: center; width: 100%; max-width: calc(720px + 2 * var(--page-x)); margin: 0 auto;
+  min-height: calc(100svh - var(--notice-h) - var(--header-h) - 5px); text-align: center;
+  padding: var(--page-top) var(--page-x) calc(max(32px, var(--thumb-bottom) * .75) + env(safe-area-inset-bottom, 0px));
+}
+.quiz-end .gather { margin: auto 0; }
+/* No result to show (Quiz.tsx): the words and the two ways on, in the middle of the screen. */
+.quiz-end:has(.quiz-end-actions) { justify-content: center; }
+.quiz-end-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: min(100%, 440px); margin-top: 28px; }
+.landing .quiz-end-actions .start-test-link { width: 100%; padding-inline: 10px; border: 1.5px solid var(--fg); background: var(--bg); color: var(--fg); font-weight: 750; }
+.landing.quiz-page[data-theme="dark"] .quiz-end-actions .start-test-link { background: #000; }
+.quiz-end:has(.quiz-end-actions) .quiz-end-note { text-align: center; text-align-last: center; text-wrap: balance; }
+.gather[data-openable] { cursor: pointer; -webkit-tap-highlight-color: transparent; } /* a click on it opens it (Quiz.tsx) */
+/* The squares fly in from off the screen: clipped at its edges, no scrollbar meanwhile. */
+.quiz-end { overflow: clip; }
+/* The answers' squares (GatherSquares.tsx): placed from the middle top of their box by
+   --x/--y; from off the screen they fly in, one after another, and land in the block
+   with a little overshoot; landed, they tremble, the bow drops, and a slow wave runs
+   corner to corner while it waits. The bow sized from --b (GatherSquares.tsx). */
+.gather { --bow: calc(var(--b) * .46); position: relative; width: min(100%, max(300px, var(--w))); height: calc(var(--h) + var(--bow)); }
+.gather i {
+  position: absolute; top: var(--bow); left: 50%; display: grid; width: var(--s); height: var(--s);
+  translate: var(--x) var(--y); rotate: var(--turn);
+  transition: translate .55s cubic-bezier(.25, .7, .3, 1.12) var(--delay), rotate .55s cubic-bezier(.25, .7, .3, 1) var(--delay);
+}
+/* The square itself is drawn inside its place, so it can tremble without moving it. */
+.gather i::before { content: ''; border-radius: 26%; background: var(--c); }
+/* Landed, each square trembles on its own, a little out of step. */
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-phase="swollen"] i::before { animation: gather-tremble .33s linear calc(.05s + var(--jitter)) var(--flip) both; }
+}
+@keyframes gather-tremble {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  12% { translate: -1.5px 1px; rotate: -6deg; }
+  25% { translate: 1.5px -1px; rotate: 6deg; }
+  37% { translate: -1.5px -1px; rotate: -5deg; }
+  50% { translate: 1.5px 1px; rotate: 6deg; }
+  62% { translate: -1px 1px; rotate: -5deg; }
+  75% { translate: 1px -1px; rotate: 4deg; }
+  87% { translate: -.5px 0; rotate: -2deg; }
+}
+/* The bow, on top of the swollen block (in the room --bow keeps above it), in the page's
+   ink: drops in and wobbles. Its size and room follow the block's width (--w). */
+.gather-bow {
+  position: absolute; left: 50%; top: 0; width: calc(var(--b) * .88); height: calc(var(--b) * .55);
+  margin: calc(var(--b) * .057) 0 0 calc(var(--b) * -.44); opacity: 0; overflow: visible;
+  fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none;
+}
+/* The bow, loops open: with the dark theme drawn in the page's ink; with the light one
+   in white, outlined in grey (its outline only, never where its parts meet); the knot
+   the same size in both. */
+.gather-bow-edge { stroke: var(--muted); stroke-width: 5.4; }
+.gather-bow-edge rect { fill: var(--muted); stroke-width: 1.8; }
+.gather-bow-ribbon { stroke: var(--bg); stroke-width: 3.6; }
+.gather-bow-ribbon rect { fill: var(--bg); stroke: none; }
+.landing[data-theme="dark"] .gather-bow-edge { display: none; }
+.landing[data-theme="dark"] .gather-bow-ribbon { stroke: var(--fg); }
+.landing[data-theme="dark"] .gather-bow-ribbon rect { fill: var(--fg); }
+.gather[data-phase="swollen"] .gather-bow { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-phase="swollen"] .gather-bow { animation: bow-in .55s cubic-bezier(.3, 1.6, .5, 1) both; transform-origin: 50% 70%; }
+}
+@keyframes bow-in {
+  0% { opacity: 0; translate: 0 -24px; scale: .4; rotate: -20deg; }
+  25% { opacity: 1; }
+  60% { rotate: 8deg; }
+  100% { translate: 0 0; scale: 1; rotate: 0deg; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-phase="swollen"] i { animation: gather-wave 2.6s ease-in-out calc(1s + var(--wave)) infinite; }
+}
+/* Already unwrapped (settled): no entrance, no tremble, no bow drop; just the wave. */
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-settled] i { animation: gather-wave 2.6s ease-in-out var(--wave) infinite; }
+  .gather[data-settled] i::before, .gather[data-settled] .gather-bow { animation: none; }
+}
+/* Opening (Ver mi resultado): the bow flies up and away, the squares swell a moment;
+   the result's wall then bursts out of them (ResultWall.tsx). */
+@media (prefers-reduced-motion: no-preference) {
+  .gather[data-opening] .gather-bow { animation: bow-off .22s cubic-bezier(.5, 0, .8, .5) both; }
+  .gather[data-opening] i { animation: none; }
+  .gather[data-opening] i::before { animation: none; scale: 1.18; /* GIFT_SWELL in Quiz.tsx */ transition: scale .2s cubic-bezier(.3, 1.6, .5, 1); }
+  /* No result inside (GIFT_EMPTY_MS in ResultWall.tsx): no party's colour outlasts another's,
+     each square goes grey and falls off the screen, one after another, the bow with them. */
+  .gather[data-empty] .gather-bow { animation: gather-fall .45s cubic-bezier(.5, 0, .9, .5) .2s both; }
+  .gather[data-empty] i { --fall-x: var(--x); --fall-y: var(--y); animation: gather-fall .45s cubic-bezier(.5, 0, .9, .5) calc(.25s + var(--order)) both; }
+  .gather[data-empty] i::before { scale: 1; background: var(--muted); transition: background-color .15s linear var(--order); }
+}
+@keyframes bow-off { from { opacity: 1; } to { opacity: 0; translate: 0 -40px; rotate: 24deg; scale: 1.3; } }
+@keyframes gather-fall { to { translate: var(--fall-x, 0) calc(var(--fall-y, 0px) + 110vh); rotate: var(--spin, 0deg); } }
+@keyframes gather-wave { 0%, 30%, 100% { scale: 1; } 12% { scale: .72; } }
+.quiz-end h1 {
+  margin: 10px 0 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 8vw, 46px);
+  line-height: 1.08; letter-spacing: -.03em; text-wrap: balance;
+}
+/* Its count a little bigger than the result's eyebrow. */
+.quiz-end /* The first screen's part of the result: a box only on tablets (tablet.css). */
+.quiz-result-first { display: contents; }
+.quiz-result-eyebrow { font-size: 14px; }
+/* The landing's subtitle (Descubre qué partido…): its serif, size and ink; justified,
+   the last line from the left. */
+.quiz-end-note {
+  max-width: 520px; margin: 16px 0 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(26px, 7.4vw, 34px);
+  font-weight: 400; line-height: 1.2; letter-spacing: -.035em; text-align: justify; text-align-last: left; hyphens: auto;
+}
+/* A box of its own width, the keys from its start: while the result key grows, the
+   back one keeps its place (centred, it would move with every pixel). */
+.quiz-end .quiz-end-nav { width: min(100%, 358px); justify-content: flex-start; padding-top: 16px; }
+.landing .quiz-end-nav .quiz-end-go { position: relative; flex: 1; width: auto; padding: 0 16px; overflow: hidden; font-size: 17px; font-weight: 750; white-space: nowrap; }
+/* The forward arrow it grew from (only seen while it grows) and the count's copy. */
+.quiz-end-go svg { position: absolute; top: 50%; right: 12px; translate: 0 -50%; opacity: 0; }
+.quiz-end-nav { position: relative; }
+.quiz-end-ghost { position: absolute; z-index: 0; display: grid; place-items: center; min-width: 0; pointer-events: none; }
+/* The growing key passes over the fading count. */
+.landing .quiz-end-nav .quiz-end-go { z-index: 1; background: var(--bg); }
+@media (prefers-reduced-motion: no-preference) {
+  /* Ultra light: the squares gather, the words rise a few pixels, one after another. */
+  .quiz-end > :not(.gather, .quiz-end-nav) { animation: end-in .35s cubic-bezier(.2, .6, .2, 1) .1s both; }
+  .quiz-end h1 { animation-delay: .15s; }
+  .quiz-end-note { animation-delay: .2s; }
+}
+@keyframes end-in { from { opacity: 0; translate: 0 8px; } }
+/* Loading and errors: words in the middle of the page, in the page's colours (no card:
+   with the dark theme it would flash white). The loading note only shows if loading
+   takes a moment. */
+.landing .quiz-state {
+  display: grid; place-content: center; justify-items: center; gap: 12px; min-height: calc(100svh - var(--notice-h) - var(--header-h));
+  margin: 0; padding: 0 var(--page-x) var(--thumb-bottom); color: color-mix(in srgb, var(--fg) 80%, var(--bg)); font-size: 15px; text-align: center;
+}
+.landing .quiz-state strong { color: var(--fg); font-size: 18px; }
+.landing .quiz-state .start-test-link { margin-top: 12px; border: 1.5px solid var(--fg); background: var(--bg); font-weight: 750; }
+.quiz-loading { animation: landing-in .4s ease-out .4s both; }

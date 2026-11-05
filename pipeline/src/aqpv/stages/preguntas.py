@@ -36,7 +36,7 @@ from aqpv import banco, llm, packs
 from aqpv.paths import DATA
 
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-N = 50  # preguntas del test más largo (release.NIVELES[-1])
+N = 50  # preguntas del test más largo (release.LARGO)
 MAX_RONDAS = 4  # rondas por tema, contando la primera
 MAX_POR_RONDA = 4  # = maxItems del esquema
 RONDA = "#"

@@ -20,9 +20,9 @@ missing party IDs are treated as `0`.
 }
 ```
 
-Keep every `party.id`, `question.id`, and `answer.id` unique. The current UI uses
-`scoring.minEffect` and `scoring.maxEffect` to normalize the final raw totals to
-a 0–100 display score.
+Keep every `party.id`, `question.id`, and `answer.id` unique. `scoring.minEffect` and
+`scoring.maxEffect` bound the effects (the validator checks them); the UI's score is each
+party's alignment (see "Two metrics per party" below), not a fixed scale.
 
 Run `pnpm run validate:data` after regenerating the files. The normal production
 build runs the same check automatically.
@@ -41,21 +41,18 @@ A test with no questions yet has no file; the UI and the validator expect both.
 
 Besides the shape above, each file has:
 
-- `metadata.test`: `{ "id", "title", "description", "levels": [10, 30, 50] }`, to
-  present the test and let the visitor choose it.
-- `questions[].level`: `10`, `30` or `50`. The visitor picks a length N, and the quiz
-  is the first N questions, in file order (the 30 include the 10). `level` says the
+- `metadata.test`: `{ "id", "title", "description", "levels": [20, 50] }`, to
+  present the test and let the visitor choose it. The first level is the number of
+  topics: the short test is one question per topic (the selection's first round),
+  and `aqpv release` reports a problem if those first questions repeat a topic. The
+  last is 50. The web reads `levels` at build time (`virtual:quiz-levels` in
+  `vite.config.js`) to offer the lengths.
+- `questions[].level`: one of `levels`. The visitor picks a length N, and the quiz
+  is the first N questions, in file order (the 50 include the 20). `level` says the
   shortest quiz a question is in, so "the first N" and "`level <= N`" are the same.
   The order already spreads topics evenly, so do not reorder or shuffle before
-  cutting. A draft may have fewer than 50.
-
-> **Pending in the pipeline:** the web now offers 20 or 50 questions
-> (`QUIZ_LENGTHS` in `webpage/Quiz.tsx`), not 10, 30 or 50. Twenty is exactly one
-> question per topic: the selection's first round over the 20 topics. Still to
-> align: `NIVELES` in `pipeline/src/aqpv/release.py` (and the 10/30/50 it feeds into
-> `levels` and `level` in these files) and the lengths in
-> [`docs/data-architecture.md`](../../docs/data-architecture.md). Meanwhile the UI
-> ignores `level` and cuts by position, so nothing breaks.
+  cutting. A draft may have fewer than 50. The questions after the first N are what
+  the quiz's «Otra pregunta» offers in a question's place (same topic).
 
 ## Optional evidence
 
@@ -142,9 +139,9 @@ were not written from those texts, so a current takes no position on most of the
   both coders reached it independently). Show the level.
 - Their sources are `principles` sources in `sources`: `quote` in the declaration's
   language and `quoteUrl` to it (PDF page or web page, highlighted where supported).
-- Show every current with at least one covered answer, sorted by alignment, but put
-  those based on few answers at the end with a note that the figure rests on few
-  questions. With a 10-question test most currents will have 0–3.
+- Show every current with at least one covered answer, sorted by alignment, as the
+  parties: those based on few answers keep their place, with a note that the figure
+  rests on few questions. With a 20-question test most currents will have 0–3.
 
 ## Pending in the UI
 
@@ -159,10 +156,11 @@ Things the data now provides that the interface does not use yet:
    entries should be visibly marked as such.
 3. **Version and date.** `metadata.version` identifies the frozen dataset; show it
    next to the results so a shared result can be traced to its data.
-4. **Two metrics per party instead of one.** Today the result normalizes each raw
-   total against the theoretical extremes (`minEffect`/`maxEffect` times the number
-   of questions), which penalizes a party that takes no position on many questions.
-   Over the questions the visitor answered, compute for each party:
+4. **Two metrics per party instead of one (done for parties, `calculateResults` in
+   `webpage/Quiz.tsx`; currents still to show).** A fixed scale (`minEffect`/`maxEffect`
+   times the number of questions) would let a party that takes a position on every
+   question outscore one the visitor agrees with on everything it says. Over the
+   questions the visitor answered, for each party:
    - **Alignment** = `(S − Smin) / (Smax − Smin)`, where `S` is the sum of the
      party's effects for the chosen answers and `Smin`/`Smax` are the sums, question
      by question, of the party's lowest and highest effect among that question's
@@ -171,6 +169,14 @@ Things the data now provides that the interface does not use yet:
      not 50 %.
    - **Coverage** = share of the answered questions where the party's effects are not
      all equal ("based on 12 of your 30 answers").
+
+   The result shows a signed variant of alignment, **affinity**, −100 to +100, so that 0
+   is where agreeing and disagreeing even out: `100 × S / Smax` when `S ≥ 0`, and
+   `−100 × S / Smin` when `S < 0` (each side against its own end; a side with no room,
+   `Smax = 0` or `Smin = 0`, stays at 0). Its bars grow from the middle. It sorts by
+   affinity and, under a party covering less than half of the answers, says it rests on
+   few questions; it does not move it down. The answers' effects are shown in words
+   (`EFFECT_WORDS` in `webpage/score.ts`), never as ±1 or ±2.
 
 ## Topic pages
 

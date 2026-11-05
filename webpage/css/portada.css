@@ -1,0 +1,394 @@
+/* The landing (Landing.tsx): its first screen, the two tests, the way to the method. */
+
+/* Asymmetric editorial introduction, with the supporting copy beside the headline. */
+.landing-intro {
+  grid-column: 1 / -1; display: grid; grid-template-columns: minmax(160px, .65fr) 2fr;
+  align-items: center; gap: clamp(24px, 4vw, 64px); padding-top: 36px;
+  max-width: 1100px;
+}
+.landing-intro .landing-title {
+  grid-column: 2; grid-row: 1; padding: 0; margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(38px, 5vw, 68px); font-weight: 400;
+  line-height: 1.07; letter-spacing: -.035em; text-wrap: balance;
+}
+@media (max-width: 820px) {
+  .landing-intro { order: -2; grid-template-columns: 1fr; gap: 20px; padding-top: 28px; margin-bottom: 28px; }
+  .landing-intro .landing-title { grid-column: 1; grid-row: 1; font-size: clamp(38px, 8vw, 54px); }
+}
+
+/* Keep the reference's two-column composition on mobile as well. */
+@media (max-width: 820px) {
+  .landing-intro {
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.55fr);
+    align-items: center; gap: 18px; padding-top: 30px; margin-bottom: 24px;
+  }
+  .landing-intro .landing-title {
+    grid-column: 2; grid-row: 1; font-size: clamp(29px, 6.8vw, 52px);
+    line-height: 1.1; text-wrap: initial; overflow-wrap: normal;
+  }
+}
+
+.landing-headline { grid-column: 2; grid-row: 1; min-width: 0; }
+.landing-kicker {
+  margin: 0 0 14px; font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(48px, 6vw, 86px); font-weight: 700;
+  line-height: 1; letter-spacing: -.045em;
+}
+@media (max-width: 820px) {
+  .landing-kicker { font-size: clamp(38px, 8.5vw, 64px); margin-bottom: 12px; }
+}
+
+/* Size both headlines against the same column, preserving the intended line breaks. */
+.landing-headline { container-type: inline-size; }
+.landing-headline .landing-kicker { font-size: 20cqw; white-space: nowrap; }
+.landing-intro .landing-headline .landing-title { font-size: 14cqw; text-wrap: initial; }
+.landing-headline .landing-title span { display: block; white-space: nowrap; }
+
+/* Slightly smaller heading; preserve the subtitle's original typography. */
+.landing-headline .landing-kicker { font-size: 14cqw; text-align: left; line-height: 1.1; margin-bottom: 0; }
+
+
+
+.landing-visual { display: grid; gap: 28px; justify-items: center; }
+@media (max-width: 820px) {
+  .landing-visual { order: -1; margin-bottom: 28px; }
+}
+
+/* Trial: centered, larger headline above the cube. */
+.landing-intro { grid-template-columns: minmax(0, 1fr); max-width: none; justify-items: center; }
+.landing-headline { grid-column: 1; width: min(100%, 760px); }
+.landing-intro .landing-headline .landing-title {
+  text-align: center; font-size: clamp(28px, 4vw, 48px); justify-self: center;
+}
+.landing-headline .landing-kicker {
+  text-align: center; font-size: clamp(28px, 4.2vw, 52px);
+}
+
+/* Let the subtitle use the available screen width instead of fixed short lines. */
+.landing-headline { width: 100%; }
+.landing-intro .landing-headline .landing-title { width: 100%; }
+.landing-headline .landing-title span { display: inline; white-space: normal; }
+
+.landing-intro .landing-headline .landing-title {
+  width: 88%; max-width: 26ch; margin-inline: auto;
+}
+
+.landing-headline .landing-kicker { font-size: clamp(40px, 5.8vw, 74px); }
+
+/* Restore the left-aligned editorial headline. */
+.landing-intro { justify-items: start; }
+.landing-headline { width: min(100%, 760px); }
+.landing-headline .landing-kicker {
+  text-align: left; font-size: clamp(28px, 4vw, 48px); line-height: 1.1;
+}
+.landing-intro .landing-headline .landing-title {
+  width: 100%; max-width: none; margin-inline: 0; text-align: left;
+  font-size: clamp(28px, 4vw, 48px); justify-self: start;
+}
+.landing-headline .landing-title span { display: block; white-space: normal; }
+
+.landing-headline .landing-kicker,
+.landing-intro .landing-headline .landing-title {
+  font-size: clamp(34px, 5vw, 60px);
+}
+
+.landing-intro { justify-items: center; }
+.landing-headline .landing-kicker,
+.landing-intro .landing-headline .landing-title { text-align: center; }
+
+.landing-headline { width: fit-content; max-width: 100%; }
+.landing-headline .landing-kicker,
+.landing-intro .landing-headline .landing-title { text-align: left; }
+
+/* Center the copy's intrinsic-width box; keep every line left-aligned. */
+.landing-headline {
+  container-type: normal;
+  width: max-content;
+  max-width: 100%;
+  justify-self: center;
+}
+.landing-intro .landing-headline .landing-title {
+  width: auto;
+  text-align: left;
+}
+.landing-headline .landing-kicker { text-align: left; }
+
+.landing-headline .landing-kicker,
+.landing-intro .landing-headline .landing-title { text-align: center; }
+
+.landing-headline { width: min(100%, 760px); }
+.landing-intro .landing-headline .landing-title {
+  font-size: clamp(23px, 4vw, 42px);
+  line-height: 1.15;
+}
+.landing-headline .landing-title span { display: block; white-space: nowrap; }
+
+.landing-intro { width: 100%; max-width: none; }
+.landing-headline { width: 100%; max-width: none; justify-self: stretch; }
+.landing-intro .landing-headline .landing-title {
+  width: 100%; max-width: none; margin-inline: 0; text-align: center;
+}
+.landing-headline .landing-kicker { width: 100%; text-align: center; }
+
+.landing-intro .landing-headline .landing-title {
+  font-size: clamp(25px, 4.5vw, 48px);
+}
+
+.landing-intro .landing-headline .landing-title {
+  font-size: clamp(27px, 4.8vw, 52px);
+}
+
+.landing-headline .landing-kicker { margin-bottom: 12px; }
+
+.start-test-link {
+  display: inline-flex; align-items: center; justify-content: center; gap: 14px;
+  min-height: 52px; padding: 12px 8px; color: var(--fg); text-decoration: none;
+  font-size: clamp(22px, 3vw, 28px); font-weight: 750; line-height: 1.25;
+}
+.start-test-link:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+
+.start-test-link {
+  border: 1.5px solid var(--fg);
+  padding: 16px 24px;
+}
+
+
+.start-test-link {
+  background: var(--bg);
+  transition: background-color 180ms ease, color 180ms ease, transform 140ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.start-test-link {
+  min-height: 48px;
+  padding: 13px 20px;
+  font-size: min(clamp(19px, 2.5vw, 24px), 6vw);
+}
+
+.landing-intro .landing-headline .landing-title {
+  font-size: clamp(31px, 5.3vw, 58px);
+}
+.landing-headline .landing-title span { white-space: normal; }
+
+.landing-intro .landing-headline .landing-title {
+  font-size: clamp(36px, 6vw, 66px);
+}
+
+.landing-intro .landing-headline .landing-title {
+  font-size: clamp(35px, 5.8vw, 64px);
+}
+
+.landing-intro .landing-headline .landing-title {
+  width: calc(100% - 32px);
+  margin-inline: auto;
+}
+
+/* Let the sentence wrap naturally into balanced lines. */
+.landing-intro .landing-headline .landing-title {
+  width: calc(100% - 32px);
+  max-width: 19ch;
+  margin-inline: auto;
+  text-wrap: balance;
+}
+
+/* Centred and balanced in two lines: the longer one measures 9.48em, so 11em
+   per column leaves it at ~85% width, and 13em of width rules out one line.
+   Capped below the kicker so it stays the larger of the two.
+   TODO: 9.48em is measured from this exact sentence; rewording it means
+   re-measuring it (or deriving it). */
+.landing-headline { container-type: inline-size; }
+.landing-intro .landing-headline .landing-title {
+  font-size: min(52px, 100cqw / 11);
+  line-height: 1.2;
+  width: 100%;
+  max-width: 13em;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* The kicker never wraps (5.76em): sized from the column like the subtitle, a touch larger. */
+.landing-headline .landing-kicker {
+  font-size: min(54px, 100cqw / 10.5);
+  margin-bottom: .5em; /* room before the subtitle, scaled with the type */
+}
+
+/* A little more room between the header and the headline. */
+.landing-intro { padding-top: var(--page-top); }
+
+/* The first screen fills the visible screen below the header, headline on top,
+   cube in the middle, button at the bottom. On mobile the button's centre sits at
+   about 83% of the height, where the thumb reaches without stretching.
+   svh: measured with the browser bars shown, so they never cover the button. */
+.landing { --header-h: 61px; --notice-h: 32px; --page-x: clamp(36px, 6.5vw, 104px); } /* side margin of every block */
+.landing-header { height: var(--header-h); padding-block: 0; }
+.landing-main { display: block; padding: 0; }
+.landing-hero {
+  display: flex; flex-direction: column; padding-inline: var(--page-x);
+  min-height: calc(100svh - var(--header-h) - var(--notice-h)); padding-bottom: var(--thumb-bottom);
+}
+.landing-intro { margin-bottom: 0; }
+.landing-visual { flex: 1; display: flex; flex-direction: column; align-items: center; margin-bottom: 0; }
+/* The cube floats midway between the headline and the button: the spare height
+   and the minimum room (padding) are the same above and below it. */
+.landing-visual { gap: 0; }
+.landing-visual .cube-figure { flex: 1; align-content: center; padding-block: 20px; }
+@media (min-width: 821px) {
+  .cube-figure { --s: min(72px, 7dvh); }
+}
+/* How far from the bottom of the screen the main button sits: the same on every page
+   that has one (the hero's, the test page's). */
+.landing { --thumb-bottom: 8svh; }
+@media (max-width: 820px) {
+  .landing { --thumb-bottom: 13svh; }
+}
+
+/* Second screen: the two tests, on the inverted palette, as an editorial spread. */
+.test-sources {
+  /* Content at most 1100px wide, left-aligned within it. */
+  padding: var(--section-top) max(var(--page-x), (100% - 1100px) / 2) clamp(64px, 10vw, 128px);
+  color: var(--fg); background: var(--bg);
+}
+.test-sources-lede {
+  margin-block: 0 clamp(48px, 7vw, 88px); max-width: 24ch;
+  font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 3.6vw, 44px);
+  line-height: 1.15; letter-spacing: -.03em;
+  /* Justified with hyphens (Spanish, from lang="es"); words may break from 5 letters,
+     so the few words per line do not leave wide gaps. */
+  text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2;
+}
+.test-sources-lede p { margin: 0; }
+.test-sources-lede p + p { margin-top: .5em; }
+/* The size of the section statements: this one and the method's title share it. */
+.landing {
+  /* The standard room between the header and the first title, on every page. */
+  --page-top: clamp(48px, 4.5vw, 60px);
+  --statement: calc(1.25 * clamp(24px, 3.6vw, 44px)); --section-top: clamp(96px, 14vw, 176px); /* room above each section */ }
+.test-sources-lede p:first-child { font-size: var(--statement); } /* 1.25 times the paragraph under it */
+.test-sources-lede strong { font-weight: 700; }
+.test-source-details p:not(.test-source-period) { max-width: 38ch; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+.test-source-list {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 0 clamp(32px, 6vw, 96px); padding: 0; list-style: none; counter-reset: test-source;
+  align-content: start; /* any room reserved below (Stickers.tsx) stays below, not between */
+}
+/* Numbered by the list itself: 01, 02… */
+.test-source {
+  display: flex; flex-direction: column; /* the buttons line up at the bottom of both columns */
+  counter-increment: test-source; padding-block: clamp(32px, 5vw, 48px) 16px;
+}
+.test-source-head { display: flex; margin-bottom: 16px; }
+.test-source h2 { margin: 0 0 14px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(25px, 3vw, 34px); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; } /* same type as the statement above */
+.test-source h2::before { content: counter(test-source, decimal-leading-zero); margin-right: .35em; font-weight: 400; }
+.test-source-details p { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
+/* The details fill the rest of the column, so the buttons line up at the bottom. */
+.test-source-details { flex: 1; display: grid; grid-template-rows: 1fr; }
+.test-source-details > div { display: flex; flex-direction: column; min-height: 0; }
+.test-source .test-source-period { margin: 12px 0 0; text-align: center; /* under the buttons, centred on them */ color: var(--muted); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; }
+/* As many equal buttons as lengths offered. */
+.test-source-start { margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.test-source-start span { flex-basis: 100%; margin-bottom: 4px; font-size: 15px; font-weight: 750; }
+.test-source-start button {
+  flex: 1; display: grid; justify-items: center; gap: 2px; min-height: 60px; padding: 8px 4px;
+  border: 1.5px solid var(--fg); font-size: 13px; font-weight: 700; color: color-mix(in srgb, var(--fg) 80%, var(--bg));
+  transition: background-color 180ms ease, color 180ms ease;
+}
+.test-source-start strong { font-family: Georgia, 'Times New Roman', serif; font-size: 28px; line-height: 1; color: var(--fg); }
+/* The shortest test, first, is the invitation to start: filled, the colours inverted. */
+.test-source-start button:first-of-type, .test-source-start button:first-of-type strong { color: var(--bg); background: var(--fg); }
+.test-source-start button:first-of-type { color: color-mix(in srgb, var(--bg) 80%, var(--fg)); }
+
+/* The parties' stickers: a row beside each test's number, where they land, and the
+   cloud under the statement where they float mixed up first (Stickers.tsx). The cloud
+   only takes room when the animation runs. */
+.sticker-slots { --sz: clamp(14px, 1.6vw, 20px); position: relative; /* the stickers measure from it */ display: flex; gap: calc(var(--sz) * .3); }
+.sticker-slots i { width: var(--sz); height: var(--sz); border-radius: calc(var(--sz) * .14); will-change: transform; }
+.test-sources[data-sorting] .test-sources-lede { margin-bottom: clamp(22px, 3.5vw, 38px); } /* the cloud a little under it, not touching */
+.test-sources[data-sorting] .sticker-cloud { --sz: clamp(14px, 1.6vw, 20px); width: 100%; height: clamp(100px, 12vw, 140px); border: 2px solid color-mix(in srgb, var(--fg) 40%, var(--bg)); border-radius: 12px; /* framed, apart from the tests; rounded like the buttons */ margin-bottom: clamp(32px, 5vw, 48px); }
+/* While sorting, the tests come folded, stickers and title only (data-open unset on
+   the list), then unfold; rows 0fr to 1fr animate the height. */
+.test-sources[data-sorting] .test-source h2 { transition: opacity .8s ease, transform .8s ease, margin .7s ease; }
+/* Folded, the tests sit close together; unfolding opens the room between them. */
+.test-sources[data-sorting] .test-source-list:not([data-open]) .test-source { padding-block: 24px 20px; }
+.test-sources[data-sorting] .test-source-list:not([data-open]) .test-source h2 { margin-bottom: 0; }
+.test-sources[data-sorting] .test-source-details { transition: grid-template-rows .7s ease, opacity .7s ease; }
+.test-sources[data-sorting] .test-source-list:not([data-open]) .test-source-details { grid-template-rows: 0fr; opacity: 0; }
+.test-sources[data-sorting] .test-source-details > div { overflow: clip; overflow-clip-margin: 8px; /* room for focus rings */ }
+/* Nothing of the tests shows until the list scrolls well in (data-shown on the list);
+   their stickers come with the cloud. */
+.test-sources[data-sorting] .test-source-list:not([data-shown]) .test-source h2 { opacity: 0; transform: translateY(24px); }
+.test-sources[data-sorting] .test-source { transition: padding .7s ease; }
+.test-sources:not([data-sorting]) .sticker-cloud { display: none; }
+.sticker-cloud { position: relative; }
+.sticker-cloud i { position: absolute; top: 0; left: 0; width: var(--sz); height: var(--sz); border-radius: calc(var(--sz) * .14); }
+
+/* The first screen fades in on load, as the rest does on scroll: the question, the
+   subtitle, then the button; the cube is there from the start. Pure CSS, so it needs no
+   JavaScript and the prerendered text never flashes. */
+@keyframes landing-in { from { opacity: 0; transform: translateY(24px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .landing-headline > *, .landing-cta { animation: landing-in 1s cubic-bezier(.2, .6, .2, 1) both; }
+  .landing-headline > :first-child { animation-delay: .1s; }
+  .landing-headline > :nth-child(2) { animation-delay: .45s; }
+  .landing-cta { animation-delay: .8s; }
+  /* The test page: the title and what goes with it, then the keys, both together in the
+     middle of the screen (--meet-*, useMeetIntro in TestPage.tsx); then they part, to their
+     places, and the modes appear in the blank left between them; the line last. Paused
+     until the distances are measured. */
+  .test-modes hgroup > *, .test-modes > :not(hgroup) { animation: landing-in .8s cubic-bezier(.2, .6, .2, 1) both; }
+  .test-modes hgroup > :first-child { animation-delay: 0s; }
+  .test-modes hgroup > :nth-child(2) { animation-delay: .12s; }
+  .test-modes hgroup > :nth-child(3) { animation-delay: .24s; }
+  .test-modes > .test-modes-start {
+    animation: landing-in .8s cubic-bezier(.2, .6, .2, 1) .36s both, test-meet-up .7s var(--meet-ease) .95s both;
+  }
+  .test-modes > .test-modes-source {
+    animation: landing-in .8s cubic-bezier(.2, .6, .2, 1) .44s both, test-meet-up-note .7s var(--meet-ease) .95s both;
+  }
+  .test-modes hgroup { animation: test-meet-down .7s var(--meet-ease) .95s both; }
+  /* The two modes one after the other. */
+  .test-modes > .test-modes-info { animation: none; }
+  .test-modes-info > div { animation: test-modes-in .6s cubic-bezier(.2, .6, .2, 1) 1.55s both; }
+  .test-modes-info > div:nth-child(2) { animation-delay: 1.72s; }
+  .test-modes > .test-modes-motto { animation-delay: 1.95s; }
+  .test-modes { --meet-ease: cubic-bezier(.45, 0, .2, 1); }
+  .test-modes:not([data-ready]), .test-modes:not([data-ready]) * { animation-play-state: paused; }
+}
+@keyframes test-meet-down { from { translate: 0 var(--meet-top, 0px); } }
+@keyframes test-meet-up { from { translate: 0 calc(-1 * var(--meet-bottom, 0px)); } }
+/* The note under the keys has its own translate (its place under them): kept. */
+@keyframes test-meet-up-note { from { translate: 0 calc(100% - var(--meet-bottom, 0px)); } to { translate: 0 100%; } }
+/* Into the blank left between them once they have parted. */
+@keyframes test-modes-in { from { opacity: 0; transform: scale(.96); } }
+@keyframes panel-in { from { opacity: 0; transform: translateY(16px) scale(.96); } }
+/* The same, twice more under other names, to replay them (data-swap on the test page). */
+@keyframes panel-in-a { from { opacity: 0; transform: translateY(16px) scale(.96); } }
+@keyframes panel-in-b { from { opacity: 0; transform: translateY(16px) scale(.96); } }
+@keyframes item-in-a { from { opacity: 0; transform: translateY(24px); } }
+@keyframes item-in-b { from { opacity: 0; transform: translateY(24px); } }
+
+/* Fading in as they come on screen (data-reveal; useReveal in Landing.tsx), one after
+   another within each section. */
+.landing[data-reveals] [data-reveal] { transition: opacity .8s ease, transform .8s ease; }
+.landing[data-reveals] [data-reveal]:not([data-shown]) { opacity: 0; transform: translateY(24px); }
+.landing[data-reveals] [data-reveal] + [data-reveal] { transition-delay: .2s; }
+.landing[data-reveals] [data-reveal] + [data-reveal] + [data-reveal] { transition-delay: .4s; }
+.landing[data-reveals] .test-sources-lede + .sticker-cloud[data-reveal] { transition-delay: .4s; }
+.test-sources[data-sorting] .sticker-slots i { transition: opacity .8s ease .4s; } /* with the cloud */
+.test-source-list[data-measuring], .test-source-list[data-measuring] * { transition: none !important; } /* measuring the unfolded size (Stickers.tsx) */
+
+/* A glimpse of the method after the tests, linking to the methodology page.
+   Mobile first: one column; wider screens only get more room. */
+.landing-method { padding: var(--section-top) var(--page-x) clamp(56px, 10vw, 112px); } /* on the page's side margin, as every other section (not centred on a column of its own) */
+.landing-method h2 {
+  margin: 0 0 16px; max-width: 18ch; font-family: Georgia, 'Times New Roman', serif;
+  font-size: var(--statement); font-weight: 700; line-height: 1.15; letter-spacing: -.03em;
+}
+.landing-method p { margin: 0 0 24px; max-width: 38ch; font-size: 17px; line-height: 1.55; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+/* The link is a .start-test-link, like the hero's button: same box and same response
+   to hover and press; only the arrow is its own. */
+/* The arrow pulls away from the words when the link is pressed (or hovered). */
+.arrow { width: 1.15em; height: 1.15em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: square; transition: transform .25s cubic-bezier(.3, 0, .2, 1); }
+.landing-method-link:active .arrow { transform: translateX(8px); }
+@media (hover: hover) { .landing-method-link:hover .arrow { transform: translateX(8px); } }

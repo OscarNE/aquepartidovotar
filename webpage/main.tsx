@@ -1,8 +1,28 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
-import { App, followHeaderHidden, themeLabel } from './App'
+import { App } from './App'
+import { followHeaderHidden, themeLabel } from './SiteChrome'
 import { fitWidth } from './fitWidth'
+import { LANGUAGES, storeLanguage, storedLanguage, type LanguageCode } from './language'
 import { paceRollingFloor } from './RollingCubes'
+
+// The language chosen in the menu (language.ts), on every page: the choice shown and kept;
+// another than Spanish says, in that language, that its translation is on its way.
+const showLanguage = (code: LanguageCode) => {
+  const language = LANGUAGES.find((each) => each.code === code)
+  for (const button of document.querySelectorAll<HTMLElement>('[data-language]')) button.setAttribute('aria-pressed', String(button.dataset.language === code))
+  for (const soon of document.querySelectorAll<HTMLElement>('.site-language-soon')) {
+    soon.textContent = language?.soon ?? ''
+    soon.lang = code
+  }
+}
+document.addEventListener('click', (event) => {
+  const button = (event.target as Element).closest<HTMLElement>('[data-language]')
+  if (!button) return
+  const code = button.dataset.language as LanguageCode
+  try { storeLanguage(code) } catch { /* Storage may be disabled. */ }
+  showLanguage(code)
+})
 
 const root = document.getElementById('root')
 if (root) {
@@ -18,7 +38,7 @@ if (root) {
   // The header hides while scrolling down, as on the landing (SiteHeader).
   const header = document.querySelector<HTMLElement>('.landing-header')
   if (header) followHeaderHidden((hidden) => header.toggleAttribute('data-hidden', hidden))
-  // The theme switch (StaticThemeToggle): as on the landing (App.tsx, useTheme), the
+  // The theme switch (StaticThemeToggle): as on the landing (SiteChrome.tsx, useTheme), the
   // choice remembered, the page and the browser's bar in the other theme, cross-faded.
   for (const toggle of document.querySelectorAll<HTMLElement>('[data-theme-toggle]')) {
     const page = toggle.closest<HTMLElement>('.landing')
@@ -198,6 +218,12 @@ if (root) {
     // Hidden by its style (the .landing grid would override the hidden attribute).
     page.style.display = 'none'
     scrollTo(0, 0)
-    quiz.render(<StrictMode><App start={{ test, length: 20, only }} onLeave={leave} /></StrictMode>)
+    quiz.render(<StrictMode><App start={{ test, length: only.length, only }} onLeave={leave} /></StrictMode>)
   })
 }
+
+// The language kept from a visit before, shown in the menu: now, and each time the menu
+// opens (a page React draws may not have drawn it yet).
+const showStoredLanguage = () => { try { showLanguage(storedLanguage()) } catch { /* Storage may be disabled. */ } }
+showStoredLanguage()
+document.addEventListener('toggle', (event) => { if ((event.target as Element).matches?.('.site-navigation')) showStoredLanguage() }, true)

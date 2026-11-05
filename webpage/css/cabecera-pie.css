@@ -1,0 +1,100 @@
+/* The election notice, the header (and the theme switch) and the footer, on every page. */
+
+/* Election notice: an inverted strip above the header, small enough not to compete with the hero. */
+.election-notice {
+  height: var(--notice-h); margin: 0; padding-inline: 12px;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  background: var(--fg);
+  color: color-mix(in srgb, var(--bg) 75%, var(--fg));
+  font-size: 13px; line-height: 1.2; white-space: nowrap; /* one line; 13px is the floor for labels */
+}
+.calendar-icon { width: 1.5em; height: 1.5em; flex-shrink: 0; fill: currentColor; }
+.notice-label { font-size: .8em; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; color: var(--bg); }
+/* With the dark theme, the lifted black of .inverted instead of white. */
+.landing[data-theme="dark"] .election-notice { background: #000; color: color-mix(in srgb, var(--fg) 75%, var(--bg)); }
+.landing[data-theme="dark"] .notice-label { color: var(--fg); }
+
+/* Theme switch: the page cross-fades (view transition) and the new icon turns in. */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
+/* Only during the switch: the icon has its own transition group. */
+.theme-icon { view-transition-name: theme-icon; }
+/* The static pages' switch carries both icons: only the one for the theme on shows. */
+.landing[data-theme="light"] [data-theme-toggle] .theme-icon[data-for="dark"], .landing[data-theme="dark"] [data-theme-toggle] .theme-icon[data-for="light"] { display: none; }
+::view-transition-old(theme-icon) { animation: none; opacity: 0; }
+::view-transition-new(theme-icon) { animation: theme-icon-in .35s ease-out; }
+@keyframes theme-icon-in { from { opacity: 0; transform: rotate(-60deg) scale(.7); } }
+
+/* The header stays at the top of the screen, slides away while scrolling down and
+   comes back on scroll up (see useHeaderHidden). */
+.landing-header {
+  position: sticky; top: 0; background: var(--bg);
+  transition: transform .25s ease;
+}
+.landing-header[data-hidden] { transform: translateY(-100%); }
+
+/* The footer. Never white: black with both themes (with the dark one the page is the
+   lifted black, so it still stands apart). Mobile first: everything stacked; from 1000px
+   the top part in three columns split by lines, and the bar and small print side by side. */
+.site-footer {
+  --bg: #000; --fg: #fff; --muted: #9a9a9a; --line: #2e2e2e; --card: #121212;
+  padding: clamp(56px, 8vw, 96px) var(--page-x) 32px;
+  background: var(--bg); color: var(--fg); font-size: 15px;
+}
+.site-footer p { margin: 0; }
+.site-footer a { color: var(--fg); }
+.site-footer a:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+.site-footer h2 { margin: 0 0 20px; font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+
+.site-footer-main { display: grid; gap: 40px; }
+/* Stacked, each part is split from the next by a line; side by side, by a vertical one. */
+.site-footer-main > * + * { padding-top: 40px; border-top: 1px solid var(--line); }
+.site-footer-about { display: grid; gap: 12px; justify-items: start; align-content: start; }
+.site-footer-brand { text-decoration: none; }
+.site-footer-brand .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; letter-spacing: -.03em; }
+.site-footer-brand .brand-logo { width: 30px; height: 30px; }
+/* The project's words across their whole column (no reading measure of their own: the
+   column already is one), at a size that grows a little with the screen. */
+.site-footer-about { max-width: none; }
+.site-footer-about .site-footer-brand { margin-bottom: 4px; }
+.site-footer-about p { color: var(--muted); font-size: clamp(18px, .9vw + 6px, 22px); line-height: 1.55; text-align: justify; hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+
+.site-footer-explore ul, .site-footer-contact ul { margin: 0; padding: 0; list-style: none; }
+.site-footer-explore a {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 17px; text-decoration: none;
+}
+.site-footer-explore li:last-child a { border-bottom: 0; } /* the section line follows */
+.site-footer-explore .arrow { width: 16px; height: 16px; color: var(--muted); }
+@media (hover: hover) { .site-footer-explore a:hover .arrow { color: var(--fg); transform: translateX(6px); } }
+.site-footer-explore a:active .arrow { transform: translateX(6px); }
+
+.site-footer-contact ul { display: grid; gap: 10px; }
+.site-footer-contact li {
+  display: flex; align-items: center; gap: 14px; padding: 16px 18px;
+  border-radius: 14px; background: var(--card); font-size: 16px; overflow-wrap: anywhere;
+}
+.site-footer-contact li a { text-decoration: none; }
+.site-footer-contact li.site-footer-coffee { padding: 6px 0 0; background: none; } /* the coffee: its own key, not a card */
+.site-footer-contact li.site-footer-coffee a:hover { text-decoration: none; }
+.site-footer-contact li a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.site-footer-icon { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.site-footer-bar {
+  display: grid; gap: 16px; margin-top: 40px; /* as between the parts above */ padding: 28px 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--muted);
+}
+.site-footer-bar strong { color: var(--fg); }
+.site-footer-bar nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.site-footer-bar nav a { color: var(--muted); font-weight: 600; text-decoration: none; }
+.site-footer-bar nav a:hover { color: var(--fg); }
+
+.site-footer-fine { display: grid; grid-template-columns: auto 1fr; gap: 20px; padding-top: 28px; align-items: start; }
+.site-footer-fine img { width: 68px; height: 68px; } /* the designer's mark: a signature's weight, under the project's own */
+.site-footer-fine > div { display: grid; gap: 8px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.site-footer-fine strong { color: var(--fg); }
+.site-footer-author { grid-column: 1 / -1; display: grid; gap: 12px; }
+.site-footer-author nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; font-size: 15px; font-weight: 700; }
+.site-footer-author nav > a { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+.site-footer-author nav > a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.site-footer-out { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; }
+.site-footer-copy { color: var(--muted); font-size: 13px; }

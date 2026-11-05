@@ -25,8 +25,11 @@ try {
   assert.match(markup, /<h2[\s>]/, 'Expected the h2s of the second screen')
   assert.match(markup, /Congreso/)
   const text = markup.replace(/<!--.*?-->/g, '').replace(/<[^>]+>/g, '')
-  assert.match(text, /20 preguntas/)
-  assert.match(text, /50 preguntas/)
+  // Each test's lengths, as its quiz file gives them (metadata.test.levels).
+  for (const test of ['programas', 'votaciones']) {
+    const quiz = JSON.parse(await readFile(`public/data/quiz-${test}.json`, 'utf8'))
+    for (const length of quiz.metadata.test.levels) assert.match(text, new RegExp(`${length} preguntas`))
+  }
   assert.match(html, /rel="canonical" href="https:\/\/aquepartidovotar.es\/"/)
   await writeFile('dist/index.html', html)
   // The test page: the same template and bundle, prerendered as the test page.

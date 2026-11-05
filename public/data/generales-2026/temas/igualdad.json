@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "igualdad-paridad-ley",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Debería la ley obligar a que haya una presencia equilibrada de mujeres y hombres en listas electorales, gobiernos y órganos de dirección?",
           "context": "Una norma de paridad fija porcentajes mínimos para cada sexo en ciertos órganos. A favor se dice que corrige la infrarrepresentación de las mujeres; en contra, que limita la libertad de cada organización para elegir a sus miembros.",
           "answers": [
@@ -669,7 +669,7 @@
       "questions": [
         {
           "id": "igualdad-ley-violencia-genero",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con la actual ley integral contra la violencia de género, que se centra en la violencia ejercida contra las mujeres por sus parejas o exparejas?",
           "context": "La ley vigente regula la violencia contra las mujeres en el ámbito de la pareja. Los partidos proponen mantenerla con el Pacto de Estado, ampliar su alcance o derogarla.",
           "answers": [
@@ -1489,6 +1489,6 @@
     "summary": "Paridad obligatoria, ley integral contra la violencia de género y juzgados especializados: qué votan y qué proponen los partidos."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "e264972cb40b7bad"
+  "updated": "2026-11-02",
+  "hash": "d40baa820e834166"
 }

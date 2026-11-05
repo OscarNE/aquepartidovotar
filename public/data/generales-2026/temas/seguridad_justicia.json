@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "seguridad_justicia-multirreincidencia",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Debería la ley castigar con más dureza a quienes cometen de forma reiterada delitos como hurtos o estafas?",
           "context": "En España se debate si repetir delitos de menor gravedad debe tener penas más duras. Quienes defienden cambiar la ley creen que la reiteración merece una respuesta más firme. Quienes se oponen creen que las penas actuales son suficientes.",
           "answers": [
@@ -331,7 +331,7 @@
         },
         {
           "id": "seguridad_justicia-prision-permanente-revisable",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué postura defiendes sobre la prisión permanente revisable y su posible aplicación a más delitos?",
           "context": "La prisión permanente revisable es una pena de cárcel sin una duración máxima fijada de antemano, cuya continuidad se revisa tras un período mínimo de cumplimiento. El Congreso votó si admitir a trámite una propuesta para aplicarla en más supuestos de los actuales.",
           "answers": [
@@ -857,7 +857,7 @@
       "questions": [
         {
           "id": "seguridad_justicia-prision-permanente",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con la prisión permanente revisable en el Código Penal?",
           "context": "La prisión permanente revisable es una pena de cárcel de duración no fijada de antemano, que se revisa una vez cumplido un periodo mínimo. Los partidos discrepan sobre si debe mantenerse, ampliarse o suprimirse.",
           "answers": [
@@ -1060,7 +1060,7 @@
         },
         {
           "id": "seguridad_justicia-modelo-policial",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Cómo debería repartirse la responsabilidad en seguridad pública entre el Estado y las comunidades autónomas?",
           "context": "En España existen cuerpos policiales estatales y cuerpos autonómicos, y las competencias de cada uno varían según el territorio.",
           "answers": [
@@ -1872,6 +1872,6 @@
     "summary": "Penas por reiteración de delitos, prisión permanente revisable, reparto de la policía entre Estado y comunidades y Ley de Seguridad Ciudadana."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "4b8b09ad65f1f2f0"
+  "updated": "2026-11-02",
+  "hash": "7015f645b1f0c711"
 }

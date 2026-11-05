@@ -3,6 +3,7 @@ import { Arrow } from './Arrow'
 import { MergeCube } from './MergeCube'
 import { InfoPage } from './Pages'
 import { RollingCubes } from './RollingCubes'
+import { EFFECT_WORDS } from './score'
 
 // What the page states about each test, computed from its quiz file at build time
 // (prerender.tsx), so the figures follow the data instead of being written by hand.
@@ -51,12 +52,13 @@ function Share({ name, stats }: { name: string, stats: TestStats }) {
 }
 
 // The value of an answer for a party, as a row: the figure and a bar of its weight.
+// The words are the result's (EFFECT_WORDS): the same ones under «Tus respuestas».
 const SCALE: [string, number, string][] = [
-  ['+2', 2, 'coincide con la posición del partido'],
-  ['+1', 1, 'coincide en parte o es compatible con ella'],
-  ['0', 0, 'es neutra, o no consta la posición del partido'],
-  ['−1', -1, 'se aleja de su posición'],
-  ['−2', -2, 'es contraria a su posición'],
+  [EFFECT_WORDS[2], 2, 'coincide con la posición del partido'],
+  [EFFECT_WORDS[1], 1, 'coincide en parte o es compatible con ella'],
+  [EFFECT_WORDS[0], 0, 'es neutra, o no consta la posición del partido'],
+  [EFFECT_WORDS[-1], -1, 'se aleja de su posición'],
+  [EFFECT_WORDS[-2], -2, 'es contraria a su posición'],
 ]
 
 // The methodology, as it is today: a draft to review, not yet indexed (see prerender.mjs).
@@ -116,7 +118,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         </p>
         <p>
           Qué preguntas entran lo decide un algoritmo fijo: va por rondas y en cada una toma la mejor pregunta de
-          cada tema, evitando repetir el mismo asunto. Por eso el test de 20 preguntas tiene una de cada tema, y
+          cada tema, evitando repetir el mismo asunto. Por eso el test de {votaciones.topics} preguntas tiene una de cada tema, y
           el de {votaciones.questions} añade más rondas.
         </p>
       </section>
@@ -124,7 +126,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
       {/* The heart of it, set apart: a band of the other colour, like the landing's. */}
       <section className="method-step method-band inverted">
         <h2>Cómo se calcula tu afinidad</h2>
-        <p>Para cada partido, cada respuesta tiene un valor:</p>
+        <p>Para cada partido, cada respuesta encaja con su posición en uno de estos grados:</p>
         <table className="method-table method-scale">
           <tbody>
             {SCALE.map(([label, value, text]) => (
@@ -139,9 +141,14 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
           </tbody>
         </table>
         <p>
-          Tu afinidad con un partido es la suma de los valores de tus respuestas, llevada a una escala de 0 a 100:
-          100 sería coincidir en todas, 0 discrepar en todas y 50 quedar en tierra de nadie. El cálculo se hace en
-          tu navegador.
+          Tu afinidad con un partido va de −100 a +100. Parte de 0: lo que coincides y lo que te alejas de él, con
+          los grados de arriba, se compensa. +100 es haber elegido en todas tus preguntas la respuesta que más
+          coincide con ese partido, y −100, la que más choca con él. Entre medias, un +40 es el 40 % de lo que
+          podías coincidir con él en esas preguntas, y un −50, la mitad de lo que podías alejarte. Cada partido se
+          mide contra sí mismo porque no todos se pronuncian sobre todo: así, uno que solo trata la mitad de los
+          temas no queda por debajo de otro solo por hablar menos. Las preguntas en las que a un partido le dan
+          igual todas las respuestas no cuentan para él, y si su afinidad se apoya en menos de la mitad de tus
+          respuestas, el resultado lo avisa. El cálculo se hace en tu navegador.
         </p>
         <p>
           No es una probabilidad de voto ni dice que coincidas con todo el programa de un partido: mide cuánto se

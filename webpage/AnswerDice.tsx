@@ -234,7 +234,7 @@ export function AnswerDice({ colors }: { colors: string[] }) {
         ref={room}
         type="button"
         className="dice-room"
-        aria-label={`Tus ${colors.length} respuestas como dados, del color del partido al que más sumó cada una. Pulsa para tirarlos otra vez.`}
+        aria-label={`Tus respuestas como dados, del color del partido al que más sumó cada una. Pulsa para tirarlos otra vez.`}
         onClick={() => { if (landed) { setLanded(false); setRound((each) => each + 1) } }}
       >
         <div className="dice-floor" data-landed={landed ? '' : undefined} style={{ '--s': `${die}px`, '--w': FLOOR_W, '--d': FLOOR_D, '--lift': `${-size.height * 1.3}px`, '--cube-body': 'var(--bg)' } as CSSProperties}>

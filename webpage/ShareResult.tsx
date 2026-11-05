@@ -1,6 +1,13 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { signedScore } from './score'
 
-type Ranked = { id: string, name: string, shortName: string, color: string, similarity: number }
+type Ranked = { id: string, name: string, shortName: string, color: string, similarity: number | null, covered: number }
+
+// Who comes first: more than one if level in all the ranking goes by (calculateResults), none
+// put ahead of the others.
+export const winnersOf = <Party extends { similarity: number | null, covered: number }>(results: Party[]) =>
+  results.filter((party) => party.similarity === results[0].similarity && party.covered === results[0].covered)
+export const namesList = (names: string[]) => new Intl.ListFormat('es').format(names)
 
 // Sharing the result. Everything is made here, in the browser: the text, the picture
 // (a card with the brand, so a screenshot is never needed) and the links. The link
@@ -9,8 +16,14 @@ type Ranked = { id: string, name: string, shortName: string, color: string, simi
 const SITE = 'https://aquepartidovotar.es'
 const TEST_URL = `${SITE}/test/`
 
-function shareText(best: Ranked) {
-  return `Mi partido más afín en el test de Vota Mejor: ${best.name} (${best.similarity}/100). ¿Y el tuyo?`
+// Below 0 there is no affinity to speak of: the closest is only the one you are least far from.
+const below = (party: Ranked) => (party.similarity ?? 0) < 0
+
+function shareText(winners: Ranked[]) {
+  const score = signedScore(winners[0].similarity)
+  const names = namesList(winners.map((party) => party.name))
+  if (below(winners[0])) return `${winners.length > 1 ? 'Los que menos se alejan' : 'El que menos se aleja'} de mí en el test de Vota Mejor: ${names} (${score}). ¿Y de ti?`
+  return `${winners.length > 1 ? 'Mis partidos más afines' : 'Mi partido más afín'} en el test de Vota Mejor: ${names} (${score}). ¿Y el tuyo?`
 }
 
 // The card: 1080 × 1350 (4:5, fits feeds and stories), white, the site's type.
@@ -38,28 +51,34 @@ async function drawCard(results: Ranked[], testTitle: string): Promise<Blob | nu
   ctx.fillText('Vota Mejor', pad + 92, 126)
 
   const best = results[0]
+  const winners = winnersOf(results)
   ctx.textBaseline = 'alphabetic'
   ctx.fillStyle = '#626262'
   ctx.font = `700 30px ${sans}`
-  ctx.fillText('MI COINCIDENCIA MÁS CERCANA', pad, 300)
+  ctx.fillText(below(best)
+    ? (winners.length > 1 ? 'LOS QUE MENOS SE ALEJAN DE MÍ' : 'EL QUE MENOS SE ALEJA DE MÍ')
+    : (winners.length > 1 ? 'MIS COINCIDENCIAS MÁS CERCANAS' : 'MI COINCIDENCIA MÁS CERCANA'), pad, 300)
 
-  // The winner: its colour, its initials (as everyone knows it) and score.
+  // The winner (all, on a tie): its colour, its initials (as everyone knows it) and score.
+  // Smaller together if they would run into the score.
   ctx.font = `700 92px ${serif}`
-  const name = best.shortName
-  ctx.fillStyle = best.color
-  ctx.beginPath()
-  ctx.roundRect(pad, 352, 62, 62, 14)
-  ctx.fill()
-  ctx.fillStyle = '#000'
-  ctx.fillText(name, pad + 90, 412)
+  const wide = winners.reduce((total, party) => total + 90 + ctx.measureText(party.shortName).width + 36, -36)
+  const k = Math.min(1, 590 / wide)
+  ctx.font = `700 ${92 * k}px ${serif}`
+  let x = pad
+  for (const party of winners) {
+    ctx.fillStyle = party.color
+    ctx.beginPath()
+    ctx.roundRect(x, 412 - 60 * k, 62 * k, 62 * k, 14 * k)
+    ctx.fill()
+    ctx.fillStyle = '#000'
+    ctx.fillText(party.shortName, x + 90 * k, 412)
+    x += (90 + 36) * k + ctx.measureText(party.shortName).width
+  }
   ctx.textAlign = 'right'
-  ctx.font = `700 34px ${sans}`
-  const outOf = ctx.measureText('/100').width
-  ctx.fillStyle = '#626262'
-  ctx.fillText('/100', W - pad, 420)
   ctx.font = `700 120px ${serif}`
   ctx.fillStyle = '#000'
-  ctx.fillText(String(best.similarity), W - pad - outOf - 6, 420)
+  ctx.fillText(signedScore(best.similarity), W - pad, 420)
   ctx.textAlign = 'left'
 
   // The ranking: the first five, a line each.
@@ -84,16 +103,21 @@ async function drawCard(results: Ranked[], testTitle: string): Promise<Blob | nu
     }
     ctx.font = `700 40px ${sans}`
     ctx.textAlign = 'right'
-    ctx.fillText(String(party.similarity), W - pad, y)
+    ctx.fillText(signedScore(party.similarity), W - pad, y)
     ctx.textAlign = 'left'
     ctx.fillStyle = '#ececec'
     ctx.beginPath()
     ctx.roundRect(pad, y + 26, W - 2 * pad, 18, 9)
     ctx.fill()
+    // From the middle, as on the page: right if it agrees, left if not; the middle marked.
+    const middle = W / 2
+    const reach = ((W / 2 - pad) * Math.abs(party.similarity ?? 0)) / 100
     ctx.fillStyle = party.color
     ctx.beginPath()
-    ctx.roundRect(pad, y + 26, ((W - 2 * pad) * party.similarity) / 100, 18, 9)
+    ctx.roundRect((party.similarity ?? 0) < 0 ? middle - reach : middle, y + 26, reach, 18, 9)
     ctx.fill()
+    ctx.fillStyle = '#9a9a9a'
+    ctx.fillRect(middle - 1.5, y + 20, 3, 30)
   })
 
   ctx.fillStyle = '#626262'
@@ -121,7 +145,7 @@ export function ShareResult({ results, testTitle, children }: { results: Ranked[
   }, [note])
   if (!best) return null
 
-  const text = shareText(best)
+  const text = shareText(winnersOf(results))
   const copy = async (what: string, done: string) => {
     try {
       await navigator.clipboard.writeText(what)

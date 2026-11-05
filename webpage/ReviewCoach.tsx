@@ -11,7 +11,7 @@ const NOTES = [
   'Y aquí, para ver de dónde sale: la votación o el programa, con la cita original',
 ]
 
-type Box = { left: number, top: number, width: number, height: number }
+export type Box = { left: number, top: number, width: number, height: number }
 
 // Once seen, not again: a mark in the browser's own storage (like the theme), only "seen",
 // nothing about the answers or the result; it never leaves the device (Pages.tsx, the
@@ -108,10 +108,16 @@ export function ReviewCoach({ list }: { list: RefObject<HTMLOListElement | null>
     return () => document.removeEventListener('click', tap, true)
   }, [step]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  if ((step !== 1 && step !== 2) || !box) return null
+  return <CoachNote key={step} box={box} text={NOTES[step - 1]} />
+}
+
+// What a first-time note looks like: the screen dimmed but for its key, the note centred
+// under (or over) the key, kept on the screen, its arrow on the key.
+export function CoachNote({ box, text }: { box: Box, text: string }) {
   const root = typeof document === 'undefined' ? null : document.querySelector('.quiz-page')
-  if ((step !== 1 && step !== 2) || !box || !root) return null
+  if (!root) return null
   const below = box.top + box.height + 120 < innerHeight
-  // The note centred under (or over) its key, kept on the screen; its arrow on the key.
   const width = Math.min(300, innerWidth * 0.86)
   const centre = box.left + box.width / 2
   const left = Math.min(Math.max(centre - width / 2, 16), innerWidth - 16 - width)
@@ -119,7 +125,6 @@ export function ReviewCoach({ list }: { list: RefObject<HTMLOListElement | null>
     <div className="coach" aria-live="polite">
       <span className="coach-spot" style={{ left: box.left, top: box.top, width: box.width, height: box.height }} />
       <p
-        key={step}
         className="coach-note"
         data-above={below ? undefined : ''}
         style={{
@@ -129,7 +134,7 @@ export function ReviewCoach({ list }: { list: RefObject<HTMLOListElement | null>
           '--arrow': `${centre - left}px`,
         } as CSSProperties}
       >
-        {NOTES[step - 1]}
+        {text}
       </p>
     </div>,
     root,

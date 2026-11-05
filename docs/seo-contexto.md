@@ -15,8 +15,8 @@ corresponde a la persona titular del proyecto y a quien lleve lo legal:
    sustituir…»). Al ponerlos, `pending: false`.
 2. **Revisión jurídica** de Aviso legal, Privacidad y Cookies: son borradores. En
    especial, confirmar que guardar en el navegador (localStorage) solo la preferencia de
-   tema (claro/oscuro) y las marcas `coach-seen` y `context-hint-seen` (ya vio las
-   indicaciones del resultado o del test; ReviewCoach.tsx, Quiz.tsx) no exige banner ni consentimiento (en principio exento: son
+   tema (claro/oscuro) y las marcas `coach-seen`, `context-hint-seen` y `swap-coach-seen` (ya vio las
+   indicaciones del resultado o del test; ReviewCoach.tsx, Quiz.tsx, SwapCoach.tsx) no exige banner ni consentimiento (en principio exento: son
    funcionales y no salen del dispositivo) y si el alojamiento
    (CloudFront/WAF) guarda registros de acceso y cuánto tiempo: lo que diga Privacidad
    debe coincidir.
@@ -151,7 +151,7 @@ y el subtítulo, un `<p>`, «Descubre qué partido está más cerca de tus ideas
 columna (`cqw`): la frase siempre en dos líneas equilibradas, el titular un poco
 mayor y sin partirse. Son ajustes visuales iterados con la persona propietaria,
 aún sujetos a revisión en distintos tamaños de pantalla. Hay reglas sucesivas de prueba en
-landing.css: al consolidarlas, preservar el resultado de la cascada actual.
+`webpage/css/portada.css`: al consolidarlas, preservar el resultado de la cascada actual.
 
 Se retiró la leyenda de partidos debajo del cubo. En su lugar está el enlace
 «Realizar test político», con borde redondeado, hover y pulsación animada; lleva
@@ -216,8 +216,8 @@ claro y gris oscuro con el oscuro; nunca blanco.
   fuente original (`SourceNote.tsx`, compartida con las páginas de tema).
 - **Datos de los tests.** Los periodos de cada test están escritos a mano en
   `TESTS` de `webpage/Quiz.tsx` (TODO: sacarlos de `metadata.test`, lo que exige tocar
-  `curated/` con permiso). `metadata.test.levels` y el pipeline siguen en 10/30/50
-  mientras la web usa 20/50 (ver `public/data/README.md`).
+  `curated/` con permiso). Las longitudes sí salen ya de `metadata.test.levels`
+  (ver `public/data/README.md`).
 - **Metodología.** La sección «Qué ha
   revisado una persona» debe confirmarla la persona propietaria. Falta revisión visual en
   escritorio.

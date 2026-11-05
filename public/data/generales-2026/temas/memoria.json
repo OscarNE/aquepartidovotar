@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "memoria-23f-desclasificacion",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué debería hacer el Gobierno con la documentación oficial que conserva sobre el golpe de Estado del 23 de febrero de 1981?",
           "context": "Parte de esa documentación sigue sin ser pública. Hay quien defiende que su publicación aporta conocimiento histórico y quien señala que puede afectar a la seguridad o a datos personales.",
           "answers": [
@@ -564,7 +564,7 @@
       "questions": [
         {
           "id": "memoria-ley-vigente",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con la Ley de Memoria Democrática de 2022?",
           "context": "La ley regula aspectos como las exhumaciones, los símbolos y el reconocimiento de las víctimas de la Guerra Civil y la dictadura. Los partidos proponen desde derogarla hasta aplicarla o modificarla.",
           "answers": [
@@ -1547,6 +1547,6 @@
     "summary": "Ley de Memoria Democrática, financiación de exhumaciones y documentos del 23F: qué votan y qué proponen los partidos."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "2f20987f49a4f815"
+  "updated": "2026-11-02",
+  "hash": "4ab09cee75fc048b"
 }

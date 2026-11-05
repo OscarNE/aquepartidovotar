@@ -116,8 +116,9 @@ La web ofrece **dos tests** con preguntas propias, cada uno en `tests/<test>/`
   capturan como versión nueva y **se regeneran las preguntas** del test (decisión del
   2026-10-25), no solo los efectos. Ver [Actualizar](#actualizar-y-sacar-una-versión).
 
-En cada test el usuario elige 10, 30 o 50 preguntas: son las N primeras de
-`seleccion.csv`, que ordena las preguntas repartiendo los temas por igual (ver
+En cada test el usuario elige el test corto, una pregunta por tema (hoy 20), o el de 50:
+son las N primeras de `seleccion.csv`, que ordena las preguntas repartiendo los temas
+por igual (ver
 [la selección](#de-candidata-a-pregunta-del-test)). La web las muestra en un orden
 aleatorio cada vez, barajando dentro de cada ronda de temas para que sigan repartidos,
 y baraja también las respuestas de cada pregunta (`shuffledQuiz` en `webpage/Quiz.tsx`).
@@ -512,7 +513,7 @@ todo de la caché.
 
 **La selección** (`pipeline/src/aqpv/select.py`) es un algoritmo fijo: misma entrada,
 misma selección. Da el ORDEN del test, y el test de N son las N primeras: una sola
-regla para 10, 30 y 50.
+regla para el corto (una por tema) y el de 50.
 
 1. Descarta las que no están puntuadas o no son aptas, y las que no se apoyan en
    ninguna votación del pack. Las adoptadas, igual. Y las de
@@ -532,8 +533,11 @@ regla para 10, 30 y 50.
    aunque vengan de temas distintos. Hasta 50. Sin cupo fijo por tema: el que se queda
    sin aptas deja de aportar.
 
-El `level` que ve la web sale de la posición (1–10: 10; 11–30: 30; 31–50: 50); no se
-guarda en ningún sitio.
+El `level` que ve la web sale de la posición y del número de temas T de la selección
+(`release.niveles`): 1–T: T; T+1–50: 50. No se guarda en ningún sitio. El test corto es
+la primera vuelta del round robin, una pregunta por tema; `aqpv release` lo comprueba
+(un `seleccion.csv` editado a mano podría romperlo). Las preguntas que el test corto no
+pregunta son las que la web ofrece con «Otra pregunta», del mismo tema.
 
 Un pack elige, entre las votaciones útiles del tema (no procedimentales, relevancia
 media o alta, con significado conocido), primero las del tema principal, luego las de

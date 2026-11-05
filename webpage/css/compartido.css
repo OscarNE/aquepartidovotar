@@ -1,0 +1,228 @@
+/* Blocks two viewports share, each with its query: tablet and ordenador, móvil and
+   tablet, móvil and ordenador. Before the viewports' own files, which may refine them. */
+
+/* The test page's first screen, the tablet's (a grey panel with the test's name, its
+   period and long keys carrying each mode) on tablets and on ordenador too; ordenador
+   then lays it out in two columns (ordenador.css). Drawn in --hero-u and the type
+   scale (--t-*), set in each one's block. */
+@media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait),
+  (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (pointer: coarse),
+  (min-width: 600px) and (max-width: 1023px) and (orientation: landscape) and (not (pointer: coarse)),
+  (min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse)) {
+  /* The test page. */
+  .test-modes h1 { font-size: var(--t-display); }
+  /* The subtitle as big as the first screen's; the title and it a little wider than the
+     column (half a unit each side, still inside the page's margins) so it keeps two lines. */
+  .test-modes hgroup { margin-inline: calc(var(--hero-u) * -.5); }
+  .test-modes hgroup p { font-size: var(--t-sub); }
+  /* The test's name on a line of its own, as wide as the subtitle (useCurrentLineFit,
+     App.tsx, scales the type); «Otros tests» under it, a step smaller, in em so it scales
+     with it. No dot between them. */
+  .test-modes hgroup .test-modes-current { --fit-current: 1; font-size: var(--t-small); }
+  .test-modes-heading { justify-items: center; }
+  .test-modes-dot { display: none; }
+  .test-modes .test-modes-switch { gap: .4em; font-size: calc(var(--hero-u) * .42); } /* the lede's size: the way to the other test */
+  /* A button, like the site's others (a key on its hard shadow), no arrow: pressed it
+     sinks, hovered it rises; the words stay put. */
+  .test-modes .test-modes-switch {
+    padding: .4em 1.1em; border: 1.5px solid var(--fg); border-radius: 12px; background: var(--bg); box-shadow: 0 4px 0 var(--fg);
+    transition: transform 220ms cubic-bezier(.3, 1.8, .5, 1), box-shadow 220ms cubic-bezier(.3, 1.8, .5, 1);
+  }
+  .test-modes .test-modes-switch .arrow { display: none; }
+  .test-modes .test-modes-switch span { transform: none !important; }
+  .test-modes .test-modes-switch:active, .test-modes .test-modes-switch[data-pressed] {
+    transform: translateY(4px); box-shadow: 0 0 0 var(--fg); transition-duration: 70ms; transition-timing-function: ease-out;
+  }
+  @media (hover: hover) { .test-modes .test-modes-switch:hover:not(:active, [data-pressed]) { transform: translateY(-2px); box-shadow: 0 6px 0 var(--fg); } }
+  .test-modes-info dt { font-size: var(--t-h3); }
+  .test-modes-info dd, .test-modes-chips span { font-size: var(--t-small); }
+  .test-modes-motto { font-size: calc(var(--hero-u) * .4); }
+  .keycap { font-size: var(--t-body); }
+  .keycap strong { font-size: var(--hero-u); }
+  .test-modes-source { font-size: var(--t-label); }
+  /* Composed like the first screen: one group in the middle of the screen (a little
+     above), the same room between its parts, in the unit; not the phone's keys pushed
+     down to the thumb. The source's line right under the keys. */
+  .test-modes { --tm-gap: calc(var(--hero-u) * .8); justify-content: center; gap: var(--tm-gap); padding-bottom: 4svh; }
+  .test-modes-info, .test-modes-motto, .test-modes-start { margin: 0; }
+  /* The modes' cards merged into the keys: under the length, the mode, its time and what
+     it is for; the separate cards go. */
+  .test-modes-info { display: none; }
+  /* Long keys, one under the other, as wide as the column: the length on the left, the
+     mode, its time and what it is for on the right. */
+  .test-modes-start { grid-template-columns: 1fr; }
+  .test-modes-start button { min-height: 0; }
+  .keycap {
+    grid-template-columns: auto 1fr; grid-template-rows: auto auto; align-items: center; justify-content: stretch;
+    column-gap: calc(var(--hero-u) * .3); padding: calc(var(--hero-u) * .25) calc(var(--hero-u) * .28); text-align: left;
+  }
+  .keycap strong { grid-area: 1 / 1; justify-self: center; }
+  /* Up to a step over the text size (what helps choose), but never more than two lines for either key:
+     useModeTextFit (TestPage.tsx) sets --mode-fs smaller when one would pass them. */
+  .keycap-mode { grid-area: 1 / 2 / 3 / 3; display: grid; gap: .6em; font-size: var(--mode-fs, calc(var(--hero-u) * .36)); font-weight: 400; line-height: 1.4; }
+  .keycap-mode span { text-align: justify; hyphens: auto; } /* justified, like the site's other texts */
+  .keycap-mode b { font-weight: 700; white-space: nowrap; }
+  .keycap-mode span { opacity: .75; }
+  .test-modes-source { position: static; translate: none; margin-top: calc(12px - var(--tm-gap)); }
+  /* The lowest tablets (landscape, 600px high): as on the shortest phones, each mode only
+     its name and chips, and less room between the parts, so the keys stay on the screen. */
+  @media (max-height: 700px) {
+    .test-modes { --tm-gap: 12px; gap: var(--tm-gap); padding-top: 12px; }
+    .test-modes-info { gap: 12px; }
+    .test-modes-info dd { display: none; }
+    .keycap-mode span { display: none; }
+    .keycap strong { font-size: calc(var(--hero-u) * .8); }
+  }
+  /* The page a grid. Rows: the title, the subtitle, a long grey panel (the page's
+     ::before, rows 3-5) with the test's name, its period and the keys, then «Otros
+     tests» under it. The intro's box and the name's line give their parts to the
+     grid; the keys' own tray is the panel now. */
+  .test-modes { --panel-pad: calc(var(--hero-u) * .7); --panel-pad-x: calc(var(--hero-u) * .45); /* the panel's room: above and below inside, at the sides outside the column */ display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; row-gap: 0; }
+  .test-modes hgroup, .test-modes hgroup .test-modes-current { display: contents; }
+  .test-modes h1 { grid-row: 1; margin-inline: calc(var(--hero-u) * -.5); }
+  .test-modes hgroup > p:not(.test-modes-current) { grid-row: 2; margin-inline: calc(var(--hero-u) * -.5); }
+  .test-modes .test-modes-switch { grid-row: 6; justify-self: center; margin-top: calc(var(--hero-u) * .6); } /* under the panel */
+  .test-modes-motto { display: none; } /* not on tablets: the panel and its button say it */
+  /* The panel's title: the site's title type (serif, bold, the text colour), as wide as the
+     keys; the period under it is the muted note. */
+  .test-modes-heading {
+    grid-row: 3; justify-self: center; margin-top: var(--tm-gap); padding-top: var(--panel-pad);
+    color: var(--fg); font-family: Georgia, 'Times New Roman', serif; font-weight: 700; line-height: 1.1; letter-spacing: -.03em;
+  }
+  .test-modes > .test-modes-source {
+    grid-row: 4; justify-self: center; inset: auto; margin-top: calc(var(--hero-u) * .3); font-size: max(12px, var(--hero-u) * .25); /* none of the phone's anchoring to the bottom */
+    /* As wide as the keys: useCurrentLineFit (TestPage.tsx) scales its type, letters at their usual spacing. */
+  }
+  .test-modes-start { grid-row: 5; margin-top: calc(var(--hero-u) * .75); padding: 0 0 var(--panel-pad); background: none; }
+  .test-modes::before {
+    /* Only decoration: drawn out past the column's sides, so what is in it keeps the
+       column's whole width. */
+    content: ''; grid-area: 3 / 1 / 6 / 2; margin: var(--tm-gap) calc(-1 * var(--panel-pad-x)) 0; border-radius: 20px;
+    background: color-mix(in srgb, var(--fg) 5%, var(--bg));
+  }
+  .test-modes > *, .test-modes hgroup > *, .test-modes-current > * { position: relative; grid-column: 1; } /* over the panel, in its column */
+  /* The intro that meets in the middle needs the intro's box: here the title comes in as
+     everywhere, then the panel settles (rising a little from 96%) and what is in it follows
+     top to bottom, the name, the period, one key and the other; «Otros tests» last.
+     backwards, not both: once in, the keys' and the button's own transforms (pressed,
+     hovered) are free again. */
+  @media (prefers-reduced-motion: no-preference) {
+    .test-modes::before { animation: panel-in .7s cubic-bezier(.2, .7, .2, 1) .25s backwards; }
+    .test-modes-heading, .test-modes > .test-modes-source, .test-modes-start button, .test-modes .test-modes-switch {
+      animation: landing-in .7s cubic-bezier(.2, .6, .2, 1) backwards;
+    }
+    .test-modes > .test-modes-start { animation: none; }
+    .test-modes-heading { animation-delay: .45s; }
+    .test-modes > .test-modes-source { animation-delay: .53s; }
+    .test-modes-start button:first-child { animation-delay: .63s; }
+    .test-modes-start button:last-child { animation-delay: .73s; }
+    .test-modes .test-modes-switch { animation-delay: .9s; }
+    /* Replayed at once on every switch (data-swap, TestPage): the panel and what is in
+       it, the same steps without the page's first wait; the button that was pressed stays. */
+    .test-modes[data-swap]::before { animation: panel-in-a .6s cubic-bezier(.2, .7, .2, 1) backwards; }
+    .test-modes[data-swap] :is(.test-modes-heading, .test-modes-source, .test-modes-start button) { animation: item-in-a .6s cubic-bezier(.2, .6, .2, 1) backwards; }
+    .test-modes[data-swap="b"]::before { animation-name: panel-in-b; }
+    .test-modes[data-swap="b"] :is(.test-modes-heading, .test-modes-source, .test-modes-start button) { animation-name: item-in-b; }
+    .test-modes[data-swap] .test-modes-heading { animation-delay: .12s; }
+    .test-modes[data-swap] .test-modes-source { animation-delay: .2s; }
+    .test-modes[data-swap] .test-modes-start button:first-child { animation-delay: .28s; }
+    .test-modes[data-swap] .test-modes-start button:last-child { animation-delay: .36s; }
+    .test-modes[data-swap] .test-modes-switch { animation: none; }
+  }
+
+  /* Landscape is short: the room between the parts also kept to a share of the height. */
+  @media (orientation: landscape) {
+    .test-modes { --tm-gap: min(var(--hero-u) * .8, 2svh); }
+    .test-modes .test-modes-switch { margin-top: calc(var(--hero-u) * .4); }
+  }
+}
+
+/* Móvil and tablet (all but ordenador): your answers as dice (AnswerDice.tsx) between the
+   lede and the search, as on ordenador but in the column, a wide, low room across it. The
+   dice's own rules as in ordenador.css (kept apart: each viewport its own). */
+@media (max-width: 1023px), (orientation: portrait), (pointer: coarse) {
+  .quiz-review-dice { display: flex; margin-top: clamp(36px, 9vw, 72px); } /* well apart from the lede */
+  .quiz-review-dice .dice-room { aspect-ratio: 5 / 1.6; } /* the floor seen aslant, smaller (below): a wide, low room */
+  .quiz-review-dice .dice-floor { scale: .78; } /* the dice smaller than ordenador's for this room, the throw with them */
+  /* Thrown from behind the title and the lede: their letters over the dice as they fall. */
+  .quiz-review > h2, .quiz-review .quiz-review-lede { position: relative; z-index: 3; }
+  /* A quicker fall than ordenador's (AnswerDice.tsx's 1.4 s, set inline: hence !important). */
+  .quiz-review-dice .dice-floor[data-landed] .die { transition-duration: 900ms, 0ms !important; }
+  .dice-room {
+    position: relative; z-index: 2; flex: 1; display: grid; place-items: center; padding: 0; border: 0; border-radius: 16px; background: none;
+    overflow: visible; cursor: pointer; outline-offset: 4px;
+  }
+  .dice-room:focus-visible { outline: 2px solid var(--fg); }
+  /* The floor is not a 3D scene: each die is its own, seen from the same place
+     (perspective, then the floor's turn: as AnswerDice.tsx keeps the dice apart as seen, change both).
+     A browser sorts all the planes of a scene by depth each frame; one scene of 20 dice
+     is 500 planes, and the fall stutters. Apart, a die never covers another but in the
+     order they are drawn in (the back ones first). */
+  .dice-floor { position: relative; top: 0; --view: perspective(1400px) rotateX(-36deg) rotateY(-28deg); } /* not up, as on ordenador: the lede is right above */
+  .die {
+    position: absolute; transform-style: preserve-3d;
+    transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), var(--lift), calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(var(--tx)) rotateZ(var(--tz));
+    visibility: hidden; will-change: transform; transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear;
+  } /* unseen up there until it sets off: the room does not hide it (not opacity: below 1 it flattens the die, and the fall stutters) */
+  .dice-floor[data-landed] .die { visibility: visible; transform: var(--view) translate3d(calc((var(--x) - (var(--w) - 1) / 2) * var(--s)), 0px, calc((var(--z) - (var(--d) - 1) / 2) * var(--s))) rotateY(var(--yaw)) rotateX(0deg) rotateZ(0deg); }
+  /* A die's parts (AnswerDice.tsx's bevelledCube): each placed and cut out there, its
+     corner at the die's centre to start from. */
+  .die i { position: absolute; top: 0; left: 0; transform-origin: 0 0; backface-visibility: hidden; }
+  .die b { position: absolute; inset: 0; border-radius: 22%; background: var(--tile); } /* a side's tile, as big as the side: only its rounded corners show the side under it */
+  @media (prefers-reduced-motion: reduce) { .die { transition: none !important; } }
+  /* A topic's figure, small, in a low room over the name, across the column (its sizes in
+     movil.css and tablet.css). Inmigración's falling cubes (FallingBlocks.tsx), quicker
+     for the shorter fall. */
+  .method > .topic-flow {
+    display: block; position: relative; height: var(--fig-h); margin: 0 0 var(--fig-gap);
+    overflow: clip; perspective: 2600px;
+  }
+  .method > .topic-flow .flow-block, .method > .topic-flow .flow-block span { animation-duration: calc(var(--fall) * .6); }
+  /* Vivienda's house (TopicFigure.tsx) the same: small, in a low room over the name; main.tsx
+     fits it in it (--house-lift: its foot on the room's). Its blocks as on ordenador (the
+     rules as in its block, kept apart). */
+  .method > .topic-house:not(.topic-flow) {
+    display: block; position: relative; height: var(--fig-h); margin: 0 0 var(--fig-gap);
+    overflow: clip; perspective: 2600px; cursor: pointer; --house-lift: 0;
+  }
+  .house-floor {
+    position: absolute; left: var(--house-x, 50%); top: var(--house-y, 50%);
+    transform-style: preserve-3d; transform: rotateX(-20deg) rotateY(-28deg); scale: var(--house-k, 1);
+  }
+  .house-floor[data-measuring] .house-block { transition: none !important; }
+  .house-block {
+    position: absolute; transform-style: preserve-3d; visibility: hidden;
+    transform: translate3d(calc(var(--x) * var(--cube)), -620px, calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(var(--tx));
+    transition-property: transform, visibility; transition-timing-function: cubic-bezier(.3, .05, .2, 1.04), linear; transition-duration: 0ms;
+  }
+  .house-floor[data-landed] .house-block {
+    visibility: visible; transform: translate3d(calc(var(--x) * var(--cube)), calc(var(--y) * var(--cube) * -1 + var(--cube) * .4), calc(var(--z) * var(--cube))) rotateY(var(--yaw)) rotateX(0deg);
+    transition-delay: var(--at); transition-duration: 420ms, 0ms;
+  }
+  @media (prefers-reduced-motion: reduce) { .house-block { transition: none !important; } }
+  /* Its cubes as the rolling ones: each side the body's colour, a rounded sticker on it. */
+  .house-block span {
+    position: absolute; width: var(--cube); height: var(--cube); margin: calc(var(--cube) / -2);
+    background: var(--cube-body); backface-visibility: hidden;
+  }
+  .house-block span::after, .house-roof i::after { content: ''; position: absolute; inset: 12%; border-radius: calc(var(--cube) * .08); background: var(--c); }
+  .house-block span:nth-child(1) { transform: translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--cube) / 2)); }
+  .house-block span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--cube) / 2)); }
+  /* The roof's sides, placed by TopicFigure.tsx; a gable end's sticker a smaller triangle. */
+  .house-roof i { position: absolute; top: 0; left: 0; transform-origin: 0 0; background: var(--cube-body); backface-visibility: hidden; }
+  .house-roof i[data-gable]::after { inset: 0; border-radius: 0; clip-path: var(--sticker); }
+}
+
+/* Móvil and ordenador (tablet has its own, in its block): the designer's credit in two
+   lines, «Diseño visual por encargo» then the name with «— Cayi» (the line break replaces
+   the colon), a step bigger. */
+@media (max-width: 599px), (orientation: landscape) and (max-width: 899px) and (pointer: coarse), (min-width: 1024px) and (orientation: landscape) and (not (pointer: coarse)) {
+  .site-footer-fine > div { font-size: 17px; }
+  .site-footer-fine strong::before { content: '\A'; white-space: pre; }
+  .site-footer-alias { white-space: nowrap; } /* «— Cayi» kept together; the name may go on, on a narrow phone */
+  .site-footer-colon { display: none; }
+}

@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "rural-modelo-explotaciones",
-          "level": 30,
+          "level": 20,
           "prompt": "¿A qué tipo de explotaciones agrarias debería dirigir el Estado de forma preferente sus ayudas públicas?",
           "context": "Los fondos públicos para el campo son limitados y pueden repartirse con criterios distintos, por ejemplo según el tamaño de la explotación o su modelo de propiedad.",
           "answers": [
@@ -665,7 +665,7 @@
       "questions": [
         {
           "id": "rural-lobo",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué estatus legal debería tener el lobo en España?",
           "context": "En España existen distintas figuras legales de protección de especies silvestres, y los partidos proponen cambiar el estatus del lobo en direcciones diferentes.",
           "answers": [
@@ -1296,6 +1296,6 @@
     "summary": "Ayudas a las explotaciones agrarias, respuesta a catástrofes en el campo, protección legal del lobo y trato público a la tauromaquia."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "ab16720ead860545"
+  "updated": "2026-11-02",
+  "hash": "026a2f6757941e4a"
 }

@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "defensa-otan-permanencia",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué postura debería tener España respecto a la OTAN?",
           "context": "La pertenencia a la alianza implica compromisos de defensa conjunta y de inversión militar.",
           "answers": [
@@ -351,7 +351,7 @@
         },
         {
           "id": "defensa-gasto-militar",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué debería ocurrir con el nivel de gasto en defensa de España en los próximos años?",
           "context": "El gasto en defensa financia a las Fuerzas Armadas y su material. Modificar su nivel afecta al reparto del resto del presupuesto público. En el Congreso se han votado propuestas para reducirlo, para mantenerlo y para aumentarlo, con distintos criterios.",
           "answers": [
@@ -773,7 +773,7 @@
       "questions": [
         {
           "id": "defensa-gasto-militar",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacer España con su gasto en defensa?",
           "context": "Más gasto supone reforzar equipos y personal, pero tiene un coste presupuestario que podría destinarse a otras políticas.",
           "answers": [
@@ -1062,7 +1062,7 @@
         },
         {
           "id": "defensa-exportacion-armas",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué criterio debería aplicarse a la exportación de armamento desde España?",
           "context": "España fabrica material de defensa y parte de él se vende a otros países. Los partidos difieren en si deben fijarse límites a esas ventas y, en su caso, cuáles.",
           "answers": [
@@ -1938,6 +1938,6 @@
     "summary": "Preguntas sobre la OTAN, el nivel de gasto en defensa y la exportación de armamento, con la posición de cada partido según votos y programas."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "a7cdf3f910d59ba2"
+  "updated": "2026-11-02",
+  "hash": "ac978ccafb97dd73"
 }

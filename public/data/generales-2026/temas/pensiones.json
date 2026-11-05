@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "pensiones-compatibilidad-trabajo",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Se debería facilitar que una persona jubilada cobre su pensión y siga trabajando a la vez?",
           "context": "Permitirlo ayuda a quien quiere seguir trabajando y aporta cotizaciones al sistema. A cambio, hay quien piensa que la pensión debe ser para quien ya ha dejado de trabajar.",
           "answers": [
@@ -327,7 +327,7 @@
         },
         {
           "id": "pensiones-policia-guardia-civil-jubilacion",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Deberían poder jubilarse antes los policías nacionales y los guardias civiles por el riesgo de su trabajo?",
           "context": "Si se reconoce como profesión de riesgo, podrían jubilarse antes de la edad ordinaria, igual que otros colectivos con trabajos peligrosos. Esto tiene un coste para el sistema de pensiones.",
           "answers": [
@@ -846,7 +846,7 @@
       "questions": [
         {
           "id": "pensiones-competencias-territorio",
-          "level": 30,
+          "level": 20,
           "prompt": "¿Qué administración debería encargarse de la Seguridad Social y las pensiones?",
           "context": "Hoy la Seguridad Social tiene una caja y una regulación estatales. Algunos partidos proponen transferir parte de su gestión a determinadas comunidades; otros defienden mantenerla como un sistema único.",
           "answers": [
@@ -1396,6 +1396,6 @@
     "summary": "Pensiones y Seguridad Social: compatibilidad con el trabajo, jubilación anticipada, permiso parental, financiación y gestión territorial."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "069d9aae2ecc3a15"
+  "updated": "2026-11-02",
+  "hash": "e972002fb9fcea4b"
 }

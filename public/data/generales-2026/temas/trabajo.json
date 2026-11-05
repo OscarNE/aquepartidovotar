@@ -91,7 +91,7 @@
       "questions": [
         {
           "id": "trabajo-jornada-maxima",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué debería hacerse con la duración máxima de la jornada laboral semanal?",
           "context": "El Congreso ha votado varias iniciativas sobre la jornada máxima legal, entre ellas una ley para fijarla en 35 horas semanales y un proyecto de ley que la reducía y regulaba el registro de jornada y la desconexión. Unos grupos defienden fijar el límite por ley; otros votaron en contra de esas iniciativas.",
           "answers": [
@@ -938,7 +938,7 @@
       "questions": [
         {
           "id": "trabajo-despido-reforma",
-          "level": 10,
+          "level": 20,
           "prompt": "¿Qué haría con las reformas laborales y las indemnizaciones por despido?",
           "context": "Los cambios en la normativa laboral afectan a la facilidad de despedir, al coste del despido y a la estabilidad del empleo.",
           "answers": [
@@ -1282,7 +1282,7 @@
         },
         {
           "id": "trabajo-jornada-laboral",
-          "level": 30,
+          "level": 50,
           "prompt": "¿Qué debería hacerse con la duración máxima de la jornada laboral?",
           "context": "La duración máxima de la jornada se fija por ley y se concreta en convenios colectivos. Los programas electorales plantean opciones distintas: modificar ese máximo por ley, probar fórmulas nuevas en algunas empresas, cambiar la organización de los horarios o no tocar la regulación actual.",
           "answers": [
@@ -2231,6 +2231,6 @@
     "summary": "Jornada laboral, despido, reforma laboral, salario mínimo y autónomos: cómo se posicionan los partidos en votaciones y programas."
   },
   "indexable": true,
-  "updated": "2026-10-25",
-  "hash": "69709d30a03e40e7"
+  "updated": "2026-11-02",
+  "hash": "2538b69537e703ae"
 }
