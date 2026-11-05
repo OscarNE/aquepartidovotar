@@ -1,0 +1,1499 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "institucional",
+    "name": "Instituciones y democracia",
+    "description": "Corrupción, transparencia, monarquía, ley electoral, RTVE, reglamento del Congreso"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "institucional-responsabilidad-gobierno-corrupcion",
+          "level": 10,
+          "prompt": "Cuando hay investigaciones judiciales sobre presunta corrupción que afectan a cargos o personas vinculadas a un Gobierno, ¿qué consecuencias políticas, si las hay, debería asumir ese Gobierno?",
+          "context": "En el Congreso se votaron mociones que pedían al Gobierno o a su presidente asumir responsabilidades políticas, dimitir o plantear una cuestión de confianza. Los grupos discrepan sobre cuándo y de qué forma deben exigirse esas responsabilidades, y si deben esperar a decisiones judiciales.",
+          "answers": [
+            {
+              "id": "dimision-o-confianza",
+              "label": "El presidente debería dimitir o someterse a una cuestión de confianza, sin esperar a decisiones judiciales.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "responsabilidad-sin-dimision",
+              "label": "El Gobierno debería asumir responsabilidades políticas, pero sin dimitir ni plantear una cuestión de confianza.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s115-20250528-v005",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s188-20260618-v013",
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s121-20250619-v008",
+                    "congreso:leg15-s188-20260618-v013",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s033-20240321-v004",
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "esperar-justicia",
+              "label": "El Gobierno no debería afrontar consecuencias políticas hasta que haya decisiones judiciales.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s124-20250626-v006",
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s124-20250626-v008"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s124-20250626-v008"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s124-20250626-v008"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s188-20260618-v013",
+                    "congreso:leg15-s191-20260625-v018",
+                    "congreso:leg15-s191-20260625-v019"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050",
+                    "congreso:leg15-s124-20250626-v008"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s121-20250619-v008",
+                    "congreso:leg15-s124-20250626-v008",
+                    "congreso:leg15-s188-20260618-v013"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v050"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "institucional-oficina-anticorrupcion-lobbies",
+          "level": 30,
+          "prompt": "¿Debería el Estado crear nuevos organismos y normas para prevenir la corrupción y controlar la actividad de los grupos de presión (lobbies)?",
+          "context": "Se han planteado una Oficina de prevención de la corrupción y un registro con reglas de transparencia para quienes intentan influir en las decisiones públicas. Hay quien lo ve como una garantía necesaria y quien lo ve como más burocracia o como una medida insuficiente o mal planteada.",
+          "answers": [
+            {
+              "id": "si-ambas",
+              "label": "Sí, hace falta una oficina anticorrupción y regular a los lobbies",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "solo-lobbies",
+              "label": "Solo regular a los lobbies, sin crear otro organismo nuevo",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "otra-forma",
+              "label": "Hay que combatir la corrupción, pero con otras medidas distintas",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "no-necesario",
+              "label": "No, los controles y organismos actuales son suficientes",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s115-20250528-v005",
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s115-20250528-v005",
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s131-20250916-v002",
+                    "congreso:leg15-s198-20260916-v016"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "institucional-monarquia-republica",
+          "level": 30,
+          "prompt": "¿Qué debería hacerse respecto a la monarquía como forma de Estado?",
+          "context": "Las posturas van desde mantener la institución con su régimen actual hasta reformar su estatuto jurídico o someter la forma de Estado a consulta.",
+          "answers": [
+            {
+              "id": "mantener",
+              "label": "Mantener la monarquía con su régimen jurídico actual, sin cambios",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-institucional-1",
+                    "programa:erc-institucional-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-institucional-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "reformar-estatuto",
+              "label": "Mantener la monarquía y reformar su estatuto: control de cuentas y límites a la inviolabilidad",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-institucional-2",
+                    "programa:erc-institucional-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-institucional-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "referendum",
+              "label": "Convocar un referéndum para elegir entre monarquía y república",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-institucional-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-institucional-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-institucional-2"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "institucional-eleccion-cgpj",
+          "level": 50,
+          "prompt": "¿Quién debería elegir a los vocales del Consejo General del Poder Judicial (el órgano de gobierno de los jueces)?",
+          "context": "Hoy intervienen tanto el Parlamento como los jueces en el sistema de elección. Los partidos discrepan sobre quién debe tener el peso en esa elección.",
+          "answers": [
+            {
+              "id": "jueces",
+              "label": "Los jueces y magistrados, que elegirían a los vocales de origen judicial",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-institucional-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-institucional-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-institucional-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-institucional-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-institucional-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-institucional-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "sistema-actual",
+              "label": "Se mantendría el sistema actual, con intervención compartida del Parlamento y de los jueces",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-institucional-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-institucional-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-institucional-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-institucional-1"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-institucional-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-institucional-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "parlamento",
+              "label": "El Parlamento, con más peso que en el sistema actual en la elección de los vocales",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-institucional-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-institucional-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-institucional-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-institucional-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-institucional-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-institucional-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "nuevo-organo",
+              "label": "Un nuevo órgano de gobierno judicial, con miembros elegidos democráticamente en vez del Consejo actual",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-institucional-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-institucional-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-institucional-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-institucional-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-institucional-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-institucional-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s029-20240314-v050": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, relativa a la responsabilidad del Gobierno en los hechos que derivaron en las detenciones por el presunto cobro de comisiones ilegales en la venta de mascarillas durante la pandemia de la COVID-19. Se vota en los términos resultantes de la incorporación de la enmienda presentada por el Grupo Parlamentario VOX.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000015",
+      "date": "2024-03-14",
+      "meaning": "Instar al Gobierno a esclarecer responsabilidades políticas del 'Caso Koldo', remitir información y auditorías al Congreso y pedir a la AIReF un estudio sobre los rescates de la SEPI.",
+      "quote": "Reconocer, esclarecer y depurar todas las responsabilidades políticas vinculadas con la trama corrupta de compraventa de mascarillas, investigada en el llamado 'Caso Koldo'.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-110.PDF#page=22",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s033-20240321-v004": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las medidas que va a adoptar el Ministerio de Política Territorial y Memoria Democrática para no verse afectado por la responsabilidad de su Ministro en la gestión y control de la compra de material sanitario durante la pandemia derivada de la COVID-19 que está siendo investigada por la Fiscalía Europea.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000017",
+      "date": "2024-03-21",
+      "meaning": "Instar al Gobierno a que el ministro de Política Territorial y otros altos cargos asuman responsabilidades políticas por el presunto caso de corrupción en la compra de material sanitario, y a garantizar investigaciones independientes.",
+      "quote": "Primero. Asumir responsabilidades políticas por parte del Ministro de Política Territorial y Memoria Democrática, así como del resto de altos cargos implicados en este presunto caso de corrupción, con el fin de evitar que sus respectivas posiciones puedan afectar y perjudicar a la gestión y la reputación de este Departamento Ministerial y el conjunto de las instituciones. Segundo. Asegurar que cualquier investigación impulsada por parte de instancias pertenecientes a las Fuerzas y Cuerpos de Seguridad del Estado y judiciales de manera necesaria u oportuna, sea llevada a cabo de manera independiente, sin interferencias ni presiones políticas de ninguna clase y contando con la máxima colaboración de todas las Administraciones Públicas afectadas.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-115.PDF#page=39:~:text=Primero.%20Asumir%20responsabilidades%20pol%C3%ADticas,las%20Administraciones%20P%C3%BAblicas%20afectadas.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s115-20250528-v005": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la implicación de la Vicepresidenta Primera del Gobierno y Ministra de Hacienda y la del Departamento que dirige en las tramas corruptas que cercan al Gobierno.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000102",
+      "date": "2025-05-28",
+      "meaning": "Apoya instar al Gobierno a colaborar con las investigaciones, garantizar la transparencia, asegurar la neutralidad de la Fiscalía y la Agencia Tributaria y reforzar los controles anticorrupción.",
+      "quote": "1. Garantizar la colaboración activa con todas las instancias judiciales, parlamentarias y administrativas que investiguen posibles irregularidades vinculadas a su gestión.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-351.PDF#page=31:~:text=1.%20Garantizar%20la%20colaboraci%C3%B3n,vinculadas%20a%20su%20gesti%C3%B3n.,-2.%20Abstenerse%20de%20dificultar",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s121-20250619-v008": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre los ataques que está sufriendo la Guardia Civil de manos de, entre otros, miembros del Gobierno. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000109",
+      "date": "2025-06-19",
+      "meaning": "Se insta al Presidente del Gobierno a dar explicaciones urgentes y asumir su responsabilidad por las tramas de corrupción destapadas por la UCO, en especial la presunta organización criminal en la dirección del PSOE.",
+      "quote": "3. Instar al Presidente del Gobierno a que dé explicaciones urgentes y asuma su responsabilidad, en relación con las diferentes tramas de corrupción destapadas por la UCO.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-365.PDF#page=20:~:text=3.%20Instar%20al%20Presidente%20del%20Gobierno%20a%20que%20d%C3%A9%20explicaciones%20urgentes%20y%20asuma%20su%20responsabilidad%2C%20en%20relaci%C3%B3n%20con%20las%20diferentes%20tramas%20de%20corrupci%C3%B3n%20destapadas%20por%20la%20UCO.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s124-20250626-v006": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las acciones que va a adoptar el Gobierno para recuperar la dignidad de las instituciones y restablecer la imprescindible estabilidad política.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000110",
+      "date": "2025-06-26",
+      "meaning": "El Congreso consideraría que la situación política por la presunta organización criminal exige que el Gobierno adopte todas las medidas necesarias para asumir totalmente su responsabilidad política.",
+      "quote": "El Congreso de los Diputados considera que la gravedad de la situación política derivada de la existencia de la antedicha organización criminal requiere que el Gobierno adopte todas las medidas necesarias para la asunción total de su responsabilidad política ante la situación'.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-370.PDF#page=13",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s124-20250626-v008": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las diferentes tramas de corrupción que investiga actualmente la Guardia Civil que implican directamente al Gobierno de España y a la dirección del Partido Socialista. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000112",
+      "date": "2025-06-26",
+      "meaning": "Instar al Gobierno a asumir su responsabilidad política por los hechos investigados por la Guardia Civil y poner fin a la ocultación y el enfrentamiento institucional.",
+      "quote": "1. Asumir su responsabilidad política ante la gravedad de los hechos investigados por la Guardia Civil, poniendo fin a la estrategia de ocultación, enfrentamiento institucional y degradación democrática a la que están sometiendo a nuestro pais.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-370.PDF#page=20:~:text=1.%20Asumir%20su%20responsabilidad,sometiendo%20a%20nuestro%20pais.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s131-20250916-v002": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, de creación de la Oficina de prevención de la corrupción.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion131/20250916/Votacion002/VOT_20250916211206.json",
+      "date": "2025-09-16",
+      "meaning": "Apoyar que se tramite la creación de una Oficina de prevención de la corrupción.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s188-20260618-v013": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la valoración que hace el Vicepresidente Primero del Gobierno y Ministro de Economía, Comercio y Empresa de la situación de extrema debilidad del Gobierno.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000180",
+      "date": "2026-06-18",
+      "meaning": "Apoya censurar la ausencia de Presupuestos y de Debate del Estado de la Nación, constatar el bloqueo político, exigir responsabilidad política por presuntos casos de corrupción e instar al Gobierno a depurar responsabilidades.",
+      "quote": "3. Constata la necesidad de que el Gobierno y su presidente asuman la responsabilidad política necesaria por los múltiples casos de presunta corrupción que se han producido en relación con sus actividades y las del PSOE",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-557.PDF#page=32",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s191-20260625-v018": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la insostenible situación del Gobierno de España y sus responsabilidades en la misma del Ministro de Política Territorial y Memoria Democrática. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000184",
+      "date": "2026-06-25",
+      "meaning": "Se insta al Presidente del Gobierno, si no convoca elecciones, a considerar plantear una cuestión de confianza.",
+      "quote": "3. En el caso de que decida no convocar elecciones, insta al Presidente del Gobierno español a considerar la oportunidad de plantear una cuestión de confianza",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-562.PDF#page=45:~:text=3.%20En%20el%20caso,una%20cuesti%C3%B3n%20de%20confianza",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s191-20260625-v019": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la insostenible situación del Gobierno de España y sus responsabilidades en la misma del Ministro de Política Territorial y Memoria Democrática. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000184",
+      "date": "2026-06-25",
+      "meaning": "El Congreso considera que las investigaciones por corrupción de cargos nombrados por Pedro Sánchez exigen que asuma responsabilidades mediante dimisión.",
+      "quote": "4. Considera que la acumulación de investigaciones sobre casos de corrupción que tienen como protagonistas a responsables políticos nombrados y sostenidos de forma directa por el presidente Pedro Sánchez exige que su asunción de responsabilidades se produzca en forma de dimisión.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-562.PDF#page=46:~:text=4.%20Considera%20que%20la,en%20forma%20de%20dimisi%C3%B3n.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s198-20260916-v016": {
+      "type": "vote",
+      "title": "Real Decreto-ley 21/2026, de 25 de agosto, de transparencia e integridad de las actividades de los grupos de interés.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion198/20260916/Votacion016/VOT_20260916195406.json",
+      "date": "2026-09-16",
+      "meaning": "Convalidar el decreto-ley que regula la transparencia e integridad de la actividad de los grupos de interés (lobbies).",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "abstain",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "programa:bng-institucional-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 28",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28",
+      "quote": "promoveremos e apoiaremos as mudanzas legais precisas que posibilitaren a convocatoria de referendos vinculantes en asuntos de interese, incluído o dereito de autodeterminación",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28:~:text=promoveremos%20e%20apoiaremos%20as,o%20dereito%20de%20autodeterminaci%C3%B3n"
+    },
+    "programa:erc-institucional-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
+      "quote": "Donar suport a la convocatòria d’un referèndum sobre monarquia o república.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12:~:text=Donar%20suport%20a%20la,sobre%20monarquia%20o%20rep%C3%BAblica."
+    },
+    "programa:erc-institucional-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
+      "quote": "Aprovar una llei orgànica de fiscalització parlamentària i econòmica de la monarquia de les seves activitats i del compliment de les seves obligacions fiscals.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12:~:text=Aprovar%20una%20llei%20org%C3%A0nica,les%20seves%20obligacions%20fiscals."
+    },
+    "programa:erc-institucional-3": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
+      "quote": "Despenalitzar les injúries a la corona.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12:~:text=Despenalitzar%20les%20inj%C3%BAries%20a%20la%20corona."
+    },
+    "programa:erc-institucional-7": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 20",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=20",
+      "quote": "amb l’establiment d’un òrgan de govern dels jutges, que han de ser elegits democràticament, de manera paritària i amb criteris de mèrit i capacitat",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=20"
+    },
+    "programa:junts-institucional-4": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 24",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24",
+      "quote": "Junts ja ha presentat una iniciativa per modificar la LOPJ de forma que es forci la renovació del CGPJ destituint els seus membres quan finalitzin el seu mandat.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24:~:text=Junts%20ja%20ha%20presentat,finalitzin%20el%20seu%20mandat."
+    },
+    "programa:pnv-institucional-3": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 13",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=13",
+      "quote": "entendemos que deberían ser eliminados en su totalidad, tanto respecto a cargos públicos como al resto de servidores públicos",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=13:~:text=entendemos%20que%20deber%C3%ADan%20ser,resto%20de%20servidores%20p%C3%BAblicos"
+    },
+    "programa:pp-institucional-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 75",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=75",
+      "quote": "sean los jueces y magistrados los que elijan a los 12 vocales de procedencia judicial",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=75:~:text=sean%20los%20jueces%20y,vocales%20de%20procedencia%20judicial"
+    },
+    "programa:psoe-institucional-4": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 248",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=248",
+      "quote": "seguiremos exigiendo la inmediata renovación del Consejo General del Poder Judicial con el sistema actual de doble legitimación en su elección",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=248:~:text=seguiremos%20exigiendo%20la%20inmediata,legitimaci%C3%B3n%20en%20su%20elecci%C3%B3n"
+    },
+    "programa:sumar-institucional-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 129",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=129",
+      "quote": "La primera semana tras la constitución de las Cortes, nuestro grupo parlamentario propondrá a las presidencias del Congreso y del Senado que convoquen sin demora un pleno para activar el proceso de renovación del Consejo General del Poder Judicial.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=129:~:text=La%20primera%20semana%20tras,General%20del%20Poder%20Judicial."
+    },
+    "programa:vox-institucional-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 127",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127",
+      "quote": "Aprobaremos una Ley Orgánica para modificar el sistema de elección de los vocales del Consejo General del Poder Judicial",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127:~:text=Aprobaremos%20una%20Ley%20Org%C3%A1nica,General%20del%20Poder%20Judicial"
+    },
+    "programa:vox-institucional-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 127",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127",
+      "quote": "Prohibiremos los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127:~:text=Prohibiremos%20los%20indultos%20para,o%20la%20integridad%20territorial"
+    }
+  },
+  "intro": {
+    "text": "Este tema trata de cómo responder a la corrupción, quién elige al órgano de gobierno de los jueces y qué hacer con la monarquía. En el Congreso, PP, Vox y Junts votaron por que el presidente dimitiera o se sometiera a una cuestión de confianza, y rechazaron crear una oficina anticorrupción y regular los lobbies, algo que apoyaron PSOE, Sumar, ERC, Bildu y BNG. En sus programas de 2023, PP y Vox proponen que los jueces elijan a los vocales de origen judicial y Sumar, dar más peso al Parlamento; ERC propone un referéndum entre monarquía y república.",
+    "summary": "Preguntas sobre responsabilidades políticas por corrupción, control de los lobbies, elección del Consejo General del Poder Judicial y monarquía."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "1141435c34cf0599"
+}

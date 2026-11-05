@@ -1,0 +1,1943 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "ue_exterior",
+    "name": "UE y política exterior",
+    "description": "Unión Europea, relaciones internacionales, Israel/Palestina, Ucrania, Sáhara"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "ue_exterior-israel-medidas",
+          "level": 10,
+          "prompt": "¿Qué medidas, si alguna, debería adoptar España respecto a Israel por su ofensiva militar en Gaza y Cisjordania?",
+          "context": "En 2024 y 2025 el Congreso votó varias propuestas sobre las relaciones de España con Israel: suspender la venta de armas, promover sanciones en la Unión Europea, prohibir todo el comercio de material militar y de bienes de uso civil y militar, y suspender las relaciones diplomáticas.",
+          "answers": [
+            {
+              "id": "sin-medidas",
+              "label": "No adoptar medidas restrictivas contra Israel y mantener las relaciones diplomáticas y comerciales actuales",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s026-20240229-v010",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v087",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "armas-sanciones",
+              "label": "Suspender solo la venta de armas a Israel y promover sanciones europeas, manteniendo las relaciones diplomáticas",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v006",
+                    "congreso:leg15-s026-20240229-v008",
+                    "congreso:leg15-s026-20240229-v009"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "embargo-total",
+              "label": "Prohibir todo comercio con Israel de material militar y de bienes de uso civil y militar, sin excepciones, manteniendo las relaciones diplomáticas",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v009",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ruptura",
+              "label": "Prohibir todo ese comercio y además suspender las relaciones diplomáticas con Israel",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s026-20240229-v005",
+                    "congreso:leg15-s136-20251008-v100",
+                    "congreso:leg15-s136-20251008-v101"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ue_exterior-ucrania-gasto-militar",
+          "level": 30,
+          "prompt": "¿Debería España enviar ayuda militar a Ucrania?",
+          "context": "Desde la invasión rusa de Ucrania, los países de la UE y la OTAN discuten cuánta ayuda militar enviar al Gobierno ucraniano. Unos la consideran necesaria para la defensa de Ucrania y para cumplir con los aliados. Otros prefieren limitar el apoyo a la ayuda humanitaria y diplomática por el riesgo de escalada y por su coste.",
+          "answers": [
+            {
+              "id": "toda-la-solicitada",
+              "label": "Sí, toda la ayuda militar que pidan los aliados, incluidos sistemas antimisil, munición y carros de combate",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "limitada-caso-por-caso",
+              "label": "Sí, pero en menor cantidad y decidiendo caso por caso qué material militar se envía",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "solo-no-militar",
+              "label": "No, el apoyo a Ucrania debería limitarse a la ayuda humanitaria, económica y diplomática",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v008",
+                    "congreso:leg15-s101-20250320-v005"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ue_exterior-venezuela",
+          "level": 50,
+          "prompt": "¿Cómo debería actuar España ante el régimen de Venezuela?",
+          "context": "Se votó reconocer a Edmundo González como ganador de las elecciones, exigir elecciones libres y pedir una orden de arresto contra Maduro ante el Tribunal Penal Internacional.",
+          "answers": [
+            {
+              "id": "presion-maxima",
+              "label": "Reconocer al candidato opositor como ganador y respaldar acciones judiciales internacionales contra Maduro.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "presion-moderada",
+              "label": "Exigir elecciones libres con observadores y la liberación de presos políticos, sin reconocer a un ganador ni pedir su arresto.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "no-injerencia",
+              "label": "No intervenir en asuntos internos de Venezuela.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s040-20240523-v010",
+                    "congreso:leg15-s058-20240911-v001",
+                    "congreso:leg15-s085-20241212-v002",
+                    "congreso:leg15-s085-20241212-v003"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "ue_exterior-ayuda-militar-ucrania",
+          "level": 10,
+          "prompt": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?",
+          "context": "España forma parte de la UE y la OTAN. Los programas de los partidos difieren en si la ayuda a Ucrania debe incluir el envío de armas, en si se mantienen las sanciones a Rusia y en qué peso se da a la ayuda humanitaria y a la vía negociada.",
+          "answers": [
+            {
+              "id": "militar-y-sanciones",
+              "label": "Mantener el apoyo militar, económico y humanitario a Ucrania y las sanciones a Rusia mientras sea necesario.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-ue_exterior-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-ue_exterior-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-ue_exterior-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-ue_exterior-4"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-ue_exterior-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-ue_exterior-4"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-ue_exterior-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "apoyo-sin-armas-nuevas",
+              "label": "Mantener el apoyo a Ucrania y centrarlo en la ayuda humanitaria y la reconstrucción, sin ampliar el envío de armas.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-ue_exterior-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-ue_exterior-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-ue_exterior-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-ue_exterior-4",
+                    "programa:erc-ue_exterior-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-ue_exterior-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-ue_exterior-4"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-ue_exterior-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cesar-armas-negociar",
+              "label": "Dejar de enviar armas a Ucrania, enviar solo material humanitario y promover una salida negociada.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-ue_exterior-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-ue_exterior-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-ue_exterior-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-ue_exterior-4"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-ue_exterior-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-ue_exterior-4"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-ue_exterior-2"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ue_exterior-israel-palestina",
+          "level": 50,
+          "prompt": "¿Qué medidas debería adoptar España en el conflicto israelo-palestino, en particular sobre el reconocimiento del Estado palestino?",
+          "context": "Los programas coinciden en mencionar la solución de dos Estados, pero difieren en si el reconocimiento de Palestina debe esperar a un acuerdo entre las partes o puede darse antes, y en si deben adoptarse medidas respecto a Israel, como el comercio de armas.",
+          "answers": [
+            {
+              "id": "solo-tras-acuerdo",
+              "label": "Defender los dos Estados mediante negociación entre las partes, y reconocer a Palestina solo como resultado de ese acuerdo.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-ue_exterior-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-ue_exterior-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-ue_exterior-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-ue_exterior-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-ue_exterior-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "avanzar-sin-fecha",
+              "label": "Defender los dos Estados y adoptar medidas que acerquen el reconocimiento de Palestina, sin fijar una fecha para darlo.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-ue_exterior-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-ue_exterior-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-ue_exterior-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-ue_exterior-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-ue_exterior-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reconocer-ya",
+              "label": "Reconocer ya a Palestina como Estado por decisión propia, sin esperar a un acuerdo entre las partes.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-ue_exterior-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-ue_exterior-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-ue_exterior-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-ue_exterior-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reconocer-y-limitar",
+              "label": "Reconocer ya a Palestina como Estado y suspender el comercio de armas con Israel como medida de presión.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-ue_exterior-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-ue_exterior-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-ue_exterior-2",
+                    "programa:sumar-ue_exterior-9"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-ue_exterior-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-ue_exterior-5",
+                    "programa:bng-ue_exterior-6"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s026-20240229-v005": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000089",
+      "date": "2024-02-29",
+      "meaning": "Insta al Gobierno a suspender las relaciones diplomáticas con Israel hasta que cese la ofensiva sobre Gaza y Cisjordania.",
+      "quote": "1. Proceder a la suspensión de las relaciones diplomáticas con Israel hasta que cese la ofensiva sobre Gaza y Cisjordania",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-63.PDF#page=141:~:text=1.%20Proceder%20a%20la,sobre%20Gaza%20y%20Cisjordania",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s026-20240229-v006": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000089",
+      "date": "2024-02-29",
+      "meaning": "Insta al Gobierno a suspender de inmediato el comercio de armas con Israel.",
+      "quote": "2. Efectuar la suspensión inmediata del comercio de armas con Israel",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-63.PDF#page=141:~:text=2.%20Efectuar%20la%20suspensi%C3%B3n,de%20armas%20con%20Israel",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s026-20240229-v008": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000089",
+      "date": "2024-02-29",
+      "meaning": "Insta a promover en la UE sanciones económicas contra los responsables de los crímenes en Gaza y Palestina, incluidas autoridades israelíes y colonos.",
+      "quote": "4. Promover en el seno de la Unión Europea la adopción de sanciones económicas ejemplares contra los responsables de los crímenes cometidos en Gaza -y en toda Palestina -desde el 7 de octubre, incluyendo autoridades del gobierno de Israel y colonos de asentamiento ilegales",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-63.PDF#page=142:~:text=4.%20Promover%20en%20el,colonos%20de%20asentamiento%20ilegales",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s026-20240229-v009": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania. — Punto 5.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000089",
+      "date": "2024-02-29",
+      "meaning": "Insta a promover en la UE un embargo total de armas a Israel.",
+      "quote": "5. Promover en el seno de la Unión Europea la adopción de un embargo total de armas a Israel en todo el territorio comunitario",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-63.PDF#page=142:~:text=5.%20Promover%20en%20el,todo%20el%20territorio%20comunitario",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s026-20240229-v010": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra), relativa a las medidas a adoptar por el Gobierno de España ante la ofensiva de Israel en Gaza y Cisjordania. — Punto 6.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000089",
+      "date": "2024-02-29",
+      "meaning": "Insta a promover la suspensión del Acuerdo de Asociación Estratégica entre la UE e Israel.",
+      "quote": "6. Promover la suspensión del Acuerdo de Asociación Estratégica entre la Unión Europea e Israel",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-63.PDF#page=142:~:text=6.%20Promover%20la%20suspensi%C3%B3n,Uni%C3%B3n%20Europea%20e%20Israel",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s040-20240523-v008": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000025",
+      "date": "2024-05-23",
+      "meaning": "Pedir al Gobierno que reitere la condena de la invasión rusa de Ucrania y envíe la ayuda militar solicitada (Patriot, munición, Leopard).",
+      "quote": "4. Reiterar la condena de la invasión rusa en Ucrania y enviar la ayuda militar solicitada de acuerdo con nuestros aliados de la Unión Europea, especialmente sistemas de defensa antimisil Patriot, munición de artillería y tanques Leopard.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-150.PDF#page=9:~:text=4.%20Reiterar%20la%20condena,artiller%C3%ADa%20y%20tanques%20Leopard.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s040-20240523-v010": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el deterioro de la política exterior del Reino de España como consecuencia de las acciones del Gobierno. — Punto 6.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000025",
+      "date": "2024-05-23",
+      "meaning": "Pedir al Gobierno que exija elecciones libres y justas en Venezuela con observadores internacionales, condicionando la revisión de sanciones de la UE.",
+      "quote": "6. Exigir, en todos los foros internacionales que integra España, la celebración de elecciones libres y justas en Venezuela, con presencia de observadores internacionales y condicionando la revisión de sanciones en el marco de la Unión",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-150.PDF#page=10:~:text=6.%20Exigir%2C%20en%20todos,marco%20de%20la%20Uni%C3%B3n",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s058-20240911-v001": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa al reconocimiento de Edmundo González Urrutia como ganador de las elecciones presidenciales celebradas el pasado 28 de julio de 2024 en Venezuela.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion058/20240911/Votacion001/VOT_20240911151645.json",
+      "date": "2024-09-11",
+      "meaning": "Votar sí implica que el Congreso reconozca a Edmundo González Urrutia como ganador de las elecciones presidenciales de Venezuela del 28 de julio de 2024.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s085-20241212-v002": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para que España respalde la investigación de la Fiscalía del Tribunal Penal Internacional y solicite una orden de arresto contra Nicolás Maduro y otros responsables de crímenes de lesa humanidad en Venezuela. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000292",
+      "date": "2024-12-12",
+      "meaning": "Se insta al Gobierno a emitir un comunicado público dirigido a Maduro exigiendo el cese de la represión y la liberación de los presos políticos.",
+      "quote": "1. Emitir un comunicado público dirigido a Nicolás Maduro, exigiendo el cese inmediato de la represión y la liberación de todos los presos políticos y personas arbitrariamente detenidas.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-257.PDF#page=4:~:text=1.%20Emitir%20un%20comunicado,y%20personas%20arbitrariamente%20detenidas.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s085-20241212-v003": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para que España respalde la investigación de la Fiscalía del Tribunal Penal Internacional y solicite una orden de arresto contra Nicolás Maduro y otros responsables de crímenes de lesa humanidad en Venezuela. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000292",
+      "date": "2024-12-12",
+      "meaning": "Se insta al Gobierno a adherirse a la demanda de 2018 ante la Fiscalía del TPI y a solicitar una orden de arresto contra Maduro y otros sospechosos de crímenes de lesa humanidad.",
+      "quote": "2. Adherirse a la demanda presentada en 2018 y dirigirse a la Fiscalía del Tribunal Penal Internacional y requerir avances en la Situación Venezuela 1, y solicitar a la Sala de Cuestiones Preliminares del Tribunal Penal Internacional que",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-257.PDF#page=6:~:text=2.%20Adherirse%20a%20la%20demanda%20presentada%20en%202018%20y%20dirigirse%20a%20la%20Fiscal%C3%ADa%20del%20Tribunal%20Penal%20Internacional%20y%20requerir%20avances%20en%20la%20Situaci%C3%B3n%20Venezuela%201%2C%20y%20solicitar%20a%20la%20Sala%20de%20Cuestiones%20Preliminares%20del%20Tribunal%20Penal%20Internacional%20que",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s101-20250320-v005": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a reafirmar el apoyo a Ucrania y fortalecer la relación transatlántica.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000443",
+      "date": "2025-03-20",
+      "meaning": "Apoya instar al Gobierno a reafirmar el compromiso con la integridad territorial de Ucrania, defender la implicación de la UE y Ucrania en las negociaciones, respaldar el vínculo transatlántico y cumplir los compromisos de inversión en Defensa con la OTAN.",
+      "quote": "1. Reafirmar el compromiso de España con la integridad territorial y soberanía plena de Ucrania. 2. Defender la implicación de la Unión Europea y de Ucrania en cualquier negociación relativa a acabar con la guerra de agresión rusa. 3. Respaldar la posición de la Unión Europea y defender el vínculo transatlántico dentro del respeto entre todos sus componentes, clave en las relaciones entre Estados Unidos, Canadá y Europa. 4. Cumplir con los compromisos adquiridos por España con la Alianza Atlántica relativos a la inversión en Defensa a la mayor brevedad posible.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-297.PDF#page=8:~:text=1.%20Reafirmar%20el%20compromiso,la%20mayor%20brevedad%20posible.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "abstain",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s136-20251008-v087": {
+      "type": "vote",
+      "title": "Real Decreto-ley 10/2025, de 23 de septiembre, por el que se adoptan medidas urgentes contra el genocidio en Gaza y de apoyo a la población palestina.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion136/20251008/Votacion087/VOT_20251008195359.json",
+      "date": "2025-10-08",
+      "meaning": "Convalidar el Real Decreto-ley que adopta medidas urgentes frente a lo que el texto califica de genocidio en Gaza y de apoyo a la población palestina.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s136-20251008-v100": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000123",
+      "date": "2025-10-08",
+      "meaning": "Insta al Gobierno a aprobar por real decreto un embargo integral de armas a Israel.",
+      "quote": "1. Aprobar en el Consejo de Ministros, vía real decreto, un embargo integral de armas a Israel.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-411.PDF#page=11:~:text=1.%20Aprobar%20en%20el,de%20armas%20a%20Israel.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s136-20251008-v101": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Ministerio de Hacienda en relación con el impacto en la Hacienda Pública de las relaciones económicas con el Estado de Israel. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000123",
+      "date": "2025-10-08",
+      "meaning": "Insta a que el embargo prohíba toda importación o exportación de material de defensa y de doble uso, sin excepciones.",
+      "quote": "2. Incluir en el embargo la prohibición de toda importación o exportación de material de defensa y de doble uso, sin permitir excepciones posibles.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-411.PDF#page=11:~:text=2.%20Incluir%20en%20el,sin%20permitir%20excepciones%20posibles.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "programa:bng-ue_exterior-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 66",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66",
+      "quote": "Cesar decontado o envío de armamento a Ucraína (que non pode máis que axudar a prolongar este conflito) e reforzar o envío de material humanitario.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66:~:text=Cesar%20decontado%20o%20env%C3%ADo,env%C3%ADo%20de%20material%20humanitario."
+    },
+    "programa:bng-ue_exterior-5": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 67",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67",
+      "quote": "Condenar enerxicamente o Estado de Israel pola ocupación e colonialismo nos territorios ocupados da Palestina. Recoñecemento do Estado palestino.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67:~:text=Condenar%20enerxicamente%20o%20Estado,Reco%C3%B1ecemento%20do%20Estado%20palestino."
+    },
+    "programa:bng-ue_exterior-6": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 67",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67",
+      "quote": "Retirar as tropas do Estado español en misións exteriores que comporten a ocupación ou a agresión militar.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67:~:text=Retirar%20as%20tropas%20do,ou%20a%20agresi%C3%B3n%20militar."
+    },
+    "programa:erc-ue_exterior-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 14",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=14",
+      "quote": "Seguir mostrant suport i solidaritat amb el poble d’Ucraïna davant de la invasió il·legal perpretada per la Federació russa.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=14:~:text=Seguir%20mostrant%20suport%20i,per%20la%20Federaci%C3%B3%20russa."
+    },
+    "programa:erc-ue_exterior-5": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
+      "quote": "Detenir les transaccions comercials armamentístiques a països qu e vulneren els Drets Humans (Aràbia Saudita, Egipte, Unió dels Emirats Àrabs, Israel, l'Iraq, Turquia).",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30"
+    },
+    "programa:erc-ue_exterior-7": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
+      "quote": "Reduir un 50% el pressupost anual del Ministeri de Defensa destinat a partides i programes armamentístics",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30:~:text=Reduir%20un%2050%25%20el,partides%20i%20programes%20armament%C3%ADstics"
+    },
+    "programa:junts-ue_exterior-7": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 30",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=30",
+      "quote": "Declarem el nostre suport per Ucraïna enfront la invasió il·legal russa i, congruentment, exigim que l’Estat espanyol compleixi els seus",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=30:~:text=Declarem%20el%20nostre%20suport,espanyol%20compleixi%20els%20seus"
+    },
+    "programa:pnv-ue_exterior-4": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 35",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=35",
+      "quote": "Resulta imprescindible que la UE siga adoptando, asegurando y preservando la unidad de acción, las medidas y las actuaciones necesarias para proteger y ayudar al pueblo ucraniano.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=35:~:text=Resulta%20imprescindible%20que%20la,ayudar%20al%20pueblo%20ucraniano."
+    },
+    "programa:pp-ue_exterior-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 101",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=101",
+      "quote": "MANTENDREMOS EL APOYO A LAS SANCIONES A RUSIA por su invasión de Ucrania. Prestaremos apoyo militar, económico y humanitario al pueblo ucraniano mientras sea necesario.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=101:~:text=MANTENDREMOS%20EL%20APOYO%20A,ucraniano%20mientras%20sea%20necesario."
+    },
+    "programa:pp-ue_exterior-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 102",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=102",
+      "quote": "Debemos trabajar para la resolución de conflictos, especialmente el israelo-palestino, por medio de la solución de dos Estados.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=102:~:text=Debemos%20trabajar%20para%20la,soluci%C3%B3n%20de%20dos%20Estados."
+    },
+    "programa:psoe-ue_exterior-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 259",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=259",
+      "quote": "Seguiremos apoyando a Ucrania en su defensa de la paz, la libertad, su soberanía e integridad territorial y trabajaremos para lograr la paz.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=259:~:text=Seguiremos%20apoyando%20a%20Ucrania,para%20lograr%20la%20paz."
+    },
+    "programa:psoe-ue_exterior-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 265",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=265",
+      "quote": "necesarias para avanzar en la solución de los dos Estados, que permita a israelíes y palestinos vivir en paz y seguridad, libertad y democracia.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=265:~:text=necesarias%20para%20avanzar%20en%20la%20soluci%C3%B3n%20de%20los,vivir%20en%20paz%20y%20seguridad%2C%20libertad%20y%20democracia."
+    },
+    "programa:sumar-ue_exterior-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 141",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141",
+      "quote": "Abogaremos por políticas efectivas para avanzar hacia el reconocimiento del Estado palestino",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141:~:text=Abogaremos%20por%20pol%C3%ADticas%20efectivas,reconocimiento%20del%20Estado%20palestino"
+    },
+    "programa:sumar-ue_exterior-3": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 141",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141",
+      "quote": "Reforzaremos la ayuda humanitaria a Ucrania y apostaremos por un plan de",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141:~:text=Reforzaremos%20la%20ayuda%20humanitaria,por%20un%20plan%20de"
+    },
+    "programa:sumar-ue_exterior-9": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 139",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139",
+      "quote": "para prohibir la venta de armas a países que vulneren los dere - chos humanos",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139:~:text=para%20prohibir%20la%20venta,dere%20%2D%20chos%20humanos"
+    }
+  },
+  "intro": {
+    "text": "Aquí se decide la postura de España ante Israel por su ofensiva en Gaza y Cisjordania, la ayuda militar a Ucrania, el régimen de Venezuela y el reconocimiento de Palestina. En el Congreso, PP y Vox votaron por no adoptar medidas contra Israel, y Sumar, Podemos, Bildu y BNG por prohibir todo comercio de material militar y suspender las relaciones diplomáticas. También en el Congreso, PP y Vox apoyaron enviar a Ucrania toda la ayuda militar que pidan los aliados, frente a Sumar, Podemos, ERC, Bildu y BNG. En sus programas de 2023, el BNG propone dejar de enviar armas a Ucrania y el PP lo rechaza.",
+    "summary": "Medidas de España ante Israel, ayuda militar a Ucrania, relación con Venezuela y reconocimiento del Estado palestino."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "4cb210df826c1d48"
+}

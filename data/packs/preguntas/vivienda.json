@@ -1,5 +1,5 @@
 {
- "candidatas": 98,
+ "candidatas": 99,
  "descripcion": "Alquiler, precios, vivienda pública, desahucios, okupación",
  "nombre": "Vivienda",
  "partidos": [
@@ -32,8 +32,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa declarar la Emergencia Habitacional y pedir a todas las administraciones públicas que conviertan el derecho a la vivienda en eje prioritario de sus políticas, con leyes y planes específicos ambiciosos.",
-   "texto_votado": "El Congreso de los Diputados declara la Emergencia Habitacional, por la que se solicita a todas las administraciones públicas e instituciones, en ejecución y respeto de sus competencias, a tomar el derecho a la vivienda como eje prioritario de las políticas públicas, desarrollando para ello leyes y planes específicos de vivienda ambiciosos...",
+   "significado_si": "Declara la emergencia habitacional y pide a todas las administraciones tomar el derecho a la vivienda como eje prioritario de las políticas públicas.",
+   "texto_votado": "1. El Congreso de los Diputados declara la Emergencia Habitacional, por la que se solicita a todas las administraciones públicas e instituciones, en ejecución y respeto de sus competencias, a tomar el derecho a la vivienda como eje\nprioritario de las políticas públicas",
    "votacion": "leg15-s034-20240409-v003"
   },
   {
@@ -52,8 +52,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa pedir que los alquileres de temporada queden sujetos a las mismas obligaciones y regulaciones que los arrendamientos de vivienda habitual, para evitar que se usen para eludir esa regulación.",
-   "texto_votado": "2.1 Regular, mediante las modificaciones legislativas oportunas... los alquileres de temporada con el objetivo de ajustarlos estrictamente a su diferente casuística... debiendo quedar también esta modalidad de arrendamientos sujetos a las mismas obligaciones y regulaciones que los arrendamientos de vivienda habitual.",
+   "significado_si": "Pide regular los alquileres de temporada para que queden sujetos a las mismas obligaciones y regulaciones que los de vivienda habitual.",
+   "texto_votado": "2.1 Regular, mediante las modificaciones legislativas oportunas y ofreciendo las garantías jurídicas necesarias a las instituciones competentes para ello, los alquileres de temporada",
    "votacion": "leg15-s034-20240409-v004"
   },
   {
@@ -72,8 +72,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa pedir que el alquiler por habitaciones se rija por los mismos criterios que el alquiler de vivienda completa, de modo que la suma de las rentas por habitación no pueda superar el precio máximo estipulado para esa vivienda.",
-   "texto_votado": "2.2 Regular... los contratos de arrendamiento por habitaciones, que deberán regirse por los mismos criterios y regulaciones que los contratos de vivienda completa habitual, por lo que la suma de las rentas por habitación nunca podrá superar el precio máximo de renta estipulado...",
+   "significado_si": "Pide regular los alquileres por habitaciones para que la suma de rentas no supere el precio máximo del alquiler de la vivienda completa.",
+   "texto_votado": "2.2 Regular, mediante las modificaciones legislativas oportunas y ofreciendo las garantías jurídicas necesarias a las instituciones competentes para ello, los contratos de arrendamiento por habitaciones",
    "votacion": "leg15-s034-20240409-v005"
   },
   {
@@ -92,9 +92,29 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa apoyar prohibir la compra de vivienda salvo para destinarla a residencia propia o de familiares directos del comprador.",
-   "texto_votado": "Prohibir la compra de vivienda para fines distintos a fijar la residencia del adquirente o sus familiares directos.",
+   "significado_si": "Prohibir la compra de vivienda para fines distintos a residencia del comprador o sus familiares directos.",
+   "texto_votado": "2. Prohibir la compra de vivienda para fines distintos a fijar la residencia del adquirente o sus familiares directos.",
    "votacion": "leg15-s093-20250219-v006"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2025-02-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), sobre la política del Gobierno para garantizar el derecho a la vivienda.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": null,
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "no",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Ilegalizar los grupos como 'Desokupa' que coaccionan a personas vulnerables.",
+   "texto_votado": "3. Proceder a la ilegación de los grupos de escuadristas, como el denominado 'DESOKUPA', que tienen como actividad coaccionar a personas vulnerables para obstaculizar el ejercicio de su derecho a la vivienda digna.",
+   "votacion": "leg15-s093-20250219-v007"
   },
   {
    "aprobada": false,
@@ -112,8 +132,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa apoyar que los contratos de alquiler de vivienda pasen a tener duración indefinida en lugar de los actuales cinco o siete años.",
-   "texto_votado": "Modificar la duración legal de los contratos de arrendamiento de vivienda pasando de cinco o siete años a indefinidos.",
+   "significado_si": "Hacer indefinida por ley la duración de los contratos de alquiler de vivienda.",
+   "texto_votado": "4. Modificar la duración legal de los contratos de arrendamiento de vivienda pasando de cinco o siete años a indefinidos.",
    "votacion": "leg15-s093-20250219-v008"
   },
   {
@@ -132,7 +152,7 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa apoyar endurecer la lucha contra la ocupación ilegal de viviendas, permitiendo el desalojo de los ocupantes en un plazo de 24 a 48 horas.",
+   "significado_si": "Apoya luchar contra la ocupación ilegal y la inquiocupación, permitiendo expulsar a los ocupantes en 24-48 horas.",
    "texto_votado": "Luchar contra la ocupación ilegal de viviendas y el nuevo fenómeno de la inquiocupación, haciendo que las personas que ocupan ilegalmente una vivienda puedan ser expulsadas en un plazo de 24-48 horas.",
    "votacion": "leg15-s093-20250219-v016"
   },
@@ -172,29 +192,29 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que el Gobierno impulse la ley de alquiler temporal, cree un impuesto progresivo a la acumulación de viviendas, derogue los beneficios fiscales de las SOCIMIs, rebaje el IVA de la primera vivienda para menores de 35 años, suba al 21% el IVA de los alquileres turísticos, permita a los ayuntamientos recargar el IBI a grandes tenedores y viviendas turísticas, cree un marco fiscal favorable a las cooperativas de vivienda, y garantice las competencias autonómicas en materia de vivienda y arrendamientos.",
-   "texto_votado": "1. Impulsar políticamente el avance de la tramitación de la Proposición de ley para la regulación de contratos de alquiler temporal y alquiler de habitaciones (122/136)... 2. Desincentivar la especulación con la vivienda a partir de la creación de un impuesto a la acumulación de viviendas... 3. Derogar los beneficios fiscales de los que gozan actualmente las SOCIMIs. 4. Facilitar el acceso a la vivienda aplicando tipos de IVA reducidos a la adquisición en propiedad de la primera vivienda por parte de los menores de 35 años... 5. Aplicar, de forma inmediata, un tipo del 21 % en IVA en los arren",
+   "significado_si": "Se insta al Gobierno a impulsar la ley de alquileres de temporada, crear un impuesto a la acumulación de viviendas, derogar beneficios de las SOCIMI, rebajar el IVA a jóvenes y aplicar el 21 % a alquileres turísticos, entre otras medidas.",
+   "texto_votado": "1. Impulsar políticamente el avance de la tramitación de la Proposición de ley para la regulación de contratos de alquiler temporal y alquiler de habitaciones (122/136) para conseguir su aprobación en el Congreso de los Diputados antes de\nque finalice el actual período de sesiones.",
    "votacion": "leg15-s118-20250612-v012"
   },
   {
-   "aprobada": false,
-   "fecha": "2025-10-08",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Republicano, de medidas fiscales, regulatorias y de adquisición pública para asegurar el derecho a la vivienda.",
+   "aprobada": true,
+   "fecha": "2025-09-17",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de emergencia que atraviesa la vivienda en España y la falta de respuesta del Gobierno.",
    "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "no",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "no",
-    "psoe": "abstencion",
-    "sumar": "si",
-    "vox": "no"
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que impulse una agenda legislativa de vivienda que penalice la compra especulativa, regule los alquileres de temporada y dote de recursos para alcanzar en tres años la media europea de vivienda protegida.",
-   "texto_votado": "Impulsar una agenda legislativa en materia de vivienda que penalice la compra especulativa, regule de forma efectiva los alquileres de temporada y garantice los recursos necesarios a las administraciones competentes para alcanzar la media europea de vivienda protegida en un plazo máximo de tres años.",
-   "votacion": "leg15-s136-20251008-v089"
+   "significado_si": "Instar al Gobierno a derogar la Ley de Vivienda de 2023, calificada de intervencionista.",
+   "texto_votado": "1. Derogar la Ley de Vivienda de 2023, una ley intervencionista que está provocando inseguridad jurídica, subida de precios, reducción de la oferta y un incremento de la ocupación e inquiocupación.",
+   "votacion": "leg15-s132-20250917-v016"
   },
   {
    "aprobada": false,
@@ -212,8 +232,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica pedir que se inicie la tramitación de un impuesto sobre la acumulación de viviendas a partir del tercer inmueble, cuya recaudación iría íntegramente a las comunidades autónomas.",
-   "texto_votado": "Iniciar el trámite legislativo para el establecimiento de un impuesto sobre la acumulación de viviendas, aplicable a partir del tercer inmueble, para penalizar la especulación, avanzar en la desmercantilización del derecho a la vivienda y destinar íntegramente la recaudación a las comunidades autónomas.",
+   "significado_si": "Iniciar la tramitación de un impuesto sobre la acumulación de viviendas a partir del tercer inmueble, con la recaudación destinada a las comunidades autónomas.",
+   "texto_votado": "2. Iniciar el trámite legislativo para el establecimiento de un impuesto sobre la acumulación de viviendas, aplicable a partir del tercer inmueble",
    "votacion": "leg15-s136-20251008-v090"
   },
   {
@@ -232,8 +252,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica pedir que las viviendas destinadas a uso turístico pasen a tributar el IVA al tipo general del 21%.",
-   "texto_votado": "Instar a la modificación de la Ley del Impuesto sobre el Valor Añadido para aplicar un tipo del 21 % a las viviendas destinadas a uso turístico, en un plazo máximo de tres meses.",
+   "significado_si": "Aplicar el IVA del 21 % a las viviendas de uso turístico.",
+   "texto_votado": "3. Instar a la modificación de la Ley del Impuesto sobre el Valor Añadido para aplicar un tipo del 21 % a las viviendas destinadas a uso turístico, en un plazo máximo de tres meses.",
    "votacion": "leg15-s136-20251008-v091"
   },
   {
@@ -252,9 +272,9 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica pedir que se modifique el IBI para permitir a los municipios aplicar recargos específicos a grandes tenedores y a viviendas de uso turístico.",
-   "texto_votado": "Impulsar la modificación del Impuesto sobre Bienes Inmuebles para permitir a los municipios establecer recargos específicos a grandes tenedores y viviendas de uso turístico, presentando la modificación legislativa en un plazo máximo de tres meses.",
-   "votacion": "leg15-s136-20251008-v092"
+   "significado_si": "Eliminar los privilegios fiscales de las SOCIMI en un máximo de tres meses.",
+   "texto_votado": "5. Eliminar los privilegios fiscales de las Sociedades Anónimas Cotizadas de Inversión en el Mercado Inmobiliario (SOCIMIs)",
+   "votacion": "leg15-s136-20251008-v093"
   },
   {
    "aprobada": false,
@@ -264,17 +284,17 @@
     "bildu": "si",
     "bng": "si",
     "erc": "si",
-    "junts": "si",
+    "junts": "no",
     "pnv": "si",
     "podemos": "si",
     "pp": "no",
-    "psoe": "no",
+    "psoe": "abstencion",
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica pedir que se eliminen los privilegios fiscales de las SOCIMIs mediante los cambios legislativos necesarios.",
-   "texto_votado": "Eliminar los privilegios fiscales de las Sociedades Anónimas Cotizadas de Inversión en el Mercado Inmobiliario (SOCIMIs), mediante el impulso de las modificaciones legislativas oportunas para hacer efectiva su supresión en un plazo máximo de tres meses.",
-   "votacion": "leg15-s136-20251008-v093"
+   "significado_si": "Extender los topes de precio del alquiler de zonas tensionadas a los alquileres temporales y de habitaciones.",
+   "texto_votado": "6. Extender inmediatamente, dada la situación de extraordinaria y urgente necesidad, los topes a los precios de alquiler vigentes en las zonas de mercado residencial tensionado a los arrendamientos temporales y de habitaciones",
+   "votacion": "leg15-s136-20251008-v094"
   },
   {
    "aprobada": false,
@@ -312,8 +332,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Vota sí implica apoyar que el Gobierno facilite, mediante colaboración público-privada, el inicio de la construcción de un millón de viviendas en España en cuatro años en las zonas de mayor demanda.",
-   "texto_votado": "Generar las condiciones favorables en el mercado para que, entre el sector público y privado, se pueda iniciar la construcción de un millón de viviendas en España en los próximos cuatro años, situadas en las zonas de mayor demanda, y así eliminar el déficit de viviendas acumulado.",
+   "significado_si": "Se insta al Gobierno a generar condiciones para iniciar la construcción de un millón de viviendas en cuatro años entre el sector público y el privado.",
+   "texto_votado": "1. Generar las condiciones favorables en el mercado para que, entre el sector público y privado, se pueda iniciar la construcción de un millón de viviendas en España en los próximos cuatro años, situadas en las zonas de mayor demanda, y así\neliminar el déficit de viviendas acumulado.",
    "votacion": "leg15-s161-20260218-v005"
   },
   {
@@ -332,8 +352,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Vota sí implica que el Estado ponga a disposición del mercado todo su suelo público para dedicarlo a alquiler de vivienda asequible a un precio un 30% por debajo de la media del mercado.",
-   "texto_votado": "Movilizar y poner a disposición del mercado todo el suelo público que tenga la Administración General del Estado para dedicarlo al alquiler de vivienda asequible, con un precio un 30 % por debajo de la media del mercado.",
+   "significado_si": "Se insta a poner todo el suelo público estatal a disposición del mercado para alquiler asequible, un 30 % por debajo de la media.",
+   "texto_votado": "3. Movilizar y poner a disposición del mercado todo el suelo público que tenga la Administración General del Estado para dedicarlo al alquiler de vivienda asequible, con un precio un 30 % por debajo de la media del mercado.",
    "votacion": "leg15-s161-20260218-v007"
   },
   {
@@ -352,49 +372,9 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Vota sí implica bajar el IVA de la compra de primera vivienda nueva del 10% al 4% y permitir fraccionar el pago de IVA e ITP al ritmo de la hipoteca.",
-   "texto_votado": "Bajar el IVA de adquisición de la primera vivienda nueva del 10 % al 4 %, tal y como han hecho muchas comunidades autónomas reduciendo en igual medida el ITP, y permitir el fraccionamiento del IVA y del impuesto sobre transmisiones patrimoniales al ritmo del pago de la hipoteca.",
+   "significado_si": "Se insta a bajar el IVA de la primera vivienda nueva del 10 % al 4 % y a permitir fraccionar el IVA y el ITP al ritmo de la hipoteca.",
+   "texto_votado": "6. Bajar el IVA de adquisición de la primera vivienda nueva del 10 % al 4 %, tal y como han hecho muchas comunidades autónomas reduciendo en igual medida el ITP, y permitir el fraccionamiento del IVA y del impuesto sobre transmisiones\npatrimoniales al ritmo del pago de la hipoteca.",
    "votacion": "leg15-s161-20260218-v010"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-02-18",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el evidente fracaso de las políticas en materia de vivienda de este Gobierno.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "abstencion",
-    "erc": "abstencion",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Vota sí implica que sea el Estado quien asuma el apoyo a familias en riesgo de pobreza o con necesidades sociales para pagar su vivienda, en lugar de cargar esa responsabilidad sobre los propietarios.",
-   "texto_votado": "Apoyar a las familias en riesgo de pobreza o con importantes necesidades sociales que tienen problemas para pagar su vivienda y restablecer la seguridad jurídica perdida de los propietarios, no cargando sobre ellos la responsabilidad de atender estas situaciones, que debe asumir el Estado.",
-   "votacion": "leg15-s161-20260218-v012"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Vale a favor de retirar la suspensión generalizada de desahucios prevista en las medidas de escudo social del Gobierno.",
-   "texto_votado": "En el marco de la tramitación de las iniciativas relativas al llamado escudo social impulsadas por el Gobierno Español, retirar las medidas de suspensión generalizada de desahucios.",
-   "votacion": "leg15-s169-20260326-v022"
   },
   {
    "aprobada": true,
@@ -412,8 +392,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que no incluya en ningún decreto de ayudas por la guerra de Irán medidas que favorezcan la 'inquiokupación' de viviendas.",
-   "texto_votado": "No incluir medidas que favorezcan el fenómeno de la inquiokupación de viviendas en ningún Real Decreto-ley de ayudas para paliar las consecuencias de la guerra de lrán.",
+   "significado_si": "Pide al Gobierno no incluir medidas que favorezcan la inquiokupación de viviendas en ningún Real Decreto-ley de ayudas por la guerra de Irán.",
+   "texto_votado": "1. No incluir medidas que favorezcan el fenómeno de la inquiokupación de viviendas en ningún Real Decreto-ley de ayudas para paliar las consecuencias de la guerra de Irán.",
    "votacion": "leg15-s169-20260326-v047"
   },
   {
@@ -472,8 +452,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa respaldar el resto de medidas de la proposición (no incorporadas al texto final aprobado): que la vivienda protegida financiada con ayudas públicas mantenga su protección de forma permanente sin descalificación, crear registros públicos de demandantes, desarrollar mecanismos de supervisión frente a irregularidades, elaborar un inventario del parque público de vivienda y realizar una auditoría de las adjudicaciones y ventas de suelo público de los últimos tres años.",
-   "texto_votado": "1. Las viviendas protegidas cuya construcción o adquisición se financien con ayudas públicas o beneficios fiscales estarán sometidas a un régimen de protección permanente que excluya la descalificación... 4. Contar con registros públicos de demandantes de vivienda protegida... 5. Desarrollar mecanismos de supervisión y control... 6. Elaborar y mantener actualizado un inventario del parque público de vivienda... 8. Realizar una auditoría de todas las adjudicaciones de vivienda protegida y venta de suelo público realizadas en los tres últimos años.",
+   "significado_si": "Apoya el resto de la PNL: reprobar la falta de control y transparencia en adjudicaciones y pedir protección permanente, registros públicos, supervisión, inventario y auditoría de adjudicaciones.",
+   "texto_votado": "1. Las viviendas protegidas cuya construcción o adquisición se financien con ayudas públicas o beneficios fiscales estarán sometidas a un régimen de protección permanente que excluya la descalificación, en tanto se mantenga la calificación\nde dicho suelo.",
    "votacion": "leg15-s180-20260520-v004"
   },
   {
@@ -492,9 +472,29 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Vota a favor de pedir al Gobierno que cambie por completo su política de vivienda para aumentar la oferta, dar seguridad jurídica y reducir la burocracia.",
-   "texto_votado": "1. Reorientar por completo su política en materia de vivienda, con medidas enfocadas a aumentar la oferta de vivienda, garantizar la seguridad jurídica y reducir la burocracia asfixiante, procediendo a evitar medidas propagandísticas vacías que consumen recursos públicos sin que tengan retorno en soluciones para el problema de la vivienda.",
+   "significado_si": "Pide reorientar por completo la política de vivienda del Gobierno para aumentar la oferta, dar seguridad jurídica y reducir burocracia.",
+   "texto_votado": "1. Reorientar por completo su política en materia de vivienda, con medidas enfocadas a aumentar la oferta de vivienda, garantizar la seguridad jurídica y reducir la burocracia asfixiante, procediendo a evitar medidas propagandísticas vacías\nque consumen recursos públicos sin que tengan retorno en soluciones para el problema de la vivienda.",
    "votacion": "leg15-s180-20260520-v007"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-05-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de vivienda de este Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Pide aplicar el silencio administrativo positivo si no se responde a licencias e informes sectoriales en plazo.",
+   "texto_votado": "3. Dar respuesta a la necesidad de oferta de vivienda mediante la aplicación del silencio administrativo positivo en caso de no respuesta a las licencias e informes sectoriales en el plazo establecido.",
+   "votacion": "leg15-s180-20260520-v009"
   },
   {
    "aprobada": true,
@@ -512,8 +512,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Vota a favor de aplicar avales públicos y rebajar el IVA al 4% en vivienda nueva y rehabilitación, junto con otras deducciones, para facilitar el acceso a la vivienda de los jóvenes.",
-   "texto_votado": "4. Aplicar una política específica para jóvenes en materia de vivienda, con avales públicos que permitan facilitar el acceso y con medidas fiscales como la rebaja del IVA al 4 % en la vivienda nueva y rehabilitación, así como otras deducciones que faciliten el alquiler.",
+   "significado_si": "Pide una política de vivienda para jóvenes con avales públicos, rebaja del IVA al 4 % en vivienda nueva y rehabilitación y deducciones al alquiler.",
+   "texto_votado": "4. Aplicar una política específica para jóvenes en materia de vivienda, con avales públicos que permitan facilitar el acceso y con medidas fiscales como la rebaja del IVA al 4 % en la vivienda nueva y rehabilitación, así como otras\ndeducciones que faciliten el alquiler.",
    "votacion": "leg15-s180-20260520-v010"
   },
   {
@@ -532,7 +532,7 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que rebaje el IVA de la primera vivienda nueva del 10% al 4% (y el ITP en igual medida), y que permita fraccionar ese pago al ritmo de la hipoteca.",
+   "significado_si": "Se insta al Gobierno a bajar el IVA de la primera vivienda nueva del 10 % al 4 % y a permitir fraccionar IVA e ITP con la hipoteca.",
    "texto_votado": "Bajar el Impuesto sobre el Valor Añadido (IVA) de adquisición de la primera vivienda nueva del 10 % al 4 %, tal y como han hecho muchas comunidades autónomas reduciendo en igual medida el Impuesto sobre Transmisiones Patrimoniales (ITP), y permitir el fraccionamiento del IVA y del ITP al ritmo del pago de la hipoteca.",
    "votacion": "leg15-s196-20260910-v010"
   },
@@ -572,8 +572,8 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que se obligue por ley a rebajar un 40% el precio de todos los alquileres respecto a los precios actuales.",
-   "texto_votado": "Rebajar la cuantía de todos los alquileres un 40 % con respecto a los precios actuales por ley.",
+   "significado_si": "Se insta al Gobierno a rebajar por ley un 40 % todos los alquileres respecto a los precios actuales.",
+   "texto_votado": "1. Rebajar la cuantía de todos los alquileres un 40 % con respecto a los precios actuales por ley.",
    "votacion": "leg15-s198-20260916-v003"
   },
   {
@@ -592,8 +592,8 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que el Estado expropie el uso de las viviendas turísticas ilegales para incorporarlas al parque público de vivienda.",
-   "texto_votado": "Proceder a la expropiación del uso de las viviendas turísticas ilegales para su incorporación al parque público de vivienda.",
+   "significado_si": "Se insta al Gobierno a expropiar el uso de las viviendas turísticas ilegales para el parque público de vivienda.",
+   "texto_votado": "2. Proceder a la expropiación del uso de las viviendas turísticas ilegales para su incorporación al parque público de vivienda",
    "votacion": "leg15-s198-20260916-v004"
   },
   {
@@ -612,8 +612,8 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica apoyar que el Estado expropie el uso de las 650.000 viviendas en manos de grandes propietarios para incorporarlas al parque público de vivienda.",
-   "texto_votado": "Proceder a la expropiación del uso de las 650.000 viviendas en manos de grandes propietarios para su incorporación al parque público de vivienda.",
+   "significado_si": "Se insta al Gobierno a expropiar el uso de las 650.000 viviendas de grandes propietarios para el parque público de vivienda.",
+   "texto_votado": "3. Proceder a la expropiación del uso de las 650.000 viviendas en manos de grandes propietarios para su incorporación al parque público de vivienda.",
    "votacion": "leg15-s198-20260916-v005"
   }
  ]

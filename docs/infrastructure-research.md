@@ -69,6 +69,11 @@ credenciales, migraciones, red y copias de seguridad.
 
 ## Privacidad y uso de las respuestas
 
+> **Aviso (22 de octubre de 2026):** en España el consentimiento no basta por sí
+> solo para tratar datos cuya finalidad principal sea identificar la ideología
+> (art. 9.1 LOPDGDD), así que el planteamiento de esta sección hay que revisarlo.
+> Ver [protección de datos](proteccion-datos.md).
+
 El informe propone mostrar primero el resultado y solicitar después el
 consentimiento explícito para enviar respuestas. Rechazarlo debe permitir usar el
 test completo. Las respuestas permanecen en memoria; `sessionStorage` sería una

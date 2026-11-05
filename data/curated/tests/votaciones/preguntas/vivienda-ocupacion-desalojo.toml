@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP, Vox, Junts y PNV votaron sí tanto a expulsar a los ocupantes en 24-48 horas como a tramitar la ley urgente contra la ocupación. El PSOE votó no a los 24-48 horas pero sí a tramitar la ley urgente. Sumar, Podemos, ERC y Bildu votaron no a ambas.
+
+id = "vivienda-ocupacion-desalojo"
+tema = "vivienda"
+texto = "Cuando una vivienda es ocupada sin permiso del propietario, ¿qué debería hacer la ley?"
+contexto = "Las posturas difieren en si hace falta una nueva ley y en si esta debe fijar un plazo muy corto para recuperar la vivienda."
+votaciones = ["leg15-s093-20250219-v016", "leg15-s099-20250318-v001"]
+
+[[respuestas]]
+id = "desalojo-24-48h"
+texto = "Aprobar medidas que permitan expulsar a los ocupantes en un plazo de 24-48 horas."
+
+[[respuestas]]
+id = "ley-urgente-sin-plazo"
+texto = "Aprobar una ley con medidas urgentes contra la ocupación, sin fijar ese plazo de 24-48 horas."
+
+[[respuestas]]
+id = "mantener-regulacion"
+texto = "No aprobar nuevas medidas contra la ocupación y mantener la regulación actual."

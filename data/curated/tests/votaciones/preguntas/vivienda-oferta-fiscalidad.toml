@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Por qué: El silencio administrativo positivo en licencias lo apoyaron PP, Vox y Junts, con PSOE, Sumar, Podemos, Bildu, ERC, BNG y PNV en contra. El impuesto a la acumulación de viviendas lo apoyaron Sumar, Podemos, ERC, Bildu y BNG, frente a PP, Vox, Junts, PNV y PSOE. La incorporación al parque público del uso de viviendas de grandes propietarios la apoyaron Podemos, ERC, Bildu y BNG, con PSOE y Sumar abstenidos y PP, Vox, Junts y PNV en contra.
+
+id = "vivienda-oferta-fiscalidad"
+tema = "vivienda"
+texto = "¿Qué tipo de medida debería priorizarse para mejorar el acceso a la vivienda?"
+contexto = "En el Congreso se han votado propuestas de distinto tipo sobre vivienda: unas se centran en agilizar los trámites para construir, otras en gravar la tenencia de varias viviendas y otras en incorporar viviendas de grandes propietarios al parque público."
+votaciones = ["leg15-s180-20260520-v009", "leg15-s136-20251008-v090", "leg15-s198-20260916-v005"]
+
+[[respuestas]]
+id = "agilizar-licencias"
+texto = "Agilizar los trámites y licencias para que se pueda construir más vivienda."
+
+[[respuestas]]
+id = "impuesto-acumulacion"
+texto = "Crear un impuesto específico para quienes acumulan varias viviendas."
+
+[[respuestas]]
+id = "uso-publico-viviendas"
+texto = "Incorporar al parque público el uso de viviendas de grandes propietarios."

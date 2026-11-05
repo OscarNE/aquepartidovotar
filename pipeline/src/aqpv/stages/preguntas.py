@@ -26,6 +26,7 @@ Las candidatas no entran solas en el test: ``aqpv select`` y ``aqpv adopt``.
 from __future__ import annotations
 
 import csv
+import io
 import json
 import re
 import tomllib
@@ -51,6 +52,21 @@ def ronda_de(item_id: str) -> int:
 
 def review() -> Path:
     return banco.actual().proposal("preguntas", ".md")
+
+
+def contenido(q: dict) -> dict:
+    """Lo que el visitante ve de una pregunta: lo que se codifica y lo que se revisa."""
+    return {
+        "texto": q["texto"],
+        "contexto": q.get("contexto", ""),
+        "respuestas": [{"id": r["id"], "texto": r["texto"]} for r in q["respuestas"]],
+    }
+
+
+def version(q: dict) -> str:
+    """Hash corto de ``contenido``: en efectos.csv dice para qué versión de la pregunta se
+    codificó cada casilla. Si la pregunta cambia, sus casillas se recodifican."""
+    return llm.sha(contenido(q))[:8]
 
 
 def adoptadas() -> list[dict]:
@@ -299,9 +315,11 @@ def leer_seleccion(path: Path | None = None) -> list[str]:
 def adopt_seleccion() -> int:
     """Adopta la selección propuesta (data/proposals/seleccion_preguntas.json): copia
     las preguntas que aún no estén en curated y escribe el orden del test en
-    curated/tests/votaciones/seleccion.csv, que sí se sustituye entero: la composición
-    del test es una decisión que se adopta en bloque. Las preguntas ya adoptadas no se
-    tocan; las que salen del test se quedan en curated."""
+    curated/tests/<test>/seleccion.csv, que sí se sustituye entero: la composición del
+    test es una decisión que se adopta en bloque. Las que salen del test se quedan en
+    curated. Aplica además la revisión final a lo ya adoptado: reescribe las adoptadas
+    que reescribió (con la decisión en un comentario) y añade a excluidas.csv las que
+    excluyó."""
     path = banco.actual().proposal("seleccion_preguntas", ".json")
     if not path.exists():
         print("No hay selección: ejecuta `aqpv select preguntas`.")
@@ -314,6 +332,7 @@ def adopt_seleccion() -> int:
             if adopt(qid) != 0:
                 return 1
             nuevas += 1
+    aplicar_revision()
     seleccion_csv().write_text(
         "posicion,pregunta\n" + "".join(f"{i},{q}\n" for i, q in enumerate(seleccion, 1))
     )
@@ -323,6 +342,37 @@ def adopt_seleccion() -> int:
     for q in sorted(salen):
         print(f"  sale: {q}")
     return 0
+
+
+def aplicar_revision() -> None:
+    """Lleva a curated lo que la revisión final decidió sobre preguntas ya adoptadas."""
+    from aqpv.stages.mejora import todas
+
+    b = banco.actual()
+    excluidas = b.dir / "excluidas.csv"
+    filas = []
+    if excluidas.exists():
+        with open(excluidas, newline="") as f:
+            filas = list(csv.DictReader(f))
+    ya = {r["pregunta"] for r in filas}
+    for qid, e in sorted(todas().items()):
+        if not e["adoptada"]:
+            continue
+        path = b.dir / "preguntas" / f"{qid}.toml"
+        if e["reescrituras"]:
+            q = {k: v for k, v in e["pregunta"].items() if k != "justificacion"}
+            viejos = cabecera(path)
+            escribir(path, q, e["tema"], viejos + [t for t in e["traza"] if t not in viejos])
+            print(f"Reescrita por la revisión final: {path.relative_to(DATA.parent)}.")
+        if e["excluida"] and qid not in ya:
+            filas.append({"pregunta": qid, "motivo": f"revisión final: {e['excluida']}"})
+            print(f"Excluida por la revisión final: {qid}.")
+    if filas:
+        buf = io.StringIO()
+        w = csv.DictWriter(buf, fieldnames=["pregunta", "motivo"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(filas)
+        excluidas.write_text(buf.getvalue())
 
 
 def adopt(pregunta_id: str) -> int:
@@ -340,14 +390,40 @@ def adopt(pregunta_id: str) -> int:
     if path.exists():
         print(f"{path.relative_to(DATA.parent)} ya existe: no lo sobrescribo.")
         return 1
+    origen = (f"# Adoptada de data/proposals/{b.etapa('preguntas')}.jsonl ({r['model']}, "
+              f"prompt {r['prompt_sha']})")  # fmt: skip
+    if reformulada := e["ronda"] - e["reescrituras"]:
+        origen += f" y reformulada {reformulada} vez/veces tras la revisión."
+    else:
+        origen += "."
+    escribir(path, q, e["tema"], [origen, *e.get("traza", [])])
+    review().write_text(render_review())
+    print(f"Adoptada: {path.relative_to(DATA.parent)}.")
+    return 0
+
+
+def cabecera(path: Path) -> list[str]:
+    """Los comentarios de procedencia con que empieza el TOML de una adoptada."""
+    out = []
+    for line in path.read_text().splitlines():
+        if not line.startswith("#"):
+            break
+        out.append(line)
+    return out
+
+
+def escribir(path: Path, q: dict, tema: str, comentarios: list[str]) -> None:
+    """El TOML de una pregunta adoptada, con sus comentarios de procedencia arriba (y el
+    porqué, si ``q`` trae ``justificacion``)."""
+    b = banco.actual()
+    j = " ".join(q.get("justificacion", "").split())
+    por_que = [f"# Por qué: {j}"] if j else []
     lines = [
-        f"# Adoptada de data/proposals/{b.etapa('preguntas')}.jsonl ({r['model']}, "
-        f"prompt {r['prompt_sha']})"
-        + (f" y reformulada {e['ronda']} vez/veces tras la revisión." if e["ronda"] else "."),
-        f"# Por qué: {' '.join(q['justificacion'].split())}",
+        *comentarios,
+        *por_que,
         "",
         f"id = {_toml_str(q['id'])}",
-        f"tema = {_toml_str(e['tema'])}",
+        f"tema = {_toml_str(tema)}",
         f"texto = {_toml_str(q['texto'])}",
     ]
     if q["contexto"]:
@@ -361,6 +437,3 @@ def adopt(pregunta_id: str) -> int:
             f"texto = {_toml_str(a['texto'])}",
         ]
     path.write_text("\n".join(lines) + "\n")
-    review().write_text(render_review())
-    print(f"Adoptada: {path.relative_to(DATA.parent)}.")
-    return 0

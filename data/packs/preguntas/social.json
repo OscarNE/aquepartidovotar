@@ -1,5 +1,5 @@
 {
- "candidatas": 89,
+ "candidatas": 82,
  "descripcion": "Dependencia, ingreso mínimo vital, infancia, discapacidad",
  "nombre": "Servicios sociales",
  "partidos": [
@@ -57,26 +57,6 @@
    "votacion": "leg15-s027-20240312-v002"
   },
   {
-   "aprobada": true,
-   "fecha": "2024-03-21",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre una Estrategia Nacional frente a la soledad no deseada.",
-   "posiciones": {
-    "bildu": "abstencion",
-    "bng": "si",
-    "erc": "abstencion",
-    "junts": "abstencion",
-    "pnv": "abstencion",
-    "podemos": "si",
-    "pp": "si",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "abstencion"
-   },
-   "significado_si": "Votar sí significa aprobar la Estrategia Nacional frente a la soledad no deseada, con medidas de prevención, cuantificación de personas en soledad crónica, promoción de grupos de apoyo mutuo, campañas de sensibilización y ampliación de los servicios de salud mental y apoyo psicológico.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno... a: 1. Impulsar políticas para abordar la soledad no deseada a través de una Estrategia Nacional... 2. Profundizar en los factores de riesgo, la cuantificación y conocimiento de las personas en soledad crónica... 3. Promover soluciones individualizadas y basadas en respuestas comunitarias, como los grupos de apoyo mutuo... 4. Desarrollar campañas de sensibilización en la sociedad sobre soledad no deseada... 5. Ampliar los servicios de salud mental y apoyo psicológico para las personas que están solas sin desearlo.",
-   "votacion": "leg15-s033-20240321-v002"
-  },
-  {
    "aprobada": false,
    "fecha": "2024-04-09",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar el acceso de los españoles en situación de necesidad a las ayudas sociales.",
@@ -92,9 +72,29 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Instar al Gobierno a dar prioridad nacional en ayudas sociales y vivienda, reforzar las partidas de dependencia y cuidado de mayores, apoyar a las familias y promover una inmigración legal, ordenada y con prioridad para quienes comparten idioma y lazos culturales con España.",
-   "texto_votado": "1. Establecer la prioridad nacional en las ayudas sociales y los programas de acceso a la vivienda. 2. Incorporar la perspectiva de familia en la elaboración de las normas... 3. Garantizar para nuestros mayores y dependientes el cuidado, la dedicación y las atenciones que merecen... 4. Generar un entorno social, económico y normativo atractivo y fiable para las familias... 5. Promover una adecuada inmigración que sea legal, ordenada y con voluntad de integración... atendiendo prioritariamente a los ciudadanos procedentes de naciones que comparten idioma y lazos históricos y culturales con Espa",
+   "significado_si": "Instar al Gobierno a dar prioridad nacional en ayudas sociales y vivienda, reforzar la dependencia y el apoyo a las familias y promover una inmigración legal y ordenada, prioritariamente de países de lazos históricos con España.",
+   "texto_votado": "1. Establecer la prioridad nacional en las ayudas sociales y los programas de acceso a la vivienda.",
    "votacion": "leg15-s034-20240409-v013"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-09-26",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Vasco (EAJ-PNV), relativa al reconocimiento y compensación de las víctimas del amianto.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Se apoya instar al Gobierno a aprobar el Reglamento de la Ley 21/2022, considerar las alegaciones de asociaciones y sindicatos y dotar presupuestariamente el Fondo de compensación de las víctimas del amianto.",
+   "texto_votado": "Apruebe el Reglamento de la Ley 21/2022.\n- Considere las alegaciones presentadas por las Asociaciones de víctimas y los sindicatos en julio de 2023 al Proyecto del Reglamento.\n- Adopte las medidas presupuestarias necesarias para dotar al Fondo de Víctimas del Amianto de los recursos para el cumplimiento de la Ley 21/2022.",
+   "votacion": "leg15-s063-20240926-v001"
   },
   {
    "aprobada": true,
@@ -117,24 +117,24 @@
    "votacion": "leg15-s064-20241008-v001"
   },
   {
-   "aprobada": true,
-   "fecha": "2024-12-19",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a garantizar la dotación adecuada de recursos para asegurar el pleno cumplimiento de la \"Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible\".",
+   "aprobada": false,
+   "fecha": "2025-01-22",
+   "iniciativa": "Real Decreto-ley 9/2024, de 23 de diciembre, por el que se adoptan medidas urgentes en materia económica, tributaria, de transporte, y de Seguridad Social, y se prorrogan determinadas medidas para hacer frente a situaciones de vulnerabilidad social.",
    "posiciones": {
     "bildu": "si",
     "bng": "si",
     "erc": "si",
-    "junts": "si",
+    "junts": "no",
     "pnv": "si",
     "podemos": "si",
-    "pp": "si",
+    "pp": "no",
     "psoe": "si",
     "sumar": "si",
-    "vox": "si"
+    "vox": "no"
    },
-   "significado_si": "Votar sí implica instar al Gobierno a garantizar, con o sin nuevos Presupuestos para 2025, la dotación presupuestaria necesaria para que se cumplan en toda España los avances de la Ley 3/2024 de mejora de la calidad de vida de personas con ELA y otras enfermedades de alta complejidad e irreversibles.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a garantizar, con independencia de que se aprueben o no nuevos Presupuestos Generales del Estado para el año 2025, la dotación presupuestaria que resulte necesaria para asegurar que todos los avances contemplados en la Ley 3/2024... se materializan y son accesibles en condiciones de equidad en toda España, en tiempo y forma para la totalidad de los afectados.",
-   "votacion": "leg15-s088-20241219-v057"
+   "significado_si": "Votar sí supone convalidar el decreto con medidas urgentes en materia económica, tributaria, de transporte y de Seguridad Social, incluida la prórroga de ayudas para situaciones de vulnerabilidad social.",
+   "texto_votado": "",
+   "votacion": "leg15-s089-20250122-v001"
   },
   {
    "aprobada": false,
@@ -152,8 +152,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar un amplio paquete de medidas natalistas: una prestación universal por hijo, rebajas fiscales en IRPF e IVA para familias, educación infantil gratuita de 0 a 3 años, bonificaciones en pensiones e IBI según número de hijos, y un plan de acceso a la vivienda para familias con hijos.",
-   "texto_votado": "1. Crear y dotar anualmente en los Presupuestos Generales del Estado una prestación universal por hijo a cargo para las familias españolas, por un mínimo de 200 euros al mes... [y el resto de medidas fiscales, educativas, sociales y de vivienda enumeradas en los puntos 2 a 13 de la moción]",
+   "significado_si": "Insta al Gobierno a aplicar un paquete de medidas de natalidad: prestación universal por hijo, rebajas fiscales para familias, educación infantil gratuita, campaña institucional y otras ayudas a familias numerosas.",
+   "texto_votado": "1. Crear y dotar anualmente en los Presupuestos Generales del Estado una prestación universal por hijo a cargo para las familias españolas, por un mínimo de 200 euros al mes.",
    "votacion": "leg15-s091-20250212-v004"
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "aprobada": true,
-   "fecha": "2025-05-28",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a financiar con máxima urgencia la \"Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible\".",
+   "fecha": "2025-04-10",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre reconocimiento y apoyo al pueblo gitano.",
    "posiciones": {
     "bildu": "si",
     "bng": "si",
@@ -190,31 +190,31 @@
     "pp": "si",
     "psoe": "si",
     "sumar": "si",
-    "vox": "si"
+    "vox": "abstencion"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que apruebe y distribuya con máxima urgencia, y con efecto retroactivo, la dotación presupuestaria necesaria para que se cumplan todos los avances y derechos de la Ley 3/2024 sobre ELA y otras enfermedades de alta complejidad y curso irreversible, en igualdad de condiciones en toda España.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a aprobar y distribuir con máxima urgencia la dotación presupuestaria necesaria para asegurar que todos los avances y derechos contemplados en la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible se materializan con inmediatez, con carácter retroactivo desde la entrada en vigor de la referida norma y en condiciones de equidad y plena accesibilidad en toda España para la totalidad de los afectados.",
-   "votacion": "leg15-s115-20250528-v001"
+   "significado_si": "Supone instar al Gobierno a adherirse al Año del Pueblo Gitano 2025, reconocer su huella cultural y desplegar medidas de inclusión social, igualdad de oportunidades y participación del pueblo gitano.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a expresar su adhesión a la conmemoración del año 2025 como Año del Pueblo Gitano en España, así como su reconocimiento hacia la profunda huella cultural, social y lingüística que el pueblo\ngitano ha dejado.",
+   "votacion": "leg15-s106-20250410-v009"
   },
   {
-   "aprobada": false,
-   "fecha": "2025-06-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre la necesidad de destinar los fondos del plan de rearme a fortalecer la educación pública.",
+   "aprobada": true,
+   "fecha": "2025-04-10",
+   "iniciativa": "Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban medidas urgentes para la garantía del interés superior de la infancia y adolescencia ante situaciones de contingencias migratorias extraordinarias.",
    "posiciones": {
     "bildu": "si",
     "bng": "si",
     "erc": "si",
-    "junts": "abstencion",
-    "pnv": "no",
+    "junts": "si",
+    "pnv": "si",
     "podemos": "si",
     "pp": "no",
-    "psoe": "no",
+    "psoe": "si",
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí implica instar al Gobierno a revocar el plan de rearme militar aprobado sin respaldo parlamentario, no comprometerse a nuevos aumentos del gasto militar en el marco de la OTAN, y destinar esos 10.500 millones de euros a reforzar servicios públicos y políticas sociales, repartiendo al menos la mitad entre las comunidades autónomas según sus competencias.",
-   "texto_votado": "1. Revocar el plan de rearme aprobado sin respaldo parlamentario, no comprometerse a nuevos aumentos del gasto militar en el marco de la OTAN y, en consecuencia, no realizar ulteriores incrementos del gasto militar en ese sentido. 2. Destinar los 10.500 millones de euros de la primera fase del plan de rearme a incrementar la inversión en servicios públicos y políticas sociales, destinando a las Comunidades Autónomas, mediante los diferentes mecanismos de financiación autonómica y foral, al menos la mitad de la cuantía para las inversiones en función de la realidad, necesidades específicas y co",
-   "votacion": "leg15-s118-20250612-v007"
+   "significado_si": "Convalidar el decreto que establece medidas urgentes para proteger el interés superior de menores y adolescentes en situaciones de contingencia migratoria extraordinaria.",
+   "texto_votado": "",
+   "votacion": "leg15-s106-20250410-v015"
   },
   {
    "aprobada": true,
@@ -222,19 +222,39 @@
    "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a garantizar la igualdad de los españoles para afrontar el inicio del curso escolar 2025/2026.",
    "posiciones": {
     "bildu": "no",
-    "bng": "si",
+    "bng": "no",
     "erc": "no",
     "junts": "abstencion",
     "pnv": "no",
-    "podemos": "si",
+    "podemos": "abstencion",
     "pp": "si",
     "psoe": "no",
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir un programa urgente de cooperación territorial para reforzar ayudas educativas como comedores y transporte escolar.",
-   "texto_votado": "Aprobar con carácter urgente un programa de cooperación territorial para reforzar las ayudas de las Comunidades Autónomas en el ámbito educativo (comedores escolares, transporte escolar, etc.).",
-   "votacion": "leg15-s130-20250910-v002"
+   "significado_si": "Garantizar la gratuidad del primer ciclo de Educación Infantil (0-3 años), cofinanciada al 50 % por el Estado y las Comunidades Autónomas.",
+   "texto_votado": "3. Garantizar en el primer ciclo de la Educación Infantil, de cero a tres años, la gratuidad en todos los centros educativos como medida de equidad",
+   "votacion": "leg15-s130-20250910-v003"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-10-16",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre la aplicación del baremo de valoración de la discapacidad a las personas con cardiopatía congénita del adulto.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "abstencion"
+   },
+   "significado_si": "Se insta al Gobierno a impulsar, con comunidades autónomas y entidades locales, un estudio sobre la aplicación del baremo de discapacidad a personas con cardiopatía congénita del adulto y a proponer medidas si hay problemas.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a impulsar, en colaboración con las comunidades autónomas y entidades locales, en el ámbito de sus competencias, en el marco de la Comisión Estatal de Coordinación y Seguimiento de la\nValoración del Grado de Discapacidad, un estudio relativo a la aplicación del baremo de valoración de la discapacidad a las personas con cardiopatía congénita del adulto con la finalidad de detectar posibles problemas o disfunciones, así como, en su\ncaso, proponer medidas para solucionarlos",
+   "votacion": "leg15-s139-20251016-v001"
   },
   {
    "aprobada": false,
@@ -252,7 +272,7 @@
     "sumar": "no",
     "vox": "no"
    },
-   "significado_si": "Significa pedir condicionar la percepción del Ingreso Mínimo Vital a la búsqueda activa de empleo.",
+   "significado_si": "Pide revisar prestaciones como el Ingreso Mínimo Vital para vincularlas a la búsqueda activa de empleo.",
    "texto_votado": "7. Revisar el sistema de prestaciones como el Ingreso Mínimo Vital, para vincular su percepción a la búsqueda activa de empleo y a la contribución efectiva al mercado laboral.",
    "votacion": "leg15-s142-20251028-v023"
   },
@@ -279,22 +299,22 @@
   {
    "aprobada": true,
    "fecha": "2025-12-11",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para ayudar a las familias ante la escalada del precio de los alimentos básicos.",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, relativa a garantizar la igualdad de oportunidades y no discriminación de las personas con discapacidad ante la inteligencia artificial.",
    "posiciones": {
-    "bildu": "no",
-    "bng": "abstencion",
-    "erc": "no",
-    "junts": "si",
-    "pnv": "abstencion",
-    "podemos": "abstencion",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que rebaje temporalmente el IVA de los alimentos básicos (huevos, leche, productos frescos) del 4% al 0%, y el de carnes, pescados y conservas del 10% al 4%, para abaratar la cesta de la compra de las familias.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: Rebajar temporalmente del 4 % al 0 % el IVA de los alimentos básicos como los huevos, la leche y los productos frescos para ayudar tanto a las familias como al sector primario. Rebajar temporalmente del 10 % al 4 % el IVA de las carnes, pescados y conservas para recuperar el consumo de estos alimentos saludables que las familias han tenido que reemplazar por alimentos ultraprocesados.",
-   "votacion": "leg15-s154-20251211-v001"
+   "significado_si": "Apoya instar al Gobierno a adoptar medidas para garantizar la igualdad de oportunidades y la no discriminación de las personas con discapacidad ante la inteligencia artificial.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno, en colaboración con las comunidades autónomas, en el ámbito de sus competencias, y contando con las organizaciones de la discapacidad, a adoptar medidas destinadas a garantizar la igualdad de\noportunidades y no discriminación de las personas con discapacidad ante la inteligencia artificial, entre las cuales se incluirán la siguientes:",
+   "votacion": "leg15-s154-20251211-v002"
   },
   {
    "aprobada": false,
@@ -357,26 +377,6 @@
    "votacion": "leg15-s160-20260217-v001"
   },
   {
-   "aprobada": true,
-   "fecha": "2026-02-18",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el evidente fracaso de las políticas en materia de vivienda de este Gobierno.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "abstencion",
-    "erc": "abstencion",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Vota sí implica que sea el Estado quien asuma el apoyo a familias en riesgo de pobreza o con necesidades sociales para pagar su vivienda, en lugar de cargar esa responsabilidad sobre los propietarios.",
-   "texto_votado": "Apoyar a las familias en riesgo de pobreza o con importantes necesidades sociales que tienen problemas para pagar su vivienda y restablecer la seguridad jurídica perdida de los propietarios, no cargando sobre ellos la responsabilidad de atender estas situaciones, que debe asumir el Estado.",
-   "votacion": "leg15-s161-20260218-v012"
-  },
-  {
    "aprobada": false,
    "fecha": "2026-02-26",
    "iniciativa": "Real Decreto-ley 4/2026, de 10 de febrero, por el que se garantiza la accesibilidad equitativa a bienes y servicios en situaciones de emergencia.",
@@ -395,46 +395,6 @@
    "significado_si": "Votar sí supone convalidar el decreto que busca garantizar el acceso equitativo a bienes y servicios en situaciones de emergencia.",
    "texto_votado": "",
    "votacion": "leg15-s164-20260226-v025"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de transferir íntegramente a la Generalitat de Cataluña la gestión y los recursos del ingreso mínimo vital.",
-   "texto_votado": "Culminar el traspaso efectivo y operativo de la gestión y recursos del ingreso mínimo vital a la Generalitat de Cataluña, con transferencia íntegra de recursos económicos y plena capacidad de gestión...",
-   "votacion": "leg15-s169-20260326-v019"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "abstencion",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de que el Estado financie íntegramente en Cataluña el coste de sus decisiones en materia fiscal, energética, de Seguridad Social y dependencia, garantizando una aportación estatal superior al 50% del coste del sistema de dependencia.",
-   "texto_votado": "Asumir íntegramente el coste real de todas las decisiones adoptadas en ejercicio de sus competencias exclusivas en materia civil y procesal, fiscal, energética, de Seguridad Social y de dependencia con impacto en Cataluña, garantizando que cualquier ampliación de derechos sociales incorpore financiación suficiente...",
-   "votacion": "leg15-s169-20260326-v023"
   },
   {
    "aprobada": false,
@@ -459,12 +419,72 @@
   {
    "aprobada": false,
    "fecha": "2026-05-20",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Socialista, relativa al parque público de vivienda y al refuerzo de la transparencia y los mecanismos de control en los procesos de adjudicación de vivienda protegida.",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), referida a la política del Gobierno en materia educativa.",
    "posiciones": {
     "bildu": "si",
     "bng": "si",
     "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "no",
+    "psoe": "si",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Probablemente apoya la transaccional que insta al Gobierno a fijar ratios máximas en la educación 0-3 años, impulsar la gestión pública de las escuelas infantiles y mejorar las condiciones laborales del personal, respetando las competencias autonómicas.",
+   "texto_votado": "1. Establecer ratios máximas de alumnos y alumnas por unidad en el primer ciclo de educación a la primera infancia (0-3), tomando como referencia los modelos que tienen ratios entre 3 y 6 menores por educadora dependiendo del",
+   "votacion": "leg15-s180-20260520-v006"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-06-11",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a tomar el Gobierno para garantizar la correcta educación de los alumnos en el sistema educativo español.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
     "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Se insta al Gobierno a mantener los centros de Educación Especial, reforzar recursos y profesorado, reducir ratios y burocracia, combatir el acoso escolar, poner fin al programa de lengua árabe y cultura marroquí e implantar un plan contra el adoctrinamiento ideológico.",
+   "texto_votado": "1. Garantizar la protección jurídica, financiación, modernización y la accesibilidad de las familias a la red de Centros de Educación Especial en todo el territorio español",
+   "votacion": "leg15-s185-20260611-v037"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-06-25",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario VOX, relativa al establecimiento del principio de prioridad nacional en las prestaciones públicas.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Se apoya instar al Gobierno a aplicar el principio de prioridad nacional en ayudas y vivienda protegida (con arraigo mínimo y exclusión de personas en situación irregular salvo urgencia vital), con la enmienda del PP incorporada.",
+   "texto_votado": "1.c) La exclusión del acceso a prestaciones y servicios sociales estructurales a quienes se encuentren en situación ilegal irregular limitando su acceso exclusivamente a supuestos de urgencia vital.\n2. Establecer, en colaboración con las Comunidades autónomas, un sistema de acceso a vivienda protegida y alquiler social inspirado en el principio de prioridad nacional",
+   "votacion": "leg15-s191-20260625-v013"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-25",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Micó Micó), sobre el apoyo a las víctimas de las pseudoterapias de conversión contra las personas LGTBIQ+.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
     "pnv": "abstencion",
     "podemos": "si",
     "pp": "no",
@@ -472,29 +492,9 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa respaldar el resto de medidas de la proposición (no incorporadas al texto final aprobado): que la vivienda protegida financiada con ayudas públicas mantenga su protección de forma permanente sin descalificación, crear registros públicos de demandantes, desarrollar mecanismos de supervisión frente a irregularidades, elaborar un inventario del parque público de vivienda y realizar una auditoría de las adjudicaciones y ventas de suelo público de los últimos tres años.",
-   "texto_votado": "1. Las viviendas protegidas cuya construcción o adquisición se financien con ayudas públicas o beneficios fiscales estarán sometidas a un régimen de protección permanente que excluya la descalificación... 4. Contar con registros públicos de demandantes de vivienda protegida... 5. Desarrollar mecanismos de supervisión y control... 6. Elaborar y mantener actualizado un inventario del parque público de vivienda... 8. Realizar una auditoría de todas las adjudicaciones de vivienda protegida y venta de suelo público realizadas en los tres últimos años.",
-   "votacion": "leg15-s180-20260520-v004"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-06-18",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Vasco (EAJ-PNV), sobre las medidas que piensa adoptar el Gobierno para garantizar el correcto funcionamiento de la prestación por Cuidado de Menores con Enfermedad Grave (CUME).",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "si",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí implica pedir al Gobierno que reforme la prestación por Cuidado de Menores con Enfermedad Grave (CUME): ampliar la edad límite para discapacidad alta, crear una unidad de resolución rápida de conflictos con las mutuas, reconocer hospitalizaciones no prolongadas, actualizar el listado de enfermedades graves (incluyendo TEA severo), reforzar la protección de familias monoparentales y de autónomos, y sancionar a las mutuas que incumplan.",
-   "texto_votado": "El Congreso de los Diputados insista al Gobierno a impulsar una reforma del Real Decreto 1148/2011... con las siguientes medidas prioritarias: 1. Prever la prórroga excepcional del derecho a la prestación a más allá de los 26 años vinculado al grado alto de discapacidad y de alta dependencia. 2. Creación de una unidad técnica de resolución rápida... 5. Actualización y carácter abierto del listado de enfermedades graves, incorporando expresamente el Trastorno del Espectro Autista (TEA grado 3 o severo)... 11. Modificación del artículo 309.1 de la Ley General de la Seguridad Social, para incluir",
-   "votacion": "leg15-s188-20260618-v011"
+   "significado_si": "Apoya instar al Gobierno a impulsar una estrategia estatal integral contra las pseudoterapias de conversión, con reparación a las víctimas, protocolos, control de entidades con fondos públicos y prohibición de su promoción.",
+   "texto_votado": "Impulsar, en el marco de la tramitación de la futura regulación penal de las pseudoterapias de conversión y de sus competencias en materia de derechos de las personas LGTBI, una estrategia estatal integral para la erradicación de las\npseudoterapias de conversión basada en la prevención, la detección precoz, la protección, la asistencia, la reparación integral de las víctimas y las garantías de no repetición:",
+   "votacion": "leg15-s191-20260625-v015"
   },
   {
    "aprobada": true,
@@ -535,26 +535,6 @@
    "significado_si": "Aprobar la reforma legal que extiende y refuerza los derechos de las personas con discapacidad a la inclusión, la autonomía y la accesibilidad universal",
    "texto_votado": "",
    "votacion": "leg15-s192-20260714-v054"
-  },
-  {
-   "aprobada": true,
-   "fecha": "2026-09-16",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la crisis que atraviesa la Ciudad Autónoma de Ceuta.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí implica pedir al Gobierno acelerar las devoluciones y retornos de quienes entraron ilegalmente en Ceuta y priorizar, para los menores extranjeros no acompañados, su identificación y el retorno a su entorno familiar o a los servicios de protección de su país de origen.",
-   "texto_votado": "2. Adoptar cuantas medidas sean necesarias para hacer efectivo el retorno o la devolución de quienes entraron ilegalmente en Ceuta... En el caso de los menores extranjeros no acompañados, priorizar su identificación, la determinación de su edad y la localización de sus familias para proceder, atendiendo a su interés superior, a su retorno al entorno familiar o a su entrega a los servicios de protección de su país de origen.",
-   "votacion": "leg15-s198-20260916-v013"
   },
   {
    "aprobada": true,
@@ -612,9 +592,29 @@
     "sumar": "abstencion",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa instar al Gobierno a aprobar de forma inmediata el Proyecto de Ley de Familias, reconocer económicamente a las cuidadoras principales de personas dependientes con una prestación vinculada al SMI, y modificar la Ley de Dependencia para fijar prestaciones del 100%, 70% y 40% del SMI según el grado de dependencia.",
-   "texto_votado": "«Por la que se insta al Gobierno a: 1. Aprobar de forma inmediata el Proyecto de Ley de Familias que permita el reconocimiento de la diversidad familiar, la protección social de todas las familias y la garantía del derecho a la conciliación. 2. Reconocer económicamente el trabajo de las cuidadoras principales de personas en situación de dependencia, garantizando una prestación económica digna vinculada al salario mínimo interprofesional (SMI). 3. Modificar el artículo 18 de la Ley 39/2006, estableciendo una prestación económica para cuidados en el entorno familiar equivalente al 100 % del SMI ",
+   "significado_si": "Instar al Gobierno a aprobar de inmediato la Ley de Familias, a reconocer económicamente a las cuidadoras de personas dependientes con una prestación vinculada al SMI y a modificar el artículo 18 de la Ley 39/2006 con porcentajes del SMI según el grado.",
+   "texto_votado": "1. Aprobar de forma inmediata el Proyecto de Ley de Familias que permita el reconocimiento de la diversidad familiar, la protección social de todas las familias y la garantía del derecho a la conciliación.\n2. Reconocer económicamente el trabajo de las cuidadoras principales de personas en situación de dependencia, garantizando una prestación económica digna vinculada al salario mínimo interprofesional (SMI).\n3. Modificar el artículo 18 de la Ley 39/2006, estableciendo una prestación económica para cuidados en el entorno familiar equivalente al 100 % del SMI para el grado III, al 70 % para el g",
    "votacion": "leg15-s200-20260923-v002"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2026-09-23",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la nefasta política educativa de su Gobierno.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno, con las comunidades autónomas, a aplicar medidas educativas: fomento del mérito y la excelencia, refuerzo de lectura y matemáticas, gratuidad de 0 a 3 años, plan de inclusión y evaluación externa.",
+   "texto_votado": "Asimismo, insta al Gobierno, en colaboración con las Comunidades Autónomas, con la finalidad de garantizar la igualdad de oportunidades y alcanzar los objetivos de rendimiento establecidos por la UE, a: ... Promover el mérito y el esfuerzo, en el marco de un sistema educativo exigente, basado en la excelencia.",
+   "votacion": "leg15-s200-20260923-v009"
   }
  ]
 }

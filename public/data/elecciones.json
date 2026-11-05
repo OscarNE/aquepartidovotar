@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "current": "generales-2026",
+  "elections": [
+    {
+      "id": "generales-2026",
+      "name": "Elecciones generales del 29 de noviembre de 2026",
+      "date": "2026-11-29"
+    }
+  ]
+}

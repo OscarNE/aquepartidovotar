@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: PP propone extender la vida útil de las nucleares con el visto bueno del CSN y Vox fomentar la inversión y actualización del parque. PSOE plantea un desmantelamiento ordenado y progresivo y Sumar mantener el calendario de cierre con moratoria a nuevas iniciativas.
+
+id = "medio_ambiente-centrales-nucleares"
+tema = "medio_ambiente"
+texto = "¿Qué debería pasar con las centrales nucleares que hay en España?"
+contexto = "La energía nuclear aporta electricidad estable y sin emisiones de CO2 en su producción, pero genera residuos radiactivos y requiere inversiones y garantías de seguridad."
+propuestas = ["pp-medio_ambiente-1", "vox-medio_ambiente-3", "psoe-medio_ambiente-2", "sumar-medio_ambiente-2"]
+
+[[respuestas]]
+id = "ampliar-vida"
+texto = "Alargar la vida de las centrales actuales y apoyar su inversión y actualización."
+
+[[respuestas]]
+id = "cierre-ordenado"
+texto = "Cerrarlas de forma ordenada y progresiva según el calendario previsto, gestionando sus residuos."
+
+[[respuestas]]
+id = "cierre-moratoria"
+texto = "Mantener el calendario de cierre y prohibir además cualquier nueva iniciativa nuclear."

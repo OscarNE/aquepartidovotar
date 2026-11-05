@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PSOE y BNG proponen ligar el SMI al 60 % del salario medio; Sumar, subirlo cada año por encima del IPC; ERC, Junts y Bildu fijan cifras concretas (1.250, 1.319 y 1.200 euros); el PP lo remite al diálogo social con sindicatos, empresarios y expertos.
+
+id = "trabajo-salario-minimo"
+tema = "trabajo"
+texto = "¿Con qué criterio debería actualizarse el salario mínimo interprofesional?"
+contexto = "El salario mínimo fija la retribución mínima legal. Su nivel afecta tanto a los ingresos de quienes lo cobran como a los costes de las empresas, y existen distintas fórmulas para actualizarlo."
+propuestas = ["psoe-trabajo-1", "bng-trabajo-3", "sumar-trabajo-2", "erc-trabajo-2", "junts-trabajo-1", "bildu-trabajo-4", "pp-trabajo-2"]
+
+[[respuestas]]
+id = "ref-60"
+texto = "Fijarlo por ley en el 60 % del salario medio"
+
+[[respuestas]]
+id = "sobre-ipc"
+texto = "Subirlo cada año por encima de la inflación"
+
+[[respuestas]]
+id = "cifra-ley"
+texto = "Establecer por ley una cifra concreta en euros"
+
+[[respuestas]]
+id = "dialogo-social"
+texto = "Decidirlo con sindicatos, empresarios y expertos"

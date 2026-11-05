@@ -12,6 +12,7 @@
           "relevancia": { "type": "string", "enum": ["alta", "media", "baja"] },
           "significado_si": { "type": "string" },
           "texto_votado": { "type": "string" },
+          "ocurrencia": { "type": "integer", "minimum": 1 },
           "fiable": { "type": "boolean" }
         },
         "required": ["votacion", "temas", "procedimental", "relevancia", "significado_si", "texto_votado", "fiable"],

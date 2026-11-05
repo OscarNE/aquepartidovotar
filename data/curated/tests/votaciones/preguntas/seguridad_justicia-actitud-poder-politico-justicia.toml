@@ -1,5 +1,6 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 1 vez/veces tras la revisión.
 # Por qué: PP y Vox votan sí a pedir al Gobierno que cese sus críticas a jueces y que detenga los ataques a la Guardia Civil, y PSOE y Sumar no respaldan lo segundo, aunque sí reconocer la labor de la UCO. Sumar, Podemos, ERC, Junts, Bildu y BNG votan sí a reconocer casos de «guerra judicial» contra partidos de izquierdas, mientras PP, Vox y PSOE votan no.
+# Revisión final (seguridad_justicia-actitud-poder-politico-justicia@04882980bc71fd4e): reescribir. «criticar-resoluciones» vale 0 y «sin-limites-especiales» no responde a nada votado. La postura intermedia sí consta: apoyar la profesionalidad de la UCO (v006) sin exigir rectificaciones (v007) ni reconocer la guerra judicial (v001-003).
 
 id = "seguridad_justicia-actitud-poder-politico-justicia"
 tema = "seguridad_justicia"
@@ -12,13 +13,9 @@ id = "no-pronunciarse"
 texto = "Debería abstenerse de opinar sobre casos concretos en curso y limitarse a respetar el trabajo de jueces, fiscales y agentes."
 
 [[respuestas]]
-id = "criticar-resoluciones"
-texto = "Debería poder criticar resoluciones judiciales concretas, siempre sin cuestionar la profesionalidad de las personas ni de las instituciones."
+id = "respaldar-y-discrepar"
+texto = "Debería defender la profesionalidad de jueces, fiscales y agentes, aunque pueda discrepar en público de actuaciones concretas."
 
 [[respuestas]]
 id = "denunciar-persecucion"
 texto = "Debería poder denunciar abiertamente cuando considere que se están usando los tribunales contra partidos o políticos determinados."
-
-[[respuestas]]
-id = "sin-limites-especiales"
-texto = "Debería tener la misma libertad de expresión que cualquier otro actor político, sin pautas específicas sobre estas investigaciones."

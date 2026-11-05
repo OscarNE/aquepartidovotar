@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Las propuestas dividen a los partidos en tres posturas: Vox quiere suprimir progresivamente las policías autonómicas e integrarlas en los cuerpos nacionales; el PSOE propone seguir reforzando las plantillas de Policía Nacional y Guardia Civil; Junts y BNG piden que los cuerpos propios (catalanes, Policía Galega) asuman las competencias de seguridad.
+
+id = "seguridad_justicia-modelo-policial"
+tema = "seguridad_justicia"
+texto = "¿Cómo debería repartirse la responsabilidad en seguridad pública entre el Estado y las comunidades autónomas?"
+contexto = "En España existen cuerpos policiales estatales y cuerpos autonómicos, y las competencias de cada uno varían según el territorio."
+propuestas = ["vox-seguridad_justicia-6", "psoe-seguridad_justicia-5", "junts-seguridad_justicia-8", "bng-seguridad_justicia-4"]
+
+[[respuestas]]
+id = "estatal"
+texto = "Los cuerpos estatales asumen la seguridad en todo el territorio y las policías autonómicas se integran en ellos."
+
+[[respuestas]]
+id = "estatal-reforzado"
+texto = "Los cuerpos estatales mantienen su papel actual junto a los autonómicos, y se refuerzan con más agentes."
+
+[[respuestas]]
+id = "propia"
+texto = "Los cuerpos de cada comunidad asumen la seguridad pública y los cuerpos estatales dejan de ejercer en su territorio."

@@ -6,7 +6,7 @@ import * as route53 from 'aws-cdk-lib/aws-route53'
 import * as targets from 'aws-cdk-lib/aws-route53-targets'
 import * as s3 from 'aws-cdk-lib/aws-s3'
 import type { Construct } from 'constructs'
-import { canonicalRedirectCode } from './canonical-redirect'
+import { CLEAN_URLS_CODE } from './clean-urls'
 
 export interface FrontendStackProps extends StackProps {
   readonly webAclArn?: string
@@ -56,6 +56,11 @@ export class FrontendStack extends Stack {
         },
       },
     })
+    const cleanUrls = new cloudfront.Function(this, 'CleanUrls', {
+      runtime: cloudfront.FunctionRuntime.JS_2_0,
+      code: cloudfront.FunctionCode.fromInline(CLEAN_URLS_CODE),
+      comment: 'Clean addresses: /folder/ serves /folder/index.html; /folder/index.html and /folder redirect to /folder/',
+    })
     const distribution = new cloudfront.Distribution(this, 'Distribution', {
       defaultRootObject: 'index.html',
       priceClass: cloudfront.PriceClass.PRICE_CLASS_100,
@@ -72,6 +77,7 @@ export class FrontendStack extends Stack {
         cachePolicy: cloudfront.CachePolicy.CACHING_DISABLED,
         responseHeadersPolicy: securityHeaders,
         compress: true,
+        functionAssociations: [{ function: cleanUrls, eventType: cloudfront.FunctionEventType.VIEWER_REQUEST }],
       },
       additionalBehaviors: {
         '/assets/*': {

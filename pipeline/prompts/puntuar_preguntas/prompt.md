@@ -16,8 +16,11 @@ Recibes un JSON con `items`; cada uno es UNA pregunta con su `tema`, `texto`,
   la decisión de voto (vivienda, impuestos, inmigración, aborto…); 1: asunto técnico o
   de nicho que la mayoría no sabría situar.
 - `respuestas_ok`: true si las respuestas son mutuamente excluyentes, tratan el mismo
-  asunto que la pregunta y cubren el abanico razonable de posturas sin huecos
-  evidentes.
+  asunto que la pregunta y no dejan fuera la postura contraria a alguna de ellas.
+  No pidas más opciones para completar el abanico: cada respuesta tiene que
+  corresponder a una postura de las votaciones o propuestas en que se apoya la
+  pregunta (que tú no ves), y una opción añadida sin ese respaldo no acerca ni aleja
+  de ningún partido. Dos respuestas distintas bastan.
 - `distinguibles` (1–5): 5 si un votante ve a la primera qué separa cada respuesta de
   las demás y sabe cuál elegir; 1 si dos o más respuestas le parecerían la misma
   postura dicha con otras palabras (p. ej. "reducirla de forma moderada" frente a

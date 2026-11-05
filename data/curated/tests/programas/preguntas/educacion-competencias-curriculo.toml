@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox plantea devolver al Estado las competencias y aprobar una ley nacional con contenidos comunes; PP propone estándares nacionales de evaluación al final de cada etapa; PNV pide respetar el reparto competencial y poder adaptar el perfil de salida; ERC reclama competencias exclusivas sobre currículos, Bildu blindar sus modelos curriculares y BNG leyes gallegas propias.
+
+id = "educacion-competencias-curriculo"
+tema = "educacion"
+texto = "¿Cómo debería repartirse entre el Estado y las comunidades autónomas la decisión sobre los contenidos y el modelo educativo?"
+contexto = "Hoy las competencias en educación se reparten entre el Estado y las comunidades autónomas, y algunas comunidades tienen lengua propia además del castellano."
+propuestas = ["vox-educacion-2", "vox-educacion-1", "pp-educacion-4", "pnv-educacion-1", "erc-educacion-2", "bildu-educacion-1", "bng-educacion-6"]
+
+[[respuestas]]
+id = "estado-todo"
+texto = "El Estado debería recuperar las competencias y fijar una única ley y unos mismos contenidos para todo el país"
+
+[[respuestas]]
+id = "estado-comun"
+texto = "El Estado debería fijar contenidos y evaluaciones comunes, y las comunidades limitarse a gestionar los centros"
+
+[[respuestas]]
+id = "ccaa-adaptar"
+texto = "Las comunidades deberían poder adaptar el currículo estatal a su realidad dentro del reparto competencial actual"
+
+[[respuestas]]
+id = "ccaa-exclusivas"
+texto = "Las comunidades con lengua propia deberían tener competencias exclusivas sobre su currículo y su modelo educativo"

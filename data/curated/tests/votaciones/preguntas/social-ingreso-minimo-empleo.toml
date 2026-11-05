@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4).
+# Por qué: Junts y PP votaron sí a vincular el IMV a la búsqueda de empleo; PSOE, Sumar, Podemos, ERC, Bildu, BNG y Vox votaron no, y PNV se abstuvo.
+
+id = "social-ingreso-minimo-empleo"
+tema = "social"
+texto = "¿Debería exigirse a quienes cobran el Ingreso Mínimo Vital que busquen empleo activamente?"
+contexto = "Vincular la prestación a la búsqueda de empleo busca fomentar la incorporación laboral, pero puede dificultar el cobro a quienes tienen más obstáculos para trabajar."
+votaciones = ["leg15-s142-20251028-v023"]
+
+[[respuestas]]
+id = "condicionar-empleo"
+texto = "Sí, la prestación debería estar vinculada a la búsqueda activa de empleo."
+
+[[respuestas]]
+id = "sin-condicion"
+texto = "No, debería mantenerse como renta garantizada sin exigir búsqueda de empleo."

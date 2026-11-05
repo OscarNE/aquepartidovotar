@@ -1,0 +1,1227 @@
+{
+ "bioetica-politicas-igualdad-salud-reproductiva": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s164-20260226-v001"
+     ],
+     "razon": "Rechaza garantías en educación sexual; sanidad no consta.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s164-20260226-v001"
+     ],
+     "razon": "Votó no a garantizar educación sexual (coincide con la 2ª mitad), pero no hay votación sobre garantizar acceso sanitario al aborto.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s164-20260226-v001"
+     ],
+     "razon": "Votó no a la educación sexual garantizada; no impone contenidos en centros.",
+     "valor": 1
+    },
+    "partido": "vox",
+    "respuesta": "garantizar-sanidad"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La Ley Orgánica 1/2023 regula la salud sexual y reproductiva y la interrupción voluntaria del embarazo, incluida la objeción de conciencia del personal sanitario. El Congreso ha votado una iniciativa que pedía completar el protocolo de objeción de conciencia para garantizar el acceso en la sanidad pública y otra sobre garantizar la educación sexual integral en los centros educativos.",
+   "respuestas": [
+    {
+     "id": "garantizar-ambos",
+     "texto": "Garantizar activamente ambos: el acceso en la sanidad pública y la educación sexual en todos los centros."
+    },
+    {
+     "id": "garantizar-sanidad",
+     "texto": "Garantizar el acceso en la sanidad pública, pero sin imponer la educación sexual en todos los centros."
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener la regulación actual, sin nuevas medidas de garantía ni cambios en la ley."
+    },
+    {
+     "id": "reducir",
+     "texto": "Reducir la intervención pública en ambos ámbitos, con menos garantías de acceso y de contenidos obligatorios."
+    }
+   ],
+   "texto": "¿Qué papel deberían tener los poderes públicos para garantizar el acceso a la interrupción voluntaria del embarazo y a la educación sexual en los centros educativos?"
+  }
+ },
+ "defensa-gasto-militar": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [],
+     "razon": "Sin postura clara sobre congelar el gasto.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s101-20250320-v009",
+      "leg15-s174-20260422-v011",
+      "leg15-s118-20250612-v007"
+     ],
+     "razon": "Rechazó renunciar a todo aumento del gasto militar, pero también rechazó revertirlo y se abstuvo en revocar el rearme: se aleja, sin ser frontal.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s101-20250320-v009"
+     ],
+     "razon": "Votó no a renunciar a cualquier aumento del gasto militar.",
+     "valor": -2
+    },
+    "partido": "junts",
+    "respuesta": "mantener"
+   }
+  ],
+  "pregunta": {
+   "contexto": "El gasto en defensa financia a las Fuerzas Armadas y su material. Modificar su nivel afecta al reparto del resto del presupuesto público. En el Congreso se han votado propuestas para reducirlo, para mantenerlo y para aumentarlo, con distintos criterios.",
+   "respuestas": [
+    {
+     "id": "reducir",
+     "texto": "Reducirlo por debajo del nivel actual y destinar esos recursos a otras políticas públicas"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantenerlo en el nivel actual, sin subidas ni recortes"
+    },
+    {
+     "id": "subir-gradual",
+     "texto": "Aumentarlo de forma gradual hasta el 2% del PIB, con un plan de inversiones aprobado por el Congreso"
+    },
+    {
+     "id": "subir-mas",
+     "texto": "Aumentarlo por encima del 2% del PIB, con un plan de inversiones más ambicioso"
+    }
+   ],
+   "texto": "¿Qué debería ocurrir con el nivel de gasto en defensa de España en los próximos años?"
+  }
+ },
+ "economia-impuesto-generacion-electrica": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s169-20260326-v032"
+     ],
+     "razon": "Votó no a 0% para industria, pero otros votos mixtos.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s169-20260326-v032",
+      "leg15-s169-20260326-v048",
+      "leg15-s098-20250313-v011"
+     ],
+     "razon": "Votó no a 0% para industria (v032), pero se abstuvo en suprimirlo y apoyó el 0% en 2025; señal mixta.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s169-20260326-v032"
+     ],
+     "razon": "Votó en contra de fijar al 0 % el impuesto para la industria.",
+     "valor": -2
+    },
+    "partido": "bng",
+    "respuesta": "suprimir-industria"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Es un impuesto estatal que pagan las empresas que producen electricidad, con un tipo del 7% sobre el valor de su producción. Quienes defienden suprimirlo sostienen que podría reducir el coste de la electricidad; quienes defienden mantenerlo señalan que aporta ingresos al Estado y que su efecto en la factura es discutible.",
+   "respuestas": [
+    {
+     "id": "suprimir-general",
+     "texto": "Suprimirlo para todas las empresas que generan electricidad"
+    },
+    {
+     "id": "suprimir-industria",
+     "texto": "Suprimirlo solo para la electricidad que consume la industria"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantenerlo tal como está para todas las empresas generadoras"
+    }
+   ],
+   "texto": "España aplica un impuesto del 7% sobre los ingresos de las empresas que generan electricidad. ¿Qué debería hacerse con este impuesto?"
+  }
+ },
+ "educacion-educacion-afectivo-sexual": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s164-20260226-v001",
+      "leg15-s191-20260625-v014"
+     ],
+     "razon": "Sí a impulsarla, pero no a garantía efectiva.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s164-20260226-v001",
+      "leg15-s191-20260625-v014"
+     ],
+     "razon": "Rechazó garantizar de forma efectiva el derecho (s164) pero apoyó impulsarla (s191): posición intermedia, encaja más con impulso flexible.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s164-20260226-v001",
+      "leg15-s191-20260625-v014"
+     ],
+     "razon": "Votó no a garantizarla obligatoriamente, pero sí a impulsarla en s191.",
+     "valor": -1
+    },
+    "partido": "pnv",
+    "respuesta": "garantizada-todos"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Está en juego si los centros deben garantizar esta formación a todo el alumnado o si debe depender más de las familias y de cada centro.",
+   "respuestas": [
+    {
+     "id": "garantizada-todos",
+     "texto": "Debe garantizarse a todo el alumnado en todos los centros, como parte obligatoria de la enseñanza."
+    },
+    {
+     "id": "impulsar-flexible",
+     "texto": "Debe impulsarse desde las administraciones, pero cada comunidad o centro decide cómo y con qué contenidos."
+    },
+    {
+     "id": "opcional-familias",
+     "texto": "Debe ofrecerse solo como actividad opcional, con permiso previo de las familias."
+    },
+    {
+     "id": "fuera-escuela",
+     "texto": "Debe quedar fuera de la escuela y ser asunto exclusivo de las familias."
+    }
+   ],
+   "texto": "¿Qué papel debería tener la educación afectivo-sexual en los colegios e institutos?"
+  }
+ },
+ "inmigracion-competencias-autonomicas": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s098-20250313-v007",
+      "leg15-s133-20250923-v001"
+     ],
+     "razon": "Votó no a delegar en Cataluña pero también no a exclusividad estatal.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s133-20250923-v001"
+     ],
+     "razon": "Votó no directamente a la ley de delegación en Cataluña, aunque también rechazó la exclusividad estatal.",
+     "valor": -2
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s133-20250923-v001"
+     ],
+     "razon": "Votó no a la delegación de inmigración en Cataluña.",
+     "valor": -2
+    },
+    "partido": "podemos",
+    "respuesta": "delegar"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s098-20250313-v007",
+      "leg15-s133-20250923-v001"
+     ],
+     "razon": "Votó no a exclusividad estatal y también no a delegar: posición mixta.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s098-20250313-v007",
+      "leg15-s133-20250923-v001"
+     ],
+     "razon": "Votó no a competencias no delegables, pero también no a delegar: posición contradictoria, sin apoyo claro al Estado exclusivo.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s098-20250313-v007",
+      "leg15-s098-20250313-v003"
+     ],
+     "razon": "Votó no a competencias no delegables y control estatal uniforme.",
+     "valor": -2
+    },
+    "partido": "podemos",
+    "respuesta": "solo-estado"
+   }
+  ],
+  "pregunta": {
+   "contexto": "En 2025 el Congreso votó una ley para delegar en Cataluña competencias estatales en materia de inmigración y también una iniciativa para que permisos de trabajo y residencia, asilo y pasos fronterizos sigan siendo exclusivamente del Estado.",
+   "respuestas": [
+    {
+     "id": "solo-estado",
+     "texto": "Todas deben seguir en manos del Estado, sin delegar ninguna en las comunidades autónomas."
+    },
+    {
+     "id": "delegar",
+     "texto": "El Estado puede delegar estas competencias en una comunidad autónoma que lo pida."
+    }
+   ],
+   "texto": "¿Qué nivel de administración debería gestionar las competencias de inmigración, como los permisos de trabajo y residencia, el asilo y los pasos fronterizos?"
+  }
+ },
+ "inmigracion-expulsiones-retornos": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s164-20260226-v003"
+     ],
+     "razon": "Apoya expulsar a condenados, pero su postura es más amplia.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s164-20260226-v003",
+      "leg15-s202-20260930-v006"
+     ],
+     "razon": "Vota sí a expulsar condenados, pero también a expulsar de inmediato a todo irregular; el 'solo' choca con su postura.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s164-20260226-v003",
+      "leg15-s202-20260930-v006"
+     ],
+     "razon": "Votó sí a expulsar delincuentes, pero también a expulsión inmediata de todos.",
+     "valor": -1
+    },
+    "partido": "vox",
+    "respuesta": "solo-delitos-graves"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Acelerar las expulsiones exige más medios y acuerdos con los países de origen, a los que se podría presionar con medidas diplomáticas o económicas. Darles menos prioridad pone el foco en otras vías, como la integración.",
+   "respuestas": [
+    {
+     "id": "expulsion-general",
+     "texto": "Expulsar de inmediato a toda persona que esté en España sin permiso"
+    },
+    {
+     "id": "acelerar-ordenes",
+     "texto": "Cumplir rápido las órdenes de expulsión y presionar a los países que no colaboren"
+    },
+    {
+     "id": "solo-delitos-graves",
+     "texto": "Hacer de la expulsión la norma solo para quien cometa delitos graves o reincida"
+    },
+    {
+     "id": "no-prioridad",
+     "texto": "No dar prioridad a las expulsiones y centrarse en la integración"
+    }
+   ],
+   "texto": "¿Qué peso deberían tener las expulsiones de extranjeros sin permiso para quedarse en España?"
+  }
+ },
+ "inmigracion-regularizacion-irregulares": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s131-20250916-v001",
+      "leg15-s166-20260318-v003"
+     ],
+     "razon": "Rechazó restringir el arraigo, pero apoya endurecer la política migratoria.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s131-20250916-v001",
+      "leg15-s095-20250226-v007",
+      "leg15-s166-20260318-v003",
+      "leg15-s056-20240723-v063"
+     ],
+     "razon": "Votó no a restringir el arraigo, a la regularización y a reformar la ley; pero apoya expulsiones. Encaje parcial.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s131-20250916-v001",
+      "leg15-s056-20240723-v063",
+      "leg15-s095-20250226-v007"
+     ],
+     "razon": "Rechazó restringir arraigo y reformar la ley; contra proceso extraordinario.",
+     "valor": 2
+    },
+    "partido": "junts",
+    "respuesta": "mantener-vias-actuales"
+   }
+  ],
+  "pregunta": {
+   "contexto": "En la legislatura el Congreso ha votado propuestas distintas sobre este asunto: un proceso extraordinario de residencia, restricciones a la regularización por arraigo y la petición de ejecutar más retornos y expulsiones.",
+   "respuestas": [
+    {
+     "id": "regularizacion-extraordinaria",
+     "texto": "Abrir un proceso extraordinario de residencia para quienes ya estén en España en una fecha fijada."
+    },
+    {
+     "id": "mantener-vias-actuales",
+     "texto": "Mantener las vías individuales actuales, como el arraigo, sin proceso extraordinario ni cambios."
+    },
+    {
+     "id": "restringir-vias",
+     "texto": "Endurecer los requisitos de las vías individuales, como el arraigo, y regularizar solo casos excepcionales."
+    },
+    {
+     "id": "retorno-expulsion",
+     "texto": "No regularizar a nadie y ejecutar el retorno o la expulsión de quienes estén en situación irregular."
+    }
+   ],
+   "texto": "¿Qué debería hacerse con las personas extranjeras que están en España en situación irregular?"
+  }
+ },
+ "institucional-oficina-anticorrupcion-lobbies": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s131-20250916-v002"
+     ],
+     "razon": "Rechazó la oficina, pero denuncia corrupción; posición ambigua.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s131-20250916-v002",
+      "leg15-s198-20260916-v016"
+     ],
+     "razon": "Votó no a la Oficina y a regular lobbies, pero denuncia corrupción; no afirma que lo actual baste.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s131-20250916-v002",
+      "leg15-s198-20260916-v016"
+     ],
+     "razon": "Votó no a la Oficina anticorrupción y no a la regulación de lobbies.",
+     "valor": 2
+    },
+    "partido": "pp",
+    "respuesta": "no-necesario"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s131-20250916-v002"
+     ],
+     "razon": "Rechazó la oficina, pero denuncia corrupción; ambiguo.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s131-20250916-v002",
+      "leg15-s198-20260916-v016"
+     ],
+     "razon": "Votó no a la Oficina y a regular lobbies, pero denuncia corrupción; no afirma que lo actual baste.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s131-20250916-v002",
+      "leg15-s198-20260916-v016"
+     ],
+     "razon": "Votó no a la Oficina anticorrupción y no a la regulación de lobbies.",
+     "valor": 2
+    },
+    "partido": "vox",
+    "respuesta": "no-necesario"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Se han planteado una Oficina de prevención de la corrupción y un registro con reglas de transparencia para quienes intentan influir en las decisiones públicas. Hay quien lo ve como una garantía necesaria y quien lo ve como más burocracia o como una medida insuficiente o mal planteada.",
+   "respuestas": [
+    {
+     "id": "si-ambas",
+     "texto": "Sí, hace falta una oficina anticorrupción y regular a los lobbies"
+    },
+    {
+     "id": "solo-lobbies",
+     "texto": "Solo regular a los lobbies, sin crear otro organismo nuevo"
+    },
+    {
+     "id": "otra-forma",
+     "texto": "Hay que combatir la corrupción, pero con otras medidas distintas"
+    },
+    {
+     "id": "no-necesario",
+     "texto": "No, los controles y organismos actuales son suficientes"
+    }
+   ],
+   "texto": "¿Debería el Estado crear nuevos organismos y normas para prevenir la corrupción y controlar la actividad de los grupos de presión (lobbies)?"
+  }
+ },
+ "institucional-responsabilidad-gobierno-corrupcion": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s191-20260625-v019"
+     ],
+     "razon": "Rechazó mociones de responsabilidad política; compatible con esperar a la justicia.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s191-20260625-v019",
+      "leg15-s188-20260618-v013",
+      "leg15-s121-20250619-v008"
+     ],
+     "razon": "Rechazó dimisión y confianza, pero se abstuvo (no votó no) ante exigir responsabilidad política; no consta que defienda esperar a la justicia.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v008",
+      "leg15-s188-20260618-v013"
+     ],
+     "razon": "Se abstuvo ante exigir asumir responsabilidad política; no encaja con no actuar hasta la justicia.",
+     "valor": -1
+    },
+    "partido": "pnv",
+    "respuesta": "esperar-justicia"
+   }
+  ],
+  "pregunta": {
+   "contexto": "En el Congreso se votaron mociones que pedían al Gobierno o a su presidente asumir responsabilidades políticas, dimitir o plantear una cuestión de confianza. Los grupos discrepan sobre cuándo y de qué forma deben exigirse esas responsabilidades, y si deben esperar a decisiones judiciales.",
+   "respuestas": [
+    {
+     "id": "dimision",
+     "texto": "El presidente debería dimitir, sin esperar a decisiones judiciales."
+    },
+    {
+     "id": "cuestion-confianza",
+     "texto": "El presidente debería plantear una cuestión de confianza ante el Congreso."
+    },
+    {
+     "id": "responsabilidad-sin-dimision",
+     "texto": "El Gobierno debería asumir responsabilidades políticas, pero sin dimitir ni plantear una cuestión de confianza."
+    },
+    {
+     "id": "esperar-justicia",
+     "texto": "El Gobierno no debería afrontar consecuencias políticas hasta que haya decisiones judiciales."
+    }
+   ],
+   "texto": "Cuando hay investigaciones judiciales sobre presunta corrupción que afectan a cargos o personas vinculadas a un Gobierno, ¿qué consecuencias políticas, si las hay, debería asumir ese Gobierno?"
+  }
+ },
+ "memoria-simbolos-franquistas-retirada": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s040-20240523-v004"
+     ],
+     "razon": "Rechaza las políticas de memoria democrática; contextualizar implica actuación estatal.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s019-20240206-v005",
+      "leg15-s040-20240523-v004"
+     ],
+     "razon": "Vox rechaza catálogo de símbolos y políticas de memoria, pero mantener los símbolos coincide en parte; la explicación estatal no consta.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s019-20240206-v005"
+     ],
+     "razon": "Votó en contra del catálogo; mantenerlos con explicación es compatible en parte.",
+     "valor": 1
+    },
+    "partido": "vox",
+    "respuesta": "contextualizar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La Ley de Memoria Democrática de 2022 prevé un catálogo de símbolos y elementos vinculados a la dictadura. Existen posturas distintas sobre si deben retirarse, conservarse o mantenerse con explicación, y sobre qué criterios aplicar en cada caso.",
+   "respuestas": [
+    {
+     "id": "retirar-todos",
+     "texto": "Retirarlos todos de los espacios públicos, sin excepciones por su valor artístico"
+    },
+    {
+     "id": "retirar-salvo-valor",
+     "texto": "Retirarlos de los espacios públicos, salvo los de valor artístico, que irían a museos"
+    },
+    {
+     "id": "contextualizar",
+     "texto": "Mantenerlos en su lugar, con una explicación histórica sobre su origen"
+    },
+    {
+     "id": "mantener-sin-actuar",
+     "texto": "Mantenerlos en su lugar, sin ninguna actuación del Estado"
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado con los símbolos y monumentos vinculados a la dictadura franquista que siguen en espacios públicos?"
+  }
+ },
+ "rural-modelo-explotaciones": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s029-20240314-v034",
+      "leg15-s029-20240314-v036",
+      "leg15-s029-20240314-v042"
+     ],
+     "razon": "Sí a plan cooperativo; abstención riego; no a ley familiar.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s029-20240314-v034",
+      "leg15-s029-20240314-v036",
+      "leg15-s029-20240314-v042"
+     ],
+     "razon": "Contradictorio: sí al plan cooperativo SAREB, abstención en riego familiar, no a la ley de agricultura familiar. Neto neutro.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s029-20240314-v036",
+      "leg15-s029-20240314-v034"
+     ],
+     "razon": "Votó no a la ley familiar; abstención en el riego prioritario.",
+     "valor": -1
+    },
+    "partido": "bng",
+    "respuesta": "familiares-pequenas"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los fondos públicos para el campo son limitados y pueden repartirse con criterios distintos, por ejemplo según el tamaño de la explotación o su modelo de propiedad.",
+   "respuestas": [
+    {
+     "id": "familiares-pequenas",
+     "texto": "A las explotaciones familiares y pequeñas, con ayudas orientadas específicamente a ellas."
+    },
+    {
+     "id": "todas-igual",
+     "texto": "A todas las explotaciones por igual, con los mismos criterios sin distinguir por tamaño ni modelo."
+    },
+    {
+     "id": "grandes-competitivas",
+     "texto": "A las explotaciones grandes y competitivas, con ayudas orientadas a reforzar la producción y el abastecimiento."
+    }
+   ],
+   "texto": "¿A qué tipo de explotaciones agrarias debería dirigir el Estado de forma preferente sus ayudas públicas?"
+  }
+ },
+ "sanidad-salud-mental-recursos": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s043-20240530-v025",
+      "leg15-s079-20241121-v054"
+     ],
+     "razon": "Voto negativo por el conjunto; no prueba oposición a más recursos.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s043-20240530-v025",
+      "leg15-s079-20241121-v054"
+     ],
+     "razon": "Votó no en ambas mociones del PP con medidas de salud mental, pero rechazo puede deberse al conjunto; oposición a más recursos no es explícita.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s043-20240530-v025",
+      "leg15-s079-20241121-v054"
+     ],
+     "razon": "Votó no en ambas mociones que piden más recursos de salud mental.",
+     "valor": 2
+    },
+    "partido": "bildu",
+    "respuesta": "mantener"
+   }
+  ],
+  "pregunta": {
+   "contexto": "En 2024 el Congreso votó dos mociones que pedían más recursos para salud mental: una para prevenir y atender problemas de salud mental y suicidio en el ámbito educativo, y otra para ejecutar un fondo de 15 millones para los afectados por la DANA. Las dos incluían además otras medidas. El presupuesto sanitario es limitado, de modo que lo que se dé a un área influye en lo que reciben otras.",
+   "respuestas": [
+    {
+     "id": "aumentar",
+     "texto": "Sí, hay que aumentar ya los recursos para salud mental."
+    },
+    {
+     "id": "mantener",
+     "texto": "No, ahora no hace falta aumentar los recursos para salud mental."
+    }
+   ],
+   "texto": "¿Debería aumentarse ya el dinero para salud mental en la sanidad pública, por ejemplo para atención en colegios o para afectados por catástrofes?"
+  }
+ },
+ "seguridad_justicia-actitud-poder-politico-justicia": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la labor de la UCO; posición ambigua.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s121-20250619-v006",
+      "leg15-s121-20250619-v007",
+      "leg15-s043-20240530-v001"
+     ],
+     "razon": "Rechazó reconocer la labor de la UCO y apoyó reconocer lawfare; se aleja de defender a agentes, aunque la moción era partidista.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la profesionalidad de la UCO y su independencia.",
+     "valor": -2
+    },
+    "partido": "bildu",
+    "respuesta": "respaldar-y-discrepar"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la labor de la UCO; posición ambigua.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s121-20250619-v006",
+      "leg15-s121-20250619-v007",
+      "leg15-s043-20240530-v001"
+     ],
+     "razon": "Rechazó reconocer la labor de la UCO y apoyó reconocer lawfare; se aleja de defender a agentes, aunque la moción era partidista.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la profesionalidad de la UCO y su independencia.",
+     "valor": -2
+    },
+    "partido": "bng",
+    "respuesta": "respaldar-y-discrepar"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la labor de la UCO; posición ambigua.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s121-20250619-v006",
+      "leg15-s121-20250619-v007",
+      "leg15-s043-20240530-v001"
+     ],
+     "razon": "Rechazó reconocer la labor de la UCO y apoyó reconocer lawfare; se aleja de defender a agentes, aunque la moción era partidista.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la profesionalidad de la UCO y su independencia.",
+     "valor": -2
+    },
+    "partido": "erc",
+    "respuesta": "respaldar-y-discrepar"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la labor de la UCO; posición ambigua.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s121-20250619-v006",
+      "leg15-s121-20250619-v007",
+      "leg15-s043-20240530-v001"
+     ],
+     "razon": "Rechazó reconocer la labor de la UCO y apoyó reconocer lawfare; se aleja de defender a agentes, aunque la moción era partidista.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la profesionalidad de la UCO y su independencia.",
+     "valor": -2
+    },
+    "partido": "junts",
+    "respuesta": "respaldar-y-discrepar"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la labor de la UCO; posición ambigua.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s121-20250619-v006",
+      "leg15-s121-20250619-v007",
+      "leg15-s043-20240530-v001"
+     ],
+     "razon": "Rechazó reconocer la labor de la UCO y apoyó reconocer lawfare; se aleja de defender a agentes, aunque la moción era partidista.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s121-20250619-v006"
+     ],
+     "razon": "Votó no a reconocer la profesionalidad de la UCO y su independencia.",
+     "valor": -2
+    },
+    "partido": "podemos",
+    "respuesta": "respaldar-y-discrepar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Las declaraciones de miembros del Gobierno sobre investigaciones judiciales y policiales que afectan a personas del ámbito político han sido objeto de debate en el Congreso. Se discute hasta dónde pueden llegar esas declaraciones.",
+   "respuestas": [
+    {
+     "id": "no-pronunciarse",
+     "texto": "Debería abstenerse de opinar sobre casos concretos en curso y limitarse a respetar el trabajo de jueces, fiscales y agentes."
+    },
+    {
+     "id": "respaldar-y-discrepar",
+     "texto": "Debería defender la profesionalidad de jueces, fiscales y agentes, aunque pueda discrepar en público de actuaciones concretas."
+    },
+    {
+     "id": "denunciar-persecucion",
+     "texto": "Debería poder denunciar abiertamente cuando considere que se están usando los tribunales contra partidos o políticos determinados."
+    }
+   ],
+   "texto": "Cuando jueces, fiscales o policías investigan a personas del ámbito político, ¿cómo debería comportarse el Gobierno en sus declaraciones públicas sobre esas actuaciones?"
+  }
+ },
+ "social-cuidadoras-familiares": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s200-20260923-v002"
+     ],
+     "razon": "Se abstuvo en la PNL con prestación ligada al SMI; postura matizada.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s200-20260923-v002"
+     ],
+     "razon": "Se abstuvo en la PNL que ligaba la prestación al SMI: posición intermedia, ni apoyo ni rechazo.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s200-20260923-v002"
+     ],
+     "razon": "Se abstuvo en la PNL del SMI; distancia sin rechazo expreso.",
+     "valor": -1
+    },
+    "partido": "psoe",
+    "respuesta": "prestacion-smi"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s200-20260923-v002"
+     ],
+     "razon": "Se abstuvo en la PNL con prestación ligada al SMI; postura matizada.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s200-20260923-v002"
+     ],
+     "razon": "Se abstuvo en la PNL que ligaba la prestación al SMI: posición intermedia, ni apoyo ni rechazo.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s200-20260923-v002"
+     ],
+     "razon": "Se abstuvo en la PNL del SMI; distancia sin rechazo expreso.",
+     "valor": -1
+    },
+    "partido": "sumar",
+    "respuesta": "prestacion-smi"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La ley de dependencia prevé una prestación económica para cuidados en el entorno familiar. Una iniciativa votada en el Congreso proponía vincular su cuantía al salario mínimo según el grado de dependencia.",
+   "respuestas": [
+    {
+     "id": "prestacion-smi",
+     "texto": "Dar a la persona cuidadora una prestación con cuantía ligada al salario mínimo según el grado."
+    },
+    {
+     "id": "prestacion-otra-formula",
+     "texto": "Dar a la persona cuidadora una prestación con cuantía fijada por otro criterio distinto del salario mínimo."
+    },
+    {
+     "id": "sin-prestacion-cuidadora",
+     "texto": "No dar a la persona cuidadora una prestación económica por este motivo."
+    }
+   ],
+   "texto": "¿Debería el Estado dar una prestación económica a quien cuida en casa a un familiar dependiente y, en su caso, con qué criterio debería fijarse su cuantía?"
+  }
+ },
+ "ue_exterior-justicia-internacional-crimenes": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Rechazó CPI y sanciones en Gaza, pero apoyó CPI en Venezuela: postura mixta.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Rechazó CPI y sanciones sobre Gaza, pero apoyó la CPI contra Maduro: postura mixta.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008"
+     ],
+     "razon": "Votó no a la investigación de la CPI y a sanciones sobre Gaza.",
+     "valor": 2
+    },
+    "partido": "pp",
+    "respuesta": "solo-diplomacia"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Apoya CPI contra Maduro, pero votó no a CPI y sanciones sobre Gaza.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Votó no a CPI y sanciones en Gaza, sí a CPI en Venezuela: posición mixta.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008"
+     ],
+     "razon": "Votó no a apoyar la CPI y a sanciones UE sobre Gaza.",
+     "valor": -2
+    },
+    "partido": "pp",
+    "respuesta": "tribunal-y-sanciones"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Rechazó CPI y sanciones en Gaza, pero apoyó CPI en Venezuela.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Rechazó CPI y sanciones sobre Gaza, pero apoyó la CPI contra Maduro: postura mixta.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008"
+     ],
+     "razon": "Votó no a la investigación de la CPI y a sanciones sobre Gaza.",
+     "valor": 2
+    },
+    "partido": "vox",
+    "respuesta": "solo-diplomacia"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Postura mixta: no en Gaza, sí a CPI sobre Venezuela.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Votó no a CPI y sanciones en Gaza, sí a CPI en Venezuela: posición mixta.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s026-20240229-v011",
+      "leg15-s026-20240229-v008"
+     ],
+     "razon": "Votó no a apoyar la CPI y a sanciones UE sobre Gaza.",
+     "valor": -2
+    },
+    "partido": "vox",
+    "respuesta": "tribunal-y-sanciones"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Respaldar a tribunales internacionales y sanciones busca exigir responsabilidades, pero puede tensar las relaciones diplomáticas con los países implicados.",
+   "respuestas": [
+    {
+     "id": "solo-diplomacia",
+     "texto": "No apoyar procesos judiciales internacionales ni sanciones, y dejar el asunto a la diplomacia"
+    },
+    {
+     "id": "tribunal-y-sanciones",
+     "texto": "Apoyar a la Corte Penal Internacional y promover sanciones económicas europeas contra los responsables"
+    }
+   ],
+   "texto": "Cuando se denuncian crímenes graves cometidos en un conflicto armado, ¿cómo debería actuar España?"
+  }
+ },
+ "ue_exterior-venezuela": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s085-20241212-v002",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Sí al comunicado a Maduro, abstención en la orden de arresto.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s085-20241212-v002",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Sí al comunicado a Maduro, abstención en la orden de arresto, sin dato sobre el reconocimiento: posición intermedia.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Se abstuvo en la orden de arresto; sin dato sobre el reconocimiento.",
+     "valor": -1
+    },
+    "partido": "junts",
+    "respuesta": "presion-maxima"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s040-20240523-v010"
+     ],
+     "razon": "Apoyó exigir elecciones libres en Venezuela, lo que implica intervenir.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s040-20240523-v010"
+     ],
+     "razon": "Votó sí a exigir elecciones libres en Venezuela, aunque rechazó reconocimiento, comunicado y arresto.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "leg15-s058-20240911-v001",
+      "leg15-s085-20241212-v003",
+      "leg15-s040-20240523-v010",
+      "leg15-s085-20241212-v002"
+     ],
+     "razon": "Votó contra todas las presiones sobre Venezuela; no consta postura explícita.",
+     "valor": 1
+    },
+    "partido": "psoe",
+    "respuesta": "no-injerencia"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s040-20240523-v010",
+      "leg15-s058-20240911-v001"
+     ],
+     "razon": "Sí a exigir elecciones libres; no a reconocer ganador ni arresto.",
+     "valor": 2
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s040-20240523-v010",
+      "leg15-s058-20240911-v001",
+      "leg15-s085-20241212-v002",
+      "leg15-s085-20241212-v003"
+     ],
+     "razon": "Sí a elecciones libres; no a reconocer ganador ni al arresto, pero también no al comunicado por presos políticos.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "leg15-s040-20240523-v010",
+      "leg15-s085-20241212-v002"
+     ],
+     "razon": "Votó no a elecciones con observadores y a la liberación de presos.",
+     "valor": -2
+    },
+    "partido": "psoe",
+    "respuesta": "presion-moderada"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Se votó reconocer a Edmundo González como ganador de las elecciones, exigir elecciones libres y pedir una orden de arresto contra Maduro ante el Tribunal Penal Internacional.",
+   "respuestas": [
+    {
+     "id": "presion-maxima",
+     "texto": "Reconocer al candidato opositor como ganador y respaldar acciones judiciales internacionales contra Maduro."
+    },
+    {
+     "id": "presion-moderada",
+     "texto": "Exigir elecciones libres con observadores y la liberación de presos políticos, sin reconocer a un ganador ni pedir su arresto."
+    },
+    {
+     "id": "no-injerencia",
+     "texto": "No intervenir en asuntos internos de Venezuela."
+    }
+   ],
+   "texto": "¿Cómo debería actuar España ante el régimen de Venezuela?"
+  }
+ }
+}

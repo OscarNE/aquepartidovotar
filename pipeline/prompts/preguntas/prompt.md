@@ -21,8 +21,11 @@ Cada pregunta:
   conocimientos técnicos pueda responder.
 - `contexto`: una o dos frases neutrales que ayuden a responder (qué está en juego,
   qué coste o contrapartida tiene). Vacío si no hace falta.
-- `respuestas`: entre 3 y 5, mutuamente excluyentes, que cubran el abanico de
-  posiciones que aparecen en las votaciones. Cada una, una postura claramente distinta
+- `respuestas`: entre 3 y 5, o tantas como posturas distintas aparezcan en las
+  votaciones si son menos (como mínimo 2), mutuamente excluyentes, que cubran esas
+  posturas. No añadas respuestas que no correspondan a ninguna postura de las
+  votaciones para completar la lista: una respuesta así no acerca ni aleja de ningún
+  partido. Cada una, una postura claramente distinta
   de las demás: un votante tiene que ver a la primera qué las separa. Cada una con un `id` corto (minúsculas,
   guiones, sin tildes) y su `texto`.
 - `votaciones`: los ids (1 a 6) de las votaciones del pack en las que se ve la

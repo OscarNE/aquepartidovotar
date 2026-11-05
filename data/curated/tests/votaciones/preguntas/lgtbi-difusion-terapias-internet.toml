@@ -1,5 +1,6 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
 # Por qué: La moción incluía prohibir la promoción y difusión de estas prácticas: la apoyaron PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG; PNV se abstuvo; PP y Vox votaron no.
+# Revisión final (lgtbi-difusion-terapias-internet@f8fd622106a059eb): reescribir. «solo-publicidad» vale 0 para todos: ninguna votación del pack separa publicidad comercial de otros mensajes. La moción v015 solo distingue entre prohibir la promoción o no. Se quita y quedan las dos posturas votadas.
 
 id = "lgtbi-difusion-terapias-internet"
 tema = "lgtbi"
@@ -9,11 +10,7 @@ votaciones = ["leg15-s191-20260625-v015"]
 
 [[respuestas]]
 id = "prohibir-todo"
-texto = "Prohibir toda su promoción y difusión, también en internet."
-
-[[respuestas]]
-id = "solo-publicidad"
-texto = "Prohibir solo su publicidad comercial y permitir otros mensajes."
+texto = "Prohibir su promoción y difusión, también en internet."
 
 [[respuestas]]
 id = "sin-prohibicion"

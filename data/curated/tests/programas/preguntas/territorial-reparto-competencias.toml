@@ -1,10 +1,11 @@
 # Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120).
 # Por qué: Vox quiere devolver competencias al Estado; PP delimitar el marco competencial; Bildu y PNV exigir transferencias pendientes; BNG y Junts policía propia y traspasos.
+# Revisión final (territorial-reparto-competencias@40dc6ac82d2259ad): reescribir. «completar-traspasos» y «ampliar-autogobierno» tienen el mismo signo para todos los partidos (vox -2; erc, junts, bildu, pnv, bng positivos). Ninguna propuesta separa una de otra (bildu-3, pnv-3, junts-9, bng-3, erc-6), así que las uno.
 
 id = "territorial-reparto-competencias"
 tema = "territorial"
 texto = "¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?"
-contexto = "Competencias como educación, sanidad, seguridad o justicia pueden gestionarse desde el Estado o desde las comunidades; también hay quien propone más traspasos."
+contexto = "Competencias como la educación, la sanidad, la seguridad o la justicia pueden gestionarse desde el Estado o desde las comunidades autónomas."
 propuestas = ["vox-territorial-1", "vox-territorial-2", "pp-territorial-5", "bildu-territorial-3", "pnv-territorial-3", "pnv-territorial-5", "bng-territorial-3", "junts-territorial-9"]
 
 [[respuestas]]
@@ -16,9 +17,5 @@ id = "delimitar"
 texto = "Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades."
 
 [[respuestas]]
-id = "completar-traspasos"
-texto = "Completar las transferencias pendientes a las comunidades que las reclaman."
-
-[[respuestas]]
-id = "ampliar-autogobierno"
-texto = "Ampliar el autogobierno, incluidas policía propia, infraestructuras y justicia."
+id = "mas-traspasos"
+texto = "Traspasar más competencias a las comunidades, como policía, transporte o justicia."

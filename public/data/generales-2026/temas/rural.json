@@ -1,0 +1,1301 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "rural",
+    "name": "Mundo rural y agricultura",
+    "description": "Agricultura, ganadería, pesca, despoblación, caza"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "rural-modelo-explotaciones",
+          "level": 30,
+          "prompt": "¿A qué tipo de explotaciones agrarias debería dirigir el Estado de forma preferente sus ayudas públicas?",
+          "context": "Los fondos públicos para el campo son limitados y pueden repartirse con criterios distintos, por ejemplo según el tamaño de la explotación o su modelo de propiedad.",
+          "answers": [
+            {
+              "id": "familiares-pequenas",
+              "label": "A las explotaciones familiares y pequeñas, con ayudas orientadas específicamente a ellas.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "todas-igual",
+              "label": "A todas las explotaciones por igual, con los mismos criterios sin distinguir por tamaño ni modelo.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s029-20240314-v042"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "grandes-competitivas",
+              "label": "A las explotaciones grandes y competitivas, con ayudas orientadas a reforzar la producción y el abastecimiento.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024",
+                    "congreso:leg15-s052-20240627-v027"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024",
+                    "congreso:leg15-s052-20240627-v027"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s029-20240314-v034",
+                    "congreso:leg15-s029-20240314-v036",
+                    "congreso:leg15-s052-20240627-v024",
+                    "congreso:leg15-s052-20240627-v027"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "rural-catastrofes-seguros-ayudas",
+          "level": 50,
+          "prompt": "Cuando una catástrofe (incendio, inundación) daña explotaciones agrarias, ¿qué debería hacer principalmente el Estado para responder?",
+          "context": "Tras una catástrofe, el Estado puede dar ayudas extraordinarias, avales y medidas fiscales para compensar las pérdidas ya ocurridas. También puede reformar los seguros agrarios para que cubran los ingresos del agricultor, contratados antes del daño. Otra opción es mantener los instrumentos que ya existen, sin crear medidas nuevas para el sector.",
+          "answers": [
+            {
+              "id": "ayudas-extraordinarias",
+              "label": "Dar ayudas extraordinarias al sector, con avales y medidas fiscales, después del daño.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "seguros-renta",
+              "label": "Apoyar seguros agrarios que cubran los ingresos, contratados antes del daño.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "instrumentos-actuales",
+              "label": "Mantener los instrumentos actuales, sin crear ayudas ni seguros nuevos para el sector.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s082-20241128-v005",
+                    "congreso:leg15-s136-20251008-v107",
+                    "congreso:leg15-s167-20260324-v002"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "rural-lobo",
+          "level": 30,
+          "prompt": "¿Qué estatus legal debería tener el lobo en España?",
+          "context": "En España existen distintas figuras legales de protección de especies silvestres, y los partidos proponen cambiar el estatus del lobo en direcciones diferentes.",
+          "answers": [
+            {
+              "id": "amenazadas",
+              "label": "Protegerlo en todo el país, incluyéndolo en el catálogo de especies amenazadas",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-rural-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-rural-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-rural-11"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "control-norte",
+              "label": "Retirar la protección solo al norte del Duero, para permitir el control de su población",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-rural-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-rural-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-rural-11"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "sacar-listado",
+              "label": "Retirar la protección en todo el país, excluyéndolo del listado de especies protegidas",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-rural-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-rural-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-rural-11"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "rural-tauromaquia-apoyo",
+          "level": 50,
+          "prompt": "¿Qué trato deberían dar las administraciones públicas del Estado a la tauromaquia?",
+          "context": "La tauromaquia está regulada por una ley estatal de 2013 que la protege como patrimonio cultural. Los programas electorales plantean medidas distintas sobre esa ley, sobre su apoyo económico y sobre la propia práctica.",
+          "answers": [
+            {
+              "id": "abolir",
+              "label": "Abolir las corridas de toros y derogar la ley que las protege como patrimonio cultural.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-rural-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-rural-10"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-rural-8"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "derogar-ley",
+              "label": "Derogar la ley que las protege como patrimonio cultural, sin prohibir las corridas.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-rural-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-rural-10"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-rural-8"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantener la ley actual de protección cultural, sin añadir ventajas fiscales ni créditos específicos.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-rural-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-rural-10"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-rural-8"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "apoyar",
+              "label": "Mantener la ley actual y añadir ventajas fiscales y créditos específicos para el sector taurino.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-rural-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-rural-10"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-rural-8"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s029-20240314-v034": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000014",
+      "date": "2024-03-14",
+      "meaning": "Apostar por modernizar regadíos y priorizar el riego a la agricultura y ganadería familiar, con recortes de agua a explotaciones de fondos de inversión.",
+      "quote": "Apostar por la modernización de regadíos y priorizar las concesiones de riego a la agricultura y ganadería familiar, social y sostenible.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-110.PDF#page=16:~:text=Apostar%20por%20la%20modernizaci%C3%B3n,familiar%2C%20social%20y%20sostenible.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s029-20240314-v036": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000014",
+      "date": "2024-03-14",
+      "meaning": "Elaborar una ley estatal de Agricultura y Ganadería familiar y reducir su carga burocrática.",
+      "quote": "Elaborar una ley estatal de Agricultura y Ganadería familiar priorizando políticas para este modelo de producción de alimentos",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-110.PDF#page=16:~:text=Elaborar%20una%20ley%20estatal,de%20producci%C3%B3n%20de%20alimentos",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "abstain",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "abstain",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s029-20240314-v042": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra), en relación con la política general del Gobierno sobre la situación de los trabajadores y trabajadoras del campo. — Punto 9.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000014",
+      "date": "2024-03-14",
+      "meaning": "Realizar un plan de fomento de la producción social y cooperativa agrícola usando terrenos de la SAREB.",
+      "quote": "Realizar un plan de Fomento de la Producción Social y Cooperativa agrícola utilizando para ello los terrenos agrícolas de los que la SAREB es titular.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-110.PDF#page=16:~:text=Realizar%20un%20plan%20de,la%20SAREB%20es%20titular.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s052-20240627-v024": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de transición ecológica desarrolladas por el Gobierno y el impacto en el sistema alimentario, la lucha contra la despoblación y la garantía de abastecimiento de recursos hídricos de nuestro país. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000035",
+      "date": "2024-06-27",
+      "meaning": "Se apoya dotar al sector agroalimentario de nuevos instrumentos para reforzar su carácter estratégico y garantizar la seguridad alimentaria.",
+      "quote": "Dotar al sector agroalimentario de nuevos y más eficaces instrumentos que refuercen su carácter estratégico esencial, reforzar el futuro de la producción agraria y de la industria alimentaria, como forma de garantizar la seguridad",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-175.PDF#page=15:~:text=Dotar%20al%20sector%20agroalimentario,de%20garantizar%20la%20seguridad",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s052-20240627-v027": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las políticas en materia de transición ecológica desarrolladas por el Gobierno y el impacto en el sistema alimentario, la lucha contra la despoblación y la garantía de abastecimiento de recursos hídricos de nuestro país. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000035",
+      "date": "2024-06-27",
+      "meaning": "Se apoya disponer de recursos financieros suficientes, como los fondos Next Generation EU, para infraestructuras agrarias y alimentarias.",
+      "quote": "Disponer de recursos financieros suficientes para desarrollar las infraestructuras vinculadas con el mundo agrario y alimentario, como el uso de recursos de los fondos Next Generation EU.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-175.PDF#page=15:~:text=Disponer%20de%20recursos%20financieros,fondos%20Next%20Generation%20EU.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s082-20241128-v005": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la necesidad de implementar de manera urgente las ayudas que necesitan los afectados por la DANA. — Punto 3.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000065",
+      "date": "2024-11-28",
+      "meaning": "Pide agilizar y aumentar ayudas y avales a explotaciones agrarias y ganaderas afectadas, con medidas fiscales y pago de seguros agrarios.",
+      "quote": "3. Agilizar la concesión e incrementar la cuantía de las ayudas extraordinarias y de las líneas de avales y financiación para compensar la pérdida de renta",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-250.PDF#page=11:~:text=3.%20Agilizar%20la%20concesi%C3%B3n,la%20p%C3%A9rdida%20de%20renta",
+      "votes": {
+        "pp": "yes",
+        "psoe": "abstain",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "abstain",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s136-20251008-v107": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las actuaciones que piensa acometer el Gobierno en apoyo al medio rural y al sistema agroalimentario, en particular al sector primario y al forestal, por su contribución en la lucha contra los incendios, en un contexto de cambio climático. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000124",
+      "date": "2025-10-08",
+      "meaning": "Se pide al Gobierno aplicar en 2025 medidas fiscales, laborales, de Seguridad Social, ayudas y financiación para paliar las pérdidas del sector agrario en las zonas afectadas por los incendios.",
+      "quote": "Implementar en este año 2025, medidas fiscales, laborales y de seguridad social, así como ayudas específicas de apoyo al sector agrario, creación de líneas de financiación y avales -nacionales y europeos- que permitan paliar las pérdidas",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-411.PDF#page=13:~:text=Implementar%20en%20este%20a%C3%B1o,permitan%20paliar%20las%20p%C3%A9rdidas",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "yes",
+        "bildu": "abstain",
+        "pnv": "abstain",
+        "bng": "abstain"
+      }
+    },
+    "congreso:leg15-s167-20260324-v002": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la modificación de la Ley 87/1978, de 28 de diciembre, de Seguros Agrarios Combinados, para establecer seguros sobre los ingresos y las rentas, y reforzar la sostenibilidad de las producciones agrarias.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion167/20260324/Votacion002/VOT_20260324205013.json",
+      "date": "2026-03-24",
+      "meaning": "Supone apoyar que se tramite la reforma de la Ley de Seguros Agrarios Combinados para crear seguros sobre ingresos y rentas agrarias y reforzar la sostenibilidad de las producciones agrarias.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "programa:erc-rural-8": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 106",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=106",
+      "quote": "Insistirem en l’abolició de les curses de braus i de tota altra pràctica encara legal, com el tir al colomí, que causi patim ent i mort als animals.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=106"
+    },
+    "programa:pp-rural-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 31",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=31",
+      "quote": "RESTABLECEREMOS LA SITUACIÓN DE PROTECCIÓN DEL LOBO , previa a 2021, para extraer las poblaciones al norte del Duero del Listado de Especies Silvestres",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=31:~:text=RESTABLECEREMOS%20LA%20SITUACI%C3%93N%20DE,Listado%20de%20Especies%20Silvestres"
+    },
+    "programa:sumar-rural-10": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 56",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=56",
+      "quote": "Derogación de la Ley 18/2013 de protección cultural y patrimonial de la tauromaquia.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=56:~:text=Derogaci%C3%B3n%20de%20la%20Ley,patrimonial%20de%20la%20tauromaquia."
+    },
+    "programa:sumar-rural-11": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 52",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=52",
+      "quote": "Revisión del Catálogo Español de Especies Amenazadas con la inclusión del lobo ibérico o la tórtola europea",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=52:~:text=Revisi%C3%B3n%20del%20Cat%C3%A1logo%20Espa%C3%B1ol,o%20la%20t%C3%B3rtola%20europea"
+    },
+    "programa:vox-rural-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 150",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=150",
+      "quote": "Exclusión del lobo del Listado de Especies",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=150:~:text=Exclusi%C3%B3n%20del%20lobo%20del%20Listado%20de%20Especies"
+    },
+    "programa:vox-rural-7": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 151",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151",
+      "quote": "Apoyaremos con medidas fiscales y crediticias la",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151:~:text=Apoyaremos%20con%20medidas%20fiscales%20y%20crediticias%20la"
+    }
+  },
+  "intro": {
+    "text": "El tema trata de cómo apoyar al campo: a qué explotaciones dirigir las ayudas, cómo responder cuando una catástrofe daña explotaciones agrarias, qué protección dar al lobo y qué trato dar a la tauromaquia. En el Congreso, Sumar y Podemos votaron por priorizar las explotaciones familiares y pequeñas, y PP, Vox, ERC, Junts, PNV y BNG apoyaron seguros agrarios que cubran los ingresos. En sus programas de 2023, Sumar propone incluir al lobo entre las especies amenazadas, el PP retirarle la protección al norte del Duero y Vox en todo el país. También en esos programas, Vox propone ventajas fiscales para el sector taurino, que Sumar y ERC rechazan.",
+    "summary": "Ayudas a las explotaciones agrarias, respuesta a catástrofes en el campo, protección legal del lobo y trato público a la tauromaquia."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "ab16720ead860545"
+}

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox proponen que los jueces elijan a los vocales judiciales; el PSOE defiende mantener el sistema actual de doble legitimación; Sumar plantea reforzar el papel del Parlamento; ERC propone un órgano de gobierno de los jueces elegido democráticamente.
+
+id = "institucional-eleccion-cgpj"
+tema = "institucional"
+texto = "¿Quién debería elegir a los vocales del Consejo General del Poder Judicial (el órgano de gobierno de los jueces)?"
+contexto = "Hoy intervienen tanto el Parlamento como los jueces en el sistema de elección. Los partidos discrepan sobre quién debe tener el peso en esa elección."
+propuestas = ["pp-institucional-1", "vox-institucional-1", "psoe-institucional-4", "sumar-institucional-1", "erc-institucional-7"]
+
+[[respuestas]]
+id = "jueces"
+texto = "Los jueces y magistrados, que elegirían a los vocales de origen judicial"
+
+[[respuestas]]
+id = "sistema-actual"
+texto = "Se mantendría el sistema actual, con intervención compartida del Parlamento y de los jueces"
+
+[[respuestas]]
+id = "parlamento"
+texto = "El Parlamento, con más peso que en el sistema actual en la elección de los vocales"
+
+[[respuestas]]
+id = "nuevo-organo"
+texto = "Un nuevo órgano de gobierno judicial, con miembros elegidos democráticamente en vez del Consejo actual"

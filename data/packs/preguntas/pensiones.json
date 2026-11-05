@@ -1,5 +1,5 @@
 {
- "candidatas": 32,
+ "candidatas": 28,
  "descripcion": "Sistema de pensiones, revalorización, cotizaciones",
  "nombre": "Pensiones y Seguridad Social",
  "partidos": [
@@ -92,8 +92,8 @@
     "sumar": "si",
     "vox": "abstencion"
    },
-   "significado_si": "Instar al Gobierno a modificar la normativa de pensiones no contributivas para que los complementos de rentas básicas de ciudadanía otorgados por las comunidades autónomas (como la Renta Canaria de Ciudadanía) no se contabilicen como ingreso, evitando así que reduzcan o eliminen el derecho a la pensión no contributiva.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a modificar la normativa reguladora de las pensiones no contributivas al objeto de declarar exentos del cómputo de rentas o ingresos que acredita la insuficiencia económica de las personas beneficiarias de las mismas los complementos de las rentas básicas de ciudadanía otorgadas por las Comunidades Autónomas. Todo ello teniendo en cuenta que se trata de medidas que al conllevar una repercusión económica requiere de previo informe y estudio por las entidades implicadas.",
+   "significado_si": "Instar al Gobierno a modificar la normativa de pensiones no contributivas para que los complementos autonómicos de renta de ciudadanía no cuenten como ingresos, previo informe y estudio por las entidades implicadas.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a modificar la normativa reguladora de las pensiones no contributivas al objeto de declarar exentos del cómputo de rentas o ingresos que acredita la insuficiencia económica de las personas",
    "votacion": "leg15-s036-20240423-v023"
   },
   {
@@ -112,9 +112,29 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí significa apoyar bonificar al 100% las cotizaciones de las empresas por nuevos empleos indefinidos durante el primer año y al 50% en el segundo.",
-   "texto_votado": "Impulsar la disminución en las cotizaciones a las empresas que contraten a trabajadores españoles de manera indefinida, bonificando al 100 % los nuevos empleos creados durante el primer año para cualquier edad, y al 50 % en el segundo año.",
+   "significado_si": "Pide bonificar cotizaciones (100 % el primer año, 50 % el segundo) a empresas que contraten indefinidamente a trabajadores españoles.",
+   "texto_votado": "2. Impulsar la disminución en las cotizaciones a las empresas que contraten a trabajadores españoles de manera indefinida, bonificando al 100 % los nuevos empleos creados durante el primer año para cualquier edad, y al 50 % en el segundo\naño.",
    "votacion": "leg15-s049-20240620-v010"
+  },
+  {
+   "aprobada": false,
+   "fecha": "2024-06-20",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno para garantizar el empleo estable y de calidad en España.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "no",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "abstencion",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Pide exonerar de cuota a autónomos con ingresos por debajo del SMI y bonificar totalmente a los autónomos de baja médica.",
+   "texto_votado": "3. Promover la exoneración de la cuota de los trabajadores autónomos a aquellos cuyos ingresos netos no lleguen al Salario Mínimo Interprofesional, y la bonificación total a los autónomos que estén de baja médica.",
+   "votacion": "leg15-s049-20240620-v011"
   },
   {
    "aprobada": false,
@@ -132,8 +152,8 @@
     "sumar": "no",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa apoyar reformas laborales para el sector turístico, incluyendo jubilación anticipada con coeficientes reductores, prohibir la subcontratación de actividades propias de las empresas turísticas y aumentar las inspecciones de trabajo.",
-   "texto_votado": "Impulsar las reformas pertinentes en materia laboral de las trabajadoras y trabajadores del sector turístico, en particular la facilitación de la jubilación anticipada con aplicación de coeficientes reductores y la prohibición de subcontratación de actividades que son propias a las empresas turísticas, así como el incremento de las inspecciones de trabajo en el sector.",
+   "significado_si": "Se apoyan reformas laborales en el turismo: jubilación anticipada con coeficientes reductores, prohibir la subcontratación de actividades propias y más inspecciones de trabajo.",
+   "texto_votado": "Impulsar las reformas pertinentes en materia laboral de las trabajadoras y trabajadores del sector turístico, en particular la facilitación de la jubilación anticipada con aplicación de coeficientes reductores y la prohibición de",
    "votacion": "leg15-s049-20240620-v018"
   },
   {
@@ -152,8 +172,8 @@
     "sumar": "si",
     "vox": "no"
    },
-   "significado_si": "Votar sí significa instar al Gobierno a reducir la jornada laboral máxima semanal sin reducir el salario, adoptar medidas para racionalizar y reducir el tiempo de trabajo (limitando el trabajo nocturno, los turnos rotatorios y las horas complementarias) y volver a fijar la edad ordinaria de jubilación en los 65 años.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno español a: 1. Llevar a cabo la necesaria modificación del artículo 34 del Real Decreto Legislativo 2/2015... a fin de reducir la duración de la jornada máxima semanal sin reducción del salario de las personas trabajadoras. 2. Adoptar todas las medidas normativas oportunas para mejorar el reparto del tiempo de trabajo y la racionalización del mismo... 3. Realizar las modificaciones legislativas oportunas para establecer de nuevo la edad ordinaria de jubilación en los 65 años.",
+   "significado_si": "Apoya instar al Gobierno a reducir la jornada máxima semanal sin bajar el salario, mejorar el reparto del tiempo de trabajo y volver a fijar la jubilación ordinaria en 65 años.",
+   "texto_votado": "1. Llevar a cabo la necesaria modificación del artículo 34 del Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores, así como de todos aquellos otros\npreceptos que resulten oportunos a fin de reducir la duración de la jornada máxima semanal sin reducción del salario de las personas trabajadoras.",
    "votacion": "leg15-s058-20240911-v010"
   },
   {
@@ -172,8 +192,8 @@
     "sumar": "no",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica apoyar mantener el principio de 'caja única' de la Seguridad Social (gestión unitaria y centralizada), reafirmar los principios de universalidad, unidad, solidaridad e igualdad del sistema, y derogar la cesión a las comunidades forales de la gestión y pago del ingreso mínimo vital.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a: 1. Preservar el principio de caja única de la Seguridad Social como garantía del sistema público de pensiones. 2. Garantizar los principios de universalidad, unidad, solidaridad e igualdad que establece el artículo segundo de la Ley General de la Seguridad Social. 3. Repudiar los pactos que atentan contra los principios más básicos del Sistema de Seguridad Social... 4. Impulsar una modificación legislativa que tenga por objeto la supresión de la disposición adicional quinta de la Ley 19/2021, de 20 de diciembre, por la que se establece el ingre",
+   "significado_si": "Instar al Gobierno a preservar la caja única de la Seguridad Social, repudiar los pactos que la lesionan y suprimir la disposición adicional quinta de la ley del ingreso mínimo vital que cede su gestión a regiones forales.",
+   "texto_votado": "1. Preservar el principio de caja única de la Seguridad Social como garantía del sistema público de pensiones.",
    "votacion": "leg15-s060-20240918-v003"
   },
   {
@@ -192,8 +212,8 @@
     "sumar": "si",
     "vox": "si"
    },
-   "significado_si": "Votar sí implica pedir al Gobierno que estudie y modifique la legislación necesaria para permitir la jubilación voluntaria anticipada de los Policías Nacionales y Guardias Civiles.",
-   "texto_votado": "Proceder a los estudios y modificaciones legislativas oportunas, para aprobar la jubilación voluntaria anticipada a Policías Nacionales y Guardias Civiles.",
+   "significado_si": "Se apoya realizar estudios y modificaciones legislativas para aprobar la jubilación voluntaria anticipada de Policías Nacionales y Guardias Civiles.",
+   "texto_votado": "4. Proceder a los estudios y modificaciones legislativas oportunas, para aprobar la jubilación voluntaria anticipada a Policías Nacionales y Guardias Civiles.",
    "votacion": "leg15-s068-20241016-v004"
   },
   {
@@ -218,26 +238,6 @@
   },
   {
    "aprobada": true,
-   "fecha": "2024-11-21",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las responsabilidades y actuaciones del Ministerio del Interior durante la crisis provocada por la DANA.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "abstencion",
-    "erc": "abstencion",
-    "junts": "abstencion",
-    "pnv": "abstencion",
-    "podemos": "no",
-    "pp": "si",
-    "psoe": "abstencion",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí implica apoyar que se incremente hasta el 100% el salario en los casos de incapacidad temporal extraordinaria derivados de la DANA.",
-   "texto_votado": "Incrementar hasta el 100 % el salario de los casos de incapacidad temporal extraordinaria recogidos en el RD-Ley, de forma proporcional en función de los ingresos referenciados al IPREM.",
-   "votacion": "leg15-s079-20241121-v058"
-  },
-  {
-   "aprobada": true,
    "fecha": "2024-12-19",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la democratización del sistema de representatividad y la lucha contra la precariedad laboral y económica del sector del transporte de mercancías por carretera.",
    "posiciones": {
@@ -252,9 +252,29 @@
     "sumar": "abstencion",
     "vox": "abstencion"
    },
-   "significado_si": "Vota sí a adelantar la edad de jubilación de los profesionales del transporte a los 60 años, o a los 58 con coeficientes reductores.",
-   "texto_votado": "6. Establecer la jubilación de los profesionales del sector del transporte de mercancías por carretera a los 60 años, con posibilidad de hacerlo a los 58 mediante coeficientes reductores.",
+   "significado_si": "Pide fijar la jubilación de los profesionales del transporte de mercancías por carretera a los 60 años, o 58 con coeficientes reductores.",
+   "texto_votado": "Establecer la jubilación de los profesionales del sector del transporte de mercancías por carretera a los 60 años, con posibilidad de hacerlo a los 58 mediante coeficientes reductores.",
    "votacion": "leg15-s088-20241219-v072"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2024-12-19",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la democratización del sistema de representatividad y la lucha contra la precariedad laboral y económica del sector del transporte de mercancías por carretera.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "abstencion",
+    "podemos": "si",
+    "pp": "abstencion",
+    "psoe": "abstencion",
+    "sumar": "abstencion",
+    "vox": "abstencion"
+   },
+   "significado_si": "Pide cambiar el cuadro de enfermedades profesionales y la normativa para que accidentes y enfermedades ligados a la jornada de los transportistas se reconozcan como contingencias profesionales.",
+   "texto_votado": "Realizar las modificaciones necesarias en el cuadro de enfermedades profesionales y demás normativa en materia laboral y de Seguridad Social para garantizar que todos aquellos accidentes y enfermedades relacionadas con las jornadas de",
+   "votacion": "leg15-s088-20241219-v073"
   },
   {
    "aprobada": false,
@@ -297,26 +317,6 @@
    "votacion": "leg15-s089-20250122-v003"
   },
   {
-   "aprobada": false,
-   "fecha": "2025-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre cuáles son los planes del Gobierno para hacer frente al invierno demográfico que amenaza el futuro de España.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "abstencion",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí implica apoyar un amplio paquete de medidas natalistas: una prestación universal por hijo, rebajas fiscales en IRPF e IVA para familias, educación infantil gratuita de 0 a 3 años, bonificaciones en pensiones e IBI según número de hijos, y un plan de acceso a la vivienda para familias con hijos.",
-   "texto_votado": "1. Crear y dotar anualmente en los Presupuestos Generales del Estado una prestación universal por hijo a cargo para las familias españolas, por un mínimo de 200 euros al mes... [y el resto de medidas fiscales, educativas, sociales y de vivienda enumeradas en los puntos 2 a 13 de la moción]",
-   "votacion": "leg15-s091-20250212-v004"
-  },
-  {
    "aprobada": true,
    "fecha": "2025-02-12",
    "iniciativa": "Real Decreto-ley 1/2025, de 28 de enero, por el que se aprueban medidas urgentes en materia económica, de transporte, de Seguridad Social, y para hacer frente a situaciones de vulnerabilidad.",
@@ -335,6 +335,26 @@
    "significado_si": "Apoyar que siga en vigor el decreto con medidas urgentes en materia económica, de transporte, de Seguridad Social y para colectivos vulnerables.",
    "texto_votado": "",
    "votacion": "leg15-s091-20250212-v012"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2025-03-13",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a la posición del Gobierno sobre la retribución del permiso parental de cuidados de 8 semanas.",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "abstencion",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "si",
+    "vox": "no"
+   },
+   "significado_si": "Apoya remunerar con cargo a la Seguridad Social, con efectos retroactivos al 2 de agosto de 2024, todo el permiso parental de 8 semanas, y garantizar 16 semanas a las familias monomarentales.",
+   "texto_votado": "Aprobar con carácter de urgencia, y en el plazo de un mes, con efectos retroactivos al 2 de agosto de 2024, la remuneración de la totalidad del permiso parental de cuidados de 8 semanas por hijo o hija a cargo hasta los 8 años de edad y con cargo a la Seguridad Social.",
+   "votacion": "leg15-s098-20250313-v008"
   },
   {
    "aprobada": true,
@@ -378,6 +398,26 @@
   },
   {
    "aprobada": true,
+   "fecha": "2025-09-24",
+   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, sobre la modificación del artículo 30.2 del RD 295/2009 referente a la solicitud de la prestación económica por paternidad y resolución de la misma.",
+   "posiciones": {
+    "bildu": "no",
+    "bng": "no",
+    "erc": "no",
+    "junts": "si",
+    "pnv": "no",
+    "podemos": "no",
+    "pp": "si",
+    "psoe": "no",
+    "sumar": "no",
+    "vox": "si"
+   },
+   "significado_si": "Instar al Gobierno a exigir certificados consulares de llegada y estancia para cobrar la prestación por paternidad cuando el hijo nace en el extranjero, con devolución de lo cobrado si no se cumplen.",
+   "texto_votado": "El Congreso de los Diputados insta al Gobierno a modificar el artículo 30.2 'Solicitud de la prestación por paternidad y resolución de la misma' del Real Decreto 295/2009",
+   "votacion": "leg15-s134-20250924-v001"
+  },
+  {
+   "aprobada": true,
    "fecha": "2025-11-13",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), relativa a los planes del Gobierno para facilitar la jubilación de trabajadores y trabajadoras con más de 40 años cotizados sin penalización.",
    "posiciones": {
@@ -392,29 +432,9 @@
     "sumar": "si",
     "vox": "abstencion"
    },
-   "significado_si": "Votar sí significa pedir al Gobierno que elimine los coeficientes reductores de la pensión para quienes se jubilen tras haber cotizado 40 años, tanto en jubilaciones ya concedidas como futuras.",
-   "texto_votado": "El Congreso de los Diputados insta al Gobierno a impulsar las reformas legislativas necesarias para que no se apliquen coeficientes reductores a las personas que hayan cotizado durante cuarenta años en su jubilación actual o cuando accedan a la misma.",
+   "significado_si": "Se insta al Gobierno a impulsar reformas para que no se apliquen coeficientes reductores a quienes hayan cotizado cuarenta años al jubilarse.",
+   "texto_votado": "«El Congreso de los Diputados insta al Gobierno a:\nImpulsar las reformas legislativas necesarias para que no se apliquen coeficientes reductores a las personas que hayan cotizado durante cuarenta años en su jubilación actual o cuando accedan a la misma.»",
    "votacion": "leg15-s146-20251113-v060"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2025-11-13",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la estrategia fiscal del Gobierno para evitar que los trabajadores autónomos se extingan en España.",
-   "posiciones": {
-    "bildu": "no",
-    "bng": "no",
-    "erc": "no",
-    "junts": "no",
-    "pnv": "no",
-    "podemos": "no",
-    "pp": "abstencion",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "si"
-   },
-   "significado_si": "Votar sí significa apoyar un paquete de medidas fiscales y laborales a favor de los autónomos: eliminar la cuota para quienes ganen menos del SMI, ampliar plazos de pago a Hacienda, rebajar el IRPF, reducir el gasto público considerado superfluo, bonificar contrataciones, impulsar la FP dual y derogar el actual sistema de cotización por rendimientos (RD-ley 13/2022), entre otras.",
-   "texto_votado": "1. Eliminar la cuota de autónomos para quienes ingresen menos que el Salario Mínimo. 2. Extender a seis meses el plazo que tiene el contribuyente para hacer efectivo el pago a Hacienda... 4. Reducir el IRPF a un tipo del 15 % a aplicar sobre bases imponibles inferiores a 70.000 euros y un tipo del 25 % a aplicar sobre bases imponibles superiores... 5. Llevar a cabo una drástica reducción del gasto no esencial, superfluo, ideológico e improductivo... 11. Impulsar la derogación de las modificaciones legislativas incorporadas por el Real Decreto-ley 13/2022...",
-   "votacion": "leg15-s146-20251113-v061"
   },
   {
    "aprobada": false,
@@ -438,26 +458,6 @@
   },
   {
    "aprobada": true,
-   "fecha": "2026-02-12",
-   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la mejora de la protección social de los trabajadores autónomos.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "si",
-    "pp": "abstencion",
-    "psoe": "si",
-    "sumar": "si",
-    "vox": "abstencion"
-   },
-   "significado_si": "Votar sí implica apoyar crear un subsidio para autónomos mayores de 52 años equivalente al que existe para los trabajadores asalariados.",
-   "texto_votado": "Crear un subsidio para mayores de 52 años autónomos, equivalente al subsidio para los trabajadores incluidos en el Régimen General de la Seguridad Social.",
-   "votacion": "leg15-s159-20260212-v013"
-  },
-  {
-   "aprobada": true,
    "fecha": "2026-02-26",
    "iniciativa": "Real Decreto-ley 3/2026, de 3 de febrero, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
    "posiciones": {
@@ -477,66 +477,6 @@
    "votacion": "leg15-s164-20260226-v023"
   },
   {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "si",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de que la fiscalidad y los copagos estatales se ajusten al coste real de la vida de cada comunidad autónoma para proteger el poder adquisitivo de pensionistas y clases medias.",
-   "texto_votado": "Corregir el impacto de la normativa fiscal y de los copagos estatales sobre la renta disponible de las personas pensionistas y de las clases medias y trabajadoras, para asegurar que se contempla el coste real de la vida por cada comunidad autónoma...",
-   "votacion": "leg15-s169-20260326-v020"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "no",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "si",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de revalorizar las pensiones según el coste de vida de cada territorio en lugar de aplicar un criterio único estatal.",
-   "texto_votado": "Realizar una revalorización de las pensiones de acuerdo con el coste real de la vida en cada nación del estado o comunidad autónoma, garantizando que los pensionistas mantengan un poder adquisitivo equivalente...",
-   "votacion": "leg15-s169-20260326-v024"
-  },
-  {
-   "aprobada": false,
-   "fecha": "2026-03-26",
-   "iniciativa": "Proposición no de Ley del Grupo Parlamentario Junts per Catalunya, de medidas fiscales urgentes para hacer frente a la fatiga tributaria que padecen la clase media, trabajadores, autónomos y pequeños empresarios.",
-   "posiciones": {
-    "bildu": "si",
-    "bng": "no",
-    "erc": "si",
-    "junts": "si",
-    "pnv": "abstencion",
-    "podemos": "no",
-    "pp": "no",
-    "psoe": "no",
-    "sumar": "no",
-    "vox": "no"
-   },
-   "significado_si": "Vale a favor de crear un mecanismo de actualización periódica del SMI y de las pensiones según la evolución del coste de vida en cada territorio.",
-   "texto_votado": "Establecer un mecanismo de actualización periódica que refleje las variaciones en el coste de la vida en cada territorio, de forma que tanto el SMI como las pensiones se ajusten dinámicamente...",
-   "votacion": "leg15-s169-20260326-v026"
-  },
-  {
    "aprobada": true,
    "fecha": "2026-05-28",
    "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la situación de las Fuerzas y Cuerpos de Seguridad del Estado en la lucha contra el narcotráfico.",
@@ -552,8 +492,8 @@
     "sumar": "abstencion",
     "vox": "si"
    },
-   "significado_si": "Vota a favor de que se reconozca legalmente la profesión de riesgo a Policía Nacional y Guardia Civil para que puedan jubilarse antes por la peligrosidad de su trabajo.",
-   "texto_votado": "2. Impulsar los cambios legislativos oportunos para reconocer la profesión de riesgo a los miembros de la Policía Nacional y de la Guardia Civil, a efectos de que puedan optar al coeficiente reductor de la edad de jubilación debido a la peligrosidad de su trabajo.",
+   "significado_si": "Instar al Gobierno a reconocer la profesión de riesgo de policías nacionales y guardias civiles, con coeficiente reductor de la edad de jubilación.",
+   "texto_votado": "2. Impulsar los cambios legislativos oportunos para reconocer la profesión de riesgo a los miembros de la Policía Nacional y de la Guardia Civil, a efectos de que puedan optar al coeficiente reductor de la edad de jubilación debido a la\npeligrosidad de su trabajo.",
    "votacion": "leg15-s183-20260528-v004"
   },
   {
@@ -575,6 +515,26 @@
    "significado_si": "Aprobar la modificación de la Ley General de la Seguridad Social relativa a las mutualidades alternativas reguladas en sus disposiciones adicionales 18ª y 19ª.",
    "texto_votado": "",
    "votacion": "leg15-s185-20260611-v040"
+  },
+  {
+   "aprobada": true,
+   "fecha": "2026-06-18",
+   "iniciativa": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Vasco (EAJ-PNV), sobre las medidas que piensa adoptar el Gobierno para garantizar el correcto funcionamiento de la prestación por Cuidado de Menores con Enfermedad Grave (CUME).",
+   "posiciones": {
+    "bildu": "si",
+    "bng": "si",
+    "erc": "si",
+    "junts": "si",
+    "pnv": "si",
+    "podemos": "si",
+    "pp": "si",
+    "psoe": "abstencion",
+    "sumar": "si",
+    "vox": "si"
+   },
+   "significado_si": "Apoya instar al Gobierno a reformar el reglamento de la prestación CUME y la Ley General de la Seguridad Social (prórroga más allá de los 26 años, unidad de resolución rápida, ampliación de enfermedades, sanciones a mutuas, etc.).",
+   "texto_votado": "1. Prever la prórroga excepcional del derecho a la prestación a más allá de los 26 años vinculado al grado alto de discapacidad y de alta dependencia.\n2. Creación de una unidad técnica de resolución rápida a la Dirección General de la Seguridad Social, con capacidad para analizar los casos, emitir criterios vinculantes y evitar la judicialización sistemática de los conflictos entre familias y mutuas en el plazo de tres meses.",
+   "votacion": "leg15-s188-20260618-v011"
   },
   {
    "aprobada": true,

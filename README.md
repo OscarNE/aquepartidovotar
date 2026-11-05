@@ -55,6 +55,8 @@ Detalle en [docs/data-architecture.md](docs/data-architecture.md).
 La arquitectura propuesta, la recogida opcional de respuestas y las prioridades de
 privacidad y metodología se resumen en
 [Investigación de infraestructura](docs/infrastructure-research.md).
+Antes de activar la recogida, leer [protección de datos](docs/proteccion-datos.md):
+el consentimiento no basta para tratar datos de ideología en España.
 
 La aplicación AWS CDK en TypeScript está en [`infra/`](infra/README.md), con stacks
 separados de frontend y backend, cuenta y región configurables. El consumidor
@@ -67,3 +69,27 @@ rol AWS existente con credenciales temporales. Configuración y ejecución de lo
 mismos pasos localmente en [docs/deployment.md](docs/deployment.md).
 Para crear el proveedor OIDC y el rol IAM y preparar el primer despliegue del
 frontend, seguir [docs/aws-oidc-setup.md](docs/aws-oidc-setup.md).
+
+## HTML inicial y SEO
+
+`pnpm build` genera la portada en `dist/index.html` con React durante la
+compilación (`scripts/prerender.mjs`). El contenido principal se puede leer sin
+JavaScript; el navegador lo hidrata para activar el test, el tema y el cubo.
+El test y sus resultados siguen calculándose en el navegador.
+
+La portada usa el mismo componente (`webpage/App.tsx`) en ambos entornos.
+El render inicial es determinista; las preferencias del navegador se aplican
+tras la hidratación. El build verifica que el HTML incluye el encabezado,
+las dos fuentes de comparación y las tres longitudes del test.
+
+`index.html` contiene el título, la descripción, la URL canónica de producción
+y los metadatos Open Graph y Twitter. No se necesita un servidor Node en
+producción. En desarrollo Vite mantiene el renderizado de cliente.
+
+## Boceto de expansión SEO
+
+Contexto para retomar el trabajo: [docs/seo-contexto.md](docs/seo-contexto.md).
+Propuesta técnica: [docs/seo-architecture.md](docs/seo-architecture.md).
+`pnpm build` genera un boceto navegable en `dist/boceto-seo/index.html`;
+con el preview de Vite se abre en `/boceto-seo/index.html`. Es un borrador
+no indexable con seis vistas por anclas, sin atribuciones políticas provisionales.

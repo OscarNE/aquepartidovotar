@@ -1,0 +1,17 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 6947901bc74d1a83) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Recoge la división sobre la ley de memoria: PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron sí a exigir su desarrollo y a rechazar su derogación, y PP y Vox votaron no. En la convalidación del decreto que la amplía, Junts se abstuvo y PP y Vox votaron no.
+# Revisión final (memoria-leyes-memoria-democratica@af9d35e57b5f1821): reescribir. Ninguna votación separa ampliar de mantener ni sustituir de derogar: v005, s040, s169 y Patronato oponen solo PP y Vox (no) al resto (sí; Junts se abstiene en s169). Uno las respuestas en dos posturas.
+
+id = "memoria-leyes-memoria-democratica"
+tema = "memoria"
+texto = "¿Qué debería hacer el Estado con la ley de memoria democrática aprobada en 2022?"
+contexto = "La ley de memoria democrática de 2022 regula, entre otras cosas, el reconocimiento de víctimas de la guerra civil y la dictadura, la retirada de símbolos y la localización de fosas. Sus defensores destacan la reparación a las víctimas; sus críticos sostienen que reabre divisiones del pasado. En el Congreso se han votado iniciativas sobre su desarrollo, su ampliación y el rechazo a derogarla."
+votaciones = ["leg15-s019-20240206-v005", "leg15-s040-20240523-v004", "leg15-s169-20260326-v053"]
+
+[[respuestas]]
+id = "mantener-ampliar"
+texto = "Mantener la ley, aplicarla y, si hace falta, ampliar sus reconocimientos."
+
+[[respuestas]]
+id = "derogar-sustituir"
+texto = "Derogar la ley o cambiarla por otra que trate el pasado de otra forma."

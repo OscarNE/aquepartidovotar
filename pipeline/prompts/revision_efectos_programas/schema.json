@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "properties": {
+    "decisiones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "partido": {
+            "type": "string"
+          },
+          "respuesta": {
+            "type": "string"
+          },
+          "valor": {
+            "type": "integer",
+            "minimum": -2,
+            "maximum": 2
+          },
+          "confianza": {
+            "type": "string",
+            "enum": [
+              "documentada",
+              "estimada"
+            ]
+          },
+          "pruebas": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "razon": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "partido",
+          "respuesta",
+          "valor",
+          "confianza",
+          "pruebas",
+          "razon"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "decisiones"
+  ],
+  "additionalProperties": false
+}

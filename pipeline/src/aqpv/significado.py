@@ -6,13 +6,15 @@ BOCG); si no, ``temas_votaciones``.
 
 from __future__ import annotations
 
+from pathlib import Path
+
 from aqpv import llm
 
 
-def por_votacion() -> dict[str, dict]:
+def por_votacion(root: Path = llm.PROPOSALS) -> dict[str, dict]:
     out = {r["id"]: {**r["output"], "fuente": "temas_votaciones", "fiable": None}
-           for r in llm.Proposals("temas_votaciones").records.values()}  # fmt: skip
-    for r in llm.Proposals("puntos_iniciativas").records.values():
+           for r in llm.Proposals("temas_votaciones", root).records.values()}  # fmt: skip
+    for r in llm.Proposals("puntos_iniciativas", root).records.values():
         for v in r["output"]["votaciones"]:
             datos = {k: x for k, x in v.items() if k != "votacion"}
             out[v["votacion"]] = {**datos, "fuente": "puntos_iniciativas", "iniciativa": r["id"]}

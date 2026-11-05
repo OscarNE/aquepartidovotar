@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox votó sí a derogar el real decreto en las dos votaciones. PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron no en ambas. El PP se abstuvo en la moción de VOX y votó no en la proposición no de ley de VOX.
+
+id = "sanidad-atencion-extranjeros-sin-residencia"
+tema = "sanidad"
+texto = "¿Qué debería hacerse con el real decreto que regula la atención sanitaria con fondos públicos a las personas extranjeras sin residencia legal en España?"
+contexto = "Un real decreto de marzo de 2026 regula cómo se reconoce la atención sanitaria con cargo a fondos públicos a las personas extranjeras que están en España sin residencia legal. El Congreso votó dos iniciativas que pedían derogarlo."
+votaciones = ["leg15-s169-20260326-v051", "leg15-s177-20260430-v001"]
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerlo, de modo que esas personas conserven el derecho a atención sanitaria con cargo a fondos públicos."
+
+[[respuestas]]
+id = "derogar"
+texto = "Derogarlo, de modo que deje de estar vigente la norma que regula ese derecho para esas personas."

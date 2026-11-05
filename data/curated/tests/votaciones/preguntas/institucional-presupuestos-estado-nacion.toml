@@ -1,28 +1,17 @@
 # Adoptada de data/proposals/preguntas.jsonl (claude-sonnet-5-5, prompt a6b13bf921cf6756) y reformulada 2 vez/veces tras la revisión.
 # Por qué: PP, Vox y Junts votaron sí a censurar que no se hayan tramitado Presupuestos ni Debate del Estado de la Nación; PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron no, y PNV se abstuvo. En la otra votación, PP, Vox y Junts apoyaron instar a considerar una cuestión de confianza si no se convocan elecciones, y el resto votó no.
+# Revisión final (institucional-presupuestos-estado-nacion@4ca6c39fc3e2a506): reescribir. Prorrogar, negociar y presentar igualmente valen 0: ninguna votación los separa. v018 (cuestión de confianza si no hay elecciones) y v013 separan seguir gobernando (no) de someterse al Congreso o a las urnas (sí: PP, Vox, Junts). Confianza y elecciones van en el mismo lado: se unen.
 
 id = "institucional-presupuestos-estado-nacion"
 tema = "institucional"
 texto = "Cuando un Gobierno no cuenta con apoyos suficientes en el Congreso para aprobar sus Presupuestos, ¿qué le parece más adecuado que haga?"
-contexto = "Los Presupuestos Generales del Estado necesitan mayoría en el Congreso. Si no se aprueban unos nuevos, siguen vigentes los del año anterior (Presupuestos prorrogados). El Gobierno también puede negociar apoyos, presentar el proyecto aunque pueda ser rechazado, plantear una cuestión de confianza ante el Congreso o convocar elecciones anticipadas."
+contexto = "Los Presupuestos Generales del Estado necesitan mayoría en el Congreso. Si no se aprueban unos nuevos, siguen vigentes los del año anterior (Presupuestos prorrogados). El Gobierno puede seguir gobernando mientras busca apoyos, o bien comprobar si conserva la confianza del Congreso mediante una cuestión de confianza o convocar elecciones anticipadas."
 votaciones = ["leg15-s188-20260618-v013", "leg15-s191-20260625-v018"]
 
 [[respuestas]]
-id = "prorrogar"
-texto = "Mantener los Presupuestos prorrogados y no presentar unos nuevos"
+id = "seguir-negociando"
+texto = "Seguir gobernando con los Presupuestos prorrogados mientras negocia nuevos apoyos"
 
 [[respuestas]]
-id = "negociar-antes"
-texto = "Seguir negociando y presentar el proyecto solo cuando tenga la mayoría asegurada"
-
-[[respuestas]]
-id = "presentar-igualmente"
-texto = "Presentar el proyecto en el Congreso aunque pueda ser rechazado"
-
-[[respuestas]]
-id = "cuestion-confianza"
-texto = "Plantear una cuestión de confianza ante el Congreso"
-
-[[respuestas]]
-id = "convocar-elecciones"
-texto = "Convocar elecciones anticipadas"
+id = "confianza-o-elecciones"
+texto = "Plantear una cuestión de confianza en el Congreso o convocar elecciones anticipadas"

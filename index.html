@@ -3,12 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f7f7f2" />
-    <meta name="description" content="Una herramienta política que compara tus prioridades con evidencia, contexto y transparencia." />
-    <title>¿A qué partido votar? — Decide con más contexto</title>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="Compara tus ideas con los programas electorales y las votaciones del Congreso. Elige soluciones políticas concretas y descubre tu afinidad con cada partido." />
+    <link rel="canonical" href="https://aquepartidovotar.es/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="¿A qué partido votar?" />
+    <meta property="og:url" content="https://aquepartidovotar.es/" />
+    <meta property="og:title" content="¿A qué partido votar? | Test de afinidad política" />
+    <meta property="og:description" content="Compara tus ideas con los programas electorales y las votaciones del Congreso. Elige soluciones políticas concretas y descubre tu afinidad con cada partido." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="¿A qué partido votar? | Test de afinidad política" />
+    <meta name="twitter:description" content="Compara tus ideas con los programas electorales y las votaciones del Congreso. Elige soluciones políticas concretas y descubre tu afinidad con cada partido." />
+    <!-- The saved or system theme before the first paint, so the dark theme never flashes
+         white while the page loads (useTheme in App.tsx takes over after). -->
+    <style>html[data-theme="dark"] { background: #161616; color-scheme: dark; }</style>
+    <script>try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;if(t==='dark')document.querySelector('meta[name=theme-color]').content='#161616'}catch(e){}</script>
+    <title>¿A qué partido votar? | Test de afinidad política</title>
   </head>
   <body>
     <div id="root"></div>
+    <script>var l=document.querySelector('.landing');if(l)l.dataset.theme=document.documentElement.dataset.theme||'light'</script>
+    <noscript><p>Para responder al test y calcular tu afinidad con los partidos necesitas activar JavaScript. Puedes leer la presentación sin activarlo.</p></noscript>
     <script type="module" src="/webpage/main.tsx"></script>
   </body>
 </html>

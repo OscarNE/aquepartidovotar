@@ -62,3 +62,21 @@ def test_shared_topics_are_penalised_across_themes():
     # b1 (0.85 - 0.1) pierde frente a b2 (0.8); c1 (0.7 - 0.1) entra igual: único de c
     assert ids(out) == ["a1", "b2", "c1"]
     assert out[1]["ajustada"] == 0.8 and out[2]["ajustada"] == 0.6
+
+
+def test_binary_question_scores_lower():
+    from aqpv import banco
+
+    banco.usar("votaciones")
+    nota = {"claridad": 5, "neutralidad": 5, "distinguibles": 5, "respuestas_ok": True,
+            "relevancia": 5, "problemas": ""}  # fmt: skip
+    pack = {"votaciones": [{"votacion": "v1", "posiciones": {"x": "si", "y": "no"}}]}
+
+    def estado(n):
+        rs = [{"id": f"r{i}", "texto": "R"} for i in range(n)]
+        q = {"id": f"q{n}", "texto": "¿Q?", "respuestas": rs, "votaciones": ["v1"]}
+        return {"pregunta": q, "nota": nota, "ronda": 0, "tema": "t", "adoptada": False}
+
+    dos, tres = (select.evaluar(estado(n), pack, f"q{n}") for n in (2, 3))
+    assert dos["binaria"] and not tres["binaria"]
+    assert tres["puntuacion"] == 1.0 and dos["puntuacion"] == 1.0 - select.BINARIA

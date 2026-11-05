@@ -1,0 +1,1552 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "memoria",
+    "name": "Memoria histórica",
+    "description": "Memoria democrática, franquismo, víctimas"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "memoria-23f-desclasificacion",
+          "level": 30,
+          "prompt": "¿Qué debería hacer el Gobierno con la documentación oficial que conserva sobre el golpe de Estado del 23 de febrero de 1981?",
+          "context": "Parte de esa documentación sigue sin ser pública. Hay quien defiende que su publicación aporta conocimiento histórico y quien señala que puede afectar a la seguridad o a datos personales.",
+          "answers": [
+            {
+              "id": "publicar-todo",
+              "label": "Hacer pública toda la documentación, sin excepciones",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "publicar-con-limites",
+              "label": "Hacer pública la documentación, salvo la que afecte a seguridad o datos personales",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-situacion-actual",
+              "label": "No hacer pública más documentación y mantener la situación actual",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s079-20241121-v027"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "memoria-politicas-memoria-democratica",
+          "level": 50,
+          "prompt": "¿Qué debería hacer el Estado con la actual Ley de Memoria Democrática?",
+          "context": "La Ley de Memoria Democrática, de 2022, regula la retirada de símbolos franquistas, la reparación a víctimas de la Guerra Civil y la dictadura y otras actuaciones públicas. Algunas comunidades autónomas tienen normas propias de memoria, y otras han impulsado normas llamadas de «concordia» que sustituyen a las anteriores.",
+          "answers": [
+            {
+              "id": "aplicar-ampliar",
+              "label": "Cumplir la ley y ampliarla con más medidas de reconocimiento y reparación a víctimas.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "limitar-derogar",
+              "label": "Limitar mucho la ley o derogarla, y sustituirla por normas con otro enfoque.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s019-20240206-v005",
+                    "congreso:leg15-s040-20240523-v004",
+                    "congreso:leg15-s169-20260326-v053",
+                    "congreso:leg15-s172-20260415-v001"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "memoria-ley-vigente",
+          "level": 10,
+          "prompt": "¿Qué debería hacerse con la Ley de Memoria Democrática de 2022?",
+          "context": "La ley regula aspectos como las exhumaciones, los símbolos y el reconocimiento de las víctimas de la Guerra Civil y la dictadura. Los partidos proponen desde derogarla hasta aplicarla o modificarla.",
+          "answers": [
+            {
+              "id": "derogar-sin-sustituir",
+              "label": "Derogarla y no aprobar otra ley equivalente sobre memoria histórica.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-memoria-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-memoria-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-1",
+                    "programa:vox-memoria-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-1"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-memoria-2"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-memoria-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-memoria-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-memoria-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "derogar-y-sustituir",
+              "label": "Derogarla y aprobar en su lugar una norma nueva con otro enfoque.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-memoria-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-memoria-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-1",
+                    "programa:vox-memoria-2"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-1"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-memoria-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-memoria-2",
+                    "programa:junts-memoria-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-memoria-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-memoria-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-memoria-1",
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-y-aplicar",
+              "label": "Mantenerla sin cambios y aplicar las medidas pendientes.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-memoria-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-memoria-1",
+                    "programa:psoe-memoria-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-1",
+                    "programa:sumar-memoria-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-memoria-2",
+                    "programa:erc-memoria-3",
+                    "programa:erc-memoria-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-memoria-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-memoria-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-memoria-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "modificar-y-ampliar",
+              "label": "Mantenerla y modificarla para extender su alcance y sus medidas.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-memoria-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-memoria-1",
+                    "programa:psoe-memoria-2",
+                    "programa:psoe-memoria-4",
+                    "programa:psoe-memoria-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-1",
+                    "programa:vox-memoria-3"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-1",
+                    "programa:sumar-memoria-4",
+                    "programa:sumar-memoria-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-memoria-1",
+                    "programa:erc-memoria-2",
+                    "programa:erc-memoria-4",
+                    "programa:erc-memoria-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-memoria-2",
+                    "programa:junts-memoria-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-memoria-1",
+                    "programa:bildu-memoria-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-memoria-2",
+                    "programa:pnv-memoria-3",
+                    "programa:pnv-memoria-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-memoria-1",
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "memoria-gasto-publico",
+          "level": 50,
+          "prompt": "¿Qué debería hacer el Estado con el dinero público que se destina a las políticas de memoria histórica (exhumaciones, centros y organismos)?",
+          "context": "Las administraciones públicas destinan fondos a actividades relacionadas con la memoria histórica de la Guerra Civil y la dictadura, como la localización de fosas o los centros de interpretación. Los partidos defienden posturas distintas sobre cuánto dinero público debe dedicarse a ello.",
+          "answers": [
+            {
+              "id": "suprimir",
+              "label": "Eliminar toda la financiación pública destinada a la memoria histórica.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-memoria-1",
+                    "programa:pp-memoria-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-memoria-1",
+                    "programa:psoe-memoria-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-1",
+                    "programa:vox-memoria-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-memoria-2",
+                    "programa:erc-memoria-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-memoria-1",
+                    "programa:junts-memoria-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-memoria-1",
+                    "programa:bildu-memoria-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-memoria-1",
+                    "programa:pnv-memoria-5"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-memoria-1",
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reducir",
+              "label": "Reducir la financiación pública y limitarla a las actuaciones que se consideren imprescindibles.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-memoria-1",
+                    "programa:pp-memoria-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-memoria-1",
+                    "programa:psoe-memoria-3",
+                    "programa:psoe-memoria-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-memoria-4",
+                    "programa:erc-memoria-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-memoria-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-memoria-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-memoria-1",
+                    "programa:pnv-memoria-4"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-memoria-1",
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantener la financiación pública al nivel actual, sin aumentarla ni reducirla.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-memoria-1"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-memoria-2",
+                    "programa:erc-memoria-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-memoria-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-memoria-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "aumentar",
+              "label": "Aumentar la financiación pública para ampliar las actuaciones de memoria histórica.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-memoria-1",
+                    "programa:pp-memoria-2",
+                    "programa:pp-memoria-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-memoria-1",
+                    "programa:psoe-memoria-3",
+                    "programa:psoe-memoria-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-memoria-1",
+                    "programa:vox-memoria-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-memoria-2",
+                    "programa:sumar-memoria-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-memoria-4",
+                    "programa:erc-memoria-5",
+                    "programa:erc-memoria-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-memoria-1",
+                    "programa:junts-memoria-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-memoria-1",
+                    "programa:bildu-memoria-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-memoria-1",
+                    "programa:pnv-memoria-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-memoria-2",
+                    "programa:bng-memoria-3"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s019-20240206-v005": {
+      "type": "vote",
+      "title": "Del Grupo Parlamentario Republicano, en relación con el despliegue y desarrollo de la Ley 20/2022, de 19 de octubre, de Memoria Democrática. Se vota en los términos de la enmienda presentada por el Grupo Parlamentario Socialista y el Grupo Parlamentario Republicano.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000004",
+      "date": "2024-02-06",
+      "meaning": "Apoya instar al Gobierno a presentar antes de fin del periodo de sesiones el catálogo de símbolos franquistas y varios informes sobre el cumplimiento de la Ley de Memoria Democrática, según la enmienda del PSOE y ERC.",
+      "quote": "1. Presentar en el Congreso de los Diputados desde la aprobación de la presente moción y antes de finalizar el actual período de sesiones, el catálogo de símbolos y elementos contrarios a la memoria democrática contemplados en el artículo 36 de la ley 20/2022, de Memoria Democrática.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-86.PDF#page=19:~:text=1.%20Presentar%20en%20el%20Congreso%20de%20los%20Diputados%20desde%20la%20aprobaci%C3%B3n%20de%20la%20presente%20moci%C3%B3n%20y,a%20la%20memoria%20democr%C3%A1tica%20contemplados%20en%20el%20art%C3%ADculo%2036%20de%20la%20ley%2020%2F2022%2C%20de%20Memoria%20Democr%C3%A1tica.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s040-20240523-v004": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Socialista, sobre la garantía de la aplicación de las políticas de memoria democrática en España. Se vota en los términos resultantes de la incorporación de la enmienda presentada por el Grupo Parlamentario Socialista y el Grupo Parlamentario Plurinacional SUMAR.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000196",
+      "date": "2024-05-23",
+      "meaning": "Aprobar la PNL con la enmienda PSOE-SUMAR: rechazar la derogación de normativa de memoria democrática y las leyes de 'concordia', e instar al Gobierno a preservar la memoria democrática en todo el territorio.",
+      "quote": "1. Muestra su absoluto rechazo a la derogación de toda normativa en nuestro país conducente a la aplicabilidad de los principios de verdad, justicia, reparación y garantía de no repetición, oponiéndose frontalmente al empleo del término 'concordia' como eufemismo para que desaparezca la condena del golpe de Estado de 1936, se equipare un régimen democrático con el dictatorial franquista o se eliminen los mapas de fosas en territorios de nuestro país. 2. Insta al Gobierno de España a la preservación de la memoria democrática en todo el territorio del Estado ante las iniciativas autonómicas conocidas como leyes de 'concordia' que la pretenden derogar.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-150.PDF#page=6",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s079-20241121-v027": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Belarra Urteaga y Sr. Sánchez Serna), en relación con la desclasificación de toda la documentación vinculada al intento de Golpe de Estado de 23 de febrero de 1981.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000060",
+      "date": "2024-11-21",
+      "meaning": "Apoya instar al Gobierno a desclasificar y hacer pública toda la documentación en su poder sobre el intento de golpe de Estado del 23-F.",
+      "quote": "El Congreso de los Diputados insta al Gobierno de España a desclasificar y hacer pública toda la documentación obrante en su poder sobre el intento de Golpe de Estado del 23-F.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-249.PDF#page=44:~:text=El%20Congreso%20de%20los%20Diputados%20insta%20al%20Gobierno%20de%20Espa%C3%B1a%20a%20desclasificar%20y%20hacer%20p%C3%BAblica%20toda%20la%20documentaci%C3%B3n%20obrante%20en%20su%20poder%20sobre%20el%20intento%20de%20Golpe%20de%20Estado%20del%2023%2DF.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s169-20260326-v053": {
+      "type": "vote",
+      "title": "Real Decreto-ley 6/2026, de 3 de marzo, por el que se modifica la Ley 20/2022, de 19 de octubre, de Memoria Democrática, sobre reconocimiento a favor de personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la Democracia.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion169/20260326/Votacion053/VOT_20260326165140.json",
+      "date": "2026-03-26",
+      "meaning": "Convalidar (mantener en vigor) el decreto que amplía el reconocimiento y la reparación a personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la democracia, modificando la Ley de Memoria Democrática.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s172-20260415-v001": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Republicano, sobre el reconocimiento de las víctimas del Patronato de Protección a la Mujer. Se vota en los términos de la enmienda transaccional presentada por el Grupo Parlamentario Socialista, el Grupo Parlamentario Republicano y el Grupo Parlamentario Junts per Catalunya.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000742",
+      "date": "2026-04-15",
+      "meaning": "Aprobar la PNL con modificaciones: reconocer como víctimas del franquismo a las mujeres internadas en el Patronato de Protección a la Mujer, impulsar su inclusión en la Ley de Memoria Democrática, estudiar una indemnización y localizar la documentación en colaboración con las comunidades autónomas.",
+      "quote": "1. Reconocer oficialmente, en el ámbito jurídico y administrativo, como víctimas de la represión ejercida durante la dictadura franquista y sus estructuras institucionales, a las mujeres que fueron internadas en centros dependientes del Patronato de Protección a la Mujer desde su creación el 6 de noviembre de 1941 hasta su disolución definitiva el 1 de agosto de 1985, reconociendo expresamente que dicho Patronato constituyó un instrumento de represión de género",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-517.PDF#page=7:~:text=espa%C3%B1ol%20a%3A-,1.%20Reconocer%20oficialmente%2C%20en,de%20represi%C3%B3n%20de%20g%C3%A9nero",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "programa:bildu-memoria-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 12",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12",
+      "quote": "Ampliar la Ley de Memoria Democrática para incluir en la misma garantías de reconocimiento, justicia y reparación para todas las víctimas de todas las fases históricas",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12:~:text=Ampliar%20la%20Ley%20de,todas%20las%20fases%20hist%C3%B3ricas"
+    },
+    "programa:bildu-memoria-3": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 12",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12",
+      "quote": "Una memoria inclusiva, completa, que aborde todas las vivencias, todos los sufrimientos y vele por los derechos de todas las victimas sin excepción.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12:~:text=Una%20memoria%20inclusiva%2C%20completa%2C,las%20victimas%20sin%20excepci%C3%B3n."
+    },
+    "programa:bng-memoria-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 28",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28",
+      "quote": "derrogación da Lei de Amnistía de 1977, que segue a impedir as reivindicacións e o amparo xudicial das vítimas de crimes contra a súa vida e dignidade cometidos durante o réxime franquista",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28:~:text=derrogaci%C3%B3n%20da%20Lei%20de,durante%20o%20r%C3%A9xime%20franquista"
+    },
+    "programa:bng-memoria-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 28",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28",
+      "quote": "o BNG seguirá a loitar pola recuperación dos demais bens espoliados polo ditador Francisco Franco e pola súa familia (Casa das Cunchas, Casa Cornide, Esculturas de Abraham e Isaac...).",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28:~:text=o%20BNG%20seguir%C3%A1%20a,de%20Abraham%20e%20Isaac...%29."
+    },
+    "programa:bng-memoria-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 6",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=6",
+      "quote": "a Lei de Memoria democrática, que mantén na impunidade os crimes do franquismo",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=6:~:text=a%20Lei%20de%20Memoria,os%20crimes%20do%20franquismo"
+    },
+    "programa:erc-memoria-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 34",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34",
+      "quote": "Derogació de la llei d’amnistia de 15 d’octubre de 1977 i de la Llei orgànica 1/2014 de modificació de la Llei orgànica 6/1985 del Poder Judicial",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34:~:text=russa.%20%E2%80%A2-,Derogaci%C3%B3%20de%20la%20llei,6%2F1985%20del%20Poder%20Judicial"
+    },
+    "programa:erc-memoria-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 34",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34",
+      "quote": "Garantir el compliment de la Llei de Memòria Democràtica encara que no sigui la que nosaltres hauríem volgut.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34:~:text=Garantir%20el%20compliment%20de%20la%20Llei%20de%20Mem%C3%B2ria,que%20no%20sigui%20la%20que%20nosaltres%20haur%C3%ADem%20volgut."
+    },
+    "programa:erc-memoria-3": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 34",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34",
+      "quote": "Acomplir l’anul·lació de les condemnes imposades per consells de guerra sumaríssims franquistes",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34"
+    },
+    "programa:erc-memoria-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 34",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34",
+      "quote": "Reclamar els drets a la veritat i a la reparació dels nadons robats, amb el suport econòmic escaient.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=34:~:text=Reclamar%20els%20drets%20a,el%20suport%20econ%C3%B2mic%20escaient."
+    },
+    "programa:erc-memoria-5": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 35",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=35",
+      "quote": "Promoure una política activa d’exhumació de víctimes desaparegudes, identificació de cossos i recerca de noves possibles fosses",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=35:~:text=Promoure%20una%20pol%C3%ADtica%20activa,de%20noves%20possibles%20fosses"
+    },
+    "programa:erc-memoria-6": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 35",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=35",
+      "quote": "Transferència a la Generalitat de la Comissaria de la Via Laietana i de la resta d’espais que tenen un significat en la memòria repressiva del règim.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=35:~:text=Transfer%C3%A8ncia%20a%20la%20Generalitat,mem%C3%B2ria%20repressiva%20del%20r%C3%A8gim."
+    },
+    "programa:erc-memoria-7": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 21",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=21",
+      "quote": "Derogació de totes les lleis franquistes.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=21:~:text=Derogaci%C3%B3%20de%20totes%20les%20lleis%20franquistes."
+    },
+    "programa:junts-memoria-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 127",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=127",
+      "quote": "la cessió a la Generalitat de Catalunya l’edifici de la Comissaria de la Policia Nacional de Via Laietana (Barcelona) per ubicar -hi la seu del Memorial Democràtic",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=127:~:text=per-,la%20cessi%C3%B3%20a%20la,seu%20del%20Memorial%20Democr%C3%A0tic"
+    },
+    "programa:junts-memoria-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 23",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=23",
+      "quote": "Cal posar en evidència aquesta mancança d’origen del règim polític-constitucional espanyol homologant la llei de memòria espanyola amb lleis d’altres països",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=23"
+    },
+    "programa:junts-memoria-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 23",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=23",
+      "quote": "Segueix vigent la llei de secrets oficials franquista. Cal exigir una nova legislació que doni transparència a la corrupció i als crims d’Estat",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=23"
+    },
+    "programa:pnv-memoria-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 9",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9",
+      "quote": "Garantizar el ejercicio efectivo de los derechos a la verdad, memoria, justicia y reparación de las víctimas de crímenes de derecho internacional humanitario cometidos durante la Guerra Civil y el Franquismo.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9:~:text=Garantizar%20el%20ejercicio%20efectivo,Civil%20y%20el%20Franquismo."
+    },
+    "programa:pnv-memoria-2": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 9",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9",
+      "quote": "defenderemos aquellas iniciativas y modifi caciones legislativas necesarias en orden a allanar el acceso de las víctimas de la Guerra Civil y del franquismo a la justicia",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9:~:text=defenderemos%20aquellas%20iniciativas%20y,franquismo%20a%20la%20justicia"
+    },
+    "programa:pnv-memoria-3": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 13",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=13",
+      "quote": "sometida a plazos tasados que,/uni00A0una vez transcurridos, supongan la desclasifi cación/uni00A0automática de los documentos.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=13:~:text=sometida%20a%20plazos%20tasados,caci%C3%B3n%2Funi00A0autom%C3%A1tica%20de%20los%20documentos."
+    },
+    "programa:pnv-memoria-4": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 12",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=12",
+      "quote": "no cejaremos en reclamar el esclarecimiento de la causa y circunstancias, entre otros, de la muerte de Mikel Zabalza",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=12:~:text=no%20cejaremos%20en%20reclamar,muerte%20de%20Mikel%20Zabalza"
+    },
+    "programa:pnv-memoria-5": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 10",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10",
+      "quote": "investigar a fondo las denuncias que pudieran producirse y las que en/uni00A0el pasado se formularon",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10:~:text=investigar%20a%20fondo%20las,en%2Funi00A0el%20pasado%20se%20formularon"
+    },
+    "programa:pp-memoria-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 72",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=72",
+      "quote": "IMPULSAREMOS, DEROGANDO LA MAL LLAMADA LEY DE MEMORIA DEMOCRÁ TICA, una nueva norma consensuada que refuerce los principios democráticos y la reconciliación nacional",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=72:~:text=IMPULSAREMOS%2C%20DEROGANDO%20LA%20MAL,y%20la%20reconciliaci%C3%B3n%20nacional"
+    },
+    "programa:pp-memoria-2": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 80",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=80",
+      "quote": "UTILIZAREMOS TODOS LOS MEDIOS que pone a disposición de la Justicia el Estado de Derecho para investigar los 379 crímenes de ETA aún sin resolver.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=80:~:text=UTILIZAREMOS%20TODOS%20LOS%20MEDIOS,ETA%20a%C3%BAn%20sin%20resolver."
+    },
+    "programa:pp-memoria-4": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 76",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=76",
+      "quote": "protegeremos los derechos de las víctimas de delitos de terrorismo, estableciendo los mecanismos de investigación adecuados para determinar la autoría no esclarecida; aprobaremos el Estatuto de la Persona Desaparecida.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=76:~:text=protegeremos%20los%20derechos%20de,de%20la%20Persona%20Desaparecida."
+    },
+    "programa:psoe-memoria-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 252",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=252",
+      "quote": "Desarrollaremos en su integridad la Ley de Memoria Democrática , completando las actuaciones del Plan de Exhumaciones",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=252:~:text=Desarrollaremos%20en%20su%20integridad,del%20Plan%20de%20Exhumaciones"
+    },
+    "programa:psoe-memoria-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 253",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253",
+      "quote": "impulsando la extinción de las fundaciones y la ilegalización de las asociaciones entre cuyos fines se encuentre la apología del franquismo",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253:~:text=impulsando%20la%20extinci%C3%B3n%20de,la%20apolog%C3%ADa%20del%20franquismo"
+    },
+    "programa:psoe-memoria-3": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 253",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253",
+      "quote": "Culminaremos la resignificación del Valle de Cuelgamuros como Lugar de Memoria Democrática y procederemos a la creación de un centro de interpretación.",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253:~:text=Culminaremos%20la%20resignificaci%C3%B3n%20del,un%20centro%20de%20interpretaci%C3%B3n."
+    },
+    "programa:psoe-memoria-4": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 253",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253",
+      "quote": "Impulsaremos la creación de un gran Centro de la Memoria Democrática, con la finalidad de salvaguardar la dignidad de las víctimas",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253:~:text=Impulsaremos%20la%20creaci%C3%B3n%20de%20un%20gran%20Centro%20de,finalidad%20de%20salvaguardar%20la%20dignidad%20de%20las%20v%C3%ADctimas"
+    },
+    "programa:psoe-memoria-5": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 253",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253",
+      "quote": "Continuaremos y extenderemos las acciones de reconocimiento del exilio republicano español",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=253:~:text=Continuaremos%20y%20extenderemos%20las,del%20exilio%20republicano%20espa%C3%B1ol"
+    },
+    "programa:sumar-memoria-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 134",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=134",
+      "quote": "Abordaremos de forma urgente el desarrollo reglamentario de la Ley de Memoria Democrática de 2022",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=134:~:text=Abordaremos%20de%20forma%20urgente,Memoria%20Democr%C3%A1tica%20de%202022"
+    },
+    "programa:sumar-memoria-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 134",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=134",
+      "quote": "Aumentaremos progresivamente la dotación presupuestaria anual prevista para las tareas de localización, exhumación e identificación de las personas desaparecidas",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=134:~:text=Aumentaremos%20progresivamente%20la%20dotaci%C3%B3n,de%20las%20personas%20desaparecidas"
+    },
+    "programa:sumar-memoria-4": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 135",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=135",
+      "quote": "Impulsaremos una ley de «bebés robados» que garantice verdad, justicia y reparación para todas las víctimas y familias.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=135:~:text=8.-,Impulsaremos%20una%20ley%20de,las%20v%C3%ADctimas%20y%20familias."
+    },
+    "programa:sumar-memoria-5": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 134",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=134",
+      "quote": "Apoyaremos el reconocimiento y la reparación de la represión sufrida por las mujeres durante el franquismo",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=134:~:text=Apoyaremos%20el%20reconocimiento%20y,mujeres%20durante%20el%20franquismo"
+    },
+    "programa:sumar-memoria-7": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 135",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=135",
+      "quote": "Avanzaremos en la creación del Inventario Estatal de Lugares de Memoria Democrática, en coordinación con las comunidades autónomas",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=135:~:text=Avanzaremos%20en%20la%20creaci%C3%B3n,con%20las%20comunidades%20aut%C3%B3nomas"
+    },
+    "programa:vox-memoria-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 158",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=158",
+      "quote": "Derogación de toda legislación de “memoria histórica” o “democrática”.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=158"
+    },
+    "programa:vox-memoria-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 158",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=158",
+      "quote": "Aprobación de una Ley de Concordia que fomente el",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=158:~:text=Aprobaci%C3%B3n%20de%20una%20Ley,Concordia%20que%20fomente%20el"
+    },
+    "programa:vox-memoria-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 128",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=128",
+      "quote": "como la de Memoria Democrática y la de Delitos de Odio y Discriminación",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=128:~:text=como%20la%20de%20Memoria,de%20Odio%20y%20Discriminaci%C3%B3n"
+    },
+    "programa:vox-memoria-5": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 83",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=83",
+      "quote": "cerraremos todos los chiringuitos públicos ideológicos regados con dinero público como los chiringuitos LGTB, de memoria histórica",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=83:~:text=Cerraremos%20todos%20los%20chiringuitos,LGTB%2C%20de%20memoria%20hist%C3%B3rica"
+    }
+  },
+  "intro": {
+    "text": "Se trata de qué hacer con la Ley de Memoria Democrática de 2022, cuánto dinero público dedicar a exhumaciones y centros de memoria y si publicar la documentación oficial sobre el golpe del 23 de febrero de 1981. En el Congreso, PP y Vox votaron por limitar o derogar esa ley, frente a PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG, que votaron por cumplirla y ampliarla. En sus programas de 2023, PP y Vox proponen derogarla y sustituirla por otra norma; PSOE, ERC y PNV, mantenerla y aplicar lo pendiente, y Bildu, ampliar su alcance.",
+    "summary": "Ley de Memoria Democrática, financiación de exhumaciones y documentos del 23F: qué votan y qué proponen los partidos."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "2f20987f49a4f815"
+}

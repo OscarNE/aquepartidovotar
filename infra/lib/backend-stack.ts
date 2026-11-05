@@ -77,6 +77,9 @@ export class BackendStack extends Stack {
     // Only then enable the POST /submissions route with a public endpoint and throttled stage,
     // restricted CORS and operational logs without political answers/IPs.
     // Consent, retention, abuse controls and schema validation must be settled before collection.
+    // Read docs/proteccion-datos.md first: in Spain consent alone cannot lift the ban on
+    // processing whose main purpose is identifying ideology (LOPDGDD art. 9.1), so storing
+    // individual answers is not an option as designed; responsesBucket also lacks expiry.
 
     new CfnOutput(this, 'SubmissionsQueueUrl', { value: this.submissionsQueue.queueUrl })
     new CfnOutput(this, 'DeadLetterQueueUrl', { value: deadLetterQueue.queueUrl })

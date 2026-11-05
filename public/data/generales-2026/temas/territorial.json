@@ -1,0 +1,2523 @@
+{
+  "format": 1,
+  "election": {
+    "id": "generales-2026",
+    "name": "Elecciones generales del 29 de noviembre de 2026",
+    "date": "2026-11-29"
+  },
+  "topic": {
+    "id": "territorial",
+    "name": "Modelo territorial",
+    "description": "Autonomías, financiación autonómica, Cataluña, País Vasco, amnistía, lenguas cooficiales"
+  },
+  "parties": [
+    {
+      "id": "pp",
+      "name": "Partido Popular",
+      "shortName": "PP",
+      "color": "#1D84CE"
+    },
+    {
+      "id": "psoe",
+      "name": "Partido Socialista Obrero Español",
+      "shortName": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "shortName": "Vox",
+      "color": "#63BE21"
+    },
+    {
+      "id": "sumar",
+      "name": "Sumar",
+      "shortName": "Sumar",
+      "color": "#E51C55"
+    },
+    {
+      "id": "podemos",
+      "name": "Podemos",
+      "shortName": "Podemos",
+      "color": "#6B2E68"
+    },
+    {
+      "id": "erc",
+      "name": "Esquerra Republicana",
+      "shortName": "ERC",
+      "color": "#FFB232"
+    },
+    {
+      "id": "junts",
+      "name": "Junts per Catalunya",
+      "shortName": "Junts",
+      "color": "#00C3B2"
+    },
+    {
+      "id": "bildu",
+      "name": "EH Bildu",
+      "shortName": "Bildu",
+      "color": "#B5CF18"
+    },
+    {
+      "id": "pnv",
+      "name": "EAJ-PNV",
+      "shortName": "PNV",
+      "color": "#4AAE4A"
+    },
+    {
+      "id": "bng",
+      "name": "Bloque Nacionalista Galego",
+      "shortName": "BNG",
+      "color": "#76B3DD"
+    }
+  ],
+  "tests": {
+    "votaciones": {
+      "title": "Según lo que han votado",
+      "description": "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026).",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "podemos",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "territorial-inversion-estatal-modelo",
+          "level": 30,
+          "prompt": "¿Cómo debería decidir el Estado sus inversiones en infraestructuras en cada comunidad autónoma, por ejemplo en ferrocarril o carreteras?",
+          "context": "Las inversiones estatales en infraestructuras pueden repartirse con un mismo criterio para todo el territorio o decidirse con acuerdos específicos con cada gobierno autonómico. En el Congreso se han votado, por ejemplo, la creación de un consorcio de inversiones entre el Estado y la Generalitat de Cataluña y una moción para atender las reclamaciones de infraestructuras del Gobierno de Castilla y León.",
+          "answers": [
+            {
+              "id": "criterio-unico",
+              "label": "Con un único criterio general para todas las comunidades, sin acuerdos específicos con ninguna",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s103-20250326-v003",
+                    "congreso:leg15-s106-20250410-v019",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "general-con-excepciones",
+              "label": "Con un criterio general para todas y acuerdos específicos solo en casos excepcionales",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s103-20250326-v003",
+                    "congreso:leg15-s106-20250410-v019",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "acuerdos-bilaterales",
+              "label": "Con acuerdos específicos entre el Estado y cada comunidad como vía principal de decisión",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s103-20250326-v003",
+                    "congreso:leg15-s106-20250410-v019",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s093-20250219-v002",
+                    "congreso:leg15-s106-20250410-v020",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s036-20240423-v024",
+                    "congreso:leg15-s124-20250626-v014",
+                    "congreso:leg15-s154-20251211-v006",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s175-20260428-v001",
+                    "congreso:leg15-s191-20260625-v023"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "territorial-amnistia",
+          "level": 50,
+          "prompt": "¿Qué postura tienes sobre la ley de amnistía para las personas vinculadas al proceso independentista catalán?",
+          "context": "En 2024 el Congreso votó una proposición de ley orgánica de amnistía referida a Cataluña. Después se votó una moción que pedía al Gobierno solicitar su retirada.",
+          "answers": [
+            {
+              "id": "a-favor",
+              "label": "Estoy a favor de la ley de amnistía y de que el Congreso la apruebe.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "en-contra",
+              "label": "Estoy en contra de la ley de amnistía y de que el Congreso la apruebe.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s018-20240130-v009",
+                    "congreso:leg15-s030-20240314-v001",
+                    "congreso:leg15-s034-20240409-v015"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "territorial-competencias-estado",
+          "level": 50,
+          "prompt": "¿Cómo debería evolucionar el reparto de competencias entre el Estado y las comunidades autónomas?",
+          "context": "En el Congreso se han votado propuestas en sentidos distintos: que el Estado recupere competencias que hoy tienen las comunidades autónomas, y que se traspasen a las comunidades nuevas competencias, como la autopista AP-9 a Galicia o los servicios de Cercanías ferroviarias.",
+          "answers": [
+            {
+              "id": "recentralizar",
+              "label": "El Estado debería recuperar competencias que hoy ejercen las comunidades autónomas.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s034-20240409-v015",
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-actual",
+              "label": "El reparto actual debería quedarse como está, sin recuperar ni traspasar competencias.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v003",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mas-traspasos",
+              "label": "El Estado debería traspasar nuevas competencias a las comunidades autónomas que las pidan.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s101-20250320-v014",
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s171-20260414-v001",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "congreso:leg15-s103-20250326-v007",
+                    "congreso:leg15-s164-20260226-v011",
+                    "congreso:leg15-s191-20260625-v023",
+                    "congreso:leg15-s191-20260625-v024"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "programas": {
+      "title": "Según sus programas",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "parties": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar",
+        "erc",
+        "junts",
+        "bildu",
+        "pnv",
+        "bng"
+      ],
+      "questions": [
+        {
+          "id": "territorial-encaje-cataluna",
+          "level": 10,
+          "prompt": "¿Qué debería hacerse con el encaje de Cataluña en España?",
+          "context": "Los programas de los partidos proponen caminos distintos sobre el nivel de autogobierno de las comunidades autónomas y el modo de decidir el estatus de Cataluña.",
+          "answers": [
+            {
+              "id": "menos-autogobierno",
+              "label": "Reducir el autogobierno autonómico, devolviendo al Estado competencias como educación, sanidad, seguridad y justicia.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-territorial-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-territorial-1",
+                    "programa:sumar-territorial-6"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-10",
+                    "programa:erc-territorial-6"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-territorial-5",
+                    "programa:junts-territorial-9"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-3",
+                    "programa:bildu-territorial-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-territorial-2",
+                    "programa:pnv-territorial-3"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-3",
+                    "programa:bng-territorial-4",
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "marco-actual-reformado",
+              "label": "Mantener el autogobierno autonómico actual, mejorando la financiación y la coordinación entre administraciones.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-3",
+                    "programa:pp-territorial-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-territorial-1",
+                    "programa:psoe-territorial-2",
+                    "programa:psoe-territorial-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-10",
+                    "programa:vox-territorial-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-territorial-2",
+                    "programa:sumar-territorial-7"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-3"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-3",
+                    "programa:junts-territorial-5"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-3",
+                    "programa:bildu-territorial-5",
+                    "programa:bildu-territorial-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-2",
+                    "programa:pnv-territorial-6"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "nuevo-pacto-votado",
+              "label": "Ampliar el autogobierno con un nuevo pacto con la Generalitat, que se votaría en Cataluña dentro de España.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-3",
+                    "programa:vox-territorial-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-territorial-1",
+                    "programa:sumar-territorial-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-1",
+                    "programa:erc-territorial-10",
+                    "programa:erc-territorial-6"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-2",
+                    "programa:junts-territorial-5",
+                    "programa:junts-territorial-9"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-1",
+                    "programa:bildu-territorial-2",
+                    "programa:bildu-territorial-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "referendum-independencia",
+              "label": "Acordar con el Estado un referéndum en Cataluña en el que se decida si pasa a ser un Estado independiente.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-6",
+                    "programa:vox-territorial-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-territorial-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-1",
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "territorial-autodeterminacion",
+          "level": 30,
+          "prompt": "¿Qué debería ocurrir con las consultas de autodeterminación en una parte de España?",
+          "context": "Actualmente la Constitución no regula referendos de autodeterminación en una parte del territorio. Los partidos discrepan sobre si debe existir algún cauce legal para votar sobre la relación de un territorio con el Estado y sobre cómo tratar las consultas no autorizadas.",
+          "answers": [
+            {
+              "id": "referendo-pactado",
+              "label": "Se debería permitir un referéndum acordado con el Estado en el que se pueda votar la independencia del territorio",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-6",
+                    "programa:vox-territorial-7",
+                    "programa:vox-territorial-8"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-territorial-1",
+                    "programa:sumar-territorial-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-1"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-1",
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "votar-pacto",
+              "label": "Se debería permitir una votación en el territorio solo para ratificar un nuevo acuerdo con el Estado, sin incluir la independencia",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-6",
+                    "programa:vox-territorial-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-territorial-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-1",
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-1",
+                    "programa:pnv-territorial-4"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-2",
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-referendo-dialogo",
+              "label": "No se debería permitir ninguna votación de este tipo; los cambios deberían tratarse dentro del marco constitucional actual",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-1",
+                    "programa:pp-territorial-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-territorial-2",
+                    "programa:psoe-territorial-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-6",
+                    "programa:vox-territorial-7"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:sumar-territorial-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-1"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-1",
+                    "programa:pnv-territorial-2"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-1",
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "tipificar-consultas",
+              "label": "No se debería permitir ninguna votación de este tipo, y las convocadas sin autorización deberían ser delito en el Código Penal",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-6"
+                  ]
+                },
+                "sumar": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-territorial-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-1",
+                    "programa:erc-territorial-2"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-1",
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-1"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "territorial-reparto-competencias",
+          "level": 50,
+          "prompt": "¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?",
+          "context": "Competencias como la educación, la sanidad, la seguridad o la justicia pueden gestionarse desde el Estado o desde las comunidades autónomas.",
+          "answers": [
+            {
+              "id": "devolver-estado",
+              "label": "Devolver al Estado competencias como educación, sanidad, seguridad y justicia.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-territorial-2",
+                    "programa:psoe-territorial-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-territorial-1"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-10",
+                    "programa:erc-territorial-4",
+                    "programa:erc-territorial-6"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-territorial-9"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-3",
+                    "programa:bildu-territorial-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-territorial-2"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-3",
+                    "programa:bng-territorial-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "delimitar",
+              "label": "Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-territorial-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-1"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-6"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-5",
+                    "programa:junts-territorial-9"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-3"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-3",
+                    "programa:bng-territorial-6"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mas-traspasos",
+              "label": "Traspasar más competencias a las comunidades, como policía, transporte o justicia.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-5"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-5"
+                  ]
+                },
+                "sumar": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:sumar-territorial-1",
+                    "programa:sumar-territorial-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-10",
+                    "programa:erc-territorial-11",
+                    "programa:erc-territorial-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-territorial-5",
+                    "programa:junts-territorial-9"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-3",
+                    "programa:bildu-territorial-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-territorial-11",
+                    "programa:pnv-territorial-3",
+                    "programa:pnv-territorial-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-3",
+                    "programa:bng-territorial-4"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "congreso:leg15-s018-20240130-v009": {
+      "type": "vote",
+      "title": "Proposición de Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña. — Votación del dictamen.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion018/20240130/Votacion009/VOT_20240130183906.json",
+      "date": "2024-01-30",
+      "meaning": "Implica apoyar la aprobación de la Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s030-20240314-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña. — Votación del nuevo dictamen.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion030/20240314/Votacion001/VOT_20240314135323.json",
+      "date": "2024-03-14",
+      "meaning": "Apoyar la aprobación de la Ley Orgánica de amnistía para la normalización institucional, política y social en Cataluña.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s034-20240409-v015": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre el impacto de las políticas del Gobierno sobre la fortaleza del Estado y la convivencia constitucional. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000020",
+      "date": "2024-04-09",
+      "meaning": "Instar al Gobierno a solicitar la retirada inmediata de la proposición de ley de amnistía por ser contraria a la Constitución y al Derecho Europeo.",
+      "quote": "1. Solicitar la retirada, de manera inmediata, de la Proposición de Ley de Amnistía por manifiestamente contraria a la Constitución y al Derecho Europeo.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-126.PDF#page=15:~:text=1.%20Solicitar%20la%20retirada%2C,y%20al%20Derecho%20Europeo.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s036-20240423-v024": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre la necesidad de acordar una financiación singular para Cataluña a fin de que la ciudadanía catalana disponga de servicios públicos a la altura de su esfuerzo fiscal.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000022",
+      "date": "2024-04-23",
+      "meaning": "Se pide al Gobierno que Cataluña tenga un sistema de financiación en el que la Generalitat recaude y gestione todos los impuestos y luego transfiera al Estado por los servicios prestados y el reequilibrio territorial.",
+      "quote": "El Congreso de los Diputados insta al Gobierno español a impulsar las modificaciones legales oportunas para que Catalunya tenga un sistema de financiación en que la Generalitat de Catalunya recaude y gestione todos los impuestos que pagan los catalanes y catalanas y, posteriormente, efectúe al Estado las trasferencias oportunas por los servicios prestados en Catalunya y en concepto de reequilibrio territorial.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-134.PDF#page=16:~:text=El%20Congreso%20de%20los%20Diputados%20insta%20al%20Gobierno%20espa%C3%B1ol%20a%20impulsar%20las%20modificaciones%20legales%20oportunas%20para,Estado%20las%20trasferencias%20oportunas%20por%20los%20servicios%20prestados%20en%20Catalunya%20y%20en%20concepto%20de%20reequilibrio%20territorial.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "abstain",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s093-20250219-v002": {
+      "type": "vote",
+      "title": "Proposición no de Ley del Grupo Parlamentario Plurinacional SUMAR, relativa al fondo complementario que compense la merma de ingresos que va a sufrir en 2025 la Comunidad Autónoma de Aragón. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=162/000368",
+      "date": "2025-02-19",
+      "meaning": "Apoya que el Gobierno cree un fondo específico, complementario y transitorio que compense en 2025 la merma de ingresos de Aragón, al menos en 87 millones de euros.",
+      "quote": "1) Crear un fondo específico de carácter complementario y transitorio, que compense en 2025 la merma de ingresos que va a sufrir en ese ejercicio la Comunidad Autónoma de Aragón, al menos en 87 millones de euros, a consecuencia de la disminución en las variables que sirven para calcular la población ajustada en el actual sistema.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-291.PDF#page=5:~:text=1%29%20Crear%20un%20fondo,en%20el%20actual%20sistema.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "abstain",
+        "pnv": "abstain"
+      }
+    },
+    "congreso:leg15-s101-20250320-v014": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre las cesiones que acaba de realizar el Gobierno en materia de inmigración y fronteras. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000085",
+      "date": "2025-03-20",
+      "meaning": "Se insta al Gobierno a rechazar el acuerdo entre PSOE y Junts para delegar en Cataluña las competencias estatales de inmigración.",
+      "quote": "Rechazar el acuerdo entre PSOE y Junts per Catalunya para delegar las competencias estatales en materia de inmigración en Cataluña en los términos expresados en la proposición de ley registrada por ambos grupos",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-311.PDF#page=11:~:text=Rechazar%20el%20acuerdo%20entre,registrada%20por%20ambos%20grupos",
+      "votes": {
+        "pp": "yes",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s103-20250326-v003": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que pretende adoptar el Gobierno para evitar la pérdida de soberanía que sufre España.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000088",
+      "date": "2025-03-26",
+      "meaning": "Apoya instar al Gobierno a devolver competencias al Estado, endurecer la política migratoria, denunciar el Acuerdo de París, derogar la ley de cambio climático, mantener la energía nuclear, subir el gasto en Defensa al menos al 2 % del PIB y desmontar el sistema autonómico.",
+      "quote": "El Congreso de los Diputados insta al Gobierno a promover las siguientes medidas: Defender la soberanía nacional: a. Poner fin a las políticas de cesión al separatismo, las cuales están conculcando la igualdad entre todos los españoles y suponen la ruptura de la unidad de España.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-317.PDF#page=19:~:text=El%20Congreso%20de%20los%20Diputados%20insta%20al%20Gobierno%20a%20promover%20las%20siguientes%20medidas%3A%20Defender%20la%20soberan%C3%ADa,conculcando%20la%20igualdad%20entre%20todos%20los%20espa%C3%B1oles%20y%20suponen%20la%20ruptura%20de%20la%20unidad%20de%20Espa%C3%B1a.",
+      "votes": {
+        "pp": "abstain",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s103-20250326-v007": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Republicano, sobre las causas y asunción de responsabilidades con relación a la agravación del caos ferroviario que sufrimos en Cataluña. — Punto 4.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000089",
+      "date": "2025-03-26",
+      "meaning": "Insta a acelerar el traspaso integral de los servicios ferroviarios a la Generalitat de Catalunya.",
+      "quote": "4. Acelerar la implementación del acuerdo de traspaso integral de los servicios ferroviarios a la Generalitat de Catalunya.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-317.PDF#page=23:~:text=4.%20Acelerar%20la%20implementaci%C3%B3n,la%20Generalitat%20de%20Catalunya.",
+      "votes": {
+        "pp": "no",
+        "psoe": "abstain",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s106-20250410-v019": {
+      "type": "vote",
+      "title": "Votación de la enmienda a la totalidad de devolución al Proyecto de Ley por la que se modifica la Ley 12/2002, de 23 de mayo, por la que se aprueba el Concierto Económico con la Comunidad Autónoma del País Vasco, presentada por el Grupo Parlamentario VOX.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion106/20250410/Votacion019/VOT_20250410155159.json",
+      "date": "2025-04-10",
+      "meaning": "Rechazar por completo y devolver al Gobierno el proyecto de ley que modifica el Concierto Económico con el País Vasco.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "yes",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "no",
+        "junts": "no",
+        "bildu": "no",
+        "pnv": "no",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s106-20250410-v020": {
+      "type": "vote",
+      "title": "Votación de conjunto del texto del Proyecto de Ley por la que se modifica la Ley 12/2002, de 23 de mayo, por la que se aprueba el Concierto Económico con la Comunidad Autónoma del País Vasco, por tramitarse en lectura única, teniendo en cuenta las observaciones técnicas distribuidas.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion106/20250410/Votacion020/VOT_20250410155201.json",
+      "date": "2025-04-10",
+      "meaning": "Aprobar, en votación de conjunto, el proyecto de ley que modifica el Concierto Económico con la Comunidad Autónoma del País Vasco.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s124-20250626-v014": {
+      "type": "vote",
+      "title": "Votación de conjunto del texto del Proyecto de Ley por la que se modifica la Ley 28/1990, de 26 de diciembre, por la que se aprueba el Convenio Económico entre el Estado y la Comunidad Foral de Navarra, por tramitarse en lectura única, teniendo en cuenta las observaciones técnicas distribuidas.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion124/20250626/Votacion014/VOT_20250626120543.json",
+      "date": "2025-06-26",
+      "meaning": "Vota sí quien apoya aprobar en su conjunto el Proyecto de Ley que modifica el Convenio Económico entre el Estado y la Comunidad Foral de Navarra.",
+      "votes": {
+        "pp": "yes",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s154-20251211-v006": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sr. Rego Candamil), relativa a la mejora de la financiación en Galicia. — Punto 2.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000144",
+      "date": "2025-12-11",
+      "meaning": "Instar al Gobierno a negociar bilateralmente con la Xunta un modelo en que Galicia recaude todos sus impuestos y tenga hacienda propia.",
+      "quote": "2. Negociar con el Gobierno gallego, de forma bilateral, las bases para el establecimiento de un nuevo modelo de financiación",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-453.PDF#page=20:~:text=2.%20Negociar%20con%20el,nuevo%20modelo%20de%20financiaci%C3%B3n",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "abstain",
+        "podemos": "abstain",
+        "erc": "yes",
+        "junts": "abstain",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s164-20260226-v011": {
+      "type": "vote",
+      "title": "Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Micó Micó), relativa al deterioro y a la insuficiencia estructural del servicio de Rodalies en el País Valencià. — Punto 1.",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=173/000152",
+      "date": "2026-02-26",
+      "meaning": "Apoya iniciar la transferencia a la Generalitat Valenciana de las competencias de Cercanías, con calendario cerrado, financiación del 100 % del coste, cesión de infraestructuras y subrogación del personal.",
+      "quote": "1. Iniciar el procedimiento formal de transferencia a la Generalitat Valenciana de las competencias de Cercanías del País Valenciano, con la formalización de un calendario cerrado de la transferencia.",
+      "quoteUrl": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-489.PDF#page=76:~:text=1.%20Iniciar%20el%20procedimiento,cerrado%20de%20la%20transferencia.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "abstain",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s171-20260414-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica sobre la regulación del uso de velos integrales y la delegación en la Comunidad Autónoma de Cataluña de competencias estatales en materia de seguridad e identificación de personas.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion171/20260414/Votacion001/VOT_20260414203032.json",
+      "date": "2026-04-14",
+      "meaning": "Apoyar que se tome en consideración la propuesta para regular la prohibición de velos integrales y delegar en Cataluña competencias estatales de seguridad e identificación de personas.",
+      "votes": {
+        "pp": "no",
+        "psoe": "no",
+        "vox": "no",
+        "sumar": "no",
+        "podemos": "no",
+        "erc": "abstain",
+        "junts": "yes",
+        "bildu": "no",
+        "pnv": "abstain",
+        "bng": "no"
+      }
+    },
+    "congreso:leg15-s175-20260428-v001": {
+      "type": "vote",
+      "title": "Proposición de Ley del Grupo Parlamentario Republicano, para la constitución de un consorcio de inversiones entre la Administración General del Estado y la Generalitat de Cataluña.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion175/20260428/Votacion001/VOT_20260428200327.json",
+      "date": "2026-04-28",
+      "meaning": "Votar sí implica apoyar la creación de un consorcio de inversiones entre el Estado y la Generalitat de Cataluña.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "no",
+        "bildu": "yes",
+        "pnv": "no",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s191-20260625-v023": {
+      "type": "vote",
+      "title": "Proposición de Ley Orgánica de transferencia de la titularidad y competencias de la autopista del Atlántico (AP-9) a la Comunidad Autónoma de Galicia. — Votación del dictamen.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/Votacion023/VOT_20260625150818.json",
+      "date": "2026-06-25",
+      "meaning": "Vota sí quien apoya transferir la titularidad y las competencias de la autopista AP-9 a la Comunidad Autónoma de Galicia.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "congreso:leg15-s191-20260625-v024": {
+      "type": "vote",
+      "title": "Proposición de Ley Orgánica de transferencia de la titularidad y competencias de la autopista del Atlántico (AP-9) a la Comunidad Autónoma de Galicia. — Votación de conjunto de la Proposición de Ley Orgánica de transferencia de la titularidad y competencias de la autopista del Atlántico (AP-9) a la Comunidad Autónoma de Galicia, por tener la misma carácter orgánico.",
+      "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/Votacion024/VOT_20260625150821.json",
+      "date": "2026-06-25",
+      "meaning": "Vota sí quien apoya, en su conjunto, transferir la titularidad y las competencias de la autopista AP-9 a la Comunidad Autónoma de Galicia.",
+      "votes": {
+        "pp": "no",
+        "psoe": "yes",
+        "vox": "no",
+        "sumar": "yes",
+        "podemos": "yes",
+        "erc": "yes",
+        "junts": "yes",
+        "bildu": "yes",
+        "pnv": "yes",
+        "bng": "yes"
+      }
+    },
+    "programa:bildu-territorial-1": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 14",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14",
+      "quote": "El reconocimiento del derecho a decidir como mecanismo democrático para dicha solución, basada en la voluntad y decisión de la ciudadanía vasca.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14:~:text=El%20reconocimiento%20del%20derecho,de%20la%20ciudadan%C3%ADa%20vasca."
+    },
+    "programa:bildu-territorial-2": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 14",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14",
+      "quote": "El respeto tanto del Gobierno español como de sus instituciones a los acuerdos y propuestas políticas que alcancen las fuerzas políticas en los correspondientes parlamentos de Gasteiz e Iruñea",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14:~:text=El%20respeto%20tanto%20del,de%20Gasteiz%20e%20Iru%C3%B1ea"
+    },
+    "programa:bildu-territorial-3": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 15",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15",
+      "quote": "Exigiremos la transferencia de todas las competencias pendientes contempladas en el Estatuto Vasco y el Amejoramiento Navarro, así como nuevos instrumentos",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15:~:text=Exigiremos%20la%20transferencia%20de,as%C3%AD%20como%20nuevos%20instrumentos"
+    },
+    "programa:bildu-territorial-5": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 16",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16",
+      "quote": "trabajaremos para acordar una nueva forma de negociación de estas herramientas, de igual a igual, transparente y justa",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16:~:text=trabajaremos%20para%20acordar%20una,igual%2C%20transparente%20y%20justa"
+    },
+    "programa:bildu-territorial-6": {
+      "type": "program",
+      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 16",
+      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16",
+      "quote": "defenderemos nuestro autogobierno y todas sus capacidades de cualquier invasión o intento de recentralización de nuestros instrumentos propios.",
+      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16:~:text=defenderemos%20nuestro%20autogobierno%20y,de%20nuestros%20instrumentos%20propios."
+    },
+    "programa:bng-territorial-1": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 10",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=10",
+      "quote": "a Galiza poida asumir a soberanía por medio dun proceso constituínte propio na perspectiva de creación dun estado galego soberano, a República da Galiza",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=10:~:text=a%20Galiza%20poida%20asumir,a%20Rep%C3%BAblica%20da%20Galiza"
+    },
+    "programa:bng-territorial-2": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 11",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11",
+      "quote": "Un novo modelo de financiamento baseado no concerto económico e na bilateralidade co Estado.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11:~:text=Un%20novo%20modelo%20de,na%20bilateralidade%20co%20Estado."
+    },
+    "programa:bng-territorial-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 11",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11",
+      "quote": "traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito, para o que será despregado o corpo da Policía Galega.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11:~:text=traspaso%20das%20competencias%20en,corpo%20da%20Polic%C3%ADa%20Galega."
+    },
+    "programa:bng-territorial-4": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 12",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=12",
+      "quote": "Traspaso AP-9 (Ferrol-A Coruña-Vigo) e AP53 (Santiago-Lalín) e nacionalización destas infraestruturas",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=12:~:text=Traspaso%20AP%2D9%20%28Ferrol%2DA%20Coru%C3%B1a%2DVigo%29,e%20nacionalizaci%C3%B3n%20destas%20infraestruturas"
+    },
+    "programa:bng-territorial-5": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 28",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28",
+      "quote": "posibilitaren a convocatoria de referendos vinculantes en asuntos de interese, incluído o dereito de autodeterminación",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28:~:text=posibilitaren%20a%20convocatoria%20de,o%20dereito%20de%20autodeterminaci%C3%B3n"
+    },
+    "programa:bng-territorial-6": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 30",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=30",
+      "quote": "Supresión das deputacións provinciais, co traspaso de competencias e funcións á Galiza e aos concellos",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=30:~:text=Supresi%C3%B3n%20das%20deputaci%C3%B3ns%20provinciais%2C,Galiza%20e%20aos%20concellos"
+    },
+    "programa:erc-territorial-1": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
+      "quote": "Negociar la convocatòria d’un referèndum d’autodeterminació a Catalunya amb acompanyament internacional.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12"
+    },
+    "programa:erc-territorial-10": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 111",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=111",
+      "quote": "Traspassar la titularitat, els recursos i la gestió dels aeroports i ports dels Països Catalans a la Generalitat de Catalunya, a la Generalitat Valenciana i al Govern de les Illes Balears.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=111:~:text=Traspassar%20la%20titularitat%2C%20els,de%20les%20Illes%20Balears."
+    },
+    "programa:erc-territorial-11": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 91",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=91",
+      "quote": "que superin el Salari Mínim estatal. Cal guanyar sobirania",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=91:~:text=que%20superin%20el%20Salari,estatal.%20Cal%20guanyar%20sobirania"
+    },
+    "programa:erc-territorial-2": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 16",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=16",
+      "quote": "Impuls d’una llei d’ Amnistia, per acabar amb tota la repressió política contra l’independentisme",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=16"
+    },
+    "programa:erc-territorial-3": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 65",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=65",
+      "quote": "Exigir un nou sistema de finançament que acabi amb l’arbitrarietat de l’actual sistema de finançament.",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=65"
+    },
+    "programa:erc-territorial-4": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 24",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=24",
+      "quote": "de les províncies amb el traspàs de la competència i els recursos de l’organització territorial a les autonomies",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=24:~:text=de%20les%20prov%C3%ADncies%20amb,territorial%20a%20les%20autonomies"
+    },
+    "programa:erc-territorial-6": {
+      "type": "program",
+      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 112",
+      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=112",
+      "quote": "Traspassar de forma integral el servei de Rodalies. Traspassant els recursos econòmics pertinents i transferir la titularitat de la infraestructura ferroviària",
+      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=112:~:text=Traspassar%20de%20forma%20integral,de%20la%20infraestructura%20ferrovi%C3%A0ria"
+    },
+    "programa:junts-territorial-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 24",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24",
+      "quote": "la resolució del conflicte amb Espanya passa per l’amnistia per a tots els represaliats i represaliades.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24:~:text=la%20resoluci%C3%B3%20del%20conflicte,els%20represaliats%20i%20represaliades."
+    },
+    "programa:junts-territorial-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 27",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=27",
+      "quote": "han d’arribar a reconèixer el dret d’autodeterminació de Catalunya i la seva voluntat d’esdevenir un estat",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=27"
+    },
+    "programa:junts-territorial-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 34",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=34",
+      "quote": "Aplicar el principi d’ordinalitat per tal d’invertir la injusta discriminació que el sistema de finançament atorga a Catalunya",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=34"
+    },
+    "programa:junts-territorial-5": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 57",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=57",
+      "quote": "La Generalitat ha de tenir la titularitat de tots els impostos suportats a Catalunya",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=57:~:text=La%20Generalitat%20ha%20de%20tenir%20la%20titularitat%20de%20tots%20els%20impostos%20suportats%20a%20Catalunya"
+    },
+    "programa:junts-territorial-9": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 130",
+      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=130",
+      "quote": "perquè Guàrdia Civil i Policia Nacional deixin d’exercir a Catalunya les competències que ara exerceixen, que seran assumides pels cossos de seguretat catalans.",
+      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=130:~:text=perqu%C3%A8%20Gu%C3%A0rdia%20Civil%20i,cossos%20de%20seguretat%20catalans."
+    },
+    "programa:pnv-territorial-1": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 6",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6",
+      "quote": "EAJ-PNV defenderá el reconocimiento nacional de Euskadi y la bilateralidad en relación con el Estado a través de un ejercicio compartido de la soberanía.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6:~:text=EAJ%2DPNV%20defender%C3%A1%20el%20reconocimiento,compartido%20de%20la%20soberan%C3%ADa."
+    },
+    "programa:pnv-territorial-11": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 50",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=50",
+      "quote": "insistiremos en las transferencias a Euskadi del conjunto de infraestructuras de transporte: puertos, aeropuertos y ferrocarriles",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=50:~:text=insistiremos%20en%20las%20transferencias,puertos%2C%20aeropuertos%20y%20ferrocarriles"
+    },
+    "programa:pnv-territorial-2": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 6",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6",
+      "quote": "EAJ-PNV se seguirá oponiendo frontalmente a la visión y tentación recentralizadora existente que pueda afectar a Euskadi.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6:~:text=EAJ%2DPNV%20se%20seguir%C3%A1%20oponiendo,pueda%20afectar%20a%20Euskadi."
+    },
+    "programa:pnv-territorial-3": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 5",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=5",
+      "quote": "seguiremos reclamando la/uni00A0transferencia del régimen económico de la Seguridad Social/uni00A0en cumplimiento del vigente Estatuto de Gernika",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=5:~:text=seguiremos%20reclamando%20la%2Funi00A0transferencia%20del,vigente%20Estatuto%20de%20Gernika"
+    },
+    "programa:pnv-territorial-4": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 6",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6",
+      "quote": "debiendo reconocerse, para iniciar el camino de su solución, el derecho de su ciudadanía a pronunciarse sobre su situación y, en su caso, incorporación al Territorio Histórico",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6:~:text=debiendo%20reconocerse%2C%20para%20iniciar,incorporaci%C3%B3n%20al%20Territorio%20Hist%C3%B3rico"
+    },
+    "programa:pnv-territorial-5": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 9",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9",
+      "quote": "la organización judicial culmine en Euskadi en el Tribunal Superior de Justicia del País Vasco",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9:~:text=la%20organizaci%C3%B3n%20judicial%20culmine,Justicia%20del%20Pa%C3%ADs%20Vasco"
+    },
+    "programa:pnv-territorial-6": {
+      "type": "program",
+      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 17",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17",
+      "quote": "EAJ-PNV defenderá modifi car la Ley de Estabilidad Presupuestaria y Sostenibilidad Financiera para aplicarla, atendiendo a la situación de partida de las fi nanzas públicas de las CC.AA.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17:~:text=EAJ%2DPNV%20defender%C3%A1%20modifi%20car,p%C3%BAblicas%20de%20las%20CC.AA."
+    },
+    "programa:pp-territorial-1": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 72",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=72",
+      "quote": "Recuperaremos el delito de sedición en el Có digo Penal, mejorando y actualizando su tipificación, para castigar las formas más graves de deslealtad constitucional.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=72:~:text=Recuperaremos%20el%20delito%20de,graves%20de%20deslealtad%20constitucional."
+    },
+    "programa:pp-territorial-3": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 79",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79",
+      "quote": "ACORDAREMOS UNA REFORMA DEL SISTEMA DE FINANCIACIÓN AUTONÓMICA que sustituya al vigente desde hace 15 años y lo negociaremos con todas las Comunidades Autónomas",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79:~:text=ACORDAREMOS%20UNA%20REFORMA%20DEL,todas%20las%20Comunidades%20Aut%C3%B3nomas"
+    },
+    "programa:pp-territorial-4": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 78",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=78",
+      "quote": "IMPULSAREMOS LA CONTINUIDAD Y FUNCIONAMIENTO DE LA CONFERENCIA DE PRESIDENTES institucionalizándola como cúspide de la cooperación",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=78:~:text=IMPULSAREMOS%20LA%20CONTINUIDAD%20Y,c%C3%BAspide%20de%20la%20cooperaci%C3%B3n"
+    },
+    "programa:pp-territorial-5": {
+      "type": "program",
+      "title": "Programa electoral del PP. Elecciones generales 2023, p. 79",
+      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79",
+      "quote": "DELIMITAREMOS CON MA YOR PRECISIÓN EL MARCO COMPETENCIAL de cada una de las administraciones, evitando los solapamientos innecesarios",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79:~:text=DELIMITAREMOS%20CON%20MA%20YOR,evitando%20los%20solapamientos%20innecesarios"
+    },
+    "programa:psoe-territorial-1": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 234",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=234",
+      "quote": "Impulsaremos la aprobación en el plazo máximo de un año de un nuevo sistema de financiación autonómica",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=234:~:text=Impulsaremos%20la%20aprobaci%C3%B3n%20en,sistema%20de%20financiaci%C3%B3n%20auton%C3%B3mica"
+    },
+    "programa:psoe-territorial-2": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 231",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231",
+      "quote": "Aprobaremos una Ley de Cohesión Territorial y fomento de la colaboración que permita poner en práctica las lecciones aprendidas durante la pandemia",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231:~:text=Aprobaremos%20una%20Ley%20de,aprendidas%20durante%20la%20pandemia"
+    },
+    "programa:psoe-territorial-3": {
+      "type": "program",
+      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 231",
+      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231",
+      "quote": "Reconoceremos a la Conferencia de Presidentes como el máximo órgano de cogobernanza política con el desarrollo del nuevo Reglamento",
+      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231:~:text=Reconoceremos%20a%20la%20Conferencia,desarrollo%20del%20nuevo%20Reglamento"
+    },
+    "programa:sumar-territorial-1": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 120",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=120",
+      "quote": "España es una realidad plurinacional, un país de países, en el que todas las naciones y comunidades políticas deben desarrollarse en un marco igualitario y solidario.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=120:~:text=Espa%C3%B1a%20es%20una%20realidad,marco%20igualitario%20y%20solidario."
+    },
+    "programa:sumar-territorial-2": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 121",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=121",
+      "quote": "acordando un nuevo modelo que incluya un suelo fiscal para prestar unos servicios públicos de calidad, ya que el actual está caducado desde 2014.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=121:~:text=acordando%20un%20nuevo%20modelo,est%C3%A1%20caducado%20desde%202014."
+    },
+    "programa:sumar-territorial-3": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 122",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=122",
+      "quote": "el nuevo pacto político entre Catalunya y el Estado debe pasar por las urnas.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=122:~:text=el%20nuevo%20pacto%20pol%C3%ADtico,pasar%20por%20las%20urnas."
+    },
+    "programa:sumar-territorial-6": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 16",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=16",
+      "quote": "En el impuesto sobre sucesiones y donaciones se establecerá un mínimo en el conjunto de España que las comunidades autónomas no podrán rebajar.",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=16:~:text=En%20el%20impuesto%20sobre,aut%C3%B3nomas%20no%20podr%C3%A1n%20rebajar."
+    },
+    "programa:sumar-territorial-7": {
+      "type": "program",
+      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 18",
+      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=18",
+      "quote": "la Conferencia de Presidentes y Presidentas debe ser convocada al menos una vez al año",
+      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=18:~:text=la%20Conferencia%20de%20Presidentes,una%20vez%20al%20a%C3%B1o"
+    },
+    "programa:vox-territorial-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 8",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8",
+      "quote": "proponemos la devolución inmediata al Estado de las competencias en Educación, Sa - nidad, Seguridad y Justicia.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8:~:text=proponemos%20la%20devoluci%C3%B3n%20inmediata,nidad%2C%20Seguridad%20y%20Justicia."
+    },
+    "programa:vox-territorial-10": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 78",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78",
+      "quote": "la gestión y recaudación de todos los tributos estatales, cedidos o no, se realizará por la AEAT",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78:~:text=la%20gesti%C3%B3n%20y%20recaudaci%C3%B3n,realizar%C3%A1%20por%20la%20AEAT"
+    },
+    "programa:vox-territorial-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 8",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8",
+      "quote": "Suprimiremos todos los privilegios legales y fiscales am - parados en supuestos “derechos históricos” que provocan",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8"
+    },
+    "programa:vox-territorial-5": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 10",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10",
+      "quote": "Supresión progresiva – mediante reducción de competen - cias y efectivos – de las policías autonómicas e incorpora - ción de sus miembros a los cuerpos nacionales.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10"
+    },
+    "programa:vox-territorial-6": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 16",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16",
+      "quote": "Reintroduciremos los delitos de referéndum ilegal, sedi - ción, traición y malversación de caudales públicos",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16:~:text=Reintroduciremos%20los%20delitos%20de,malversaci%C3%B3n%20de%20caudales%20p%C3%BAblicos"
+    },
+    "programa:vox-territorial-7": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 16",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16",
+      "quote": "Suspenderemos inmediatamente la autonomía de aque - llas comunidades cuyos gobiernos utilicen recursos e ins - trumentos del autogobierno regional para atentar contra la unidad de España.",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16:~:text=Suspenderemos%20inmediatamente%20la%20autonom%C3%ADa,la%20unidad%20de%20Espa%C3%B1a."
+    },
+    "programa:vox-territorial-8": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 16",
+      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16",
+      "quote": "Fin de las subvenciones públicas e ilegalización de los par - tidos, asociaciones u ONGs que persigan la destrucción de la unidad territorial",
+      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16:~:text=Fin%20de%20las%20subvenciones,de%20la%20unidad%20territorial"
+    }
+  },
+  "intro": {
+    "text": "El tema reúne el reparto de competencias entre el Estado y las comunidades, cómo decide el Estado sus inversiones territoriales, la ley de amnistía y el encaje de Cataluña, incluidas las consultas de autodeterminación. En el Congreso, PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron a favor de la amnistía, y PP y Vox, en contra; Vox también rechazó traspasar nuevas competencias a las comunidades que las pidan. En sus programas de 2023, ERC, Bildu y BNG proponen un referéndum acordado sobre la independencia, Sumar una votación solo para ratificar un nuevo acuerdo, y PP y Vox, tipificar como delito las consultas no autorizadas.",
+    "summary": "Preguntas sobre el modelo territorial: competencias autonómicas, inversiones del Estado, ley de amnistía, encaje de Cataluña y referendos."
+  },
+  "indexable": true,
+  "updated": "2026-10-25",
+  "hash": "18a75a3b0743abeb"
+}

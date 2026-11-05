@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Sumar, Bildu y ERC proponen modificar ya la ley con objetivos más estrictos (Sumar y Bildu con neutralidad en 2040; ERC con el 55% en 2030). El PSOE propone mantener la ley y revisar sus compromisos periódicamente al alza. Vox propone derogar la ley y abandonar el Acuerdo de París.
+
+id = "medio_ambiente-politica-climatica"
+tema = "medio_ambiente"
+texto = "¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?"
+contexto = "España cuenta con una ley de cambio climático y transición energética y es parte del Acuerdo de París. Los partidos proponen cosas distintas sobre esa ley: modificar sus objetivos de inmediato, revisarlos más adelante o suprimirla."
+propuestas = ["sumar-medio_ambiente-1", "bildu-medio_ambiente-1", "erc-medio_ambiente-1", "psoe-medio_ambiente-3", "vox-medio_ambiente-1", "vox-medio_ambiente-2"]
+
+[[respuestas]]
+id = "endurecer-ya"
+texto = "Modificar ahora la ley para fijar objetivos más exigentes en 2030 y la neutralidad climática en 2040."
+
+[[respuestas]]
+id = "revisar-periodicamente"
+texto = "Conservar los objetivos actuales de la ley y revisarlos más adelante a intervalos periódicos, solo al alza."
+
+[[respuestas]]
+id = "derogar-ley"
+texto = "Suprimir la ley y los objetivos que fija, y retirar a España del Acuerdo de París."

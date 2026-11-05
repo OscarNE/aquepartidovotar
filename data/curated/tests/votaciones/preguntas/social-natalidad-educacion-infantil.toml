@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox votó sí a la prestación universal por hijo, el PP se abstuvo y el resto votó no. La gratuidad de 0 a 3 años recibió el sí de PP y Vox, la abstención de Junts y Podemos y el no de PSOE, Sumar y el resto. Las ratios máximas recibieron el sí de PSOE, Sumar, Podemos, ERC, Bildu, PNV y BNG, la abstención de Junts y el no de PP y Vox.
+
+id = "social-natalidad-educacion-infantil"
+tema = "social"
+texto = "Si el Estado tuviera que elegir una sola medida para apoyar a las familias con hijos pequeños, ¿cuál debería ser?"
+contexto = "El Congreso votó tres tipos de medidas distintas: una prestación económica por hijo, la gratuidad de la educación infantil de 0 a 3 años y la fijación de ratios máximas de alumnos por aula en esa etapa."
+votaciones = ["leg15-s091-20250212-v004", "leg15-s130-20250910-v003", "leg15-s180-20260520-v006"]
+
+[[respuestas]]
+id = "prestacion-hijo"
+texto = "Una prestación económica universal por cada hijo a cargo."
+
+[[respuestas]]
+id = "gratuidad-0-3"
+texto = "La gratuidad de la educación infantil de 0 a 3 años."
+
+[[respuestas]]
+id = "ratios-0-3"
+texto = "Ratios máximas de alumnos por aula en la educación infantil de 0 a 3 años."

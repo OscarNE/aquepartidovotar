@@ -51,6 +51,8 @@ function validateQuiz() {
   requireUniqueIds(data.questions, 'question')
 
   const partyIds = new Set(data.parties.map((party) => party.id))
+  validateSources(partyIds)
+  const currentIds = validateCurrents()
 
   for (const question of data.questions) {
     if (!Array.isArray(question.answers) || question.answers.length < 2) {
@@ -76,6 +78,7 @@ function validateQuiz() {
       }
 
       if (answer.evidence !== undefined) validateEvidence(answer, partyIds)
+      if (currentIds) validateCurrentEffects(answer, currentIds)
     }
   }
 
@@ -103,13 +106,71 @@ function validateEvidence(answer, partyIds) {
     if (entry.confidence === 'documented' && entry.sources.length === 0) {
       fail(`${where} is documented but has no sources`)
     }
-    for (const source of entry.sources) {
-      if (!['vote', 'program', 'statement', 'other'].includes(source?.type)) {
-        fail(`${where} has a source with an unknown type`)
+    for (const id of entry.sources) {
+      if (!Object.hasOwn(data.sources, id)) fail(`${where} cites unknown source "${id}"`)
+    }
+  }
+}
+
+function validateSources(partyIds) {
+  if (!data.sources || typeof data.sources !== 'object' || Array.isArray(data.sources)) {
+    fail('sources must be an object keyed by source id')
+  }
+  for (const [id, source] of Object.entries(data.sources)) {
+    const where = `source "${id}"`
+    if (!['vote', 'program', 'principles', 'statement', 'other'].includes(source?.type)) {
+      fail(`${where} has an unknown type`)
+    }
+    if (typeof source.title !== 'string' || typeof source.url !== 'string') {
+      fail(`${where} has no title or url`)
+    }
+    for (const key of ['date', 'meaning', 'quote', 'quoteUrl']) {
+      if (source[key] !== undefined && typeof source[key] !== 'string') fail(`${where}: ${key} must be a string`)
+    }
+    if (source.quoteUrl !== undefined && source.quote === undefined) fail(`${where} has a quoteUrl without quote`)
+    if (source.votes !== undefined) {
+      if (source.type !== 'vote') fail(`${where}: only votes have votes`)
+      for (const [partyId, vote] of Object.entries(source.votes)) {
+        if (!partyIds.has(partyId)) fail(`${where} has a vote of unknown party "${partyId}"`)
+        if (!['yes', 'no', 'abstain'].includes(vote)) fail(`${where}: vote of "${partyId}" is not yes/no/abstain`)
       }
-      if (typeof source.title !== 'string' || typeof source.url !== 'string') {
-        fail(`${where} has a source without title or url`)
-      }
+    }
+  }
+}
+
+// Optional parallel profile: ideological currents, scored on the same answers.
+function validateCurrents() {
+  if (data.currents === undefined) return null
+  if (!Array.isArray(data.currents) || data.currents.length === 0) fail('currents must be a non-empty list')
+  requireUniqueIds(data.currents, 'current')
+  for (const current of data.currents) {
+    if (typeof current.name !== 'string' || typeof current.shortName !== 'string') {
+      fail(`current "${current.id}" needs name and shortName`)
+    }
+    if (typeof current.document?.title !== 'string' || typeof current.document?.url !== 'string') {
+      fail(`current "${current.id}" needs document.title and document.url`)
+    }
+  }
+  return new Set(data.currents.map((current) => current.id))
+}
+
+function validateCurrentEffects(answer, currentIds) {
+  const effects = answer.currentEffects
+  if (!effects || typeof effects !== 'object') fail(`answer "${answer.id}" must have currentEffects`)
+  for (const id of currentIds) {
+    const effect = effects[id]
+    if (!Number.isInteger(effect) || effect < data.scoring.minEffect || effect > data.scoring.maxEffect) {
+      fail(`answer "${answer.id}": currentEffects["${id}"] must be an integer in range`)
+    }
+  }
+  for (const [id, entry] of Object.entries(answer.currentEvidence ?? {})) {
+    const where = `currentEvidence["${id}"] in answer "${answer.id}"`
+    if (!currentIds.has(id)) fail(`${where} references an unknown current`)
+    if (!['explicit', 'deduced'].includes(entry?.level)) fail(`${where} must have level explicit or deduced`)
+    if (typeof entry.reasoning !== 'string') fail(`${where} must have reasoning`)
+    if (!Array.isArray(entry.sources) || entry.sources.length === 0) fail(`${where} needs sources`)
+    for (const sid of entry.sources) {
+      if (!Object.hasOwn(data.sources, sid)) fail(`${where} cites unknown source "${sid}"`)
     }
   }
 }

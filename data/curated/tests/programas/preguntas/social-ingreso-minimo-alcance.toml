@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Sumar y Bildu proponen ampliar el IMV a más personas y subir las cuantías; el PP quiere condicionarlo a itinerarios de inserción laboral; Vox plantea prioridad nacional en las ayudas sociales; el PSOE propone consolidarlo e integrar en torno a él otras prestaciones no contributivas.
+
+id = "social-ingreso-minimo-alcance"
+tema = "social"
+texto = "¿Cuál debería ser el cambio principal en el ingreso mínimo vital respecto a quién puede recibirlo y con qué condiciones?"
+contexto = "El ingreso mínimo vital es una prestación estatal para hogares con rentas bajas. Las propuestas sobre él difieren en a quién se dirige, qué se exige para cobrarlo y cuánto gasto público supone."
+propuestas = ["sumar-social-1", "bildu-social-1", "pp-social-1", "vox-social-6", "psoe-social-2", "psoe-social-5"]
+
+[[respuestas]]
+id = "ampliar"
+texto = "Ampliar el número de beneficiarios y subir las cuantías, con requisitos más sencillos."
+
+[[respuestas]]
+id = "condicionar"
+texto = "Mantener el acceso actual, pero exigir participar en itinerarios de inserción laboral para cobrarlo."
+
+[[respuestas]]
+id = "prioridad-nacional"
+texto = "Mantener la prestación, pero dar prioridad a los ciudadanos españoles en el acceso a las ayudas."
+
+[[respuestas]]
+id = "consolidar"
+texto = "Mantener su alcance actual, consolidándolo e integrando en él otras prestaciones no contributivas."

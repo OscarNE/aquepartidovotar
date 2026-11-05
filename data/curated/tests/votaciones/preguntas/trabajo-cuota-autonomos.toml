@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 7ec824375b5ac2c4) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox vota sí a eximir de cuota a los autónomos con ingresos bajo el salario mínimo y el PP se abstiene, mientras PSOE, Sumar, Podemos, ERC, Bildu, BNG, Junts y PNV votan no. En las medidas fiscales para autónomos votan sí PP, Vox, Junts, PNV, ERC y BNG (Bildu se abstiene) y no PSOE, Sumar y Podemos.
+
+id = "trabajo-cuota-autonomos"
+tema = "trabajo"
+texto = "Si los ingresos netos de un autónomo no llegan al salario mínimo, ¿cómo debería tratarse su situación respecto a la Seguridad Social y los impuestos?"
+contexto = "En el Congreso se han votado propuestas sobre la carga que soportan los autónomos: una pedía eliminar la cuota para quienes ingresan menos que el salario mínimo y otra, medidas fiscales como deducciones o devolución trimestral del IVA."
+votaciones = ["leg15-s049-20240620-v011", "leg15-s146-20251113-v061", "leg15-s169-20260326-v040"]
+
+[[respuestas]]
+id = "exonerar"
+texto = "Eximirlos de la cuota mientras sus ingresos netos estén por debajo del salario mínimo."
+
+[[respuestas]]
+id = "cuota-con-rebaja-fiscal"
+texto = "Mantener su cuota y aliviar su carga con medidas fiscales, como deducciones o devolución del IVA."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener su cuota y las medidas actuales, sin eximirlos ni añadir nuevas rebajas fiscales."

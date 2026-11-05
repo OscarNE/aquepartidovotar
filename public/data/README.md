@@ -49,36 +49,102 @@ Besides the shape above, each file has:
   The order already spreads topics evenly, so do not reorder or shuffle before
   cutting. A draft may have fewer than 50.
 
+> **Pending in the pipeline:** the web now offers 20 or 50 questions
+> (`QUIZ_LENGTHS` in `webpage/Quiz.tsx`), not 10, 30 or 50. Twenty is exactly one
+> question per topic: the selection's first round over the 20 topics. Still to
+> align: `NIVELES` in `pipeline/src/aqpv/release.py` (and the 10/30/50 it feeds into
+> `levels` and `level` in these files) and the lengths in
+> [`docs/data-architecture.md`](../../docs/data-architecture.md). Meanwhile the UI
+> ignores `level` and cuts by position, so nothing breaks.
+
 ## Optional evidence
 
 An answer may carry an `evidence` object, keyed like `effects`, saying why each
-party scores as it does:
+party scores as it does. It cites sources by id; each source is described once, in
+the top-level `sources` object (a vote backs many answers and parties):
 
 ```json
 "evidence": {
-  "party-a": {
-    "confidence": "documented",
-    "sources": [
-      {
-        "type": "vote",
-        "title": "Ley de vivienda",
-        "url": "https://www.congreso.es/...json",
-        "date": "2024-01-02",
-        "vote": "yes"
-      }
-    ]
+  "party-a": { "confidence": "documented", "sources": ["congreso:leg15-s093-20250219-v016"] }
+}
+…
+"sources": {
+  "congreso:leg15-s093-20250219-v016": {
+    "type": "vote",
+    "title": "Moción … sobre vivienda. — Punto 6.",
+    "url": "https://www.congreso.es/…_iniciativas_id=173/000078",
+    "date": "2025-02-19",
+    "meaning": "Votar sí significa apoyar … el desalojo en 24 a 48 horas.",
+    "quote": "6. Luchar contra la ocupación ilegal de viviendas … en un plazo de 24-48 horas.",
+    "quoteUrl": "https://www.congreso.es/…/BOCG-15-D-291.PDF#page=15:~:text=…",
+    "votes": { "party-a": "yes", "party-b": "no" }
+  },
+  "programa:pp-territorial-5": {
+    "type": "program",
+    "title": "Programa electoral del PP. Elecciones generales 2023, p. 79",
+    "url": "https://…/programa.pdf#page=79",
+    "quote": "Delimitaremos con mayor precisión el marco competencial…"
   }
 }
 ```
 
 - `confidence`: `documented` (needs at least one source) or `estimated` (no explicit
-  source; the UI should say so).
-- `sources[].type`: `vote`, `program`, `statement` or `other`; `title` and `url` are
-  required, `date`, `vote` (`yes`/`no`/`abstain`) and `quote` optional. A `program`
-  source links to the manifesto PDF at the page (`#page=N`) and carries the literal
-  `quote`, in the manifesto's language (Catalan for ERC and Junts, Galician for BNG).
+  source; the UI should say so). `sources`: ids of `sources`.
+- Every source has `type` (`vote`, `program`, `statement` or `other`), `title` and
+  `url`; `date` is optional.
+- A `vote` source has `votes` (how each party of the test voted: `yes`, `no` or
+  `abstain`; a party without a majority position is missing) and usually `meaning`
+  (one plain sentence on what voting yes meant). `url` is the initiative's page on
+  congreso.es when known, otherwise the vote's open-data JSON.
+- `quote` is literal text of the original. For a vote it is what was voted, from the
+  Boletín Oficial de las Cortes Generales; " […] " marks omitted parts. Without a
+  `quote`, `meaning` is an interpretation (from the vote's title, or because the
+  voted text is not in the bulletin): say so in the UI.
+- `quoteUrl` opens the bulletin PDF at the quote's page. In Chrome it also
+  highlights the quote; other browsers just open the page, so promise the page
+  ("ver en el original, p. 15"), not the highlight.
+- A `program` source links to the manifesto PDF at the page (`#page=N`) and carries
+  the literal `quote`, in the manifesto's language (Catalan for ERC and Junts,
+  Galician for BNG), and a `quoteUrl` like a vote's.
 
-The validator checks this shape when present; the UI does not use it yet.
+The validator checks this shape; only the development debug view uses it so far.
+
+## Optional ideological profile
+
+Besides the parties, a test may score **ideological currents** on the same answers: each
+current is a transnational organization, and its effects come from its own declaration
+of principles (how it describes itself; see `docs/data-architecture.md`). The questions
+were not written from those texts, so a current takes no position on most of them.
+
+```json
+"currents": [
+  { "id": "ialp", "name": "International Alliance of Libertarian Parties", "shortName": "IALP",
+    "document": { "title": "Declaration of Principles (2026)", "url": "https://ialp.net/" } }
+],
+…
+"answers": [{
+  "id": "…", "label": "…", "effects": { … },
+  "currentEffects": { "ialp": -2, "gg": 0, … },
+  "currentEvidence": {
+    "ialp": { "level": "deduced", "sources": ["corriente:ialp:p1:ab12cd34"],
+              "reasoning": "Expulsar aplica fronteras que el texto rechaza." }
+  }
+}]
+```
+
+- `currentEffects` has every current (0 where its text says nothing), so the interval
+  per question is always computable. Use the same two metrics as for parties
+  (alignment and coverage, below); a current covers a question when its effects for
+  that question's answers are not all equal.
+- `currentEvidence` only for the cells with a position. `level`: `explicit` (the
+  declaration deals with the question) or `deduced` (the question is an evident
+  particular case of one of its general principles; `reasoning` explains the step, and
+  both coders reached it independently). Show the level.
+- Their sources are `principles` sources in `sources`: `quote` in the declaration's
+  language and `quoteUrl` to it (PDF page or web page, highlighted where supported).
+- Show every current with at least one covered answer, sorted by alignment, but put
+  those based on few answers at the end with a note that the figure rests on few
+  questions. With a 10-question test most currents will have 0–3.
 
 ## Pending in the UI
 
@@ -93,7 +159,71 @@ Things the data now provides that the interface does not use yet:
    entries should be visibly marked as such.
 3. **Version and date.** `metadata.version` identifies the frozen dataset; show it
    next to the results so a shared result can be traced to its data.
-4. **Size.** `quiz-votaciones.json` is ~2.3 MB (70 KB gzipped): the same votes
-   are repeated as evidence ~2,000 times. If that becomes a problem, the pipeline can
-   emit a top-level dictionary of sources and reference them by id from `evidence`;
-   that is a format change, so agree on it first.
+4. **Two metrics per party instead of one.** Today the result normalizes each raw
+   total against the theoretical extremes (`minEffect`/`maxEffect` times the number
+   of questions), which penalizes a party that takes no position on many questions.
+   Over the questions the visitor answered, compute for each party:
+   - **Alignment** = `(S − Smin) / (Smax − Smin)`, where `S` is the sum of the
+     party's effects for the chosen answers and `Smin`/`Smax` are the sums, question
+     by question, of the party's lowest and highest effect among that question's
+     answers. Questions where all answers have the same effect for the party add
+     nothing. If `Smax = Smin` the party has no data for these answers: show that,
+     not 50 %.
+   - **Coverage** = share of the answered questions where the party's effects are not
+     all equal ("based on 12 of your 30 answers").
+
+## Topic pages
+
+With both tests, `aqpv release` also writes what the site needs to render one page
+per topic from a single template. JSON Schemas: `pipeline/schemas/`
+(`elecciones`, `temas`, `tema`); the pipeline validates against them before writing.
+Every file carries `format: 1`.
+
+- `elecciones.json`: `{ format, current, elections: [{ id, name, date }] }`, newest
+  first. `current` is served at `/temas/<topic>`; every election (current included) at
+  `/<election>/temas/<topic>`, whose canonical is `/temas/<topic>` while it is current.
+  A past election's folder is never rewritten: it is its archive.
+- `<election>/temas.json`: the index. `parties` (in display order), `tests` (title and
+  description of each) and `topics`: `{ id, name, description, questions: { <test>: n },
+  page, indexable, updated, intro }`. `page: false` means the topic has no questions and
+  no file.
+- `<election>/temas/<topic>.json`: one page.
+
+```json
+{
+  "format": 1,
+  "election": { "id": "generales-2026", "name": "…", "date": "2026-11-29" },
+  "topic": { "id": "vivienda", "name": "Vivienda", "description": "Alquiler, precios, …" },
+  "parties": [{ "id": "pp", "name": "Partido Popular", "shortName": "PP", "color": "#1D84CE" }],
+  "tests": {
+    "votaciones": {
+      "title": "…", "description": "…", "parties": ["pp", "psoe", "…"],
+      "questions": [{
+        "id": "…", "level": 10, "prompt": "…", "context": "…",
+        "answers": [{ "id": "…", "label": "…", "positions": {
+          "pp": { "effect": 2, "confidence": "documented", "sources": ["congreso:…"] },
+          "bng": { "effect": 0, "confidence": "not_stated", "sources": [] }
+        } }]
+      }]
+    },
+    "programas": { "…": "same shape; questions may be []" }
+  },
+  "sources": { "congreso:…": { "type": "vote", "title": "…", "url": "…" } },
+  "intro": { "text": "One paragraph, 50–110 words.", "summary": "80–160 chars, for the meta description." },
+  "indexable": false,
+  "updated": "2026-10-25",
+  "hash": "00148efb4c9c5849"
+}
+```
+
+Guarantees the template can rely on:
+
+- Every answer has a position for every party of its test (`tests.<test>.parties`), in
+  the order of `parties`; `not_stated` when unknown. A party missing from a test (Podemos
+  in `programas`) is in `parties` but not in that test's `parties`.
+- Both tests are always present; a test with nothing on the topic has `questions: []`.
+- Questions keep the tests' order; `sources` holds only what the page cites, already
+  resolved (same shape as in the quiz files).
+- `intro` is optional: it is there only if it was written for the current content.
+- `indexable: false` → `noindex` and out of the sitemap. `updated` changes only when the
+  page's content does: use it for `lastmod` and "updated on".
