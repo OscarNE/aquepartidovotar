@@ -10,7 +10,7 @@ import { PartyName, fitPartyNames } from './PartyName'
 import { ResultReview, UNSURE } from './ResultReview'
 import { GIFT_EMPTY_MS, GIFT_OPEN_MS, GIFT_SWELL, ResultWall, type GiftSquare } from './ResultWall'
 import { RollingCubes } from './RollingCubes'
-import { ShareResult } from './ShareResult'
+import { namesList, ShareResult, winnersOf } from './ShareResult'
 import { SwapCoach } from './SwapCoach'
 import { useContextSheet } from './useContextSheet'
 import QUIZ_LEVELS from 'virtual:quiz-levels'
@@ -150,7 +150,9 @@ function calculateResults(data: QuizData, questions: Question[], answers: Answer
     Math.abs(data.scoring.maxEffect),
   )
 
-  return data.parties
+  // Shuffled first: on a tie the sort keeps this order, so none comes ahead by coming first
+  // in the file.
+  return shuffled(data.parties
     .map((party) => {
       const rawScore = questions.reduce((total, question) => {
         const answer = question.answers.find((item) => item.id === answers[question.id])
@@ -161,7 +163,7 @@ function calculateResults(data: QuizData, questions: Question[], answers: Answer
         : Math.round(((rawScore + maximum) / (maximum * 2)) * 100)
 
       return { ...party, rawScore, similarity }
-    })
+    }))
     .sort((a, b) => b.rawScore - a.rawScore)
 }
 
@@ -612,9 +614,12 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
     // it (they add to it).
     const agreed = best ? questions.filter((item) => (item.answers.find((answer) => answer.id === answers[item.id])?.effects[best.id] ?? 0) > 0).length : 0
     const counted = countedAnswers(questions, answers)
-    const standing = counted === 1
-      ? `${agreed ? 'Coincides' : 'No coincides'} en tu única respuesta`
-      : `Coincides en ${agreed} de tus ${counted} respuestas`
+    const winners = winnersOf(results)
+    const standing = winners.length > 1
+      ? `Empate: coincides lo mismo con los ${['dos', 'tres', 'cuatro'][winners.length - 2] ?? winners.length}`
+      : counted === 1
+        ? `${agreed ? 'Coincides' : 'No coincides'} en tu única respuesta`
+        : `Coincides en ${agreed} de tus ${counted} respuestas`
 
     // The result, in the site's language: the closest party as the headline, then the
     // ranking, each party with its colour, bar and score on its own line; the bars grow
@@ -638,8 +643,12 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
         <p className="quiz-result-eyebrow" data-fit><span>{test === 'programas' ? 'Según sus programas electorales' : 'Según las votaciones del Congreso'}</span></p>
         <div className="quiz-result-head">
           <h1 id="quiz-result-title">
-            <i className="quiz-result-swatch" style={{ backgroundColor: best?.color }} aria-hidden="true" />
-            {best && <PartyName party={best} />}
+            {winners.map((party) => (
+              <span className="quiz-result-winner" key={party.id}>
+                <i className="quiz-result-swatch" style={{ backgroundColor: party.color }} aria-hidden="true" />
+                <PartyName party={party} />
+              </span>
+            ))}
           </h1>
           <p className="quiz-result-score"><strong>{best?.similarity}</strong><span>/100</span></p>
         </div>
@@ -681,7 +690,7 @@ export function QuizExperience({ test, length, only, onExit, notice, header, res
           type="button"
           onClick={() => document.getElementById('quiz-review-title')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}
         >
-          ¿Por qué te ha salido {best?.shortName}?<Arrow />
+          ¿Por qué te {winners.length > 1 ? 'han' : 'ha'} salido {namesList(winners.map((party) => party.shortName))}?<Arrow />
         </button>
         </div>
         {/* Why: each answer, what it added to each party and the original behind it. */}

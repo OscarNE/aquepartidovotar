@@ -17,6 +17,9 @@
   font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 8vw, 48px); line-height: 1.08; letter-spacing: -.03em;
 }
 /* The party's colour opens the name, on its first line. */
+/* On a tie, each with its colour, kept whole, side by side, wrapping from the left edge. */
+.quiz-result-head h1:has(.quiz-result-winner + .quiz-result-winner) { display: flex; flex-wrap: wrap; column-gap: .5em; }
+.quiz-result-winner { white-space: nowrap; }
 .quiz-result-head .quiz-result-swatch { display: inline-block; width: .62em; height: .62em; margin-right: .28em; border-radius: 6px; vertical-align: -.02em; transform-origin: 50% 100%; }
 /* The winner's square hops twice, with a little squash on landing, and then stays still:
    hopping on and on it read as a notification asking for attention (Antón). */

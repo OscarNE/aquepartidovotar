@@ -33,16 +33,17 @@ export const ResultReview = memo(function ResultReview({ questions, answers, par
   children?: ReactNode
 }) {
   const [query, setQuery] = useState('')
-  // One colour per answer, in the test's order: the party it added most to (none if it
+  // One colour per answer, in the test's order: the party it added most to, one at random
+  // if it added as much to several, not the first in the ranking every time (none if it
   // added to nobody: one cube fewer). The dice (AnswerDice).
   const answerColors = useMemo(() => {
     const picks: Party[] = []
     for (const question of questions) {
       const effects = question.answers.find((answer) => answer.id === answers[question.id])?.effects
       if (!effects) continue
-      let best: Party | undefined
-      for (const party of parties) if ((effects[party.id] ?? 0) > 0 && (!best || effects[party.id] > effects[best.id])) best = party
-      if (best) picks.push(best)
+      const most = Math.max(...parties.map((party) => effects[party.id] ?? 0))
+      const best = parties.filter((party) => (effects[party.id] ?? 0) === most)
+      if (most > 0) picks.push(best[Math.floor(Math.random() * best.length)])
     }
     return picks.map((party) => party.color)
   }, [questions, answers, parties])

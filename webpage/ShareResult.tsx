@@ -1,6 +1,11 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 
-type Ranked = { id: string, name: string, shortName: string, color: string, similarity: number }
+type Ranked = { id: string, name: string, shortName: string, color: string, similarity: number, rawScore: number }
+
+// Who comes first: more than one on a tie (the same points), none put ahead of the others.
+export const winnersOf = <Party extends { rawScore: number }>(results: Party[]) =>
+  results.filter((party) => party.rawScore === results[0].rawScore)
+export const namesList = (names: string[]) => new Intl.ListFormat('es').format(names)
 
 // Sharing the result. Everything is made here, in the browser: the text, the picture
 // (a card with the brand, so a screenshot is never needed) and the links. The link
@@ -9,8 +14,11 @@ type Ranked = { id: string, name: string, shortName: string, color: string, simi
 const SITE = 'https://aquepartidovotar.es'
 const TEST_URL = `${SITE}/test/`
 
-function shareText(best: Ranked) {
-  return `Mi partido más afín en el test de Vota Mejor: ${best.name} (${best.similarity}/100). ¿Y el tuyo?`
+function shareText(winners: Ranked[]) {
+  const score = `(${winners[0].similarity}/100). ¿Y el tuyo?`
+  return winners.length > 1
+    ? `Mis partidos más afines en el test de Vota Mejor: ${namesList(winners.map((party) => party.name))} ${score}`
+    : `Mi partido más afín en el test de Vota Mejor: ${winners[0].name} ${score}`
 }
 
 // The card: 1080 × 1350 (4:5, fits feeds and stories), white, the site's type.
@@ -38,20 +46,28 @@ async function drawCard(results: Ranked[], testTitle: string): Promise<Blob | nu
   ctx.fillText('Vota Mejor', pad + 92, 126)
 
   const best = results[0]
+  const winners = winnersOf(results)
   ctx.textBaseline = 'alphabetic'
   ctx.fillStyle = '#626262'
   ctx.font = `700 30px ${sans}`
-  ctx.fillText('MI COINCIDENCIA MÁS CERCANA', pad, 300)
+  ctx.fillText(winners.length > 1 ? 'MIS COINCIDENCIAS MÁS CERCANAS' : 'MI COINCIDENCIA MÁS CERCANA', pad, 300)
 
-  // The winner: its colour, its initials (as everyone knows it) and score.
+  // The winner (all, on a tie): its colour, its initials (as everyone knows it) and score.
+  // Smaller together if they would run into the score.
   ctx.font = `700 92px ${serif}`
-  const name = best.shortName
-  ctx.fillStyle = best.color
-  ctx.beginPath()
-  ctx.roundRect(pad, 352, 62, 62, 14)
-  ctx.fill()
-  ctx.fillStyle = '#000'
-  ctx.fillText(name, pad + 90, 412)
+  const wide = winners.reduce((total, party) => total + 90 + ctx.measureText(party.shortName).width + 36, -36)
+  const k = Math.min(1, 590 / wide)
+  ctx.font = `700 ${92 * k}px ${serif}`
+  let x = pad
+  for (const party of winners) {
+    ctx.fillStyle = party.color
+    ctx.beginPath()
+    ctx.roundRect(x, 412 - 60 * k, 62 * k, 62 * k, 14 * k)
+    ctx.fill()
+    ctx.fillStyle = '#000'
+    ctx.fillText(party.shortName, x + 90 * k, 412)
+    x += (90 + 36) * k + ctx.measureText(party.shortName).width
+  }
   ctx.textAlign = 'right'
   ctx.font = `700 34px ${sans}`
   const outOf = ctx.measureText('/100').width
@@ -121,7 +137,7 @@ export function ShareResult({ results, testTitle, children }: { results: Ranked[
   }, [note])
   if (!best) return null
 
-  const text = shareText(best)
+  const text = shareText(winnersOf(results))
   const copy = async (what: string, done: string) => {
     try {
       await navigator.clipboard.writeText(what)
