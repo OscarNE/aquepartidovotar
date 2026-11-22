@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -891,12 +897,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -905,39 +912,258 @@
       ],
       "questions": [
         {
-          "id": "educacion-competencias-curriculo",
+          "id": "educacion-lengua-vehicular",
           "level": 20,
-          "prompt": "¿Cómo debería repartirse entre el Estado y las comunidades autónomas la decisión sobre los contenidos y el modelo educativo?",
-          "context": "Hoy las competencias en educación se reparten entre el Estado y las comunidades autónomas, y algunas comunidades tienen lengua propia además del castellano.",
+          "prompt": "¿En qué lengua o lenguas debería impartirse la enseñanza en las comunidades que tienen lengua cooficial además del castellano?",
+          "context": "En varias comunidades hay una lengua cooficial además del castellano. Los programas difieren sobre qué lengua o lenguas deben usarse para enseñar en la escuela.",
           "answers": [
             {
-              "id": "estado-todo",
-              "label": "El Estado debería recuperar las competencias y fijar una única ley y unos mismos contenidos para todo el país",
+              "id": "castellano-garantizado",
+              "label": "El castellano debe garantizarse como lengua de enseñanza en todas las etapas y en todo el territorio.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-educacion-11"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-educacion-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-educacion-3",
+                    "programa:erc-educacion-4"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-educacion-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-educacion-1",
+                    "programa:pnv-educacion-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-educacion-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "lengua-propia-vehicular",
+              "label": "La lengua cooficial propia debe ser la lengua principal de enseñanza en las escuelas de su territorio.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-educacion-11"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-educacion-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-educacion-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-educacion-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-educacion-1",
+                    "programa:pnv-educacion-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-educacion-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "varias-lenguas",
+              "label": "La enseñanza debe impartirse en varias lenguas, castellano y cooficial entre ellas, sin una única lengua principal.",
               "positions": {
                 "pp": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pp-educacion-4",
-                    "programa:pp-educacion-5"
+                    "programa:pp-educacion-11"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-educacion-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-educacion-3"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-educacion-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-educacion-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "educacion-competencias-curriculo",
+          "level": 50,
+          "prompt": "¿Quién debe tener la última palabra sobre el currículo, las evaluaciones y el acceso a la universidad?",
+          "context": "Hoy las comunidades autónomas gestionan la educación. Unificar criterios da igualdad entre territorios; descentralizar permite adaptarlos a cada realidad.",
+          "answers": [
+            {
+              "id": "unificar-estado",
+              "label": "El Estado, con currículo, evaluaciones y prueba de acceso a la universidad comunes.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-educacion-11",
+                    "programa:pp-educacion-9"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-educacion-4"
+                    "programa:psoe-educacion-6"
                   ]
                 },
                 "vox": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-educacion-1",
-                    "programa:vox-educacion-2"
+                    "programa:vox-educacion-1"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-educacion-1"
+                  ]
+                },
+                "podemos": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
@@ -946,30 +1172,30 @@
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-educacion-2"
+                    "programa:erc-educacion-4",
+                    "programa:erc-educacion-8"
                   ]
                 },
                 "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-educacion-1",
-                    "programa:junts-educacion-4"
-                  ]
-                },
-                "bildu": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-educacion-1"
+                    "programa:junts-educacion-1",
+                    "programa:junts-educacion-4",
+                    "programa:junts-educacion-7"
                   ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "pnv": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:pnv-educacion-1",
-                    "programa:pnv-educacion-2"
+                    "programa:pnv-educacion-4"
                   ]
                 },
                 "bng": {
@@ -977,174 +1203,116 @@
                   "confidence": "documented",
                   "sources": [
                     "programa:bng-educacion-5",
-                    "programa:bng-educacion-6"
+                    "programa:bng-educacion-7"
                   ]
                 }
               }
             },
             {
-              "id": "estado-comun",
-              "label": "El Estado debería fijar contenidos y evaluaciones comunes, y las comunidades limitarse a gestionar los centros",
+              "id": "mantener-reparto",
+              "label": "El reparto actual, con una prueba de acceso común pero con competencias autonómicas.",
               "positions": {
                 "pp": {
                   "effect": 1,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-educacion-4",
-                    "programa:pp-educacion-5"
+                    "programa:pp-educacion-10",
+                    "programa:pp-educacion-9"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-educacion-4"
-                  ]
+                  "sources": []
                 },
                 "vox": {
-                  "effect": 1,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-educacion-1",
-                    "programa:vox-educacion-3"
+                    "programa:vox-educacion-1"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
                 "erc": {
-                  "effect": -2,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-educacion-2"
+                    "programa:erc-educacion-4",
+                    "programa:erc-educacion-8"
                   ]
                 },
                 "junts": {
                   "effect": -1,
-                  "confidence": "estimated",
+                  "confidence": "documented",
                   "sources": [
-                    "programa:junts-educacion-1",
-                    "programa:junts-educacion-4"
+                    "programa:junts-educacion-4",
+                    "programa:junts-educacion-7"
                   ]
                 },
                 "bildu": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-educacion-1"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "pnv": {
-                  "effect": -2,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
                     "programa:pnv-educacion-1",
-                    "programa:pnv-educacion-2"
+                    "programa:pnv-educacion-4"
                   ]
                 },
                 "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-educacion-6"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "ccaa-adaptar",
-              "label": "Las comunidades deberían poder adaptar el currículo estatal a su realidad dentro del reparto competencial actual",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-educacion-4"
-                  ]
-                },
-                "vox": {
                   "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-educacion-2"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-educacion-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-educacion-1",
-                    "programa:junts-educacion-4"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-educacion-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-educacion-1"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-educacion-6"
+                    "programa:bng-educacion-5",
+                    "programa:bng-educacion-7"
                   ]
                 }
               }
             },
             {
-              "id": "ccaa-exclusivas",
-              "label": "Las comunidades con lengua propia deberían tener competencias exclusivas sobre su currículo y su modelo educativo",
+              "id": "mas-competencias",
+              "label": "Las comunidades, con más competencias propias, como leyes educativas y distrito universitario propios.",
               "positions": {
                 "pp": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pp-educacion-5"
+                    "programa:pp-educacion-11",
+                    "programa:pp-educacion-9"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:psoe-educacion-6"
+                  ]
                 },
                 "vox": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-educacion-1",
-                    "programa:vox-educacion-2",
-                    "programa:vox-educacion-4"
+                    "programa:vox-educacion-1"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
@@ -1153,31 +1321,31 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-educacion-1",
-                    "programa:erc-educacion-2"
+                    "programa:erc-educacion-4",
+                    "programa:erc-educacion-7",
+                    "programa:erc-educacion-8"
                   ]
                 },
                 "junts": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-educacion-1",
-                    "programa:junts-educacion-4"
-                  ]
-                },
-                "bildu": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-educacion-1"
+                    "programa:junts-educacion-4",
+                    "programa:junts-educacion-7"
                   ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "pnv": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
                     "programa:pnv-educacion-1",
-                    "programa:pnv-educacion-2"
+                    "programa:pnv-educacion-2",
+                    "programa:pnv-educacion-4"
                   ]
                 },
                 "bng": {
@@ -1185,7 +1353,7 @@
                   "confidence": "documented",
                   "sources": [
                     "programa:bng-educacion-5",
-                    "programa:bng-educacion-6"
+                    "programa:bng-educacion-7"
                   ]
                 }
               }
@@ -1193,174 +1361,62 @@
           ]
         },
         {
-          "id": "educacion-concertada-papel",
+          "id": "educacion-concertada-publica",
           "level": 50,
-          "prompt": "¿Qué papel debería tener la financiación pública de los centros concertados en el sistema educativo?",
-          "context": "Los centros concertados son de titularidad privada y reciben fondos públicos mediante conciertos con las administraciones educativas. Los partidos difieren en si esos conciertos deben suprimirse, limitarse, mantenerse o sustituirse por otras fórmulas de financiación.",
+          "prompt": "¿Qué papel deben tener los colegios concertados (privados con financiación pública) en el sistema educativo?",
+          "context": "Los conciertos son acuerdos por los que centros de titularidad privada reciben fondos públicos para ofrecer plazas sin cuota a las familias. Los programas difieren sobre cuánto debe financiarse la concertada y si debe convivir con la red pública.",
           "answers": [
             {
-              "id": "suprimir",
-              "label": "Suprimir gradualmente los conciertos, de modo que la financiación pública se dedique solo a centros públicos.",
+              "id": "reforzar-concertada",
+              "label": "Reforzar la concertada con conciertos más largos y módulos de financiación actualizados a su coste.",
               "positions": {
                 "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-educacion-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-educacion-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-educacion-5"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-educacion-2"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-educacion-2"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "complementaria",
-              "label": "Limitar los conciertos a lo necesario para completar la oferta pública y retirarlos a los centros que seleccionen al alumnado.",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-educacion-3"
+                    "programa:pp-educacion-2"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-educacion-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-educacion-5"
-                  ]
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-educacion-2"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
                   "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-educacion-2"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "mantener-actualizar",
-              "label": "Mantener los conciertos existentes y actualizar la financiación que reciben los centros concertados.",
-              "positions": {
-                "pp": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-educacion-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-educacion-3"
-                  ]
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:vox-educacion-5"
+                    "programa:vox-educacion-2"
                   ]
                 },
-                "sumar": {
-                  "effect": -1,
+                "frente-amplio": {
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-educacion-2"
+                    "programa:frente-amplio-educacion-2",
+                    "programa:frente-amplio-educacion-9"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-educacion-1"
                   ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:erc-educacion-3"
+                  ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-educacion-2"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
@@ -1375,93 +1431,22 @@
                 "bng": {
                   "effect": -2,
                   "confidence": "documented",
-                  "sources": [
-                    "programa:bng-educacion-2"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "cheque-eleccion",
-              "label": "Ampliar la elección de centro de las familias, con financiación pública vinculada al alumno, por ejemplo mediante cheque escolar.",
-              "positions": {
-                "pp": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-educacion-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-educacion-2",
-                    "programa:psoe-educacion-3"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-educacion-5"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-educacion-2",
-                    "programa:sumar-educacion-5"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "estimated",
                   "sources": [
                     "programa:bng-educacion-1",
                     "programa:bng-educacion-2"
                   ]
                 }
               }
-            }
-          ]
-        },
-        {
-          "id": "educacion-acceso-universidad",
-          "level": 50,
-          "prompt": "¿Quién debería establecer y organizar la prueba de acceso a la universidad?",
-          "context": "La prueba de acceso a la universidad se organiza actualmente en cada comunidad autónoma. Los programas de los partidos proponen mantener esa organización, unificarla o combinar ambas.",
-          "answers": [
+            },
             {
-              "id": "unica-estatal",
-              "label": "Una prueba única, con el mismo contenido y organización estatal en todo el territorio.",
+              "id": "mantener-ambas",
+              "label": "Mantener las dos redes con el reparto actual de fondos y plazas, sin cambios sustanciales.",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-educacion-5"
+                    "programa:pp-educacion-2"
                   ]
                 },
                 "psoe": {
@@ -1470,61 +1455,145 @@
                   "sources": []
                 },
                 "vox": {
-                  "effect": 2,
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-educacion-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-educacion-3"
+                    "programa:frente-amplio-educacion-2"
                   ]
                 },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-educacion-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-educacion-1"
-                  ]
-                },
-                "pnv": {
+                "podemos": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-educacion-2"
+                    "programa:podemos-educacion-1"
                   ]
                 },
-                "bng": {
+                "erc": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bng-educacion-6"
+                    "programa:erc-educacion-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-educacion-2",
+                    "programa:junts-educacion-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-educacion-1",
+                    "programa:bng-educacion-2"
                   ]
                 }
               }
             },
             {
-              "id": "comun-con-parte-autonomica",
-              "label": "Una prueba común en lo esencial, con una parte propia que fije cada comunidad.",
+              "id": "priorizar-publica",
+              "label": "Destinar los fondos públicos de forma prioritaria a la red pública y no ampliar la concertada.",
               "positions": {
                 "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-educacion-2"
+                  ]
+                },
+                "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pp-educacion-5"
+                    "programa:psoe-educacion-1",
+                    "programa:psoe-educacion-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-educacion-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-educacion-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-educacion-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-educacion-1",
+                    "programa:erc-educacion-3"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-educacion-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-educacion-1",
+                    "programa:bng-educacion-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "red-publica-unica",
+              "label": "Avanzar hacia una única red pública y suprimir progresivamente los conciertos.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-educacion-2"
                   ]
                 },
                 "psoe": {
@@ -1534,114 +1603,56 @@
                 },
                 "vox": {
                   "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-educacion-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-educacion-2",
-                    "programa:vox-educacion-3"
+                    "programa:frente-amplio-educacion-2",
+                    "programa:frente-amplio-educacion-9"
                   ]
                 },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-educacion-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-educacion-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-educacion-1",
-                    "programa:pnv-educacion-2"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-educacion-6"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "autonomica",
-              "label": "Una prueba que diseñe y organice cada comunidad con sus propias competencias.",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-educacion-5"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-educacion-2",
-                    "programa:vox-educacion-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-educacion-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-educacion-1"
-                  ]
-                },
-                "pnv": {
+                "podemos": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-educacion-1",
-                    "programa:pnv-educacion-2"
+                    "programa:podemos-educacion-1"
                   ]
                 },
-                "bng": {
+                "erc": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bng-educacion-6"
+                    "programa:erc-educacion-3"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-educacion-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-educacion-1",
+                    "programa:bng-educacion-2"
                   ]
                 }
               }
@@ -1816,180 +1827,222 @@
         "bng": "yes"
       }
     },
-    "programa:bildu-educacion-1": {
-      "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 15",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15",
-      "quote": "Blindar nuestros modelos educativos y curriculares y sus características lingüísticas, no permitiendo ningún tipo de intromisión ni cambio impuesto",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15:~:text=Blindar%20nuestros%20modelos%20educativos,intromisi%C3%B3n%20ni%20cambio%20impuesto"
-    },
     "programa:bng-educacion-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 32",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=32",
-      "quote": "Promover un modelo educativo fundamentado no dereito universal á educación de todos e todas as galegas de 0 a 18 anos e obrigatoria de 3 a 18 anos",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=32:~:text=Promover%20un%20modelo%20educativo,3%20a%2018%20anos"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 34",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=34",
+      "quote": "sustentado nunha única rede de ensino, a pública, con servizos complementarios, con libros de texto, material escolar e actividades extraescolares gratuítas",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=34:~:text=sustentado%20nunha%20%C3%BAnica%20rede,e%20actividades%20extraescolares%20gratu%C3%ADtas"
     },
     "programa:bng-educacion-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 33",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=33",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 35",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=35",
       "quote": "No camiño da supresión dos concertos en todos os niveis educativos, eliminación destes no ensino non-obrigatorio",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=33:~:text=No%20cami%C3%B1o%20da%20supresi%C3%B3n,destes%20no%20ensino%20non%2Dobrigatorio"
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=35:~:text=No%20cami%C3%B1o%20da%20supresi%C3%B3n,destes%20no%20ensino%20non%2Dobrigatorio"
     },
     "programa:bng-educacion-5": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 34",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=34",
-      "quote": "Transferir a competencia da xestión e da concesión de bolsas e axudas ao estudo universitario",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=34:~:text=Transferir%20a%20competencia%20da,axudas%20ao%20estudo%20universitario"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 34",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=34",
+      "quote": "que Galiza poida organizar e ordenar o sistema educativo mediante unha Lei galega de educación que regule o noso sistema educativo até o Bacharelato",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=34:~:text=que%20Galiza%20poida%20organizar,educativo%20at%C3%A9%20o%20Bacharelato"
     },
-    "programa:bng-educacion-6": {
+    "programa:bng-educacion-7": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 32",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=32",
-      "quote": "mediante unha Lei Galega de Educación que regule o noso sistema educativo até o Bacharelato, unha Lei Galega da Formación Profesional",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=32:~:text=mediante%20unha%20Lei%20Galega,Galega%20da%20Formaci%C3%B3n%20Profesional"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 36",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=36",
+      "quote": "Transferir a competencia da xestión e da concesión de bolsas e axudas ao estudo universitario",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=36:~:text=Transferir%20a%20competencia%20da,axudas%20ao%20estudo%20universitario"
     },
     "programa:erc-educacion-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 128",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=128",
-      "quote": "combatre l’ofensiva reaccionària i catalanòfoba de la dreta i l’extrema dreta a les escoles",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=128"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 11",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=11",
+      "quote": "Destinar el 6 % del PIB estatal a l’educació i posar fi a l’infrafinançament del sistema educatiu, assegurant els recursos necessaris per reforçar l’escola pública, reduir les ràtios i millorar les condicions salarials del professorat.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=11:~:text=Destinar%20el%206%20%25,condicions%20salarials%20del%20professorat."
     },
-    "programa:erc-educacion-2": {
+    "programa:erc-educacion-3": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 127",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=127",
-      "quote": "Demanar les competències exclusives en l’elaboració dels currículums de les etapes obligatòries i postobligatòries per a la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=127:~:text=Demanar%20les%20compet%C3%A8ncies%20exclusives,de%20les%20Illes%20Balears."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 10",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=10",
+      "quote": "Defensar un model d’escola pública, laica, gratuïta i de qualitat, amb el català com a llengua vehicular i d’acollida, com a eina de cohesió social, inclusió i igualtat d’oportunitats.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=10"
+    },
+    "programa:erc-educacion-4": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 11",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=11",
+      "quote": "Reclamar la plena sobirania de Catalunya per decidir, regular i gestionar el seu sistema educatiu, sense subordinació a les imposicions de l’Estat espanyol.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=11"
+    },
+    "programa:erc-educacion-7": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 45",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=45",
+      "quote": "Ampliar les competències de l’Agència per a la Qualitat del Sistema Universitari de Catalunya (AQU) perquè assumeixi la totalitat dels processos d’avaluació, certificació i acreditació",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=45"
+    },
+    "programa:erc-educacion-8": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 45",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=45",
+      "quote": "Eliminar el districte únic universitari. Cal que Catalunya pugui planificar l’accés a la universitat d’acord amb les necessitats del país.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=45:~:text=Eliminar%20el%20districte%20%C3%BAnic,les%20necessitats%20del%20pa%C3%ADs."
+    },
+    "programa:frente-amplio-educacion-1": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 31",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=31",
+      "quote": "Aprobaremos una Ley de Financiación Educativa que blinde legalmente un porcentaje mínimo de inversión estatal",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=31:~:text=Aprobaremos%20una%20Ley%20de,m%C3%ADnimo%20de%20inversi%C3%B3n%20estatal"
+    },
+    "programa:frente-amplio-educacion-2": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 31",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=31",
+      "quote": "El objetivo es que el 100 % de los fondos públicos vayan destinados a la educación pública.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=31:~:text=El%20objetivo%20es%20que,a%20la%20educaci%C3%B3n%20p%C3%BAblica."
+    },
+    "programa:frente-amplio-educacion-9": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 150",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=150",
+      "quote": "Eliminaremos cualquier tipo de concierto o subvención pública a escuelas que promuevan la segregación educativa por sexos",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=150:~:text=Eliminaremos%20cualquier%20tipo%20de,segregaci%C3%B3n%20educativa%20por%20sexos"
     },
     "programa:junts-educacion-1": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 113",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=113",
-      "quote": "Ens comprometem a defensar la immersió lingüística com a eina de cohesió social.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=113:~:text=Ens%20comprometem%20a%20defensar,eina%20de%20cohesi%C3%B3%20social."
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 19",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=19",
+      "quote": "L ’escola catalana, amb el català com a llengua vehicular , és una línia vermella: cap llei ni cap tribunal no ha de decidir com s’ensenya a les aules de Catalunya.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=19"
+    },
+    "programa:junts-educacion-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 54",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=54",
+      "quote": "Actualització dels mòduls de l’ensenyament concertat per tal d’adequar-los als costos reals.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=54"
     },
     "programa:junts-educacion-4": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 115",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=115",
-      "quote": "Exigir de nou al Govern de l'Estat el traspàs de la competència i els fons de les beques i ajuts a l'estudi",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=115"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 60",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=60",
+      "quote": "Aprovar la nostra Proposició de llei per crear un districte universitari propi a Catalunya i acabar amb el districte únic estatal, perquè les regles d’accés a les universitats catalanes es decideixin aquí.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=60:~:text=Aprovar%20la%20nostra%20Proposici%C3%B3,catalanes%20es%20decideixin%20aqu%C3%AD."
+    },
+    "programa:junts-educacion-7": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 53",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=53",
+      "quote": "I correspon al Parlament de Catalunya regular i acordar la naturalesa dels concerts.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=53:~:text=I%20correspon%20al%20Parlament,la%20naturalesa%20dels%20concerts."
     },
     "programa:pnv-educacion-1": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 48",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=48",
-      "quote": "un modelo que respeta/uni00A0que las CC.AA. podamos adecuar el perfi l de salida del/uni00A0alumnado/uni00A0a nuestra singularidad propia.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=48:~:text=un%20modelo%20que%20respeta%2Funi00A0que,del%2Funi00A0alumnado%2Funi00A0a%20nuestra%20singularidad%20propia."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 10",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10",
+      "quote": "Preservar las competencias educativas de Euskadi, evitando interferencias estatales en los ámbitos de decisión que corresponden a las instituciones vascas.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10:~:text=Preservar%20las%20competencias%20educativas,a%20las%20instituciones%20vascas."
     },
     "programa:pnv-educacion-2": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 48",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=48",
-      "quote": "Seguiremos incidiendo en que se respete nuestro modelo de EBAU, y que se tenga en cuenta la cultura de trabajo de nuestro propio profesorado",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=48:~:text=Seguiremos%20incidiendo%20en%20que,de%20nuestro%20propio%20profesorado"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 10",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10",
+      "quote": "Defender la capacidad normativa del Sistema Vasco de Becas, para mantener una política propia de apoyo al estudio adaptada a la realidad de Euskadi.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10:~:text=Defender%20la%20capacidad%20normativa,la%20realidad%20de%20Euskadi."
     },
-    "programa:pp-educacion-3": {
+    "programa:pnv-educacion-4": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 51",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=51",
-      "quote": "DEFENDEREMOS LA LIBERTAD DE LOS PADRES PARA ELEGIR EL CENTRO Y EL TIPO DE EDUCACIÓN que quieren para sus hijos: ya sean éstos centros públicos, privados o concertados",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=51:~:text=DEFENDEREMOS%20LA%20LIBERTAD%20DE,p%C3%BAblicos%2C%20privados%20o%20concertados"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 10",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10",
+      "quote": "Defender la capacidad de Euskadi para decidir sobre la gobernanza de sus universidades e impulsar su participación en proyectos universitarios europeos.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10:~:text=Defender%20la%20capacidad%20de,en%20proyectos%20universitarios%20europeos."
     },
-    "programa:pp-educacion-4": {
+    "programa:pnv-educacion-5": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 50",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=50",
-      "quote": "definiremos estándares nacionales de evaluación en el final de cada etapa que incentiven a alumnos, profesores y familias a realizar un esfuerzo",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=50:~:text=definiremos%20est%C3%A1ndares%20nacionales%20de,a%20realizar%20un%20esfuerzo"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 10",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10",
+      "quote": "Impulsar una educación inclusiva, plurilingüe e intercultural, que garantice los derechos de la infancia y la adolescencia y la igualdad de oportunidades.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=10:~:text=Impulsar%20una%20educaci%C3%B3n%20inclusiva%2C,la%20igualdad%20de%20oportunidades."
     },
-    "programa:pp-educacion-5": {
+    "programa:podemos-educacion-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 52",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=52",
-      "quote": "IMPLANTAREMOS UNA PRUEBA DE ACCESO A LA UNIVERSIDAD (EBAU) COMÚN para todo el territorio nacional",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=52:~:text=IMPLANTAREMOS%20UNA%20PRUEBA%20DE,todo%20el%20territorio%20nacional"
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 79",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=79",
+      "quote": "Avanzaremos hacia una única red educativa de gestión pública directa, poniendo fin progresivamente a la privatización de la ense - ñanza",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=79:~:text=Avanzaremos%20hacia%20una%20%C3%BAnica,la%20ense%20%2D%20%C3%B1anza"
     },
-    "programa:psoe-educacion-2": {
+    "programa:pp-educacion-10": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 103",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=103",
-      "quote": "universalizando la escolarización de 0 a 18 años, no mediante la obligatoriedad sino promoviendo de forma gradual una oferta suficiente de plazas públicas gratuitas",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=103:~:text=universalizando%20la%20escolarizaci%C3%B3n%20de,de%20plazas%20p%C3%BAblicas%20gratuitas"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 44",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=44",
+      "quote": "Acordaremos con las Comunidades Autónomas que el Estado financie la mitad del coste de cada plaza de cero a tres años",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=44:~:text=Acordaremos%20con%20las%20Comunidades%20Aut%C3%B3nomas%20que%20el%20Estado,de%20cada%20plaza%20de%20cero%20a%20tres%20a%C3%B1os"
     },
-    "programa:psoe-educacion-3": {
+    "programa:pp-educacion-11": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 107",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=107",
-      "quote": "Combatiremos la segregación escolar mediante la actualización de los módulos y de otros costes de funcionamiento de los centros concertados",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=107:~:text=Combatiremos%20la%20segregaci%C3%B3n%20escolar,de%20los%20centros%20concertados"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 32",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32",
+      "quote": "Garantizaremos el derecho constitucional de recibir enseñanza en castellano en todas las etapas del sistema educativo y en toda la Nación",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32:~:text=Garantizaremos%20el%20derecho%20constitucional,en%20toda%20la%20Naci%C3%B3n"
     },
-    "programa:psoe-educacion-4": {
+    "programa:pp-educacion-2": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 107",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=107",
-      "quote": "diseñaremos e implementaremos, en coordinación con las CCAA, la nueva carrera docente y aprobaremos el Estatuto del Docente",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=107:~:text=dise%C3%B1aremos%20e%20implementaremos%2C%20en,el%20Estatuto%20del%20Docente"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 51",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=51",
+      "quote": "Los conciertos durarán al menos seis años en todas las etapas, con módulos que cubran el coste real, para que la plaza concertada sea gratuita de verdad.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=51:~:text=Los%20conciertos%20durar%C3%A1n%20al,sea%20gratuita%20de%20verdad."
     },
-    "programa:sumar-educacion-2": {
+    "programa:pp-educacion-9": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 155",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=155",
-      "quote": "será necesario revisar la normativa de conciertos educativos para que la red concertada sea realmente subsidiaria de la pública",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=155:~:text=ser%C3%A1%20necesario%20revisar%20la,subsidiaria%20de%20la%20p%C3%BAblica"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 32",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32",
+      "quote": "IMPLANTAREMOS UNA PRUEBA DE ACCESO A LA UNIVERSIDAD (PAU) COMÚN.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32:~:text=IMPLANTAREMOS%20UNA%20PRUEBA%20DE,LA%20UNIVERSIDAD%20%28PAU%29%20COM%C3%9AN."
     },
-    "programa:sumar-educacion-5": {
+    "programa:psoe-educacion-1": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 157",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=157",
-      "quote": "Gratuidad de todas las etapas educativas en los centros públicos, obligatorias y no obligatorias.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=157:~:text=Gratuidad%20de%20todas%20las,obligatorias%20y%20no%20obligatorias."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 51",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=51",
+      "quote": "Universalizar la educación de 0 a 3 años , promoviendo su inclusión plena en el sistema, aumentando progresivamente la oferta de escuelas infantiles públicas",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=51:~:text=Universalizar%20la%20educaci%C3%B3n%20de,de%20escuelas%20infantiles%20p%C3%BAblicas"
+    },
+    "programa:psoe-educacion-6": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 54",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=54",
+      "quote": "Aprobar una nueva Ley de Equidad en el Acceso a la Universidad Pública que garantice una financiación suficiente, estable y de calidad para las universidades públicas",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=54:~:text=Aprobar%20una%20nueva%20Ley,para%20las%20universidades%20p%C3%BAblicas"
+    },
+    "programa:psoe-educacion-9": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 53",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=53",
+      "quote": "Fomentar la ampliación de las plazas públicas de Formación Profesional Media y Superior, asegurando que nadie quede sin acceso a la formación deseada por falta de oferta.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=53:~:text=Fomentar%20la%20ampliaci%C3%B3n%20de,por%20falta%20de%20oferta."
     },
     "programa:vox-educacion-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 32",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=32",
-      "quote": "Aprobaremos una Ley Nacional de Educación duradera que establezca unos contenidos comunes",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=32:~:text=Aprobaremos%20una%20Ley%20Nacional,establezca%20unos%20contenidos%20comunes"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 41",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=41",
+      "quote": "unificar currículo, evaluaciones nacionales e inspección. Reválidas y EVAU única. Se garantizará la educación en español en todo el territorio nacional.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=41:~:text=unificar%20curr%C3%ADculo%2C%20evaluaciones%20nacionales,todo%20el%20territorio%20nacional."
     },
     "programa:vox-educacion-2": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 32",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=32",
-      "quote": "Iniciaremos el proceso de devolución al Estado de las competencias en Educación.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=32:~:text=Iniciaremos%20el%20proceso%20de,las%20competencias%20en%20Educaci%C3%B3n."
-    },
-    "programa:vox-educacion-3": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 32",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=32",
-      "quote": "Implantación de una prueba única de acceso a la Univer - sidad en todo el territorio nacional.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=32:~:text=Implantaci%C3%B3n%20de%20una%20prueba,todo%20el%20territorio%20nacional."
-    },
-    "programa:vox-educacion-4": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 33",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=33",
-      "quote": "Perseguiremos a las autoridades educativas que impi - dan el derecho de los alumnos a formarse en español",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=33:~:text=Perseguiremos%20a%20las%20autoridades,a%20formarse%20en%20espa%C3%B1ol"
-    },
-    "programa:vox-educacion-5": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 33",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=33",
-      "quote": "Blindaremos la libre elección de centro educativo en to - dos los niveles a través de un cheque escolar",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=33:~:text=Blindaremos%20la%20libre%20elecci%C3%B3n,de%20un%20cheque%20escolar"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 41",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=41",
+      "quote": "Garantizar la libre elección de centro educativo en todos los niveles para que las familias elijan libre - mente el modelo educativo que desean",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=41:~:text=Garantizar%20la%20libre%20elecci%C3%B3n,modelo%20educativo%20que%20desean"
     }
   },
   "intro": {
-    "text": "Las preguntas abordan la educación afectivo-sexual, la financiación de libros y material escolar, los centros concertados, la prueba de acceso a la universidad y el reparto de competencias entre el Estado y las comunidades. En el Congreso, PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron garantizar la educación afectivo-sexual a todo el alumnado, y PP y Vox, en contra. En sus programas de 2023, BNG propone suprimir los conciertos, Sumar limitarlos, PSOE mantenerlos y Vox un cheque escolar. Para la prueba de acceso, también en sus programas, PP y Vox proponen una prueba única estatal, y PNV, una autonómica.",
-    "summary": "Preguntas sobre educación: educación afectivo-sexual, libros de texto, centros concertados, prueba de acceso a la universidad y competencias."
+    "text": "Se decide si la educación afectivo-sexual debe ser obligatoria en todos los centros, quién paga libros y material escolar, quién tiene las competencias educativas, en qué lengua se enseña donde hay lengua cooficial y qué papel tienen los colegios concertados. En el Congreso, PSOE, Sumar, ERC y Bildu votaron garantizar la educación afectivo-sexual a todo el alumnado, y PP y Vox, en contra. En su programa, PP y Vox proponen garantizar el castellano como lengua de enseñanza en todo el territorio, mientras ERC y Junts proponen que la lengua cooficial propia sea la principal de enseñanza.",
+    "summary": "Preguntas sobre educación: educación afectivo-sexual, libros de texto, competencias, lengua de enseñanza y colegios concertados."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "b752534b16904107"
+  "updated": "2026-11-22",
+  "hash": "3ef3660f2987e118"
 }

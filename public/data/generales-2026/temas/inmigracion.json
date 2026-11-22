@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -1116,12 +1122,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -1130,61 +1137,69 @@
       ],
       "questions": [
         {
-          "id": "inmigracion-irregulares-situacion",
+          "id": "inmigracion-regularizacion",
           "level": 20,
-          "prompt": "¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?",
-          "context": "Las propuestas de los partidos difieren en si debe abrirse algún camino para obtener la residencia legal, a quién se aplicaría y qué papel deben tener los retornos y las expulsiones.",
+          "prompt": "¿Qué criterio debería seguir España para conceder permiso de residencia a las personas extranjeras que viven en el país sin él?",
+          "context": "La ley actual prevé vías individuales para obtener la residencia estando ya en España, como el arraigo (permiso que se concede por vínculos sociales o laborales con el país). Los partidos discrepan sobre si la regularización, es decir, conceder permiso de residencia a quien no lo tiene, debe hacerse con un procedimiento permanente, con las vías ya previstas o con límites más estrictos.",
           "answers": [
             {
-              "id": "regularizar-todas",
-              "label": "Crear un procedimiento de regularización abierto a todas, sin exigir contrato de trabajo",
+              "id": "permanente",
+              "label": "Crear un procedimiento de regularización estable y permanente, abierto siempre que se cumplan los requisitos.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pp-inmigracion-1"
+                    "programa:pp-inmigracion-6"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-inmigracion-2"
+                    "programa:psoe-inmigracion-3"
                   ]
                 },
                 "vox": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-inmigracion-2",
-                    "programa:vox-inmigracion-3"
+                    "programa:vox-inmigracion-1",
+                    "programa:vox-inmigracion-4"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-inmigracion-1"
+                    "programa:frente-amplio-inmigracion-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-3"
                   ]
                 },
                 "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-inmigracion-2"
-                  ]
-                },
-                "junts": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-inmigracion-1"
+                    "programa:erc-inmigracion-3",
+                    "programa:erc-inmigracion-6"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-3"
                   ]
                 },
                 "bildu": {
-                  "effect": 1,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:bildu-inmigracion-1"
                   ]
@@ -1193,11 +1208,11 @@
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-inmigracion-6"
+                    "programa:pnv-inmigracion-5"
                   ]
                 },
                 "bng": {
-                  "effect": 2,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
                     "programa:bng-inmigracion-1"
@@ -1206,164 +1221,260 @@
               }
             },
             {
-              "id": "regularizar-contrato",
-              "label": "Regularizar a quienes tengan contrato de trabajo, sin otros trámites previos",
+              "id": "vias-actuales",
+              "label": "Aplicar y desarrollar las vías de regularización que ya prevé la ley, sin crear un procedimiento nuevo.",
               "positions": {
                 "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-4"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-inmigracion-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-1",
+                    "programa:podemos-inmigracion-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-3",
+                    "programa:junts-inmigracion-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-inmigracion-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-inmigracion-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-inmigracion-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "solo-individual",
+              "label": "Prohibir las regularizaciones masivas y permitir solo la regularización individual en casos excepcionales.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-inmigracion-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-inmigracion-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-3"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-inmigracion-3",
+                    "programa:junts-inmigracion-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-5"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-inmigracion-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-regularizar",
+              "label": "No permitir en ningún caso la regularización de quien haya entrado de forma irregular en España.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-6"
+                  ]
+                },
+                "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-inmigracion-2"
-                  ]
-                },
                 "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-inmigracion-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": 1,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-inmigracion-1"
+                    "programa:vox-inmigracion-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-inmigracion-1",
+                    "programa:frente-amplio-inmigracion-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-3"
                   ]
                 },
                 "erc": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:erc-inmigracion-2"
+                    "programa:erc-inmigracion-3",
+                    "programa:erc-inmigracion-6"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:junts-inmigracion-1"
+                    "programa:junts-inmigracion-3",
+                    "programa:junts-inmigracion-4"
                   ]
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:bildu-inmigracion-1"
                   ]
                 },
                 "pnv": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-inmigracion-6"
+                    "programa:pnv-inmigracion-5"
                   ]
                 },
                 "bng": {
-                  "effect": 1,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:bng-inmigracion-1"
                   ]
                 }
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "inmigracion-menores-no-acompanados",
+          "level": 50,
+          "prompt": "¿Qué debería hacerse con los menores extranjeros que llegan solos?",
+          "context": "Hoy la atención recae sobre todo en las comunidades donde llegan. Las alternativas difieren en quién asume el coste y en si se prevé el retorno.",
+          "answers": [
             {
-              "id": "retornos-delitos",
-              "label": "Agilizar las órdenes de retorno ya dictadas y la expulsión de quienes hayan delinquido",
+              "id": "retorno",
+              "label": "Devolverlos a sus familias o instituciones de origen, con el Estado asumiendo la atención inicial.",
               "positions": {
                 "pp": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-inmigracion-1"
+                    "programa:pp-inmigracion-10"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-inmigracion-1"
-                  ]
-                },
-                "vox": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-inmigracion-2"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-inmigracion-2",
-                    "programa:sumar-inmigracion-3"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-inmigracion-1",
-                    "programa:erc-inmigracion-3",
-                    "programa:erc-inmigracion-4",
-                    "programa:erc-inmigracion-9"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-inmigracion-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-inmigracion-1",
-                    "programa:bildu-inmigracion-3"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-inmigracion-3"
-                  ]
-                },
-                "bng": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-inmigracion-2",
-                    "programa:bng-inmigracion-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "expulsar-todas",
-              "label": "Expulsar a todas y suprimir las vías de regularización por permanencia en España",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-inmigracion-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-inmigracion-1",
-                    "programa:psoe-inmigracion-2",
                     "programa:psoe-inmigracion-4"
                   ]
                 },
@@ -1371,58 +1482,272 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-inmigracion-2",
-                    "programa:vox-inmigracion-3"
+                    "programa:vox-inmigracion-5"
                   ]
                 },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-inmigracion-1",
-                    "programa:sumar-inmigracion-2"
+                    "programa:frente-amplio-inmigracion-5",
+                    "programa:frente-amplio-inmigracion-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-inmigracion-1",
+                    "programa:podemos-inmigracion-6"
                   ]
                 },
                 "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:erc-inmigracion-2",
-                    "programa:erc-inmigracion-3",
-                    "programa:erc-inmigracion-4"
+                    "programa:erc-inmigracion-2"
                   ]
                 },
                 "junts": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-inmigracion-1",
-                    "programa:junts-inmigracion-3"
+                    "programa:junts-inmigracion-8"
                   ]
                 },
                 "bildu": {
-                  "effect": -2,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-inmigracion-1",
-                    "programa:bildu-inmigracion-2",
+                    "programa:bildu-inmigracion-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-7"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-inmigracion-2",
+                    "programa:bng-inmigracion-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reparto-obligatorio",
+              "label": "Establecer un reparto obligatorio entre comunidades con un fondo estatal de acogida.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-10"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-inmigracion-1",
+                    "programa:vox-inmigracion-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-inmigracion-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-inmigracion-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "reparto-compensado",
+              "label": "Repartirlos teniendo en cuenta el esfuerzo ya realizado por cada territorio, con compensación económica.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-10"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-inmigracion-1",
+                    "programa:vox-inmigracion-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-inmigracion-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-inmigracion-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "apoyo-estatal",
+              "label": "Mantener el sistema actual y reforzarlo con equipos de apoyo y un itinerario común para extutelados.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-inmigracion-10"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-inmigracion-4",
+                    "programa:psoe-inmigracion-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-inmigracion-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-inmigracion-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-inmigracion-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
                     "programa:bildu-inmigracion-3"
                   ]
                 },
                 "pnv": {
-                  "effect": -1,
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-inmigracion-4",
-                    "programa:pnv-inmigracion-6"
+                    "programa:pnv-inmigracion-2"
                   ]
                 },
                 "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:bng-inmigracion-1",
-                    "programa:bng-inmigracion-2"
+                    "programa:bng-inmigracion-3"
                   ]
                 }
               }
@@ -1432,94 +1757,17 @@
         {
           "id": "inmigracion-control-fronteras",
           "level": 50,
-          "prompt": "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?",
-          "context": "Los programas de los partidos difieren en cómo gestionar la frontera: unos proponen reforzar el control y las expulsiones, otros reformar el rechazo en frontera y otros cambiar los acuerdos con terceros países.",
+          "prompt": "¿Cómo debería gestionar España el control de sus fronteras?",
+          "context": "Hay quien prioriza frenar las entradas irregulares y quien prioriza garantizar derechos y vías de acceso. Las medidas tienen costes y consecuencias humanitarias y de seguridad distintas.",
           "answers": [
             {
-              "id": "control-militar",
-              "label": "Reforzar la frontera con medios militares y navales, y expulsar de inmediato a quienes hayan entrado de forma irregular.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-inmigracion-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-inmigracion-1"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-inmigracion-2",
-                    "programa:vox-inmigracion-5",
-                    "programa:vox-inmigracion-7"
-                  ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-inmigracion-3"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-inmigracion-4",
-                    "programa:erc-inmigracion-5"
-                  ]
-                },
-                "junts": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-inmigracion-2",
-                    "programa:junts-inmigracion-3"
-                  ]
-                },
-                "bildu": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-inmigracion-2",
-                    "programa:bildu-inmigracion-3"
-                  ]
-                },
-                "pnv": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-inmigracion-1",
-                    "programa:pnv-inmigracion-3"
-                  ]
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-inmigracion-2",
-                    "programa:bng-inmigracion-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "control-y-retornos",
-              "label": "Reforzar la inspección y los sistemas de control fronterizo europeos, y agilizar los retornos mediante acuerdos con países de origen o tránsito.",
+              "id": "militarizar",
+              "label": "Proteger la frontera con participación de las Fuerzas Armadas y reforzar el rechazo en la frontera.",
               "positions": {
                 "pp": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-inmigracion-1",
                     "programa:pp-inmigracion-2"
                   ]
                 },
@@ -1527,31 +1775,38 @@
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-inmigracion-1",
-                    "programa:psoe-inmigracion-5"
+                    "programa:psoe-inmigracion-6"
                   ]
                 },
                 "vox": {
-                  "effect": 1,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-inmigracion-2"
+                    "programa:vox-inmigracion-10",
+                    "programa:vox-inmigracion-11"
                   ]
                 },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-inmigracion-2",
-                    "programa:sumar-inmigracion-3"
-                  ]
-                },
-                "erc": {
+                "frente-amplio": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-inmigracion-1",
-                    "programa:erc-inmigracion-5"
+                    "programa:frente-amplio-inmigracion-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-7",
+                    "programa:podemos-inmigracion-8"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-2",
+                    "programa:erc-inmigracion-4"
                   ]
                 },
                 "junts": {
@@ -1562,23 +1817,107 @@
                   ]
                 },
                 "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-inmigracion-8"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-inmigracion-2",
+                    "programa:bng-inmigracion-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "refuerzo-policial",
+              "label": "Reforzar agentes y vallas, con identificación rápida y devolución de quienes entren irregularmente.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-inmigracion-2",
+                    "programa:pp-inmigracion-3"
+                  ]
+                },
+                "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-inmigracion-1",
-                    "programa:bildu-inmigracion-3"
+                    "programa:psoe-inmigracion-6"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-inmigracion-10",
+                    "programa:vox-inmigracion-3"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-inmigracion-3",
+                    "programa:frente-amplio-inmigracion-4",
+                    "programa:frente-amplio-inmigracion-5"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-1",
+                    "programa:podemos-inmigracion-7",
+                    "programa:podemos-inmigracion-8"
+                  ]
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-inmigracion-2",
+                    "programa:erc-inmigracion-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-inmigracion-2",
+                    "programa:junts-inmigracion-8"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-inmigracion-2"
                   ]
                 },
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-inmigracion-1"
+                    "programa:pnv-inmigracion-4"
                   ]
                 },
                 "bng": {
                   "effect": -2,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
                     "programa:bng-inmigracion-2"
                   ]
@@ -1586,126 +1925,61 @@
               }
             },
             {
-              "id": "rechazo-con-registro",
-              "label": "Mantener el control y los acuerdos con otros países, y reformar la ley para que cada rechazo en frontera quede registrado y se pueda comprobar que respeta los tratados.",
+              "id": "derogar-rechazo",
+              "label": "Acabar con el rechazo en frontera y las devoluciones en caliente, y garantizar el derecho a solicitar asilo.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pp-inmigracion-1",
-                    "programa:pp-inmigracion-3"
+                    "programa:pp-inmigracion-2"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-inmigracion-1",
-                    "programa:psoe-inmigracion-5"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-inmigracion-2",
-                    "programa:vox-inmigracion-5",
-                    "programa:vox-inmigracion-7"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-inmigracion-3"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-inmigracion-4",
-                    "programa:erc-inmigracion-5"
-                  ]
-                },
-                "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-inmigracion-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-inmigracion-3"
-                  ]
-                },
-                "pnv": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-inmigracion-3"
-                  ]
-                },
-                "bng": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-inmigracion-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "fin-rechazos-sumarios",
-              "label": "Prohibir los rechazos inmediatos en frontera sin examinar cada caso, y poner fin a los acuerdos para que otros países contengan la migración.",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-inmigracion-1",
-                    "programa:pp-inmigracion-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-inmigracion-4"
+                    "programa:psoe-inmigracion-2"
                   ]
                 },
                 "vox": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-inmigracion-2",
-                    "programa:vox-inmigracion-5"
+                    "programa:vox-inmigracion-10",
+                    "programa:vox-inmigracion-11",
+                    "programa:vox-inmigracion-3"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-inmigracion-3"
+                    "programa:frente-amplio-inmigracion-3",
+                    "programa:frente-amplio-inmigracion-5",
+                    "programa:frente-amplio-inmigracion-6"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-1"
                   ]
                 },
                 "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:erc-inmigracion-4",
-                    "programa:erc-inmigracion-5"
+                    "programa:erc-inmigracion-2",
+                    "programa:erc-inmigracion-4"
                   ]
                 },
                 "junts": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:junts-inmigracion-2"
+                    "programa:junts-inmigracion-8"
                   ]
                 },
                 "bildu": {
@@ -1720,106 +1994,36 @@
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-inmigracion-3"
+                    "programa:pnv-inmigracion-8"
                   ]
                 },
                 "bng": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-inmigracion-3",
-                    "programa:bng-inmigracion-4"
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "id": "inmigracion-ayudas-empadronamiento",
-          "level": 50,
-          "prompt": "¿Qué papel debería tener la situación administrativa de una persona migrante para acceder a las ayudas sociales y a los servicios públicos?",
-          "context": "Los programas discrepan sobre si el acceso a ayudas y servicios públicos, como la sanidad, debe depender de la residencia legal o debe garantizarse también a quienes están en situación irregular, y sobre qué papel debe tener el empadronamiento.",
-          "answers": [
-            {
-              "id": "residencia-legal",
-              "label": "El acceso debe depender de la residencia legal, y el empadronamiento por sí solo no debe darlo",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-inmigracion-6"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-inmigracion-11",
-                    "programa:vox-inmigracion-4"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-inmigracion-7"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-inmigracion-2",
-                    "programa:erc-inmigracion-7",
-                    "programa:erc-inmigracion-9"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-inmigracion-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-inmigracion-1"
+                    "programa:bng-inmigracion-2",
+                    "programa:bng-inmigracion-3"
                   ]
                 }
               }
             },
             {
-              "id": "sin-condicion-administrativa",
-              "label": "El acceso debe garantizarse a todas las personas migrantes, con independencia de su situación administrativa",
+              "id": "vias-legales",
+              "label": "Centrar el esfuerzo en ampliar vías legales y seguras de entrada y una política europea solidaria.",
               "positions": {
                 "pp": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pp-inmigracion-5"
+                  ]
                 },
                 "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
+                    "programa:psoe-inmigracion-2",
+                    "programa:psoe-inmigracion-3",
                     "programa:psoe-inmigracion-6"
                   ]
                 },
@@ -1827,48 +2031,61 @@
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-inmigracion-11",
+                    "programa:vox-inmigracion-1",
                     "programa:vox-inmigracion-4"
                   ]
                 },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-inmigracion-7"
-                  ]
-                },
-                "erc": {
+                "frente-amplio": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-inmigracion-2",
-                    "programa:erc-inmigracion-7",
-                    "programa:erc-inmigracion-9"
+                    "programa:frente-amplio-inmigracion-1",
+                    "programa:frente-amplio-inmigracion-8"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-inmigracion-10"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-inmigracion-3"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-inmigracion-3"
+                  ]
                 },
                 "bildu": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-inmigracion-1"
+                    "programa:bildu-inmigracion-1",
+                    "programa:bildu-inmigracion-2"
                   ]
                 },
                 "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 2,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-inmigracion-1"
+                    "programa:pnv-inmigracion-6",
+                    "programa:pnv-inmigracion-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-inmigracion-1",
+                    "programa:bng-inmigracion-6"
                   ]
                 }
               }
@@ -2150,283 +2367,374 @@
     },
     "programa:bildu-inmigracion-1": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 11",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11",
-      "quote": "Exigiremos la derogación de la Ley de Extranjería, sustituyéndola por una nueva legislación que respete y garantice todos los derechos humanos y civiles",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11:~:text=Exigiremos%20la%20derogaci%C3%B3n%20de,derechos%20humanos%20y%20civiles"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 20",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=20",
+      "quote": "Garantizar una regularización efectiva, accesible y estable. Facilitar las autorizaciones de residencia y trabajo y prevenir la irregularidad sobrevenida.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=20:~:text=Garantizar%20una%20regularizaci%C3%B3n%20efectiva%2C,prevenir%20la%20irregularidad%20sobrevenida."
     },
     "programa:bildu-inmigracion-2": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 11",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11",
-      "quote": "Trabajaremos por el establecimiento de corredores y vías seguras para todas las personas migrantes, comenzando por la reapertura de los pasos entre Irun y Hendaia",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11:~:text=Trabajaremos%20por%20el%20establecimiento,entre%20Irun%20y%20Hendaia"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 20",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=20",
+      "quote": "Rechazar las disposiciones restrictivas del Pacto Europeo sobre Migración y Asilo, las devoluciones sumarias, la externalización de fronteras y los CIE",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=20:~:text=Rechazar%20las%20disposiciones%20restrictivas,fronteras%20y%20los%20CIE"
     },
     "programa:bildu-inmigracion-3": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 11",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11",
-      "quote": "Exigiremos el fin de las devoluciones en caliente ya sean por vía terrestre o marítima.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=11:~:text=Exigiremos%20el%20fin%20de,v%C3%ADa%20terrestre%20o%20mar%C3%ADtima."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 20",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=20",
+      "quote": "Garantizar un sistema público de acogida inte - gral, con acompañamiento social, jurídico y laboral, homologación de títulos, acceso efectivo al padrón",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=20:~:text=Garantizar%20un%20sistema%20p%C3%BAblico,acceso%20efectivo%20al%20padr%C3%B3n"
     },
     "programa:bng-inmigracion-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 19",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=19",
-      "quote": "Impulsar as reformas lexislativas necesarias para garantir os dereitos da poboación migrante (vivenda, traballo, atención sanitaria, educación...)",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=19:~:text=Impulsar%20as%20reformas%20lexislativas,traballo%2C%20atenci%C3%B3n%20sanitaria%2C%20educaci%C3%B3n...%29"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 22",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=22",
+      "quote": "Promover a regularización administrativa como vía para eliminar a irregularidade como ferramenta de explotación.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=22:~:text=Promover%20a%20regularizaci%C3%B3n%20administrativa,como%20ferramenta%20de%20explotaci%C3%B3n."
     },
     "programa:bng-inmigracion-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 20",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20",
-      "quote": "Peche dos Centros de Internamento para Estranxeiros (CIEs) no Estado español e fin das deportacións",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20:~:text=Peche%20dos%20Centros%20de,e%20fin%20das%20deportaci%C3%B3ns"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 23",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=23",
+      "quote": "Demandar o peche dos Centros de Internamento para Estranxeiros (CIEs) no Estado español e o fin das deportacións en quente",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=23:~:text=Demandar%20o%20peche%20dos,das%20deportaci%C3%B3ns%20en%20quente"
     },
     "programa:bng-inmigracion-3": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 20",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20",
-      "quote": "Garantía de cumprimento do dereito internacional en materia de protección da poboación migrante, refuxiada e/ou solicitante de asilo.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=20:~:text=Garant%C3%ADa%20de%20cumprimento%20do,e%2Fou%20solicitante%20de%20asilo."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 23",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=23",
+      "quote": "Garantir o cumprimento do dereito internacional en materia de protección da poboación inmigrante, refuxiada e/ou solicitante de asilo.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=23:~:text=Garantir%20o%20cumprimento%20do,e%2Fou%20solicitante%20de%20asilo."
     },
-    "programa:bng-inmigracion-4": {
+    "programa:bng-inmigracion-6": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 27",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27",
-      "quote": "debe tamén prohibirse o uso de pelotas de goma, as devolucións en quente",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27:~:text=debe%20tam%C3%A9n%20prohibirse%20o,as%20devoluci%C3%B3ns%20en%20quente"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 91",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=91",
+      "quote": "Renegociar os acordos Schengen en favor dunha acción decidida en prol de políticas novas de migracións internacionais e de desenvolvemento.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=91:~:text=Renegociar%20os%20acordos%20Schengen,internacionais%20e%20de%20desenvolvemento."
     },
     "programa:erc-inmigracion-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 37",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=37",
-      "quote": "Derogar la llei d’estrangeria i promoure la llei de mobilitat humana que garanteixi el tracte digne per a totes les persones",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=37"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 14",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=14",
+      "quote": "Exigir el traspàs integral de les competències en migració i asil a Catalunya per garantir una gestió pròpia de l’acollida, l’avaluació de les necessitats i la integració",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=14:~:text=Exigir%20el%20trasp%C3%A0s%20integral,necessitats%20i%20la%20integraci%C3%B3"
     },
     "programa:erc-inmigracion-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 41",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=41",
-      "quote": "Regularitzar a les persones en situació administrativa irregular, incloses les persones inexpulsables, en base a la Iniciativa Legislativa Popular portada a terme pel moviment Regularització Ja!",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=41:~:text=Regularitzar%20a%20les%20persones,pel%20moviment%20Regularitzaci%C3%B3%20Ja%21"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 14",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=14",
+      "quote": "Rebutgem la creació de centres de retorn a països tercers i reclamem la màxima protecció jurídica, assistència legal independent i respecte als drets fonamentals durant tot el procés migratori.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=14:~:text=Rebutgem%20la%20creaci%C3%B3%20de,tot%20el%20proc%C3%A9s%20migratori."
     },
     "programa:erc-inmigracion-3": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 40",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=40",
-      "quote": "Tancament dels Centres d’Internament d’Estrangers (CIE).",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=40"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 17",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=17",
+      "quote": "Obrir i ampliar vies legals i segures de migració i protecció internacional, amb mecanismes i recursos suficients perquè les persones puguin migrar en condicions dignes.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=17:~:text=Obrir%20i%20ampliar%20vies,migrar%20en%20condicions%20dignes."
     },
     "programa:erc-inmigracion-4": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 38",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38",
-      "quote": "Posar fi a la pràctica il·legal de les devolucions en calent. Cal eliminar el mecanisme específic de devolucions i expulsions a Ceuta i Melilla",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38:~:text=Posar%20fi%20a%20la%20pr%C3%A0ctica%20il%C2%B7legal%20de%20les,de%20devolucions%20i%20expulsions%20a%20Ceuta%20i%20Melilla"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 17",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=17",
+      "quote": "Impulsar una nova Llei d’asil que impedeixi externalitzar les sol·licituds de protecció internacional a tercers països amb els quals les persones sol·licitants no tinguin cap vincle",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=17:~:text=Impulsar%20una%20nova%20Llei,no%20tinguin%20cap%20vincle"
     },
-    "programa:erc-inmigracion-5": {
+    "programa:erc-inmigracion-6": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 38",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38",
-      "quote": "Posar fi als acords d'externalització de fronteres (Marroc, Mauritània, Mali, Senegal)",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=38:~:text=Posar%20fi%20als%20acords,%28Marroc%2C%20Maurit%C3%A0nia%2C%20Mali%2C%20Senegal%29"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 24",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24",
+      "quote": "Garantir-ne els drets independentment de la situació administrativa, reformant la legislació d’estrangeria, i crear un fons estatal que asseguri les indemnitzacions judicials",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24:~:text=Garantir%2Dne%20els%20drets%20independentment,asseguri%20les%20indemnitzacions%20judicials"
     },
-    "programa:erc-inmigracion-7": {
+    "programa:frente-amplio-inmigracion-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 42",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=42",
-      "quote": "Reconèixer el dret a vot actiu i passiu a tota la ciutadania, i que sigui inherent a la persona i, en tot cas, vinculat a la residència reconeguda mitjançant l’empadronament",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=42"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 126",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=126",
+      "quote": "Reformaremos de forma integral la Ley de Extranjería para instaurar un procedimiento estable, permanente y reglado de regularización administrativa.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=126:~:text=Reformaremos%20de%20forma%20integral%20la%20Ley%20de%20Extranjer%C3%ADa,procedimiento%20estable%2C%20permanente%20y%20reglado%20de%20regularizaci%C3%B3n%20administrativa."
     },
-    "programa:erc-inmigracion-9": {
+    "programa:frente-amplio-inmigracion-3": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 43",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=43",
-      "quote": "sense que se'ls derivi per aquesta causa la incoació d'un procediment d'expulsió del territori nacional",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=43"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 126",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=126",
+      "quote": "Derogación del rechazo en frontera y control independiente: Derogaremos formalmente la disposición adicional décima de la Ley de Extranjería",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=126:~:text=Derogaci%C3%B3n%20del%20rechazo%20en,la%20Ley%20de%20Extranjer%C3%ADa"
     },
-    "programa:junts-inmigracion-1": {
+    "programa:frente-amplio-inmigracion-4": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 107",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107",
-      "quote": "Treballar per articular vies legals i segures de migració regular i mobilitat.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107:~:text=Treballar%20per%20articular%20vies,migraci%C3%B3%20regular%20i%20mobilitat."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 127",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=127",
+      "quote": "Cerraremos los Centros de Internamiento de Extranjeros (CIE).",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=127:~:text=Cerraremos%20los%20Centros%20de%20Internamiento%20de%20Extranjeros%20%28CIE%29."
+    },
+    "programa:frente-amplio-inmigracion-5": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 127",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=127",
+      "quote": "Eliminaremos la lista nacional de países seguros para evitar devoluciones a territorios que incumplan los derechos humanos",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=127:~:text=Eliminaremos%20la%20lista%20nacional,incumplan%20los%20derechos%20humanos"
+    },
+    "programa:frente-amplio-inmigracion-6": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 128",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=128",
+      "quote": "Agencia de Asilo unificada: Crearemos una Agencia de Asilo",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=128:~:text=Agencia%20de%20Asilo%20unificada%3A,una%20Agencia%20de%20Asilo"
+    },
+    "programa:frente-amplio-inmigracion-7": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 41",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=41",
+      "quote": "Aprobaremos el Plan Integral de Atención, Protección e Inclusión de la Infancia Migrante",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=41:~:text=Aprobaremos%20el%20Plan%20Integral,de%20la%20Infancia%20Migrante"
+    },
+    "programa:frente-amplio-inmigracion-8": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 128",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=128",
+      "quote": "aplicando el silencio administrativo positivo en caso de falta de resolución.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=128:~:text=aplicando%20el%20silencio%20administrativo,de%20falta%20de%20resoluci%C3%B3n."
     },
     "programa:junts-inmigracion-2": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 107",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107",
-      "quote": "L’eliminació de les devolucions en calent derogant la Disposició Addicional 10a de la Llei Orgànica 4/2000",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=107"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 49",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=49",
+      "quote": "Delegar als Mossos d’Esquadra la seguretat i el control d’accés a l’espai Schengen als ports i aeroports de Catalunya, i arribar fins a 26.800 agents el 2032.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=49"
     },
     "programa:junts-inmigracion-3": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 108",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=108",
-      "quote": "Garantir el ple respecte als drets humans de les persones demandants de protecció internacional d’acord amb la Convenció de Ginebra del 1951.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=108:~:text=Garantir%20el%20ple%20respecte,de%20Ginebra%20del%201951."
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 48",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=48",
+      "quote": "Oposar-nos a les regularitzacions massives aprovades per decret, sense planificació laboral ni integració lingüística",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=48:~:text=Oposar%2Dnos%20a%20les%20regularitzacions,laboral%20ni%20integraci%C3%B3%20ling%C3%BC%C3%ADstica"
     },
-    "programa:pnv-inmigracion-1": {
+    "programa:junts-inmigracion-4": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 10",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10",
-      "quote": "reclama, por su naturaleza, dimensión y globalización, un tratamiento comunitario tanto en los países de origen como en los de tránsito y destino",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10:~:text=reclama%2C%20por%20su%20naturaleza%2C,de%20tr%C3%A1nsito%20y%20destino"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 48",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=48",
+      "quote": "Exigir el coneixement del català en els processos d’arrelament i de renovació dels permisos, i que cap regularització no es faci d’esquena a la llengua del país.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=48:~:text=4.1.-,Exigir%20el%20coneixement%20del,la%20llengua%20del%20pa%C3%ADs."
     },
-    "programa:pnv-inmigracion-3": {
+    "programa:junts-inmigracion-7": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 10",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10",
-      "quote": "se volverá a plantear la reforma de la legislación de extranjería a fi n de establecer procedimientos que permitan la trazabilidad del cumplimiento de esos tratados internacionales",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10:~:text=se%20volver%C3%A1%20a%20plantear,de%20esos%20tratados%20internacionales"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 49",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=49",
+      "quote": "Garantir que en qualsevol repartiment de menors migrants compti l’esforç d’acollida que Catalunya ja ha fet i la capacitat real de la seva xarxa, amb compensació econòmica per a les comunitats",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=49:~:text=Garantir%20que%20en%20qualsevol,per%20a%20les%20comunitats"
+    },
+    "programa:junts-inmigracion-8": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 49",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=49",
+      "quote": "Garantir que les resolucions de retorn es compleixin quan legalment correspongui, sense expedients eterns.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=49:~:text=Garantir%20que%20les%20resolucions,correspongui%2C%20sense%20expedients%20eterns."
+    },
+    "programa:pnv-inmigracion-2": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 25",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25",
+      "quote": "priorizando un modelo de acogida descentralizado y rechazando la implantación de grandes centros como el previsto en Arana, Vitoria-Gasteiz.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25:~:text=priorizando%20un%20modelo%20de,previsto%20en%20Arana%2C%20Vitoria%2DGasteiz."
     },
     "programa:pnv-inmigracion-4": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 11",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=11",
-      "quote": "velaremos por la aplicación de alternativas a la privación de libertad en los Centros de Internamiento de Extranjeros (CIE), por la reforma del Reglamento de los CIE",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=11:~:text=velaremos%20por%20la%20aplicaci%C3%B3n,Reglamento%20de%20los%20CIE"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 24",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=24",
+      "quote": "Reclamar que Euskadi sea reconocida y tenida en cuenta como frontera norte en la planificación y gestión migratoria, con recursos y coordinación adecuados.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=24:~:text=Reclamar%20que%20Euskadi%20sea,recursos%20y%20coordinaci%C3%B3n%20adecuados."
+    },
+    "programa:pnv-inmigracion-5": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 25",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25",
+      "quote": "Avanzar en los procesos de regularización previstos en la legislación, facilitando la integración social y laboral de las personas que cumplen los requisitos establecidos.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25:~:text=Avanzar%20en%20los%20procesos,cumplen%20los%20requisitos%20establecidos."
     },
     "programa:pnv-inmigracion-6": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 34",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34",
-      "quote": "proponemos que aquellas personas migrantes que cuenten con contrato de trabajo no necesiten pasar por el proceso de arraigo actualmente vigente.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34:~:text=proponemos%20que%20aquellas%20personas,de%20arraigo%20actualmente%20vigente."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 25",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25",
+      "quote": "Favorecer la contratación en origen, vinculada a las necesidades del mercado laboral vasco y con garantías para las personas trabajadoras.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25:~:text=Favorecer%20la%20contrataci%C3%B3n%20en,para%20las%20personas%20trabajadoras."
     },
-    "programa:pp-inmigracion-1": {
+    "programa:pnv-inmigracion-7": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 81",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81",
-      "quote": "AGILIZAREMOS EL CUMPLIMIENTO DE LAS ÓRDENES DE RETORNO de inmigrantes irregulares o expulsión de los que hayan cometido un delito",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81:~:text=AGILIZAREMOS%20EL%20CUMPLIMIENTO%20DE,hayan%20cometido%20un%20delito"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 25",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25",
+      "quote": "con una distribución equilibrada de las personas solicitantes de protección internacional y de las personas menores migrantes no acompañadas.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=25:~:text=con%20una%20distribuci%C3%B3n%20equilibrada,menores%20migrantes%20no%20acompa%C3%B1adas."
+    },
+    "programa:pnv-inmigracion-8": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 28",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=28",
+      "quote": "promoviendo alternativas a la privación de libertad en los Centros de Internamiento de Extranjeros y la investigación de posibles vulneraciones de derechos.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=28:~:text=promoviendo%20alternativas%20a%20la,posibles%20vulneraciones%20de%20derechos."
+    },
+    "programa:podemos-inmigracion-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 65",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=65",
+      "quote": "Acabar con la Ley Orgánica 4/2000 y aprobar una nueva Ley Integral que sitúe los derechos humanos, la igualdad de trato y la inclusión en el centro de la política pública",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=65:~:text=Acabar%20con%20la%20Ley,de%20la%20pol%C3%ADtica%20p%C3%BAblica"
+    },
+    "programa:podemos-inmigracion-10": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 32",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=32",
+      "quote": "Articularemos vías legales y seguras de entrada en España, y apostaremos especial - mente por la flexibilización de los procesos de reagrupación familiar.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=32:~:text=Articularemos%20v%C3%ADas%20legales%20y,procesos%20de%20reagrupaci%C3%B3n%20familiar."
+    },
+    "programa:podemos-inmigracion-3": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 67",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=67",
+      "quote": "Establecimiento de un procedimiento permanente de regularización de las personas migrantes.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=67:~:text=Establecimiento%20de%20un%20procedimiento,de%20las%20personas%20migrantes."
+    },
+    "programa:podemos-inmigracion-6": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 69",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=69",
+      "quote": "Estableceremos un sistema estatal obligatorio de distribución de menores migrantes no acompañados",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=69:~:text=Estableceremos%20un%20sistema%20estatal,menores%20migrantes%20no%20acompa%C3%B1ados"
+    },
+    "programa:podemos-inmigracion-7": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 32",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=32",
+      "quote": "Promoveremos la abolición de Frontex y su sustitución por una agencia europea cuya función principal sea",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=32:~:text=Promoveremos%20la%20abolici%C3%B3n%20de,cuya%20funci%C3%B3n%20principal%20sea"
+    },
+    "programa:podemos-inmigracion-8": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 33",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=33",
+      "quote": "Acabaremos con los acuerdos de cooperación migratoria con terceros países basados en la externalización y la militarización de las fronteras.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=33:~:text=Acabaremos%20con%20los%20acuerdos,militarizaci%C3%B3n%20de%20las%20fronteras."
+    },
+    "programa:pp-inmigracion-10": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 20",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=20",
+      "quote": "Sustituiremos el reparto como respuesta principal por un modelo de protección individualizada con retorno.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=20:~:text=Sustituiremos%20el%20reparto%20como,protecci%C3%B3n%20individualizada%20con%20retorno."
     },
     "programa:pp-inmigracion-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 81",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81",
-      "quote": "POTENCIAREMOS LA INSPECCIÓN FRONTERIZA, incrementando el número y formación del personal, impulsando la implantación del nuevo Sistema Europeo de Registro de Entradas y Salidas",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81:~:text=POTENCIAREMOS%20LA%20INSPECCI%C3%93N%20FRONTERIZA%2C,de%20Entradas%20y%20Salidas"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 18",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=18",
+      "quote": "Reformaremos la Ley de Extranjería para que el rechazo en frontera cubra también las entradas a nado en Ceuta y Melilla.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=18:~:text=Reformaremos%20la%20Ley%20de%20Extranjer%C3%ADa%20para%20que%20el,las%20entradas%20a%20nado%20en%20Ceuta%20y%20Melilla."
     },
     "programa:pp-inmigracion-3": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 81",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81",
-      "quote": "ESTABLECEREMOS UNA RED DE EQUIPOS CONJUNTOS DE INVESTIGACIÓN EN MA TERIA MIGRA TORIA con países africanos.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81:~:text=ESTABLECEREMOS%20UNA%20RED%20DE,TORIA%20con%20pa%C3%ADses%20africanos."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 18",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=18",
+      "quote": "En un máximo de una semana, comprobaremos la identidad de quienes sean interceptados al cruzar ilegalmente nuestras fronteras",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=18:~:text=En%20un%20m%C3%A1ximo%20de%20una%20semana%2C%20comprobaremos%20la,quienes%20sean%20interceptados%20al%20cruzar%20ilegalmente%20nuestras%20fronteras"
     },
-    "programa:psoe-inmigracion-1": {
+    "programa:pp-inmigracion-5": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 239",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=239",
-      "quote": "Aplicaremos una política migratoria que reduzca llegadas irregulares y que salve vidas.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=239:~:text=Aplicaremos%20una%20pol%C3%ADtica%20migratoria,y%20que%20salve%20vidas."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 19",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=19",
+      "quote": "Implantaremos visados por puntos que valoren la formación, la experiencia, el idioma y la integración.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=19:~:text=Implantaremos%20visados%20por%20puntos,idioma%20y%20la%20integraci%C3%B3n."
+    },
+    "programa:pp-inmigracion-6": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 19",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=19",
+      "quote": "Reformaremos la Ley de Extranjería para prohibir las regularizaciones masivas e indiscriminadas y para que el arraigo sea un reconocimiento individual excepcional",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=19:~:text=Reformaremos%20la%20Ley%20de%20Extranjer%C3%ADa%20para%20prohibir%20las,que%20el%20arraigo%20sea%20un%20reconocimiento%20individual%20excepcional"
     },
     "programa:psoe-inmigracion-2": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 256",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256",
-      "quote": "Habilitaremos mejores vías para la migración regular y ordenada",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256:~:text=Habilitaremos%20mejores%20v%C3%ADas%20para,migraci%C3%B3n%20regular%20y%20ordenada"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 92",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=92",
+      "quote": "Ampliar las vías legales y seguras de protección internacional y reforzar el sistema público de acogida y asilo, con mecanismos para el reasentamiento y visados humanitarios",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=92:~:text=Ampliar%20las%20v%C3%ADas%20legales,reasentamiento%20y%20visados%20humanitarios"
+    },
+    "programa:psoe-inmigracion-3": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 92",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=92",
+      "quote": "simplificar los trámites, dar seguridad jurídica, impulsar la contratación en origen, agilizar la homologación de títulos y facilitar el acceso al empleo",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=92:~:text=simplificar%20los%20tr%C3%A1mites%2C%20dar,el%20acceso%20al%20empleo"
     },
     "programa:psoe-inmigracion-4": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 260",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=260",
-      "quote": "la adopción de un nuevo Pacto de Migración y Asilo, que esté en línea con los valores de dignidad humana y solidaridad",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=260:~:text=la%20adopci%C3%B3n%20de%20un,dignidad%20humana%20y%20solidaridad"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 57",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57",
+      "quote": "Crear una Unidad de Apoyo a la Infancia Migrante, con equipos multidisciplinares especializados en protección infantil, atención psicosocial, mediación intercultural y asesoramiento jurídico",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57:~:text=Crear%20una%20Unidad%20de,intercultural%20y%20asesoramiento%20jur%C3%ADdico"
     },
     "programa:psoe-inmigracion-5": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 256",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256",
-      "quote": "Mejoraremos el sistema de gestión de la política migratoria",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=256:~:text=Mejoraremos%20el%20sistema%20de,de%20la%20pol%C3%ADtica%20migratoria"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 57",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57",
+      "quote": "Establecer un itinerario de acompañamiento a jóvenes extutelados común en todas las CC.AA., para acompañarlos en su transición a la vida autónoma.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57:~:text=Establecer%20un%20itinerario%20de,a%20la%20vida%20aut%C3%B3noma."
     },
     "programa:psoe-inmigracion-6": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 257",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=257",
-      "quote": "Reforzaremos los programas de acogida educativa para paliar las carencias y necesidades del alumnado extranjero",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=257:~:text=Reforzaremos%20los%20programas%20de%20acogida%20educativa%20para%20paliar%20las%20carencias%20y%20necesidades%20del%20alumnado%20extranjero"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 110",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=110",
+      "quote": "Defender una política migratoria europea ordenada, basada en la solidaridad, la responsabilidad, las necesidades del mercado de trabajo europeo y el respeto de los derechos humanos",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=110:~:text=Defender%20una%20pol%C3%ADtica%20migratoria,de%20los%20derechos%20humanos"
     },
-    "programa:sumar-inmigracion-1": {
+    "programa:vox-inmigracion-1": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 104",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=104",
-      "quote": "Reforma de la Ley Orgánica sobre Derechos y Libertades de los Extranjeros en España y su Integración Social (LOEX) que prime los criterios de reconocimiento de derechos y que introduzca un procedimiento de regularización permanente.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=104:~:text=Reforma%20de%20la%20Ley%20Org%C3%A1nica%20sobre%20Derechos%20y,y%20que%20introduzca%20un%20procedimiento%20de%20regularizaci%C3%B3n%20permanente."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 15",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15",
+      "quote": "España no puede acoger a más inmigrantes. Prohibición de las regularizaciones masivas. Quien entra de forma ilegal jamás podrá regularizar su situación.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15:~:text=Espa%C3%B1a%20no%20puede%20acoger,podr%C3%A1%20regularizar%20su%20situaci%C3%B3n."
     },
-    "programa:sumar-inmigracion-2": {
+    "programa:vox-inmigracion-10": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 105",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105",
-      "quote": "Cierre de los Centros de Internamiento para Extranjeros (CIEs) en todo el territorio nacional.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105:~:text=Cierre%20de%20los%20Centros,todo%20el%20territorio%20nacional."
-    },
-    "programa:sumar-inmigracion-3": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 149",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=149",
-      "quote": "Tipificaremos el delito de devolución sumaria en frontera y eliminaremos la disposición adicional de la Ley de Extranjería que legitima esta práctica",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=149:~:text=Tipificaremos%20el%20delito%20de,que%20legitima%20esta%20pr%C3%A1ctica"
-    },
-    "programa:sumar-inmigracion-7": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 105",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105",
-      "quote": "Garantizar el acceso universal al Sistema Nacional de Salud eliminando las barreras administrativas y legales que impiden la cobertura sanitaria universal",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=105:~:text=Garantizar%20el%20acceso%20universal%20al%20Sistema%20Nacional%20de,y%20legales%20que%20impiden%20la%20cobertura%20sanitaria%20universal"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 46",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=46",
+      "quote": "Establecer un nuevo modelo de protección permanente de las fronteras terrestres, marítimas y aéreas, con parti - cipación de las Fuerzas Armadas",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=46:~:text=Establecer%20un%20nuevo%20modelo,de%20las%20Fuerzas%20Armadas"
     },
     "programa:vox-inmigracion-11": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 102",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102",
-      "quote": "Los inmigrantes ilegales no podrán empadronarse ni adqui - rir con ello los beneficios y las ayudas correspondientes.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102:~:text=Los%20inmigrantes%20ilegales%20no,y%20las%20ayudas%20correspondientes."
-    },
-    "programa:vox-inmigracion-2": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 100",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100",
-      "quote": "Inmediata expulsión de todos los inmigrantes que acce - dan ilegalmente a nuestro país.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100:~:text=Inmediata%20expulsi%C3%B3n%20de%20todos,ilegalmente%20a%20nuestro%20pa%C3%ADs."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 7",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=7",
+      "quote": "Militarización de la frontera para repeler cualquier in - tento futuro de invasión o ataque híbrido.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=7:~:text=Militarizaci%C3%B3n%20de%20la%20frontera,invasi%C3%B3n%20o%20ataque%20h%C3%ADbrido."
     },
     "programa:vox-inmigracion-3": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 103",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=103",
-      "quote": "Supresión de la institución del arraigo como forma de regu - lar la inmigración ilegal y revocación de las pasarelas rápidas para adquirir la nacionalidad española.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=103:~:text=Supresi%C3%B3n%20de%20la%20instituci%C3%B3n,adquirir%20la%20nacionalidad%20espa%C3%B1ola."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 15",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15",
+      "quote": "Repatriación de quienes permanezcan en situación ilegal en nuestra nación.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15:~:text=Repatriaci%C3%B3n%20de%20quienes%20permanezcan,ilegal%20en%20nuestra%20naci%C3%B3n."
     },
     "programa:vox-inmigracion-4": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 100",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100",
-      "quote": "Exigiremos que las ayudas sociales estén vinculadas a la residencia legal y no al mero empadronamiento.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=100:~:text=Exigiremos%20que%20las%20ayudas,no%20al%20mero%20empadronamiento."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 15",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15",
+      "quote": "Supresión de la institución del arraigo como forma de atajar la inmigración ilegal y revocación de las pasa - relas rápidas para adquirir la nacionalidad española.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15:~:text=Supresi%C3%B3n%20de%20la%20instituci%C3%B3n,adquirir%20la%20nacionalidad%20espa%C3%B1ola."
     },
     "programa:vox-inmigracion-5": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 102",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102",
-      "quote": "Impulsaremos un bloqueo naval que proteja nuestras cos - tas de la llegada masiva de inmigrantes ilegales",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=102:~:text=Impulsaremos%20un%20bloqueo%20naval,masiva%20de%20inmigrantes%20ilegales"
-    },
-    "programa:vox-inmigracion-7": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 91",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=91",
-      "quote": "Despliegue militar en las fronteras de Ceuta, Melilla y Canarias",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=91:~:text=Despliegue%20militar%20en%20las,Ceuta%2C%20Melilla%20y%20Canarias"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 15",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15",
+      "quote": "Devolución de meno - res extranjeros no acompañados a sus padres o a las",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=15:~:text=Devoluci%C3%B3n%20de%20meno%20%2D,padres%20o%20a%20las"
     }
   },
   "intro": {
-    "text": "Se trata de qué hacer con las personas extranjeras en situación irregular, el peso de las expulsiones, los requisitos para obtener la nacionalidad, la gestión de la frontera y el acceso a ayudas y servicios públicos. En el Congreso, Sumar, Podemos, ERC, Bildu y BNG votaron abrir un proceso extraordinario de residencia, y PP, Vox y Junts, en contra; PP y Vox también apoyaron hacer más exigentes los requisitos de la nacionalidad. En sus programas de 2023, Sumar, Bildu y BNG proponen garantizar ayudas y servicios con independencia de la situación administrativa, y Vox, que dependan de la residencia legal.",
-    "summary": "Preguntas sobre inmigración: personas en situación irregular, expulsiones, nacionalidad, control de fronteras y acceso a ayudas y servicios."
+    "text": "Se decide qué hacer con las personas extranjeras en situación irregular, cuánto peso dar a las expulsiones, si endurecer el acceso a la nacionalidad, cómo atender a los menores que llegan solos y cómo controlar las fronteras. En el Congreso, Sumar, Podemos, ERC, Bildu y BNG votaron abrir un proceso extraordinario de residencia, y PP, Vox y Junts, en contra. En su programa, Frente Amplio, Podemos y Bildu proponen un procedimiento de regularización permanente; PP plantea permitir solo casos individuales excepcionales y Vox, no regularizar en ningún caso. En su programa, PSOE, Podemos y ERC proponen centrar el esfuerzo en ampliar vías legales y seguras de entrada.",
+    "summary": "Preguntas sobre inmigración: personas en situación irregular, expulsiones, nacionalidad, menores que llegan solos y control de fronteras."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "442c51e4a759f99d"
+  "updated": "2026-11-22",
+  "hash": "d8aecd5d1744ccc4"
 }

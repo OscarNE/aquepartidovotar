@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Podemos plantea una moratoria a la compra de tierras fértiles por fondos y grandes corporaciones; Frente Amplio excluye de las ayudas a fondos de inversión y grandes sociedades; PSOE, Frente Amplio y Podemos proponen bancos públicos de tierras para jóvenes y nuevos agricultores; Junts propone una exención fiscal a quien transmita o arriende fincas a jóvenes agricultores.
+
+id = "rural-grandes-propietarios-tierra"
+tema = "rural"
+texto = "¿Qué instrumento debería priorizar la política pública en relación con la propiedad y el uso de la tierra agraria?"
+contexto = "Los programas proponen instrumentos distintos para la tierra agraria: limitar ciertas compras, condicionar las ayudas europeas, crear bancos públicos de tierras o incentivar fiscalmente la cesión a jóvenes agricultores. Se pide elegir el que se considere prioritario."
+propuestas = ["podemos-rural-2", "frente-amplio-rural-4", "psoe-rural-3", "frente-amplio-rural-3", "podemos-rural-1", "junts-rural-5"]
+
+[[respuestas]]
+id = "limitar-compras"
+texto = "Limitar por ley la compra de tierras de cultivo por fondos de inversión y grandes empresas."
+
+[[respuestas]]
+id = "condicionar-ayudas"
+texto = "Dejar esas compras libres, pero excluir a esos compradores de las ayudas agrarias europeas."
+
+[[respuestas]]
+id = "banco-publico"
+texto = "Crear un banco público de tierras que facilite a jóvenes y nuevos agricultores el acceso a fincas."
+
+[[respuestas]]
+id = "incentivo-fiscal"
+texto = "Dar ventajas fiscales a quien venda o arriende fincas rústicas a jóvenes agricultores o profesionales."

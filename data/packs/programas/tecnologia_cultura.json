@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Digital, IA, cultura, medios, deporte",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Tecnología y cultura",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,652 +28,756 @@
  ],
  "propuestas": [
   {
-   "cita": "DESARROLLAREMOS LA ESTRA TEGIA NACIONAL DE IA, poniendo en marcha la Agencia Española de Supervisión.",
-   "eleccion": "generales-2023",
+   "cita": "Cada trabajador tendrá un cheque de formación, que conservará, aunque cambie de empresa, para formarse donde elija.",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-1",
-   "pagina": 22,
+   "pagina": 45,
    "partido": "pp",
-   "resumen": "Desarrollar la Estrategia Nacional de IA con Agencia Española de Supervisión e impulsar el reglamento europeo"
+   "resumen": "Cheque de formación en IA para cada trabajador, financiado con las cuotas de formación existentes"
   },
   {
-   "cita": "IMPULSAREMOS EL SANDBOX LEGISLA TIVO para poner a prueba los requisitos del reglamento europeo.",
-   "eleccion": "generales-2023",
+   "cita": "Los proyectos en inteligencia artificial, semiconductores, biotecnología, baterías o del sector aeroespacial tendrán durante siete años un trato fiscal más favorable.",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-2",
-   "pagina": 22,
+   "pagina": 48,
    "partido": "pp",
-   "resumen": "Sandbox legislativo para probar el reglamento europeo de IA"
+   "resumen": "Zonas de innovación estratégica con trato fiscal favorable siete años para proyectos tecnológicos"
   },
   {
-   "cita": "Garantizaremos que la adopción de decisiones discrecionales quede reservada a personas",
-   "eleccion": "generales-2023",
+   "cita": "La Agencia Española de Supervisión de Inteligencia Artificial (AESIA) acompañará a las empresas en el cumplimiento de las nuevas reglas, y no se limitará a vigilarlas.",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-3",
-   "pagina": 90,
+   "pagina": 48,
    "partido": "pp",
-   "resumen": "Transparencia de la IA y algoritmos públicos; decisiones discrecionales reservadas a personas"
+   "resumen": "Impulsar la IA en la economía real, con entornos de prueba y una AESIA que acompañe a las empresas"
   },
   {
-   "cita": "PONDREMOS EN MARCHA UN PLAN DE ROBOTIZACIÓN DE LA ADMINISTRACIÓN",
-   "eleccion": "generales-2023",
+   "cita": "los profesionales que vengan a trabajar en grandes proyectos tecnológicos tributarán al 20% durante seis años.",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-4",
-   "pagina": 90,
+   "pagina": 48,
    "partido": "pp",
-   "resumen": "Plan de robotización y digitalización de la Administración, con teléfono de ayuda digital"
+   "resumen": "Tributación al 20 % durante seis años para profesionales de grandes proyectos tecnológicos"
   },
   {
-   "cita": "APROBAREMOS UNA NUEVA LEY DE MECENAZGO para impulsar las industrias e instituciones culturales.",
-   "eleccion": "generales-2023",
+   "cita": "a través de una nueva Ley de Mecenazgo.",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-5",
-   "pagina": 106,
+   "pagina": 38,
    "partido": "pp",
-   "resumen": "Nueva ley de mecenazgo y de patrimonio cultural"
+   "resumen": "Nueva Ley de Mecenazgo para cultura, ciencia y deporte"
   },
   {
-   "cita": "VAMOS A COMPLETAR Y MEJORAR EL ESTATUTO DEL ARTISTA, con medidas como la simplificación del nuevo régimen de prestación de desempleo",
-   "eleccion": "generales-2023",
+   "cita": "Corregiremos los sesgos ideológicos que han excluido del apoyo institucional a determinados proyectos culturales y acabaremos con la censura y la cultura de la cancelación.",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-6",
-   "pagina": 107,
+   "pagina": 38,
    "partido": "pp",
-   "resumen": "Completar el Estatuto del Artista"
+   "resumen": "Acabar con sesgos ideológicos y la cultura de la cancelación en ayudas culturales"
   },
   {
-   "cita": "REFORZAREMOS EL INSTITUTO CERVANTES como el mayor organismo cultural del mundo en lengua española",
-   "eleccion": "generales-2023",
+   "cita": "empezando por la restitución del Premio Nacional de Tauromaquia",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-7",
-   "pagina": 106,
+   "pagina": 38,
    "partido": "pp",
-   "resumen": "Reforzar el Instituto Cervantes y promover el español, incluso en la IA"
+   "resumen": "Restituir el Premio Nacional de Tauromaquia y proteger tradiciones populares"
   },
   {
-   "cita": "Garantizaremos en las competiciones femeninas que el sexo biológico ordene las categorías deportivas",
-   "eleccion": "generales-2023",
+   "cita": "Reforzaremos el liderazgo del Instituto Cervantes como el mayor organismo cultural del mundo en lengua española",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-8",
-   "pagina": 109,
+   "pagina": 38,
    "partido": "pp",
-   "resumen": "Garantizar que el sexo biológico ordene las categorías en competiciones deportivas femeninas"
+   "resumen": "Reforzar el Instituto Cervantes y proyectar el español"
   },
   {
-   "cita": "hasta alcanzar, como mínimo, las tres horas lectivas",
-   "eleccion": "generales-2023",
+   "cita": "Defenderemos que España albergue la final del Mundial de fútbol de 2030 y condicionaremos a ello nuestra participación en la competición.",
+   "eleccion": "generales-2026",
    "id": "pp-tecnologia_cultura-9",
-   "pagina": 109,
-   "partido": "pp",
-   "resumen": "Aumentar la Educación Física hasta un mínimo de tres horas lectivas y generalizar la receta deportiva"
-  },
-  {
-   "cita": "IMPULSAREMOS UN PLAN ESTRA TÉGICO PARA LA RECUPERACIÓN, TRANSFORMACIÓN Y CRECIMIENTO EMPRESARIAL DE CORREOS",
-   "eleccion": "generales-2023",
-   "id": "pp-tecnologia_cultura-10",
-   "pagina": 89,
-   "partido": "pp",
-   "resumen": "Plan estratégico de recuperación de Correos"
-  },
-  {
-   "cita": "PROMOVEREMOS LA SEGURIDAD EN EL CIBERESPACIO Y LA SOBERANÍA DIGITAL dotando al Estado de los recursos técnicos y humanos adecuados.",
-   "eleccion": "generales-2023",
-   "id": "pp-tecnologia_cultura-11",
-   "pagina": 103,
-   "partido": "pp",
-   "resumen": "Reforzar la ciberseguridad y la soberanía digital"
-  },
-  {
-   "cita": "Pondremos en marcha la Agencia Española de Supervisión de Inteligencia Artificial para analizar",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-1",
-   "pagina": 54,
-   "partido": "psoe",
-   "resumen": "Crear la Agencia Española de Supervisión de la Inteligencia Artificial"
-  },
-  {
-   "cita": "convocaremos un grupo de trabajo con el sector privado y expertos para articular una regulación adecuada del acceso de menores a internet/redes sociales",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-2",
-   "pagina": 29,
-   "partido": "psoe",
-   "resumen": "Regular el acceso de menores a redes sociales con un grupo de trabajo"
-  },
-  {
-   "cita": "Seguiremos garantizando la conectividad digital ultrarrápida en el 100% del territorio",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-3",
-   "pagina": 29,
-   "partido": "psoe",
-   "resumen": "Conectividad ultrarrápida en el 100% del territorio"
-  },
-  {
-   "cita": "Impulsaremos a través del PERTE Chip la cadena de valor de la industria en distintas fases",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-4",
-   "pagina": 59,
-   "partido": "psoe",
-   "resumen": "Impulsar la industria de semiconductores con el PERTE Chip"
-  },
-  {
-   "cita": "Trabajaremos para alcanzar un Pacto de Estado por la Cultura con el resto de las fuerzas políticas",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-5",
-   "pagina": 123,
-   "partido": "psoe",
-   "resumen": "Pacto de Estado por la Cultura"
-  },
-  {
-   "cita": "Equipararemos las deducciones a las artes escénicas y la música con las que actualmente se han aprobado para el cine y las series.",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-6",
-   "pagina": 125,
-   "partido": "psoe",
-   "resumen": "Equiparar deducciones de artes escénicas y música con las del cine"
-  },
-  {
-   "cita": "Volveremos a tramitar la reforma de la Ley del cine",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-7",
-   "pagina": 127,
-   "partido": "psoe",
-   "resumen": "Reformar la Ley del cine"
-  },
-  {
-   "cita": "Seguiremos impulsando el uso de la inteligencia artificial en español y en el resto de lenguas cooficiales",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-8",
-   "pagina": 56,
-   "partido": "psoe",
-   "resumen": "Impulsar la IA en español y lenguas cooficiales"
-  },
-  {
-   "cita": "Desarrollaremos un Estatuto del Deportista.",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-9",
-   "pagina": 220,
-   "partido": "psoe",
-   "resumen": "Desarrollar un Estatuto del Deportista"
-  },
-  {
-   "cita": "Promoveremos el papel de RTVE y (y entes públicos de tv) como motor de la creación y producción audiovisual",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-10",
-   "pagina": 127,
-   "partido": "psoe",
-   "resumen": "Promover el papel de RTVE en la producción audiovisual"
-  },
-  {
-   "cita": "Impulsaremos planes de acción y de seguimiento continuo contra la desinformación",
-   "eleccion": "generales-2023",
-   "id": "psoe-tecnologia_cultura-11",
-   "pagina": 54,
-   "partido": "psoe",
-   "resumen": "Planes contra la desinformación"
-  },
-  {
-   "cita": "Crearemos una pasarela de datos de obligado pea - je para las grandes tecnológicas extranjeras",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-1",
-   "pagina": 81,
-   "partido": "vox",
-   "resumen": "Pasarela de datos con pago a particulares y tributación para tecnológicas extranjeras"
-  },
-  {
-   "cita": "Se aplicará el artículo 92 de la Constitución para convocar un referéndum y preguntar a los españoles si quieren sus datos sean almacenados",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-2",
-   "pagina": 157,
-   "partido": "vox",
-   "resumen": "Referéndum (art. 92 CE) sobre el almacenamiento de datos fuera de España"
-  },
-  {
-   "cita": "Prohibición de las ayudas directas públicas a medios priva - dos de información .",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-3",
-   "pagina": 157,
-   "partido": "vox",
-   "resumen": "Prohibir ayudas públicas directas a medios privados"
-  },
-  {
-   "cita": "Aprobación de una legislación que impida que las grandes plataformas digitales se conviertan en tribunales de ex - cepción",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-4",
-   "pagina": 156,
-   "partido": "vox",
-   "resumen": "Impedir que las plataformas digitales actúen como tribunales de excepción"
-  },
-  {
-   "cita": "Aprobación de una Ley de Concordia que fomente el en - cuentro y la reconciliación",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-5",
-   "pagina": 158,
-   "partido": "vox",
-   "resumen": "Ley de Concordia y derogación de la memoria histórica"
-  },
-  {
-   "cita": "Desmontaremos los oligopolios informativos garantizando la imparcialidad, la libre competencia y la pluralidad",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-6",
-   "pagina": 157,
-   "partido": "vox",
-   "resumen": "Desmontar oligopolios informativos"
-  },
-  {
-   "cita": "Apoyaremos con medidas fiscales y crediticias la tauroma - quia y los espectáculos taurinos.",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-7",
-   "pagina": 151,
-   "partido": "vox",
-   "resumen": "Apoyo fiscal y crediticio a la tauromaquia"
-  },
-  {
-   "cita": "mediante un plan nacional de catalogación, restauración, conservación y difusión de este, con el apoyo de una nueva ley de me - cenazgo.",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-8",
-   "pagina": 151,
-   "partido": "vox",
-   "resumen": "Plan nacional de patrimonio histórico-artístico y ley de mecenazgo"
-  },
-  {
-   "cita": "Apostaremos por programas específicos de prevención y aten - ción sobre el uso, abuso y adicción a nuevas tecnologías",
-   "eleccion": "generales-2023",
-   "id": "vox-tecnologia_cultura-9",
-   "pagina": 67,
-   "partido": "vox",
-   "resumen": "Prevención de adicción a nuevas tecnologías y videojuegos en jóvenes"
-  },
-  {
-   "cita": "Creación de una Agencia Pública para la Transición Digital. Se debe promover el despliegue de una agencia que permita la gestión de sistemas de tecnologías libres",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-1",
-   "pagina": 181,
-   "partido": "sumar",
-   "resumen": "Crear una Agencia Pública para la Transición Digital y promover software libre en las administraciones"
-  },
-  {
-   "cita": "La ley debe garantizar la protección de datos, la neutralidad en la red y la definición de Internet como un servicio universal gratuito para el conjunto de la ciudadanía.",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-2",
-   "pagina": 179,
-   "partido": "sumar",
-   "resumen": "Garantizar neutralidad de la red e Internet como servicio universal gratuito"
-  },
-  {
-   "cita": "la empresa deberá demostrar que el sistema de inteligencia artificial utilizado en el ámbito laboral no incorpora sesgos que puedan traducirse en discriminación.",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-3",
-   "pagina": 26,
-   "partido": "sumar",
-   "resumen": "Auditoría algorítmica obligatoria en el ámbito laboral"
-  },
-  {
-   "cita": "ninguna empresa podrá explotar los datos sin autorización previa de este organismo regulador",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-4",
-   "pagina": 180,
-   "partido": "sumar",
-   "resumen": "Propiedad común de los datos gestionada por un organismo público que autorice su explotación"
-  },
-  {
-   "cita": "haremos la cultura más accesible mediante la extensión del Bono Cultural Joven a toda la población entre 16 y 30 años.",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-5",
-   "pagina": 167,
-   "partido": "sumar",
-   "resumen": "Ley de derechos culturales y extensión del Bono Cultural Joven a toda la población de 16 a 30 años"
-  },
-  {
-   "cita": "hasta alcanzar un horizonte del 1% en los Presupuestos Generales del Estado",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-6",
-   "pagina": 169,
-   "partido": "sumar",
-   "resumen": "Aumentar el presupuesto de cultura hasta el 1 % de los PGE"
-  },
-  {
-   "cita": "Impulsaremos el desarrollo de un Estatuto para la Creación Digital que dé cuerpo y protección jurídica a los trabajadores y las trabajadoras",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-7",
-   "pagina": 170,
-   "partido": "sumar",
-   "resumen": "Desarrollar el Estatuto del Artista y crear un Estatuto para la Creación Digital"
-  },
-  {
-   "cita": "eleve la irrisoria inversión en deporte desde el 0,06% actual hasta el 0,25% del PIB a medio plazo",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-8",
-   "pagina": 178,
-   "partido": "sumar",
-   "resumen": "Elevar la inversión pública en deporte del 0,06 % al 0,25 % del PIB"
-  },
-  {
-   "cita": "Garantizar un mínimo de tres horas semanales de educación física en la enseñanza educativa obligatoria",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-9",
-   "pagina": 176,
-   "partido": "sumar",
-   "resumen": "Garantizar tres horas semanales de educación física y crear un cheque deporte para menores"
-  },
-  {
-   "cita": "desarrollar una normativa destinada a impedir los monopolios en los medios de comunicación con la limitación del porcentaje de un mismo ámbito comunicacional",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-10",
-   "pagina": 181,
-   "partido": "sumar",
-   "resumen": "Limitar la concentración de medios de comunicación"
-  },
-  {
-   "cita": "Aprobación de una ley de loot boxes o cajas botín.",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-11",
-   "pagina": 21,
-   "partido": "sumar",
-   "resumen": "Regular las loot boxes para proteger a menores"
-  },
-  {
-   "cita": "alcanzar una inversión en ciencia e innovación del 3% del PIB en 2027",
-   "eleccion": "generales-2023",
-   "id": "sumar-tecnologia_cultura-12",
-   "pagina": 166,
-   "partido": "sumar",
-   "resumen": "Objetivo de inversión en I+D+i del 3 % del PIB en 2027 y 4 % en 2030"
-  },
-  {
-   "cita": "Transferir íntegrament les competències del Ministeri de Cultura i dels seus organismes, i la corresponent dotació pressupostària, a la Generalitat de Catalunya",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-1",
-   "pagina": 117,
-   "partido": "erc",
-   "resumen": "Transferir íntegramente las competencias y presupuesto del Ministerio de Cultura a las comunidades"
-  },
-  {
-   "cita": "Reduir l’IVA al 4% a tots els productes, serveis i esdeveniments culturals, amb independència del seu suport físic o digital.",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-2",
-   "pagina": 117,
-   "partido": "erc",
-   "resumen": "Reducir el IVA al 4% a todos los productos, servicios y eventos culturales"
-  },
-  {
-   "cita": "Derogar la llei 18/2013, de 12 de novembre, per la regulació de la Tauromàquia com patrimoni cultural",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-3",
-   "pagina": 117,
-   "partido": "erc",
-   "resumen": "Derogar la ley de la tauromaquia como patrimonio cultural"
-  },
-  {
-   "cita": "Dissolució del Ministeri d’Esports i transferència de les seves competències i recursos a la Generalitat de Catalunya",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-4",
-   "pagina": 64,
-   "partido": "erc",
-   "resumen": "Disolver el Ministerio de Deportes y transferir sus competencias a las comunidades"
-  },
-  {
-   "cita": "Reducció de l’IVA de l’activitat física i esportiva. Aplicació del tipus reduït amb caràcter general",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-5",
-   "pagina": 64,
-   "partido": "erc",
-   "resumen": "Reducir el IVA de la actividad física y deportiva"
-  },
-  {
-   "cita": "Reservar l'espai radioelèctric per a la reciprocitat d’emissions, en alta definició, de les radiotelevisions públiques de Catalunya, el País Valencià i les Illes Balears",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-6",
-   "pagina": 125,
-   "partido": "erc",
-   "resumen": "Reservar espacio radioeléctrico para la reciprocidad de emisiones de las TV públicas catalana, valenciana y balear"
-  },
-  {
-   "cita": "Garantir les emissions de la TDT més enllà de 2030, com a opció gratuïta, universal, neutral i eficient",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-7",
-   "pagina": 125,
-   "partido": "erc",
-   "resumen": "Garantizar la TDT más allá de 2030 como opción gratuita y universal"
-  },
-  {
-   "cita": "Creació d’una comissió d’investigació per aclarir l’espionatge de Pegasus i altres malware.",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-8",
-   "pagina": 87,
-   "partido": "erc",
-   "resumen": "Crear una comisión de investigación sobre el espionaje con Pegasus"
-  },
-  {
-   "cita": "Desenvolupar les xarxes d’alta velocitat de fibra òptica fins a la llar al 100% del territori, incloent-hi els polígons industrials i les zones d’activitat econòmica.",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-9",
-   "pagina": 87,
-   "partido": "erc",
-   "resumen": "Fibra óptica hasta el hogar en el 100% del territorio"
-  },
-  {
-   "cita": "Augmentar la quantia i durada de la prestació especial d’atur per a persones artistes fins als 6 mesos i el 125% del IPREM",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-10",
-   "pagina": 118,
-   "partido": "erc",
-   "resumen": "Ampliar la prestación especial de desempleo de artistas a 6 meses"
-  },
-  {
-   "cita": "Modificar la definició oficial de productor independent que protegeixi i permeti a les petites productores no dependents de conglomerats corporatius sobreviure",
-   "eleccion": "generales-2023",
-   "id": "erc-tecnologia_cultura-11",
-   "pagina": 125,
-   "partido": "erc",
-   "resumen": "Modificar la definición de productor independiente para proteger a pequeñas productoras"
-  },
-  {
-   "cita": "Exigir al govern espanyol que reclami l’oficialitat del català a la Unió Europea, especialment ara que Espanya ocupa la Presidència del seu Consell.",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-1",
-   "pagina": 137,
-   "partido": "junts",
-   "resumen": "Oficialidad del catalán en la UE"
-  },
-  {
-   "cita": "Crear un registre, similar al que s’estableix en el GDPR, que obligui a les empreses a declarar quins són els sistemes de IA que utilitzen",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-2",
-   "pagina": 50,
-   "partido": "junts",
-   "resumen": "Regular la IA: registro obligatorio de sistemas, límites a los datos y juzgados especializados"
-  },
-  {
-   "cita": "Transferir totes les competències en matèria de protecció d’infraestructures crítiques, els serveis bàsics i la Ciberseguretat de l’administració pública",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-3",
-   "pagina": 51,
-   "partido": "junts",
-   "resumen": "Transferir a Cataluña la ciberseguridad y la protección de infraestructuras críticas"
-  },
-  {
-   "cita": "Recuperar, per a la Corporació Catalana de Mitjans Audiovisuals (CCMA), el múltiple que li va ser retirat.",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-4",
-   "pagina": 140,
-   "partido": "junts",
-   "resumen": "Recuperar para la CCMA el múltiplex retirado y garantizar la recepción de TV y radio en catalán en todo el dominio lingüístico"
-  },
-  {
-   "cita": "Seguir impulsant la participació oficial internacional de les seleccions i dels esportistes catalans sense haver de comptar amb l’autorització del CSD.",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-5",
-   "pagina": 134,
-   "partido": "junts",
-   "resumen": "Participación internacional oficial de las selecciones catalanas sin autorización del CSD y reconocimiento del Comité Olímpico de Cataluña"
-  },
-  {
-   "cita": "Aplicar un IVA reduït a la prestació de serveis esportius per part de les entitats i activitats esportives.",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-6",
-   "pagina": 135,
-   "partido": "junts",
-   "resumen": "IVA reducido para servicios deportivos y mejora del mecenazgo"
-  },
-  {
-   "cita": "Reprendre la Llei del Cinema defensant la presència del català, garantint mecanismes fiscals i subvencions",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-7",
-   "pagina": 139,
-   "partido": "junts",
-   "resumen": "Retomar la Ley del Mecenazgo y la Ley del Cine con presencia del catalán"
-  },
-  {
-   "cita": "El govern espanyol també hauria de territorialitzar els fons estatals destinats a llengua i cultura, aportant-los directament al govern de Catalunya per a la seva gestió.",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-8",
-   "pagina": 136,
-   "partido": "junts",
-   "resumen": "Territorializar los fondos estatales de cultura y lengua y más recursos para museos consorciados"
-  },
-  {
-   "cita": "s’ha de baixar l’IVA dels serveis funeraris o l’IVA de la prestació de serveis amb elevada capacitat d’ocupació com són els serveis de perruqueria o els serveis vinculats a la pràctica de l’esport o reduir al 4% els de la cultura.",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-9",
-   "pagina": 60,
-   "partido": "junts",
-   "resumen": "Bajar al 4 % el IVA de la cultura"
-  },
-  {
-   "cita": "Recuperació del patrimoni espoliat per l’Estat: Ateneus, Fons de la Generalitat a l’Arxiu de la Corona d’Aragó, Papers de Salamanca, Arxiu d’Àvila.",
-   "eleccion": "generales-2023",
-   "id": "junts-tecnologia_cultura-10",
-   "pagina": 138,
-   "partido": "junts",
-   "resumen": "Estatuto del artista y recuperación del patrimonio como los Papeles de Salamanca"
-  },
-  {
-   "cita": "Extender y ampliar el uso del euskera en el ámbito digital y audiovisual, clave para promover su uso y conocimiento entre las generaciones más jóvenes.",
-   "eleccion": "generales-2023",
-   "id": "bildu-tecnologia_cultura-1",
-   "pagina": 15,
-   "partido": "bildu",
-   "resumen": "Extender el uso del euskera en el ámbito digital y audiovisual para fomentarlo entre los jóvenes"
-  },
-  {
-   "cita": "Blindar nuestros modelos educativos y curriculares y sus características lingüísticas, no permitiendo ningún tipo de intromisión ni cambio impuesto",
-   "eleccion": "generales-2023",
-   "id": "bildu-tecnologia_cultura-2",
-   "pagina": 15,
-   "partido": "bildu",
-   "resumen": "Garantizar el uso del euskera en las administraciones del Estado y blindar los modelos educativos lingüísticos propios"
-  },
-  {
-   "cita": "Exigiremos la transferencia de todas las competencias pendientes contempladas en el Estatuto Vasco y el Amejoramiento Navarro",
-   "eleccion": "generales-2023",
-   "id": "bildu-tecnologia_cultura-3",
-   "pagina": 15,
-   "partido": "bildu",
-   "resumen": "Transferir la competencia de I+D+i"
-  },
-  {
-   "cita": "garantizar un uso ético y responsable de estas tecnologías a través de una regulación basada en el respeto a los Derechos Humanos",
-   "eleccion": "generales-2023",
-   "id": "pnv-tecnologia_cultura-1",
-   "pagina": 9,
-   "partido": "pnv",
-   "resumen": "Regular la IA desde las instituciones europeas, basada en los derechos humanos."
-  },
-  {
-   "cita": "es necesario seguir promoviendo una cultura de ciberseguridad, dinamizar la actividad económica relacionada con su aplicación",
-   "eleccion": "generales-2023",
-   "id": "pnv-tecnologia_cultura-2",
-   "pagina": 40,
-   "partido": "pnv",
-   "resumen": "Promover la ciberseguridad."
-  },
-  {
-   "cita": "Mantener y aumentar progresivamente la dotación presupuestaria establecida en la Ley de Cine",
-   "eleccion": "generales-2023",
-   "id": "pnv-tecnologia_cultura-3",
-   "pagina": 8,
-   "partido": "pnv",
-   "resumen": "Aumentar la dotación de la Ley de Cine para producciones en lenguas cooficiales."
-  },
-  {
-   "cita": "contribuyan efectivamente al impulso de la digitalización de la lengua vasca",
-   "eleccion": "generales-2023",
-   "id": "pnv-tecnologia_cultura-4",
-   "pagina": 9,
-   "partido": "pnv",
-   "resumen": "Exigir que el PERTE de la lengua contribuya a la digitalización del euskera."
-  },
-  {
-   "cita": "Seguiremos exigiendo que se den todos los pasos necesarios para que la presencia internacional de Euskadi en el deporte sea realidad.",
-   "eleccion": "generales-2023",
-   "id": "pnv-tecnologia_cultura-5",
-   "pagina": 9,
-   "partido": "pnv",
-   "resumen": "Lograr presencia internacional de las selecciones vascas."
-  },
-  {
-   "cita": "Impulsar la adhesión a la Patente Europea con efecto unitario.",
-   "eleccion": "generales-2023",
-   "id": "pnv-tecnologia_cultura-6",
    "pagina": 39,
-   "partido": "pnv",
-   "resumen": "Impulsar la adhesión a la Patente Europea con efecto unitario."
+   "partido": "pp",
+   "resumen": "Defender la final del Mundial 2030 en España y condicionar la participación a ello"
   },
   {
-   "cita": "Garantir a presenza normalizada da lingua e das producións culturais galegas en RtVE, así como o incremento das horas de desconexión territorial en lingua galega e a recuperación de Radio 4",
-   "eleccion": "generales-2023",
+   "cita": "Reforzaremos la protección de los periodistas, de sus fuentes y del secreto profesional.",
+   "eleccion": "generales-2026",
+   "id": "pp-tecnologia_cultura-10",
+   "pagina": 27,
+   "partido": "pp",
+   "resumen": "Garantizar libertad de prensa y protección de periodistas y sus fuentes"
+  },
+  {
+   "cita": "Garantizaremos que el sexo biológico sea el criterio para las categorías deportivas femeninas.",
+   "eleccion": "generales-2026",
+   "id": "pp-tecnologia_cultura-11",
+   "pagina": 35,
+   "partido": "pp",
+   "resumen": "Sexo biológico como criterio en categorías deportivas femeninas"
+  },
+  {
+   "cita": "Establecer a 16 años la edad mínima para usar redes sociales.",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-1",
+   "pagina": 95,
+   "partido": "psoe",
+   "resumen": "Edad mínima de 16 años para redes sociales con verificación obligatoria"
+  },
+  {
+   "cita": "Aprobar la Ley para el buen uso y la gobernanza de la inteligencia artificial.",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-2",
+   "pagina": 96,
+   "partido": "psoe",
+   "resumen": "Ley de gobernanza de la IA con supervisión humana, etiquetado y sanciones"
+  },
+  {
+   "cita": "Aprobar una Ley de Transparencia Algorítmica. Establecer auditorías independientes de los sistemas de IA que afecten a derechos",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-3",
+   "pagina": 96,
+   "partido": "psoe",
+   "resumen": "Ley de Transparencia Algorítmica con auditorías independientes"
+  },
+  {
+   "cita": "Dar a la CNMC los poderes necesarios para hacer cumplir en España el Reglamento europeo de Servicios Digitales",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-4",
+   "pagina": 96,
+   "partido": "psoe",
+   "resumen": "Dar poderes a la CNMC frente a las plataformas"
+  },
+  {
+   "cita": "Aumentar los impuestos a los tecnooligarcas, complementando la actual tasa Google.",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-5",
+   "pagina": 48,
+   "partido": "psoe",
+   "resumen": "Gravar más a los tecnooligarcas"
+  },
+  {
+   "cita": "Aprobar una Ley General de Cultura que garantice los derechos culturales , la libertad de creación y una financiación estable",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-6",
+   "pagina": 103,
+   "partido": "psoe",
+   "resumen": "Aprobar una Ley General de Cultura"
+  },
+  {
+   "cita": "Crear un abono de cine de 15 euros al mes para menores de 25 años, en colaboración con el sector, y reforzar el Bono Cultural Joven.",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-7",
+   "pagina": 103,
+   "partido": "psoe",
+   "resumen": "Abono de cine de 15 euros al mes para menores de 25 años"
+  },
+  {
+   "cita": "garantizando que los creadores autoricen y cobren por el uso de sus obras en el desarrollo de la inteligencia artificial.",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-8",
+   "pagina": 103,
+   "partido": "psoe",
+   "resumen": "Creadores cobren por el uso de sus obras en IA"
+  },
+  {
+   "cita": "Impulsar una Estrategia Integral contra el Sedentarismo y de Promoción de la Actividad Física, extendiendo la receta deportiva",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-9",
+   "pagina": 55,
+   "partido": "psoe",
+   "resumen": "Estrategia contra el sedentarismo con receta deportiva"
+  },
+  {
+   "cita": "Impulsar la igualdad efectiva en el deporte y la profesionalización del fútbol femenino",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-10",
+   "pagina": 55,
+   "partido": "psoe",
+   "resumen": "Profesionalizar el fútbol femenino"
+  },
+  {
+   "cita": "Aprobar una Estrategia integral frente a la desinformación. Basada en la transparencia, el pluralismo, la protección de la libertad de expresión",
+   "eleccion": "generales-2026",
+   "id": "psoe-tecnologia_cultura-11",
+   "pagina": 96,
+   "partido": "psoe",
+   "resumen": "Estrategia integral contra la desinformación"
+  },
+  {
+   "cita": "Impulsar la investigación, el desarrollo y la aplicación de la inteligencia artificial como motor de desarrollo de la economía nacional",
+   "eleccion": "generales-2026",
+   "id": "vox-tecnologia_cultura-1",
+   "pagina": 27,
+   "partido": "vox",
+   "resumen": "Impulsar la inteligencia artificial en la economía y la administración"
+  },
+  {
+   "cita": "Creación de un expediente digital único y centralizado que unifique la gestión de trámites para ciudadanos y empresas",
+   "eleccion": "generales-2026",
+   "id": "vox-tecnologia_cultura-2",
+   "pagina": 27,
+   "partido": "vox",
+   "resumen": "Ventanilla y dato único digital en la Administración"
+  },
+  {
+   "cita": "Fin de la cita previa. Derecho a ser atendido presen - cialmente en cualquier oficina pública de forma inme - diata sin necesidad de solicitar turno por internet.",
+   "eleccion": "generales-2026",
+   "id": "vox-tecnologia_cultura-3",
+   "pagina": 27,
+   "partido": "vox",
+   "resumen": "Fin de la cita previa"
+  },
+  {
+   "cita": "Re - ducción de impuestos para el arte y los espectáculos en vivo. Nueva Ley de Mecenazgo para elevar las deduc - ciones del IRPF.",
+   "eleccion": "generales-2026",
+   "id": "vox-tecnologia_cultura-4",
+   "pagina": 43,
+   "partido": "vox",
+   "resumen": "Nueva Ley de Mecenazgo y rebaja de impuestos para el arte y espectáculos"
+  },
+  {
+   "cita": "Defensa de la Tauromaquia y promoción de la difusión del arte taurino",
+   "eleccion": "generales-2026",
+   "id": "vox-tecnologia_cultura-5",
+   "pagina": 43,
+   "partido": "vox",
+   "resumen": "Defender la tauromaquia"
+  },
+  {
+   "cita": "que debe regirse por criterios biológicos y deportivos objetivos para garantizar la igualdad real en la competición.",
+   "eleccion": "generales-2026",
+   "id": "vox-tecnologia_cultura-6",
+   "pagina": 43,
+   "partido": "vox",
+   "resumen": "Deporte femenino regido por criterios biológicos"
+  },
+  {
+   "cita": "Garantizar la libertad de expresión de todos los espa - ñoles frente a la deriva censora del Gobierno de Sán - chez.",
+   "eleccion": "generales-2026",
+   "id": "vox-tecnologia_cultura-7",
+   "pagina": 58,
+   "partido": "vox",
+   "resumen": "Garantizar la libertad de expresión frente a la censura gubernamental"
+  },
+  {
+   "cita": "Alcanzaremos durante la legislatura el objetivo de destinar a cultura el 2 % del gasto total del conjunto de las administraciones públicas",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-1",
+   "pagina": 34,
+   "partido": "frente-amplio",
+   "resumen": "Alcanzar el 2 % del gasto público en cultura"
+  },
+  {
+   "cita": "Derogaremos la Ley 18/2013 que reconoce y protege la tauromaquia como pa - trimonio cultural.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-2",
+   "pagina": 34,
+   "partido": "frente-amplio",
+   "resumen": "Derogar la ley de protección de la tauromaquia"
+  },
+  {
+   "cita": "Estableceremos un coste mínimo de envío obligatorio en la venta de libros a distancia",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-3",
+   "pagina": 36,
+   "partido": "frente-amplio",
+   "resumen": "Coste mínimo de envío en venta de libros a distancia"
+  },
+  {
+   "cita": "pudiendo imponer multas de hasta el 6 % de su facturación mundial.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-4",
+   "pagina": 119,
+   "partido": "frente-amplio",
+   "resumen": "CNMC supervisora de grandes plataformas con multas de hasta el 6 % de facturación"
+  },
+  {
+   "cita": "Reconoceremos el derecho de las personas usuarias a configurar el ordenamiento de sus contenidos en grandes plataformas",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-5",
+   "pagina": 119,
+   "partido": "frente-amplio",
+   "resumen": "Derecho a elegir el sistema de recomendación en grandes plataformas"
+  },
+  {
+   "cita": "Aprobaremos una ley específica para el buen uso de la IA en el sector público, que in - cluya un inventario público obligatorio de los sistemas en uso",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-6",
+   "pagina": 120,
+   "partido": "frente-amplio",
+   "resumen": "Ley para el uso de la IA en el sector público con inventario público"
+  },
+  {
+   "cita": "Prohibiremos las cajas de recompensa y mecánicas de juego de azar encubiertas en videojuegos dirigidos o al alcance de menores",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-7",
+   "pagina": 121,
+   "partido": "frente-amplio",
+   "resumen": "Prohibir cajas de recompensa en videojuegos"
+  },
+  {
+   "cita": "Fijaremos límites a la propiedad y al control cruzado de medios de comunicación en función de audiencias, ingresos publicitarios e influencia.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-8",
+   "pagina": 121,
+   "partido": "frente-amplio",
+   "resumen": "Límites a la concentración y propiedad cruzada de medios"
+  },
+  {
+   "cita": "Incorporaremos España al consorcio europeo creado en 2025 por Francia, Alemania, Italia, Países Bajos y Luxemburgo",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-9",
+   "pagina": 82,
+   "partido": "frente-amplio",
+   "resumen": "Adhesión al consorcio europeo de bienes comunes digitales"
+  },
+  {
+   "cita": "Estableceremos un gravamen sobre la actividad económica de los servicios digitales vinculados a los centros de datos («tasa nube»)",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-tecnologia_cultura-10",
+   "pagina": 82,
+   "partido": "frente-amplio",
+   "resumen": "Tasa nube sobre servicios digitales vinculados a centros de datos"
+  },
+  {
+   "cita": "Multiplicar por dos la partida de Cultura en los Presupuestos Generales del Estado en una legislatura.",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-1",
+   "pagina": 72,
+   "partido": "podemos",
+   "resumen": "Duplicar la partida de Cultura en los Presupuestos en una legislatura"
+  },
+  {
+   "cita": "Gratuidad de los museos públicos y centros de ciencia como medida para garantizar la cultura como un derecho básico y no como un bien mercantil.",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-2",
+   "pagina": 73,
+   "partido": "podemos",
+   "resumen": "Gratuidad de los museos públicos y centros de ciencia"
+  },
+  {
+   "cita": "creando un registro público de inclusión voluntaria que permita a los creadores decidir si sus obras pueden utilizarse en proyectos de IA",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-3",
+   "pagina": 47,
+   "partido": "podemos",
+   "resumen": "Desarrollar el Estatuto del Artista y registro voluntario para excluir obras del uso en IA"
+  },
+  {
+   "cita": "Creación de una plataforma pública de streaming para grupos y artistas musicales del Estado español alternativa a las existentes",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-4",
+   "pagina": 77,
+   "partido": "podemos",
+   "resumen": "Plataforma pública de streaming musical alternativa a Spotify"
+  },
+  {
+   "cita": "la creación de una red social pública que ejercite la máxima transparencia en sus algoritmos",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-5",
+   "pagina": 139,
+   "partido": "podemos",
+   "resumen": "Red social pública bajo control democrático"
+  },
+  {
+   "cita": "reserve un tercio a los medios públicos, un tercio a los privados y un tercio a los comunitarios.",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-6",
+   "pagina": 138,
+   "partido": "podemos",
+   "resumen": "Ley contra la concentración mediática y reparto del espacio audiovisual en tercios público, privado y comunitario"
+  },
+  {
+   "cita": "Aprobaremos una ley para garantizar que los grandes centros de datos, especialmente los destinados a la inte - ligencia artificial, cumplan requisitos estrictos de eficiencia ener - gética",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-7",
+   "pagina": 103,
+   "partido": "podemos",
+   "resumen": "Ley para limitar el consumo energético y de agua de los centros de datos de IA"
+  },
+  {
+   "cita": "Duplicaremos durante la próxima legislatura los presupuestos destinados al deporte femenino, al deporte inclusivo y al deporte base",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-8",
+   "pagina": 87,
+   "partido": "podemos",
+   "resumen": "Duplicar presupuestos de deporte femenino, inclusivo y de base, y paridad en federaciones"
+  },
+  {
+   "cita": "Aprobaremos una ley integral de protección de la infancia en el entorno digital que obligue a las plataformas a prevenir el ciberacoso, la explotación sexual y los diseños adictivos",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-9",
+   "pagina": 84,
+   "partido": "podemos",
+   "resumen": "Ley de protección de la infancia en el entorno digital"
+  },
+  {
+   "cita": "Creación de una imprenta pública. cuyo fin sea que las editoriales independientes cuyos contenidos cumplan con los requisitos de diversidad",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-10",
+   "pagina": 74,
+   "partido": "podemos",
+   "resumen": "Imprenta pública y plan de apoyo a editoriales independientes"
+  },
+  {
+   "cita": "Creación de una Agencia Estatal de Música. Para apoyar y estimular el ciclo de la creación, la interpretación y la investigación musical",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-11",
+   "pagina": 77,
+   "partido": "podemos",
+   "resumen": "Crear una Agencia Estatal de Música"
+  },
+  {
+   "cita": "Bajaremos el IVA del 10% al 5% y extenderemos el tipo reducido a los servicios artísticos prestados mediante cooperativas y sociedades de artistas",
+   "eleccion": "generales-2026",
+   "id": "podemos-tecnologia_cultura-12",
+   "pagina": 20,
+   "partido": "podemos",
+   "resumen": "Bajar el IVA de espectáculos culturales en vivo del 10 % al 5 %"
+  },
+  {
+   "cita": "Impulsar una estratègia de sobirania digital que redueixi la dependència de les grans corporacions tecnològiques i reforci les capacitats pròpies en infraestructures digitals",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-1",
+   "pagina": 34,
+   "partido": "erc",
+   "resumen": "Estrategia de soberanía digital que reduzca la dependencia de las grandes tecnológicas y use la contratación pública para soluciones europeas y abiertas."
+  },
+  {
+   "cita": "reforçar els drets digitals de la ciutadania mitjançant una legislació que garanteixi la transparència dels algoritmes i el dret de les persones a conèixer, comprendre i qüestionar les decisions automatitzades",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-2",
+   "pagina": 35,
+   "partido": "erc",
+   "resumen": "IA transparente y auditable, con derecho a conocer y cuestionar decisiones automatizadas y supervisión humana."
+  },
+  {
+   "cita": "Obligar les grans plataformes a establir mesures de prevenció, detecció i denúncia de pràctiques manipuladores o addictives.",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-3",
+   "pagina": 35,
+   "partido": "erc",
+   "resumen": "Obligar a las grandes plataformas a prevenir prácticas manipuladoras o adictivas y proteger a menores en el entorno digital."
+  },
+  {
+   "cita": "Impulsar un Pla de Sobirania Cultural per culminar el traspàs dels museus i equipaments culturals transferibles a Catalunya",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-4",
+   "pagina": 13,
+   "partido": "erc",
+   "resumen": "Plan de Soberanía Cultural: traspasar museos y equipamientos culturales y revisar la gobernanza del MNAC y MACBA."
+  },
+  {
+   "cita": "Exigir la modificació de la Llei del Patrimoni Històric espanyol perquè els recursos generats per les obres públiques estatals executades a Catalunya es transfereixin automàticament a la Generalitat",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-5",
+   "pagina": 13,
+   "partido": "erc",
+   "resumen": "Territorializar el 2 % cultural con un Fondo Catalán gestionado por la Generalitat."
+  },
+  {
+   "cita": "Completar l’Estatut de l’Artista perquè la fiscalitat, la Seguretat Social i la protecció laboral s’adaptin de manera real a la intermitència del treball cultural.",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-6",
+   "pagina": 13,
+   "partido": "erc",
+   "resumen": "Completar el Estatuto del Artista adaptando fiscalidad y Seguridad Social a la intermitencia."
+  },
+  {
+   "cita": "TVE reservarà un mínim del 25 % d’aquestes obres a produccions en les llengües oficials diferents del castellà.",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-7",
+   "pagina": 13,
+   "partido": "erc",
+   "resumen": "Cuotas de contenido audiovisual en lenguas oficiales distintas del castellano, también en TVE y plataformas."
+  },
+  {
+   "cita": "Defensar el dret de les seleccions catalanes a competir oficialment a escala internacional en totes les disciplines esportives i a tenir representació pròpia",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-8",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Oficialidad y reconocimiento internacional de las selecciones deportivas catalanas y reforma de la Ley del Deporte."
+  },
+  {
+   "cita": "Exigir que les pintures murals de la Sala Capitular de Sixena no siguin desmuntades ni traslladades del MNAC.",
+   "eleccion": "generales-2026",
+   "id": "erc-tecnologia_cultura-9",
+   "pagina": 13,
+   "partido": "erc",
+   "resumen": "Exigir que las pinturas murales de Sixena no sean trasladadas del MNAC."
+  },
+  {
+   "cita": "Exigir el traspàs directe i executiu a la Generalitat de la totalitat dels fons d’extensió de la banda ampla (programes UNICO i equivalents)",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-1",
+   "pagina": 80,
+   "partido": "junts",
+   "resumen": "Traspaso de telecomunicaciones y espectro, y fondos de banda ancha para fibra y 5G en el 100 % del territorio"
+  },
+  {
+   "cita": "Establir l’obligatorietat legal per a les grans plataformes digitals, xarxes socials i desenvolupadors de models d’intel·ligència artificial d’oferir el català com a llengua nativa",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-2",
+   "pagina": 80,
+   "partido": "junts",
+   "resumen": "Obligar a plataformas y desarrolladores de IA a ofrecer el catalán, con sanción"
+  },
+  {
+   "cita": "Exigir la presència directa de Catalunya en l’estructura d’aplicació del Reglament d’intel·ligència artificial (AI Act)",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-3",
+   "pagina": 80,
+   "partido": "junts",
+   "resumen": "Agencia catalana de gobernanza de la IA y presencia en la aplicación del AI Act"
+  },
+  {
+   "cita": "Obligar les grans plataformes digitals i xarxes socials a fer auditories algorítmiques, a fer servir sistemes de verificació d’edat respectuosos amb la privacitat",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-4",
+   "pagina": 61,
+   "partido": "junts",
+   "resumen": "Auditorías algorítmicas y verificación de edad para proteger a menores en redes"
+  },
+  {
+   "cita": "Aprovar un pla efectiu i calendaritzat de reducció de l’IVA del consum cultural",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-5",
+   "pagina": 25,
+   "partido": "junts",
+   "resumen": "Plan de reducción del IVA cultural y aplicar las medidas del CoNCA sobre el Estatuto del Artista"
+  },
+  {
+   "cita": "Traspassar a la Generalitat la titularitat de l’Arxiu de la Corona d’Aragó",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-6",
+   "pagina": 25,
+   "partido": "junts",
+   "resumen": "Traspasar a la Generalitat el Archivo de la Corona de Aragón y detener el traslado de las pinturas de Sixena"
+  },
+  {
+   "cita": "Reformar la Llei de propietat intel·lectual perquè els autors, traductors i altres creadors sàpiguen quan les seves obres s’utilitzen per entrenar sistemes d’intel·ligència artificial",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-7",
+   "pagina": 25,
+   "partido": "junts",
+   "resumen": "Reformar la propiedad intelectual para que los autores controlen y cobren por el uso de sus obras en entrenar IA"
+  },
+  {
+   "cita": "Eliminar l’article 104.1.C de la Llei 39/2022 que castiga com a falta molt greu la no assistència d’un esportista a la convocatòria de les seleccions espanyoles",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-8",
+   "pagina": 64,
+   "partido": "junts",
+   "resumen": "Reconocimiento internacional de las selecciones y federaciones catalanas y eliminar la sanción por no acudir a la selección española"
+  },
+  {
+   "cita": "Deducció en la quota íntegra estatal de l’IRPF (tram estatal) per les quotes de clubs, llicències federatives i abonaments a gimnasos i instal·lacions esportives",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-9",
+   "pagina": 64,
+   "partido": "junts",
+   "resumen": "Rebajar IVA y deducir en IRPF cuotas deportivas, y ampliar mecenazgo y patrocinio deportivo"
+  },
+  {
+   "cita": "Consolidar la 2Cat íntegrament en català i completar el pas de Clan al català, tal com vam acordar , i quadruplicar el pressupost del centre de RTVE a Sant Cugat.",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-10",
+   "pagina": 20,
+   "partido": "junts",
+   "resumen": "Consolidar 2Cat íntegramente en catalán y cuadruplicar el presupuesto del centro de RTVE en Sant Cugat"
+  },
+  {
+   "cita": "Derogar la declaració de la tauromàquia com a patrimoni cultural.",
+   "eleccion": "generales-2026",
+   "id": "junts-tecnologia_cultura-11",
+   "pagina": 42,
+   "partido": "junts",
+   "resumen": "Derogar la declaración de la tauromaquia como patrimonio cultural"
+  },
+  {
+   "cita": "Que un mínimo del 15% del presupuesto del Fondo de Protección de la Cinematografía se destine específicamente a proyectos en lenguas oficiales distintas al castellano",
+   "eleccion": "generales-2026",
+   "id": "bildu-tecnologia_cultura-1",
+   "pagina": 25,
+   "partido": "bildu",
+   "resumen": "Reservar al menos el 15% del Fondo de Protección de la Cinematografía a proyectos en lenguas distintas al castellano"
+  },
+  {
+   "cita": "trabajaremos para eliminar el régimen sancionador que se aplica a los y las deportistas que no deseen participar de las selecciones españolas",
+   "eleccion": "generales-2026",
+   "id": "bildu-tecnologia_cultura-2",
+   "pagina": 26,
+   "partido": "bildu",
+   "resumen": "Eliminar el régimen sancionador a deportistas que no quieran jugar con selecciones españolas"
+  },
+  {
+   "cita": "Priorizar el software libre, el código abierto y los estándares abiertos, en línea con la soberanía digital europea",
+   "eleccion": "generales-2026",
+   "id": "bildu-tecnologia_cultura-3",
+   "pagina": 21,
+   "partido": "bildu",
+   "resumen": "Priorizar software libre y código abierto"
+  },
+  {
+   "cita": "Garantizar la financiación y los recursos específicos a nivel estatal para el desarrollo de las tecnologías lingüísticas y de los modelos lingüísticos",
+   "eleccion": "generales-2026",
+   "id": "bildu-tecnologia_cultura-4",
+   "pagina": 21,
+   "partido": "bildu",
+   "resumen": "Financiar tecnologías lingüísticas e IA en euskera"
+  },
+  {
+   "cita": "desactivar por defecto la recomendación algorítmica basada en perfiles para menores",
+   "eleccion": "generales-2026",
+   "id": "bildu-tecnologia_cultura-5",
+   "pagina": 21,
+   "partido": "bildu",
+   "resumen": "Proteger a menores desactivando por defecto la recomendación algorítmica"
+  },
+  {
+   "cita": "Condicionar el despliegue de centros de datos a criterios de sostenibilidad energética y territorial",
+   "eleccion": "generales-2026",
+   "id": "bildu-tecnologia_cultura-6",
+   "pagina": 16,
+   "partido": "bildu",
+   "resumen": "Condicionar los centros de datos a criterios de sostenibilidad"
+  },
+  {
+   "cita": "Revisar el IVA cultural para favorecer la actividad de artistas y galerías, aprovechando las posibilidades de la normativa europea.",
+   "eleccion": "generales-2026",
+   "id": "pnv-tecnologia_cultura-1",
+   "pagina": 21,
+   "partido": "pnv",
+   "resumen": "Revisar el IVA cultural para favorecer a artistas y galerías"
+  },
+  {
+   "cita": "Exigir a las plataformas digitales el cumplimiento del Reglamento europeo de Servicios Digitales, reforzando su respuesta frente a los contenidos ilícitos de odio y discriminación.",
+   "eleccion": "generales-2026",
+   "id": "pnv-tecnologia_cultura-2",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Exigir a plataformas digitales cumplir el Reglamento de Servicios Digitales frente al odio"
+  },
+  {
+   "cita": "Reforzar las obligaciones de las plataformas digitales para proteger a la infancia, especialmente frente al ciberacoso, la violencia sexual digital y el uso indebido de datos e imágenes.",
+   "eleccion": "generales-2026",
+   "id": "pnv-tecnologia_cultura-3",
+   "pagina": 35,
+   "partido": "pnv",
+   "resumen": "Reforzar obligaciones de plataformas digitales para proteger a la infancia y verificar la edad"
+  },
+  {
+   "cita": "Favorecer la modernización tecnológica de las pymes, apoyando la incorporación de soluciones digitales, inteligencia artificial y procesos productivos más eficientes y sostenibles.",
+   "eleccion": "generales-2026",
+   "id": "pnv-tecnologia_cultura-4",
+   "pagina": 14,
+   "partido": "pnv",
+   "resumen": "Apoyar la modernización tecnológica de pymes con IA y soluciones digitales"
+  },
+  {
+   "cita": "facilitando el acceso de las empresas vascas a financiación para digitalización, automatización, investigación y nuevas tecnologías.",
+   "eleccion": "generales-2026",
+   "id": "pnv-tecnologia_cultura-5",
+   "pagina": 14,
+   "partido": "pnv",
+   "resumen": "Facilitar financiación para digitalización, automatización e investigación en la industria vasca"
+  },
+  {
+   "cita": "Garantir a dispoñibilidade plena do galego en toda a Administración Xeral do Estado e nas súas plataformas dixitais",
+   "eleccion": "generales-2026",
    "id": "bng-tecnologia_cultura-1",
-   "pagina": 60,
+   "pagina": 72,
    "partido": "bng",
-   "resumen": "Garantizar presencia del gallego en RTVE, más desconexiones territoriales y recuperar Radio 4"
+   "resumen": "Garantizar el uso del galego en toda la Administración del Estado y sus plataformas digitales"
+  },
+  {
+   "cita": "Incrementar as horas de desconexión territorial en galego na TVE, no horizonte de crear un novo canal de TV en galego.",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-2",
+   "pagina": 71,
+   "partido": "bng",
+   "resumen": "Más galego en RTVE, recuperar Radio4 y avanzar hacia un canal de TV en galego"
+  },
+  {
+   "cita": "Oficialidade plena do galego na Unión Europea.",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-3",
+   "pagina": 73,
+   "partido": "bng",
+   "resumen": "Oficialidad plena del galego en la Unión Europea"
   },
   {
    "cita": "Exixir ás plataformas a dispoñibilidade das producións do seu catálogo con dobraxe e lexendaxe en galego",
-   "eleccion": "generales-2023",
-   "id": "bng-tecnologia_cultura-2",
-   "pagina": 60,
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-4",
+   "pagina": 71,
    "partido": "bng",
-   "resumen": "Exigir a las plataformas audiovisuales doblaje y subtitulado en gallego"
+   "resumen": "Exigir a las plataformas contenidos con doblaje y subtítulos en galego"
+  },
+  {
+   "cita": "Prohibir que as resolucións administrativas ou económicas críticas se executen sen unha revisión final, vinculante e asumida por persoal técnico ou funcionario competente",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-5",
+   "pagina": 76,
+   "partido": "bng",
+   "resumen": "Ley de transparencia algorítmica y prohibición de decisiones críticas sin revisión humana"
+  },
+  {
+   "cita": "Estabelecer límites estritos ao recoñecemento facial e á vixilancia biométrica masiva en espazos públicos, vetando a policía preditiva",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-6",
+   "pagina": 77,
+   "partido": "bng",
+   "resumen": "Limitar el reconocimiento facial y la vigilancia biométrica masiva, y prohibir la policía predictiva"
+  },
+  {
+   "cita": "Defender a prohibición internacional e estatal do uso de IA para seleccionar obxectivos en conflitos armados",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-7",
+   "pagina": 77,
+   "partido": "bng",
+   "resumen": "Prohibir el uso de IA para seleccionar objetivos en conflictos armados"
+  },
+  {
+   "cita": "Impulsar unha lei de infraestruturas dixitais de propiedade pública e crear unha rede estatal de almacenamento e computación como alternativa soberana ás nubes privadas transnacionais.",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-8",
+   "pagina": 79,
+   "partido": "bng",
+   "resumen": "Crear una nube pública galega y una red estatal pública de almacenamiento y computación"
+  },
+  {
+   "cita": "Promover no marco estatal e europeo a tributación do negocio baseado na extracción masiva de datos, gravando esta actividade segundo o volume real de persoas usuarias en cada territorio.",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-9",
+   "pagina": 81,
+   "partido": "bng",
+   "resumen": "Gravar el negocio basado en la extracción masiva de datos y revertir lo recaudado a las comunidades"
+  },
+  {
+   "cita": "Impulsar cambios normativos estatais para estabelecer límites estritos e vinculantes á implantación de macrocentros de datos privados",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-10",
+   "pagina": 81,
+   "partido": "bng",
+   "resumen": "Límites vinculantes a los macrocentros de datos privados, con canon y energía 100 % renovable"
   },
   {
    "cita": "Garantir a participación das seleccións galegas con pleno dereito, en todas as disciplinas, nas competicións deportivas internacionais oficiais.",
-   "eleccion": "generales-2023",
-   "id": "bng-tecnologia_cultura-3",
-   "pagina": 65,
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-11",
+   "pagina": 88,
    "partido": "bng",
-   "resumen": "Transferir competencias deportivas y garantizar selecciones gallegas en competiciones internacionales oficiales"
+   "resumen": "Transferir competencias deportivas y garantizar selecciones gallegas en competiciones internacionales"
   },
   {
-   "cita": "Modificación das infraccións e sancións recollidas na Lei Estatal do Deporte, que actualmente están a penalizar condutas como a exhibición de faixas ou bandeiras",
-   "eleccion": "generales-2023",
-   "id": "bng-tecnologia_cultura-4",
-   "pagina": 65,
+   "cita": "Elaboración de plans de prevención e de choque para combater a ludomanía, así como a eliminación dos anuncios e das promocións do xogo en calquera ámbito",
+   "eleccion": "generales-2026",
+   "id": "bng-tecnologia_cultura-12",
+   "pagina": 86,
    "partido": "bng",
-   "resumen": "Modificar la Ley del Deporte que penaliza exhibir banderas o pancartas"
-  },
-  {
-   "cita": "Elevar, progresivamente, o investimento estatal en I+d+i até o situar no 3 % do PIB en 2030.",
-   "eleccion": "generales-2023",
-   "id": "bng-tecnologia_cultura-5",
-   "pagina": 45,
-   "partido": "bng",
-   "resumen": "Elevar la inversión estatal en I+D+i al 3 % del PIB en 2030"
-  },
-  {
-   "cita": "Reducir a imposición do IVE de bens e servizos esenciais, así como os bens de carácter cultural, para que tributen no tramo superreducido.",
-   "eleccion": "generales-2023",
-   "id": "bng-tecnologia_cultura-6",
-   "pagina": 40,
-   "partido": "bng",
-   "resumen": "Rebajar el IVA de bienes culturales al tipo superreducido"
-  },
-  {
-   "cita": "traspaso dos fondos e competencias relacionadas co fomento da industria cinematográfica e audiovisual galega.",
-   "eleccion": "generales-2023",
-   "id": "bng-tecnologia_cultura-7",
-   "pagina": 12,
-   "partido": "bng",
-   "resumen": "Traspasar fondos y competencias de fomento de la industria cinematográfica y audiovisual gallega"
-  },
-  {
-   "cita": "Elaboración de plans de prevención e de choque para combater a ludomanía, así como a restrición dos anuncios e das promocións das casas de apostas.",
-   "eleccion": "generales-2023",
-   "id": "bng-tecnologia_cultura-8",
-   "pagina": 63,
-   "partido": "bng",
-   "resumen": "Restringir publicidad de casas de apuestas y planes contra la ludopatía"
+   "resumen": "Eliminar la publicidad y promoción del juego y plan contra la ludopatía"
   }
  ],
  "sin_postura": [],

@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Separa a quienes mantienen un sistema común para todas las comunidades (PP, con un nuevo modelo multilateral y sin regímenes singulares bilaterales; PSOE y Frente Amplio, con un sistema común reforzado con más fondos estatales) de quienes piden que el territorio recaude sus impuestos y pacte bilateralmente con el Estado mediante concierto o agencia tributaria propia (ERC, Junts, PNV y BNG).
+
+id = "territorial-financiacion-fiscal"
+tema = "territorial"
+texto = "¿Cómo debería organizarse la financiación de las comunidades autónomas: quién recauda los impuestos y cómo se fija lo que cada una aporta y recibe?"
+contexto = "Hoy la mayoría de comunidades comparten un sistema de financiación común. El País Vasco y Navarra recaudan sus propios impuestos y pagan una cantidad al Estado. Las propuestas difieren en si el sistema debe ser el mismo para todas o admitir acuerdos propios con cada territorio."
+propuestas = ["pp-territorial-3", "pp-territorial-4", "psoe-territorial-1", "frente-amplio-territorial-2", "erc-territorial-4", "junts-territorial-1", "pnv-territorial-4", "bng-territorial-1"]
+
+[[respuestas]]
+id = "sistema-comun"
+texto = "Un sistema común con las mismas reglas para todas las comunidades, sin acuerdos propios con ninguna."
+
+[[respuestas]]
+id = "recaudacion-propia-pactada"
+texto = "Un sistema en el que los territorios que lo pidan recauden sus impuestos y pacten con el Estado lo que aportan."

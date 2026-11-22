@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -989,12 +995,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -1003,169 +1010,371 @@
       ],
       "questions": [
         {
-          "id": "medio_ambiente-gestion-agua",
+          "id": "medio_ambiente-calendario-nuclear",
           "level": 20,
-          "prompt": "¿Qué medida debería ser la principal en la política del agua en España?",
-          "context": "La disponibilidad de agua varía mucho entre zonas y épocas del año. Los programas electorales proponen medidas distintas para abordarlo.",
+          "prompt": "¿Qué debería hacerse con el calendario de cierre de las centrales nucleares en España?",
+          "context": "Actualmente existe un calendario de cierre escalonado de las centrales nucleares españolas. Las propuestas de los partidos difieren sobre si mantenerlo, revisarlo o eliminarlo.",
           "answers": [
             {
-              "id": "infraestructuras-conexion",
-              "label": "Modernizar presas y canales y conectar cuencas para llevar agua de unas zonas a otras.",
+              "id": "mantener-calendario",
+              "label": "Mantener el calendario de cierre vigente, sin cambios en las fechas previstas",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-medio_ambiente-2",
-                    "programa:pp-medio_ambiente-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-medio_ambiente-6"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "desalacion-reutilizacion",
-              "label": "Aumentar el agua disponible con más plantas desaladoras y más reutilización de agua depurada.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-medio_ambiente-5"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "ahorro-caudales",
-              "label": "Reducir el consumo y fijar caudales mínimos en los ríos, adaptando los usos al agua disponible.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-medio_ambiente-8"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-medio_ambiente-6"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-medio_ambiente-7"
-                  ]
-                },
-                "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-medio_ambiente-9"
-                  ]
-                },
-                "junts": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-medio_ambiente-2"
+                    "programa:pp-medio_ambiente-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-2"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-medio_ambiente-6"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-medio_ambiente-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-6"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-medio_ambiente-1"
                   ]
                 },
                 "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "revisar-catalanas",
+              "label": "Revisar el calendario solo si hay riesgo para el suministro eléctrico",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-medio_ambiente-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-medio_ambiente-6"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-medio_ambiente-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-medio_ambiente-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-medio_ambiente-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "eliminar-calendario",
+              "label": "Eliminar el calendario de cierre y ampliar la vida útil de las centrales",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-medio_ambiente-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-medio_ambiente-6"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-medio_ambiente-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-medio_ambiente-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "medio_ambiente-ritmo-climatico",
+          "level": 50,
+          "prompt": "¿Qué ritmo deberían seguir las políticas contra el cambio climático?",
+          "context": "Objetivos más exigentes reducen antes las emisiones, pero pueden suponer costes para industria, campo y familias; objetivos más flexibles alivian esos costes.",
+          "answers": [
+            {
+              "id": "adelantar",
+              "label": "Fijar objetivos más exigentes y adelantar los plazos de reducción de emisiones",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-medio_ambiente-4",
+                    "programa:pp-medio_ambiente-8"
+                  ]
+                },
+                "psoe": {
                   "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-medio_ambiente-5"
+                    "programa:psoe-medio_ambiente-1",
+                    "programa:psoe-medio_ambiente-10"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-medio_ambiente-1",
+                    "programa:frente-amplio-medio_ambiente-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-medio_ambiente-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-medio_ambiente-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-medio_ambiente-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "mantener",
+              "label": "Mantener los objetivos climáticos europeos vigentes sin rebajarlos",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-medio_ambiente-4",
+                    "programa:pp-medio_ambiente-8"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-10"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-medio_ambiente-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-medio_ambiente-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-medio_ambiente-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-medio_ambiente-1"
                   ]
                 },
                 "pnv": {
@@ -1181,59 +1390,65 @@
                   "sources": []
                 }
               }
-            }
-          ]
-        },
-        {
-          "id": "medio_ambiente-politica-climatica",
-          "level": 50,
-          "prompt": "¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?",
-          "context": "España cuenta con una ley de cambio climático y transición energética y es parte del Acuerdo de París. Los partidos proponen cosas distintas sobre esa ley: modificar sus objetivos de inmediato, revisarlos más adelante o suprimirla.",
-          "answers": [
+            },
             {
-              "id": "endurecer-ya",
-              "label": "Modificar ahora la ley para fijar objetivos más exigentes en 2030 y la neutralidad climática en 2040.",
+              "id": "ralentizar",
+              "label": "Revisar los plazos de descarbonización y alargarlos donde convenga",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-medio_ambiente-4",
+                    "programa:pp-medio_ambiente-8"
+                  ]
                 },
                 "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-10"
+                  ]
+                },
+                "vox": {
                   "effect": 1,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-medio_ambiente-3"
+                    "programa:vox-medio_ambiente-5"
                   ]
                 },
-                "vox": {
+                "frente-amplio": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-medio_ambiente-1"
+                    "programa:frente-amplio-medio_ambiente-2",
+                    "programa:frente-amplio-medio_ambiente-6"
                   ]
                 },
-                "sumar": {
-                  "effect": 2,
+                "podemos": {
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-medio_ambiente-1"
+                    "programa:podemos-medio_ambiente-1",
+                    "programa:podemos-medio_ambiente-2"
                   ]
                 },
                 "erc": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:erc-medio_ambiente-1"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-medio_ambiente-3"
+                  ]
                 },
                 "bildu": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:bildu-medio_ambiente-1"
@@ -1252,79 +1467,22 @@
               }
             },
             {
-              "id": "revisar-periodicamente",
-              "label": "Conservar los objetivos actuales de la ley y revisarlos más adelante a intervalos periódicos, solo al alza.",
+              "id": "suprimir",
+              "label": "Suprimir las obligaciones climáticas de origen europeo y nacional",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-medio_ambiente-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-medio_ambiente-1"
-                  ]
-                },
-                "sumar": {
                   "effect": -1,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-medio_ambiente-1"
+                    "programa:pp-medio_ambiente-4",
+                    "programa:pp-medio_ambiente-8"
                   ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-medio_ambiente-1"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-medio_ambiente-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "derogar-ley",
-              "label": "Suprimir la ley y los objetivos que fija, y retirar a España del Acuerdo de París.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
                 },
                 "psoe": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
+                    "programa:psoe-medio_ambiente-10",
                     "programa:psoe-medio_ambiente-3"
                   ]
                 },
@@ -1332,28 +1490,38 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-medio_ambiente-1",
-                    "programa:vox-medio_ambiente-2"
+                    "programa:vox-medio_ambiente-5"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-medio_ambiente-1"
+                    "programa:frente-amplio-medio_ambiente-1",
+                    "programa:frente-amplio-medio_ambiente-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-medio_ambiente-1"
                   ]
                 },
                 "erc": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-medio_ambiente-1"
+                    "programa:erc-medio_ambiente-1",
+                    "programa:erc-medio_ambiente-11"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-medio_ambiente-3"
+                  ]
                 },
                 "bildu": {
                   "effect": -2,
@@ -1365,7 +1533,10 @@
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-medio_ambiente-4",
+                    "programa:pnv-medio_ambiente-9"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
@@ -1377,56 +1548,57 @@
           ]
         },
         {
-          "id": "medio_ambiente-centrales-nucleares",
+          "id": "medio_ambiente-renovables-territorio",
           "level": 50,
-          "prompt": "¿Qué debería pasar con las centrales nucleares que hay en España?",
-          "context": "La energía nuclear aporta electricidad estable y sin emisiones de CO2 en su producción, pero genera residuos radiactivos y requiere inversiones y garantías de seguridad.",
+          "prompt": "¿Qué criterio debería prevalecer a la hora de decidir dónde y cómo se instalan grandes plantas solares y eólicas?",
+          "context": "La instalación de grandes plantas solares y eólicas implica decidir entre ritmo de despliegue, intereses locales, protección ambiental y usos del suelo o del litoral. Los partidos priorizan criterios distintos.",
           "answers": [
             {
-              "id": "ampliar-vida",
-              "label": "Alargar la vida de las centrales actuales y apoyar su inversión y actualización.",
+              "id": "acelerar-zonas",
+              "label": "La rapidez del despliegue: designar zonas preferentes donde se tramiten con agilidad",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-medio_ambiente-1"
+                    "programa:pp-medio_ambiente-6"
                   ]
                 },
                 "psoe": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-medio_ambiente-2"
-                  ]
-                },
-                "vox": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-medio_ambiente-3"
+                    "programa:psoe-medio_ambiente-1"
                   ]
                 },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-medio_ambiente-2"
+                    "programa:vox-medio_ambiente-6"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-medio_ambiente-2"
                   ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-medio_ambiente-8"
-                  ]
+                  "sources": []
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-medio_ambiente-6"
-                  ]
+                  "sources": []
                 },
                 "bildu": {
                   "effect": 0,
@@ -1434,64 +1606,195 @@
                   "sources": []
                 },
                 "pnv": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-medio_ambiente-7"
+                  ]
                 },
                 "bng": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bng-medio_ambiente-9"
+                    "programa:bng-medio_ambiente-1",
+                    "programa:bng-medio_ambiente-3"
                   ]
                 }
               }
             },
             {
-              "id": "cierre-ordenado",
-              "label": "Cerrarlas de forma ordenada y progresiva según el calendario previsto, gestionando sus residuos.",
+              "id": "participacion-local",
+              "label": "La voz local: consulta a los vecinos y reserva de parte de la propiedad para ellos",
               "positions": {
                 "pp": {
-                  "effect": -1,
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-medio_ambiente-1"
-                  ]
+                  "sources": []
                 },
                 "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-medio_ambiente-2"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-medio_ambiente-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-medio_ambiente-2"
+                    "programa:podemos-medio_ambiente-7"
                   ]
                 },
                 "erc": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-medio_ambiente-8"
+                    "programa:erc-medio_ambiente-2"
                   ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:junts-medio_ambiente-6"
+                    "programa:bildu-medio_ambiente-5"
                   ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-medio_ambiente-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-medio_ambiente-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "garantias-ambientales",
+              "label": "El control ambiental: evaluación previa e informe favorable de los organismos de biodiversidad",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-medio_ambiente-10"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-medio_ambiente-6"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-medio_ambiente-9"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-medio_ambiente-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "vetar-ubicaciones",
+              "label": "La exclusión de ubicaciones: prohibir las grandes plantas en suelo agrícola, natural o litoral",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-medio_ambiente-6"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-medio_ambiente-10",
+                    "programa:erc-medio_ambiente-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "bildu": {
                   "effect": 0,
@@ -1505,74 +1808,9 @@
                 },
                 "bng": {
                   "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-medio_ambiente-9"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "cierre-moratoria",
-              "label": "Mantener el calendario de cierre y prohibir además cualquier nueva iniciativa nuclear.",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-medio_ambiente-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-medio_ambiente-2"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-medio_ambiente-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-medio_ambiente-2"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-medio_ambiente-8"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-medio_ambiente-6"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-medio_ambiente-9"
+                    "programa:bng-medio_ambiente-1"
                   ]
                 }
               }
@@ -1814,171 +2052,262 @@
     },
     "programa:bildu-medio_ambiente-1": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 9",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9",
-      "quote": "Revisar la Ley de Cambio Climático y Transición Energética ampliando y aumentando los objetivos de descarbonización y reducción de emisiones para 2030 para alcanzar la neutralidad climática en 2040.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9:~:text=Revisar%20la%20Ley%20de,neutralidad%20clim%C3%A1tica%20en%202040."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 15",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=15",
+      "quote": "Revisión al alza de los objetivos de la planificación de energía y clima (PNIEC), con el objetivo de adelantar la descarbonización, al menos, a 2045.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=15:~:text=Revisi%C3%B3n%20al%20alza%20de,al%20menos%2C%20a%202045."
+    },
+    "programa:bildu-medio_ambiente-2": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 15",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=15",
+      "quote": "Calendario nuclear: Apostaremos por mantener el calendario de cierre nuclear definido en el PNIEC.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=15:~:text=Calendario%20nuclear%3A%20Apostaremos%20por,definido%20en%20el%20PNIEC."
     },
     "programa:bildu-medio_ambiente-5": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 9",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9",
-      "quote": "Deberán endurecerse asimismo los mecanismos de control y sanción sobre las empresas energéticas que hacen una utilización irregular de los pantanos",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=9:~:text=Deber%C3%A1n%20endurecerse%20asimismo%20los,irregular%20de%20los%20pantanos"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 16",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=16",
+      "quote": "Facilitar, a través del marco normativo, el marco fiscal y el apoyo económico directo, la expansión del autoconsumo, las comunidades energéticas",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=16:~:text=Facilitar%2C%20a%20trav%C3%A9s%20del,autoconsumo%2C%20las%20comunidades%20energ%C3%A9ticas"
     },
-    "programa:bng-medio_ambiente-9": {
+    "programa:bng-medio_ambiente-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 50",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=50",
-      "quote": "Impulso de concursos de transición xusta para a Galiza respecto dos megavatios liberados no peche das centrais",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=50:~:text=Impulso%20de%20concursos%20de,no%20peche%20das%20centrais"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 54",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=54",
+      "quote": "Retirar os POEM e declarar o litoral galego como espazo non apto para a instalación de parques eólicos mariños offshore",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=54:~:text=Retirar%20os%20POEM%20e,parques%20e%C3%B3licos%20mari%C3%B1os%20offshore"
+    },
+    "programa:bng-medio_ambiente-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 54",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=54",
+      "quote": "Recuperar as garantías ambientais e a participación cidadá na implantación de proxectos eólicos",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=54:~:text=Recuperar%20as%20garant%C3%ADas%20ambientais,implantaci%C3%B3n%20de%20proxectos%20e%C3%B3licos"
     },
     "programa:erc-medio_ambiente-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 99",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=99",
-      "quote": "Incrementar els objectiu s de descarbonització previstos a la Llei 7/2021 fins al 55% l’any 2030 en relació amb les emissions de 1990",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=99:~:text=Incrementar%20els%20objectiu%20s,les%20emissions%20de%201990"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 32",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=32",
+      "quote": "Cal assegurar el compliment amb els objectius de reducció d’emissions de CO2 d’almenys el 65 % el 2030 i del 95 % el 2040, respecte a 1990.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=32:~:text=Cal%20assegurar%20el%20compliment,2040%2C%20respecte%20a%201990."
     },
-    "programa:erc-medio_ambiente-8": {
+    "programa:erc-medio_ambiente-10": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 103",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=103",
-      "quote": "Exigir la contribució de l’Estat al Fons de Transició Nuclear de la Generalitat de Catalunya, amb el mateix import que aporta anualment l’administració catalana",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=103"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 32",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=32",
+      "quote": "ampliar la Zona d’Especial Protecció per a les Aus (ZEPA) del delta del Llobregat de 935 ha a 2.372 ha",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=32"
+    },
+    "programa:erc-medio_ambiente-11": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 22",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=22",
+      "quote": "Impulsar un programa ambiciós d’inversió pública en tecnologies verdes crítiques per a la transició ecològica i l’autonomia estratègica europea",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=22"
+    },
+    "programa:erc-medio_ambiente-2": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 29",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=29",
+      "quote": "passem d’un esquema vertical i concentrat a un model energètic 100 % renovable, descentralitzat, distribuït i de proximitat (km0).",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=29"
+    },
+    "programa:erc-medio_ambiente-6": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 31",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=31",
+      "quote": "Exigir la contribució obligatòria de l’Estat al Fons de Transició Nuclear de la Generalitat de Catalunya per un import equivalent al que aporta anualment l’administració catalana",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=31"
+    },
+    "programa:erc-medio_ambiente-7": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 31",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=31",
+      "quote": "Modificar el Pla Hidrològic de l’Ebre i garantir els cabals ecològics i l’equilibri mediambiental. Cal protegir el Delta de l’Ebre i el conjunt de l’ecosistema del riu.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=31"
     },
     "programa:erc-medio_ambiente-9": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 100",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=100",
-      "quote": "Modificar el Pla Hidrològic de l’Ebre per garantir els cabals ecològic s, l’equilibri mediambiental i fer un ús eficient de l’aigua.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=100"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 30",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=30",
+      "quote": "Condicionar l’autorització estatal de les línies d’evacuació elèctrica, especialment les de molt alta tensió (MAT), a l’informe favorable de l’òrgan competent en biodiversitat de la Generalitat de Catalunya.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=30"
     },
-    "programa:junts-medio_ambiente-2": {
+    "programa:frente-amplio-medio_ambiente-1": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 46",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=46",
-      "quote": "Exigir a l’Estat espanyol la derogació del Real Decret que fixa els cabals mínims a la desembocadura de l’Ebre",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=46"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 60",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=60",
+      "quote": "Compromiso presupuestario legal para destinar el 3,5 % del PIB anual a proyectos de transi - ción ecológica justa, descarbonización industrial, adaptación al cambio climáti - co e infraestructuras verdes.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=60:~:text=Compromiso%20presupuestario%20legal%20para,co%20e%20infraestructuras%20verdes."
     },
-    "programa:junts-medio_ambiente-6": {
+    "programa:frente-amplio-medio_ambiente-2": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 88",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=88",
-      "quote": "Treure a la nuclear i la gran hidràulica de la subhasta elèctrica i tancar contractes a llarg termini.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=88:~:text=Treure%20a%20la%20nuclear,contractes%20a%20llarg%20termini."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 60",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=60",
+      "quote": "Reduciremos las emisiones respecto a 1990 un 38 % en 2035, un 85 % en 2040 y alcanzaremos la neutralidad climática en 2050",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=60:~:text=Reduciremos%20las%20emisiones%20respecto,neutralidad%20clim%C3%A1tica%20en%202050"
+    },
+    "programa:frente-amplio-medio_ambiente-6": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 64",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=64",
+      "quote": "Cumpliremos el calendario de cierre de las centrales nucleares. Almaraz I y II cerrarán en los plazos previstos (2027-2028), sin beneficios fiscales",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=64:~:text=Cumpliremos%20el%20calendario%20de,%282027%2D2028%29%2C%20sin%20beneficios%20fiscales"
+    },
+    "programa:junts-medio_ambiente-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 78",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=78",
+      "quote": "Revisar el calendari de tancament de les centrals nuclears catalanes per tal de garantir el subministrament a les empreses i les llars si es dona el cas que les energies renovables no puguin assegurar el volum demandat.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=78:~:text=Revisar%20el%20calendari%20de,assegurar%20el%20volum%20demandat."
+    },
+    "programa:junts-medio_ambiente-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 81",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=81",
+      "quote": "Assolir la neutralitat climàtica abans del 2050, reduint més del 55% de les emissions de gasos d’efecte hivernacle abans del 2030",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=81:~:text=Assolir%20la%20neutralitat%20clim%C3%A0tica,hivernacle%20abans%20del%202030"
+    },
+    "programa:pnv-medio_ambiente-3": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 15",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=15",
+      "quote": "Favorecer el almacenamiento energético y activar los mecanismos de capacidad necesarios, para reforzar la estabilidad del sistema y garantizar el suministro eléctrico.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=15:~:text=Favorecer%20el%20almacenamiento%20energ%C3%A9tico,garantizar%20el%20suministro%20el%C3%A9ctrico."
+    },
+    "programa:pnv-medio_ambiente-4": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 16",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=16",
+      "quote": "Favorecer el desarrollo del biometano, el hidrógeno renovable y otros combustibles de bajas emisiones, especialmente para procesos industriales y transportes difíciles de electrificar",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=16:~:text=Favorecer%20el%20desarrollo%20del,transportes%20dif%C3%ADciles%20de%20electrificar"
+    },
+    "programa:pnv-medio_ambiente-7": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 16",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=16",
+      "quote": "Facilitar el autoconsumo compartido y las comunidades energéticas, reduciendo los plazos de tramitación y favoreciendo la generación renovable próxima al consumo.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=16:~:text=Facilitar%20el%20autoconsumo%20compartido,renovable%20pr%C3%B3xima%20al%20consumo."
     },
     "programa:pnv-medio_ambiente-9": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 24",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=24",
-      "quote": "la seguridad del abastecimiento y su suministro siempre deben quedar en manos de la gestión pública.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=24:~:text=la%20seguridad%20del%20abastecimiento,de%20la%20gesti%C3%B3n%20p%C3%BAblica."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 17",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=17",
+      "quote": "Favorecer una estrategia de adaptación al cambio climático con financiación suficiente, priorizando la prevención de inundaciones, temporales, incendios y fenómenos meteorológicos extremos.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=17:~:text=Favorecer%20una%20estrategia%20de,y%20fen%C3%B3menos%20meteorol%C3%B3gicos%20extremos."
+    },
+    "programa:podemos-medio_ambiente-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 95",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=95",
+      "quote": "emisiones de gases de efecto invernadero al menos un 55 % para 2030 respecto a 1990, con la ambición de alcanzar el 65 %, y adelantaremos a 2040 el horizonte de neutralidad climática.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=95:~:text=emisiones%20de%20gases%20de%20efecto%20invernadero%20al%20menos,adelantaremos%20a%202040%20el%20horizonte%20de%20neutralidad%20clim%C3%A1tica."
+    },
+    "programa:podemos-medio_ambiente-2": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 98",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=98",
+      "quote": "alcanzar al menos un 95 % de generación eléctrica renovable en 2035, avan - zando hacia un sistema completamente descarbonizado en 2040.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=98:~:text=alcanzar%20al%20menos%20un,completamente%20descarbonizado%20en%202040."
+    },
+    "programa:podemos-medio_ambiente-3": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 103",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=103",
+      "quote": "Defenderemos el cumplimiento del calendario de cierre de las centrales nucleares, comenzando por Almaraz",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=103:~:text=Defenderemos%20el%20cumplimiento%20del,nucleares%2C%20comenzando%20por%20Almaraz"
+    },
+    "programa:podemos-medio_ambiente-7": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 101",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=101",
+      "quote": "se reservará un mínimo del 30% de las participaciones de cada nueva planta para que puedan ser adquiridas, si así lo desean, por los vecinos y vecinas o por las entidades locales correspondientes.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=101:~:text=se%20reservar%C3%A1%20un%20m%C3%ADnimo,las%20entidades%20locales%20correspondientes."
     },
     "programa:pp-medio_ambiente-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 38",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=38",
-      "quote": "PROPONDREMOS, CON EL VISTO BUENO DEL CONSEJO DE SEGURIDAD NUCLEAR, LA EXTENSIÓN DE LA VIDA ÚTIL DE LAS CENTRALES NUCLEARES EXISTENTES",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=38:~:text=PROPONDREMOS%2C%20CON%20EL%20VISTO,LAS%20CENTRALES%20NUCLEARES%20EXISTENTES"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 54",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54",
+      "quote": "ELIMINAREMOS EL CALENDARIO DE CIERRE DE ALMARAZ, ASCÓ, VANDELLÓS, COFRENTES Y TRILLO.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54:~:text=ELIMINAREMOS%20EL%20CALENDARIO%20DE,VANDELL%C3%93S%2C%20COFRENTES%20Y%20TRILLO."
     },
-    "programa:pp-medio_ambiente-2": {
+    "programa:pp-medio_ambiente-4": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 37",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37",
-      "quote": "crearemos una Autoridad Nacional del Agua para el conjunto del territorio.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37:~:text=crearemos%20una%20Autoridad%20Nacional,el%20conjunto%20del%20territorio."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 55",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=55",
+      "quote": "Pondremos freno a la imposición de calendarios imposibles.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=55:~:text=Pondremos%20freno%20a%20la%20imposici%C3%B3n%20de%20calendarios%20imposibles."
     },
-    "programa:pp-medio_ambiente-3": {
+    "programa:pp-medio_ambiente-6": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 37",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37",
-      "quote": "IMPULSAREMOS UN PLAN DE MODERNIZACIÓN DE LAS INFRAESTRUCTURAS DEL ESTADO, PRESAS Y CANALES",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=37:~:text=IMPULSAREMOS%20UN%20PLAN%20DE%20MODERNIZACI%C3%93N%20DE%20LAS%20INFRAESTRUCTURAS%20DEL%20ESTADO%2C%20PRESAS%20Y%20CANALES"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 54",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54",
+      "quote": "En 18 meses resolveremos, con un plan de choque, los problemas que frenan la conexión de estos proyectos.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54:~:text=En%2018%20meses%20resolveremos%2C,conexi%C3%B3n%20de%20estos%20proyectos."
+    },
+    "programa:pp-medio_ambiente-8": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 55",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=55",
+      "quote": "No impondremos obligaciones adicionales, no aceleraremos los tiempos ni desaprovecharemos las inversiones, infraestructuras y capacidades que ya tiene España.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=55:~:text=No%20impondremos%20obligaciones%20adicionales%2C,que%20ya%20tiene%20Espa%C3%B1a."
+    },
+    "programa:psoe-medio_ambiente-1": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 65",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=65",
+      "quote": "Impulsar el despliegue de energías renovables , para alcanzar el 81% de generación eléctrica en 2030",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=65:~:text=Impulsar%20el%20despliegue%20de,generaci%C3%B3n%20el%C3%A9ctrica%20en%202030"
+    },
+    "programa:psoe-medio_ambiente-10": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 73",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=73",
+      "quote": "Defender y profundizar el Pacto Verde Europeo , garantizando que la simplificación administrativa no suponga una reducción de la ambición climática",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=73:~:text=Defender%20y%20profundizar%20el,de%20la%20ambici%C3%B3n%20clim%C3%A1tica"
     },
     "programa:psoe-medio_ambiente-2": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 74",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=74",
-      "quote": "Este nuevo plan integrará las necesidades para la gestión de residuos radioactivos y las futuras",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=74:~:text=Este%20nuevo%20plan%20integrar%C3%A1,radioactivos%20y%20las%20futuras"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 66",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=66",
+      "quote": "Mantener el calendario de cierre de las centrales nucleares hasta 2035 y desarrollar proyectos de transición justa en las comarcas afectadas",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=66:~:text=Mantener%20el%20calendario%20de,en%20las%20comarcas%20afectadas"
     },
     "programa:psoe-medio_ambiente-3": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 88",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=88",
-      "quote": "nos comprometemos a revisar periódicamente , siempre al alza, los compromisos climáticos marcados en la Ley de Cambio Climático y Transición Energética",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=88:~:text=nos%20comprometemos%20a%20revisar,Clim%C3%A1tico%20y%20Transici%C3%B3n%20Energ%C3%A9tica"
-    },
-    "programa:psoe-medio_ambiente-5": {
-      "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 91",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91",
-      "quote": "Nos hemos comprometido a duplicar en 2027 la capacidad de las desaladoras, dotándolas de fuentes de energía renovable",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91:~:text=Nos%20hemos%20comprometido%20a,fuentes%20de%20energ%C3%ADa%20renovable"
-    },
-    "programa:psoe-medio_ambiente-8": {
-      "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 91",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91",
-      "quote": "Reformaremos la Ley de Aguas, para blindar el derecho ciudadano de acceso al agua.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=91:~:text=Reformaremos%20la%20Ley%20de,de%20acceso%20al%20agua."
-    },
-    "programa:sumar-medio_ambiente-1": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 41",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=41",
-      "quote": "90% de energía renovable en la generación de electricidad en 2030.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=41:~:text=90%25%20de%20energ%C3%ADa%20renovable,de%20electricidad%20en%202030."
-    },
-    "programa:sumar-medio_ambiente-2": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 48",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=48",
-      "quote": "Sumar se compromete a mantener el calendario de cierre del parque nuclear español, aplicando una moratoria a cualquier nueva iniciativa nuclear",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=48:~:text=Sumar%20se%20compromete%20a,cualquier%20nueva%20iniciativa%20nuclear"
-    },
-    "programa:sumar-medio_ambiente-7": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 49",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=49",
-      "quote": "Estableceremos el carácter público de la gestión del ciclo integral del agua a través de una ley orgánica, evitando cualquier atisbo de privatización del recurso o su gestión.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=49:~:text=Estableceremos%20el%20car%C3%A1cter%20p%C3%BAblico,recurso%20o%20su%20gesti%C3%B3n."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 65",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=65",
+      "quote": "aprobar un plan nacional para promover el bombeo hidroeléctrico. A probar una hoja de ruta para el abandono progresivo de los combustibles fósiles",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=65:~:text=aprobar%20un%20plan%20nacional,de%20los%20combustibles%20f%C3%B3siles"
     },
     "programa:vox-medio_ambiente-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 119",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119",
-      "quote": "Derogación inmediata de la ley de cambio climático y transición energética",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119:~:text=Derogaci%C3%B3n%20inmediata%20de%20la,clim%C3%A1tico%20y%20transici%C3%B3n%20energ%C3%A9tica"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 12",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=12",
+      "quote": "Se garantizará la supervivencia de las centrales nu - cleares actuales, derogando el calendario de cierre.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=12:~:text=Se%20garantizar%C3%A1%20la%20supervivencia,el%20calendario%20de%20cierre."
     },
-    "programa:vox-medio_ambiente-2": {
+    "programa:vox-medio_ambiente-5": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 119",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119",
-      "quote": "Abandonaremos todos los acuerdos lesivos para la",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=119:~:text=Abandonaremos%20todos%20los%20acuerdos%20lesivos%20para%20la"
-    },
-    "programa:vox-medio_ambiente-3": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 117",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=117",
-      "quote": "Fomentaremos la inversión y actualización del parque de generación nuclear",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=117:~:text=Fomentaremos%20la%20inversi%C3%B3n%20y,parque%20de%20generaci%C3%B3n%20nuclear"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 29",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=29",
+      "quote": "Acabar con todas las imposiciones climáticas como el Pacto Verde que cas - tigan nuestra industria, nuestro campo o que coartan la libertad de circulación de los españoles",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=29:~:text=Acabar%20con%20todas%20las,circulaci%C3%B3n%20de%20los%20espa%C3%B1oles"
     },
     "programa:vox-medio_ambiente-6": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 109",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=109",
-      "quote": "Plan Nacional del Agua bajo los principios de solidaridad y bien común",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=109:~:text=Plan%20Nacional%20del%20Agua,solidaridad%20y%20bien%20com%C3%BAn"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 34",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=34",
+      "quote": "Impedir la destrucción de la riqueza agrícola y el pa - trimonio natural para la instalación descontrolada de macro plantas de energías renovables, solar y eólica.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=34:~:text=Impedir%20la%20destrucci%C3%B3n%20de,renovables%2C%20solar%20y%20e%C3%B3lica."
     }
   },
   "intro": {
-    "text": "El tema reúne el papel del Estado en la producción de electricidad, el futuro de las centrales nucleares, los compromisos contra el cambio climático y la política del agua. En el Congreso, Sumar, Podemos y BNG votaron por crear una empresa pública de generación eléctrica, que PP, Vox, Junts y PNV rechazaron. También en el Congreso, PSOE, Sumar, Podemos, Bildu, PNV y BNG apoyaron mantener el calendario de cierre nuclear, frente a PP y Vox; Vox fue el único que votó por abandonar los compromisos climáticos. En sus programas de 2023, PP y Vox proponen alargar la vida de las centrales, y PSOE y Sumar lo rechazan.",
-    "summary": "Empresa pública de electricidad, calendario de cierre nuclear, compromisos contra el cambio climático y política del agua en España."
+    "text": "Se decide el papel del Estado en la generación eléctrica, el futuro de las centrales nucleares, el ritmo de las políticas contra el cambio climático y dónde instalar grandes plantas renovables. En el Congreso votaron mantener el calendario de cierre nuclear PSOE, Sumar, Podemos, Bildu, PNV y BNG, frente a PP y Vox. En su programa, PP y Vox proponen eliminar ese calendario y alargar la vida de las centrales. En el Congreso, casi todos votaron mantener los compromisos climáticos europeos, y Vox votó rechazarlos. En su programa, PP propone alargar los plazos de descarbonización, Vox suprimir las obligaciones climáticas, y Podemos, ERC y Bildu adelantar los plazos.",
+    "summary": "Papel del Estado en la electricidad, cierre de las centrales nucleares, compromisos climáticos y ubicación de grandes plantas renovables."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "2f990f5a5c8c6c35"
+  "updated": "2026-11-22",
+  "hash": "2218a4300855e20a"
 }

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: El PSOE propone una edad mínima de 16 años en redes con verificación obligatoria. Podemos, ERC y PNV centran la protección en nuevas obligaciones a las plataformas frente al ciberacoso, la explotación sexual y otras prácticas dañinas. Bildu propone desactivar por defecto la recomendación algorítmica basada en perfiles para menores.
+
+id = "tecnologia_cultura-edad-redes"
+tema = "tecnologia_cultura"
+texto = "¿Qué medida debería ser la principal para proteger a los menores en redes sociales y plataformas digitales?"
+contexto = "Las propuestas difieren en si la medida principal recae sobre la edad de acceso de los menores, sobre los deberes de las empresas ante daños concretos o sobre el contenido que las plataformas muestran de forma personalizada a cada menor."
+propuestas = ["psoe-tecnologia_cultura-1", "podemos-tecnologia_cultura-9", "erc-tecnologia_cultura-3", "pnv-tecnologia_cultura-3", "bildu-tecnologia_cultura-5"]
+
+[[respuestas]]
+id = "edad-minima"
+texto = "Fijar por ley una edad mínima para usar redes sociales, con verificación obligatoria."
+
+[[respuestas]]
+id = "obligaciones-plataformas"
+texto = "Obligar a las plataformas a prevenir el ciberacoso, la explotación sexual y otros daños a menores."
+
+[[respuestas]]
+id = "recomendaciones-desactivadas"
+texto = "Desactivar por defecto, para menores, las recomendaciones de contenido personalizadas según su actividad."

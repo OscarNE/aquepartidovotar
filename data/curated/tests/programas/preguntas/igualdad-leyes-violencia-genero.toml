@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Vox propone derogar las leyes de género y sustituirlas por normas de protección de las víctimas; ERC, BNG y Podemos plantean reformar la ley para abarcar más formas de violencia (económica, vicaria, digital); PNV y PP apuestan por cumplir y reforzar el Pacto de Estado y VioGen, integrando servicios, sin cambiar el marco legal.
+
+id = "igualdad-leyes-violencia-genero"
+tema = "igualdad"
+texto = "¿Qué cambios, si los hay, haría en las leyes actuales sobre violencia de género?"
+contexto = "Existen leyes específicas sobre violencia de género. Los partidos plantean posturas distintas sobre si deben derogarse, ampliarse a más formas de violencia o mantenerse reforzando su aplicación."
+propuestas = ["vox-igualdad-1", "vox-igualdad-2", "erc-igualdad-1", "bng-igualdad-1", "podemos-igualdad-3", "pnv-igualdad-2", "pp-igualdad-2"]
+
+[[respuestas]]
+id = "derogar-sustituir"
+texto = "Derogarlas y sustituirlas por otras normas de protección de las víctimas de violencia."
+
+[[respuestas]]
+id = "ampliar-formas"
+texto = "Reformarlas para ampliar su alcance a más formas de violencia, como la económica, la digital o la vicaria."
+
+[[respuestas]]
+id = "mantener-reforzar"
+texto = "Mantener su contenido actual y reforzar su aplicación con más medios y coordinación."

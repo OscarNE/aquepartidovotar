@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -641,12 +647,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -655,14 +662,14 @@
       ],
       "questions": [
         {
-          "id": "bioetica-aborto-regimen",
+          "id": "bioetica-eutanasia-alcance",
           "level": 20,
-          "prompt": "¿Qué regulación del aborto te parece más adecuada?",
-          "context": "Hoy hay una ley que permite abortar dentro de ciertos plazos. Hay quien quiere derogarla, quien quiere añadirle requisitos y quien quiere reforzar que se cumpla en todas partes.",
+          "prompt": "¿Qué debería hacer el Estado respecto a la eutanasia y la atención al final de la vida?",
+          "context": "La eutanasia está regulada por ley en España desde 2021. Los partidos difieren en si conviene modificar esa ley, asegurar su aplicación o dar protagonismo a otras formas de atención al final de la vida.",
           "answers": [
             {
-              "id": "derogar-prohibir",
-              "label": "Derogar la ley actual y ofrecer a la embarazada alternativas como la adopción",
+              "id": "ampliar",
+              "label": "Ampliar la ley a más supuestos, como el sufrimiento psíquico y el suicidio asistido.",
               "positions": {
                 "pp": {
                   "effect": 0,
@@ -672,139 +679,9 @@
                   ]
                 },
                 "psoe": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-bioetica-1",
-                    "programa:psoe-bioetica-2"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-bioetica-1",
-                    "programa:vox-bioetica-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-bioetica-1"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-bioetica-1",
-                    "programa:erc-bioetica-2"
-                  ]
-                },
-                "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "limitar-condiciones",
-              "label": "Mantener el aborto con más requisitos, como el permiso de los padres en menores",
-              "positions": {
-                "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
                   "sources": [
-                    "programa:pp-bioetica-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-bioetica-1",
-                    "programa:psoe-bioetica-2"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-bioetica-1",
-                    "programa:vox-bioetica-2"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-bioetica-1"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-bioetica-1",
-                    "programa:erc-bioetica-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "ampliar-garantias",
-              "label": "Mantener el aborto y asegurar el acceso a él en la sanidad pública de toda España",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-bioetica-1",
-                    "programa:pp-bioetica-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-bioetica-1",
                     "programa:psoe-bioetica-2"
                   ]
                 },
@@ -815,20 +692,159 @@
                     "programa:vox-bioetica-1"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-bioetica-1"
+                    "programa:frente-amplio-bioetica-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-bioetica-2"
                   ]
                 },
                 "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-bioetica-1",
-                    "programa:erc-bioetica-2"
+                    "programa:bildu-bioetica-3"
                   ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "garantizar-actual",
+              "label": "Asegurar que la ley vigente se aplique de forma efectiva en todo el país.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-bioetica-2",
+                    "programa:psoe-bioetica-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-bioetica-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-bioetica-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-bioetica-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-bioetica-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "paliativos",
+              "label": "Dar prioridad a los cuidados paliativos como vía principal al final de la vida.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-bioetica-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-bioetica-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-bioetica-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-bioetica-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-bioetica-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "junts": {
                   "effect": 0,
@@ -838,7 +854,9 @@
                 "bildu": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bildu-bioetica-3"
+                  ]
                 },
                 "pnv": {
                   "effect": 0,
@@ -855,42 +873,49 @@
           ]
         },
         {
-          "id": "bioetica-eutanasia",
+          "id": "bioetica-aborto-proteccion-legal",
           "level": 50,
-          "prompt": "¿Qué debería hacerse con la actual ley de eutanasia?",
-          "context": "En España hay una ley que regula la eutanasia en determinados supuestos. Los partidos difieren sobre si debe eliminarse, revisarse o conservarse en su forma actual.",
+          "prompt": "¿Qué rango y qué contenido debería tener la regulación del aborto en España?",
+          "context": "Hoy la interrupción voluntaria del embarazo se regula mediante ley. Algunas propuestas plantean incluirla en la Constitución; otras, que la ley proteja la vida desde la concepción.",
           "answers": [
             {
-              "id": "derogar",
-              "label": "Derogarla, de modo que deje de existir una regulación de la eutanasia",
+              "id": "constitucional",
+              "label": "Debe reconocerse como derecho en la Constitución, con acceso garantizado por ley.",
               "positions": {
                 "pp": {
-                  "effect": -1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-bioetica-3"
+                    "programa:pp-bioetica-2"
                   ]
                 },
                 "psoe": {
-                  "effect": -2,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-bioetica-2",
-                    "programa:psoe-bioetica-3"
+                    "programa:psoe-bioetica-1"
                   ]
                 },
                 "vox": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:vox-bioetica-1"
                   ]
                 },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "estimated",
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-bioetica-3"
+                    "programa:frente-amplio-bioetica-1",
+                    "programa:frente-amplio-bioetica-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-bioetica-1"
                   ]
                 },
                 "erc": {
@@ -904,113 +929,67 @@
                   "sources": []
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-bioetica-1"
+                  ]
                 },
                 "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "revisar",
-              "label": "Revisar su contenido, consultando previamente al Comité de Bioética",
-              "positions": {
-                "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-bioetica-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-bioetica-2",
-                    "programa:psoe-bioetica-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-bioetica-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-bioetica-3"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "mantener",
-              "label": "Conservarla en su forma actual, sin derogarla ni modificarla",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-bioetica-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-bioetica-2",
-                    "programa:psoe-bioetica-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-bioetica-1"
-                  ]
-                },
-                "sumar": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-bioetica-3"
+                    "programa:pnv-bioetica-1",
+                    "programa:pnv-bioetica-2"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "vida-desde-concepcion",
+              "label": "Debe primar la protección de la vida desde la concepción, con la ley como garante.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-bioetica-1",
+                    "programa:pp-bioetica-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-bioetica-1",
+                    "programa:psoe-bioetica-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-bioetica-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-bioetica-1",
+                    "programa:frente-amplio-bioetica-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-bioetica-1"
                   ]
                 },
                 "erc": {
@@ -1024,14 +1003,20 @@
                   "sources": []
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-bioetica-1",
+                    "programa:bildu-bioetica-2"
+                  ]
                 },
                 "pnv": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-bioetica-1",
+                    "programa:pnv-bioetica-2"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
@@ -1084,103 +1069,124 @@
         "bng": "yes"
       }
     },
-    "programa:erc-bioetica-1": {
+    "programa:bildu-bioetica-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 44",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=44",
-      "quote": "Garantir l'aplicació efectiva i generalitzada de la legislació sobre l'avortament (Llei orgànica 1/2023) a través d'un augment dels serveis a nivell local",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=44"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 19",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19",
+      "quote": "Blindar el derecho al aborto. Para ello, daremos los pasos y propondremos todas las medidas necesarias para garantizar el acceso libre, seguro, confidencial y digno al aborto.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19:~:text=Blindar%20el%20derecho%20al,y%20digno%20al%20aborto."
     },
-    "programa:erc-bioetica-2": {
+    "programa:bildu-bioetica-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 47",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=47",
-      "quote": "el dret a l’accés a la interrupció voluntària de l’embaràs amb equitat territorial o l’anticoncepció gratuïta de llarga durada",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=47"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 19",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19",
+      "quote": "medidas concretas de protección en torno a los centros sanitarios que practican interrupciones volunta - rias del embarazo como perímetros de protección, protocolos preventivos",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19:~:text=medidas%20concretas%20de%20protecci%C3%B3n,de%20protecci%C3%B3n%2C%20protocolos%20preventivos"
+    },
+    "programa:bildu-bioetica-3": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 10",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=10",
+      "quote": "Modificar la ley Orgánica 3/2021 de 4 de marzo, de regulación de la Eutanasia para garantizar el derecho a recibir la prestación de todas las personas, que abarque por igual el sufrimiento de origen físico, como psíquico.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=10:~:text=Modificar%20la%20ley%20Org%C3%A1nica,origen%20f%C3%ADsico%2C%20como%20ps%C3%ADquico."
+    },
+    "programa:frente-amplio-bioetica-1": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 28",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=28",
+      "quote": "Reformaremos el artículo 43 de la Constitución para incluir el derecho al aborto",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=28:~:text=Reformaremos%20el%20art%C3%ADculo%2043,el%20derecho%20al%20aborto"
+    },
+    "programa:frente-amplio-bioetica-2": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 28",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=28",
+      "quote": "Garantía del aborto (IVE): Estrategia para garantizar la IVE en centros públicos en todas las comunidades autónomas y ciudades autónomas",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=28:~:text=Garant%C3%ADa%20del%20aborto%20%28IVE%29%3A,aut%C3%B3nomas%20y%20ciudades%20aut%C3%B3nomas"
+    },
+    "programa:frente-amplio-bioetica-3": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 150",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=150",
+      "quote": "Dere - cho a la interrupción voluntaria del embarazo, a la eutanasia y al suicidio asistido.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=150:~:text=Dere%20%2D%20cho%20a%20la%20interrupci%C3%B3n%20voluntaria%20del%20embarazo%2C%20a%20la%20eutanasia%20y%20al%20suicidio%20asistido."
+    },
+    "programa:pnv-bioetica-1": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 26",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26",
+      "quote": "Proteger el ejercicio efectivo de los derechos sexuales y reproductivos de las mujeres, garantizando el acceso libre y seguro a los servicios sanitarios.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26:~:text=Proteger%20el%20ejercicio%20efectivo,a%20los%20servicios%20sanitarios."
+    },
+    "programa:pnv-bioetica-2": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 26",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26",
+      "quote": "Modificar la Ley de Seguridad Ciudadana para establecer perímetros de protección de al menos 150 metros alrededor de los centros donde se practica la interrupción voluntaria del embarazo",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26:~:text=Modificar%20la%20Ley%20de,interrupci%C3%B3n%20voluntaria%20del%20embarazo"
+    },
+    "programa:podemos-bioetica-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 51",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=51",
+      "quote": "Eliminaremos todas las referencias al aborto consentido dentro del Código Penal.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=51:~:text=Eliminaremos%20todas%20las%20referencias,dentro%20del%20C%C3%B3digo%20Penal."
+    },
+    "programa:podemos-bioetica-2": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 94",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=94",
+      "quote": "Garantizaremos el ejercicio efectivo del derecho a una muerte digna.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=94:~:text=Garantizaremos%20el%20ejercicio%20efectivo,a%20una%20muerte%20digna."
     },
     "programa:pp-bioetica-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 47",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=47",
-      "quote": "INTRODUCIREMOS EN LA LEGISLACIÓN EN MATERIA DE INTERRUPCIÓN VOLUNTARIA DEL EMBARAZO EL CONSENTIMIENTO de los titulares de la patria potestad previo a la realización del aborto en las jóvenes menores de edad.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=47:~:text=INTRODUCIREMOS%20EN%20LA%20LEGISLACI%C3%93N,j%C3%B3venes%20menores%20de%20edad."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 54",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54",
+      "quote": "aprobaremos una ley nacional de cuidados paliativos con el fin de que nadie se vea empujado a la aceleración de la muerte por falta de alternativas ni tenga que afrontarla en soledad.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54:~:text=aprobaremos%20una%20ley%20nacional,que%20afrontarla%20en%20soledad."
     },
     "programa:pp-bioetica-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 47",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=47",
-      "quote": "GARANTIZAREMOS EL EJERCICIO DEL DERECHO A LA OBJECIÓN DE CONCIENCIA de los profesionales sanitarios.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=47:~:text=GARANTIZAREMOS%20EL%20EJERCICIO%20DEL,de%20los%20profesionales%20sanitarios."
-    },
-    "programa:pp-bioetica-3": {
-      "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 48",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=48",
-      "quote": "revisaremos la Ley de Eutanasia tomando en consideración la opinión del Comité de Bioética.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=48:~:text=revisaremos%20la%20Ley%20de,del%20Comit%C3%A9%20de%20Bio%C3%A9tica."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 44",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=44",
+      "quote": "El concebido no nacido computará para determinar las ayudas y beneficios que correspondan a la familia.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=44:~:text=El%20concebido%20no%20nacido,correspondan%20a%20la%20familia."
     },
     "programa:psoe-bioetica-1": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 160",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=160",
-      "quote": "Impulsaremos que se habiliten “Zonas de seguridad” alrededor de las clínicas para reforzar la seguridad de las mujeres",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=160:~:text=Impulsaremos%20que%20se%20habiliten,seguridad%20de%20las%20mujeres"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 81",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=81",
+      "quote": "Blindar constitucionalmente el derecho a la interrupción voluntaria del embarazo. Impulsaremos la reforma del artículo 43 de la Constitución, iniciada en 2026",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=81:~:text=Blindar%20constitucionalmente%20el%20derecho,Constituci%C3%B3n%2C%20iniciada%20en%202026"
     },
     "programa:psoe-bioetica-2": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 235",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=235",
-      "quote": "Blindaremos el matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo, el derecho a la muerte digna",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=235:~:text=Blindaremos%20el%20matrimonio%20igualitario%2C,a%20la%20muerte%20digna"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 50",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=50",
+      "quote": "Garantizar la muerte digna y el ejercicio efectivo del derecho a la eutanasia, de acuerdo con la legislación vigente.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=50:~:text=Garantizar%20la%20muerte%20digna,con%20la%20legislaci%C3%B3n%20vigente."
     },
-    "programa:psoe-bioetica-3": {
+    "programa:psoe-bioetica-4": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 197",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=197",
-      "quote": "Ante una derecha que quiere derogar esta ley, su defensa está garantizada por nosotras y nosotros",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=197:~:text=Ante%20una%20derecha%20que,por%20nosotras%20y%20nosotros"
-    },
-    "programa:sumar-bioetica-1": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 111",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=111",
-      "quote": "Es prioritario poner en marcha en las comunidades autónomas los registros de objetores de conciencia que recoge la ley",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=111:~:text=Es%20prioritario%20poner%20en,que%20recoge%20la%20ley"
-    },
-    "programa:sumar-bioetica-3": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 99",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=99",
-      "quote": "reconociendo la necesidad de tener una muerte digna, en coherencia con lo establecido en la Ley de Regulación de la Eutanasia",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=99:~:text=reconociendo%20la%20necesidad%20de,Regulaci%C3%B3n%20de%20la%20Eutanasia"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 89",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=89",
+      "quote": "garantizando la máxima protección jurídica del matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo y la eutanasia.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=89:~:text=garantizando%20la%20m%C3%A1xima%20protecci%C3%B3n,embarazo%20y%20la%20eutanasia."
     },
     "programa:vox-bioetica-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 170",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=170",
-      "quote": "comenzaremos por la derogación de la Ley de la Eutanasia y la Ley del aborto libre.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=170:~:text=comenzaremos%20por%20la%20derogaci%C3%B3n,Ley%20del%20aborto%20libre."
-    },
-    "programa:vox-bioetica-2": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 170",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=170",
-      "quote": "la posibilidad de escuchar el latido fetal y la realización de una ecografía 4D.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=170:~:text=la%20posibilidad%20de%20escuchar,de%20una%20ecograf%C3%ADa%204D."
-    },
-    "programa:vox-bioetica-3": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 170",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=170",
-      "quote": "promoveremos la adopción nacional y el acogimiento familiar como alternativa al aborto.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=170:~:text=promoveremos%20la%20adopci%C3%B3n%20nacional,como%20alternativa%20al%20aborto."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 52",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=52",
+      "quote": "Defensa del derecho a la vida desde su concepción hasta la muerte natural y fin de la cultura de la muerte. Garantizar la objeción de conciencia de los profesiona - les sanitarios y farmacéuticos y potenciar los cuidados paliativos.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=52:~:text=Defensa%20del%20derecho%20a,potenciar%20los%20cuidados%20paliativos."
     }
   },
   "intro": {
-    "text": "El tema abarca si una ley estatal debe regular el testamento vital, qué papel tienen los poderes públicos en el acceso al aborto y qué hacer con las leyes del aborto y de la eutanasia. En el Congreso, PSOE, Sumar, Podemos, ERC, Bildu y BNG votaron a favor de una ley estatal sobre instrucciones previas, y PP, Vox, Junts y PNV, en contra. En sus programas de 2023, Vox propone derogar la ley del aborto y la de eutanasia; el PP, mantener el aborto con más requisitos y revisar la eutanasia, y PSOE, Sumar y ERC, asegurar el acceso al aborto en la sanidad pública.",
-    "summary": "Testamento vital, aborto y eutanasia: qué han votado en el Congreso y qué proponen en sus programas los partidos sobre bioética."
+    "text": "Se decide si una ley estatal debe regular el testamento vital, qué hacer con la eutanasia y qué rango legal dar al aborto. En el Congreso, PSOE, Sumar, ERC, Bildu y BNG, entre otros, votaron a favor de una ley estatal de instrucciones previas, y PP, Vox, Junts y PNV votaron en contra. En su programa, Frente Amplio y Bildu proponen ampliar la eutanasia a más supuestos y Vox propone priorizar los cuidados paliativos. En su programa sobre el aborto, PSOE, Frente Amplio y Podemos proponen reconocerlo en la Constitución, y Vox, primar la protección de la vida desde la concepción.",
+    "summary": "Testamento vital, eutanasia y aborto: qué han votado en el Congreso y qué proponen en sus programas los partidos sobre bioética."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "4b517702c2efad92"
+  "updated": "2026-11-22",
+  "hash": "c16dfef5cfacf636"
 }

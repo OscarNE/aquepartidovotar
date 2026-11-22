@@ -4,241 +4,182 @@ Generado por la pipeline (`aqpv pipeline`); no editar. Cada decisión la toma Op
 
 ## Preguntas con defectos en sus efectos
 
-### `bioetica-aborto-regimen@83eaf992794721aa`: reescribir
+### `economia-impuesto-banca-energeticas@174e354019928e85`: reescribir
 
-Por qué: Ningún programa propone dejar la ley tal cual: PSOE, Sumar y ERC piden reforzar el acceso (psoe-bioetica-1/2, sumar-bioetica-1, erc-bioetica-1/2). Uno «mantener» con «ampliar-garantias»; quedan derogar (vox-bioetica-1/3), más requisitos (pp-bioetica-1) y reforzar el acceso.
+Por qué: «permanentes» y «permanentes-con-exenciones» tienen el mismo signo para todos los partidos. Las exenciones de ERC (erc-economia-3) son un matiz dentro de la misma postura que frente-amplio-6, podemos-1, bildu-1/3 y bng-5. Uno ambas respuestas.
 
 Antes:
 
-**¿Qué regulación del aborto te parece más adecuada?**
+**¿Debería haber impuestos permanentes sobre los beneficios de la banca y las grandes energéticas?**
 
-_Hoy existe una ley que permite abortar en determinados plazos. Está en juego cuánto se protege la decisión de la mujer frente a la protección del feto._
+_Estos gravámenes se crearon como extraordinarios; su continuidad aumenta la recaudación pero afecta a los beneficios de esos sectores._
 
-- `derogar-prohibir`: Derogar la ley actual y restringir el aborto, ofreciendo alternativas a la mujer embarazada
-- `limitar-condiciones`: Mantener el aborto pero con más requisitos, como el consentimiento de los padres en menores
-- `mantener`: Mantener la regulación actual tal como está
-- `ampliar-garantias`: Mantener el aborto y reforzar su acceso real y su protección como derecho en toda España
+- `permanentes`: Sí, mantenerlos de forma permanente y reforzarlos.
+- `permanentes-con-exenciones`: Sí, permanentes, pero con exenciones para quien invierta en transición energética.
+- `no-nuevos`: No, no deben existir; es preferible bajar la carga fiscal de la energía.
 
-- Defecto: las respuestas «mantener» y «ampliar-garantias» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
+- Defecto: las respuestas «permanentes» y «permanentes-con-exenciones» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
 
 Después:
 
-**¿Qué regulación del aborto te parece más adecuada?**
+**¿Debería haber impuestos permanentes sobre los beneficios de la banca y las grandes energéticas?**
 
-_Hoy hay una ley que permite abortar dentro de ciertos plazos. Hay quien quiere derogarla, quien quiere añadirle requisitos y quien quiere reforzar que se cumpla en todas partes._
+_Estos impuestos se crearon como extraordinarios. Hacerlos permanentes aumenta lo que recauda el Estado, pero reduce los beneficios de esos sectores._
 
-- `derogar-prohibir`: Derogar la ley actual y ofrecer a la embarazada alternativas como la adopción
-- `limitar-condiciones`: Mantener el aborto con más requisitos, como el permiso de los padres en menores
-- `ampliar-garantias`: Mantener el aborto y asegurar el acceso a él en la sanidad pública de toda España
+- `permanentes`: Sí, deberían ser permanentes, aunque tengan algunas exenciones.
+- `no-nuevos`: No, es preferible bajar los impuestos que pagan la energía y sus empresas.
 
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:04:33+00:00</sub>
+<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-11-22T22:09:04+00:00</sub>
 
-### `institucional-consultas-territoriales@0984fd6d0a2070e2`: reescribir
+### `educacion-tasas-universitarias@d183e7bc83fe3b8b`: reescribir
 
-Por qué: «solo-instituciones-estatales» y «solo-ciudadania-estatal» tienen valores idénticos y ninguna propuesta las separa. Las uno en una sola. Mantengo la consulta sin autorización (ERC, Bildu, BNG) y el acuerdo que pasa por las urnas (Sumar).
+Por qué: «becas-derecho» y «mejorar-becas» tienen el mismo signo para todos (PP, Vox, Junts +; Podemos −). Las uno: beca como derecho (pp-educacion-7) y mejora de becas (vox-educacion-4) son la misma postura. Se mantienen gratuidad total (podemos-educacion-6) y del primer curso (psoe-educacion-5).
 
 Antes:
 
-**¿Quién debería poder convocar una consulta sobre el futuro político de un territorio, como una comunidad autónoma?**
+**¿Cómo debería financiarse el acceso a la universidad pública para el alumnado?**
 
-_Algunos partidos proponen que los territorios puedan votar sobre su relación con el Estado, y discrepan sobre quién tiene la capacidad de convocar esas consultas._
+_Reducir tasas aumenta el gasto público; las becas lo concentran en quien las necesita._
 
-- `territorio-propio`: El propio territorio, por decisión de sus instituciones y sin necesitar autorización del Estado.
-- `acuerdo-territorio-estado`: El territorio y el Estado de común acuerdo, tras una negociación previa entre ambos.
-- `solo-instituciones-estatales`: Solo las instituciones del Estado, que decidirían si se convoca o no una consulta.
-- `solo-ciudadania-estatal`: Solo el conjunto de la ciudadanía española, mediante una votación en todo el Estado.
+- `gratuidad-total`: Matrícula gratuita para todo el alumnado en grado, máster y doctorado.
+- `gratuidad-primer-curso`: Matrícula gratuita solo en el primer curso de grado.
+- `becas-derecho`: Mantener las matrículas y garantizar una beca como derecho a quien la necesite y apruebe.
+- `mejorar-becas`: Mejorar el sistema de becas actual sin cambios en la matrícula.
 
-- Defecto: las respuestas «solo-instituciones-estatales» y «solo-ciudadania-estatal» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
+- Defecto: las respuestas «becas-derecho» y «mejorar-becas» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
 
 Después:
 
-**¿Quién debería poder convocar una consulta sobre el futuro político de un territorio, como una comunidad autónoma?**
+**¿Cómo debería financiarse el acceso a la universidad pública para el alumnado?**
 
-_Algunos partidos proponen que los territorios puedan votar sobre su relación con el Estado. Hay desacuerdo sobre quién puede convocar esas consultas._
+_Reducir las tasas aumenta el gasto público para todo el alumnado; las becas lo concentran en quien las necesita._
 
-- `territorio-propio`: El propio territorio, por decisión de sus instituciones y sin necesitar autorización del Estado.
-- `acuerdo-territorio-estado`: El territorio y el Estado de común acuerdo, tras una negociación previa entre ambos.
-- `solo-estado`: Solo el Estado, que decidiría si se convoca una consulta y quién vota en ella.
+- `gratuidad-total`: Matrícula gratuita para todo el alumnado en grado, máster y doctorado.
+- `gratuidad-primer-curso`: Matrícula gratuita para todo el alumnado solo en el primer curso de grado.
+- `reforzar-becas`: Mantener las matrículas y reforzar las becas para quien las necesite.
 
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:04:34+00:00</sub>
+<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-11-22T22:12:33+00:00</sub>
 
-### `medio_ambiente-objetivos-climaticos@b68a20cd5d7d2639`: reescribir
+### `institucional-monarquia-modelo@2eb6846dba9bd6b0`: reescribir
 
-Por qué: «revisar-al-alza» y «endurecer-ya» tienen el mismo signo para todos los partidos (PSOE revisar siempre al alza; Sumar, ERC y Bildu endurecer 2030/2040). Las uno. Mantengo «mantener», con efectos propios, y «derogar-salir» (Vox).
+Por qué: Los programas solo separan mantener la monarquía o ir hacia la república (frente-amplio-1, podemos-1, erc-1). Las parejas mantener-actual/mantener-reformada y referendum/republica tienen el mismo signo en todos los partidos, así que las uno.
 
 Antes:
 
-**¿Qué postura prefieres sobre los compromisos de España contra el cambio climático?**
+**¿Qué debería pasar con la monarquía como forma de Jefatura del Estado?**
 
-_Endurecer los objetivos de reducción de emisiones puede exigir cambios en industria, transporte y energía; relajarlos reduce esos costes pero aleja a España de los acuerdos internacionales._
+_La Constitución establece la monarquía parlamentaria como forma política del Estado. Modificar aspectos de la Jefatura del Estado exigiría una reforma constitucional._
 
-- `derogar-salir`: Derogar la ley de cambio climático y abandonar el Acuerdo de París.
-- `mantener`: Mantener los objetivos actuales sin endurecerlos.
-- `revisar-al-alza`: Revisar los objetivos periódicamente, siempre elevándolos.
-- `endurecer-ya`: Fijar ya metas más duras para 2030 y la neutralidad climática en 2040.
+- `mantener-actual`: Mantener la monarquía tal y como está regulada actualmente en la Constitución
+- `mantener-reformada`: Mantener la monarquía, eliminando la inviolabilidad del Rey y reforzando la transparencia de la Casa Real
+- `referendum`: Convocar un referéndum para que la ciudadanía elija entre monarquía y república
+- `republica`: Sustituir la monarquía por una república con Jefatura del Estado elegida
 
-- Defecto: las respuestas «revisar-al-alza» y «endurecer-ya» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
+- Defecto: las respuestas «mantener-actual» y «mantener-reformada» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
+- Defecto: las respuestas «referendum» y «republica» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
 
 Después:
 
-**¿Qué postura prefieres sobre los compromisos de España contra el cambio climático?**
+**¿Qué debería pasar con la monarquía como forma de Jefatura del Estado?**
 
-_Endurecer los objetivos de reducción de emisiones puede exigir cambios en industria, transporte y energía; relajarlos reduce esos costes pero aleja a España de los acuerdos internacionales._
+_La Constitución establece la monarquía parlamentaria como forma política del Estado. Cambiar la forma de la Jefatura del Estado exigiría una reforma constitucional._
 
-- `derogar-salir`: Derogar la ley de cambio climático y abandonar el Acuerdo de París.
-- `mantener`: Mantener los objetivos actuales sin endurecerlos ni rebajarlos.
-- `endurecer`: Endurecer los objetivos de reducción de emisiones y elevarlos con el tiempo.
+- `mantener-monarquia`: Mantener la monarquía, con los ajustes que se consideren oportunos
+- `republica`: Avanzar hacia una república, con un referéndum y una Jefatura del Estado elegida
 
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:04:39+00:00</sub>
+<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-11-22T22:09:10+00:00</sub>
 
-### `pensiones-financiacion@bf80688289fe1270`: reescribir
+### `lgtbi-familias-filiacion@751f5c3c59dd8ce0`: reescribir
 
-Por qué: «presupuestos» y «cotizaciones-contributivas» tienen el mismo signo en todos los partidos. ERC, BNG, PNV, Junts y PSOE proponen dar más peso a los Presupuestos o separar las fuentes; Sumar propone más cotizantes y bases. Se unen esas dos respuestas.
+Por qué: Las dos respuestas de reforma tienen el mismo signo para todos. Ninguna propuesta separa filiación de reproducción asistida: frente-amplio-lgtbi-4 une ambas, erc-lgtbi-2 y podemos-lgtbi-5 van en la misma línea. Se unen y se mantiene la opción de conservar las normas (psoe-lgtbi-4, junts-lgtbi-3).
 
 Antes:
 
-**¿Cuál debería ser la principal fuente de financiación de las pensiones públicas?**
+**¿Qué debería hacer el Estado respecto a cómo reconoce la ley a las distintas formas de familia, como las parejas del mismo sexo o las familias con personas trans?**
 
-_Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso._
+_Afecta a quién se reconoce legalmente como madre o padre de un menor, a las ayudas y prestaciones para las familias y al acceso a los tratamientos de reproducción asistida en la sanidad pública._
 
-- `presupuestos`: Los Presupuestos del Estado, financiados con impuestos generales, más que las cotizaciones de los trabajadores
-- `cotizaciones-contributivas`: Las cotizaciones, solo para pensiones contributivas, y los Presupuestos asumen el resto de gastos
-- `cotizaciones-ampliadas`: Las cotizaciones, con más cotizantes y mayores bases de cotización para obtener más ingresos
+- `mantener-normas`: Mantener las normas actuales sobre familia, sin cambios, y garantizar que se apliquen en todo el país.
+- `reformar-solo-reconocimiento`: Cambiar las normas para igualar a todas las familias en filiación y prestaciones, sin modificar quién accede a la reproducción asistida pública.
+- `reformar-y-ampliar-reproduccion`: Hacer esos cambios y, además, abrir la reproducción asistida pública a lesbianas, bisexuales y personas trans que puedan gestar.
 
-- Defecto: las respuestas «presupuestos» y «cotizaciones-contributivas» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
+- Defecto: las respuestas «reformar-solo-reconocimiento» y «reformar-y-ampliar-reproduccion» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
 
 Después:
 
-**¿Cómo deberían financiarse principalmente las pensiones públicas?**
+**¿Qué debería hacer el Estado respecto a cómo reconoce la ley a las distintas formas de familia, como las parejas del mismo sexo o las familias con personas trans?**
 
-_Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso._
+_Afecta a quién se reconoce legalmente como madre o padre de un menor, a las ayudas y prestaciones para las familias y al acceso a los tratamientos de reproducción asistida en la sanidad pública._
 
-- `presupuestos`: Con más aportación de los Presupuestos del Estado, que asumirían los gastos que no son pensiones contributivas
-- `cotizaciones-ampliadas`: Con más ingresos por cotizaciones, gracias a que haya más cotizantes y bases de cotización más altas
+- `mantener-normas`: Mantener las normas actuales sobre familia, sin cambios, y garantizar que se apliquen en todo el país.
+- `reformar-normas`: Cambiar las normas para igualar a todas las familias en filiación, prestaciones y acceso a reproducción asistida pública.
 
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:15:03+00:00</sub>
+<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-11-22T22:09:03+00:00</sub>
 
-### `rural-tauromaquia-apoyo@d641fa82d53b195d`: mantener
+### `vivienda-control-alquileres@7470ad065db972b3`: reescribir
 
-Por qué: Prohibir las corridas (erc-rural-8) y solo derogar la ley de 2013 (sumar-rural-10) son posturas distintas para el votante, y los valores las separan (ERC 2/1, Sumar 1/2). Si se unieran, quien quiere prohibirlas o solo quitarles la protección se quedaría sin su respuesta.
-
-Antes:
-
-**¿Qué trato deberían dar las administraciones públicas del Estado a la tauromaquia?**
-
-_La tauromaquia está regulada por una ley estatal de 2013 que la protege como patrimonio cultural. Los programas electorales plantean medidas distintas sobre esa ley, sobre su apoyo económico y sobre la propia práctica._
-
-- `abolir`: Abolir las corridas de toros y derogar la ley que las protege como patrimonio cultural.
-- `derogar-ley`: Derogar la ley que las protege como patrimonio cultural, sin prohibir las corridas.
-- `mantener`: Mantener la ley actual de protección cultural, sin añadir ventajas fiscales ni créditos específicos.
-- `apoyar`: Mantener la ley actual y añadir ventajas fiscales y créditos específicos para el sector taurino.
-
-- Defecto: las respuestas «abolir» y «derogar-ley» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
-
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:04:33+00:00</sub>
-
-### `sanidad-gestion-privada@bc0c361e7e1261cf`: reescribir
-
-Por qué: «Suprimir» y «reducir» solo cambian en intensidad: Sumar (desprivatización), Bildu (derogar Ley 15/1997), BNG (gestión exclusivamente pública) y PSOE no los separan. Ninguna propuesta defiende «mantenerlos como están». Vox propone reforzar los conciertos.
+Por qué: «sin-limites-mas-oferta» e «incentivos-fiscales» tienen el mismo signo para todos los partidos. PP, Vox y Junts proponen a la vez quitar zonas tensionadas (pp-vivienda-2, vox-vivienda-1, junts-vivienda-7) y deducciones (pp-vivienda-7, junts-vivienda-3). Por eso las uno en una sola respuesta.
 
 Antes:
 
-**¿Qué papel deberían tener los centros privados que atienden a pacientes de la sanidad pública mediante conciertos?**
+**¿Qué debería hacer la ley con los precios del alquiler?**
 
-_Los conciertos son acuerdos por los que centros privados atienden a pacientes de la sanidad pública, por ejemplo a personas en lista de espera. Los partidos discrepan sobre si conviene suprimirlos, reducirlos o reforzarlos._
+_Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna._
 
-- `solo-publica`: Suprimirlos: la atención pública debe prestarse solo en centros de gestión pública.
-- `reducir-conciertos`: Reducirlos: usarlos solo de forma excepcional y por un tiempo limitado.
-- `mantener-conciertos`: Mantenerlos: conservarlos como están, junto a la red pública.
-- `ampliar-conciertos`: Ampliarlos: usarlos más para atender a más pacientes públicos.
+- `limite-general`: Fijar por ley una rebaja o un tope de los precios del alquiler en general.
+- `limite-zonas-tensionadas`: Limitar por ley las subidas solo en las zonas declaradas tensionadas.
+- `sin-limites-mas-oferta`: No fijar límites de precio y eliminar las zonas tensionadas para ampliar la oferta.
+- `incentivos-fiscales`: No fijar límites de precio y dar deducciones fiscales a inquilinos y propietarios.
 
-- Defecto: las respuestas «solo-publica» y «reducir-conciertos» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
+- Defecto: las respuestas «sin-limites-mas-oferta» y «incentivos-fiscales» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
 
 Después:
 
-**¿Qué papel deberían tener los centros privados que atienden a pacientes de la sanidad pública mediante conciertos?**
+**¿Qué debería hacer la ley con los precios del alquiler?**
 
-_Los conciertos son acuerdos por los que centros privados atienden a pacientes de la sanidad pública, por ejemplo a personas en lista de espera. Unas propuestas buscan que la atención pública se preste en centros públicos y otras, usar más los conciertos._
+_Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna._
 
-- `solo-publica`: Reducirlos o suprimirlos: la atención pública debe prestarse en centros de gestión pública.
-- `ampliar-conciertos`: Reforzarlos: usarlos más para atender a pacientes públicos y reducir las esperas.
+- `limite-general`: Fijar por ley una rebaja o un tope de los precios del alquiler en general.
+- `limite-zonas-tensionadas`: Limitar por ley las subidas solo en las zonas declaradas tensionadas.
+- `sin-limites`: No limitar precios, eliminar las zonas tensionadas y dar deducciones fiscales al alquiler.
 
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:04:49+00:00</sub>
-
-### `social-gestion-prestaciones-territorio@0a0efb9ae6a3b108`: reescribir
-
-Por qué: Ninguna propuesta defiende una gestión compartida (vale 0 para todos). ERC, Junts y BNG piden traspasar el IMV a las comunidades; PSOE quiere integrar las prestaciones no contributivas en torno al IMV estatal. Quedan esas dos posturas.
-
-Antes:
-
-**¿Qué administración debería encargarse de gestionar el Ingreso Mínimo Vital, la ayuda económica para hogares con muy pocos recursos?**
-
-_El Ingreso Mínimo Vital es una ayuda mensual para hogares con pocos ingresos. Hoy lo gestiona la Administración del Estado, y varias comunidades autónomas tienen además sus propias rentas de inclusión._
-
-- `estado`: La gestión debería seguir en manos del Estado, que la llevaría para todo el país.
-- `comunidades`: La gestión debería pasar a las comunidades autónomas, que la unirían a sus propias rentas.
-- `compartida`: La gestión debería repartirse: el Estado fijaría las condiciones y las comunidades las aplicarían.
-
-- Defecto: la respuesta «compartida» vale 0 para todos los partidos: no aporta nada al resultado
-
-Después:
-
-**¿Qué administración debería encargarse de gestionar el Ingreso Mínimo Vital, la ayuda económica para hogares con muy pocos recursos?**
-
-_El Ingreso Mínimo Vital es una ayuda mensual para hogares con pocos ingresos. Hoy lo gestiona la Administración del Estado, y varias comunidades autónomas tienen además sus propias rentas de inclusión._
-
-- `estado`: La gestión debería seguir en manos del Estado, que la llevaría para todo el país.
-- `comunidades`: La gestión debería pasar a las comunidades autónomas, que la unirían a sus propias rentas.
-
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:04:43+00:00</sub>
-
-### `territorial-reparto-competencias@40dc6ac82d2259ad`: reescribir
-
-Por qué: «completar-traspasos» y «ampliar-autogobierno» tienen el mismo signo para todos los partidos (vox -2; erc, junts, bildu, pnv, bng positivos). Ninguna propuesta separa una de otra (bildu-3, pnv-3, junts-9, bng-3, erc-6), así que las uno.
-
-Antes:
-
-**¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?**
-
-_Competencias como educación, sanidad, seguridad o justicia pueden gestionarse desde el Estado o desde las comunidades; también hay quien propone más traspasos._
-
-- `devolver-estado`: Devolver al Estado competencias como educación, sanidad, seguridad y justicia.
-- `delimitar`: Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades.
-- `completar-traspasos`: Completar las transferencias pendientes a las comunidades que las reclaman.
-- `ampliar-autogobierno`: Ampliar el autogobierno, incluidas policía propia, infraestructuras y justicia.
-
-- Defecto: las respuestas «completar-traspasos» y «ampliar-autogobierno» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura
-
-Después:
-
-**¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?**
-
-_Competencias como la educación, la sanidad, la seguridad o la justicia pueden gestionarse desde el Estado o desde las comunidades autónomas._
-
-- `devolver-estado`: Devolver al Estado competencias como educación, sanidad, seguridad y justicia.
-- `delimitar`: Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades.
-- `mas-traspasos`: Traspasar más competencias a las comunidades, como policía, transporte o justicia.
-
-<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-10-25T15:04:54+00:00</sub>
+<sub>claude-haiku-5-5,claude-opus-5-5 · prompt f6d67b397369e542 · 2026-11-22T22:09:03+00:00</sub>
 
 ## Casillas dudosas de los efectos
 
 | Elemento | Partido / respuesta | Valor | Por qué |
 |---|---|---|---|
-| `defensa-otan-europa` | bng / sustituir-otan-ue | -1 | Quiere salir de la OTAN y disolverla por imperialista, no sustituirla gradualmente; no propone defensa de la UE. Se aleja, deducido. |
-| `defensa-otan-europa` | psoe / salir-otan | -1 | Cumple compromisos internacionales de inversión y apoya a aliados; no cita la OTAN expresamente, así que se aleja solo por deducción. |
-| `defensa-otan-europa` | psoe / sustituir-otan-ue | +0 | Refuerza la defensa europea y PESCO, pero nada sobre sustituir a la OTAN; ambiguo, valor prudente 0. |
-| `economia-reglas-fiscales-deficit` | sumar / eliminar-deficit | -1 | Quiere reformar la ley de estabilidad por institucionalizar la austeridad y permitir inversión; se aleja de eliminar déficit, aunque no lo rechaza explícitamente. |
-| `igualdad-ley-violencia-genero` | erc / mantener-actualizar | +1 | Conserva la LO 1/2004 y propone ampliarla, pero no menciona el Pacto de Estado: coincide solo en parte. |
-| `igualdad-ley-violencia-genero` | junts / derogar-sin-sustituto | -1 | No habla de derogar, pero pide normas procesales específicas para la violencia machista, lo contrario de aplicar solo el Código Penal general. |
-| `inmigracion-control-fronteras` | vox / rechazo-con-registro | -1 | Coincide en el control, pero pide expulsión inmediata y bloqueo naval; no habla del registro garantista, que se deduce que no comparte. Valor prudente. |
-| `inmigracion-irregulares-situacion` | bng / regularizar-contrato | +1 | Propone facilitar la regularización en general, lo que incluiría a quienes tienen contrato; no menciona ese criterio concreto. Coincidencia parcial deducida. |
-| `social-ayuda-hijos` | junts / dirigida | +0 | Ambiguo: pide subir ya la prestación por hijo actual, pero quiere que sea universal en el futuro. Choca con el «solo», así que lo prudente es 0. |
-| `tecnologia_cultura-apoyo-fiscal-cultura` | vox / gasto-directo | +0 | Señales mixtas: plan público de patrimonio (gasto), pero prohíbe ayudas directas a medios y prefiere vías fiscales y mecenazgo. Valor prudente. |
-| `territorial-encaje-cataluna` | erc / nuevo-pacto-votado | -1 | Pide traspasos (más autogobierno), pero su vía es un referéndum de autodeterminación, no un pacto dentro de España. Postura mixta: se aleja. |
-| `territorial-encaje-cataluna` | junts / nuevo-pacto-votado | -1 | Quiere más competencias, pero su objetivo es la autodeterminación y un Estado propio, no un pacto dentro de España. Se aleja. |
-| `ue_exterior-ayuda-militar-ucrania` | erc / cesar-armas-negociar | +0 | Solo expresa solidaridad con Ucrania; no habla de dejar de enviar armas ni de negociar. El recorte del 50% en armamento es general. Prudente: 0. |
-| `ue_exterior-ayuda-militar-ucrania` | erc / militar-y-sanciones | +1 | Su solidaridad con Ucrania ante la invasión encaja en parte con mantener el apoyo; no concreta armas ni sanciones. |
-| `ue_exterior-ayuda-militar-ucrania` | sumar / militar-y-sanciones | +0 | Refuerza la ayuda humanitaria y la reconstrucción; no dice nada de armas ni sanciones. Callar no es oponerse: lo prudente es 0. |
-| `vivienda-control-alquileres` | psoe / topes-autonomicos | +0 | Apoya contener precios con la Ley de Vivienda, pero el pack no dice quién decide los topes; ambiguo, valor prudente 0. |
+| `defensa-otan-permanencia` | frente-amplio / complementar | -1 | No habla de salir de la OTAN, pero rechaza el 5 % OTAN, quiere reducir el gasto militar y desmilitarizar: se aleja de reforzar la defensa común. |
+| `economia-impuestos-grandes-fortunas` | podemos / mas-rentas-capital | -1 | Sube tipos del capital (coincide en parte), pero propone impuesto estatal permanente a grandes fortunas, justo lo que la respuesta excluye: se aleja. |
+| `economia-intervencion-precios` | bng / bajar-impuestos | +0 | Propone rebajar el IVA de forma permanente, pero también un precio máximo de los carburantes, contra el «no fijar precios». Postura mixta: valor prudente. |
+| `economia-intervencion-precios` | frente-amplio / limites-temporales | -1 | Da a la CNMC poder legal para fijar precios máximos en sectores estratégicos, sin limitarlo a emergencias; va más allá de lo temporal. |
+| `educacion-tasas-universitarias` | psoe / gratuidad-total | +1 | Impulsa matrícula gratuita, pero solo en primer curso de grado: coincide en parte. No propone extenderla a máster ni doctorado, tampoco la rechaza. |
+| `igualdad-leyes-violencia-genero` | bildu / derogar-sustituir | -1 | No habla de derogar. Quiere penalizar la violencia vicaria y combatir el negacionismo, lo que presupone mantener el marco. Se aleja; no consta oposición explícita. |
+| `igualdad-leyes-violencia-genero` | frente-amplio / derogar-sustituir | -1 | Refuerza presupuesto y medidas específicas contra la violencia machista, lo que presupone el marco vigente. No habla de derogar: se aleja sin oposición explícita. |
+| `igualdad-leyes-violencia-genero` | pnv / derogar-sustituir | -1 | Pide cumplir íntegramente el Pacto de Estado y regular la violencia vicaria, lo que implica mantener las leyes. No rechaza derogar explícitamente: se aleja. |
+| `igualdad-paridad-listas` | podemos / cremallera-minimo | +0 | Pide la mitad exacta de puestos en todos los niveles; no menciona la cremallera ni más mujeres seguidas. Ambiguo: ni coincide ni se opone. |
+| `inmigracion-menores-no-acompanados` | junts / reparto-obligatorio | +0 | Acepta un reparto condicionado al esfuerzo de Cataluña y con compensación; no dice nada de obligatoriedad ni de fondo estatal. Ambiguo: valor prudente. |
+| `inmigracion-regularizacion` | psoe / sin-regularizar | +0 | Ninguna propuesta del PSOE trata la regularización de quien entró irregularmente; simplificar trámites y contratar en origen no basta para deducir oposición. Prudente: 0. |
+| `medio_ambiente-calendario-nuclear` | junts / eliminar-calendario | +0 | Ambiguo: revisaría el calendario catalán solo si fallara el suministro. No pide eliminarlo ni alargar la vida útil en general. Prudente: 0. |
+| `medio_ambiente-ritmo-climatico` | bildu / mantener | +0 | Pide revisar al alza el PNIEC y adelantar la descarbonización a 2045: no rebaja, pero rechaza quedarse en lo vigente. Ambiguo, 0 prudente. |
+| `medio_ambiente-ritmo-climatico` | erc / mantener | +0 | Sus metas (65 % en 2030, 95 % en 2040) superan las vigentes: no rebaja, pero va más allá. Ambiguo, 0 prudente. |
+| `medio_ambiente-ritmo-climatico` | junts / ralentizar | -1 | Mantiene más del 55 % en 2030 y neutralidad antes de 2050; revisar el calendario nuclear no alarga la descarbonización. |
+| `medio_ambiente-ritmo-climatico` | podemos / mantener | +0 | Su mínimo del 55 % en 2030 coincide con lo vigente, pero aspira al 65 % y a la neutralidad en 2040. Ambiguo, 0 prudente. |
+| `seguridad_justicia-ley-mordaza` | erc / sustituir | +1 | Pide derogar la ley y revisar el marco normativo, pero no promete explícitamente una ley nueva; encaje parcial y prudente. |
+| `seguridad_justicia-ley-mordaza` | podemos / derogar | -1 | Coincide en derogar, pero promete una nueva regulación garantista, contraria a 'no sustituirla'; se aleja. |
+| `seguridad_justicia-prision-permanente` | pp / mantener | -1 | Propone ampliarla a quien oculte el cadáver y a reincidentes sexuales; limitarla a los mismos delitos se aleja, aunque no es contrario como suprimirla. |
+| `seguridad_justicia-prision-permanente` | vox / mantener | -1 | La propuesta es ampliar la prisión permanente revisable; dejarla para los mismos delitos se aleja, aunque conserva la pena. |
+| `social-ayuda-crianza` | psoe / universal-fija | -1 | Propone prestación universal, pero redistributiva y con más protección a renta baja: rechaza la cuantía igual sea cual sea la renta. Encaja con universal-complemento. |
+| `social-ingreso-minimo-acceso` | podemos / ampliar-cobertura | -1 | Quiere potenciar el IMV, pero para convertirlo en renta universal incondicionada; eso choca con mantener la condición de renta, aunque coincide en ampliar. |
+| `territorial-lenguas-administracion` | psoe / uso-y-requisito | +0 | Apoya uso cooficial en Cortes y AGE territorial, no en todo el Estado; nada sobre exigir lengua a jueces: silencio, no oposición. Valor prudente. |
+| `trabajo-cuota-autonomos` | erc / porcentaje-beneficio | -1 | Propone cuotas según ingresos reales pero con tramos progresivos, justo lo que esta respuesta descarta ('sin escalones'); comparte solo la progresividad. |
+| `trabajo-jornada-laboral` | bildu / 37-5 | +1 | Propone 32 horas o cuatro días sin bajar salario; 37,5 va en la misma dirección pero se queda corto. Coincide solo en parte. |
+| `trabajo-jornada-laboral` | erc / 32-30 | +0 | Propone 37,5 horas. No dice nada de 32 o 30 horas: no lo plantea ni se opone. Neutral, por prudencia. |
+| `trabajo-jornada-laboral` | podemos / 37-5 | +1 | Plantea empezar con 35 horas y llegar a 30; 37,5 va en su dirección pero es mucho menos ambicioso. Coincide en parte. |
+| `ue_exterior-israel-medidas` | bildu / sanciones-selectivas | -1 | Propone aislar por completo a Israel y romper el tratado UE-Israel, cerca de la ruptura; no menciona los dos Estados. Se aleja de las sanciones selectivas. |
+| `ue_exterior-israel-medidas` | bng / sanciones-selectivas | +0 | Solo condena a Israel y reconoce a Palestina; no habla de sanciones ni de dos Estados. Valor prudente. |
+| `ue_exterior-israel-medidas` | erc / sanciones-selectivas | +0 | Pide embargo y suspender el acuerdo UE-Israel: va en la misma dirección pero más lejos; no menciona dos Estados. Ambiguo, valor prudente. |
+| `ue_exterior-israel-medidas` | frente-amplio / sanciones-selectivas | +0 | Embargo y denuncia del acuerdo UE-Israel: misma dirección pero más duro; no menciona dos Estados. Ambiguo, valor prudente. |
+| `ue_exterior-israel-medidas` | podemos / sanciones-selectivas | -1 | Propone romper relaciones con Israel, embargo total y descolonización palestina, no dos Estados con sanciones selectivas. |
+| `ue_exterior-ucrania-apoyo` | bng / ayuda-con-diplomacia | +0 | Mixto: coincide en salida negociada, pero cesar el envío de armas choca con mantener la ayuda; no se pronuncia sobre otra ayuda. Valor prudente. |
 

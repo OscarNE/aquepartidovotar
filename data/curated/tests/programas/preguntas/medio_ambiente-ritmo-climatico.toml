@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Podemos y Bildu proponen adelantar la neutralidad o la descarbonización; el PSOE defiende y profundiza el Pacto Verde Europeo; el PP quiere revisar y frenar ciertos calendarios de descarbonización; Vox propone acabar con las imposiciones climáticas como el Pacto Verde.
+
+id = "medio_ambiente-ritmo-climatico"
+tema = "medio_ambiente"
+texto = "¿Qué ritmo deberían seguir las políticas contra el cambio climático?"
+contexto = "Objetivos más exigentes reducen antes las emisiones, pero pueden suponer costes para industria, campo y familias; objetivos más flexibles alivian esos costes."
+propuestas = ["podemos-medio_ambiente-1", "bildu-medio_ambiente-1", "psoe-medio_ambiente-10", "pp-medio_ambiente-4", "vox-medio_ambiente-5"]
+
+[[respuestas]]
+id = "adelantar"
+texto = "Fijar objetivos más exigentes y adelantar los plazos de reducción de emisiones"
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantener los objetivos climáticos europeos vigentes sin rebajarlos"
+
+[[respuestas]]
+id = "ralentizar"
+texto = "Revisar los plazos de descarbonización y alargarlos donde convenga"
+
+[[respuestas]]
+id = "suprimir"
+texto = "Suprimir las obligaciones climáticas de origen europeo y nacional"

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Bildu propone reformar la ley para incluir el sufrimiento psíquico y Frente Amplio regular la eutanasia y el suicidio asistido; PSOE y Podemos hablan de garantizar el ejercicio efectivo de la eutanasia o de una muerte digna; PP y Vox ponen el acento en los cuidados paliativos (ley nacional en el PP, potenciarlos en Vox).
+
+id = "bioetica-eutanasia-alcance"
+tema = "bioetica"
+texto = "¿Qué debería hacer el Estado respecto a la eutanasia y la atención al final de la vida?"
+contexto = "La eutanasia está regulada por ley en España desde 2021. Los partidos difieren en si conviene modificar esa ley, asegurar su aplicación o dar protagonismo a otras formas de atención al final de la vida."
+propuestas = ["bildu-bioetica-3", "frente-amplio-bioetica-3", "psoe-bioetica-2", "podemos-bioetica-2", "pp-bioetica-1", "vox-bioetica-1"]
+
+[[respuestas]]
+id = "ampliar"
+texto = "Ampliar la ley a más supuestos, como el sufrimiento psíquico y el suicidio asistido."
+
+[[respuestas]]
+id = "garantizar-actual"
+texto = "Asegurar que la ley vigente se aplique de forma efectiva en todo el país."
+
+[[respuestas]]
+id = "paliativos"
+texto = "Dar prioridad a los cuidados paliativos como vía principal al final de la vida."

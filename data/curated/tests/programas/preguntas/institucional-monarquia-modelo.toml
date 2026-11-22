@@ -1,0 +1,17 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Revisión final (institucional-monarquia-modelo@2eb6846dba9bd6b0): reescribir. Los programas solo separan mantener la monarquía o ir hacia la república (frente-amplio-1, podemos-1, erc-1). Las parejas mantener-actual/mantener-reformada y referendum/republica tienen el mismo signo en todos los partidos, así que las uno.
+# Por qué: Podemos propone una constitución republicana, un referéndum entre monarquía y república y eliminar la inviolabilidad del Rey con más transparencia; Frente Amplio quiere avanzar hacia una República Federal con elección de la Jefatura del Estado; ERC busca fiscalizar la Casa Real y poner fin a la monarquía. Divide entre sustituir la monarquía, decidirlo por consulta, reformarla o mantenerla; esta última postura no aparece en las propuestas y recoge a quienes no plantean cambio.
+
+id = "institucional-monarquia-modelo"
+tema = "institucional"
+texto = "¿Qué debería pasar con la monarquía como forma de Jefatura del Estado?"
+contexto = "La Constitución establece la monarquía parlamentaria como forma política del Estado. Cambiar la forma de la Jefatura del Estado exigiría una reforma constitucional."
+propuestas = ["podemos-institucional-1", "podemos-institucional-2", "frente-amplio-institucional-1", "erc-institucional-1"]
+
+[[respuestas]]
+id = "mantener-monarquia"
+texto = "Mantener la monarquía, con los ajustes que se consideren oportunos"
+
+[[respuestas]]
+id = "republica"
+texto = "Avanzar hacia una república, con un referéndum y una Jefatura del Estado elegida"

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox proponen que los jueces elijan a los doce vocales judiciales; Frente Amplio propone que las Cámaras puedan elegirlos por mayoría absoluta en segunda votación si en dos meses no hay acuerdo; Junts propone que los vocales cesen al terminar su mandato, impidiendo la prórroga indefinida.
+
+id = "institucional-cgpj-eleccion"
+tema = "institucional"
+texto = "¿Qué cambio, si alguno, debería hacerse en la forma de renovar el Consejo General del Poder Judicial (CGPJ), el órgano de gobierno de los jueces?"
+contexto = "El CGPJ tiene veinte vocales, de los que doce son de procedencia judicial. Su renovación requiere hoy un acuerdo en el Parlamento, y en ocasiones sus mandatos se han prorrogado más allá del plazo previsto."
+propuestas = ["pp-institucional-3", "vox-institucional-1", "frente-amplio-institucional-7", "junts-institucional-2"]
+
+[[respuestas]]
+id = "jueces-eligen"
+texto = "Los jueces y magistrados eligen directamente a los doce vocales judiciales, sin intervención del Parlamento."
+
+[[respuestas]]
+id = "mayoria-absoluta"
+texto = "El Parlamento sigue eligiéndolos, pero si no hay acuerdo en dos meses basta la mayoría absoluta."
+
+[[respuestas]]
+id = "cese-sin-prorroga"
+texto = "El Parlamento sigue eligiéndolos como hasta ahora, pero los vocales cesan al acabar su mandato, sin prórroga."

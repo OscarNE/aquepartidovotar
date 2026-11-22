@@ -1,28 +1,21 @@
-# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
-# Por qué: Sumar quiere hacer obligatoria la declaración de zona tensionada donde se cumplan los requisitos de la ley; ERC, que las comunidades puedan regular íntegramente los precios; Junts, incentivos fiscales a alquileres por debajo del índice de referencia; PSOE y PP proponen vivienda pública o suelo público en alquiler asequible; Vox quiere acabar con el control de rentas y PP derogar la ley de vivienda.
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Revisión final (vivienda-control-alquileres@7470ad065db972b3): reescribir. «sin-limites-mas-oferta» e «incentivos-fiscales» tienen el mismo signo para todos los partidos. PP, Vox y Junts proponen a la vez quitar zonas tensionadas (pp-vivienda-2, vox-vivienda-1, junts-vivienda-7) y deducciones (pp-vivienda-7, junts-vivienda-3). Por eso las uno en una sola respuesta.
+# Por qué: Podemos propone rebajar un 40 % los alquileres y Frente Amplio y BNG topar precios; PSOE congela rentas por encima de los índices en zonas tensionadas. PP, Vox y Junts quieren derogar zonas tensionadas o la Ley de Vivienda; PP y Vox prefieren incentivos fiscales.
 
 id = "vivienda-control-alquileres"
 tema = "vivienda"
-texto = "¿Qué debería hacer el Estado respecto a los precios de los alquileres?"
-contexto = "Hay quien sostiene que fijar límites a los precios abarata el alquiler y quien sostiene que reduce la oferta disponible. También se debate si el Estado debe actuar sobre los precios, sobre la oferta de vivienda o no intervenir."
-propuestas = ["sumar-vivienda-2", "erc-vivienda-1", "junts-vivienda-7", "psoe-vivienda-1", "pp-vivienda-3", "vox-vivienda-8", "pp-vivienda-1"]
+texto = "¿Qué debería hacer la ley con los precios del alquiler?"
+contexto = "Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna."
+propuestas = ["podemos-vivienda-1", "frente-amplio-vivienda-3", "psoe-vivienda-5", "bng-vivienda-1", "pp-vivienda-2", "vox-vivienda-1", "junts-vivienda-7", "pp-vivienda-7"]
 
 [[respuestas]]
-id = "topes-obligatorios"
-texto = "Establecer topes de precio en todas las zonas del país que cumplan criterios objetivos de mercado tensionado."
+id = "limite-general"
+texto = "Fijar por ley una rebaja o un tope de los precios del alquiler en general."
 
 [[respuestas]]
-id = "topes-autonomicos"
-texto = "Permitir que cada comunidad autónoma decida si pone topes de precio al alquiler en su territorio."
+id = "limite-zonas-tensionadas"
+texto = "Limitar por ley las subidas solo en las zonas declaradas tensionadas."
 
 [[respuestas]]
-id = "incentivos-fiscales"
-texto = "No poner topes, y dar ventajas fiscales a quien alquile por debajo de un precio de referencia."
-
-[[respuestas]]
-id = "mas-oferta-publica"
-texto = "No poner topes, y ampliar la oferta con más vivienda pública de alquiler y suelo público."
-
-[[respuestas]]
-id = "mercado-libre"
-texto = "No poner topes ni incentivos de precio, y retirar la regulación vigente para que los fije el mercado."
+id = "sin-limites"
+texto = "No limitar precios, eliminar las zonas tensionadas y dar deducciones fiscales al alquiler."

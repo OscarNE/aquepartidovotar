@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Frente Amplio (precios máximos fijados por la CNMC en sectores estratégicos) y Podemos (límites a los márgenes de las grandes distribuidoras) proponen topes sin plazo definido. Bildu (límites temporales a precios esenciales en emergencias) y BNG (precio máximo legal urgente para carburantes) plantean topes de carácter coyuntural. PSOE propone reforzar la CNMC contra abusos de posición dominante. Vox (rebaja del IVA en productos esenciales) y PP (IVA del 0 % en alimentos básicos) optan por bajar impuestos.
+
+id = "economia-intervencion-precios"
+tema = "economia"
+texto = "¿Qué instrumentos debe usar el Estado ante los precios de los bienes y servicios esenciales?"
+contexto = "Los precios de bienes esenciales como la energía, los combustibles o los alimentos básicos son objeto de debate cuando suben. Las propuestas van desde fijar límites a precios o márgenes hasta vigilar la competencia o cambiar los impuestos."
+propuestas = ["frente-amplio-economia-10", "podemos-economia-4", "bildu-economia-6", "bng-economia-7", "psoe-economia-9", "vox-economia-2", "pp-economia-7"]
+
+[[respuestas]]
+id = "limites-permanentes"
+texto = "Fijar de forma permanente precios máximos o límites a los márgenes en sectores esenciales."
+
+[[respuestas]]
+id = "limites-temporales"
+texto = "Fijar límites a los precios solo de forma temporal, durante situaciones de emergencia."
+
+[[respuestas]]
+id = "reforzar-competencia"
+texto = "No fijar precios; reforzar la CNMC para investigar mercados y sancionar abusos de posición dominante."
+
+[[respuestas]]
+id = "bajar-impuestos"
+texto = "No fijar precios; rebajar impuestos como el IVA sobre los productos esenciales."

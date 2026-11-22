@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: El PP quiere blindar por ley que la Seguridad Social siga con un fondo único estatal y rechaza cesiones. Bildu y PNV piden transferir a las instituciones vascas (y navarras, en el caso de Bildu) la gestión del régimen económico. Junts y BNG piden asumir la gestión y las competencias completas de Seguridad Social y pensiones para Cataluña y Galicia.
+
+id = "pensiones-gestion-territorial"
+tema = "pensiones"
+texto = "¿Qué administración debería gestionar la Seguridad Social y el pago de las pensiones?"
+contexto = "Hoy la Seguridad Social se gestiona desde el Estado, con un único presupuesto para toda España. Algunos partidos proponen mantener este modelo y otros, que determinados territorios gestionen una parte o la totalidad."
+propuestas = ["pp-pensiones-3", "pp-pensiones-6", "junts-pensiones-1", "bildu-pensiones-6", "pnv-pensiones-8", "bng-pensiones-8"]
+
+[[respuestas]]
+id = "estado-toda-espana"
+texto = "El Estado gestiona la Seguridad Social en toda España, con un único fondo común."
+
+[[respuestas]]
+id = "vasco-navarra-economica"
+texto = "Euskadi y Navarra gestionan los ingresos y pagos de la Seguridad Social en su territorio."
+
+[[respuestas]]
+id = "comunidades-gestion-completa"
+texto = "Las comunidades que lo pidan gestionan toda la Seguridad Social y las pensiones en su territorio."

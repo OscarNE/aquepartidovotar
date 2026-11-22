@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -1065,12 +1071,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -1079,24 +1086,24 @@
       ],
       "questions": [
         {
-          "id": "ue_exterior-ayuda-militar-ucrania",
+          "id": "ue_exterior-israel-medidas",
           "level": 20,
-          "prompt": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?",
-          "context": "España forma parte de la UE y la OTAN. Los programas de los partidos difieren en si la ayuda a Ucrania debe incluir el envío de armas, en si se mantienen las sanciones a Rusia y en qué peso se da a la ayuda humanitaria y a la vía negociada.",
+          "prompt": "¿Qué medidas debería adoptar España ante el conflicto entre Israel y Palestina?",
+          "context": "Los programas proponen desde la mediación diplomática hasta medidas de distinta intensidad en las relaciones con el Gobierno de Israel.",
           "answers": [
             {
-              "id": "militar-y-sanciones",
-              "label": "Mantener el apoyo militar, económico y humanitario a Ucrania y las sanciones a Rusia mientras sea necesario.",
+              "id": "diplomacia",
+              "label": "Impulsar la vía diplomática y la solución de dos Estados, sin adoptar medidas contra Israel.",
               "positions": {
                 "pp": {
-                  "effect": 2,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-ue_exterior-1"
+                    "programa:pp-ue_exterior-10"
                   ]
                 },
                 "psoe": {
-                  "effect": 1,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
                     "programa:psoe-ue_exterior-1"
@@ -1107,62 +1114,74 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-ue_exterior-3"
-                  ]
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-ue_exterior-4"
-                  ]
-                },
-                "junts": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:junts-ue_exterior-7"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-ue_exterior-4"
-                  ]
-                },
-                "bng": {
+                "frente-amplio": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-ue_exterior-2"
+                    "programa:frente-amplio-ue_exterior-1",
+                    "programa:frente-amplio-ue_exterior-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-ue_exterior-4",
+                    "programa:podemos-ue_exterior-5"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-ue_exterior-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-ue_exterior-10",
+                    "programa:junts-ue_exterior-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-ue_exterior-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-ue_exterior-8"
+                  ]
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-ue_exterior-4"
                   ]
                 }
               }
             },
             {
-              "id": "apoyo-sin-armas-nuevas",
-              "label": "Mantener el apoyo a Ucrania y centrarlo en la ayuda humanitaria y la reconstrucción, sin ampliar el envío de armas.",
+              "id": "sanciones-selectivas",
+              "label": "Impulsar los dos Estados con sanciones de la UE a quienes obstaculicen esa solución.",
               "positions": {
                 "pp": {
-                  "effect": -1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-ue_exterior-1"
+                    "programa:pp-ue_exterior-10"
                   ]
                 },
                 "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:psoe-ue_exterior-1"
                   ]
@@ -1172,62 +1191,150 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-ue_exterior-3"
+                    "programa:frente-amplio-ue_exterior-1",
+                    "programa:frente-amplio-ue_exterior-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-ue_exterior-4",
+                    "programa:podemos-ue_exterior-5",
+                    "programa:podemos-ue_exterior-6"
                   ]
                 },
                 "erc": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-ue_exterior-4",
-                    "programa:erc-ue_exterior-7"
+                    "programa:erc-ue_exterior-1"
                   ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-ue_exterior-7"
+                    "programa:junts-ue_exterior-3"
                   ]
                 },
                 "bildu": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bildu-ue_exterior-1"
+                  ]
                 },
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-ue_exterior-4"
+                    "programa:pnv-ue_exterior-8"
                   ]
                 },
                 "bng": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:bng-ue_exterior-2"
+                    "programa:bng-ue_exterior-4"
                   ]
                 }
               }
             },
             {
-              "id": "cesar-armas-negociar",
-              "label": "Dejar de enviar armas a Ucrania, enviar solo material humanitario y promover una salida negociada.",
+              "id": "embargo-suspension",
+              "label": "Aprobar un embargo de armas a Israel y suspender el acuerdo de asociación UE-Israel.",
               "positions": {
                 "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-ue_exterior-1"
+                    "programa:pp-ue_exterior-10"
                   ]
                 },
                 "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-ue_exterior-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-ue_exterior-1",
+                    "programa:frente-amplio-ue_exterior-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-ue_exterior-4",
+                    "programa:podemos-ue_exterior-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-ue_exterior-1"
+                  ]
+                },
+                "junts": {
                   "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-ue_exterior-10",
+                    "programa:junts-ue_exterior-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-ue_exterior-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-ue_exterior-8"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-ue_exterior-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ruptura",
+              "label": "Romper las relaciones diplomáticas, culturales y comerciales con Israel.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-ue_exterior-10"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
                     "programa:psoe-ue_exterior-1"
@@ -1238,44 +1345,55 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": 1,
+                "frente-amplio": {
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-ue_exterior-3"
+                    "programa:frente-amplio-ue_exterior-1",
+                    "programa:frente-amplio-ue_exterior-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-ue_exterior-4"
                   ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-ue_exterior-4"
+                    "programa:erc-ue_exterior-1"
                   ]
                 },
                 "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:junts-ue_exterior-7"
+                    "programa:junts-ue_exterior-10",
+                    "programa:junts-ue_exterior-3"
                   ]
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-ue_exterior-1"
+                  ]
                 },
                 "pnv": {
-                  "effect": -1,
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-ue_exterior-4"
+                    "programa:pnv-ue_exterior-8"
                   ]
                 },
                 "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:bng-ue_exterior-2"
+                    "programa:bng-ue_exterior-4"
                   ]
                 }
               }
@@ -1283,17 +1401,17 @@
           ]
         },
         {
-          "id": "ue_exterior-israel-palestina",
+          "id": "ue_exterior-ucrania-apoyo",
           "level": 50,
-          "prompt": "¿Qué medidas debería adoptar España en el conflicto israelo-palestino, en particular sobre el reconocimiento del Estado palestino?",
-          "context": "Los programas coinciden en mencionar la solución de dos Estados, pero difieren en si el reconocimiento de Palestina debe esperar a un acuerdo entre las partes o puede darse antes, y en si deben adoptarse medidas respecto a Israel, como el comercio de armas.",
+          "prompt": "¿Qué posición debería adoptar España ante la guerra de Ucrania?",
+          "context": "España participa en la respuesta internacional a la guerra en Ucrania. Los programas difieren en el tipo de ayuda que debe darse y en el papel que debe tener la negociación.",
           "answers": [
             {
-              "id": "solo-tras-acuerdo",
-              "label": "Defender los dos Estados mediante negociación entre las partes, y reconocer a Palestina solo como resultado de ese acuerdo.",
+              "id": "apoyo-militar-sanciones",
+              "label": "Mantener el apoyo militar, económico y político a Ucrania y las sanciones a Rusia.",
               "positions": {
                 "pp": {
-                  "effect": 1,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
                     "programa:pp-ue_exterior-2"
@@ -1301,7 +1419,7 @@
                 },
                 "psoe": {
                   "effect": 1,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
                     "programa:psoe-ue_exterior-2"
                   ]
@@ -1311,29 +1429,41 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-ue_exterior-2"
+                    "programa:frente-amplio-ue_exterior-4",
+                    "programa:frente-amplio-ue_exterior-9"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-ue_exterior-7"
                   ]
                 },
                 "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:erc-ue_exterior-5"
+                    "programa:erc-ue_exterior-3"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-ue_exterior-2"
+                  ]
                 },
                 "bildu": {
-                  "effect": 0,
+                  "effect": -2,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bildu-ue_exterior-4"
+                  ]
                 },
                 "pnv": {
                   "effect": 0,
@@ -1344,25 +1474,25 @@
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-ue_exterior-5"
+                    "programa:bng-ue_exterior-2"
                   ]
                 }
               }
             },
             {
-              "id": "avanzar-sin-fecha",
-              "label": "Defender los dos Estados y adoptar medidas que acerquen el reconocimiento de Palestina, sin fijar una fecha para darlo.",
+              "id": "ayuda-con-diplomacia",
+              "label": "Mantener la ayuda a Ucrania, sobre todo la europea, y dar a la negociación un papel central.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
                     "programa:pp-ue_exterior-2"
                   ]
                 },
                 "psoe": {
                   "effect": 1,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
                     "programa:psoe-ue_exterior-2"
                   ]
@@ -1372,88 +1502,40 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-ue_exterior-2"
+                    "programa:frente-amplio-ue_exterior-9"
                   ]
                 },
-                "erc": {
+                "podemos": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-ue_exterior-5"
+                    "programa:podemos-ue_exterior-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-ue_exterior-3"
                   ]
                 },
                 "junts": {
                   "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-ue_exterior-5"
+                    "programa:junts-ue_exterior-2"
                   ]
-                }
-              }
-            },
-            {
-              "id": "reconocer-ya",
-              "label": "Reconocer ya a Palestina como Estado por decisión propia, sin esperar a un acuerdo entre las partes.",
-              "positions": {
-                "pp": {
+                },
+                "bildu": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pp-ue_exterior-2"
+                    "programa:bildu-ue_exterior-4"
                   ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-ue_exterior-2"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-ue_exterior-2"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
                 },
                 "pnv": {
                   "effect": 0,
@@ -1461,27 +1543,27 @@
                   "sources": []
                 },
                 "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:bng-ue_exterior-5"
+                    "programa:bng-ue_exterior-2"
                   ]
                 }
               }
             },
             {
-              "id": "reconocer-y-limitar",
-              "label": "Reconocer ya a Palestina como Estado y suspender el comercio de armas con Israel como medida de presión.",
+              "id": "alto-fuego-sin-armas",
+              "label": "Impulsar un alto el fuego y una mediación internacional, y dejar de enviar armas.",
               "positions": {
                 "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:pp-ue_exterior-2"
                   ]
                 },
                 "psoe": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
                     "programa:psoe-ue_exterior-2"
@@ -1492,30 +1574,40 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-ue_exterior-2",
-                    "programa:sumar-ue_exterior-9"
+                    "programa:frente-amplio-ue_exterior-9"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-ue_exterior-7"
                   ]
                 },
                 "erc": {
-                  "effect": 1,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-ue_exterior-5"
+                    "programa:erc-ue_exterior-3"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-ue_exterior-2"
+                  ]
                 },
                 "bildu": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bildu-ue_exterior-4"
+                  ]
                 },
                 "pnv": {
                   "effect": 0,
@@ -1526,8 +1618,7 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-ue_exterior-5",
-                    "programa:bng-ue_exterior-6"
+                    "programa:bng-ue_exterior-2"
                   ]
                 }
               }
@@ -1827,117 +1918,166 @@
         "bng": "yes"
       }
     },
+    "programa:bildu-ue_exterior-1": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 29",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=29",
+      "quote": "propondremos tomar todas las medidas que busquen el aislamiento económico y político de Israel, rompiendo para ello el Tratado de Amistad que la UE mantiene con Israel",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=29:~:text=propondremos%20tomar%20todas%20las,UE%20mantiene%20con%20Israel"
+    },
+    "programa:bildu-ue_exterior-4": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 28",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=28",
+      "quote": "Rechazaremos, por tanto, el envío de armas y la financiación para las mismas",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=28:~:text=Rechazaremos%2C%20por%20tanto%2C%20el,financiaci%C3%B3n%20para%20las%20mismas"
+    },
     "programa:bng-ue_exterior-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 66",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66",
-      "quote": "Cesar decontado o envío de armamento a Ucraína (que non pode máis que axudar a prolongar este conflito) e reforzar o envío de material humanitario.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66:~:text=Cesar%20decontado%20o%20env%C3%ADo,env%C3%ADo%20de%20material%20humanitario."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 89",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=89",
+      "quote": "censando de inmediato o envío de armamento español á Ucraína",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=89:~:text=censando%20de%20inmediato%20o,armamento%20espa%C3%B1ol%20%C3%A1%20Ucra%C3%ADna"
     },
-    "programa:bng-ue_exterior-5": {
+    "programa:bng-ue_exterior-4": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 67",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67",
-      "quote": "Condenar enerxicamente o Estado de Israel pola ocupación e colonialismo nos territorios ocupados da Palestina. Recoñecemento do Estado palestino.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67:~:text=Condenar%20enerxicamente%20o%20Estado,Reco%C3%B1ecemento%20do%20Estado%20palestino."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 90",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=90",
+      "quote": "Condenar enerxicamente o Estado de Israel pola ocupación e colonialismo nos territorios ocupados da Palestina.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=90:~:text=Condenar%20enerxicamente%20o%20Estado,territorios%20ocupados%20da%20Palestina."
     },
-    "programa:bng-ue_exterior-6": {
+    "programa:erc-ue_exterior-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 67",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67",
-      "quote": "Retirar as tropas do Estado español en misións exteriores que comporten a ocupación ou a agresión militar.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=67:~:text=Retirar%20as%20tropas%20do,ou%20a%20agresi%C3%B3n%20militar."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 16",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=16",
+      "quote": "exigir a l’Estat que pressioni perquè la Unió Europea suspengui els acords d’associació amb Israel mentre duri el genocidi i l’ocupació il·legal de Palestina.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=16"
     },
-    "programa:erc-ue_exterior-4": {
+    "programa:erc-ue_exterior-3": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 14",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=14",
-      "quote": "Seguir mostrant suport i solidaritat amb el poble d’Ucraïna davant de la invasió il·legal perpretada per la Federació russa.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=14:~:text=Seguir%20mostrant%20suport%20i,per%20la%20Federaci%C3%B3%20russa."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 16",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=16",
+      "quote": "Mantenir el suport a Ucraïna davant l’agressió russa, apostant tant per mantenir l’ajuda des de la Unió Europea com per fomentar la via diplomàtica i la negociació",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=16:~:text=Mantenir%20el%20suport%20a,diplom%C3%A0tica%20i%20la%20negociaci%C3%B3"
     },
-    "programa:erc-ue_exterior-5": {
+    "programa:frente-amplio-ue_exterior-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
-      "quote": "Detenir les transaccions comercials armamentístiques a països qu e vulneren els Drets Humans (Aràbia Saudita, Egipte, Unió dels Emirats Àrabs, Israel, l'Iraq, Turquia).",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 131",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=131",
+      "quote": "Aprobaremos una ley específica de embargo integral de armas a Israel para mejorar el Real Decre - to-ley 10/2025.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=131:~:text=Aprobaremos%20una%20ley%20espec%C3%ADfica%20de%20embargo%20integral%20de,para%20mejorar%20el%20Real%20Decre%20%2D%20to%2Dley%2010%2F2025."
     },
-    "programa:erc-ue_exterior-7": {
+    "programa:frente-amplio-ue_exterior-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 30",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30",
-      "quote": "Reduir un 50% el pressupost anual del Ministeri de Defensa destinat a partides i programes armamentístics",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=30:~:text=Reduir%20un%2050%25%20el,partides%20i%20programes%20armament%C3%ADstics"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 137",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=137",
+      "quote": "Denunciaremos formalmente el Acuerdo de Asociación UE-Israel por vulneración sistemática de la cláusula de derechos humanos",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=137:~:text=Denunciaremos%20formalmente%20el%20Acuerdo,cl%C3%A1usula%20de%20derechos%20humanos"
     },
-    "programa:junts-ue_exterior-7": {
+    "programa:frente-amplio-ue_exterior-4": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 30",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=30",
-      "quote": "Declarem el nostre suport per Ucraïna enfront la invasió il·legal russa i, congruentment, exigim que l’Estat espanyol compleixi els seus",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=30:~:text=Declarem%20el%20nostre%20suport,espanyol%20compleixi%20els%20seus"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 130",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=130",
+      "quote": "Rechazaremos de forma explícita el compromiso de destinar el 5 % del PIB a gasto militar en el marco de la OTAN",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=130:~:text=Rechazaremos%20de%20forma%20expl%C3%ADcita,marco%20de%20la%20OTAN"
     },
-    "programa:pnv-ue_exterior-4": {
+    "programa:frente-amplio-ue_exterior-9": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 35",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=35",
-      "quote": "Resulta imprescindible que la UE siga adoptando, asegurando y preservando la unidad de acción, las medidas y las actuaciones necesarias para proteger y ayudar al pueblo ucraniano.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=35:~:text=Resulta%20imprescindible%20que%20la,ayudar%20al%20pueblo%20ucraniano."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 133",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=133",
+      "quote": "Continuaremos mostrando nuestra solidaridad con Ucrania para lograr por vías diplomáticas una paz justa y duradera",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=133:~:text=Continuaremos%20mostrando%20nuestra%20solidaridad,paz%20justa%20y%20duradera"
     },
-    "programa:pp-ue_exterior-1": {
+    "programa:junts-ue_exterior-10": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 101",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=101",
-      "quote": "MANTENDREMOS EL APOYO A LAS SANCIONES A RUSIA por su invasión de Ucrania. Prestaremos apoyo militar, económico y humanitario al pueblo ucraniano mientras sea necesario.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=101:~:text=MANTENDREMOS%20EL%20APOYO%20A,ucraniano%20mientras%20sea%20necesario."
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 28",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=28",
+      "quote": "Impulsarem recursos i coordinació per combatre l’antisemitisme i protegir les comunitats, escoles i institucions jueves, amb educació sobre la Xoà i formació pels serveis públics.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=28:~:text=Impulsarem%20recursos%20i%20coordinaci%C3%B3,formaci%C3%B3%20pels%20serveis%20p%C3%BAblics."
+    },
+    "programa:junts-ue_exterior-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 27",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=27",
+      "quote": "Promourem un compromís pluriennal de suport humanitari, financer i militar a Ucraïna, amb control parlamentari; l’aplicació efectiva de les sancions a Rússia",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=27:~:text=Promourem%20un%20comprom%C3%ADs%20pluriennal,les%20sancions%20a%20R%C3%BAssia"
+    },
+    "programa:junts-ue_exterior-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 28",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=28",
+      "quote": "Promourem una pau entre israelians i palestins basada en dos estats, reconeixement mutu i garanties de seguretat.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=28:~:text=Promourem%20una%20pau%20entre,i%20garanties%20de%20seguretat."
+    },
+    "programa:pnv-ue_exterior-8": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 28",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=28",
+      "quote": "Promover una política exterior comprometida con los derechos humanos y el derecho internacional, manteniendo una posición activa frente a las vulneraciones de derechos y las crisis humanitarias.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=28:~:text=Promover%20una%20pol%C3%ADtica%20exterior,y%20las%20crisis%20humanitarias."
+    },
+    "programa:podemos-ue_exterior-4": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 34",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=34",
+      "quote": "Ruptura de las relaciones diplomáticas, culturales y comerciales con Israel.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=34:~:text=Ruptura%20de%20las%20relaciones,y%20comerciales%20con%20Israel."
+    },
+    "programa:podemos-ue_exterior-5": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 34",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=34",
+      "quote": "Impulsaremos un embargo de armas efectivo, sin excepciones, y verificable a las empresas públicas y privadas israelíes",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=34:~:text=Impulsaremos%20un%20embargo%20de,p%C3%BAblicas%20y%20privadas%20israel%C3%ADes"
+    },
+    "programa:podemos-ue_exterior-6": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 34",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=34",
+      "quote": "Defenderemos el derecho del pueblo pales - tino a la autodeterminación y a la descolonización total de su terri - torio.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=34:~:text=Defenderemos%20el%20derecho%20del,su%20terri%20%2D%20torio."
+    },
+    "programa:podemos-ue_exterior-7": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 37",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=37",
+      "quote": "Defenderemos una solución diplomática y negociada al conflicto de Ucrania, impulsando un alto el fuego, la mediación internacional y una mesa",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=37:~:text=Defenderemos%20una%20soluci%C3%B3n%20diplom%C3%A1tica,internacional%20y%20una%20mesa"
+    },
+    "programa:pp-ue_exterior-10": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 57",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=57",
+      "quote": "La masacre es insostenible y la población civil debe ser protegida, especialmente en Gaza.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=57:~:text=La%20masacre%20es%20insostenible,protegida%2C%20especialmente%20en%20Gaza."
     },
     "programa:pp-ue_exterior-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 102",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=102",
-      "quote": "Debemos trabajar para la resolución de conflictos, especialmente el israelo-palestino, por medio de la solución de dos Estados.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=102:~:text=Debemos%20trabajar%20para%20la,soluci%C3%B3n%20de%20dos%20Estados."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 56",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=56",
+      "quote": "Mantendremos el apoyo político, económico, militar y humanitario a Ucrania y las sanciones contra Rusia mientras dure su agresión.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=56:~:text=Mantendremos%20el%20apoyo%20pol%C3%ADtico%2C,mientras%20dure%20su%20agresi%C3%B3n."
     },
     "programa:psoe-ue_exterior-1": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 259",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=259",
-      "quote": "Seguiremos apoyando a Ucrania en su defensa de la paz, la libertad, su soberanía e integridad territorial y trabajaremos para lograr la paz.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=259:~:text=Seguiremos%20apoyando%20a%20Ucrania,para%20lograr%20la%20paz."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 109",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=109",
+      "quote": "Promover la solución de los dos Estados en Israel y Palestina, como única forma posible para alcanzar una paz justa y duradera en Oriente Próximo.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=109:~:text=Promover%20la%20soluci%C3%B3n%20de,duradera%20en%20Oriente%20Pr%C3%B3ximo."
     },
     "programa:psoe-ue_exterior-2": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 265",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=265",
-      "quote": "necesarias para avanzar en la solución de los dos Estados, que permita a israelíes y palestinos vivir en paz y seguridad, libertad y democracia.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=265:~:text=necesarias%20para%20avanzar%20en%20la%20soluci%C3%B3n%20de%20los,vivir%20en%20paz%20y%20seguridad%2C%20libertad%20y%20democracia."
-    },
-    "programa:sumar-ue_exterior-2": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 141",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141",
-      "quote": "Abogaremos por políticas efectivas para avanzar hacia el reconocimiento del Estado palestino",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141:~:text=Abogaremos%20por%20pol%C3%ADticas%20efectivas,reconocimiento%20del%20Estado%20palestino"
-    },
-    "programa:sumar-ue_exterior-3": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 141",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141",
-      "quote": "Reforzaremos la ayuda humanitaria a Ucrania y apostaremos por un plan de",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=141:~:text=Reforzaremos%20la%20ayuda%20humanitaria,por%20un%20plan%20de"
-    },
-    "programa:sumar-ue_exterior-9": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 139",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139",
-      "quote": "para prohibir la venta de armas a países que vulneren los dere - chos humanos",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=139:~:text=para%20prohibir%20la%20venta,dere%20%2D%20chos%20humanos"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 110",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=110",
+      "quote": "respaldando la soberanía de Ucrania, los derechos del pueblo palestino y la defensa del Estado de derecho frente a las injerencias externas.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=110:~:text=respaldando%20la%20soberan%C3%ADa%20de,a%20las%20injerencias%20externas."
     }
   },
   "intro": {
-    "text": "Aquí se decide la postura de España ante Israel por su ofensiva en Gaza y Cisjordania, la ayuda militar a Ucrania, el régimen de Venezuela y el reconocimiento de Palestina. En el Congreso, PP y Vox votaron por no adoptar medidas contra Israel, y Sumar, Podemos, Bildu y BNG por prohibir todo comercio de material militar y suspender las relaciones diplomáticas. También en el Congreso, PP y Vox apoyaron enviar a Ucrania toda la ayuda militar que pidan los aliados, frente a Sumar, Podemos, ERC, Bildu y BNG. En sus programas de 2023, el BNG propone dejar de enviar armas a Ucrania y el PP lo rechaza.",
-    "summary": "Medidas de España ante Israel, ayuda militar a Ucrania, relación con Venezuela y reconocimiento del Estado palestino."
+    "text": "Se decide qué medidas tomar respecto a Israel por su ofensiva en Gaza, qué ayuda dar a Ucrania y cómo actuar ante la situación en Venezuela. En el Congreso, PP y Vox votaron no adoptar medidas contra Israel, PSOE y PNV suspender la venta de armas y promover sanciones europeas, y Sumar, Podemos, Bildu y BNG suspender además las relaciones diplomáticas. También en el Congreso, PP y Vox votaron enviar a Ucrania toda la ayuda militar que pidan los aliados, frente a Sumar, Podemos, ERC, Bildu y BNG. En su programa, PP y Junts proponen mantener el apoyo militar a Ucrania, y Podemos y BNG, dejar de enviar armas.",
+    "summary": "Medidas de España respecto a Israel, ayuda a Ucrania y actuación ante Venezuela: qué se ha votado y qué se propone en política exterior."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "fa2acf53bc15f59a"
+  "updated": "2026-11-22",
+  "hash": "645616fed80e8d73"
 }

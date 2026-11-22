@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -842,12 +848,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -858,18 +865,18 @@
         {
           "id": "seguridad_justicia-prision-permanente",
           "level": 20,
-          "prompt": "¿Qué debería hacerse con la prisión permanente revisable en el Código Penal?",
-          "context": "La prisión permanente revisable es una pena de cárcel de duración no fijada de antemano, que se revisa una vez cumplido un periodo mínimo. Los partidos discrepan sobre si debe mantenerse, ampliarse o suprimirse.",
+          "prompt": "¿Qué debería pasar con la prisión permanente revisable?",
+          "context": "La prisión permanente revisable es una pena de cárcel de duración indefinida que un tribunal revisa pasado un tiempo. Los programas de los partidos difieren sobre si debe existir y a qué delitos se aplica.",
           "answers": [
             {
-              "id": "suprimir",
-              "label": "Suprimirla del Código Penal.",
+              "id": "ampliar",
+              "label": "Mantenerla y aplicarla a más delitos de los actuales.",
               "positions": {
                 "pp": {
-                  "effect": -2,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-seguridad_justicia-4"
+                    "programa:pp-seguridad_justicia-2"
                   ]
                 },
                 "psoe": {
@@ -878,31 +885,32 @@
                   "sources": []
                 },
                 "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-seguridad_justicia-8"
-                  ]
-                },
-                "sumar": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-seguridad_justicia-1"
+                    "programa:vox-seguridad_justicia-1"
                   ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-seguridad_justicia-3"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "junts": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-seguridad_justicia-12"
+                    "programa:junts-seguridad_justicia-9"
                   ]
                 },
                 "bildu": {
@@ -911,14 +919,14 @@
                   "sources": []
                 },
                 "pnv": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-seguridad_justicia-2"
+                    "programa:pnv-seguridad_justicia-7"
                   ]
                 },
                 "bng": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:bng-seguridad_justicia-2"
@@ -928,13 +936,13 @@
             },
             {
               "id": "mantener",
-              "label": "Mantenerla para los delitos a los que se aplica ahora.",
+              "label": "Mantenerla para los mismos delitos que ahora.",
               "positions": {
                 "pp": {
-                  "effect": 1,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-seguridad_justicia-4"
+                    "programa:pp-seguridad_justicia-2"
                   ]
                 },
                 "psoe": {
@@ -943,31 +951,32 @@
                   "sources": []
                 },
                 "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-seguridad_justicia-1"
+                  ]
+                },
+                "frente-amplio": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-seguridad_justicia-8"
-                  ]
+                  "sources": []
                 },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-seguridad_justicia-1"
-                  ]
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-seguridad_justicia-3"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "junts": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-seguridad_justicia-12"
+                    "programa:junts-seguridad_justicia-9"
                   ]
                 },
                 "bildu": {
@@ -979,7 +988,7 @@
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-seguridad_justicia-2"
+                    "programa:pnv-seguridad_justicia-7"
                   ]
                 },
                 "bng": {
@@ -992,14 +1001,14 @@
               }
             },
             {
-              "id": "ampliar",
-              "label": "Mantenerla y aplicarla también a más delitos.",
+              "id": "derogar",
+              "label": "Suprimirla del Código Penal.",
               "positions": {
                 "pp": {
-                  "effect": 2,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-seguridad_justicia-4"
+                    "programa:pp-seguridad_justicia-2"
                   ]
                 },
                 "psoe": {
@@ -1008,31 +1017,32 @@
                   "sources": []
                 },
                 "vox": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-seguridad_justicia-8"
-                  ]
-                },
-                "sumar": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-seguridad_justicia-1"
+                    "programa:vox-seguridad_justicia-1"
                   ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-seguridad_justicia-3"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "junts": {
-                  "effect": -2,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-seguridad_justicia-12"
+                    "programa:junts-seguridad_justicia-9"
                   ]
                 },
                 "bildu": {
@@ -1041,14 +1051,14 @@
                   "sources": []
                 },
                 "pnv": {
-                  "effect": -2,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-seguridad_justicia-2"
+                    "programa:pnv-seguridad_justicia-7"
                   ]
                 },
                 "bng": {
-                  "effect": -2,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
                     "programa:bng-seguridad_justicia-2"
@@ -1059,219 +1069,14 @@
           ]
         },
         {
-          "id": "seguridad_justicia-modelo-policial",
+          "id": "seguridad_justicia-ley-mordaza",
           "level": 50,
-          "prompt": "¿Cómo debería repartirse la responsabilidad en seguridad pública entre el Estado y las comunidades autónomas?",
-          "context": "En España existen cuerpos policiales estatales y cuerpos autonómicos, y las competencias de cada uno varían según el territorio.",
-          "answers": [
-            {
-              "id": "estatal",
-              "label": "Los cuerpos estatales asumen la seguridad en todo el territorio y las policías autonómicas se integran en ellos.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-seguridad_justicia-5"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-seguridad_justicia-6"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-seguridad_justicia-9"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-seguridad_justicia-7"
-                  ]
-                },
-                "junts": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:junts-seguridad_justicia-8"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-seguridad_justicia-1"
-                  ]
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-seguridad_justicia-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "estatal-reforzado",
-              "label": "Los cuerpos estatales mantienen su papel actual junto a los autonómicos, y se refuerzan con más agentes.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-seguridad_justicia-9"
-                  ]
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-seguridad_justicia-5"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-seguridad_justicia-6"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-seguridad_justicia-9"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-seguridad_justicia-7"
-                  ]
-                },
-                "junts": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:junts-seguridad_justicia-8"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-seguridad_justicia-1"
-                  ]
-                },
-                "bng": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-seguridad_justicia-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "propia",
-              "label": "Los cuerpos de cada comunidad asumen la seguridad pública y los cuerpos estatales dejan de ejercer en su territorio.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-seguridad_justicia-5"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-seguridad_justicia-6"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-seguridad_justicia-9"
-                  ]
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-seguridad_justicia-7"
-                  ]
-                },
-                "junts": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:junts-seguridad_justicia-8"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-seguridad_justicia-1"
-                  ]
-                },
-                "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-seguridad_justicia-4"
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "id": "seguridad_justicia-ley-mordaza-policia",
-          "level": 50,
-          "prompt": "¿Qué debería hacerse con la Ley de Seguridad Ciudadana de 2015?",
-          "context": "La Ley de Seguridad Ciudadana (2015) regula las sanciones administrativas por determinadas conductas en la vía pública, como la desobediencia o la falta de respeto a los agentes, y establece normas sobre manifestaciones, identificaciones y medios de actuación policial. Los partidos discrepan sobre si debe mantenerse, modificarse o derogarse.",
+          "prompt": "¿Qué debería hacerse con la Ley Orgánica 4/2015 de protección de la seguridad ciudadana?",
+          "context": "Esta ley regula las manifestaciones, las identificaciones policiales y las sanciones administrativas por conductas en la vía pública. Los partidos plantean posturas distintas sobre ella.",
           "answers": [
             {
               "id": "derogar",
-              "label": "Derogarla íntegramente y dejar sin efecto sus sanciones y sus normas.",
+              "label": "Derogarla y no sustituirla por una norma equivalente.",
               "positions": {
                 "pp": {
                   "effect": 0,
@@ -1279,55 +1084,135 @@
                   "sources": []
                 },
                 "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-seguridad_justicia-1"
+                  ]
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-seguridad_justicia-2",
-                    "programa:sumar-seguridad_justicia-4"
-                  ]
-                },
-                "erc": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-seguridad_justicia-2"
+                    "programa:frente-amplio-seguridad_justicia-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-seguridad_justicia-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-seguridad_justicia-1"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
                     "programa:junts-seguridad_justicia-6"
                   ]
                 },
                 "bildu": {
-                  "effect": 2,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-seguridad_justicia-1",
-                    "programa:bildu-seguridad_justicia-2"
+                    "programa:bildu-seguridad_justicia-1"
                   ]
                 },
                 "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
+                  "effect": -1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pnv-seguridad_justicia-5"
+                    "programa:pnv-seguridad_justicia-6"
                   ]
                 },
                 "bng": {
                   "effect": 2,
                   "confidence": "documented",
+                  "sources": [
+                    "programa:bng-seguridad_justicia-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sustituir",
+              "label": "Derogarla y aprobar en su lugar una ley nueva.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-seguridad_justicia-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-seguridad_justicia-1",
+                    "programa:frente-amplio-seguridad_justicia-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-seguridad_justicia-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-seguridad_justicia-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-seguridad_justicia-6"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-seguridad_justicia-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-seguridad_justicia-6"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
                     "programa:bng-seguridad_justicia-1"
                   ]
@@ -1336,62 +1221,71 @@
             },
             {
               "id": "reformar",
-              "label": "Modificarla en aspectos concretos, como los medios antidisturbios o las identificaciones.",
+              "label": "Conservarla y modificar solo algunos de sus artículos.",
               "positions": {
                 "pp": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pp-seguridad_justicia-3"
+                  ]
                 },
                 "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-seguridad_justicia-1"
+                  ]
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": 2,
+                "frente-amplio": {
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-seguridad_justicia-2",
-                    "programa:sumar-seguridad_justicia-4"
+                    "programa:frente-amplio-seguridad_justicia-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-seguridad_justicia-1"
                   ]
                 },
                 "erc": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-seguridad_justicia-2"
+                    "programa:erc-seguridad_justicia-1"
                   ]
                 },
                 "junts": {
-                  "effect": 1,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:junts-seguridad_justicia-6"
                   ]
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-seguridad_justicia-1",
-                    "programa:bildu-seguridad_justicia-2"
+                    "programa:bildu-seguridad_justicia-1"
                   ]
                 },
                 "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pnv-seguridad_justicia-5"
+                    "programa:pnv-seguridad_justicia-6"
                   ]
                 },
                 "bng": {
-                  "effect": -1,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:bng-seguridad_justicia-1"
@@ -1400,40 +1294,53 @@
               }
             },
             {
-              "id": "mantener",
-              "label": "Mantenerla en vigor tal como está, sin cambios en sus sanciones ni sus normas.",
+              "id": "endurecer",
+              "label": "No modificarla y endurecer las penas por disturbios violentos.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-seguridad_justicia-3"
+                  ]
                 },
                 "psoe": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:psoe-seguridad_justicia-1"
+                  ]
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:vox-seguridad_justicia-1"
+                  ]
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-seguridad_justicia-4"
+                    "programa:frente-amplio-seguridad_justicia-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-seguridad_justicia-1"
                   ]
                 },
                 "erc": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-seguridad_justicia-2"
+                    "programa:erc-seguridad_justicia-1"
                   ]
                 },
                 "junts": {
-                  "effect": -1,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:junts-seguridad_justicia-6"
@@ -1447,17 +1354,18 @@
                   ]
                 },
                 "pnv": {
-                  "effect": -2,
-                  "confidence": "estimated",
+                  "effect": -1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pnv-seguridad_justicia-5"
+                    "programa:pnv-seguridad_justicia-6"
                   ]
                 },
                 "bng": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-seguridad_justicia-1"
+                    "programa:bng-seguridad_justicia-1",
+                    "programa:bng-seguridad_justicia-3"
                   ]
                 }
               }
@@ -1707,171 +1615,122 @@
     },
     "programa:bildu-seguridad_justicia-1": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 12",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12",
-      "quote": "Derogar los artículos sobre las “faltas de respeto” y la “desobediencia” injustificadas, que suponen la mayor parte de las sanciones",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12:~:text=Derogar%20los%20art%C3%ADculos%20sobre,parte%20de%20las%20sanciones"
-    },
-    "programa:bildu-seguridad_justicia-2": {
-      "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 12",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12",
-      "quote": "Prohibir el uso de las pelotas de goma y las devoluciones en caliente.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=12:~:text=Prohibir%20el%20uso%20de,las%20devoluciones%20en%20caliente."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 22",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=22",
+      "quote": "Acabar con el uso de las pelotas de goma mediante su sustitución por medios menos lesivos y la im - plantación de protocolos específicos de actuación.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=22:~:text=Acabar%20con%20el%20uso,protocolos%20espec%C3%ADficos%20de%20actuaci%C3%B3n."
     },
     "programa:bng-seguridad_justicia-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 27",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27",
-      "quote": "derrogación íntegra da Lei Mordaza por favorecer a discrecionalidade policial e indefensión das e dos cidadáns.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27:~:text=derrogaci%C3%B3n%20%C3%ADntegra%20da%20Lei,das%20e%20dos%20cidad%C3%A1ns."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 30",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30",
+      "quote": "íntegra da Lei Mordaza por favorecer a discrecionalidade policial, a criminalización do dereito de reunión e manifestación",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30:~:text=%C3%ADntegra%20da%20Lei%20Mordaza,de%20reuni%C3%B3n%20e%20manifestaci%C3%B3n"
     },
     "programa:bng-seguridad_justicia-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 27",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27",
-      "quote": "derrogación da prisión permanente revisábel, por ser unha forma encuberta de manter a cadea perpetua e ir en contra do principio de reinserción social",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=27:~:text=derrogaci%C3%B3n%20da%20prisi%C3%B3n%20permanente,principio%20de%20reinserci%C3%B3n%20social"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 30",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30",
+      "quote": "prisión permanente revisábel, por ser unha forma encuberta de manter a cadea perpetua",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30:~:text=prisi%C3%B3n%20permanente%20revis%C3%A1bel%2C%20por,manter%20a%20cadea%20perpetua"
     },
-    "programa:bng-seguridad_justicia-4": {
+    "programa:bng-seguridad_justicia-3": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 11",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11",
-      "quote": "traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito, para o que será despregado o corpo da Policía Galega.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11:~:text=traspaso%20das%20competencias%20en,corpo%20da%20Polic%C3%ADa%20Galega."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 30",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30",
+      "quote": "delito de desordes públicas agravadas, por limitar e afectar o libre exercicio dos dereitos fundamentais",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30:~:text=delito%20de%20desordes%20p%C3%BAblicas,exercicio%20dos%20dereitos%20fundamentais"
     },
-    "programa:erc-seguridad_justicia-2": {
+    "programa:erc-seguridad_justicia-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 16",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=16",
-      "quote": "Derogació de la llei mordassa i revisió del marc normatiu que restringeix drets fonamental s com el de la protesta, mobilització, llibertat d’expressió.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=16"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 8",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=8",
+      "quote": "cal derogar aquesta Llei i revisar tot el marc normatiu que restringeix drets fonamentals, com ara els de protesta, mobilització i llibertat d’expressió.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=8"
     },
-    "programa:erc-seguridad_justicia-3": {
+    "programa:frente-amplio-seguridad_justicia-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 20",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=20",
-      "quote": "Derogació de la cadena perpètua (presó permanent revisable).",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=20:~:text=Derogaci%C3%B3%20de%20la%20cadena%20perp%C3%A8tua%20%28pres%C3%B3%20permanent%20revisable%29."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 142",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=142",
+      "quote": "Derogaremos por completo la Ley Mordaza.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=142:~:text=Derogaremos%20por%20completo%20la%20Ley%20Mordaza."
     },
-    "programa:erc-seguridad_justicia-7": {
+    "programa:frente-amplio-seguridad_justicia-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 27",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=27",
-      "quote": "Reclamar la participació efectiva del Cos de Mossos d’Esquadra en els òrgans de cooperació i coordinació policials internacionals i transfr onterers",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=27:~:text=Reclamar%20la%20participaci%C3%B3%20efectiva,internacionals%20i%20transfr%20onterers"
-    },
-    "programa:junts-seguridad_justicia-12": {
-      "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 126",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=126",
-      "quote": "La presó permanent revisable és un substitut de la cadena perpètua i vulnera els principis de reinserció",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=126:~:text=La%20pres%C3%B3%20permanent%20revisable,els%20principis%20de%20reinserci%C3%B3"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 145",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=145",
+      "quote": "Prohibiremos las pelotas de goma y otros materiales antidisturbios muy lesivos, regularemos el uso de la fuerza y de las cámaras corporales, garantizaremos la identificación visible de los agentes",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=145:~:text=Prohibiremos%20las%20pelotas%20de,visible%20de%20los%20agentes"
     },
     "programa:junts-seguridad_justicia-6": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 24",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24",
-      "quote": "cal continuar mantenir en la reforma de la llei mordassa les línies vermelles de les bales de goma, les devolucions en calent en frontera",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24:~:text=cal%20continuar%20mantenir%20en,en%20calent%20en%20frontera"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 23",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=23",
+      "quote": "Derogar la Llei orgànica de protecció de la seguretat ciutadana i reformar la Llei orgànica de forces i cossos de seguretat perquè respectin la distribució de competències",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=23:~:text=Derogar%20la%20Llei%20org%C3%A0nica,la%20distribuci%C3%B3%20de%20compet%C3%A8ncies"
     },
-    "programa:junts-seguridad_justicia-8": {
+    "programa:junts-seguridad_justicia-9": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 130",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=130",
-      "quote": "perquè Guàrdia Civil i Policia Nacional deixin d’exercir a Catalunya les competències que ara exerceixen, que seran assumides pels cossos de seguretat catalans.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=130:~:text=perqu%C3%A8%20Gu%C3%A0rdia%20Civil%20i,cossos%20de%20seguretat%20catalans."
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 15",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=15",
+      "quote": "Derogar la presó permanent revisable i la restricció estatal de la justícia universal.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=15:~:text=Derogar%20la%20pres%C3%B3%20permanent,de%20la%20just%C3%ADcia%20universal."
     },
-    "programa:pnv-seguridad_justicia-1": {
+    "programa:pnv-seguridad_justicia-6": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 9",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9",
-      "quote": "la organización judicial culmine en Euskadi en el Tribunal Superior de Justicia del País Vasco, ante el cual se agotarían las sucesivas instancias procesales",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9:~:text=la%20organizaci%C3%B3n%20judicial%20culmine,las%20sucesivas%20instancias%20procesales"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 27",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27",
+      "quote": "Impulsar la reforma de la legislación conocida como «ley mordaza», eliminando las restricciones desproporcionadas al ejercicio de derechos y libertades.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27:~:text=Impulsar%20la%20reforma%20de,de%20derechos%20y%20libertades."
     },
-    "programa:pnv-seguridad_justicia-2": {
+    "programa:pnv-seguridad_justicia-7": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 10",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10",
-      "quote": "EAJ-PNV rechaza la denominada prisión permanente revisable, que supone la instauración de hecho de la cadena perpetua.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=10:~:text=EAJ%2DPNV%20rechaza%20la%20denominada,de%20la%20cadena%20perpetua."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 28",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=28",
+      "quote": "Rechazar la prisión permanente revisable y defender un sistema penitenciario orientado a la reeducación y la reinserción, respetuoso con los derechos de las personas privadas de libertad.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=28:~:text=Rechazar%20la%20prisi%C3%B3n%20permanente,personas%20privadas%20de%20libertad."
     },
-    "programa:pnv-seguridad_justicia-5": {
+    "programa:podemos-seguridad_justicia-1": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 7",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=7",
-      "quote": "Oposición frontal a leyes que suponen retrocesos en la preservación de los derechos individuales y colectivos de la ciudadanía.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=7:~:text=Oposici%C3%B3n%20frontal%20a%20leyes,colectivos%20de%20la%20ciudadan%C3%ADa."
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 133",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=133",
+      "quote": "Derogaremos la Ley de Reforma de la Ley Orgánica de protección de la seguridad ciudadana, y promoveremos una nueva regulación garantista que proteja la libertad de expresión, reunión y manifestación",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=133:~:text=Derogaremos%20la%20Ley%20de,expresi%C3%B3n%2C%20reuni%C3%B3n%20y%20manifestaci%C3%B3n"
     },
-    "programa:pp-seguridad_justicia-4": {
+    "programa:pp-seguridad_justicia-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 81",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81",
-      "quote": "AMPLIAREMOS LA PRISIÓN PERMANENTE REVISABLE para los condenados por un delito de asesinato con ocultación de cadáver.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=81:~:text=AMPLIAREMOS%20LA%20PRISI%C3%93N%20PERMANENTE,con%20ocultaci%C3%B3n%20de%20cad%C3%A1ver."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 17",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17",
+      "quote": "Se aplicará al asesino que oculte el cadáver o se niegue a revelar dónde está, y a los depredadores sexuales, pederastas y violadores reincidentes.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17:~:text=Se%20aplicar%C3%A1%20al%20asesino,pederastas%20y%20violadores%20reincidentes."
     },
-    "programa:pp-seguridad_justicia-9": {
+    "programa:pp-seguridad_justicia-3": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 80",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=80",
-      "quote": "reformaremos la ley para considerar a la Policía Nacional, la Guardia Civil y la Policía Local como profesiones de riesgo",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=80:~:text=reformaremos%20la%20ley%20para,como%20profesiones%20de%20riesgo"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 16",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=16",
+      "quote": "Reformaremos el delito de desórdenes públicos para ampliar las conductas castigadas y endurecer las penas por participar en disturbios violentos",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=16:~:text=Reformaremos%20el%20delito%20de,participar%20en%20disturbios%20violentos"
     },
-    "programa:psoe-seguridad_justicia-5": {
+    "programa:psoe-seguridad_justicia-1": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 237",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=237",
-      "quote": "Vamos a seguir desplegando agentes y reforzando las plantillas de las Fuerzas y Cuerpos de Seguridad del Estado en cada comarca y pueblo de España.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=237:~:text=Vamos%20a%20seguir%20desplegando,y%20pueblo%20de%20Espa%C3%B1a."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 99",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=99",
+      "quote": "Aprobar una nueva Ley de Seguridad Ciudadana que sustituya a la Ley Orgánica 4/2015, garantizando los derechos de reunión y manifestación, un régimen sancionador preciso, identificaciones sin discriminación y cámaras corporales",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=99:~:text=Aprobar%20una%20nueva%20Ley%20de%20Seguridad%20Ciudadana%20que,sancionador%20preciso%2C%20identificaciones%20sin%20discriminaci%C3%B3n%20y%20c%C3%A1maras%20corporales"
     },
-    "programa:sumar-seguridad_justicia-1": {
+    "programa:vox-seguridad_justicia-1": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 133",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=133",
-      "quote": "Se eliminará la prisión permanente revisable.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=133:~:text=Se%20eliminar%C3%A1%20la%20prisi%C3%B3n%20permanente%20revisable."
-    },
-    "programa:sumar-seguridad_justicia-2": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 132",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=132",
-      "quote": "se prohibirá el uso de pelotas de goma y otros materiales antidisturbios altamente dañinos para la integridad física de las personas.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=132:~:text=se%20prohibir%C3%A1%20el%20uso,f%C3%ADsica%20de%20las%20personas."
-    },
-    "programa:sumar-seguridad_justicia-4": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 132",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=132",
-      "quote": "Prohibiremos de forma expresa el uso de perfiles raciales y restringiremos la práctica de paradas policiales de identificación",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=132:~:text=Prohibiremos%20de%20forma%20expresa%20el%20uso%20de%20perfiles,restringiremos%20la%20pr%C3%A1ctica%20de%20paradas%20policiales%20de%20identificaci%C3%B3n"
-    },
-    "programa:sumar-seguridad_justicia-9": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 131",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=131",
-      "quote": "Propondremos una comisión parlamentaria para reabrir el debate sobre el modelo policial español.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=131:~:text=Propondremos%20una%20comisi%C3%B3n%20parlamentaria,el%20modelo%20policial%20espa%C3%B1ol."
-    },
-    "programa:vox-seguridad_justicia-6": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 10",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10",
-      "quote": "Supresión progresiva – mediante reducción de",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10"
-    },
-    "programa:vox-seguridad_justicia-8": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 93",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=93",
-      "quote": "Un nuevo Código Penal y Ley Penal del Menor elevarán las penas para los crímenes",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=93:~:text=Un%20nuevo%20C%C3%B3digo%20Penal,penas%20para%20los%20cr%C3%ADmenes"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 45",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=45",
+      "quote": "Los que cometen los peores delitos deben tener las máxi - mas condenas.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=45:~:text=Los%20que%20cometen%20los,m%C3%A1xi%20%2D%20mas%20condenas."
     }
   },
   "intro": {
-    "text": "Se decide si endurecer las penas por reiterar hurtos o estafas, qué hacer con la prisión permanente revisable y cómo repartir la policía entre el Estado y las comunidades. En el Congreso, PP, PSOE, Junts y PNV votaron por penas más duras a la reiteración, y Sumar, Podemos, Bildu y BNG en contra. También en el Congreso, PP y Vox votaron por ampliar la prisión permanente revisable. En sus programas de 2023, Sumar, ERC, Junts, PNV y BNG proponen suprimirla, mientras el PP lo rechaza; Junts y BNG proponen que los cuerpos de cada comunidad asuman la seguridad en su territorio.",
-    "summary": "Penas por reiteración de delitos, prisión permanente revisable, reparto de la policía entre Estado y comunidades y Ley de Seguridad Ciudadana."
+    "text": "Se decide cómo castigar ciertos delitos y qué hacer con algunas normas de seguridad: si reiterar hurtos o estafas debe acarrear penas más duras, el futuro de la prisión permanente revisable y de la ley de protección de la seguridad ciudadana. En el Congreso votaron endurecer las penas por reiteración PP, PSOE, Junts y PNV, frente a Sumar, Podemos, Bildu y BNG. En su programa, PP y Vox proponen ampliar la prisión permanente revisable, y Junts, PNV y BNG, suprimirla. Sobre la ley de seguridad ciudadana, en su programa PSOE y Podemos proponen sustituirla por otra nueva, y Frente Amplio y BNG, derogarla sin reemplazo.",
+    "summary": "Penas por reiteración de delitos, prisión permanente revisable, ley de seguridad ciudadana y relación del Gobierno con la justicia."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "7015f645b1f0c711"
+  "updated": "2026-11-22",
+  "hash": "96530ad43c75e5c0"
 }

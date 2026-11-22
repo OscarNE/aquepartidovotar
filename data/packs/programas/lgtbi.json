@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Ley trans, matrimonio, discriminación",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Derechos LGTBI",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,310 +28,392 @@
  ],
  "propuestas": [
   {
-   "cita": "APROBAREMOS UNA NUEVA LEY QUE GARANTICE LOS DERECHOS DE LAS PERSONAS TRANSEXUALES, una ley que nacerá del diálogo con todos los sectores sociales y profesionales, buscando el consenso.",
-   "eleccion": "generales-2023",
+   "cita": "Revisaremos las normas que hayan generado inseguridad jurídica en nombre de la igualdad, como la Ley Trans, y eliminaremos la libre autodeterminación registral del sexo",
+   "eleccion": "generales-2026",
    "id": "pp-lgtbi-1",
-   "pagina": 64,
+   "pagina": 35,
    "partido": "pp",
-   "resumen": "Aprobar una nueva ley de derechos de las personas transexuales, nacida del diálogo y el consenso"
+   "resumen": "Revisar la Ley Trans y eliminar la libre autodeterminación registral del sexo."
   },
   {
-   "cita": "rechazamos también la asunción de las posiciones más extremas ante la transexualidad: legislaremos con la máxima prudencia para conciliar la expresión de la identidad personal con el cuidado a las mujeres, a la infancia y a las familias.",
-   "eleccion": "generales-2023",
+   "cita": "Garantizaremos que el sexo biológico sea el criterio para las categorías deportivas femeninas.",
+   "eleccion": "generales-2026",
    "id": "pp-lgtbi-2",
-   "pagina": 42,
+   "pagina": 35,
    "partido": "pp",
-   "resumen": "Legislar con máxima prudencia sobre transexualidad, rechazando posiciones extremas y protegiendo a mujeres, infancia y familias"
+   "resumen": "El sexo biológico será el criterio en las categorías deportivas femeninas."
   },
   {
-   "cita": "LUCHAREMOS CONTRA TODO TIPO DE DISCRIMINACIÓN, con nuevos protocolos educativos con el fin de que ningún menor sufra exclusión o humillación alguna.",
-   "eleccion": "generales-2023",
+   "cita": "Combatiremos cualquier discriminación por razón de origen, sexo, edad, discapacidad, orientación sexual, religión o cualquier otra circunstancia personal.",
+   "eleccion": "generales-2026",
    "id": "pp-lgtbi-3",
-   "pagina": 64,
+   "pagina": 35,
    "partido": "pp",
-   "resumen": "Luchar contra la discriminación con protocolos educativos, cambios en el código penal y campañas de sensibilización"
+   "resumen": "Combatir la discriminación por orientación sexual y otras causas, y seguir luchando contra la LGTBIfobia."
   },
   {
-   "cita": "Garantizaremos en las competiciones femeninas que el sexo biológico ordene las categorías deportivas",
-   "eleccion": "generales-2023",
-   "id": "pp-lgtbi-4",
-   "pagina": 109,
-   "partido": "pp",
-   "resumen": "En el deporte femenino, el sexo biológico ordenará las categorías"
-  },
-  {
-   "cita": "incluiremos las terapias de conversión como un delito tipificado en el código penal",
-   "eleccion": "generales-2023",
+   "cita": "Garantizar que la Ley 4/2023 sea el suelo común de derechos de las personas LGTBI en toda España , de modo que ningún retroceso autonómico deje sin protección a nadie",
+   "eleccion": "generales-2026",
    "id": "psoe-lgtbi-1",
-   "pagina": 215,
+   "pagina": 97,
    "partido": "psoe",
-   "resumen": "Tipificar como delito las terapias de conversión"
+   "resumen": "Garantizar la Ley 4/2023 como suelo común de derechos LGTBI en toda España"
   },
   {
-   "cita": "Promover un Pacto de Estado contra la LGTBIfobia.",
-   "eleccion": "generales-2023",
+   "cita": "Culminar la reforma del Código Penal para penalizar las llamadas «terapias de conversión», retomando la iniciativa legislativa impulsada durante la anterior legislatura.",
+   "eleccion": "generales-2026",
    "id": "psoe-lgtbi-2",
-   "pagina": 215,
+   "pagina": 97,
    "partido": "psoe",
-   "resumen": "Promover un Pacto de Estado contra la LGTBIfobia"
+   "resumen": "Reformar el Código Penal para penalizar las terapias de conversión"
   },
   {
-   "cita": "Blindaremos el matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo, el derecho a la muerte digna",
-   "eleccion": "generales-2023",
+   "cita": "Impulsar la inclusión social y laboral de las personas trans , garantizando el acceso y la continuidad de los tratamientos hormonales.",
+   "eleccion": "generales-2026",
    "id": "psoe-lgtbi-3",
-   "pagina": 235,
+   "pagina": 97,
    "partido": "psoe",
-   "resumen": "Blindar el matrimonio igualitario como derecho fundamental"
+   "resumen": "Impulsar la inclusión de las personas trans y garantizar tratamientos hormonales"
   },
   {
-   "cita": "Poner en marcha de la Autoridad Independiente para la igualdad de trato y la no discriminación",
-   "eleccion": "generales-2023",
+   "cita": "Blindar los principales avances en derechos y libertades civiles , garantizando la máxima protección jurídica del matrimonio igualitario",
+   "eleccion": "generales-2026",
    "id": "psoe-lgtbi-4",
-   "pagina": 217,
+   "pagina": 89,
    "partido": "psoe",
-   "resumen": "Poner en marcha la Autoridad Independiente para la igualdad de trato y la no discriminación (Ley Zerolo)"
+   "resumen": "Blindar constitucionalmente el matrimonio igualitario"
   },
   {
-   "cita": "Favoreceremos el acceso de las familias LGTBI a los procesos de acogida de los menores tutelados.",
-   "eleccion": "generales-2023",
+   "cita": "Desarrollar plenamente la Ley Zerolo , poniendo en funcionamiento la Autoridad Independiente para la Igualdad de Trato y la No Discriminación.",
+   "eleccion": "generales-2026",
    "id": "psoe-lgtbi-5",
-   "pagina": 215,
+   "pagina": 93,
    "partido": "psoe",
-   "resumen": "Facilitar la adopción y acogida a familias LGTBI y su libre circulación en la UE"
+   "resumen": "Desarrollar la Ley Zerolo con la Autoridad Independiente para la Igualdad de Trato"
   },
   {
-   "cita": "Aprobaremos una Estrategia de Turismo LGTBI que tenga como objetivo el diseño y promoción de experiencias de turismo especializadas",
-   "eleccion": "generales-2023",
+   "cita": "Impulsar una campaña estatal de sensibilización contra el estigma y la discriminación asociados al VIH, difundiendo el principio Indetectable = Intransmisible (I=I)",
+   "eleccion": "generales-2026",
    "id": "psoe-lgtbi-6",
-   "pagina": 44,
+   "pagina": 97,
    "partido": "psoe",
-   "resumen": "Aprobar una Estrategia de Turismo LGTBI"
+   "resumen": "Campaña contra el estigma del VIH"
   },
   {
-   "cita": "Garantizaremos la imposibilidad de los tratamientos hormonales y la cirugía de «cambio de sexo» en los",
-   "eleccion": "generales-2023",
-   "id": "vox-lgtbi-1",
-   "pagina": 11,
-   "partido": "vox",
-   "resumen": "Prohibir tratamientos hormonales y cirugía de cambio de sexo a menores"
+   "cita": "Desplegaremos de forma efectiva la Ley Trans, reconoceremos a las personas no binarias y protegeremos frente a la violencia intragénero.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-lgtbi-1",
+   "pagina": 123,
+   "partido": "frente-amplio",
+   "resumen": "Desplegar efectivamente la Ley Trans, reconocer a las personas no binarias y proteger frente a la violencia intragénero."
   },
   {
-   "cita": "Derogaremos la ley Trans, Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans",
-   "eleccion": "generales-2023",
-   "id": "vox-lgtbi-2",
-   "pagina": 173,
-   "partido": "vox",
-   "resumen": "Derogar la ley trans de 2023"
+   "cita": "Estableceremos un Observatorio Estatal contra la LGTBQAifobia que recoja ca - sos de discriminaciones y violencias en coordinación con diferentes observatorios territoriales",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-lgtbi-2",
+   "pagina": 123,
+   "partido": "frente-amplio",
+   "resumen": "Crear un Observatorio Estatal contra la LGTBQAifobia."
   },
   {
-   "cita": "se vigilará que no se discrimine a ninguna mujer ante hombres que se autoperciban mujeres",
-   "eleccion": "generales-2023",
-   "id": "vox-lgtbi-3",
-   "pagina": 11,
-   "partido": "vox",
-   "resumen": "Vigilar que no se discrimine a mujeres frente a hombres autopercibidos mujeres"
+   "cita": "Garantizaremos una atención sanitaria integral, accesible y respetuosa para las personas trans, despatologizada y basada en la autonomía personal y el consentimiento informado.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-lgtbi-3",
+   "pagina": 123,
+   "partido": "frente-amplio",
+   "resumen": "Atención sanitaria despatologizada para personas trans."
   },
   {
-   "cita": "Cerraremos todos los chiringuitos públicos ideológicos regados con dinero público como los chiringuitos LGTB",
-   "eleccion": "generales-2023",
-   "id": "vox-lgtbi-4",
-   "pagina": 83,
-   "partido": "vox",
-   "resumen": "Cerrar organismos LGTB financiados con dinero público"
+   "cita": "Reconoceremos la diversidad de las familias en la normativa, prestaciones, for - mularios, servicios públicos y derechos de filiación y reproducción.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-lgtbi-4",
+   "pagina": 124,
+   "partido": "frente-amplio",
+   "resumen": "Reconocer la diversidad de familias en normativa, prestaciones y filiación."
   },
   {
-   "cita": "Para Sumar, es una prioridad dar cumplimiento efectivo a las disposiciones contenidas en la Ley 4/2023 para la Igualdad Real y Efectiva de las Personas Trans",
-   "eleccion": "generales-2023",
-   "id": "sumar-lgtbi-1",
-   "pagina": 114,
-   "partido": "sumar",
-   "resumen": "Dar cumplimiento efectivo a la Ley 4/2023 trans y LGTBI+ con planes estratégicos y evaluación continua"
+   "cita": "Garantizaremos el acceso equitativo e información de tratamientos farmacológicos antirretrovirales PrEP y PEP, en un máximo de tres meses",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-lgtbi-5",
+   "pagina": 124,
+   "partido": "frente-amplio",
+   "resumen": "Garantizar acceso equitativo a PrEP y PEP en un máximo de tres meses."
   },
   {
-   "cita": "lmpulso de un pacto de Estado contra los discursos de odio dirigido a:",
-   "eleccion": "generales-2023",
-   "id": "sumar-lgtbi-2",
-   "pagina": 114,
-   "partido": "sumar",
-   "resumen": "Impulsar un pacto de Estado contra los discursos de odio y erradicar la discriminación LGTBI+fóbica"
+   "cita": "Establecimiento de un cupo laboral trans en el empleo público para garantizar la inserción sociolaboral de las personas trans.",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-1",
+   "pagina": 52,
+   "partido": "podemos",
+   "resumen": "Cupo laboral trans en el empleo público y opción de género no binario en documentos oficiales"
   },
   {
-   "cita": "Debemos conseguir la completa erradicación de las mal llamadas «terapias de conversión»",
-   "eleccion": "generales-2023",
-   "id": "sumar-lgtbi-3",
-   "pagina": 115,
-   "partido": "sumar",
-   "resumen": "Erradicar las terapias de conversión y garantizar el acceso a técnicas de reproducción asistida y tratamientos de identidad de género en el sistema público"
+   "cita": "Reconocimiento de la diversidad familiar y protección social de las familias LGTBIQA+ con medidas de apoyo a la adopción a familias LGTBIQA+",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-2",
+   "pagina": 52,
+   "partido": "podemos",
+   "resumen": "Reconocer la diversidad familiar LGTBIQA+, apoyar la adopción y crear residencias de mayores LGTBIQA+"
   },
   {
-   "cita": "Avanzar hacia el reconocimiento de la multiparentalidad, para que los menores de edad que crecen en familias reconstituidas estén protegidos legalmente.",
-   "eleccion": "generales-2023",
-   "id": "sumar-lgtbi-4",
-   "pagina": 116,
-   "partido": "sumar",
-   "resumen": "Reconocer la multiparentalidad y facilitar adopción, acogida y tutela por más de dos personas; certificado de filiación europeo"
+   "cita": "Eliminación de obstáculos para la libre determinación de género en las infancias trans menores de 14 años.",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-3",
+   "pagina": 52,
+   "partido": "podemos",
+   "resumen": "Eliminar obstáculos a la libre determinación de género en infancias trans menores de 14 años"
   },
   {
-   "cita": "Defender el principio de autodeterminación y libre desarrollo de la personalidad y autonomía corporal de las personas trans, intersex y no binarias.",
-   "eleccion": "generales-2023",
-   "id": "sumar-lgtbi-5",
-   "pagina": 116,
-   "partido": "sumar",
-   "resumen": "Defender la autodeterminación y autonomía corporal de personas trans, intersex y no binarias"
+   "cita": "Reconocer legalmente la violencia intragénero como un tipo de violencia física, psicológica, económica o sexual",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-4",
+   "pagina": 52,
+   "partido": "podemos",
+   "resumen": "Reconocer legalmente la violencia intragénero con acompañamiento, ayuda psicológica y alternativa habitacional a las víctimas"
   },
   {
-   "cita": "Implantar los planes de igualdad LGTBI+ en el ámbito del empleo y crear políticas activas de inserción laboral",
-   "eleccion": "generales-2023",
-   "id": "sumar-lgtbi-6",
-   "pagina": 115,
-   "partido": "sumar",
-   "resumen": "Implantar planes de igualdad LGTBI+ en el empleo y políticas de inserción laboral, especialmente para mujeres trans"
+   "cita": "La reproducción asistida en la sanidad pública llegará a todas las mujeres, también lesbianas y bisexuales, y a las personas trans con capacidad de gestar",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-5",
+   "pagina": 57,
+   "partido": "podemos",
+   "resumen": "Reproducción asistida pública para lesbianas, bisexuales y personas trans con capacidad de gestar"
   },
   {
-   "cita": "Reformar el Codi Penal per criminalitzar les teràpies de conversió.",
-   "eleccion": "generales-2023",
+   "cita": "desarrollaremos unidades sanitarias de referencia para atender las necesidades específicas de las personas LGTBIQA+, garantizando una atención a las personas trans voluntaria y no patologizante",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-6",
+   "pagina": 93,
+   "partido": "podemos",
+   "resumen": "Atención sanitaria no patologizante para personas trans, con protocolos comunes en todo el Estado"
+  },
+  {
+   "cita": "Perseguiremos especialmente la discriminación racista, capacitista, xenófoba y LGTBIfóbica en el acceso al alquiler",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-7",
+   "pagina": 12,
+   "partido": "podemos",
+   "resumen": "Perseguir la discriminación LGTBIfóbica, racista y otras en el acceso al alquiler"
+  },
+  {
+   "cita": "Ley de Memoria y Justicia para la Reparación de las Personas Trans y LGTBI víctimas de la represión y la violencia institucional.",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-8",
+   "pagina": 136,
+   "partido": "podemos",
+   "resumen": "Ley de memoria con prestación vitalicia para víctimas LGTBI de la represión franquista y de la transición"
+  },
+  {
+   "cita": "Equipararemos los derechos de las parejas de hecho a los de los matrimonios en todos los ámbitos y supuestos legales",
+   "eleccion": "generales-2026",
+   "id": "podemos-lgtbi-9",
+   "pagina": 134,
+   "partido": "podemos",
+   "resumen": "Igualar los derechos de las parejas de hecho a los de los matrimonios"
+  },
+  {
+   "cita": "Reconèixer legalment les identitats no-binàries. Adaptar la normativa relativa al Registre Civil, la documentació identificativa i els procediments administratius per garantir-ne el reconeixement sense requisits patologitzadors",
+   "eleccion": "generales-2026",
    "id": "erc-lgtbi-1",
-   "pagina": 51,
+   "pagina": 24,
    "partido": "erc",
-   "resumen": "Reformar el Código Penal para criminalizar las terapias de conversión"
+   "resumen": "Reconocer legalmente las identidades no binarias adaptando Registro Civil y documentación, sin requisitos patologizadores."
   },
   {
-   "cita": "Reconèixer legalment a les persones no binàries i els seus drets.",
-   "eleccion": "generales-2023",
+   "cita": "Reformar la legislació civil i del Registre Civil per eliminar les discriminacions en la filiació de les famílies de dues mares, les persones trans i no-binàries i altres models familiars",
+   "eleccion": "generales-2026",
    "id": "erc-lgtbi-2",
-   "pagina": 51,
+   "pagina": 24,
    "partido": "erc",
-   "resumen": "Reconocer legalmente a las personas no binarias y sus derechos"
+   "resumen": "Reformar la legislación civil y del Registro Civil para eliminar discriminaciones en la filiación de familias LGTBI+."
   },
   {
-   "cita": "Reconèixer legalment als menors trans de menys de dotze anys i proveir de mecanismes per rectificar-ne el sexe registral.",
-   "eleccion": "generales-2023",
+   "cita": "Reforçar la prohibició de les pràctiques de conversió i perseguir-les penalment.",
+   "eleccion": "generales-2026",
    "id": "erc-lgtbi-3",
-   "pagina": 51,
+   "pagina": 24,
    "partido": "erc",
-   "resumen": "Reconocer a los menores trans de menos de doce años y permitir rectificar su sexo registral"
+   "resumen": "Reforzar la prohibición de las terapias de conversión y tipificar penalmente los casos graves o coercitivos."
   },
   {
-   "cita": "Incloure a la cartera de serveis comuns del Sistema Nacional de Salud",
-   "eleccion": "generales-2023",
+   "cita": "Reconèixer i reparar la persecució històrica de les persones LGBTI+ per les institucions, incloent-hi la repressió de les persones trans, les lesbianes",
+   "eleccion": "generales-2026",
    "id": "erc-lgtbi-4",
-   "pagina": 51,
+   "pagina": 24,
    "partido": "erc",
-   "resumen": "Incluir en la cartera común del Sistema Nacional de Salud los tratamientos de transición"
+   "resumen": "Impulsar una ley estatal de memoria y reparación LGTBI+ que repare la persecución histórica."
   },
   {
-   "cita": "Modificar la Llei 19/2007 contra la violència, el racisme, la xenofòbia i la intolerància en l’esport per tal d’incloure les persones trans",
-   "eleccion": "generales-2023",
-   "id": "erc-lgtbi-5",
-   "pagina": 51,
-   "partido": "erc",
-   "resumen": "Modificar la ley contra la violencia en el deporte para incluir a las personas trans"
-  },
-  {
-   "cita": "Reparar de manera efectiva les víctimes del col·lectiu LGTBI, especialment a les persones trans, durant la persecució viscuda al franquisme i la transició .",
-   "eleccion": "generales-2023",
-   "id": "erc-lgtbi-6",
-   "pagina": 51,
-   "partido": "erc",
-   "resumen": "Reparar a las víctimas LGTBI de la persecución franquista y recuperar su memoria histórica"
-  },
-  {
-   "cita": "Pel reconeixement i defensa dels drets de les persones del col·lectiu LGTBI (lesbianes, gais, bisexuals, trans* i intersexuals) en tots els àmbits.",
-   "eleccion": "generales-2023",
+   "cita": "Recuperar i aprovar la llei orgànica que tipifica com a delicte les teràpies de conversió, aprovada pel Congrés el 25 de juny de 2026",
+   "eleccion": "generales-2026",
    "id": "junts-lgtbi-1",
-   "pagina": 112,
+   "pagina": 36,
    "partido": "junts",
-   "resumen": "Defender los derechos de las personas LGTBI en todos los ámbitos"
+   "resumen": "Recuperar y aprobar la ley que tipifica como delito las terapias de conversión, con penas más altas y ayudas a las víctimas"
   },
   {
-   "cita": "Pel compromís en la lluita contra l’homofòbia, la lesbofòbia, la bifòbia i la transfòbia, per avançar en la tolerància, convivència",
-   "eleccion": "generales-2023",
+   "cita": "Tornar a registrar i aprovar la Llei de Memòria i Justícia per a la reparació de les persones trans i LGTBI víctimes de la dictadura",
+   "eleccion": "generales-2026",
    "id": "junts-lgtbi-2",
-   "pagina": 113,
+   "pagina": 36,
    "partido": "junts",
-   "resumen": "Luchar contra la homofobia, lesbofobia, bifobia y transfobia, considerando los derechos humanos al priorizar acuerdos internacionales"
+   "resumen": "Volver a registrar la Ley de Memoria y Justicia para reparar a las personas trans y LGTBI víctimas de la dictadura"
   },
   {
-   "cita": "Per la implementació de mesures de reconeixement i de reparació, a banda de les accions punitives que s ́escaiguin.",
-   "eleccion": "generales-2023",
+   "cita": "Votar en contra de qualsevol iniciativa que qüestioni el matrimoni entre persones del mateix sexe o en limiti els efectes en matèria de filiació i adopció.",
+   "eleccion": "generales-2026",
    "id": "junts-lgtbi-3",
-   "pagina": 113,
+   "pagina": 36,
    "partido": "junts",
-   "resumen": "Medidas de reconocimiento y reparación, además de las acciones punitivas"
+   "resumen": "Votar en contra de cualquier iniciativa que cuestione el matrimonio igualitario o limite sus efectos en filiación y adopción"
   },
   {
-   "cita": "combatiremos los discursos y delitos de odio, agresiones y ataques. Sea en forma de políticas de protección, sea por medio de medidas de concienciación social y educativa.",
-   "eleccion": "generales-2023",
+   "cita": "Oposar-nos a qualsevol derogació o retallada de la Llei 4/2023 (trans i LGTBI) i de la Llei 15/2022 d’igualtat de tracte i no-discriminació",
+   "eleccion": "generales-2026",
+   "id": "junts-lgtbi-4",
+   "pagina": 36,
+   "partido": "junts",
+   "resumen": "Mantener el agravante LGTBI-fóbico y el delito de odio, y oponerse a derogar o recortar las leyes 4/2023 y 15/2022"
+  },
+  {
+   "cita": "actuïn com a terra mínim, mai com a sostre, de la normativa catalana.",
+   "eleccion": "generales-2026",
+   "id": "junts-lgtbi-5",
+   "pagina": 36,
+   "partido": "junts",
+   "resumen": "La normativa estatal LGTBI debe ser suelo y no techo de la catalana, respetando la competencia de la Generalitat"
+  },
+  {
+   "cita": "Facilitar l’adequació del nom i el sexe als documents de les persones estrangeres residents (NIE, targeta sanitària)",
+   "eleccion": "generales-2026",
+   "id": "junts-lgtbi-6",
+   "pagina": 37,
+   "partido": "junts",
+   "resumen": "Convertir Cataluña en país refugio para personas LGTBI perseguidas y facilitar la adecuación de nombre y sexo en documentos de extranjeros"
+  },
+  {
+   "cita": "Prohibir las terapias de conversión, ya que estas violan, entre otros, el derecho a la no discriminación, a la salud, a la identidad personal",
+   "eleccion": "generales-2026",
    "id": "bildu-lgtbi-1",
-   "pagina": 11,
+   "pagina": 19,
    "partido": "bildu",
-   "resumen": "Combatir los discursos y delitos de odio contra el colectivo LGTBIQ+ con protección y concienciación social y educativa"
+   "resumen": "Prohibir las terapias de conversión."
   },
   {
-   "cita": "Trabajaremos en contra de la discriminación que aún sufren las personas LGTBIQ+ en ámbitos como el laboral, económico, social y político.",
-   "eleccion": "generales-2023",
+   "cita": "no aceptaremos retrocesos en los derechos adquiridos, especialmente en la despatologización de las personas Trans.",
+   "eleccion": "generales-2026",
    "id": "bildu-lgtbi-2",
-   "pagina": 11,
+   "pagina": 19,
    "partido": "bildu",
-   "resumen": "Luchar contra la discriminación laboral, económica, social y política y dar representación institucional al colectivo y sus asociaciones"
+   "resumen": "No aceptar retrocesos en derechos adquiridos, en especial la despatologización de las personas trans."
   },
   {
-   "cita": "Defenderemos todos y cada uno de los avances y conquistas logradas para las personas LGTBIQ+, que amplían derechos y libertades.",
-   "eleccion": "generales-2023",
+   "cita": "Adoptar medidas de prevención y reforzar la investigación de los delitos de odio hacia el colectivo LGTBIQ+ con especial atención en las redes sociales y en las plataformas digitales.",
+   "eleccion": "generales-2026",
    "id": "bildu-lgtbi-3",
-   "pagina": 10,
+   "pagina": 19,
    "partido": "bildu",
-   "resumen": "Defender todos los avances y conquistas logrados por las personas LGTBIQ+"
+   "resumen": "Prevenir y reforzar la investigación de los delitos de odio contra el colectivo LGTBIQ+, sobre todo en redes."
   },
   {
-   "cita": "Trabajaremos también con el objetivo de erradicar la LGTBIfobia y remover los obstáculos que puedan existir para el pleno ejercicio de derechos y libertades de las personas LGTBI.",
-   "eleccion": "generales-2023",
+   "cita": "Reforzar las campañas de prevención de las ITS y VIH, sobre todo en el ámbito educativo y de ocio.",
+   "eleccion": "generales-2026",
+   "id": "bildu-lgtbi-4",
+   "pagina": 19,
+   "partido": "bildu",
+   "resumen": "Reforzar campañas de prevención de ITS y VIH en el ámbito educativo y de ocio."
+  },
+  {
+   "cita": "Desarrollar el contenido del artículo 50 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans",
+   "eleccion": "generales-2026",
+   "id": "bildu-lgtbi-5",
+   "pagina": 19,
+   "partido": "bildu",
+   "resumen": "Desarrollar el artículo 50 de la Ley 4/2023 sobre documentos de personas trans extranjeras."
+  },
+  {
+   "cita": "Favorecer la tipificación penal específica de las prácticas de conversión o aversión dirigidas a modificar la orientación sexual, la identidad sexual o la expresión de género.",
+   "eleccion": "generales-2026",
    "id": "pnv-lgtbi-1",
    "pagina": 27,
    "partido": "pnv",
-   "resumen": "Seguimiento, con el colectivo, del cumplimiento y aplicación de la legislación que garantiza los derechos LGTBI, y erradicar la LGTBIfobia"
+   "resumen": "Tipificar penalmente las prácticas de conversión o aversión"
   },
   {
-   "cita": "A supresión de calquera tipo de subvención ou axuda pública e a imposición de sancións para organizacións que teñen como obxectivo a negación e a vulneración dos dereitos das persoas LGBt",
-   "eleccion": "generales-2023",
+   "cita": "Reforzar la prevención, investigación y persecución de los delitos de odio contra las personas LGTBIQ+, mediante formación especializada y aplicación efectiva de la legislación penal.",
+   "eleccion": "generales-2026",
+   "id": "pnv-lgtbi-2",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Reforzar la persecución de delitos de odio contra personas LGTBIQ+ con formación especializada"
+  },
+  {
+   "cita": "Exigir a las plataformas digitales el cumplimiento del Reglamento europeo de Servicios Digitales, reforzando su respuesta frente a los contenidos ilícitos de odio y discriminación.",
+   "eleccion": "generales-2026",
+   "id": "pnv-lgtbi-3",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Exigir a las plataformas digitales cumplir el Reglamento de Servicios Digitales frente a contenidos de odio"
+  },
+  {
+   "cita": "Asegurar el desarrollo reglamentario del artículo 50 de la Ley 4/2023, garantizando procedimientos claros para adecuar la documentación expedida en España a la identidad de género de las personas extranjeras trans.",
+   "eleccion": "generales-2026",
+   "id": "pnv-lgtbi-4",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Desarrollar el art. 50 de la Ley 4/2023 para adecuar la documentación de personas extranjeras trans a su identidad de género"
+  },
+  {
+   "cita": "Garantizar la aplicación efectiva de los derechos de las personas LGTBIQ+ y proteger los avances alcanzados frente a cualquier retroceso.",
+   "eleccion": "generales-2026",
+   "id": "pnv-lgtbi-5",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Garantizar la aplicación de los derechos LGTBIQ+ y protegerlos frente a retrocesos"
+  },
+  {
+   "cita": "Protección das persoas trans menores de 12 anos, respectando o seu dereito á autodeterminación de xénero.",
+   "eleccion": "generales-2026",
    "id": "bng-lgtbi-1",
-   "pagina": 26,
+   "pagina": 29,
    "partido": "bng",
-   "resumen": "Suprimir subvenciones y sancionar a organizaciones que nieguen o vulneren los derechos LGBT"
+   "resumen": "Protección de menores trans de 12 años respetando su autodeterminación de género"
+  },
+  {
+   "cita": "Recoñecemento das persoas non binarias.",
+   "eleccion": "generales-2026",
+   "id": "bng-lgtbi-2",
+   "pagina": 29,
+   "partido": "bng",
+   "resumen": "Reconocimiento de las personas no binarias"
+  },
+  {
+   "cita": "A supresión de calquera tipo de subvención ou axuda pública e a imposición de sancións para organizacións que teñen como obxectivo a negación e a vulneración dos dereitos das persoas LGBT",
+   "eleccion": "generales-2026",
+   "id": "bng-lgtbi-3",
+   "pagina": 29,
+   "partido": "bng",
+   "resumen": "Retirar subvenciones y sancionar a organizaciones que niegan los derechos LGBT"
   },
   {
    "cita": "A creación do servizo de igualdade de xénero e diversidade sexual a cargo dunha profesional con formación e dedicación específica en todos os centros de ensino.",
-   "eleccion": "generales-2023",
-   "id": "bng-lgtbi-2",
-   "pagina": 26,
+   "eleccion": "generales-2026",
+   "id": "bng-lgtbi-4",
+   "pagina": 29,
    "partido": "bng",
    "resumen": "Servicio de igualdad de género y diversidad sexual en todos los centros de enseñanza"
   },
   {
-   "cita": "Protección das persoas trans migrantes permitindo o recoñecemento legal da súa identidade na documentación.",
-   "eleccion": "generales-2023",
-   "id": "bng-lgtbi-3",
-   "pagina": 26,
-   "partido": "bng",
-   "resumen": "Reconocimiento legal de la identidad de personas trans migrantes en su documentación"
-  },
-  {
-   "cita": "Envellecemento digno e sen LGBTfobia, con plans formativos específicos destinados aos profesionais do sector sociosanitario das residencias de terceira idade.",
-   "eleccion": "generales-2023",
-   "id": "bng-lgtbi-4",
-   "pagina": 25,
-   "partido": "bng",
-   "resumen": "Planes formativos contra la LGBTfobia en residencias de mayores y formación sanitaria en salud sexual LGBTI"
-  },
-  {
-   "cita": "Loita contra os delitos de odio, garantindo unha correcta estatística e a promoción de medidas encamiñadas a erradicaren a discriminación.",
-   "eleccion": "generales-2023",
+   "cita": "Promoción de medidas positivas para a inclusión laboral e social das persoas trans.",
+   "eleccion": "generales-2026",
    "id": "bng-lgtbi-5",
-   "pagina": 25,
+   "pagina": 29,
    "partido": "bng",
-   "resumen": "Combatir los delitos de odio con estadísticas correctas e inclusión laboral de personas trans"
+   "resumen": "Medidas positivas de inclusión laboral y social de personas trans"
   }
  ],
- "sin_postura": [],
+ "sin_postura": [
+  "vox"
+ ],
  "tema": "lgtbi"
 }

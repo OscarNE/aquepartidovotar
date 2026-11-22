@@ -1,572 +1,366 @@
 {
- "bioetica-aborto-regimen@83eaf992794721aa": {
+ "economia-impuesto-banca-energeticas@174e354019928e85": {
   "defectos": [
-   "las respuestas «mantener» y «ampliar-garantias» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+   "las respuestas «permanentes» y «permanentes-con-exenciones» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
   ],
   "efectos": {
-   "ampliar-garantias": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": 2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": -1,
-    "psoe": 2,
-    "sumar": 2,
-    "vox": -2
-   },
-   "derogar-prohibir": {
-    "bildu": 0,
-    "bng": 0,
+   "no-nuevos": {
+    "bildu": -2,
+    "bng": -2,
     "erc": -2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": -1,
-    "psoe": -2,
-    "sumar": -2,
-    "vox": 2
+    "frente-amplio": -2,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": 0,
+    "vox": 1
    },
-   "limitar-condiciones": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": -1,
+   "permanentes": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 1,
+    "frente-amplio": 2,
     "junts": 0,
     "pnv": 0,
-    "pp": 2,
-    "psoe": -1,
-    "sumar": -1,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 0,
     "vox": -1
    },
-   "mantener": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": 1,
-    "junts": 0,
-    "pnv": 0,
-    "pp": -1,
-    "psoe": 1,
-    "sumar": 1,
-    "vox": -2
-   }
-  },
-  "pregunta": {
-   "contexto": "Hoy existe una ley que permite abortar en determinados plazos. Está en juego cuánto se protege la decisión de la mujer frente a la protección del feto.",
-   "respuestas": [
-    {
-     "id": "derogar-prohibir",
-     "texto": "Derogar la ley actual y restringir el aborto, ofreciendo alternativas a la mujer embarazada"
-    },
-    {
-     "id": "limitar-condiciones",
-     "texto": "Mantener el aborto pero con más requisitos, como el consentimiento de los padres en menores"
-    },
-    {
-     "id": "mantener",
-     "texto": "Mantener la regulación actual tal como está"
-    },
-    {
-     "id": "ampliar-garantias",
-     "texto": "Mantener el aborto y reforzar su acceso real y su protección como derecho en toda España"
-    }
-   ],
-   "texto": "¿Qué regulación del aborto te parece más adecuada?"
-  },
-  "puede_reescribir": true,
-  "tema": "bioetica"
- },
- "institucional-consultas-territoriales@0984fd6d0a2070e2": {
-  "defectos": [
-   "las respuestas «solo-instituciones-estatales» y «solo-ciudadania-estatal» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
-  ],
-  "efectos": {
-   "acuerdo-territorio-estado": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": 0,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 1,
-    "vox": 0
-   },
-   "solo-ciudadania-estatal": {
-    "bildu": -2,
-    "bng": -1,
-    "erc": -2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": -1,
-    "vox": 0
-   },
-   "solo-instituciones-estatales": {
-    "bildu": -2,
-    "bng": -1,
-    "erc": -2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": -1,
-    "vox": 0
-   },
-   "territorio-propio": {
+   "permanentes-con-exenciones": {
     "bildu": 1,
     "bng": 1,
     "erc": 2,
+    "frente-amplio": 1,
     "junts": 0,
     "pnv": 0,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 0,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "Estos gravámenes se crearon como extraordinarios; su continuidad aumenta la recaudación pero afecta a los beneficios de esos sectores.",
+   "respuestas": [
+    {
+     "id": "permanentes",
+     "texto": "Sí, mantenerlos de forma permanente y reforzarlos."
+    },
+    {
+     "id": "permanentes-con-exenciones",
+     "texto": "Sí, permanentes, pero con exenciones para quien invierta en transición energética."
+    },
+    {
+     "id": "no-nuevos",
+     "texto": "No, no deben existir; es preferible bajar la carga fiscal de la energía."
+    }
+   ],
+   "texto": "¿Debería haber impuestos permanentes sobre los beneficios de la banca y las grandes energéticas?"
+  },
+  "puede_reescribir": true,
+  "tema": "economia"
+ },
+ "educacion-tasas-universitarias@d183e7bc83fe3b8b": {
+  "defectos": [
+   "las respuestas «becas-derecho» y «mejorar-becas» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "becas-derecho": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": 1,
+    "vox": 1
+   },
+   "gratuidad-primer-curso": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": 0,
+    "psoe": 2,
+    "vox": 0
+   },
+   "gratuidad-total": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 1,
+    "vox": 0
+   },
+   "mejorar-becas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": 1,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "Reducir tasas aumenta el gasto público; las becas lo concentran en quien las necesita.",
+   "respuestas": [
+    {
+     "id": "gratuidad-total",
+     "texto": "Matrícula gratuita para todo el alumnado en grado, máster y doctorado."
+    },
+    {
+     "id": "gratuidad-primer-curso",
+     "texto": "Matrícula gratuita solo en el primer curso de grado."
+    },
+    {
+     "id": "becas-derecho",
+     "texto": "Mantener las matrículas y garantizar una beca como derecho a quien la necesite y apruebe."
+    },
+    {
+     "id": "mejorar-becas",
+     "texto": "Mejorar el sistema de becas actual sin cambios en la matrícula."
+    }
+   ],
+   "texto": "¿Cómo debería financiarse el acceso a la universidad pública para el alumnado?"
+  },
+  "puede_reescribir": true,
+  "tema": "educacion"
+ },
+ "institucional-monarquia-modelo@2eb6846dba9bd6b0": {
+  "defectos": [
+   "las respuestas «mantener-actual» y «mantener-reformada» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «referendum» y «republica» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "mantener-actual": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -2,
+    "frente-amplio": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
     "pp": 0,
     "psoe": 0,
-    "sumar": 0,
+    "vox": 0
+   },
+   "mantener-reformada": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -1,
+    "frente-amplio": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   },
+   "referendum": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 1,
+    "frente-amplio": 1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   },
+   "republica": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 2,
+    "frente-amplio": 2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": 0,
+    "psoe": 0,
     "vox": 0
    }
   },
   "pregunta": {
-   "contexto": "Algunos partidos proponen que los territorios puedan votar sobre su relación con el Estado, y discrepan sobre quién tiene la capacidad de convocar esas consultas.",
+   "contexto": "La Constitución establece la monarquía parlamentaria como forma política del Estado. Modificar aspectos de la Jefatura del Estado exigiría una reforma constitucional.",
    "respuestas": [
     {
-     "id": "territorio-propio",
-     "texto": "El propio territorio, por decisión de sus instituciones y sin necesitar autorización del Estado."
+     "id": "mantener-actual",
+     "texto": "Mantener la monarquía tal y como está regulada actualmente en la Constitución"
     },
     {
-     "id": "acuerdo-territorio-estado",
-     "texto": "El territorio y el Estado de común acuerdo, tras una negociación previa entre ambos."
+     "id": "mantener-reformada",
+     "texto": "Mantener la monarquía, eliminando la inviolabilidad del Rey y reforzando la transparencia de la Casa Real"
     },
     {
-     "id": "solo-instituciones-estatales",
-     "texto": "Solo las instituciones del Estado, que decidirían si se convoca o no una consulta."
+     "id": "referendum",
+     "texto": "Convocar un referéndum para que la ciudadanía elija entre monarquía y república"
     },
     {
-     "id": "solo-ciudadania-estatal",
-     "texto": "Solo el conjunto de la ciudadanía española, mediante una votación en todo el Estado."
+     "id": "republica",
+     "texto": "Sustituir la monarquía por una república con Jefatura del Estado elegida"
     }
    ],
-   "texto": "¿Quién debería poder convocar una consulta sobre el futuro político de un territorio, como una comunidad autónoma?"
+   "texto": "¿Qué debería pasar con la monarquía como forma de Jefatura del Estado?"
   },
   "puede_reescribir": true,
   "tema": "institucional"
  },
- "medio_ambiente-objetivos-climaticos@b68a20cd5d7d2639": {
+ "lgtbi-familias-filiacion@751f5c3c59dd8ce0": {
   "defectos": [
-   "las respuestas «revisar-al-alza» y «endurecer-ya» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+   "las respuestas «reformar-solo-reconocimiento» y «reformar-y-ampliar-reproduccion» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
   ],
   "efectos": {
-   "derogar-salir": {
-    "bildu": -2,
+   "mantener-normas": {
+    "bildu": 0,
     "bng": 0,
     "erc": -2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": -2,
-    "sumar": -2,
-    "vox": 2
-   },
-   "endurecer-ya": {
-    "bildu": 2,
-    "bng": 0,
-    "erc": 2,
-    "junts": 0,
-    "pnv": 0,
+    "frente-amplio": -1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": -2,
     "pp": 0,
     "psoe": 1,
-    "sumar": 2,
-    "vox": -2
+    "vox": 0
    },
-   "mantener": {
-    "bildu": -1,
+   "reformar-solo-reconocimiento": {
+    "bildu": 0,
     "bng": 0,
-    "erc": -1,
+    "erc": 2,
+    "frente-amplio": 1,
     "junts": 0,
     "pnv": 0,
+    "podemos": 1,
     "pp": 0,
-    "psoe": -1,
-    "sumar": -1,
-    "vox": -1
+    "psoe": 0,
+    "vox": 0
    },
-   "revisar-al-alza": {
-    "bildu": 1,
+   "reformar-y-ampliar-reproduccion": {
+    "bildu": 0,
     "bng": 0,
     "erc": 1,
+    "frente-amplio": 1,
     "junts": 0,
     "pnv": 0,
+    "podemos": 2,
     "pp": 0,
-    "psoe": 2,
-    "sumar": 1,
-    "vox": -2
+    "psoe": 0,
+    "vox": 0
    }
   },
   "pregunta": {
-   "contexto": "Endurecer los objetivos de reducción de emisiones puede exigir cambios en industria, transporte y energía; relajarlos reduce esos costes pero aleja a España de los acuerdos internacionales.",
+   "contexto": "Afecta a quién se reconoce legalmente como madre o padre de un menor, a las ayudas y prestaciones para las familias y al acceso a los tratamientos de reproducción asistida en la sanidad pública.",
    "respuestas": [
     {
-     "id": "derogar-salir",
-     "texto": "Derogar la ley de cambio climático y abandonar el Acuerdo de París."
+     "id": "mantener-normas",
+     "texto": "Mantener las normas actuales sobre familia, sin cambios, y garantizar que se apliquen en todo el país."
     },
     {
-     "id": "mantener",
-     "texto": "Mantener los objetivos actuales sin endurecerlos."
+     "id": "reformar-solo-reconocimiento",
+     "texto": "Cambiar las normas para igualar a todas las familias en filiación y prestaciones, sin modificar quién accede a la reproducción asistida pública."
     },
     {
-     "id": "revisar-al-alza",
-     "texto": "Revisar los objetivos periódicamente, siempre elevándolos."
-    },
-    {
-     "id": "endurecer-ya",
-     "texto": "Fijar ya metas más duras para 2030 y la neutralidad climática en 2040."
+     "id": "reformar-y-ampliar-reproduccion",
+     "texto": "Hacer esos cambios y, además, abrir la reproducción asistida pública a lesbianas, bisexuales y personas trans que puedan gestar."
     }
    ],
-   "texto": "¿Qué postura prefieres sobre los compromisos de España contra el cambio climático?"
+   "texto": "¿Qué debería hacer el Estado respecto a cómo reconoce la ley a las distintas formas de familia, como las parejas del mismo sexo o las familias con personas trans?"
   },
   "puede_reescribir": true,
-  "tema": "medio_ambiente"
+  "tema": "lgtbi"
  },
- "pensiones-financiacion@bf80688289fe1270": {
+ "vivienda-control-alquileres@7470ad065db972b3": {
   "defectos": [
-   "las respuestas «presupuestos» y «cotizaciones-contributivas» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+   "las respuestas «sin-limites-mas-oferta» y «incentivos-fiscales» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
   ],
   "efectos": {
-   "cotizaciones-ampliadas": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": -1,
-    "junts": 0,
+   "incentivos-fiscales": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": 0,
+    "frente-amplio": -2,
+    "junts": 2,
     "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 2,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": -1,
     "vox": 1
    },
-   "cotizaciones-contributivas": {
-    "bildu": 0,
-    "bng": 1,
-    "erc": 1,
-    "junts": 2,
-    "pnv": 2,
-    "pp": 0,
-    "psoe": 1,
-    "sumar": 0,
-    "vox": 0
-   },
-   "presupuestos": {
-    "bildu": 0,
+   "limite-general": {
+    "bildu": 1,
     "bng": 2,
-    "erc": 1,
-    "junts": 1,
-    "pnv": 1,
-    "pp": 0,
-    "psoe": 1,
-    "sumar": 0,
-    "vox": 0
-   }
-  },
-  "pregunta": {
-   "contexto": "Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso.",
-   "respuestas": [
-    {
-     "id": "presupuestos",
-     "texto": "Los Presupuestos del Estado, financiados con impuestos generales, más que las cotizaciones de los trabajadores"
-    },
-    {
-     "id": "cotizaciones-contributivas",
-     "texto": "Las cotizaciones, solo para pensiones contributivas, y los Presupuestos asumen el resto de gastos"
-    },
-    {
-     "id": "cotizaciones-ampliadas",
-     "texto": "Las cotizaciones, con más cotizantes y mayores bases de cotización para obtener más ingresos"
-    }
-   ],
-   "texto": "¿Cuál debería ser la principal fuente de financiación de las pensiones públicas?"
-  },
-  "puede_reescribir": true,
-  "tema": "pensiones"
- },
- "rural-tauromaquia-apoyo@d641fa82d53b195d": {
-  "defectos": [
-   "las respuestas «abolir» y «derogar-ley» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
-  ],
-  "efectos": {
-   "abolir": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": 2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 1,
-    "vox": -2
-   },
-   "apoyar": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": -2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": -2,
-    "vox": 2
-   },
-   "derogar-ley": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": 1,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 2,
-    "vox": -2
-   },
-   "mantener": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": -2,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": -2,
-    "vox": -1
-   }
-  },
-  "pregunta": {
-   "contexto": "La tauromaquia está regulada por una ley estatal de 2013 que la protege como patrimonio cultural. Los programas electorales plantean medidas distintas sobre esa ley, sobre su apoyo económico y sobre la propia práctica.",
-   "respuestas": [
-    {
-     "id": "abolir",
-     "texto": "Abolir las corridas de toros y derogar la ley que las protege como patrimonio cultural."
-    },
-    {
-     "id": "derogar-ley",
-     "texto": "Derogar la ley que las protege como patrimonio cultural, sin prohibir las corridas."
-    },
-    {
-     "id": "mantener",
-     "texto": "Mantener la ley actual de protección cultural, sin añadir ventajas fiscales ni créditos específicos."
-    },
-    {
-     "id": "apoyar",
-     "texto": "Mantener la ley actual y añadir ventajas fiscales y créditos específicos para el sector taurino."
-    }
-   ],
-   "texto": "¿Qué trato deberían dar las administraciones públicas del Estado a la tauromaquia?"
-  },
-  "puede_reescribir": true,
-  "tema": "rural"
- },
- "sanidad-gestion-privada@bc0c361e7e1261cf": {
-  "defectos": [
-   "las respuestas «solo-publica» y «reducir-conciertos» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
-  ],
-  "efectos": {
-   "ampliar-conciertos": {
-    "bildu": -2,
-    "bng": -2,
     "erc": 0,
-    "junts": 0,
+    "frente-amplio": 1,
+    "junts": -2,
     "pnv": 0,
-    "pp": 0,
+    "podemos": 2,
+    "pp": -2,
     "psoe": -1,
-    "sumar": -2,
-    "vox": 2
+    "vox": -2
    },
-   "mantener-conciertos": {
-    "bildu": -1,
-    "bng": -1,
-    "erc": 0,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": -1,
-    "vox": -1
-   },
-   "reducir-conciertos": {
+   "limite-zonas-tensionadas": {
     "bildu": 1,
     "bng": 1,
     "erc": 0,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 1,
-    "sumar": 1,
-    "vox": -2
-   },
-   "solo-publica": {
-    "bildu": 2,
-    "bng": 2,
-    "erc": 0,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 1,
-    "sumar": 2,
-    "vox": -2
-   }
-  },
-  "pregunta": {
-   "contexto": "Los conciertos son acuerdos por los que centros privados atienden a pacientes de la sanidad pública, por ejemplo a personas en lista de espera. Los partidos discrepan sobre si conviene suprimirlos, reducirlos o reforzarlos.",
-   "respuestas": [
-    {
-     "id": "solo-publica",
-     "texto": "Suprimirlos: la atención pública debe prestarse solo en centros de gestión pública."
-    },
-    {
-     "id": "reducir-conciertos",
-     "texto": "Reducirlos: usarlos solo de forma excepcional y por un tiempo limitado."
-    },
-    {
-     "id": "mantener-conciertos",
-     "texto": "Mantenerlos: conservarlos como están, junto a la red pública."
-    },
-    {
-     "id": "ampliar-conciertos",
-     "texto": "Ampliarlos: usarlos más para atender a más pacientes públicos."
-    }
-   ],
-   "texto": "¿Qué papel deberían tener los centros privados que atienden a pacientes de la sanidad pública mediante conciertos?"
-  },
-  "puede_reescribir": true,
-  "tema": "sanidad"
- },
- "social-gestion-prestaciones-territorio@0a0efb9ae6a3b108": {
-  "defectos": [
-   "la respuesta «compartida» vale 0 para todos los partidos: no aporta nada al resultado"
-  ],
-  "efectos": {
-   "compartida": {
-    "bildu": 0,
-    "bng": 0,
-    "erc": 0,
-    "junts": 0,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 0,
-    "vox": 0
-   },
-   "comunidades": {
-    "bildu": 0,
-    "bng": 2,
-    "erc": 2,
-    "junts": 2,
-    "pnv": 0,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 0,
-    "vox": 0
-   },
-   "estado": {
-    "bildu": 0,
-    "bng": -2,
-    "erc": -2,
+    "frente-amplio": 2,
     "junts": -2,
     "pnv": 0,
-    "pp": 0,
-    "psoe": 1,
-    "sumar": 0,
-    "vox": 0
-   }
-  },
-  "pregunta": {
-   "contexto": "El Ingreso Mínimo Vital es una ayuda mensual para hogares con pocos ingresos. Hoy lo gestiona la Administración del Estado, y varias comunidades autónomas tienen además sus propias rentas de inclusión.",
-   "respuestas": [
-    {
-     "id": "estado",
-     "texto": "La gestión debería seguir en manos del Estado, que la llevaría para todo el país."
-    },
-    {
-     "id": "comunidades",
-     "texto": "La gestión debería pasar a las comunidades autónomas, que la unirían a sus propias rentas."
-    },
-    {
-     "id": "compartida",
-     "texto": "La gestión debería repartirse: el Estado fijaría las condiciones y las comunidades las aplicarían."
-    }
-   ],
-   "texto": "¿Qué administración debería encargarse de gestionar el Ingreso Mínimo Vital, la ayuda económica para hogares con muy pocos recursos?"
-  },
-  "puede_reescribir": true,
-  "tema": "social"
- },
- "territorial-reparto-competencias@40dc6ac82d2259ad": {
-  "defectos": [
-   "las respuestas «completar-traspasos» y «ampliar-autogobierno» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
-  ],
-  "efectos": {
-   "ampliar-autogobierno": {
-    "bildu": 1,
-    "bng": 2,
-    "erc": 1,
-    "junts": 1,
-    "pnv": 1,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 0,
+    "podemos": 0,
+    "pp": -2,
+    "psoe": 2,
     "vox": -2
    },
-   "completar-traspasos": {
-    "bildu": 2,
-    "bng": 1,
-    "erc": 2,
-    "junts": 1,
-    "pnv": 2,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": 0,
-    "vox": -2
-   },
-   "delimitar": {
-    "bildu": -1,
-    "bng": -1,
-    "erc": -1,
-    "junts": -1,
-    "pnv": -1,
-    "pp": 2,
-    "psoe": 0,
-    "sumar": 0,
-    "vox": -1
-   },
-   "devolver-estado": {
+   "sin-limites-mas-oferta": {
     "bildu": -2,
     "bng": -2,
-    "erc": -2,
-    "junts": -2,
-    "pnv": -2,
-    "pp": 0,
-    "psoe": 0,
-    "sumar": -1,
+    "erc": 0,
+    "frente-amplio": -2,
+    "junts": 2,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": -2,
     "vox": 2
    }
   },
   "pregunta": {
-   "contexto": "Competencias como educación, sanidad, seguridad o justicia pueden gestionarse desde el Estado o desde las comunidades; también hay quien propone más traspasos.",
+   "contexto": "Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna.",
    "respuestas": [
     {
-     "id": "devolver-estado",
-     "texto": "Devolver al Estado competencias como educación, sanidad, seguridad y justicia."
+     "id": "limite-general",
+     "texto": "Fijar por ley una rebaja o un tope de los precios del alquiler en general."
     },
     {
-     "id": "delimitar",
-     "texto": "Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades."
+     "id": "limite-zonas-tensionadas",
+     "texto": "Limitar por ley las subidas solo en las zonas declaradas tensionadas."
     },
     {
-     "id": "completar-traspasos",
-     "texto": "Completar las transferencias pendientes a las comunidades que las reclaman."
+     "id": "sin-limites-mas-oferta",
+     "texto": "No fijar límites de precio y eliminar las zonas tensionadas para ampliar la oferta."
     },
     {
-     "id": "ampliar-autogobierno",
-     "texto": "Ampliar el autogobierno, incluidas policía propia, infraestructuras y justicia."
+     "id": "incentivos-fiscales",
+     "texto": "No fijar límites de precio y dar deducciones fiscales a inquilinos y propietarios."
     }
    ],
-   "texto": "¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?"
+   "texto": "¿Qué debería hacer la ley con los precios del alquiler?"
   },
   "puede_reescribir": true,
-  "tema": "territorial"
+  "tema": "vivienda"
  }
 }

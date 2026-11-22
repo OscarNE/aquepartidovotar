@@ -1,20 +1,20 @@
-# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 1 vez/veces tras la revisión.
-# Por qué: Las propuestas dividen a los partidos sobre esta pena: el PP plantea ampliarla al asesinato con ocultación de cadáver, mientras que Sumar, ERC, Junts, PNV y BNG proponen eliminarla, derogarla o rechazarla.
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox proponen ampliar la prisión permanente revisable; Junts, PNV y BNG proponen derogarla o rechazarla. Ninguna de las propuestas recoge mantenerla como está, aunque queda como postura intermedia.
 
 id = "seguridad_justicia-prision-permanente"
 tema = "seguridad_justicia"
-texto = "¿Qué debería hacerse con la prisión permanente revisable en el Código Penal?"
-contexto = "La prisión permanente revisable es una pena de cárcel de duración no fijada de antemano, que se revisa una vez cumplido un periodo mínimo. Los partidos discrepan sobre si debe mantenerse, ampliarse o suprimirse."
-propuestas = ["pp-seguridad_justicia-4", "sumar-seguridad_justicia-1", "erc-seguridad_justicia-3", "junts-seguridad_justicia-12", "pnv-seguridad_justicia-2", "bng-seguridad_justicia-2"]
-
-[[respuestas]]
-id = "suprimir"
-texto = "Suprimirla del Código Penal."
-
-[[respuestas]]
-id = "mantener"
-texto = "Mantenerla para los delitos a los que se aplica ahora."
+texto = "¿Qué debería pasar con la prisión permanente revisable?"
+contexto = "La prisión permanente revisable es una pena de cárcel de duración indefinida que un tribunal revisa pasado un tiempo. Los programas de los partidos difieren sobre si debe existir y a qué delitos se aplica."
+propuestas = ["pp-seguridad_justicia-2", "vox-seguridad_justicia-1", "junts-seguridad_justicia-9", "pnv-seguridad_justicia-7", "bng-seguridad_justicia-2"]
 
 [[respuestas]]
 id = "ampliar"
-texto = "Mantenerla y aplicarla también a más delitos."
+texto = "Mantenerla y aplicarla a más delitos de los actuales."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla para los mismos delitos que ahora."
+
+[[respuestas]]
+id = "derogar"
+texto = "Suprimirla del Código Penal."

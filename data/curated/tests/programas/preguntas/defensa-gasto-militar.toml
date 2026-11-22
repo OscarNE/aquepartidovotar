@@ -1,24 +1,20 @@
-# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120).
-# Por qué: PP quiere cumplir el 2 % del PIB, PSOE reforzar el presupuesto y Vox aumentar la inversión; ERC propone recortar un 50 % las partidas armamentísticas y BNG anular el compromiso del 2 %. Sumar solo pide auditar los gastos.
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox proponen aumentar inversión, efectivos y retribuciones; el PSOE rechaza el 5 % del PIB pero quiere modernizar las Fuerzas Armadas y mejorar la coordinación y eficiencia del gasto en la UE; Podemos, Frente Amplio, BNG y Bildu rechazan el aumento o el 5 % y piden revertirlo o reducir las partidas militares para destinarlas a otras políticas.
 
 id = "defensa-gasto-militar"
 tema = "defensa"
-texto = "¿Qué debería hacer España con su gasto en defensa?"
-contexto = "Más gasto supone reforzar equipos y personal, pero tiene un coste presupuestario que podría destinarse a otras políticas."
-propuestas = ["pp-defensa-2", "psoe-defensa-1", "vox-defensa-1", "erc-defensa-1", "erc-defensa-3", "bng-defensa-2", "sumar-defensa-2"]
+texto = "¿Qué debería hacer España con su gasto en defensa en los próximos años?"
+contexto = "Los aliados de la OTAN han planteado un objetivo de gasto militar de hasta el 5 % del PIB. Cambiar el gasto en defensa afecta tanto a la capacidad militar como a los recursos disponibles para otras políticas públicas."
+propuestas = ["vox-defensa-1", "pp-defensa-2", "psoe-defensa-1", "psoe-defensa-3", "psoe-defensa-2", "podemos-defensa-2", "podemos-defensa-3", "frente-amplio-defensa-1", "bng-defensa-2", "bildu-defensa-2"]
 
 [[respuestas]]
-id = "reducir-mucho"
-texto = "Reducirlo de forma notable y destinar ese dinero a otras políticas."
+id = "aumentar"
+texto = "Aumentarlo con más personal, mejores retribuciones y más material, aunque queden menos recursos para otras políticas."
 
 [[respuestas]]
-id = "mantener"
-texto = "Mantenerlo en el nivel actual sin nuevos compromisos de aumento."
+id = "modernizar"
+texto = "Mantenerlo por debajo del 5 % del PIB y centrarlo en modernizar las Fuerzas Armadas y coordinar el gasto con la UE."
 
 [[respuestas]]
-id = "cumplir-2"
-texto = "Aumentarlo hasta cumplir el compromiso internacional del 2 % del PIB."
-
-[[respuestas]]
-id = "aumentar-mas"
-texto = "Aumentarlo de forma amplia para reforzar al máximo las Fuerzas Armadas."
+id = "reducir"
+texto = "Reducirlo, revirtiendo el aumento reciente y rechazando el 5 %, para destinar más recursos a otras políticas."

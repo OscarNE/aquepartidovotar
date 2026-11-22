@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: El PSOE propone acelerar el despliegue con zonas de aceleración renovable; Podemos plantea consulta vecinal y un 30 % de participaciones locales, y el BNG recuperar la participación ciudadana; ERC condiciona las líneas de evacuación al informe favorable de biodiversidad y el BNG pide recuperar garantías ambientales; Vox quiere impedir macroplantas en suelo agrícola y natural y el BNG declarar el litoral gallego no apto para eólica marina.
+
+id = "medio_ambiente-renovables-territorio"
+tema = "medio_ambiente"
+texto = "¿Qué criterio debería prevalecer a la hora de decidir dónde y cómo se instalan grandes plantas solares y eólicas?"
+contexto = "La instalación de grandes plantas solares y eólicas implica decidir entre ritmo de despliegue, intereses locales, protección ambiental y usos del suelo o del litoral. Los partidos priorizan criterios distintos."
+propuestas = ["psoe-medio_ambiente-1", "podemos-medio_ambiente-7", "bng-medio_ambiente-3", "erc-medio_ambiente-9", "vox-medio_ambiente-6", "bng-medio_ambiente-1"]
+
+[[respuestas]]
+id = "acelerar-zonas"
+texto = "La rapidez del despliegue: designar zonas preferentes donde se tramiten con agilidad"
+
+[[respuestas]]
+id = "participacion-local"
+texto = "La voz local: consulta a los vecinos y reserva de parte de la propiedad para ellos"
+
+[[respuestas]]
+id = "garantias-ambientales"
+texto = "El control ambiental: evaluación previa e informe favorable de los organismos de biodiversidad"
+
+[[respuestas]]
+id = "vetar-ubicaciones"
+texto = "La exclusión de ubicaciones: prohibir las grandes plantas en suelo agrícola, natural o litoral"

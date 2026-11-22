@@ -1,0 +1,1567 @@
+pregunta,respuesta,partido,valor,confianza,pruebas,nota,version
+territorial-encaje-cataluna,menos-autogobierno,pp,0,estimada,programa:pp-territorial-5,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,psoe,0,estimada,programa:psoe-territorial-2,"diferencia leve (A=-1, B=0): el más cercano a 0",7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,vox,2,documentada,programa:vox-territorial-1|programa:vox-territorial-5,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,sumar,-1,estimada,programa:sumar-territorial-1|programa:sumar-territorial-6,"diferencia leve (A=-2, B=-1): el más cercano a 0",7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,erc,-2,documentada,programa:erc-territorial-10|programa:erc-territorial-6,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,junts,-2,documentada,programa:junts-territorial-5|programa:junts-territorial-9,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,bildu,-2,documentada,programa:bildu-territorial-3|programa:bildu-territorial-6,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,pnv,-2,documentada,programa:pnv-territorial-2|programa:pnv-territorial-3,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,menos-autogobierno,bng,-2,documentada,programa:bng-territorial-3|programa:bng-territorial-4|programa:bng-territorial-5,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,pp,2,documentada,programa:pp-territorial-3|programa:pp-territorial-4,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,psoe,2,documentada,programa:psoe-territorial-1|programa:psoe-territorial-2|programa:psoe-territorial-3,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,vox,-2,documentada,programa:vox-territorial-1|programa:vox-territorial-10|programa:vox-territorial-7,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,sumar,1,documentada,programa:sumar-territorial-2|programa:sumar-territorial-7,"diferencia leve (A=1, B=2): el más cercano a 0",7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,erc,-1,estimada,programa:erc-territorial-3,"árbitro (A=-1, B=1): Exige nueva financiación, pero su programa apunta a autodeterminación, no a mantener el autogobierno actual.",7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,junts,-1,estimada,programa:junts-territorial-3|programa:junts-territorial-5,"árbitro (A=-1, B=1): Pide ordinalidad y titularidad de todos los impuestos: mucho más que el marco actual.",7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,bildu,0,estimada,programa:bildu-territorial-3|programa:bildu-territorial-5|programa:bildu-territorial-6,"diferencia leve (A=0, B=1): el más cercano a 0",7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,pnv,0,estimada,programa:pnv-territorial-2|programa:pnv-territorial-6,"diferencia leve (A=0, B=1): el más cercano a 0",7d0984c6
+territorial-encaje-cataluna,marco-actual-reformado,bng,-1,estimada,programa:bng-territorial-2,"árbitro (A=-1, B=1): Propone financiación basada en concierto y bilateralidad, un modelo distinto del actual; no es mantener el marco.",7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,pp,-1,estimada,programa:pp-territorial-1,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,psoe,0,estimada,,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,vox,-2,estimada,programa:vox-territorial-1|programa:vox-territorial-3|programa:vox-territorial-7,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,sumar,2,documentada,programa:sumar-territorial-1|programa:sumar-territorial-3,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,erc,-1,estimada,programa:erc-territorial-1|programa:erc-territorial-10|programa:erc-territorial-6,"revisión final (A=1, B=-1, árbitro=-1 sin estar seguro): Pide traspasos (más autogobierno), pero su vía es un referéndum de autodeterminación, no un pacto dentro de España. Postura mixta: se aleja.",7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,junts,-1,estimada,programa:junts-territorial-2|programa:junts-territorial-5|programa:junts-territorial-9,"revisión final (A=1, B=-1, árbitro=-1 sin estar seguro): Quiere más competencias, pero su objetivo es la autodeterminación y un Estado propio, no un pacto dentro de España. Se aleja.",7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,bildu,1,estimada,programa:bildu-territorial-1|programa:bildu-territorial-2|programa:bildu-territorial-6,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,pnv,1,estimada,programa:pnv-territorial-1,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,nuevo-pacto-votado,bng,1,estimada,programa:bng-territorial-5,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,referendum-independencia,pp,-2,documentada,programa:pp-territorial-1,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,referendum-independencia,psoe,0,estimada,,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,referendum-independencia,vox,-2,documentada,programa:vox-territorial-6|programa:vox-territorial-8,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,referendum-independencia,sumar,0,estimada,programa:sumar-territorial-3,"diferencia leve (A=-1, B=0): el más cercano a 0",7d0984c6
+territorial-encaje-cataluna,referendum-independencia,erc,2,documentada,programa:erc-territorial-1,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,referendum-independencia,junts,1,estimada,programa:junts-territorial-2,"diferencia leve (A=2, B=1): el más cercano a 0",7d0984c6
+territorial-encaje-cataluna,referendum-independencia,bildu,1,estimada,programa:bildu-territorial-1,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,referendum-independencia,pnv,0,estimada,,acuerdo A/B,7d0984c6
+territorial-encaje-cataluna,referendum-independencia,bng,1,estimada,programa:bng-territorial-1|programa:bng-territorial-5,"diferencia leve (A=2, B=1): el más cercano a 0",7d0984c6
+trabajo-despido-reforma,derogar-45,pp,0,estimada,,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-45,psoe,-2,documentada,programa:psoe-trabajo-2,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-45,vox,0,estimada,programa:vox-trabajo-1,"diferencia leve (A=0, B=1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-45,sumar,0,estimada,programa:sumar-trabajo-4,"diferencia leve (A=0, B=1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-45,erc,2,documentada,programa:erc-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-45,junts,0,estimada,programa:junts-trabajo-2,"diferencia leve (A=-1, B=0): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-45,bildu,1,documentada,programa:bildu-trabajo-1,"diferencia leve (A=2, B=1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-45,pnv,0,estimada,,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-45,bng,2,documentada,programa:bng-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mantener,pp,0,estimada,programa:pp-trabajo-4|programa:pp-trabajo-6,"diferencia leve (A=0, B=-1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,mantener,psoe,2,documentada,programa:psoe-trabajo-2,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mantener,vox,-2,documentada,programa:vox-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mantener,sumar,-1,estimada,programa:sumar-trabajo-4,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mantener,erc,-2,documentada,programa:erc-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mantener,junts,-1,estimada,programa:junts-trabajo-2,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mantener,bildu,-2,estimada,programa:bildu-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mantener,pnv,0,estimada,programa:pnv-trabajo-2,"diferencia leve (A=0, B=-1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,mantener,bng,-2,documentada,programa:bng-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,reforzar-garantias,pp,0,estimada,,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,reforzar-garantias,psoe,1,estimada,programa:psoe-trabajo-2,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,reforzar-garantias,vox,0,estimada,programa:vox-trabajo-1,"diferencia leve (A=-1, B=0): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,reforzar-garantias,sumar,2,documentada,programa:sumar-trabajo-4,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,reforzar-garantias,erc,0,estimada,programa:erc-trabajo-1,"diferencia leve (A=0, B=-1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,reforzar-garantias,junts,0,estimada,,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,reforzar-garantias,bildu,0,estimada,programa:bildu-trabajo-1,"diferencia leve (A=0, B=1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,reforzar-garantias,pnv,0,estimada,,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,reforzar-garantias,bng,0,estimada,programa:bng-trabajo-1,"diferencia leve (A=0, B=-1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,mochila,pp,1,estimada,programa:pp-trabajo-3,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,psoe,-1,estimada,programa:psoe-trabajo-2,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,vox,0,estimada,,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,sumar,-1,estimada,programa:sumar-trabajo-4,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,erc,-2,estimada,programa:erc-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,junts,2,documentada,programa:junts-trabajo-2,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,bildu,-2,estimada,programa:bildu-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,pnv,0,estimada,,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,mochila,bng,-2,estimada,programa:bng-trabajo-1,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-actual,pp,0,estimada,programa:pp-trabajo-6|programa:pp-trabajo-7,"diferencia leve (A=0, B=1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-actual,psoe,-2,documentada,programa:psoe-trabajo-2,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-actual,vox,2,documentada,programa:vox-trabajo-1|programa:vox-trabajo-2|programa:vox-trabajo-3,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-actual,sumar,-1,estimada,programa:sumar-trabajo-4|programa:sumar-trabajo-9,"diferencia leve (A=-2, B=-1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-actual,erc,-1,documentada,programa:erc-trabajo-1,"árbitro (A=-1, B=1): Coincide en derogar, pero recupera indemnización de 45 días; orientación protectora, contraria a reducir cargas empresariales.",d5279ad0
+trabajo-despido-reforma,derogar-actual,junts,0,estimada,programa:junts-trabajo-6,acuerdo A/B,d5279ad0
+trabajo-despido-reforma,derogar-actual,bildu,0,estimada,programa:bildu-trabajo-1,"diferencia leve (A=-1, B=0): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-actual,pnv,0,estimada,programa:pnv-trabajo-6,"diferencia leve (A=0, B=1): el más cercano a 0",d5279ad0
+trabajo-despido-reforma,derogar-actual,bng,-1,documentada,programa:bng-trabajo-1,"árbitro (A=-1, B=1): Deroga las reformas, pero para restituir derechos y protección (45 días), opuesto al fin de reducir cargas empresariales.",d5279ad0
+memoria-ley-vigente,derogar-sin-sustituir,pp,-1,documentada,programa:pp-memoria-1,"diferencia leve (A=-1, B=-2): el más cercano a 0",dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,psoe,-2,documentada,programa:psoe-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,vox,1,documentada,programa:vox-memoria-1|programa:vox-memoria-2,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,sumar,-2,documentada,programa:sumar-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,erc,-2,documentada,programa:erc-memoria-2,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,junts,-1,estimada,programa:junts-memoria-2,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,bildu,-2,documentada,programa:bildu-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,pnv,-2,documentada,programa:pnv-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-sin-sustituir,bng,-1,estimada,programa:bng-memoria-3,"diferencia leve (A=-2, B=-1): el más cercano a 0",dee0904b
+memoria-ley-vigente,derogar-y-sustituir,pp,2,documentada,programa:pp-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-y-sustituir,psoe,-2,documentada,programa:psoe-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-y-sustituir,vox,2,documentada,programa:vox-memoria-1|programa:vox-memoria-2,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-y-sustituir,sumar,-2,documentada,programa:sumar-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-y-sustituir,erc,-2,documentada,programa:erc-memoria-2,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-y-sustituir,junts,0,estimada,programa:junts-memoria-2|programa:junts-memoria-3,"diferencia leve (A=0, B=1): el más cercano a 0",dee0904b
+memoria-ley-vigente,derogar-y-sustituir,bildu,-2,documentada,programa:bildu-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-y-sustituir,pnv,-2,documentada,programa:pnv-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,derogar-y-sustituir,bng,0,estimada,programa:bng-memoria-1|programa:bng-memoria-3,"diferencia leve (A=0, B=1): el más cercano a 0",dee0904b
+memoria-ley-vigente,mantener-y-aplicar,pp,-2,documentada,programa:pp-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,mantener-y-aplicar,psoe,2,documentada,programa:psoe-memoria-1|programa:psoe-memoria-3,acuerdo A/B,dee0904b
+memoria-ley-vigente,mantener-y-aplicar,vox,-2,documentada,programa:vox-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,mantener-y-aplicar,sumar,1,documentada,programa:sumar-memoria-1|programa:sumar-memoria-2,"diferencia leve (A=1, B=2): el más cercano a 0",dee0904b
+memoria-ley-vigente,mantener-y-aplicar,erc,2,documentada,programa:erc-memoria-2|programa:erc-memoria-3|programa:erc-memoria-5,acuerdo A/B,dee0904b
+memoria-ley-vigente,mantener-y-aplicar,junts,-1,estimada,programa:junts-memoria-2,acuerdo A/B,dee0904b
+memoria-ley-vigente,mantener-y-aplicar,bildu,0,documentada,programa:bildu-memoria-1,"diferencia leve (A=0, B=-1): el más cercano a 0",dee0904b
+memoria-ley-vigente,mantener-y-aplicar,pnv,2,documentada,programa:pnv-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,mantener-y-aplicar,bng,-1,documentada,programa:bng-memoria-3,acuerdo A/B,dee0904b
+memoria-ley-vigente,modificar-y-ampliar,pp,-2,documentada,programa:pp-memoria-1,acuerdo A/B,dee0904b
+memoria-ley-vigente,modificar-y-ampliar,psoe,0,estimada,programa:psoe-memoria-1|programa:psoe-memoria-2|programa:psoe-memoria-4|programa:psoe-memoria-5,"diferencia leve (A=0, B=1): el más cercano a 0",dee0904b
+memoria-ley-vigente,modificar-y-ampliar,vox,-2,documentada,programa:vox-memoria-1|programa:vox-memoria-3,acuerdo A/B,dee0904b
+memoria-ley-vigente,modificar-y-ampliar,sumar,1,documentada,programa:sumar-memoria-1|programa:sumar-memoria-4|programa:sumar-memoria-5,"diferencia leve (A=2, B=1): el más cercano a 0",dee0904b
+memoria-ley-vigente,modificar-y-ampliar,erc,1,estimada,programa:erc-memoria-1|programa:erc-memoria-2|programa:erc-memoria-4|programa:erc-memoria-7,acuerdo A/B,dee0904b
+memoria-ley-vigente,modificar-y-ampliar,junts,1,estimada,programa:junts-memoria-2|programa:junts-memoria-3,"diferencia leve (A=1, B=2): el más cercano a 0",dee0904b
+memoria-ley-vigente,modificar-y-ampliar,bildu,2,documentada,programa:bildu-memoria-1|programa:bildu-memoria-3,acuerdo A/B,dee0904b
+memoria-ley-vigente,modificar-y-ampliar,pnv,1,documentada,programa:pnv-memoria-2|programa:pnv-memoria-3|programa:pnv-memoria-5,acuerdo A/B,dee0904b
+memoria-ley-vigente,modificar-y-ampliar,bng,1,estimada,programa:bng-memoria-1|programa:bng-memoria-3,acuerdo A/B,dee0904b
+sanidad-cartera-copagos,ampliar-toda-poblacion,pp,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,psoe,0,documentada,programa:psoe-sanidad-8,"diferencia leve (A=0, B=1): el más cercano a 0",78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,vox,0,estimada,programa:vox-sanidad-6,"diferencia leve (A=-1, B=0): el más cercano a 0",78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,sumar,2,documentada,programa:sumar-sanidad-2,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,erc,0,estimada,programa:erc-sanidad-7,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,junts,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,bildu,2,documentada,programa:bildu-sanidad-2|programa:bildu-sanidad-4,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,pnv,0,estimada,programa:pnv-sanidad-7,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-toda-poblacion,bng,2,documentada,programa:bng-sanidad-4,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,pp,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,psoe,2,documentada,programa:psoe-sanidad-8,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,vox,0,estimada,programa:vox-sanidad-6,"diferencia leve (A=-1, B=0): el más cercano a 0",78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,sumar,1,estimada,programa:sumar-sanidad-2|programa:sumar-sanidad-6,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,erc,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,junts,0,estimada,programa:junts-sanidad-6,"diferencia leve (A=0, B=1): el más cercano a 0",78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,bildu,0,estimada,programa:bildu-sanidad-4,"diferencia leve (A=1, B=0): el más cercano a 0",78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,pnv,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,ampliar-gradual-colectivos,bng,0,estimada,programa:bng-sanidad-4,"diferencia leve (A=1, B=0): el más cercano a 0",78140f38
+sanidad-cartera-copagos,mantener-cartera,pp,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,mantener-cartera,psoe,-1,documentada,programa:psoe-sanidad-8,"diferencia leve (A=-1, B=-2): el más cercano a 0",78140f38
+sanidad-cartera-copagos,mantener-cartera,vox,0,estimada,programa:vox-sanidad-2|programa:vox-sanidad-6,"diferencia leve (A=0, B=-1): el más cercano a 0",78140f38
+sanidad-cartera-copagos,mantener-cartera,sumar,-2,documentada,programa:sumar-sanidad-2,acuerdo A/B,78140f38
+sanidad-cartera-copagos,mantener-cartera,erc,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,mantener-cartera,junts,0,estimada,programa:junts-sanidad-1,acuerdo A/B,78140f38
+sanidad-cartera-copagos,mantener-cartera,bildu,-2,documentada,programa:bildu-sanidad-4,acuerdo A/B,78140f38
+sanidad-cartera-copagos,mantener-cartera,pnv,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,mantener-cartera,bng,-2,documentada,programa:bng-sanidad-4,acuerdo A/B,78140f38
+sanidad-cartera-copagos,reducir-cartera,pp,0,estimada,,acuerdo A/B,78140f38
+sanidad-cartera-copagos,reducir-cartera,psoe,-1,estimada,programa:psoe-sanidad-6|programa:psoe-sanidad-8,"diferencia leve (A=-2, B=-1): el más cercano a 0",78140f38
+sanidad-cartera-copagos,reducir-cartera,vox,2,documentada,programa:vox-sanidad-6,acuerdo A/B,78140f38
+sanidad-cartera-copagos,reducir-cartera,sumar,-2,documentada,programa:sumar-sanidad-1|programa:sumar-sanidad-2,acuerdo A/B,78140f38
+sanidad-cartera-copagos,reducir-cartera,erc,-1,estimada,programa:erc-sanidad-7,acuerdo A/B,78140f38
+sanidad-cartera-copagos,reducir-cartera,junts,0,estimada,programa:junts-sanidad-1,"diferencia leve (A=-1, B=0): el más cercano a 0",78140f38
+sanidad-cartera-copagos,reducir-cartera,bildu,-2,estimada,programa:bildu-sanidad-1|programa:bildu-sanidad-4,acuerdo A/B,78140f38
+sanidad-cartera-copagos,reducir-cartera,pnv,-1,estimada,programa:pnv-sanidad-4|programa:pnv-sanidad-7,acuerdo A/B,78140f38
+sanidad-cartera-copagos,reducir-cartera,bng,-2,estimada,programa:bng-sanidad-1|programa:bng-sanidad-4,acuerdo A/B,78140f38
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,pp,2,documentada,programa:pp-ue_exterior-1,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,psoe,1,documentada,programa:psoe-ue_exterior-1,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,vox,0,estimada,,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,sumar,0,estimada,programa:sumar-ue_exterior-3,"revisión final (A=-1, B=1, árbitro=-1 sin estar seguro): Refuerza la ayuda humanitaria y la reconstrucción; no dice nada de armas ni sanciones. Callar no es oponerse: lo prudente es 0.",68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,erc,1,estimada,programa:erc-ue_exterior-4,"revisión final (A=1, B=-1, árbitro=1 sin estar seguro): Su solidaridad con Ucrania ante la invasión encaja en parte con mantener el apoyo; no concreta armas ni sanciones.",68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,junts,1,documentada,programa:junts-ue_exterior-7,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,bildu,0,estimada,,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,pnv,1,documentada,programa:pnv-ue_exterior-4,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,militar-y-sanciones,bng,-2,documentada,programa:bng-ue_exterior-2,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,pp,-1,documentada,programa:pp-ue_exterior-1,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,psoe,0,estimada,programa:psoe-ue_exterior-1,"diferencia leve (A=0, B=-1): el más cercano a 0",68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,vox,0,estimada,,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,sumar,2,documentada,programa:sumar-ue_exterior-3,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,erc,1,estimada,programa:erc-ue_exterior-4|programa:erc-ue_exterior-7,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,junts,0,estimada,programa:junts-ue_exterior-7,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,bildu,0,estimada,,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,pnv,0,estimada,programa:pnv-ue_exterior-4,"diferencia leve (A=1, B=0): el más cercano a 0",68a243df
+ue_exterior-ayuda-militar-ucrania,apoyo-sin-armas-nuevas,bng,1,documentada,programa:bng-ue_exterior-2,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,pp,-2,documentada,programa:pp-ue_exterior-1,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,psoe,-1,estimada,programa:psoe-ue_exterior-1,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,vox,0,estimada,,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,sumar,1,estimada,programa:sumar-ue_exterior-3,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,erc,0,estimada,programa:erc-ue_exterior-4,"revisión final (A=-1, B=1, árbitro=-1 sin estar seguro): Solo expresa solidaridad con Ucrania; no habla de dejar de enviar armas ni de negociar. El recorte del 50% en armamento es general. Prudente: 0.",68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,junts,-1,estimada,programa:junts-ue_exterior-7,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,bildu,0,estimada,,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,pnv,-1,estimada,programa:pnv-ue_exterior-4,acuerdo A/B,68a243df
+ue_exterior-ayuda-militar-ucrania,cesar-armas-negociar,bng,2,documentada,programa:bng-ue_exterior-2,acuerdo A/B,68a243df
+vivienda-control-alquileres,topes-obligatorios,pp,-2,estimada,programa:pp-vivienda-1,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,psoe,1,estimada,programa:psoe-vivienda-2,"diferencia leve (A=1, B=2): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,vox,-2,documentada,programa:vox-vivienda-8,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,sumar,2,documentada,programa:sumar-vivienda-2,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,erc,-1,estimada,programa:erc-vivienda-1,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,junts,-1,estimada,programa:junts-vivienda-3,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,bildu,1,estimada,programa:bildu-vivienda-1,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,pnv,-1,estimada,programa:pnv-vivienda-2,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-obligatorios,bng,0,estimada,,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,pp,0,estimada,programa:pp-vivienda-1,"diferencia leve (A=-1, B=0): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,psoe,0,estimada,programa:psoe-vivienda-2,"revisión final (A=1, B=-1, árbitro=0 sin estar seguro): Apoya contener precios con la Ley de Vivienda, pero el pack no dice quién decide los topes; ambiguo, valor prudente 0.",d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,vox,-2,documentada,programa:vox-vivienda-8,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,sumar,-1,documentada,programa:sumar-vivienda-2,"diferencia leve (A=-1, B=-2): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,erc,2,documentada,programa:erc-vivienda-1,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,junts,1,estimada,programa:junts-vivienda-3,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,bildu,0,estimada,programa:bildu-vivienda-1,"diferencia leve (A=1, B=0): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,pnv,1,estimada,programa:pnv-vivienda-2,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,topes-autonomicos,bng,0,estimada,,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,pp,0,estimada,programa:pp-vivienda-9,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,psoe,0,estimada,programa:psoe-vivienda-2,"diferencia leve (A=0, B=-1): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,vox,0,documentada,programa:vox-vivienda-10,"diferencia leve (A=0, B=1): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,sumar,-1,estimada,programa:sumar-vivienda-2,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,erc,0,estimada,programa:erc-vivienda-5,"diferencia leve (A=0, B=1): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,junts,2,documentada,programa:junts-vivienda-7,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,bildu,0,estimada,programa:bildu-vivienda-1,"diferencia leve (A=0, B=-1): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,pnv,0,estimada,programa:pnv-vivienda-4,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,incentivos-fiscales,bng,0,estimada,programa:bng-vivienda-5,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,pp,1,documentada,programa:pp-vivienda-3,"diferencia leve (A=2, B=1): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,psoe,1,documentada,programa:psoe-vivienda-1|programa:psoe-vivienda-4,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,vox,0,estimada,programa:vox-vivienda-4,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,sumar,1,documentada,programa:sumar-vivienda-1|programa:sumar-vivienda-7,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,erc,1,documentada,programa:erc-vivienda-3|programa:erc-vivienda-4,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,junts,1,documentada,programa:junts-vivienda-1|programa:junts-vivienda-2,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,bildu,0,estimada,programa:bildu-vivienda-1,"diferencia leve (A=0, B=-1): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,pnv,1,documentada,programa:pnv-vivienda-1,"diferencia leve (A=2, B=1): el más cercano a 0",d0e6b00e
+vivienda-control-alquileres,mas-oferta-publica,bng,2,documentada,programa:bng-vivienda-1|programa:bng-vivienda-2|programa:bng-vivienda-3|programa:bng-vivienda-6,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,pp,1,estimada,programa:pp-vivienda-1,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,psoe,-2,documentada,programa:psoe-vivienda-2,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,vox,2,documentada,programa:vox-vivienda-7|programa:vox-vivienda-8,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,sumar,-2,documentada,programa:sumar-vivienda-2,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,erc,-2,documentada,programa:erc-vivienda-1,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,junts,-1,estimada,programa:junts-vivienda-7,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,bildu,-2,documentada,programa:bildu-vivienda-1,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,pnv,-1,estimada,programa:pnv-vivienda-4,acuerdo A/B,d0e6b00e
+vivienda-control-alquileres,mercado-libre,bng,0,estimada,programa:bng-vivienda-1,"diferencia leve (A=-1, B=0): el más cercano a 0",d0e6b00e
+igualdad-ley-violencia-genero,mantener-actualizar,pp,2,documentada,programa:pp-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,psoe,2,documentada,programa:psoe-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,vox,-2,documentada,programa:vox-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,sumar,1,documentada,programa:sumar-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,erc,1,estimada,programa:erc-igualdad-1,"revisión final (A=1, B=-1, árbitro=0 sin estar seguro): Conserva la LO 1/2004 y propone ampliarla, pero no menciona el Pacto de Estado: coincide solo en parte.",e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,junts,0,estimada,programa:junts-igualdad-1|programa:junts-igualdad-2,"diferencia leve (A=0, B=1): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,bildu,0,estimada,programa:bildu-igualdad-2,"diferencia leve (A=0, B=1): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,pnv,2,documentada,programa:pnv-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,mantener-actualizar,bng,0,estimada,programa:bng-igualdad-3|programa:bng-igualdad-4,"diferencia leve (A=0, B=1): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,pp,0,estimada,programa:pp-igualdad-2|programa:pp-igualdad-5,"diferencia leve (A=0, B=1): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,psoe,0,estimada,programa:psoe-igualdad-4|programa:psoe-igualdad-5,"diferencia leve (A=1, B=0): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,vox,-2,documentada,programa:vox-igualdad-1|programa:vox-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,sumar,2,documentada,programa:sumar-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,erc,2,documentada,programa:erc-igualdad-1|programa:erc-igualdad-2,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,junts,0,estimada,programa:junts-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,bildu,0,estimada,programa:bildu-igualdad-2,"diferencia leve (A=1, B=0): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,pnv,1,estimada,programa:pnv-igualdad-6|programa:pnv-igualdad-7,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,ampliar-todas-formas,bng,1,documentada,programa:bng-igualdad-1|programa:bng-igualdad-2|programa:bng-igualdad-3,"diferencia leve (A=2, B=1): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,pp,-2,estimada,programa:pp-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,psoe,-2,estimada,programa:psoe-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,vox,2,documentada,programa:vox-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,sumar,-2,estimada,programa:sumar-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,erc,-2,estimada,programa:erc-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,junts,0,estimada,programa:junts-igualdad-1,"diferencia leve (A=0, B=-1): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,bildu,-1,estimada,programa:bildu-igualdad-2,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,pnv,-2,estimada,programa:pnv-igualdad-1,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-norma-general,bng,-2,estimada,programa:bng-igualdad-1|programa:bng-igualdad-3,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,pp,-2,estimada,programa:pp-igualdad-1|programa:pp-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,psoe,-2,estimada,programa:psoe-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,vox,0,documentada,programa:vox-igualdad-1,"diferencia leve (A=0, B=1): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,sumar,-2,estimada,programa:sumar-igualdad-4,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,erc,-2,estimada,programa:erc-igualdad-1|programa:erc-igualdad-2,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,junts,-1,estimada,programa:junts-igualdad-1|programa:junts-igualdad-2,"revisión final (A=0, B=-2, árbitro=-1 sin estar seguro): No habla de derogar, pero pide normas procesales específicas para la violencia machista, lo contrario de aplicar solo el Código Penal general.",e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,bildu,-1,estimada,programa:bildu-igualdad-2,"diferencia leve (A=-1, B=-2): el más cercano a 0",e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,pnv,-2,estimada,programa:pnv-igualdad-1|programa:pnv-igualdad-7,acuerdo A/B,e0d8e55e
+igualdad-ley-violencia-genero,derogar-sin-sustituto,bng,-2,estimada,programa:bng-igualdad-1|programa:bng-igualdad-3,acuerdo A/B,e0d8e55e
+inmigracion-irregulares-situacion,regularizar-todas,pp,0,estimada,programa:pp-inmigracion-1,"diferencia leve (A=-1, B=0): el más cercano a 0",3f524001
+inmigracion-irregulares-situacion,regularizar-todas,psoe,0,estimada,programa:psoe-inmigracion-2,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-todas,vox,-2,documentada,programa:vox-inmigracion-2|programa:vox-inmigracion-3,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-todas,sumar,2,documentada,programa:sumar-inmigracion-1,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-todas,erc,2,documentada,programa:erc-inmigracion-2,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-todas,junts,0,estimada,programa:junts-inmigracion-1,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-todas,bildu,1,estimada,programa:bildu-inmigracion-1,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-todas,pnv,0,estimada,programa:pnv-inmigracion-6,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-todas,bng,2,documentada,programa:bng-inmigracion-1,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,pp,0,estimada,,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,psoe,0,estimada,programa:psoe-inmigracion-2,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,vox,-1,estimada,programa:vox-inmigracion-3,"diferencia leve (A=-2, B=-1): el más cercano a 0",3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,sumar,1,documentada,programa:sumar-inmigracion-1,"árbitro (A=1, B=-1): Regularización permanente más amplia que incluye a quienes tienen contrato; coincide en parte.",3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,erc,1,documentada,programa:erc-inmigracion-2,"árbitro (A=1, B=-1): Regularización de todas las personas irregulares incluye a quienes tienen contrato; coincide en parte.",3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,junts,0,estimada,programa:junts-inmigracion-1,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,bildu,0,estimada,programa:bildu-inmigracion-1,"diferencia leve (A=0, B=-1): el más cercano a 0",3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,pnv,2,documentada,programa:pnv-inmigracion-6,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,regularizar-contrato,bng,1,estimada,programa:bng-inmigracion-1,"revisión final (A=1, B=-1, árbitro=1 sin estar seguro): Propone facilitar la regularización en general, lo que incluiría a quienes tienen contrato; no menciona ese criterio concreto. Coincidencia parcial deducida.",3f524001
+inmigracion-irregulares-situacion,retornos-delitos,pp,2,documentada,programa:pp-inmigracion-1,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,retornos-delitos,psoe,0,estimada,programa:psoe-inmigracion-1,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,retornos-delitos,vox,1,documentada,programa:vox-inmigracion-2,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,retornos-delitos,sumar,-1,estimada,programa:sumar-inmigracion-2|programa:sumar-inmigracion-3,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,retornos-delitos,erc,-1,estimada,programa:erc-inmigracion-1|programa:erc-inmigracion-3|programa:erc-inmigracion-4|programa:erc-inmigracion-9,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,retornos-delitos,junts,0,estimada,programa:junts-inmigracion-2,"diferencia leve (A=0, B=-1): el más cercano a 0",3f524001
+inmigracion-irregulares-situacion,retornos-delitos,bildu,-1,estimada,programa:bildu-inmigracion-1|programa:bildu-inmigracion-3,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,retornos-delitos,pnv,0,estimada,programa:pnv-inmigracion-3,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,retornos-delitos,bng,-1,documentada,programa:bng-inmigracion-2|programa:bng-inmigracion-4,"diferencia leve (A=-1, B=-2): el más cercano a 0",3f524001
+inmigracion-irregulares-situacion,expulsar-todas,pp,0,estimada,programa:pp-inmigracion-1,"diferencia leve (A=0, B=1): el más cercano a 0",3f524001
+inmigracion-irregulares-situacion,expulsar-todas,psoe,-1,estimada,programa:psoe-inmigracion-1|programa:psoe-inmigracion-2|programa:psoe-inmigracion-4,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,expulsar-todas,vox,2,documentada,programa:vox-inmigracion-2|programa:vox-inmigracion-3,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,expulsar-todas,sumar,-2,documentada,programa:sumar-inmigracion-1|programa:sumar-inmigracion-2,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,expulsar-todas,erc,-2,documentada,programa:erc-inmigracion-2|programa:erc-inmigracion-3|programa:erc-inmigracion-4,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,expulsar-todas,junts,-1,estimada,programa:junts-inmigracion-1|programa:junts-inmigracion-3,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,expulsar-todas,bildu,-2,estimada,programa:bildu-inmigracion-1|programa:bildu-inmigracion-2|programa:bildu-inmigracion-3,acuerdo A/B,3f524001
+inmigracion-irregulares-situacion,expulsar-todas,pnv,-1,estimada,programa:pnv-inmigracion-4|programa:pnv-inmigracion-6,"diferencia leve (A=-2, B=-1): el más cercano a 0",3f524001
+inmigracion-irregulares-situacion,expulsar-todas,bng,-2,documentada,programa:bng-inmigracion-1|programa:bng-inmigracion-2,acuerdo A/B,3f524001
+bioetica-aborto-regimen,derogar-prohibir,pp,0,estimada,programa:pp-bioetica-1,"diferencia leve (A=-1, B=0): el más cercano a 0",ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,psoe,-2,documentada,programa:psoe-bioetica-1|programa:psoe-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,vox,2,documentada,programa:vox-bioetica-1|programa:vox-bioetica-3,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,sumar,-2,documentada,programa:sumar-bioetica-1,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,erc,-2,documentada,programa:erc-bioetica-1|programa:erc-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,junts,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,bildu,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,pnv,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,derogar-prohibir,bng,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,pp,2,documentada,programa:pp-bioetica-1,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,psoe,-1,estimada,programa:psoe-bioetica-1|programa:psoe-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,vox,-1,estimada,programa:vox-bioetica-1|programa:vox-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,sumar,-1,estimada,programa:sumar-bioetica-1,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,erc,-1,estimada,programa:erc-bioetica-1|programa:erc-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,junts,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,bildu,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,pnv,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,limitar-condiciones,bng,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,pp,-1,estimada,programa:pp-bioetica-1|programa:pp-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,psoe,2,documentada,programa:psoe-bioetica-1|programa:psoe-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,vox,-2,documentada,programa:vox-bioetica-1,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,sumar,2,documentada,programa:sumar-bioetica-1,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,erc,2,documentada,programa:erc-bioetica-1|programa:erc-bioetica-2,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,junts,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,bildu,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,pnv,0,estimada,,acuerdo A/B,ed66cbf2
+bioetica-aborto-regimen,ampliar-garantias,bng,0,estimada,,acuerdo A/B,ed66cbf2
+defensa-gasto-militar,reducir-mucho,pp,-2,documentada,programa:pp-defensa-2|programa:pp-defensa-3,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,psoe,-2,documentada,programa:psoe-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,vox,-2,documentada,programa:vox-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,sumar,1,estimada,programa:sumar-defensa-2|programa:sumar-defensa-9,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,erc,2,documentada,programa:erc-defensa-1|programa:erc-defensa-3,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,junts,0,estimada,programa:junts-defensa-2,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,bildu,0,estimada,,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,pnv,0,estimada,programa:pnv-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,reducir-mucho,bng,2,documentada,programa:bng-defensa-1|programa:bng-defensa-2,acuerdo A/B,3d879c5e
+defensa-gasto-militar,mantener,pp,-1,documentada,programa:pp-defensa-2,acuerdo A/B,3d879c5e
+defensa-gasto-militar,mantener,psoe,-1,documentada,programa:psoe-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,mantener,vox,-1,documentada,programa:vox-defensa-1,"diferencia leve (A=-2, B=-1): el más cercano a 0",3d879c5e
+defensa-gasto-militar,mantener,sumar,0,estimada,programa:sumar-defensa-2,"diferencia leve (A=0, B=-1): el más cercano a 0",3d879c5e
+defensa-gasto-militar,mantener,erc,-1,documentada,programa:erc-defensa-1|programa:erc-defensa-3,"diferencia leve (A=-1, B=-2): el más cercano a 0",3d879c5e
+defensa-gasto-militar,mantener,junts,0,estimada,programa:junts-defensa-2,acuerdo A/B,3d879c5e
+defensa-gasto-militar,mantener,bildu,0,estimada,,acuerdo A/B,3d879c5e
+defensa-gasto-militar,mantener,pnv,0,estimada,programa:pnv-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,mantener,bng,0,documentada,programa:bng-defensa-2,"diferencia leve (A=0, B=-1): el más cercano a 0",3d879c5e
+defensa-gasto-militar,cumplir-2,pp,2,documentada,programa:pp-defensa-2,acuerdo A/B,3d879c5e
+defensa-gasto-militar,cumplir-2,psoe,2,documentada,programa:psoe-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,cumplir-2,vox,1,documentada,programa:vox-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,cumplir-2,sumar,-1,estimada,programa:sumar-defensa-5|programa:sumar-defensa-9,acuerdo A/B,3d879c5e
+defensa-gasto-militar,cumplir-2,erc,-2,documentada,programa:erc-defensa-1|programa:erc-defensa-3,acuerdo A/B,3d879c5e
+defensa-gasto-militar,cumplir-2,junts,0,estimada,programa:junts-defensa-4,"diferencia leve (A=1, B=0): el más cercano a 0",3d879c5e
+defensa-gasto-militar,cumplir-2,bildu,0,estimada,,acuerdo A/B,3d879c5e
+defensa-gasto-militar,cumplir-2,pnv,0,estimada,programa:pnv-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,cumplir-2,bng,-2,documentada,programa:bng-defensa-2,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,pp,1,documentada,programa:pp-defensa-2|programa:pp-defensa-3,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,psoe,0,estimada,programa:psoe-defensa-1,"diferencia leve (A=0, B=1): el más cercano a 0",3d879c5e
+defensa-gasto-militar,aumentar-mas,vox,2,documentada,programa:vox-defensa-1|programa:vox-defensa-2,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,sumar,-2,estimada,programa:sumar-defensa-1|programa:sumar-defensa-2|programa:sumar-defensa-5,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,erc,-2,documentada,programa:erc-defensa-1|programa:erc-defensa-3,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,junts,0,estimada,programa:junts-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,bildu,0,estimada,,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,pnv,0,estimada,programa:pnv-defensa-1,acuerdo A/B,3d879c5e
+defensa-gasto-militar,aumentar-mas,bng,-2,documentada,programa:bng-defensa-1|programa:bng-defensa-2,acuerdo A/B,3d879c5e
+seguridad_justicia-prision-permanente,suprimir,pp,-2,documentada,programa:pp-seguridad_justicia-4,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,psoe,0,estimada,,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,vox,-1,estimada,programa:vox-seguridad_justicia-8,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,sumar,2,documentada,programa:sumar-seguridad_justicia-1,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,erc,2,documentada,programa:erc-seguridad_justicia-3,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,junts,2,documentada,programa:junts-seguridad_justicia-12,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,bildu,0,estimada,,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,pnv,2,documentada,programa:pnv-seguridad_justicia-2,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,suprimir,bng,2,documentada,programa:bng-seguridad_justicia-2,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,pp,1,documentada,programa:pp-seguridad_justicia-4,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,psoe,0,estimada,,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,vox,0,estimada,programa:vox-seguridad_justicia-8,"diferencia leve (A=1, B=0): el más cercano a 0",bd7de462
+seguridad_justicia-prision-permanente,mantener,sumar,-2,documentada,programa:sumar-seguridad_justicia-1,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,erc,-2,documentada,programa:erc-seguridad_justicia-3,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,junts,-2,documentada,programa:junts-seguridad_justicia-12,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,bildu,0,estimada,,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,pnv,-2,documentada,programa:pnv-seguridad_justicia-2,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,mantener,bng,-2,documentada,programa:bng-seguridad_justicia-2,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,pp,2,documentada,programa:pp-seguridad_justicia-4,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,psoe,0,estimada,,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,vox,1,estimada,programa:vox-seguridad_justicia-8,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,sumar,-2,documentada,programa:sumar-seguridad_justicia-1,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,erc,-2,documentada,programa:erc-seguridad_justicia-3,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,junts,-2,documentada,programa:junts-seguridad_justicia-12,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,bildu,0,estimada,,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,pnv,-2,documentada,programa:pnv-seguridad_justicia-2,acuerdo A/B,bd7de462
+seguridad_justicia-prision-permanente,ampliar,bng,-2,documentada,programa:bng-seguridad_justicia-2,acuerdo A/B,bd7de462
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,pp,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,psoe,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,vox,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,sumar,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,erc,2,documentada,programa:erc-tecnologia_cultura-2,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,junts,2,documentada,programa:junts-tecnologia_cultura-9,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,bildu,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,pnv,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,iva-reducido,bng,2,documentada,programa:bng-tecnologia_cultura-6,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,pp,2,documentada,programa:pp-tecnologia_cultura-5,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,psoe,0,estimada,programa:psoe-tecnologia_cultura-6,"diferencia leve (A=1, B=0): el más cercano a 0",018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,vox,1,documentada,programa:vox-tecnologia_cultura-8,"diferencia leve (A=2, B=1): el más cercano a 0",018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,sumar,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,erc,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,junts,1,documentada,programa:junts-tecnologia_cultura-6|programa:junts-tecnologia_cultura-7,"diferencia leve (A=1, B=2): el más cercano a 0",018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,bildu,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,pnv,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,incentivos-privados,bng,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,pp,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,psoe,1,estimada,programa:psoe-tecnologia_cultura-10|programa:psoe-tecnologia_cultura-5,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,vox,0,estimada,programa:vox-tecnologia_cultura-3|programa:vox-tecnologia_cultura-7|programa:vox-tecnologia_cultura-8,"revisión final (A=-1, B=1, árbitro=0 sin estar seguro): Señales mixtas: plan público de patrimonio (gasto), pero prohíbe ayudas directas a medios y prefiere vías fiscales y mecenazgo. Valor prudente.",018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,sumar,2,documentada,programa:sumar-tecnologia_cultura-5|programa:sumar-tecnologia_cultura-6,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,erc,1,estimada,programa:erc-tecnologia_cultura-10,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,junts,1,estimada,programa:junts-tecnologia_cultura-7|programa:junts-tecnologia_cultura-8,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,bildu,0,estimada,,acuerdo A/B,018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,pnv,1,documentada,programa:pnv-tecnologia_cultura-3,"diferencia leve (A=1, B=2): el más cercano a 0",018dde98
+tecnologia_cultura-apoyo-fiscal-cultura,gasto-directo,bng,1,estimada,programa:bng-tecnologia_cultura-7,acuerdo A/B,018dde98
+economia-impuesto-grandes-fortunas,suprimir,pp,2,documentada,programa:pp-economia-2,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,suprimir,psoe,-2,documentada,programa:psoe-economia-3,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,suprimir,vox,1,estimada,programa:vox-economia-3,"diferencia leve (A=2, B=1): el más cercano a 0",1330feee
+economia-impuesto-grandes-fortunas,suprimir,sumar,-2,documentada,programa:sumar-economia-1,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,suprimir,erc,-1,estimada,programa:erc-economia-1,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,suprimir,junts,0,estimada,,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,suprimir,bildu,-2,documentada,programa:bildu-economia-1,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,suprimir,pnv,0,estimada,programa:pnv-economia-2,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,suprimir,bng,-2,documentada,programa:bng-economia-5,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,pp,-1,documentada,programa:pp-economia-2,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,psoe,2,documentada,programa:psoe-economia-3,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,vox,-1,estimada,programa:vox-economia-3,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,sumar,-1,documentada,programa:sumar-economia-1,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,erc,0,estimada,programa:erc-economia-1,"diferencia leve (A=0, B=-1): el más cercano a 0",1330feee
+economia-impuesto-grandes-fortunas,temporal,junts,0,estimada,,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,bildu,-1,documentada,programa:bildu-economia-1,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,pnv,0,estimada,programa:pnv-economia-2,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,temporal,bng,-1,documentada,programa:bng-economia-5,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,pp,-2,documentada,programa:pp-economia-2,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,psoe,0,estimada,programa:psoe-economia-3,"diferencia leve (A=0, B=-1): el más cercano a 0",1330feee
+economia-impuesto-grandes-fortunas,permanente,vox,-2,estimada,programa:vox-economia-3,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,sumar,2,documentada,programa:sumar-economia-1,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,erc,1,estimada,programa:erc-economia-1|programa:erc-economia-3,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,junts,0,estimada,,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,bildu,2,documentada,programa:bildu-economia-1,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,pnv,0,estimada,programa:pnv-economia-2,acuerdo A/B,1330feee
+economia-impuesto-grandes-fortunas,permanente,bng,2,documentada,programa:bng-economia-5,acuerdo A/B,1330feee
+educacion-competencias-curriculo,estado-todo,pp,0,estimada,programa:pp-educacion-4|programa:pp-educacion-5,"árbitro (A=-1, B=1): Estándares y EBAU comunes coinciden en parte, pero no propone recuperar competencias ni ley única; se queda en neutro.",2c09a0c6
+educacion-competencias-curriculo,estado-todo,psoe,0,estimada,programa:psoe-educacion-4,"diferencia leve (A=0, B=-1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,estado-todo,vox,2,documentada,programa:vox-educacion-1|programa:vox-educacion-2,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-todo,sumar,0,estimada,,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-todo,erc,-2,documentada,programa:erc-educacion-2,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-todo,junts,-1,estimada,programa:junts-educacion-1|programa:junts-educacion-4,"diferencia leve (A=-2, B=-1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,estado-todo,bildu,-2,documentada,programa:bildu-educacion-1,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-todo,pnv,-2,documentada,programa:pnv-educacion-1|programa:pnv-educacion-2,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-todo,bng,-2,documentada,programa:bng-educacion-5|programa:bng-educacion-6,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-comun,pp,1,documentada,programa:pp-educacion-4|programa:pp-educacion-5,"diferencia leve (A=2, B=1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,estado-comun,psoe,0,estimada,programa:psoe-educacion-4,"diferencia leve (A=0, B=-1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,estado-comun,vox,1,documentada,programa:vox-educacion-1|programa:vox-educacion-3,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-comun,sumar,0,estimada,,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-comun,erc,-2,documentada,programa:erc-educacion-2,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-comun,junts,-1,estimada,programa:junts-educacion-1|programa:junts-educacion-4,"diferencia leve (A=-2, B=-1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,estado-comun,bildu,-2,documentada,programa:bildu-educacion-1,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-comun,pnv,-2,documentada,programa:pnv-educacion-1|programa:pnv-educacion-2,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,estado-comun,bng,-2,documentada,programa:bng-educacion-6,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,pp,0,estimada,,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,psoe,0,estimada,programa:psoe-educacion-4,"diferencia leve (A=0, B=1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,vox,-1,documentada,programa:vox-educacion-2,"diferencia leve (A=-2, B=-1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,sumar,0,estimada,,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,erc,0,documentada,programa:erc-educacion-2,"diferencia leve (A=0, B=-1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,junts,0,estimada,programa:junts-educacion-1|programa:junts-educacion-4,"diferencia leve (A=0, B=1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,bildu,0,documentada,programa:bildu-educacion-1,"diferencia leve (A=0, B=1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,pnv,2,documentada,programa:pnv-educacion-1,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-adaptar,bng,0,documentada,programa:bng-educacion-6,"diferencia leve (A=0, B=1): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,pp,0,estimada,programa:pp-educacion-5,"diferencia leve (A=-1, B=0): el más cercano a 0",2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,psoe,0,estimada,,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,vox,-2,documentada,programa:vox-educacion-1|programa:vox-educacion-2|programa:vox-educacion-4,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,sumar,0,estimada,,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,erc,2,documentada,programa:erc-educacion-1|programa:erc-educacion-2,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,junts,1,estimada,programa:junts-educacion-1|programa:junts-educacion-4,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,bildu,2,documentada,programa:bildu-educacion-1,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,pnv,1,estimada,programa:pnv-educacion-1|programa:pnv-educacion-2,acuerdo A/B,2c09a0c6
+educacion-competencias-curriculo,ccaa-exclusivas,bng,2,documentada,programa:bng-educacion-5|programa:bng-educacion-6,acuerdo A/B,2c09a0c6
+medio_ambiente-gestion-agua,infraestructuras-conexion,pp,2,documentada,programa:pp-medio_ambiente-2|programa:pp-medio_ambiente-3,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,psoe,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,vox,2,documentada,programa:vox-medio_ambiente-6,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,sumar,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,erc,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,junts,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,bildu,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,pnv,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,infraestructuras-conexion,bng,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,pp,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,psoe,2,documentada,programa:psoe-medio_ambiente-5,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,vox,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,sumar,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,erc,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,junts,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,bildu,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,pnv,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,desalacion-reutilizacion,bng,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,ahorro-caudales,pp,0,estimada,,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,ahorro-caudales,psoe,0,estimada,programa:psoe-medio_ambiente-8,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,ahorro-caudales,vox,0,estimada,programa:vox-medio_ambiente-6,"diferencia leve (A=-1, B=0): el más cercano a 0",73416766
+medio_ambiente-gestion-agua,ahorro-caudales,sumar,0,estimada,programa:sumar-medio_ambiente-7,"diferencia leve (A=1, B=0): el más cercano a 0",73416766
+medio_ambiente-gestion-agua,ahorro-caudales,erc,2,documentada,programa:erc-medio_ambiente-9,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,ahorro-caudales,junts,-2,documentada,programa:junts-medio_ambiente-2,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,ahorro-caudales,bildu,1,documentada,programa:bildu-medio_ambiente-5,"diferencia leve (A=2, B=1): el más cercano a 0",73416766
+medio_ambiente-gestion-agua,ahorro-caudales,pnv,0,estimada,programa:pnv-medio_ambiente-9,acuerdo A/B,73416766
+medio_ambiente-gestion-agua,ahorro-caudales,bng,0,estimada,,acuerdo A/B,73416766
+institucional-monarquia-republica,mantener,pp,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,mantener,psoe,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,mantener,vox,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,mantener,sumar,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,mantener,erc,-1,documentada,programa:erc-institucional-1|programa:erc-institucional-2,"diferencia leve (A=-2, B=-1): el más cercano a 0",0bfbaf1c
+institucional-monarquia-republica,mantener,junts,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,mantener,bildu,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,mantener,pnv,-1,documentada,programa:pnv-institucional-3,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,mantener,bng,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,pp,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,psoe,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,vox,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,sumar,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,erc,1,documentada,programa:erc-institucional-2|programa:erc-institucional-3,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,junts,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,bildu,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,pnv,1,documentada,programa:pnv-institucional-3,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,reformar-estatuto,bng,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,pp,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,psoe,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,vox,0,estimada,programa:vox-institucional-3,"diferencia leve (A=-1, B=0): el más cercano a 0",0bfbaf1c
+institucional-monarquia-republica,referendum,sumar,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,erc,2,documentada,programa:erc-institucional-1,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,junts,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,bildu,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,pnv,0,estimada,,acuerdo A/B,0bfbaf1c
+institucional-monarquia-republica,referendum,bng,0,estimada,programa:bng-institucional-2,"diferencia leve (A=0, B=1): el más cercano a 0",0bfbaf1c
+pensiones-competencias-territorio,estatal,pp,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,estatal,psoe,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,estatal,vox,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,estatal,sumar,2,documentada,programa:sumar-pensiones-2,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,estatal,erc,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,estatal,junts,-2,documentada,programa:junts-pensiones-4,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,estatal,bildu,-2,documentada,programa:bildu-pensiones-4,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,estatal,pnv,-1,documentada,programa:pnv-pensiones-1,"diferencia leve (A=-2, B=-1): el más cercano a 0",3bfcd2bc
+pensiones-competencias-territorio,estatal,bng,-2,documentada,programa:bng-pensiones-1,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,pp,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,psoe,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,vox,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,sumar,-1,estimada,programa:sumar-pensiones-2,"diferencia leve (A=-1, B=-2): el más cercano a 0",3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,erc,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,junts,1,documentada,programa:junts-pensiones-4,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,bildu,2,documentada,programa:bildu-pensiones-4,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,pnv,2,documentada,programa:pnv-pensiones-1,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-regimen,bng,1,documentada,programa:bng-pensiones-1,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,pp,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,psoe,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,vox,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,sumar,-2,estimada,programa:sumar-pensiones-2,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,erc,0,estimada,,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,junts,2,documentada,programa:junts-pensiones-3|programa:junts-pensiones-4,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,bildu,0,estimada,programa:bildu-pensiones-4,"diferencia leve (A=0, B=1): el más cercano a 0",3bfcd2bc
+pensiones-competencias-territorio,transferir-total,pnv,-1,documentada,programa:pnv-pensiones-1,acuerdo A/B,3bfcd2bc
+pensiones-competencias-territorio,transferir-total,bng,2,documentada,programa:bng-pensiones-1,acuerdo A/B,3bfcd2bc
+social-ayuda-hijos,universal,pp,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,universal,psoe,0,estimada,programa:psoe-social-5,"diferencia leve (A=0, B=-1): el más cercano a 0",8de94042
+social-ayuda-hijos,universal,vox,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,universal,sumar,2,documentada,programa:sumar-social-2,acuerdo A/B,8de94042
+social-ayuda-hijos,universal,erc,2,documentada,programa:erc-social-5,acuerdo A/B,8de94042
+social-ayuda-hijos,universal,junts,1,documentada,programa:junts-social-3,acuerdo A/B,8de94042
+social-ayuda-hijos,universal,bildu,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,universal,pnv,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,universal,bng,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,dirigida,pp,1,estimada,programa:pp-social-5,acuerdo A/B,8de94042
+social-ayuda-hijos,dirigida,psoe,2,documentada,programa:psoe-social-5,acuerdo A/B,8de94042
+social-ayuda-hijos,dirigida,vox,0,estimada,programa:vox-social-6,acuerdo A/B,8de94042
+social-ayuda-hijos,dirigida,sumar,0,estimada,programa:sumar-social-1|programa:sumar-social-2,"diferencia leve (A=-1, B=0): el más cercano a 0",8de94042
+social-ayuda-hijos,dirigida,erc,0,estimada,programa:erc-social-5,"diferencia leve (A=-1, B=0): el más cercano a 0",8de94042
+social-ayuda-hijos,dirigida,junts,0,estimada,programa:junts-social-3,"revisión final (A=1, B=-1, árbitro=-1 sin estar seguro): Ambiguo: pide subir ya la prestación por hijo actual, pero quiere que sea universal en el futuro. Choca con el «solo», así que lo prudente es 0.",8de94042
+social-ayuda-hijos,dirigida,bildu,1,estimada,programa:bildu-social-1,acuerdo A/B,8de94042
+social-ayuda-hijos,dirigida,pnv,1,estimada,programa:pnv-social-1,acuerdo A/B,8de94042
+social-ayuda-hijos,dirigida,bng,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,pp,2,documentada,programa:pp-social-3,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,psoe,0,estimada,programa:psoe-social-4,"diferencia leve (A=0, B=1): el más cercano a 0",8de94042
+social-ayuda-hijos,servicios,vox,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,sumar,2,documentada,programa:sumar-social-9,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,erc,0,estimada,programa:erc-social-6,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,junts,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,bildu,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,pnv,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,servicios,bng,2,documentada,programa:bng-social-7,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,pp,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,psoe,2,documentada,programa:psoe-social-9,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,vox,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,sumar,2,documentada,programa:sumar-social-8,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,erc,1,documentada,programa:erc-social-9,"diferencia leve (A=2, B=1): el más cercano a 0",8de94042
+social-ayuda-hijos,permisos,junts,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,bildu,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,pnv,0,estimada,,acuerdo A/B,8de94042
+social-ayuda-hijos,permisos,bng,0,estimada,,acuerdo A/B,8de94042
+lgtbi-menores-tratamientos,prohibir,pp,0,estimada,programa:pp-lgtbi-2,"diferencia leve (A=-1, B=0): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,prohibir,psoe,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,prohibir,vox,2,documentada,programa:vox-lgtbi-1,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,prohibir,sumar,-1,estimada,programa:sumar-lgtbi-3|programa:sumar-lgtbi-5,"diferencia leve (A=-2, B=-1): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,prohibir,erc,-1,estimada,programa:erc-lgtbi-3|programa:erc-lgtbi-4,"diferencia leve (A=-2, B=-1): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,prohibir,junts,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,prohibir,bildu,0,estimada,programa:bildu-lgtbi-3,"diferencia leve (A=-1, B=0): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,prohibir,pnv,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,prohibir,bng,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,pp,1,estimada,programa:pp-lgtbi-1|programa:pp-lgtbi-2,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,psoe,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,vox,-1,documentada,programa:vox-lgtbi-1,"diferencia leve (A=-1, B=-2): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,sumar,-1,estimada,programa:sumar-lgtbi-1|programa:sumar-lgtbi-5,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,erc,0,estimada,programa:erc-lgtbi-4,"diferencia leve (A=-1, B=0): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,junts,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,bildu,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,pnv,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,legislar-limites,bng,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,pp,0,estimada,programa:pp-lgtbi-2,"diferencia leve (A=-1, B=0): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,psoe,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,vox,-2,documentada,programa:vox-lgtbi-1|programa:vox-lgtbi-2,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,sumar,1,estimada,programa:sumar-lgtbi-3,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,erc,1,documentada,programa:erc-lgtbi-3|programa:erc-lgtbi-4,"diferencia leve (A=2, B=1): el más cercano a 0",a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,junts,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,bildu,0,estimada,programa:bildu-lgtbi-3,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,pnv,0,estimada,,acuerdo A/B,a42e43e2
+lgtbi-menores-tratamientos,acceso-sanidad-publica,bng,0,estimada,,acuerdo A/B,a42e43e2
+rural-lobo,amenazadas,pp,-1,documentada,programa:pp-rural-1,"diferencia leve (A=-2, B=-1): el más cercano a 0",76d150f4
+rural-lobo,amenazadas,psoe,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,amenazadas,vox,-2,documentada,programa:vox-rural-3,acuerdo A/B,76d150f4
+rural-lobo,amenazadas,sumar,2,documentada,programa:sumar-rural-11,acuerdo A/B,76d150f4
+rural-lobo,amenazadas,erc,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,amenazadas,junts,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,amenazadas,bildu,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,amenazadas,pnv,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,amenazadas,bng,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,control-norte,pp,2,documentada,programa:pp-rural-1,acuerdo A/B,76d150f4
+rural-lobo,control-norte,psoe,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,control-norte,vox,1,estimada,programa:vox-rural-3,acuerdo A/B,76d150f4
+rural-lobo,control-norte,sumar,-2,estimada,programa:sumar-rural-11,acuerdo A/B,76d150f4
+rural-lobo,control-norte,erc,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,control-norte,junts,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,control-norte,bildu,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,control-norte,pnv,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,control-norte,bng,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,pp,0,documentada,programa:pp-rural-1,"diferencia leve (A=0, B=-1): el más cercano a 0",76d150f4
+rural-lobo,sacar-listado,psoe,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,vox,2,documentada,programa:vox-rural-3,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,sumar,-2,documentada,programa:sumar-rural-11,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,erc,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,junts,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,bildu,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,pnv,0,estimada,,acuerdo A/B,76d150f4
+rural-lobo,sacar-listado,bng,0,estimada,,acuerdo A/B,76d150f4
+territorial-autodeterminacion,referendo-pactado,pp,-2,estimada,programa:pp-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,referendo-pactado,psoe,0,estimada,,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,referendo-pactado,vox,-2,estimada,programa:vox-territorial-6|programa:vox-territorial-7|programa:vox-territorial-8,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,referendo-pactado,sumar,0,estimada,programa:sumar-territorial-1|programa:sumar-territorial-3,"diferencia leve (A=0, B=1): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,referendo-pactado,erc,2,documentada,programa:erc-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,referendo-pactado,junts,1,estimada,programa:junts-territorial-2,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,referendo-pactado,bildu,2,documentada,programa:bildu-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,referendo-pactado,pnv,0,estimada,programa:pnv-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,referendo-pactado,bng,2,documentada,programa:bng-territorial-1|programa:bng-territorial-5,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,votar-pacto,pp,0,estimada,programa:pp-territorial-1,"diferencia leve (A=-1, B=0): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,votar-pacto,psoe,0,estimada,,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,votar-pacto,vox,-2,documentada,programa:vox-territorial-6|programa:vox-territorial-7,"árbitro (A=-2, B=0): Reintroduce el delito de referéndum ilegal y suspendería la autonomía a quien atente contra la unidad; rechaza cualquier votación de este tipo.",f9bacce1
+territorial-autodeterminacion,votar-pacto,sumar,2,documentada,programa:sumar-territorial-3,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,votar-pacto,erc,0,estimada,programa:erc-territorial-1,"diferencia leve (A=0, B=-1): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,votar-pacto,junts,0,estimada,programa:junts-territorial-1|programa:junts-territorial-2,"diferencia leve (A=0, B=-1): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,votar-pacto,bildu,1,documentada,programa:bildu-territorial-2,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,votar-pacto,pnv,1,estimada,programa:pnv-territorial-1|programa:pnv-territorial-4,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,votar-pacto,bng,0,estimada,programa:bng-territorial-2|programa:bng-territorial-5,"diferencia leve (A=0, B=1): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,pp,1,estimada,programa:pp-territorial-1|programa:pp-territorial-3,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,psoe,0,estimada,programa:psoe-territorial-2|programa:psoe-territorial-3,"diferencia leve (A=0, B=1): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,vox,0,estimada,programa:vox-territorial-6|programa:vox-territorial-7,"diferencia leve (A=0, B=1): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,sumar,-1,documentada,programa:sumar-territorial-3,"diferencia leve (A=-1, B=-2): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,erc,-2,documentada,programa:erc-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,junts,-2,estimada,programa:junts-territorial-2,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,bildu,-2,documentada,programa:bildu-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,pnv,0,estimada,programa:pnv-territorial-1|programa:pnv-territorial-2,"diferencia leve (A=0, B=1): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,sin-referendo-dialogo,bng,-2,documentada,programa:bng-territorial-1|programa:bng-territorial-5,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,pp,2,documentada,programa:pp-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,psoe,0,estimada,,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,vox,2,documentada,programa:vox-territorial-6,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,sumar,-2,estimada,programa:sumar-territorial-3,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,erc,-2,estimada,programa:erc-territorial-1|programa:erc-territorial-2,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,junts,-2,estimada,programa:junts-territorial-1|programa:junts-territorial-2,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,bildu,-2,estimada,programa:bildu-territorial-1,acuerdo A/B,f9bacce1
+territorial-autodeterminacion,tipificar-consultas,pnv,0,estimada,programa:pnv-territorial-1,"diferencia leve (A=-1, B=0): el más cercano a 0",f9bacce1
+territorial-autodeterminacion,tipificar-consultas,bng,-2,estimada,programa:bng-territorial-5,acuerdo A/B,f9bacce1
+sanidad-competencias,recentralizar,pp,-1,estimada,programa:pp-sanidad-4,acuerdo A/B,9caac63e
+sanidad-competencias,recentralizar,psoe,0,estimada,programa:psoe-sanidad-3,"árbitro (A=-1, B=1): El pack del PSOE no propone devolver competencias al Estado; solo una Agencia estatal y garantías comunes. Sin postura clara sobre recentralizar.",9caac63e
+sanidad-competencias,recentralizar,vox,2,documentada,programa:vox-sanidad-1|programa:vox-sanidad-2,acuerdo A/B,9caac63e
+sanidad-competencias,recentralizar,sumar,0,estimada,,acuerdo A/B,9caac63e
+sanidad-competencias,recentralizar,erc,-2,documentada,programa:erc-sanidad-5,acuerdo A/B,9caac63e
+sanidad-competencias,recentralizar,junts,-2,documentada,programa:junts-sanidad-3,acuerdo A/B,9caac63e
+sanidad-competencias,recentralizar,bildu,0,estimada,,acuerdo A/B,9caac63e
+sanidad-competencias,recentralizar,pnv,-2,documentada,programa:pnv-sanidad-1,acuerdo A/B,9caac63e
+sanidad-competencias,recentralizar,bng,-1,estimada,programa:bng-sanidad-5,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,pp,1,estimada,programa:pp-sanidad-1|programa:pp-sanidad-3|programa:pp-sanidad-4,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,psoe,0,estimada,programa:psoe-sanidad-1|programa:psoe-sanidad-3,"diferencia leve (A=1, B=0): el más cercano a 0",9caac63e
+sanidad-competencias,mantener,vox,-2,documentada,programa:vox-sanidad-1,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,sumar,0,estimada,,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,erc,-1,documentada,programa:erc-sanidad-5,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,junts,-1,documentada,programa:junts-sanidad-3,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,bildu,0,estimada,,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,pnv,-1,documentada,programa:pnv-sanidad-1,acuerdo A/B,9caac63e
+sanidad-competencias,mantener,bng,0,estimada,programa:bng-sanidad-5,"diferencia leve (A=0, B=-1): el más cercano a 0",9caac63e
+sanidad-competencias,mas-autonomia,pp,0,estimada,programa:pp-sanidad-4,"diferencia leve (A=0, B=1): el más cercano a 0",9caac63e
+sanidad-competencias,mas-autonomia,psoe,0,estimada,programa:psoe-sanidad-3,"diferencia leve (A=0, B=-1): el más cercano a 0",9caac63e
+sanidad-competencias,mas-autonomia,vox,-2,documentada,programa:vox-sanidad-1,acuerdo A/B,9caac63e
+sanidad-competencias,mas-autonomia,sumar,0,estimada,,acuerdo A/B,9caac63e
+sanidad-competencias,mas-autonomia,erc,2,documentada,programa:erc-sanidad-5,acuerdo A/B,9caac63e
+sanidad-competencias,mas-autonomia,junts,2,documentada,programa:junts-sanidad-3,acuerdo A/B,9caac63e
+sanidad-competencias,mas-autonomia,bildu,0,estimada,,acuerdo A/B,9caac63e
+sanidad-competencias,mas-autonomia,pnv,2,documentada,programa:pnv-sanidad-1,acuerdo A/B,9caac63e
+sanidad-competencias,mas-autonomia,bng,1,documentada,programa:bng-sanidad-5,acuerdo A/B,9caac63e
+vivienda-ayudas-compra,ayudas-jovenes,pp,2,documentada,programa:pp-vivienda-2,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,psoe,2,documentada,programa:psoe-vivienda-5|programa:psoe-vivienda-6,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,vox,0,estimada,,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,sumar,0,estimada,programa:sumar-vivienda-4,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,erc,0,estimada,,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,junts,2,documentada,programa:junts-vivienda-8,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,bildu,0,estimada,,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,pnv,0,estimada,,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,ayudas-jovenes,bng,1,documentada,programa:bng-vivienda-7,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,pp,1,documentada,programa:pp-vivienda-9,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,psoe,0,estimada,programa:psoe-vivienda-6,"diferencia leve (A=0, B=1): el más cercano a 0",f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,vox,2,documentada,programa:vox-vivienda-11|programa:vox-vivienda-5|programa:vox-vivienda-6,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,sumar,0,estimada,programa:sumar-vivienda-1|programa:sumar-vivienda-10,"diferencia leve (A=-1, B=0): el más cercano a 0",f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,erc,0,estimada,programa:erc-vivienda-5,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,junts,0,estimada,programa:junts-vivienda-7,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,bildu,0,estimada,,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,pnv,0,estimada,,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,rebaja-impuestos,bng,0,estimada,programa:bng-vivienda-5,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,pp,0,documentada,programa:pp-vivienda-2|programa:pp-vivienda-3,"diferencia leve (A=0, B=1): el más cercano a 0",f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,psoe,2,documentada,programa:psoe-vivienda-1|programa:psoe-vivienda-4,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,vox,-1,estimada,programa:vox-vivienda-10|programa:vox-vivienda-11|programa:vox-vivienda-5|programa:vox-vivienda-7|programa:vox-vivienda-8,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,sumar,2,documentada,programa:sumar-vivienda-1|programa:sumar-vivienda-7|programa:sumar-vivienda-8,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,erc,1,documentada,programa:erc-vivienda-3|programa:erc-vivienda-4,"diferencia leve (A=1, B=2): el más cercano a 0",f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,junts,1,documentada,programa:junts-vivienda-1|programa:junts-vivienda-2,"diferencia leve (A=1, B=2): el más cercano a 0",f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,bildu,0,estimada,,acuerdo A/B,f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,pnv,1,documentada,programa:pnv-vivienda-1|programa:pnv-vivienda-3,"diferencia leve (A=1, B=2): el más cercano a 0",f38a3bc2
+vivienda-ayudas-compra,vivienda-publica,bng,2,documentada,programa:bng-vivienda-1|programa:bng-vivienda-2|programa:bng-vivienda-3,acuerdo A/B,f38a3bc2
+trabajo-jornada-laboral,reducir-por-ley,pp,0,estimada,programa:pp-trabajo-6,"diferencia leve (A=-1, B=0): el más cercano a 0",eae53cae
+trabajo-jornada-laboral,reducir-por-ley,psoe,0,estimada,programa:psoe-trabajo-5,"diferencia leve (A=-1, B=0): el más cercano a 0",eae53cae
+trabajo-jornada-laboral,reducir-por-ley,vox,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,reducir-por-ley,sumar,2,documentada,programa:sumar-trabajo-1,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,reducir-por-ley,erc,0,estimada,programa:erc-trabajo-6,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,reducir-por-ley,junts,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,reducir-por-ley,bildu,2,documentada,programa:bildu-trabajo-2,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,reducir-por-ley,pnv,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,reducir-por-ley,bng,2,documentada,programa:bng-trabajo-2,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,pp,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,psoe,2,documentada,programa:psoe-trabajo-4|programa:psoe-trabajo-5,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,vox,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,sumar,-1,estimada,programa:sumar-trabajo-1,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,erc,1,documentada,programa:erc-trabajo-6,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,junts,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,bildu,-1,estimada,programa:bildu-trabajo-2,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,pnv,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,pilotos-voluntarios,bng,-1,estimada,programa:bng-trabajo-2|programa:bng-trabajo-7,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,pp,2,documentada,programa:pp-trabajo-6,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,psoe,1,documentada,programa:psoe-trabajo-4,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,vox,0,estimada,programa:vox-trabajo-10,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,sumar,-1,estimada,programa:sumar-trabajo-1,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,erc,0,estimada,programa:erc-trabajo-6,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,junts,0,estimada,programa:junts-trabajo-6,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,bildu,-1,estimada,programa:bildu-trabajo-2,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,pnv,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,flexibilizar-horarios,bng,-1,estimada,programa:bng-trabajo-2,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,pp,-1,estimada,programa:pp-trabajo-6,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,psoe,-1,documentada,programa:psoe-trabajo-4|programa:psoe-trabajo-5,"diferencia leve (A=-2, B=-1): el más cercano a 0",eae53cae
+trabajo-jornada-laboral,sin-cambios,vox,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,sumar,-2,documentada,programa:sumar-trabajo-1,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,erc,-1,estimada,programa:erc-trabajo-6,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,junts,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,bildu,-2,documentada,programa:bildu-trabajo-2,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,pnv,0,estimada,,acuerdo A/B,eae53cae
+trabajo-jornada-laboral,sin-cambios,bng,-2,documentada,programa:bng-trabajo-2,acuerdo A/B,eae53cae
+economia-irpf-modelo,porcentaje-unico,pp,0,estimada,programa:pp-economia-2,acuerdo A/B,840121ca
+economia-irpf-modelo,porcentaje-unico,psoe,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,porcentaje-unico,vox,1,documentada,programa:vox-economia-1,"diferencia leve (A=2, B=1): el más cercano a 0",840121ca
+economia-irpf-modelo,porcentaje-unico,sumar,-1,estimada,programa:sumar-economia-3,"diferencia leve (A=-2, B=-1): el más cercano a 0",840121ca
+economia-irpf-modelo,porcentaje-unico,erc,-1,estimada,programa:erc-economia-3,acuerdo A/B,840121ca
+economia-irpf-modelo,porcentaje-unico,junts,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,porcentaje-unico,bildu,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,porcentaje-unico,pnv,0,estimada,programa:pnv-economia-1,"diferencia leve (A=0, B=-1): el más cercano a 0",840121ca
+economia-irpf-modelo,porcentaje-unico,bng,-1,estimada,programa:bng-economia-2,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,pp,2,documentada,programa:pp-economia-1,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,psoe,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,vox,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,sumar,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,erc,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,junts,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,bildu,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,pnv,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,actualizar-inflacion,bng,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,pp,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,psoe,2,documentada,programa:psoe-economia-6,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,vox,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,sumar,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,erc,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,junts,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,bildu,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,pnv,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,ayudas-familia,bng,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,mas-rentas-altas,pp,-1,estimada,programa:pp-economia-1|programa:pp-economia-2,acuerdo A/B,840121ca
+economia-irpf-modelo,mas-rentas-altas,psoe,0,estimada,programa:psoe-economia-2|programa:psoe-economia-3,"árbitro (A=-1, B=1): No sube impuestos con carácter general; solo evalúa prorrogar gravámenes a banca y grandes fortunas, nada sobre IRPF de rentas altas o ahorro.",840121ca
+economia-irpf-modelo,mas-rentas-altas,vox,-2,documentada,programa:vox-economia-1|programa:vox-economia-3,acuerdo A/B,840121ca
+economia-irpf-modelo,mas-rentas-altas,sumar,2,documentada,programa:sumar-economia-3,acuerdo A/B,840121ca
+economia-irpf-modelo,mas-rentas-altas,erc,2,documentada,programa:erc-economia-3,acuerdo A/B,840121ca
+economia-irpf-modelo,mas-rentas-altas,junts,0,estimada,,acuerdo A/B,840121ca
+economia-irpf-modelo,mas-rentas-altas,bildu,1,estimada,programa:bildu-economia-1,acuerdo A/B,840121ca
+economia-irpf-modelo,mas-rentas-altas,pnv,0,estimada,programa:pnv-economia-1,"diferencia leve (A=0, B=1): el más cercano a 0",840121ca
+economia-irpf-modelo,mas-rentas-altas,bng,1,documentada,programa:bng-economia-2,"diferencia leve (A=2, B=1): el más cercano a 0",840121ca
+defensa-exportacion-armas,suspender-todas,pp,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,suspender-todas,psoe,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,suspender-todas,vox,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,suspender-todas,sumar,-1,documentada,programa:sumar-defensa-3,"árbitro (A=-1, B=1): Propone revisar y prohibir ventas solo a países que vulneren derechos humanos, no suspender todas las exportaciones.",75aa323a
+defensa-exportacion-armas,suspender-todas,erc,2,documentada,programa:erc-defensa-2,acuerdo A/B,75aa323a
+defensa-exportacion-armas,suspender-todas,junts,-1,documentada,programa:junts-defensa-3,"árbitro (A=-1, B=1): Solo se compromete a no exportar a países que violan derechos humanos; no a suspender todas las ventas, así que se aleja en parte.",75aa323a
+defensa-exportacion-armas,suspender-todas,bildu,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,suspender-todas,pnv,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,suspender-todas,bng,0,documentada,programa:bng-defensa-4,"diferencia leve (A=0, B=1): el más cercano a 0",75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,pp,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,psoe,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,vox,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,sumar,2,documentada,programa:sumar-defensa-3,acuerdo A/B,75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,erc,1,documentada,programa:erc-defensa-4,"diferencia leve (A=1, B=2): el más cercano a 0",75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,junts,2,documentada,programa:junts-defensa-3,acuerdo A/B,75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,bildu,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,pnv,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,prohibir-segun-pais,bng,2,documentada,programa:bng-defensa-4,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,pp,0,estimada,programa:pp-defensa-5,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,psoe,0,estimada,programa:psoe-defensa-2,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,vox,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,sumar,-2,documentada,programa:sumar-defensa-3,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,erc,-2,documentada,programa:erc-defensa-2|programa:erc-defensa-4,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,junts,-2,documentada,programa:junts-defensa-3,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,bildu,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,pnv,0,estimada,,acuerdo A/B,75aa323a
+defensa-exportacion-armas,sin-nuevas-restricciones,bng,-2,documentada,programa:bng-defensa-4,acuerdo A/B,75aa323a
+inmigracion-control-fronteras,control-militar,pp,0,estimada,programa:pp-inmigracion-1,"diferencia leve (A=0, B=1): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,control-militar,psoe,0,estimada,programa:psoe-inmigracion-1,"diferencia leve (A=-1, B=0): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,control-militar,vox,2,documentada,programa:vox-inmigracion-2|programa:vox-inmigracion-5|programa:vox-inmigracion-7,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-militar,sumar,-2,documentada,programa:sumar-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-militar,erc,-2,documentada,programa:erc-inmigracion-4|programa:erc-inmigracion-5,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-militar,junts,-2,estimada,programa:junts-inmigracion-2|programa:junts-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-militar,bildu,-2,documentada,programa:bildu-inmigracion-2|programa:bildu-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-militar,pnv,-1,estimada,programa:pnv-inmigracion-1|programa:pnv-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-militar,bng,-2,documentada,programa:bng-inmigracion-2|programa:bng-inmigracion-4,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-y-retornos,pp,2,documentada,programa:pp-inmigracion-1|programa:pp-inmigracion-2,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-y-retornos,psoe,0,estimada,programa:psoe-inmigracion-1|programa:psoe-inmigracion-5,"diferencia leve (A=1, B=0): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,control-y-retornos,vox,1,documentada,programa:vox-inmigracion-2,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-y-retornos,sumar,-1,estimada,programa:sumar-inmigracion-2|programa:sumar-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-y-retornos,erc,-2,documentada,programa:erc-inmigracion-1|programa:erc-inmigracion-5,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-y-retornos,junts,0,estimada,programa:junts-inmigracion-2,"diferencia leve (A=-1, B=0): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,control-y-retornos,bildu,0,estimada,programa:bildu-inmigracion-1|programa:bildu-inmigracion-3,"diferencia leve (A=-1, B=0): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,control-y-retornos,pnv,0,estimada,programa:pnv-inmigracion-1,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,control-y-retornos,bng,-2,documentada,programa:bng-inmigracion-2,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,pp,0,estimada,programa:pp-inmigracion-1|programa:pp-inmigracion-3,"diferencia leve (A=0, B=1): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,psoe,0,estimada,programa:psoe-inmigracion-1|programa:psoe-inmigracion-5,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,vox,-1,estimada,programa:vox-inmigracion-2|programa:vox-inmigracion-5|programa:vox-inmigracion-7,"revisión final (A=-1, B=1, árbitro=-1 sin estar seguro): Coincide en el control, pero pide expulsión inmediata y bloqueo naval; no habla del registro garantista, que se deduce que no comparte. Valor prudente.",2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,sumar,0,estimada,programa:sumar-inmigracion-3,"diferencia leve (A=0, B=-1): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,erc,-1,documentada,programa:erc-inmigracion-4|programa:erc-inmigracion-5,"diferencia leve (A=-1, B=-2): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,junts,-1,estimada,programa:junts-inmigracion-2,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,bildu,-1,documentada,programa:bildu-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,pnv,2,documentada,programa:pnv-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,rechazo-con-registro,bng,-1,documentada,programa:bng-inmigracion-4,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,pp,-1,estimada,programa:pp-inmigracion-1|programa:pp-inmigracion-3,"diferencia leve (A=-1, B=-2): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,psoe,0,estimada,programa:psoe-inmigracion-4,"diferencia leve (A=0, B=1): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,vox,-2,documentada,programa:vox-inmigracion-2|programa:vox-inmigracion-5,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,sumar,2,documentada,programa:sumar-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,erc,2,documentada,programa:erc-inmigracion-4|programa:erc-inmigracion-5,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,junts,1,documentada,programa:junts-inmigracion-2,"diferencia leve (A=1, B=2): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,bildu,2,documentada,programa:bildu-inmigracion-2|programa:bildu-inmigracion-3,acuerdo A/B,2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,pnv,0,estimada,programa:pnv-inmigracion-3,"diferencia leve (A=0, B=1): el más cercano a 0",2327e27c
+inmigracion-control-fronteras,fin-rechazos-sumarios,bng,2,documentada,programa:bng-inmigracion-3|programa:bng-inmigracion-4,acuerdo A/B,2327e27c
+educacion-concertada-papel,suprimir,pp,-2,documentada,programa:pp-educacion-3,acuerdo A/B,dcb35f55
+educacion-concertada-papel,suprimir,psoe,-2,estimada,programa:psoe-educacion-3,acuerdo A/B,dcb35f55
+educacion-concertada-papel,suprimir,vox,-2,documentada,programa:vox-educacion-5,acuerdo A/B,dcb35f55
+educacion-concertada-papel,suprimir,sumar,0,documentada,programa:sumar-educacion-2,"diferencia leve (A=0, B=1): el más cercano a 0",dcb35f55
+educacion-concertada-papel,suprimir,erc,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,suprimir,junts,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,suprimir,bildu,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,suprimir,pnv,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,suprimir,bng,2,documentada,programa:bng-educacion-2,acuerdo A/B,dcb35f55
+educacion-concertada-papel,complementaria,pp,-1,estimada,programa:pp-educacion-3,acuerdo A/B,dcb35f55
+educacion-concertada-papel,complementaria,psoe,0,estimada,programa:psoe-educacion-3,"diferencia leve (A=0, B=1): el más cercano a 0",dcb35f55
+educacion-concertada-papel,complementaria,vox,-1,estimada,programa:vox-educacion-5,"diferencia leve (A=-2, B=-1): el más cercano a 0",dcb35f55
+educacion-concertada-papel,complementaria,sumar,2,documentada,programa:sumar-educacion-2,acuerdo A/B,dcb35f55
+educacion-concertada-papel,complementaria,erc,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,complementaria,junts,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,complementaria,bildu,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,complementaria,pnv,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,complementaria,bng,1,documentada,programa:bng-educacion-2,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,pp,1,estimada,programa:pp-educacion-3,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,psoe,2,documentada,programa:psoe-educacion-3,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,vox,0,estimada,programa:vox-educacion-5,"diferencia leve (A=1, B=0): el más cercano a 0",dcb35f55
+educacion-concertada-papel,mantener-actualizar,sumar,-1,documentada,programa:sumar-educacion-2,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,erc,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,junts,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,bildu,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,pnv,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,mantener-actualizar,bng,-2,documentada,programa:bng-educacion-2,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,pp,1,estimada,programa:pp-educacion-3,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,psoe,-1,estimada,programa:psoe-educacion-2|programa:psoe-educacion-3,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,vox,2,documentada,programa:vox-educacion-5,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,sumar,-1,estimada,programa:sumar-educacion-2|programa:sumar-educacion-5,"diferencia leve (A=-2, B=-1): el más cercano a 0",dcb35f55
+educacion-concertada-papel,cheque-eleccion,erc,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,junts,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,bildu,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,pnv,0,estimada,,acuerdo A/B,dcb35f55
+educacion-concertada-papel,cheque-eleccion,bng,-2,estimada,programa:bng-educacion-1|programa:bng-educacion-2,acuerdo A/B,dcb35f55
+medio_ambiente-politica-climatica,endurecer-ya,pp,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,psoe,1,documentada,programa:psoe-medio_ambiente-3,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,vox,-2,documentada,programa:vox-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,sumar,2,documentada,programa:sumar-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,erc,2,documentada,programa:erc-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,junts,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,bildu,2,documentada,programa:bildu-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,pnv,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,endurecer-ya,bng,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,pp,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,psoe,2,documentada,programa:psoe-medio_ambiente-3,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,vox,-2,documentada,programa:vox-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,sumar,-1,documentada,programa:sumar-medio_ambiente-1,"árbitro (A=-1, B=1): Propone endurecer ya la ley (-55%, 90% renovables, neutralidad 2040), no conservar los objetivos actuales; coincide solo en la dirección al alza.",43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,erc,-1,documentada,programa:erc-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,junts,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,bildu,-1,documentada,programa:bildu-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,pnv,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,revisar-periodicamente,bng,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,pp,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,psoe,-2,documentada,programa:psoe-medio_ambiente-3,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,vox,2,documentada,programa:vox-medio_ambiente-1|programa:vox-medio_ambiente-2,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,sumar,-2,documentada,programa:sumar-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,erc,-2,documentada,programa:erc-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,junts,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,bildu,-2,documentada,programa:bildu-medio_ambiente-1,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,pnv,0,estimada,,acuerdo A/B,43df046f
+medio_ambiente-politica-climatica,derogar-ley,bng,0,estimada,,acuerdo A/B,43df046f
+seguridad_justicia-modelo-policial,estatal,pp,0,estimada,,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal,psoe,0,estimada,programa:psoe-seguridad_justicia-5,"diferencia leve (A=0, B=1): el más cercano a 0",ea627380
+seguridad_justicia-modelo-policial,estatal,vox,2,documentada,programa:vox-seguridad_justicia-6,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal,sumar,0,estimada,programa:sumar-seguridad_justicia-9,"diferencia leve (A=-1, B=0): el más cercano a 0",ea627380
+seguridad_justicia-modelo-policial,estatal,erc,-2,estimada,programa:erc-seguridad_justicia-7,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal,junts,-2,documentada,programa:junts-seguridad_justicia-8,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal,bildu,0,estimada,,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal,pnv,-2,estimada,programa:pnv-seguridad_justicia-1,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal,bng,-2,documentada,programa:bng-seguridad_justicia-4,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,pp,0,estimada,programa:pp-seguridad_justicia-9,"diferencia leve (A=1, B=0): el más cercano a 0",ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,psoe,2,documentada,programa:psoe-seguridad_justicia-5,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,vox,-1,documentada,programa:vox-seguridad_justicia-6,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,sumar,0,estimada,programa:sumar-seguridad_justicia-9,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,erc,-1,estimada,programa:erc-seguridad_justicia-7,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,junts,-2,documentada,programa:junts-seguridad_justicia-8,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,bildu,0,estimada,,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,pnv,-1,estimada,programa:pnv-seguridad_justicia-1,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,estatal-reforzado,bng,-1,documentada,programa:bng-seguridad_justicia-4,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,pp,0,estimada,,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,psoe,-1,estimada,programa:psoe-seguridad_justicia-5,"diferencia leve (A=-1, B=-2): el más cercano a 0",ea627380
+seguridad_justicia-modelo-policial,propia,vox,-2,documentada,programa:vox-seguridad_justicia-6,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,sumar,0,estimada,programa:sumar-seguridad_justicia-9,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,erc,1,estimada,programa:erc-seguridad_justicia-7,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,junts,2,documentada,programa:junts-seguridad_justicia-8,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,bildu,0,estimada,,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,pnv,1,estimada,programa:pnv-seguridad_justicia-1,acuerdo A/B,ea627380
+seguridad_justicia-modelo-policial,propia,bng,2,documentada,programa:bng-seguridad_justicia-4,acuerdo A/B,ea627380
+bioetica-eutanasia,derogar,pp,-1,documentada,programa:pp-bioetica-3,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,psoe,-2,documentada,programa:psoe-bioetica-2|programa:psoe-bioetica-3,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,vox,2,documentada,programa:vox-bioetica-1,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,sumar,-2,estimada,programa:sumar-bioetica-3,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,erc,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,junts,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,bildu,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,pnv,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,derogar,bng,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,pp,2,documentada,programa:pp-bioetica-3,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,psoe,0,estimada,programa:psoe-bioetica-2|programa:psoe-bioetica-3,"diferencia leve (A=-1, B=0): el más cercano a 0",7d7b1062
+bioetica-eutanasia,revisar,vox,-1,documentada,programa:vox-bioetica-1,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,sumar,0,estimada,programa:sumar-bioetica-3,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,erc,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,junts,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,bildu,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,pnv,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,revisar,bng,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,pp,-1,documentada,programa:pp-bioetica-3,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,psoe,2,documentada,programa:psoe-bioetica-2|programa:psoe-bioetica-3,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,vox,-2,documentada,programa:vox-bioetica-1,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,sumar,1,estimada,programa:sumar-bioetica-3,"diferencia leve (A=1, B=2): el más cercano a 0",7d7b1062
+bioetica-eutanasia,mantener,erc,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,junts,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,bildu,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,pnv,0,estimada,,acuerdo A/B,7d7b1062
+bioetica-eutanasia,mantener,bng,0,estimada,,acuerdo A/B,7d7b1062
+memoria-gasto-publico,suprimir,pp,0,estimada,programa:pp-memoria-1|programa:pp-memoria-4,"diferencia leve (A=0, B=-1): el más cercano a 0",02a71684
+memoria-gasto-publico,suprimir,psoe,-2,estimada,programa:psoe-memoria-1|programa:psoe-memoria-4,acuerdo A/B,02a71684
+memoria-gasto-publico,suprimir,vox,2,documentada,programa:vox-memoria-1|programa:vox-memoria-5,acuerdo A/B,02a71684
+memoria-gasto-publico,suprimir,sumar,-2,documentada,programa:sumar-memoria-2,acuerdo A/B,02a71684
+memoria-gasto-publico,suprimir,erc,-2,estimada,programa:erc-memoria-2|programa:erc-memoria-5,acuerdo A/B,02a71684
+memoria-gasto-publico,suprimir,junts,-1,estimada,programa:junts-memoria-1|programa:junts-memoria-2,acuerdo A/B,02a71684
+memoria-gasto-publico,suprimir,bildu,-2,estimada,programa:bildu-memoria-1|programa:bildu-memoria-3,acuerdo A/B,02a71684
+memoria-gasto-publico,suprimir,pnv,-2,estimada,programa:pnv-memoria-1|programa:pnv-memoria-5,acuerdo A/B,02a71684
+memoria-gasto-publico,suprimir,bng,-2,estimada,programa:bng-memoria-1|programa:bng-memoria-3,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,pp,1,estimada,programa:pp-memoria-1|programa:pp-memoria-2,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,psoe,-2,estimada,programa:psoe-memoria-1|programa:psoe-memoria-3|programa:psoe-memoria-4,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,vox,1,documentada,programa:vox-memoria-5,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,sumar,-2,documentada,programa:sumar-memoria-2,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,erc,-1,estimada,programa:erc-memoria-4|programa:erc-memoria-5,"diferencia leve (A=-2, B=-1): el más cercano a 0",02a71684
+memoria-gasto-publico,reducir,junts,-1,estimada,programa:junts-memoria-1,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,bildu,-2,estimada,programa:bildu-memoria-1,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,pnv,-2,estimada,programa:pnv-memoria-1|programa:pnv-memoria-4,acuerdo A/B,02a71684
+memoria-gasto-publico,reducir,bng,-2,estimada,programa:bng-memoria-1|programa:bng-memoria-3,acuerdo A/B,02a71684
+memoria-gasto-publico,mantener,pp,0,estimada,,acuerdo A/B,02a71684
+memoria-gasto-publico,mantener,psoe,0,estimada,programa:psoe-memoria-1,"diferencia leve (A=0, B=-1): el más cercano a 0",02a71684
+memoria-gasto-publico,mantener,vox,-1,documentada,programa:vox-memoria-5,"diferencia leve (A=-2, B=-1): el más cercano a 0",02a71684
+memoria-gasto-publico,mantener,sumar,-1,documentada,programa:sumar-memoria-2,acuerdo A/B,02a71684
+memoria-gasto-publico,mantener,erc,0,estimada,programa:erc-memoria-2|programa:erc-memoria-5,"diferencia leve (A=0, B=-1): el más cercano a 0",02a71684
+memoria-gasto-publico,mantener,junts,0,estimada,,acuerdo A/B,02a71684
+memoria-gasto-publico,mantener,bildu,-1,estimada,programa:bildu-memoria-1,acuerdo A/B,02a71684
+memoria-gasto-publico,mantener,pnv,0,estimada,programa:pnv-memoria-1,"diferencia leve (A=0, B=-1): el más cercano a 0",02a71684
+memoria-gasto-publico,mantener,bng,-1,estimada,programa:bng-memoria-3,acuerdo A/B,02a71684
+memoria-gasto-publico,aumentar,pp,0,estimada,programa:pp-memoria-1|programa:pp-memoria-2|programa:pp-memoria-4,"diferencia leve (A=-1, B=0): el más cercano a 0",02a71684
+memoria-gasto-publico,aumentar,psoe,1,estimada,programa:psoe-memoria-1|programa:psoe-memoria-3|programa:psoe-memoria-4,acuerdo A/B,02a71684
+memoria-gasto-publico,aumentar,vox,-2,documentada,programa:vox-memoria-1|programa:vox-memoria-5,acuerdo A/B,02a71684
+memoria-gasto-publico,aumentar,sumar,2,documentada,programa:sumar-memoria-2|programa:sumar-memoria-7,acuerdo A/B,02a71684
+memoria-gasto-publico,aumentar,erc,1,estimada,programa:erc-memoria-4|programa:erc-memoria-5|programa:erc-memoria-6,acuerdo A/B,02a71684
+memoria-gasto-publico,aumentar,junts,0,estimada,programa:junts-memoria-1|programa:junts-memoria-2,"diferencia leve (A=0, B=1): el más cercano a 0",02a71684
+memoria-gasto-publico,aumentar,bildu,1,estimada,programa:bildu-memoria-1|programa:bildu-memoria-3,acuerdo A/B,02a71684
+memoria-gasto-publico,aumentar,pnv,1,estimada,programa:pnv-memoria-1|programa:pnv-memoria-5,acuerdo A/B,02a71684
+memoria-gasto-publico,aumentar,bng,1,estimada,programa:bng-memoria-2|programa:bng-memoria-3,acuerdo A/B,02a71684
+institucional-eleccion-cgpj,jueces,pp,2,documentada,programa:pp-institucional-1,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,psoe,-1,estimada,programa:psoe-institucional-4,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,vox,2,documentada,programa:vox-institucional-1,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,sumar,-1,estimada,programa:sumar-institucional-1,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,erc,1,estimada,programa:erc-institucional-7,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,junts,0,estimada,programa:junts-institucional-4,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,bildu,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,pnv,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,jueces,bng,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,sistema-actual,pp,-1,documentada,programa:pp-institucional-1,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,sistema-actual,psoe,2,documentada,programa:psoe-institucional-4,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,sistema-actual,vox,-1,documentada,programa:vox-institucional-1,"diferencia leve (A=-2, B=-1): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,sistema-actual,sumar,0,estimada,programa:sumar-institucional-1,"diferencia leve (A=0, B=-1): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,sistema-actual,erc,-1,estimada,programa:erc-institucional-7,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,sistema-actual,junts,0,estimada,programa:junts-institucional-4,"diferencia leve (A=1, B=0): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,sistema-actual,bildu,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,sistema-actual,pnv,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,sistema-actual,bng,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,pp,-2,documentada,programa:pp-institucional-1,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,psoe,0,estimada,programa:psoe-institucional-4,"diferencia leve (A=0, B=-1): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,parlamento,vox,-2,documentada,programa:vox-institucional-1,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,sumar,2,documentada,programa:sumar-institucional-1,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,erc,0,estimada,programa:erc-institucional-7,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,junts,0,estimada,programa:junts-institucional-4,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,bildu,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,pnv,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,parlamento,bng,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,pp,0,estimada,programa:pp-institucional-1,"diferencia leve (A=-1, B=0): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,psoe,-1,estimada,programa:psoe-institucional-4,"árbitro (A=-2, B=0): PSOE exige renovar el CGPJ actual con el sistema vigente; implica rechazar sustituirlo, aunque no aborda un nuevo órgano directamente.",b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,vox,0,estimada,programa:vox-institucional-1,"diferencia leve (A=-1, B=0): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,sumar,0,estimada,programa:sumar-institucional-1,"diferencia leve (A=-1, B=0): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,erc,2,documentada,programa:erc-institucional-7,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,junts,0,estimada,programa:junts-institucional-4,"diferencia leve (A=-1, B=0): el más cercano a 0",b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,bildu,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,pnv,0,estimada,,acuerdo A/B,b76b65a6
+institucional-eleccion-cgpj,nuevo-organo,bng,0,estimada,,acuerdo A/B,b76b65a6
+pensiones-financiacion,presupuestos,pp,0,estimada,,acuerdo A/B,0d45a80d
+pensiones-financiacion,presupuestos,psoe,2,documentada,programa:psoe-pensiones-7,acuerdo A/B,0d45a80d
+pensiones-financiacion,presupuestos,vox,0,estimada,,acuerdo A/B,0d45a80d
+pensiones-financiacion,presupuestos,sumar,0,estimada,programa:sumar-pensiones-3,"diferencia leve (A=1, B=0): el más cercano a 0",0d45a80d
+pensiones-financiacion,presupuestos,erc,2,documentada,programa:erc-pensiones-2|programa:erc-pensiones-4,acuerdo A/B,0d45a80d
+pensiones-financiacion,presupuestos,junts,1,documentada,programa:junts-pensiones-7,"diferencia leve (A=2, B=1): el más cercano a 0",0d45a80d
+pensiones-financiacion,presupuestos,bildu,0,estimada,programa:bildu-pensiones-1,"diferencia leve (A=0, B=1): el más cercano a 0",0d45a80d
+pensiones-financiacion,presupuestos,pnv,2,documentada,programa:pnv-pensiones-3|programa:pnv-pensiones-5,acuerdo A/B,0d45a80d
+pensiones-financiacion,presupuestos,bng,2,documentada,programa:bng-pensiones-5,acuerdo A/B,0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,pp,0,estimada,programa:pp-pensiones-2,"diferencia leve (A=0, B=1): el más cercano a 0",0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,psoe,0,estimada,programa:psoe-pensiones-7,acuerdo A/B,0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,vox,1,estimada,programa:vox-pensiones-1,acuerdo A/B,0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,sumar,2,documentada,programa:sumar-pensiones-3,acuerdo A/B,0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,erc,-1,documentada,programa:erc-pensiones-4,acuerdo A/B,0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,junts,0,estimada,programa:junts-pensiones-7,"diferencia leve (A=0, B=1): el más cercano a 0",0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,bildu,0,estimada,,acuerdo A/B,0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,pnv,0,estimada,programa:pnv-pensiones-8,"diferencia leve (A=0, B=1): el más cercano a 0",0d45a80d
+pensiones-financiacion,cotizaciones-ampliadas,bng,0,estimada,programa:bng-pensiones-5,"diferencia leve (A=-1, B=0): el más cercano a 0",0d45a80d
+ue_exterior-israel-palestina,solo-tras-acuerdo,pp,1,documentada,programa:pp-ue_exterior-2,"diferencia leve (A=2, B=1): el más cercano a 0",350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,psoe,1,documentada,programa:psoe-ue_exterior-2,acuerdo A/B,350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,vox,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,sumar,-1,estimada,programa:sumar-ue_exterior-2,acuerdo A/B,350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,erc,0,estimada,programa:erc-ue_exterior-5,"diferencia leve (A=-1, B=0): el más cercano a 0",350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,junts,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,bildu,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,pnv,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,solo-tras-acuerdo,bng,-2,documentada,programa:bng-ue_exterior-5,acuerdo A/B,350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,pp,0,estimada,programa:pp-ue_exterior-2,"diferencia leve (A=1, B=0): el más cercano a 0",350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,psoe,1,documentada,programa:psoe-ue_exterior-2,"diferencia leve (A=2, B=1): el más cercano a 0",350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,vox,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,sumar,2,documentada,programa:sumar-ue_exterior-2,acuerdo A/B,350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,erc,0,estimada,programa:erc-ue_exterior-5,"diferencia leve (A=1, B=0): el más cercano a 0",350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,junts,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,bildu,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,pnv,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,avanzar-sin-fecha,bng,0,documentada,programa:bng-ue_exterior-5,"diferencia leve (A=0, B=-1): el más cercano a 0",350526de
+ue_exterior-israel-palestina,reconocer-ya,pp,-1,estimada,programa:pp-ue_exterior-2,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,psoe,0,estimada,programa:psoe-ue_exterior-2,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,vox,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,sumar,1,documentada,programa:sumar-ue_exterior-2,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,erc,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,junts,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,bildu,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,pnv,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-ya,bng,2,documentada,programa:bng-ue_exterior-5,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,pp,-1,estimada,programa:pp-ue_exterior-2,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,psoe,0,estimada,programa:psoe-ue_exterior-2,"diferencia leve (A=-1, B=0): el más cercano a 0",350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,vox,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,sumar,1,estimada,programa:sumar-ue_exterior-2|programa:sumar-ue_exterior-9,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,erc,1,documentada,programa:erc-ue_exterior-5,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,junts,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,bildu,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,pnv,0,estimada,,acuerdo A/B,350526de
+ue_exterior-israel-palestina,reconocer-y-limitar,bng,2,documentada,programa:bng-ue_exterior-5|programa:bng-ue_exterior-6,acuerdo A/B,350526de
+social-ingreso-minimo-alcance,ampliar,pp,-1,estimada,programa:pp-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,ampliar,psoe,1,estimada,programa:psoe-social-5,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,ampliar,vox,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,ampliar,sumar,2,documentada,programa:sumar-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,ampliar,erc,0,estimada,programa:erc-social-3,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,ampliar,junts,0,estimada,programa:junts-social-2|programa:junts-social-4,"diferencia leve (A=0, B=1): el más cercano a 0",1c9be2ec
+social-ingreso-minimo-alcance,ampliar,bildu,2,documentada,programa:bildu-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,ampliar,pnv,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,ampliar,bng,0,estimada,programa:bng-social-2,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,pp,2,documentada,programa:pp-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,psoe,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,vox,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,sumar,-1,estimada,programa:sumar-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,erc,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,junts,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,bildu,-1,estimada,programa:bildu-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,pnv,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,condicionar,bng,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,pp,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,psoe,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,vox,2,documentada,programa:vox-social-6,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,sumar,-2,estimada,programa:sumar-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,erc,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,junts,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,bildu,0,estimada,programa:bildu-social-1,"diferencia leve (A=0, B=-1): el más cercano a 0",1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,pnv,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,prioridad-nacional,bng,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,pp,0,estimada,programa:pp-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,psoe,2,documentada,programa:psoe-social-2|programa:psoe-social-5,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,vox,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,sumar,-1,estimada,programa:sumar-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,erc,0,estimada,programa:erc-social-3,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,junts,0,estimada,programa:junts-social-2,"diferencia leve (A=0, B=1): el más cercano a 0",1c9be2ec
+social-ingreso-minimo-alcance,consolidar,bildu,-1,estimada,programa:bildu-social-1,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,pnv,0,estimada,,acuerdo A/B,1c9be2ec
+social-ingreso-minimo-alcance,consolidar,bng,0,estimada,programa:bng-social-2,acuerdo A/B,1c9be2ec
+igualdad-juzgados-violencia,suprimir,pp,-2,documentada,programa:pp-igualdad-4|programa:pp-igualdad-5,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,suprimir,psoe,-2,documentada,programa:psoe-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,suprimir,vox,2,documentada,programa:vox-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,suprimir,sumar,-1,estimada,programa:sumar-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,suprimir,erc,-2,documentada,programa:erc-igualdad-2,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,suprimir,junts,0,estimada,programa:junts-igualdad-1,"diferencia leve (A=-1, B=0): el más cercano a 0",bdca1891
+igualdad-juzgados-violencia,suprimir,bildu,-1,estimada,programa:bildu-igualdad-2,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,suprimir,pnv,-2,documentada,programa:pnv-igualdad-7,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,suprimir,bng,-2,documentada,programa:bng-igualdad-1,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,mantener,pp,0,documentada,programa:pp-igualdad-5,"diferencia leve (A=0, B=-1): el más cercano a 0",bdca1891
+igualdad-juzgados-violencia,mantener,psoe,-1,documentada,programa:psoe-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,mantener,vox,-2,documentada,programa:vox-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,mantener,sumar,0,estimada,programa:sumar-igualdad-4,"diferencia leve (A=0, B=-1): el más cercano a 0",bdca1891
+igualdad-juzgados-violencia,mantener,erc,-1,documentada,programa:erc-igualdad-2,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,mantener,junts,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,mantener,bildu,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,mantener,pnv,-1,documentada,programa:pnv-igualdad-7,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,mantener,bng,-1,documentada,programa:bng-igualdad-1,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,pp,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,psoe,2,documentada,programa:psoe-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,vox,-2,documentada,programa:vox-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,sumar,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,erc,0,estimada,programa:erc-igualdad-2,"diferencia leve (A=1, B=0): el más cercano a 0",bdca1891
+igualdad-juzgados-violencia,extender-territorio,junts,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,bildu,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,pnv,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,extender-territorio,bng,1,documentada,programa:bng-igualdad-1,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,pp,2,documentada,programa:pp-igualdad-5,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,psoe,0,estimada,programa:psoe-igualdad-4,"diferencia leve (A=0, B=1): el más cercano a 0",bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,vox,-2,documentada,programa:vox-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,sumar,1,estimada,programa:sumar-igualdad-4,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,erc,2,documentada,programa:erc-igualdad-1|programa:erc-igualdad-2,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,junts,1,estimada,programa:junts-igualdad-1,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,bildu,0,estimada,,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,pnv,2,documentada,programa:pnv-igualdad-6|programa:pnv-igualdad-7,acuerdo A/B,bdca1891
+igualdad-juzgados-violencia,ampliar-competencias,bng,2,documentada,programa:bng-igualdad-1,acuerdo A/B,bdca1891
+tecnologia_cultura-competencias-cultura,estado,pp,1,estimada,programa:pp-tecnologia_cultura-5|programa:pp-tecnologia_cultura-6,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,estado,psoe,2,documentada,programa:psoe-tecnologia_cultura-5|programa:psoe-tecnologia_cultura-7|programa:psoe-tecnologia_cultura-9,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,estado,vox,1,estimada,programa:vox-tecnologia_cultura-8,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,estado,sumar,2,documentada,programa:sumar-tecnologia_cultura-5|programa:sumar-tecnologia_cultura-6|programa:sumar-tecnologia_cultura-8,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,estado,erc,-2,documentada,programa:erc-tecnologia_cultura-1|programa:erc-tecnologia_cultura-4,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,estado,junts,-1,documentada,programa:junts-tecnologia_cultura-7|programa:junts-tecnologia_cultura-8,"diferencia leve (A=-2, B=-1): el más cercano a 0",b058bff6
+tecnologia_cultura-competencias-cultura,estado,bildu,-1,estimada,programa:bildu-tecnologia_cultura-3,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,estado,pnv,0,estimada,programa:pnv-tecnologia_cultura-3|programa:pnv-tecnologia_cultura-4,"diferencia leve (A=0, B=1): el más cercano a 0",b058bff6
+tecnologia_cultura-competencias-cultura,estado,bng,-1,estimada,programa:bng-tecnologia_cultura-3|programa:bng-tecnologia_cultura-7,"diferencia leve (A=-1, B=-2): el más cercano a 0",b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,pp,-1,estimada,programa:pp-tecnologia_cultura-5|programa:pp-tecnologia_cultura-6,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,psoe,-1,estimada,programa:psoe-tecnologia_cultura-5,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,vox,-1,estimada,programa:vox-tecnologia_cultura-8,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,sumar,-1,estimada,programa:sumar-tecnologia_cultura-6,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,erc,2,documentada,programa:erc-tecnologia_cultura-1|programa:erc-tecnologia_cultura-4,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,junts,1,estimada,programa:junts-tecnologia_cultura-5|programa:junts-tecnologia_cultura-8,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,bildu,1,estimada,programa:bildu-tecnologia_cultura-3,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,pnv,0,estimada,,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,transferir-todo,bng,1,estimada,programa:bng-tecnologia_cultura-3|programa:bng-tecnologia_cultura-7,"diferencia leve (A=1, B=2): el más cercano a 0",b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,pp,0,estimada,,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,psoe,0,estimada,,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,vox,0,estimada,,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,sumar,0,estimada,,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,erc,0,documentada,programa:erc-tecnologia_cultura-1,"diferencia leve (A=0, B=-1): el más cercano a 0",b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,junts,2,documentada,programa:junts-tecnologia_cultura-8,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,bildu,0,estimada,programa:bildu-tecnologia_cultura-3,"diferencia leve (A=0, B=-1): el más cercano a 0",b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,pnv,0,estimada,,acuerdo A/B,b058bff6
+tecnologia_cultura-competencias-cultura,fondos-territorializados,bng,1,estimada,programa:bng-tecnologia_cultura-7,acuerdo A/B,b058bff6
+rural-tauromaquia-apoyo,abolir,pp,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,psoe,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,vox,-2,documentada,programa:vox-rural-7,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,sumar,1,documentada,programa:sumar-rural-10,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,erc,2,documentada,programa:erc-rural-8,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,junts,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,bildu,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,pnv,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,abolir,bng,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,pp,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,psoe,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,vox,-2,estimada,programa:vox-rural-7,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,sumar,2,documentada,programa:sumar-rural-10,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,erc,1,documentada,programa:erc-rural-8,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,junts,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,bildu,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,pnv,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,derogar-ley,bng,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,pp,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,psoe,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,vox,-1,documentada,programa:vox-rural-7,"árbitro (A=1, B=-1): Vox propone apoyo con medidas fiscales y crediticias a la tauromaquia; la opción excluye expresamente esas ventajas, por lo que se aleja.",d641fa82
+rural-tauromaquia-apoyo,mantener,sumar,-2,documentada,programa:sumar-rural-10,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,erc,-2,documentada,programa:erc-rural-8,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,junts,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,bildu,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,pnv,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,mantener,bng,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,pp,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,psoe,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,vox,2,documentada,programa:vox-rural-7,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,sumar,-2,documentada,programa:sumar-rural-10,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,erc,-2,documentada,programa:erc-rural-8,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,junts,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,bildu,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,pnv,0,estimada,,acuerdo A/B,d641fa82
+rural-tauromaquia-apoyo,apoyar,bng,0,estimada,,acuerdo A/B,d641fa82
+lgtbi-deporte-femenino,sexo-biologico,pp,2,documentada,programa:pp-lgtbi-4,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,psoe,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,vox,1,estimada,programa:vox-lgtbi-3,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,sumar,-1,estimada,programa:sumar-lgtbi-1|programa:sumar-lgtbi-5,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,erc,-1,estimada,programa:erc-lgtbi-5,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,junts,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,bildu,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,pnv,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,sexo-biologico,bng,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,pp,-2,documentada,programa:pp-lgtbi-4,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,psoe,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,vox,-1,estimada,programa:vox-lgtbi-2|programa:vox-lgtbi-3,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,sumar,1,estimada,programa:sumar-lgtbi-1|programa:sumar-lgtbi-5,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,erc,1,estimada,programa:erc-lgtbi-5,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,junts,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,bildu,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,pnv,0,estimada,,acuerdo A/B,30f04164
+lgtbi-deporte-femenino,inclusion-trans,bng,0,estimada,,acuerdo A/B,30f04164
+territorial-reparto-competencias,devolver-estado,pp,-1,estimada,programa:pp-territorial-5,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,psoe,-1,estimada,programa:psoe-territorial-2|programa:psoe-territorial-3,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,vox,2,documentada,programa:vox-territorial-1,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,sumar,-1,estimada,programa:sumar-territorial-1,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,erc,-2,documentada,programa:erc-territorial-10|programa:erc-territorial-4|programa:erc-territorial-6,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,junts,-2,documentada,programa:junts-territorial-9,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,bildu,-2,documentada,programa:bildu-territorial-3|programa:bildu-territorial-6,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,pnv,-2,documentada,programa:pnv-territorial-2,acuerdo A/B,90338045
+territorial-reparto-competencias,devolver-estado,bng,-2,documentada,programa:bng-territorial-3|programa:bng-territorial-4,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,pp,2,documentada,programa:pp-territorial-5,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,psoe,0,estimada,programa:psoe-territorial-2,"diferencia leve (A=1, B=0): el más cercano a 0",90338045
+territorial-reparto-competencias,delimitar,vox,-1,estimada,programa:vox-territorial-1,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,sumar,0,estimada,,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,erc,-1,estimada,programa:erc-territorial-6,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,junts,-1,estimada,programa:junts-territorial-5|programa:junts-territorial-9,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,bildu,-1,estimada,programa:bildu-territorial-3,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,pnv,-1,estimada,programa:pnv-territorial-3,acuerdo A/B,90338045
+territorial-reparto-competencias,delimitar,bng,-1,estimada,programa:bng-territorial-3|programa:bng-territorial-6,acuerdo A/B,90338045
+territorial-reparto-competencias,mas-traspasos,pp,0,estimada,programa:pp-territorial-5,"diferencia leve (A=-1, B=0): el más cercano a 0",90338045
+territorial-reparto-competencias,mas-traspasos,psoe,0,estimada,,acuerdo A/B,90338045
+territorial-reparto-competencias,mas-traspasos,vox,-2,documentada,programa:vox-territorial-1|programa:vox-territorial-5,acuerdo A/B,90338045
+territorial-reparto-competencias,mas-traspasos,sumar,0,estimada,programa:sumar-territorial-1|programa:sumar-territorial-3,"diferencia leve (A=0, B=1): el más cercano a 0",90338045
+territorial-reparto-competencias,mas-traspasos,erc,2,documentada,programa:erc-territorial-10|programa:erc-territorial-11|programa:erc-territorial-6,acuerdo A/B,90338045
+territorial-reparto-competencias,mas-traspasos,junts,2,documentada,programa:junts-territorial-5|programa:junts-territorial-9,acuerdo A/B,90338045
+territorial-reparto-competencias,mas-traspasos,bildu,2,documentada,programa:bildu-territorial-3|programa:bildu-territorial-6,acuerdo A/B,90338045
+territorial-reparto-competencias,mas-traspasos,pnv,2,documentada,programa:pnv-territorial-11|programa:pnv-territorial-3|programa:pnv-territorial-5,acuerdo A/B,90338045
+territorial-reparto-competencias,mas-traspasos,bng,2,documentada,programa:bng-territorial-3|programa:bng-territorial-4,acuerdo A/B,90338045
+vivienda-parque-publico,promocion-publica,pp,1,documentada,programa:pp-vivienda-3,acuerdo A/B,730c35b5
+vivienda-parque-publico,promocion-publica,psoe,2,documentada,programa:psoe-vivienda-1,acuerdo A/B,730c35b5
+vivienda-parque-publico,promocion-publica,vox,0,estimada,programa:vox-vivienda-4,"diferencia leve (A=-1, B=0): el más cercano a 0",730c35b5
+vivienda-parque-publico,promocion-publica,sumar,2,documentada,programa:sumar-vivienda-1,acuerdo A/B,730c35b5
+vivienda-parque-publico,promocion-publica,erc,1,documentada,programa:erc-vivienda-3|programa:erc-vivienda-4,acuerdo A/B,730c35b5
+vivienda-parque-publico,promocion-publica,junts,1,documentada,programa:junts-vivienda-1|programa:junts-vivienda-2,acuerdo A/B,730c35b5
+vivienda-parque-publico,promocion-publica,bildu,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,promocion-publica,pnv,1,documentada,programa:pnv-vivienda-1,"diferencia leve (A=1, B=2): el más cercano a 0",730c35b5
+vivienda-parque-publico,promocion-publica,bng,2,documentada,programa:bng-vivienda-1|programa:bng-vivienda-2,acuerdo A/B,730c35b5
+vivienda-parque-publico,reserva-obligatoria,pp,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,reserva-obligatoria,psoe,1,documentada,programa:psoe-vivienda-4,"diferencia leve (A=2, B=1): el más cercano a 0",730c35b5
+vivienda-parque-publico,reserva-obligatoria,vox,0,estimada,programa:vox-vivienda-4,"diferencia leve (A=-1, B=0): el más cercano a 0",730c35b5
+vivienda-parque-publico,reserva-obligatoria,sumar,2,documentada,programa:sumar-vivienda-6,acuerdo A/B,730c35b5
+vivienda-parque-publico,reserva-obligatoria,erc,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,reserva-obligatoria,junts,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,reserva-obligatoria,bildu,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,reserva-obligatoria,pnv,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,reserva-obligatoria,bng,2,documentada,programa:bng-vivienda-3,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,pp,1,documentada,programa:pp-vivienda-4,"diferencia leve (A=2, B=1): el más cercano a 0",730c35b5
+vivienda-parque-publico,liberar-suelo,psoe,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,vox,2,documentada,programa:vox-vivienda-4,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,sumar,-1,estimada,programa:sumar-vivienda-1|programa:sumar-vivienda-10,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,erc,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,junts,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,bildu,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,pnv,1,estimada,programa:pnv-vivienda-3,acuerdo A/B,730c35b5
+vivienda-parque-publico,liberar-suelo,bng,-1,estimada,programa:bng-vivienda-6,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,pp,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,psoe,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,vox,2,documentada,programa:vox-vivienda-10,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,sumar,0,estimada,programa:sumar-vivienda-10,"diferencia leve (A=-1, B=0): el más cercano a 0",730c35b5
+vivienda-parque-publico,incentivos-alquiler,erc,0,estimada,programa:erc-vivienda-5,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,junts,1,documentada,programa:junts-vivienda-7,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,bildu,0,estimada,,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,pnv,0,estimada,programa:pnv-vivienda-1|programa:pnv-vivienda-4,acuerdo A/B,730c35b5
+vivienda-parque-publico,incentivos-alquiler,bng,0,documentada,programa:bng-vivienda-5,"diferencia leve (A=0, B=-1): el más cercano a 0",730c35b5
+sanidad-modelo-gestion,solo-publica,pp,0,estimada,,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,psoe,1,documentada,programa:psoe-sanidad-6,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,vox,-2,documentada,programa:vox-sanidad-3,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,sumar,2,documentada,programa:sumar-sanidad-1,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,erc,0,estimada,programa:erc-sanidad-7,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,junts,0,estimada,,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,bildu,2,documentada,programa:bildu-sanidad-1,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,pnv,0,estimada,,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,solo-publica,bng,2,documentada,programa:bng-sanidad-1,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,pp,0,estimada,,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,psoe,2,documentada,programa:psoe-sanidad-6,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,vox,-1,documentada,programa:vox-sanidad-3,"diferencia leve (A=-1, B=-2): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,sumar,1,documentada,programa:sumar-sanidad-1,"diferencia leve (A=1, B=2): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,erc,1,estimada,programa:erc-sanidad-7,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,junts,0,estimada,programa:junts-sanidad-1|programa:junts-sanidad-2,"diferencia leve (A=0, B=1): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,bildu,1,documentada,programa:bildu-sanidad-1,"diferencia leve (A=1, B=2): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,pnv,0,estimada,programa:pnv-sanidad-7,"diferencia leve (A=0, B=1): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,publica-sin-ampliar,bng,1,documentada,programa:bng-sanidad-1,"diferencia leve (A=1, B=2): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,mas-conciertos,pp,0,estimada,,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,mas-conciertos,psoe,-1,documentada,programa:psoe-sanidad-6,"diferencia leve (A=-2, B=-1): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,mas-conciertos,vox,2,documentada,programa:vox-sanidad-3|programa:vox-sanidad-4,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,mas-conciertos,sumar,-2,documentada,programa:sumar-sanidad-1,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,mas-conciertos,erc,0,estimada,programa:erc-sanidad-7,"diferencia leve (A=0, B=-1): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,mas-conciertos,junts,0,estimada,programa:junts-sanidad-2,"diferencia leve (A=0, B=-1): el más cercano a 0",a582ac05
+sanidad-modelo-gestion,mas-conciertos,bildu,-2,documentada,programa:bildu-sanidad-1,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,mas-conciertos,pnv,0,estimada,,acuerdo A/B,a582ac05
+sanidad-modelo-gestion,mas-conciertos,bng,-2,documentada,programa:bng-sanidad-1,acuerdo A/B,a582ac05
+educacion-acceso-universidad,unica-estatal,pp,2,documentada,programa:pp-educacion-5,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,psoe,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,vox,2,documentada,programa:vox-educacion-3,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,sumar,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,erc,-1,estimada,programa:erc-educacion-2,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,junts,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,bildu,-1,estimada,programa:bildu-educacion-1,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,pnv,-2,documentada,programa:pnv-educacion-2,acuerdo A/B,272d59c7
+educacion-acceso-universidad,unica-estatal,bng,0,estimada,programa:bng-educacion-6,"diferencia leve (A=-1, B=0): el más cercano a 0",272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,pp,0,estimada,programa:pp-educacion-5,"diferencia leve (A=0, B=1): el más cercano a 0",272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,psoe,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,vox,-1,documentada,programa:vox-educacion-2|programa:vox-educacion-3,acuerdo A/B,272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,sumar,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,erc,0,estimada,programa:erc-educacion-2,acuerdo A/B,272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,junts,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,bildu,0,estimada,programa:bildu-educacion-1,acuerdo A/B,272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,pnv,1,estimada,programa:pnv-educacion-1|programa:pnv-educacion-2,acuerdo A/B,272d59c7
+educacion-acceso-universidad,comun-con-parte-autonomica,bng,0,estimada,programa:bng-educacion-6,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,pp,-2,documentada,programa:pp-educacion-5,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,psoe,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,vox,-2,documentada,programa:vox-educacion-2|programa:vox-educacion-3,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,sumar,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,erc,1,estimada,programa:erc-educacion-2,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,junts,0,estimada,,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,bildu,1,estimada,programa:bildu-educacion-1,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,pnv,2,documentada,programa:pnv-educacion-1|programa:pnv-educacion-2,acuerdo A/B,272d59c7
+educacion-acceso-universidad,autonomica,bng,0,estimada,programa:bng-educacion-6,"diferencia leve (A=1, B=0): el más cercano a 0",272d59c7
+trabajo-salario-minimo,ref-60,pp,-1,estimada,programa:pp-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,ref-60,psoe,2,documentada,programa:psoe-trabajo-1,acuerdo A/B,775f18d4
+trabajo-salario-minimo,ref-60,vox,0,estimada,,acuerdo A/B,775f18d4
+trabajo-salario-minimo,ref-60,sumar,0,estimada,programa:sumar-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,ref-60,erc,0,estimada,programa:erc-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,ref-60,junts,0,estimada,programa:junts-trabajo-1,acuerdo A/B,775f18d4
+trabajo-salario-minimo,ref-60,bildu,1,documentada,programa:bildu-trabajo-4,"diferencia leve (A=2, B=1): el más cercano a 0",775f18d4
+trabajo-salario-minimo,ref-60,pnv,0,estimada,,acuerdo A/B,775f18d4
+trabajo-salario-minimo,ref-60,bng,2,documentada,programa:bng-trabajo-3,acuerdo A/B,775f18d4
+trabajo-salario-minimo,sobre-ipc,pp,0,estimada,programa:pp-trabajo-2,"diferencia leve (A=-1, B=0): el más cercano a 0",775f18d4
+trabajo-salario-minimo,sobre-ipc,psoe,0,estimada,programa:psoe-trabajo-1,"diferencia leve (A=1, B=0): el más cercano a 0",775f18d4
+trabajo-salario-minimo,sobre-ipc,vox,0,estimada,programa:vox-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,sobre-ipc,sumar,2,documentada,programa:sumar-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,sobre-ipc,erc,0,estimada,programa:erc-trabajo-2,"diferencia leve (A=1, B=0): el más cercano a 0",775f18d4
+trabajo-salario-minimo,sobre-ipc,junts,0,estimada,programa:junts-trabajo-1,"diferencia leve (A=1, B=0): el más cercano a 0",775f18d4
+trabajo-salario-minimo,sobre-ipc,bildu,0,estimada,programa:bildu-trabajo-4,"diferencia leve (A=1, B=0): el más cercano a 0",775f18d4
+trabajo-salario-minimo,sobre-ipc,pnv,0,estimada,,acuerdo A/B,775f18d4
+trabajo-salario-minimo,sobre-ipc,bng,0,estimada,programa:bng-trabajo-3,"diferencia leve (A=1, B=0): el más cercano a 0",775f18d4
+trabajo-salario-minimo,cifra-ley,pp,-1,estimada,programa:pp-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,cifra-ley,psoe,0,estimada,programa:psoe-trabajo-1,acuerdo A/B,775f18d4
+trabajo-salario-minimo,cifra-ley,vox,0,estimada,,acuerdo A/B,775f18d4
+trabajo-salario-minimo,cifra-ley,sumar,0,estimada,programa:sumar-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,cifra-ley,erc,2,documentada,programa:erc-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,cifra-ley,junts,1,documentada,programa:junts-trabajo-1,"diferencia leve (A=2, B=1): el más cercano a 0",775f18d4
+trabajo-salario-minimo,cifra-ley,bildu,2,documentada,programa:bildu-trabajo-4,acuerdo A/B,775f18d4
+trabajo-salario-minimo,cifra-ley,pnv,0,estimada,,acuerdo A/B,775f18d4
+trabajo-salario-minimo,cifra-ley,bng,0,estimada,programa:bng-trabajo-3,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,pp,2,documentada,programa:pp-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,psoe,0,estimada,programa:psoe-trabajo-1,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,vox,0,estimada,,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,sumar,0,estimada,programa:sumar-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,erc,0,estimada,programa:erc-trabajo-2,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,junts,0,estimada,programa:junts-trabajo-1,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,bildu,0,estimada,programa:bildu-trabajo-4,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,pnv,0,estimada,,acuerdo A/B,775f18d4
+trabajo-salario-minimo,dialogo-social,bng,0,estimada,programa:bng-trabajo-3,acuerdo A/B,775f18d4
+economia-reglas-fiscales-deficit,eliminar-deficit,pp,0,estimada,programa:pp-economia-6|programa:pp-economia-8,"diferencia leve (A=1, B=0): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,psoe,0,estimada,programa:psoe-economia-2,"diferencia leve (A=0, B=1): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,vox,2,documentada,programa:vox-economia-5|programa:vox-economia-9,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,sumar,-1,estimada,programa:sumar-economia-6,"revisión final (A=-2, B=0, árbitro=-1 sin estar seguro): Quiere reformar la ley de estabilidad por institucionalizar la austeridad y permitir inversión; se aleja de eliminar déficit, aunque no lo rechaza explícitamente.",9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,erc,0,estimada,programa:erc-economia-5,"diferencia leve (A=-1, B=0): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,junts,0,estimada,,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,bildu,-2,documentada,programa:bildu-economia-3,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,pnv,0,estimada,programa:pnv-economia-4,"diferencia leve (A=-1, B=0): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,eliminar-deficit,bng,-1,estimada,programa:bng-economia-8,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,consolidar,pp,1,estimada,programa:pp-economia-1|programa:pp-economia-2|programa:pp-economia-6,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,consolidar,psoe,2,documentada,programa:psoe-economia-2,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,consolidar,vox,1,estimada,programa:vox-economia-1|programa:vox-economia-5,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,consolidar,sumar,-1,estimada,programa:sumar-economia-1|programa:sumar-economia-3|programa:sumar-economia-6,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,consolidar,erc,-1,estimada,programa:erc-economia-1|programa:erc-economia-3|programa:erc-economia-5,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,consolidar,junts,0,estimada,programa:junts-economia-2|programa:junts-economia-9,"diferencia leve (A=0, B=1): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,consolidar,bildu,-2,documentada,programa:bildu-economia-1|programa:bildu-economia-3,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,consolidar,pnv,0,estimada,programa:pnv-economia-6,"diferencia leve (A=0, B=1): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,consolidar,bng,0,estimada,programa:bng-economia-2|programa:bng-economia-4,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,pp,0,estimada,,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,psoe,0,estimada,programa:psoe-economia-2,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,vox,-1,estimada,programa:vox-economia-5|programa:vox-economia-9,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,sumar,1,estimada,programa:sumar-economia-6,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,erc,1,estimada,programa:erc-economia-5,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,junts,0,estimada,programa:junts-economia-5|programa:junts-economia-8,"diferencia leve (A=0, B=1): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,bildu,0,estimada,programa:bildu-economia-3|programa:bildu-economia-4,"diferencia leve (A=0, B=-1): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,pnv,2,documentada,programa:pnv-economia-4|programa:pnv-economia-5,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,flexibilizar,bng,0,estimada,,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,pp,0,estimada,,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,psoe,-1,estimada,programa:psoe-economia-2,"diferencia leve (A=-1, B=-2): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,vox,-2,documentada,programa:vox-economia-5,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,sumar,1,estimada,programa:sumar-economia-6,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,erc,0,estimada,programa:erc-economia-5,"diferencia leve (A=0, B=-1): el más cercano a 0",9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,junts,0,estimada,,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,bildu,2,documentada,programa:bildu-economia-3|programa:bildu-economia-4,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,pnv,-1,estimada,programa:pnv-economia-4|programa:pnv-economia-5,acuerdo A/B,9ec8098d
+economia-reglas-fiscales-deficit,rechazar-reglas,bng,0,estimada,,acuerdo A/B,9ec8098d
+medio_ambiente-centrales-nucleares,ampliar-vida,pp,2,documentada,programa:pp-medio_ambiente-1,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,psoe,-2,documentada,programa:psoe-medio_ambiente-2,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,vox,2,documentada,programa:vox-medio_ambiente-3,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,sumar,-2,documentada,programa:sumar-medio_ambiente-2,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,erc,0,estimada,programa:erc-medio_ambiente-8,"diferencia leve (A=0, B=-1): el más cercano a 0",5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,junts,0,estimada,programa:junts-medio_ambiente-6,"diferencia leve (A=0, B=1): el más cercano a 0",5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,bildu,0,estimada,,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,pnv,0,estimada,,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,ampliar-vida,bng,-1,estimada,programa:bng-medio_ambiente-9,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,pp,-1,estimada,programa:pp-medio_ambiente-1,"diferencia leve (A=-2, B=-1): el más cercano a 0",5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,psoe,2,documentada,programa:psoe-medio_ambiente-2,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,vox,-2,documentada,programa:vox-medio_ambiente-3,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,sumar,1,documentada,programa:sumar-medio_ambiente-2,"diferencia leve (A=1, B=2): el más cercano a 0",5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,erc,1,estimada,programa:erc-medio_ambiente-8,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,junts,0,estimada,programa:junts-medio_ambiente-6,"diferencia leve (A=0, B=-1): el más cercano a 0",5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,bildu,0,estimada,,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,pnv,0,estimada,,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-ordenado,bng,1,estimada,programa:bng-medio_ambiente-9,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,pp,-2,estimada,programa:pp-medio_ambiente-1,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,psoe,1,estimada,programa:psoe-medio_ambiente-2,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,vox,-2,documentada,programa:vox-medio_ambiente-3,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,sumar,2,documentada,programa:sumar-medio_ambiente-2,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,erc,0,estimada,programa:erc-medio_ambiente-8,"diferencia leve (A=0, B=1): el más cercano a 0",5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,junts,0,estimada,programa:junts-medio_ambiente-6,"diferencia leve (A=0, B=-1): el más cercano a 0",5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,bildu,0,estimada,,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,pnv,0,estimada,,acuerdo A/B,5f09daf0
+medio_ambiente-centrales-nucleares,cierre-moratoria,bng,0,estimada,programa:bng-medio_ambiente-9,"diferencia leve (A=0, B=1): el más cercano a 0",5f09daf0
+defensa-otan-europa,salir-otan,pp,-2,documentada,programa:pp-defensa-2|programa:pp-defensa-7,acuerdo A/B,db2c7495
+defensa-otan-europa,salir-otan,psoe,-1,estimada,programa:psoe-defensa-1|programa:psoe-defensa-4,"revisión final (A=-2, B=0, árbitro=-1 sin estar seguro): Cumple compromisos internacionales de inversión y apoya a aliados; no cita la OTAN expresamente, así que se aleja solo por deducción.",db2c7495
+defensa-otan-europa,salir-otan,vox,0,estimada,programa:vox-defensa-5,"diferencia leve (A=0, B=1): el más cercano a 0",db2c7495
+defensa-otan-europa,salir-otan,sumar,-1,documentada,programa:sumar-defensa-5,"árbitro (A=-1, B=1): Desplazar progresivamente las garantías de la OTAN hacia autonomía europea no es salir de la OTAN ni de forma inmediata.",db2c7495
+defensa-otan-europa,salir-otan,erc,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,salir-otan,junts,-1,estimada,programa:junts-defensa-4,"diferencia leve (A=-2, B=-1): el más cercano a 0",db2c7495
+defensa-otan-europa,salir-otan,bildu,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,salir-otan,pnv,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,salir-otan,bng,2,documentada,programa:bng-defensa-1,acuerdo A/B,db2c7495
+defensa-otan-europa,sustituir-otan-ue,pp,-2,documentada,programa:pp-defensa-2|programa:pp-defensa-7,acuerdo A/B,db2c7495
+defensa-otan-europa,sustituir-otan-ue,psoe,0,estimada,programa:psoe-defensa-3,"revisión final (A=-1, B=1, árbitro=0 sin estar seguro): Refuerza la defensa europea y PESCO, pero nada sobre sustituir a la OTAN; ambiguo, valor prudente 0.",db2c7495
+defensa-otan-europa,sustituir-otan-ue,vox,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,sustituir-otan-ue,sumar,2,documentada,programa:sumar-defensa-5,acuerdo A/B,db2c7495
+defensa-otan-europa,sustituir-otan-ue,erc,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,sustituir-otan-ue,junts,0,estimada,programa:junts-defensa-1|programa:junts-defensa-4,"diferencia leve (A=0, B=1): el más cercano a 0",db2c7495
+defensa-otan-europa,sustituir-otan-ue,bildu,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,sustituir-otan-ue,pnv,1,estimada,programa:pnv-defensa-1,acuerdo A/B,db2c7495
+defensa-otan-europa,sustituir-otan-ue,bng,-1,estimada,programa:bng-defensa-1,"revisión final (A=-1, B=1, árbitro=-1 sin estar seguro): Quiere salir de la OTAN y disolverla por imperialista, no sustituirla gradualmente; no propone defensa de la UE. Se aleja, deducido.",db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,pp,0,documentada,programa:pp-defensa-2|programa:pp-defensa-7,"diferencia leve (A=0, B=1): el más cercano a 0",db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,psoe,1,estimada,programa:psoe-defensa-3,acuerdo A/B,db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,vox,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,sumar,0,estimada,programa:sumar-defensa-5,"diferencia leve (A=0, B=-1): el más cercano a 0",db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,erc,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,junts,2,documentada,programa:junts-defensa-1|programa:junts-defensa-4,acuerdo A/B,db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,bildu,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,pnv,1,estimada,programa:pnv-defensa-1,acuerdo A/B,db2c7495
+defensa-otan-europa,ejercito-ue-en-otan,bng,-2,documentada,programa:bng-defensa-1,acuerdo A/B,db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,pp,2,documentada,programa:pp-defensa-2|programa:pp-defensa-7,acuerdo A/B,db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,psoe,1,estimada,programa:psoe-defensa-1|programa:psoe-defensa-3,acuerdo A/B,db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,vox,0,estimada,programa:vox-defensa-5,"diferencia leve (A=0, B=-1): el más cercano a 0",db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,sumar,-1,documentada,programa:sumar-defensa-5,"diferencia leve (A=-2, B=-1): el más cercano a 0",db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,erc,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,junts,1,documentada,programa:junts-defensa-1|programa:junts-defensa-4,"diferencia leve (A=1, B=2): el más cercano a 0",db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,bildu,0,estimada,,acuerdo A/B,db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,pnv,0,estimada,programa:pnv-defensa-1,"diferencia leve (A=0, B=1): el más cercano a 0",db2c7495
+defensa-otan-europa,otan-base-ue-apoyo,bng,-2,documentada,programa:bng-defensa-1|programa:bng-defensa-2,acuerdo A/B,db2c7495
+inmigracion-ayudas-empadronamiento,residencia-legal,pp,0,estimada,,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,psoe,0,estimada,programa:psoe-inmigracion-6,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,vox,2,documentada,programa:vox-inmigracion-11|programa:vox-inmigracion-4,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,sumar,-1,documentada,programa:sumar-inmigracion-7,"diferencia leve (A=-2, B=-1): el más cercano a 0",0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,erc,-1,estimada,programa:erc-inmigracion-2|programa:erc-inmigracion-7|programa:erc-inmigracion-9,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,junts,0,estimada,,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,bildu,-1,documentada,programa:bildu-inmigracion-1,"diferencia leve (A=-2, B=-1): el más cercano a 0",0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,pnv,0,estimada,,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,residencia-legal,bng,-2,documentada,programa:bng-inmigracion-1,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,pp,0,estimada,,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,psoe,0,estimada,programa:psoe-inmigracion-6,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,vox,-2,documentada,programa:vox-inmigracion-11|programa:vox-inmigracion-4,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,sumar,2,documentada,programa:sumar-inmigracion-7,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,erc,1,estimada,programa:erc-inmigracion-2|programa:erc-inmigracion-7|programa:erc-inmigracion-9,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,junts,0,estimada,,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,bildu,2,documentada,programa:bildu-inmigracion-1,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,pnv,0,estimada,,acuerdo A/B,0f3e01db
+inmigracion-ayudas-empadronamiento,sin-condicion-administrativa,bng,2,documentada,programa:bng-inmigracion-1,acuerdo A/B,0f3e01db
+seguridad_justicia-ley-mordaza-policia,derogar,pp,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,psoe,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,vox,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,sumar,1,documentada,programa:sumar-seguridad_justicia-2|programa:sumar-seguridad_justicia-4,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,erc,2,documentada,programa:erc-seguridad_justicia-2,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,junts,0,documentada,programa:junts-seguridad_justicia-6,"diferencia leve (A=0, B=-1): el más cercano a 0",b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,bildu,2,documentada,programa:bildu-seguridad_justicia-1|programa:bildu-seguridad_justicia-2,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,pnv,1,estimada,programa:pnv-seguridad_justicia-5,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,derogar,bng,2,documentada,programa:bng-seguridad_justicia-1,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,pp,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,psoe,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,vox,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,sumar,2,documentada,programa:sumar-seguridad_justicia-2|programa:sumar-seguridad_justicia-4,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,erc,0,documentada,programa:erc-seguridad_justicia-2,"diferencia leve (A=0, B=-1): el más cercano a 0",b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,junts,1,documentada,programa:junts-seguridad_justicia-6,"diferencia leve (A=2, B=1): el más cercano a 0",b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,bildu,0,documentada,programa:bildu-seguridad_justicia-1|programa:bildu-seguridad_justicia-2,"diferencia leve (A=0, B=1): el más cercano a 0",b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,pnv,0,estimada,programa:pnv-seguridad_justicia-5,"diferencia leve (A=1, B=0): el más cercano a 0",b4694c83
+seguridad_justicia-ley-mordaza-policia,reformar,bng,-1,documentada,programa:bng-seguridad_justicia-1,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,pp,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,psoe,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,vox,0,estimada,,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,sumar,-2,documentada,programa:sumar-seguridad_justicia-4,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,erc,-2,documentada,programa:erc-seguridad_justicia-2,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,junts,-1,documentada,programa:junts-seguridad_justicia-6,"diferencia leve (A=-2, B=-1): el más cercano a 0",b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,bildu,-2,documentada,programa:bildu-seguridad_justicia-1,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,pnv,-2,estimada,programa:pnv-seguridad_justicia-5,acuerdo A/B,b4694c83
+seguridad_justicia-ley-mordaza-policia,mantener,bng,-2,documentada,programa:bng-seguridad_justicia-1,acuerdo A/B,b4694c83

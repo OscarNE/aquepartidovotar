@@ -5,7 +5,7 @@ La web ofrece dos tests, cada uno con sus preguntas y sus efectos:
 | Test | Pruebas | Cambia |
 |---|---|---|
 | `votaciones/` | Lo que votó cada partido en el Congreso | Poco: se añaden votaciones |
-| `programas/` | Lo que propone cada partido en su programa electoral | Al salir programas nuevos: se recodifican los efectos |
+| `programas/` | Lo que propone cada partido en su programa electoral | Al salir programas nuevos: se regeneran las preguntas (lo anterior, a `data/archivo/`) |
 
 Cada directorio tiene:
 

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP propone conciertos de al menos seis años con módulos que cubran el coste real y Junts actualizar los módulos a costes reales; Vox defiende la elección de centro en todos los niveles. Frente Amplio quiere dirigir el 100 % de los fondos públicos a la educación pública. Podemos propone una única red pública de gestión directa y BNG suprimir progresivamente los conciertos.
+
+id = "educacion-concertada-publica"
+tema = "educacion"
+texto = "¿Qué papel deben tener los colegios concertados (privados con financiación pública) en el sistema educativo?"
+contexto = "Los conciertos son acuerdos por los que centros de titularidad privada reciben fondos públicos para ofrecer plazas sin cuota a las familias. Los programas difieren sobre cuánto debe financiarse la concertada y si debe convivir con la red pública."
+propuestas = ["pp-educacion-2", "junts-educacion-2", "vox-educacion-2", "frente-amplio-educacion-2", "podemos-educacion-1", "bng-educacion-2"]
+
+[[respuestas]]
+id = "reforzar-concertada"
+texto = "Reforzar la concertada con conciertos más largos y módulos de financiación actualizados a su coste."
+
+[[respuestas]]
+id = "mantener-ambas"
+texto = "Mantener las dos redes con el reparto actual de fondos y plazas, sin cambios sustanciales."
+
+[[respuestas]]
+id = "priorizar-publica"
+texto = "Destinar los fondos públicos de forma prioritaria a la red pública y no ampliar la concertada."
+
+[[respuestas]]
+id = "red-publica-unica"
+texto = "Avanzar hacia una única red pública y suprimir progresivamente los conciertos."

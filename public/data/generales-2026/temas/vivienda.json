@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -977,12 +983,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -991,180 +998,53 @@
       ],
       "questions": [
         {
-          "id": "vivienda-control-alquileres",
+          "id": "vivienda-ayudas-compra-jovenes",
           "level": 20,
-          "prompt": "¿Qué debería hacer el Estado respecto a los precios de los alquileres?",
-          "context": "Hay quien sostiene que fijar límites a los precios abarata el alquiler y quien sostiene que reduce la oferta disponible. También se debate si el Estado debe actuar sobre los precios, sobre la oferta de vivienda o no intervenir.",
+          "prompt": "¿Cómo debería ayudarse a los jóvenes a comprar su primera vivienda?",
+          "context": "Las ayudas a la compra facilitan el acceso, pero tienen coste para las arcas públicas y algunos temen que sostengan los precios.",
           "answers": [
             {
-              "id": "topes-obligatorios",
-              "label": "Establecer topes de precio en todas las zonas del país que cumplan criterios objetivos de mercado tensionado.",
+              "id": "rebaja-impuestos",
+              "label": "Rebajar o eliminar impuestos de la compra de la primera vivienda.",
               "positions": {
                 "pp": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-vivienda-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-vivienda-2"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-vivienda-8"
-                  ]
-                },
-                "sumar": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-vivienda-2"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-vivienda-1"
-                  ]
-                },
-                "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-vivienda-3"
-                  ]
-                },
-                "bildu": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-vivienda-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-vivienda-2"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "topes-autonomicos",
-              "label": "Permitir que cada comunidad autónoma decida si pone topes de precio al alquiler en su territorio.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-vivienda-1"
+                    "programa:pp-vivienda-4",
+                    "programa:pp-vivienda-6"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-vivienda-2"
-                  ]
+                  "sources": []
                 },
                 "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-vivienda-8"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-vivienda-2"
-                  ]
-                },
-                "erc": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-vivienda-1"
+                    "programa:vox-vivienda-3"
                   ]
                 },
-                "junts": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-vivienda-3"
-                  ]
-                },
-                "bildu": {
+                "frente-amplio": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-vivienda-1"
+                    "programa:frente-amplio-vivienda-1"
                   ]
                 },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-vivienda-2"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "incentivos-fiscales",
-              "label": "No poner topes, y dar ventajas fiscales a quien alquile por debajo de un precio de referencia.",
-              "positions": {
-                "pp": {
+                "podemos": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pp-vivienda-9"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-vivienda-2"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-vivienda-10"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-vivienda-2"
+                    "programa:podemos-vivienda-7",
+                    "programa:podemos-vivienda-8"
                   ]
                 },
                 "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
                     "programa:erc-vivienda-5"
                   ]
@@ -1173,202 +1053,49 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-vivienda-7"
+                    "programa:junts-vivienda-3",
+                    "programa:junts-vivienda-6"
                   ]
                 },
                 "bildu": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-vivienda-1"
+                    "programa:bildu-vivienda-4"
                   ]
                 },
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-vivienda-4"
+                    "programa:pnv-vivienda-7"
                   ]
                 },
                 "bng": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bng-vivienda-5"
+                    "programa:bng-vivienda-3"
                   ]
                 }
               }
             },
             {
-              "id": "mas-oferta-publica",
-              "label": "No poner topes, y ampliar la oferta con más vivienda pública de alquiler y suelo público.",
-              "positions": {
-                "pp": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-vivienda-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-vivienda-1",
-                    "programa:psoe-vivienda-4"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-vivienda-4"
-                  ]
-                },
-                "sumar": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-vivienda-1",
-                    "programa:sumar-vivienda-7"
-                  ]
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-vivienda-3",
-                    "programa:erc-vivienda-4"
-                  ]
-                },
-                "junts": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:junts-vivienda-1",
-                    "programa:junts-vivienda-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-vivienda-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-vivienda-1"
-                  ]
-                },
-                "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-vivienda-1",
-                    "programa:bng-vivienda-2",
-                    "programa:bng-vivienda-3",
-                    "programa:bng-vivienda-6"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "mercado-libre",
-              "label": "No poner topes ni incentivos de precio, y retirar la regulación vigente para que los fije el mercado.",
-              "positions": {
-                "pp": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-vivienda-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-vivienda-2"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-vivienda-7",
-                    "programa:vox-vivienda-8"
-                  ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-vivienda-2"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-vivienda-1"
-                  ]
-                },
-                "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-vivienda-7"
-                  ]
-                },
-                "bildu": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-vivienda-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-vivienda-4"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-vivienda-1"
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "id": "vivienda-ayudas-compra",
-          "level": 50,
-          "prompt": "¿Cómo debería apoyar el Estado el acceso a la primera vivienda, si debe hacerlo?",
-          "context": "Los programas electorales plantean distintas vías para facilitar el acceso a la primera vivienda: ayudas económicas o fiscales a quien compra, o actuaciones sobre la oferta de vivienda pública.",
-          "answers": [
-            {
-              "id": "ayudas-jovenes",
-              "label": "Ayudas dirigidas a jóvenes, como avales públicos para la hipoteca o incentivos al ahorro previo",
+              "id": "prestamos-avales",
+              "label": "Dar préstamos o avales públicos para cubrir la entrada.",
               "positions": {
                 "pp": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-vivienda-2"
+                    "programa:pp-vivienda-5",
+                    "programa:pp-vivienda-6"
                   ]
                 },
                 "psoe": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-vivienda-5",
                     "programa:psoe-vivienda-6"
                   ]
                 },
@@ -1377,11 +1104,19 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-vivienda-4"
+                    "programa:frente-amplio-vivienda-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-vivienda-7",
+                    "programa:podemos-vivienda-8"
                   ]
                 },
                 "erc": {
@@ -1404,161 +1139,104 @@
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 1,
-                  "confidence": "documented",
                   "sources": [
-                    "programa:bng-vivienda-7"
+                    "programa:pnv-vivienda-7"
                   ]
-                }
-              }
-            },
-            {
-              "id": "rebaja-impuestos",
-              "label": "Rebajas fiscales en la compra de la vivienda habitual para cualquier comprador",
-              "positions": {
-                "pp": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-vivienda-9"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-vivienda-6"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-vivienda-11",
-                    "programa:vox-vivienda-5",
-                    "programa:vox-vivienda-6"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-vivienda-1",
-                    "programa:sumar-vivienda-10"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-vivienda-5"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-vivienda-7"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
                 },
                 "bng": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bng-vivienda-5"
+                    "programa:bng-vivienda-3"
                   ]
                 }
               }
             },
             {
-              "id": "vivienda-publica",
-              "label": "Más vivienda pública de alquiler, en lugar de ayudas a la compra",
+              "id": "parque-publico",
+              "label": "Destinar el dinero público a construir vivienda pública de alquiler en vez de ayudar a comprar.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-vivienda-2",
-                    "programa:pp-vivienda-3"
+                    "programa:pp-vivienda-1",
+                    "programa:pp-vivienda-4",
+                    "programa:pp-vivienda-6"
                   ]
                 },
                 "psoe": {
-                  "effect": 2,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-vivienda-1",
-                    "programa:psoe-vivienda-4"
+                    "programa:psoe-vivienda-2",
+                    "programa:psoe-vivienda-3",
+                    "programa:psoe-vivienda-8"
                   ]
                 },
                 "vox": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:vox-vivienda-10",
-                    "programa:vox-vivienda-11",
-                    "programa:vox-vivienda-5",
-                    "programa:vox-vivienda-7",
-                    "programa:vox-vivienda-8"
+                    "programa:vox-vivienda-3",
+                    "programa:vox-vivienda-4",
+                    "programa:vox-vivienda-5"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-vivienda-1"
+                  ]
+                },
+                "podemos": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-vivienda-1",
-                    "programa:sumar-vivienda-7",
-                    "programa:sumar-vivienda-8"
+                    "programa:podemos-vivienda-7",
+                    "programa:podemos-vivienda-8",
+                    "programa:podemos-vivienda-9"
                   ]
                 },
                 "erc": {
                   "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-vivienda-3",
-                    "programa:erc-vivienda-4"
+                    "programa:erc-vivienda-2",
+                    "programa:erc-vivienda-3"
                   ]
                 },
                 "junts": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:junts-vivienda-1",
-                    "programa:junts-vivienda-2"
+                    "programa:junts-vivienda-5",
+                    "programa:junts-vivienda-6",
+                    "programa:junts-vivienda-8"
                   ]
                 },
                 "bildu": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bildu-vivienda-8"
+                  ]
                 },
                 "pnv": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-vivienda-1",
-                    "programa:pnv-vivienda-3"
+                    "programa:pnv-vivienda-7"
                   ]
                 },
                 "bng": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-vivienda-1",
-                    "programa:bng-vivienda-2",
-                    "programa:bng-vivienda-3"
+                    "programa:bng-vivienda-3",
+                    "programa:bng-vivienda-5",
+                    "programa:bng-vivienda-9"
                   ]
                 }
               }
@@ -1566,93 +1244,257 @@
           ]
         },
         {
-          "id": "vivienda-parque-publico",
+          "id": "vivienda-control-alquileres",
           "level": 50,
-          "prompt": "¿Qué medida debería ser la principal para aumentar la oferta de vivienda asequible?",
-          "context": "La oferta de vivienda asequible puede ampliarse con distintos instrumentos, que implican de forma diferente a las administraciones públicas, a los propietarios y a los promotores privados.",
+          "prompt": "¿Qué debería hacer la ley con los precios del alquiler?",
+          "context": "Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna.",
           "answers": [
             {
-              "id": "promocion-publica",
-              "label": "Que las administraciones promuevan directamente vivienda de alquiler con inversión y suelo públicos.",
+              "id": "limite-general",
+              "label": "Fijar por ley una rebaja o un tope de los precios del alquiler en general.",
               "positions": {
                 "pp": {
-                  "effect": 1,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-vivienda-3"
+                    "programa:pp-vivienda-2"
                   ]
                 },
                 "psoe": {
-                  "effect": 2,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-vivienda-1"
+                    "programa:psoe-vivienda-5"
                   ]
                 },
                 "vox": {
-                  "effect": 0,
+                  "effect": -2,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:vox-vivienda-4"
+                    "programa:vox-vivienda-1"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-vivienda-3"
+                  ]
+                },
+                "podemos": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-vivienda-1"
+                    "programa:podemos-vivienda-1"
                   ]
                 },
                 "erc": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:erc-vivienda-3",
-                    "programa:erc-vivienda-4"
+                    "programa:erc-vivienda-1"
                   ]
                 },
                 "junts": {
-                  "effect": 1,
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-vivienda-1",
-                    "programa:junts-vivienda-2"
+                    "programa:junts-vivienda-7"
                   ]
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
                   "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-vivienda-1"
+                    "programa:bildu-vivienda-3"
                   ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "bng": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-vivienda-1",
-                    "programa:bng-vivienda-2"
+                    "programa:bng-vivienda-1"
                   ]
                 }
               }
             },
             {
-              "id": "reserva-obligatoria",
-              "label": "Que la norma obligue a reservar un porcentaje de las nuevas promociones para vivienda protegida.",
+              "id": "limite-zonas-tensionadas",
+              "label": "Limitar por ley las subidas solo en las zonas declaradas tensionadas.",
               "positions": {
                 "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-vivienda-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-vivienda-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-vivienda-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-vivienda-1"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-vivienda-3",
+                    "programa:bildu-vivienda-8"
+                  ]
+                },
+                "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "psoe": {
+                "bng": {
                   "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-vivienda-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-limites",
+              "label": "No limitar precios, eliminar las zonas tensionadas y dar deducciones fiscales al alquiler.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
                   "confidence": "documented",
+                  "sources": [
+                    "programa:pp-vivienda-2",
+                    "programa:pp-vivienda-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-vivienda-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-vivienda-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-3",
+                    "programa:junts-vivienda-7"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-vivienda-3",
+                    "programa:bildu-vivienda-8"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-1"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "vivienda-grandes-tenedores",
+          "level": 50,
+          "prompt": "¿Qué medida principal debería aplicarse a los fondos de inversión y las empresas que poseen muchas viviendas?",
+          "context": "Los grandes tenedores son fondos, sociedades y particulares con muchos inmuebles. Hay quien cree que su peso influye en los precios y quien cree que limitar su actividad puede reducir la inversión y la oferta. Cada respuesta describe una medida principal distinta.",
+          "answers": [
+            {
+              "id": "expropiar",
+              "label": "Expropiar, total o de uso, las viviendas que superen un número determinado.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-vivienda-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
                     "programa:psoe-vivienda-4"
                   ]
@@ -1661,25 +1503,36 @@
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:vox-vivienda-4"
+                    "programa:vox-vivienda-8"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-vivienda-6"
+                    "programa:frente-amplio-vivienda-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-vivienda-4"
                   ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:erc-vivienda-7"
+                  ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-vivienda-4"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
@@ -1689,87 +1542,30 @@
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
                   "sources": [
-                    "programa:bng-vivienda-3"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "liberar-suelo",
-              "label": "Que se libere más suelo y se dé más seguridad jurídica al urbanismo para que construya el sector privado.",
-              "positions": {
-                "pp": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-vivienda-4"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-vivienda-4"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-vivienda-1",
-                    "programa:sumar-vivienda-10"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-vivienda-3"
+                    "programa:pnv-vivienda-5"
                   ]
                 },
                 "bng": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
+                    "programa:bng-vivienda-4",
                     "programa:bng-vivienda-6"
                   ]
                 }
               }
             },
             {
-              "id": "incentivos-alquiler",
-              "label": "Que se den beneficios fiscales a los propietarios para que pongan en alquiler las viviendas vacías.",
+              "id": "prohibir-compra",
+              "label": "Prohibir o limitar que compren más viviendas con fines distintos a residir.",
               "positions": {
                 "pp": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pp-vivienda-2"
+                  ]
                 },
                 "psoe": {
                   "effect": 0,
@@ -1777,51 +1573,222 @@
                   "sources": []
                 },
                 "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-vivienda-8"
+                  ]
+                },
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-vivienda-10"
+                    "programa:frente-amplio-vivienda-4"
                   ]
                 },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-vivienda-10"
+                    "programa:podemos-vivienda-3"
                   ]
                 },
                 "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-5",
+                    "programa:erc-vivienda-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-vivienda-4"
+                  ]
+                },
+                "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-vivienda-5"
+                    "programa:pnv-vivienda-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "fiscalidad",
+              "label": "Permitirles operar, pero con una fiscalidad más exigente que la del resto.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-8"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-vivienda-10",
+                    "programa:frente-amplio-vivienda-9"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-vivienda-10"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-5",
+                    "programa:erc-vivienda-7"
                   ]
                 },
                 "junts": {
                   "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-vivienda-7"
+                    "programa:junts-vivienda-9"
                   ]
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-vivienda-6"
+                  ]
                 },
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-vivienda-1",
-                    "programa:pnv-vivienda-4"
+                    "programa:pnv-vivienda-5"
                   ]
                 },
                 "bng": {
-                  "effect": 0,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-vivienda-5"
+                    "programa:bng-vivienda-6",
+                    "programa:bng-vivienda-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "sin-medidas",
+              "label": "No aplicarles medidas específicas y actuar solo aumentando la construcción.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-vivienda-1",
+                    "programa:pp-vivienda-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-vivienda-4"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-vivienda-4",
+                    "programa:vox-vivienda-8"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-vivienda-10",
+                    "programa:frente-amplio-vivienda-2",
+                    "programa:frente-amplio-vivienda-4"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-vivienda-3",
+                    "programa:podemos-vivienda-4"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-vivienda-7"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-vivienda-4",
+                    "programa:junts-vivienda-9"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-vivienda-4",
+                    "programa:bildu-vivienda-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-vivienda-1",
+                    "programa:pnv-vivienda-2",
+                    "programa:pnv-vivienda-5"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-vivienda-4",
+                    "programa:bng-vivienda-6",
+                    "programa:bng-vivienda-7"
                   ]
                 }
               }
@@ -2200,320 +2167,411 @@
         "bng": "yes"
       }
     },
-    "programa:bildu-vivienda-1": {
+    "programa:bildu-vivienda-3": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 4",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=4",
-      "quote": "Recuperar, de manera indefinida, la prórroga automática de los contratos de alquiler en caso de renovación, manteniendo condiciones y cuantías de renta.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=4:~:text=Recuperar%2C%20de%20manera%20indefinida%2C,y%20cuant%C3%ADas%20de%20renta."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 5",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=5",
+      "quote": "Establecer de manera estructural el máximo de 2% de actualización anual de renta en los contratos de arrendamiento",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=5:~:text=Establecer%20de%20manera%20estructural%20el%20m%C3%A1ximo%20de%202%25,anual%20de%20renta%20en%20los%20contratos%20de%20arrendamiento"
+    },
+    "programa:bildu-vivienda-4": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 5",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=5",
+      "quote": "Prohibición de la compra especulativa de viviendas por parte de entidades jurídicas con ánimo de lucro, fondos de inversión y persona gran tenedora física o jurídica.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=5:~:text=Prohibici%C3%B3n%20de%20la%20compra,tenedora%20f%C3%ADsica%20o%20jur%C3%ADdica."
+    },
+    "programa:bildu-vivienda-6": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 6",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=6",
+      "quote": "Eliminar las SOCIMIs como figura promotora de vivienda, acabando así con las ventajas y privilegios fis - cales de las que gozan",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=6:~:text=Eliminar%20las%20SOCIMIs%20como,de%20las%20que%20gozan"
+    },
+    "programa:bildu-vivienda-8": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 5",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=5",
+      "quote": "Un mecanismo especial de financiación estatal dirigido a ayuntamientos que hayan aplicado y declarado zonas tensionadas",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=5:~:text=Un%20mecanismo%20especial%20de,y%20declarado%20zonas%20tensionadas"
     },
     "programa:bng-vivienda-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
-      "quote": "Aumentar o investimento destinado á vivenda até alcanzar os 250 euros por habitante.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Aumentar%20o%20investimento%20destinado,250%20euros%20por%20habitante."
-    },
-    "programa:bng-vivienda-2": {
-      "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
-      "quote": "transferir de forma gratuíta as vivendas, solos e promocións da SAREB, de forma que permitan aumentar a oferta de parque público de vivenda do IGVS",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=transferir%20de%20forma%20gratu%C3%ADta,de%20vivenda%20do%20IGVS"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 12",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12",
+      "quote": "Topar por lei os prezos dos alugueiros e prohibir os desafiuzamentos de persoas en situación de vulnerabilidade",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12:~:text=Topar%20por%20lei%20os,en%20situaci%C3%B3n%20de%20vulnerabilidade"
     },
     "programa:bng-vivienda-3": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
-      "quote": "Incrementar as reservas mínimas de solo de vivenda protexida, especialmente para actuacións de renovación e rexeneración urbanas.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Incrementar%20as%20reservas%20m%C3%ADnimas,renovaci%C3%B3n%20e%20rexeneraci%C3%B3n%20urbanas."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 12",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12",
+      "quote": "Destinar o 3% dos Orzamentos Xerais do Estado para financiar mediante o Plan estatal de vivenda a creación dun parque público de alugueiro permanente.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12:~:text=Destinar%20o%203%25%20dos,p%C3%BAblico%20de%20alugueiro%20permanente."
+    },
+    "programa:bng-vivienda-4": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 12",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12",
+      "quote": "Facilitar a expropiación forzosa de vivendas de promoción públicas adquiridas por fondos de investimento.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12:~:text=Facilitar%20a%20expropiaci%C3%B3n%20forzosa,por%20fondos%20de%20investimento."
     },
     "programa:bng-vivienda-5": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
-      "quote": "Ampliar os criterios de recargo do IBI de forma que promovan unha maior mobilización da vivenda baleira.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Ampliar%20os%20criterios%20de,mobilizaci%C3%B3n%20da%20vivenda%20baleira."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 13",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=13",
+      "quote": "Transferir gratuitamente os solos e vivendas da Sareb ao IGVS para a súa incorporación ao parque público de vivenda en alugueiro.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=13:~:text=Transferir%20gratuitamente%20os%20solos,de%20vivenda%20en%20alugueiro."
     },
     "programa:bng-vivienda-6": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 15",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15",
-      "quote": "Evitar a degradación, o alleamento e a privatización do patrimonio público do solo e da vivenda, nomeadamente de entidades estatais como AdIF, INVIEd ou Portos do Estado",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=15:~:text=Evitar%20a%20degradaci%C3%B3n%2C%20o,ou%20Portos%20do%20Estado"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 14",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=14",
+      "quote": "estabelecemento de canon á vivenda desocupada (importe de como mínimo 10 euros por metro cadrado, incrementándose un 10% anual até o triplo do importe inicial)",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=14:~:text=estabelecemento%20de%20canon%20%C3%A1,triplo%20do%20importe%20inicial%29"
     },
     "programa:bng-vivienda-7": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 16",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16",
-      "quote": "Modificar os criterios do bono xove de vivenda, para adecualo á realidade dos pisos compartidos.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=16:~:text=Modificar%20os%20criterios%20do,realidade%20dos%20pisos%20compartidos."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 13",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=13",
+      "quote": "Aplicar recargos no Imposto de Sociedades a fondos e SOCIMIs que incumpran a función social da vivenda.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=13:~:text=Aplicar%20recargos%20no%20Imposto,funci%C3%B3n%20social%20da%20vivenda."
+    },
+    "programa:bng-vivienda-9": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 12",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12",
+      "quote": "Garantir legalmente o carácter permanentemente público das vivendas financiadas con recursos públicos e impedir a súa privatización.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=12:~:text=Garantir%20legalmente%20o%20car%C3%A1cter,impedir%20a%20s%C3%BAa%20privatizaci%C3%B3n."
     },
     "programa:erc-vivienda-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 114",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114",
-      "quote": "puguin regular íntegrament els contractes d’arrendaments urbans, incloent la regulació dels preus de lloguer, la durada dels contractes i les seves pròrrogues",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114:~:text=puguin%20regular%20%C3%ADntegrament%20els,i%20les%20seves%20pr%C3%B2rrogues"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 19",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19",
+      "quote": "Impulsar l’aprovació d’una legislació estatal, per la via de l’article 150.1 de la Constitució espanyola, que delegui formalment a la Generalitat de Catalunya la facultat de legislar",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19"
+    },
+    "programa:erc-vivienda-2": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 19",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19",
+      "quote": "que dediqui a aquestes polítiques almenys l’1,5 % del Producte Interior Brut (PIB)",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19:~:text=que%20dediqui%20a%20aquestes,Producte%20Interior%20Brut%20%28PIB%29"
     },
     "programa:erc-vivienda-3": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 114",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114",
-      "quote": "Incrementar el parc d’habitatge existent sotmès a algun tipus de protecció pública",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=114"
-    },
-    "programa:erc-vivienda-4": {
-      "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 115",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115",
-      "quote": "Proposició de llei de per a recuperar els pisos de la Sareb.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115:~:text=Proposici%C3%B3%20de%20llei%20de,pisos%20de%20la%20Sareb."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 19",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19",
+      "quote": "Traspàs immediat de tots els immobles de la SAREB i Casa 47 a la Generalitat de Catalunya.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19:~:text=Trasp%C3%A0s%20immediat%20de%20tots,la%20Generalitat%20de%20Catalunya."
     },
     "programa:erc-vivienda-5": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 115",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115",
-      "quote": "Restablir la deducció en l’IRPF de les rendes de lloguer de l’habitatge habitual als arrendataris",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=115"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 19",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19",
+      "quote": "Incrementar els tipus de l’IV A i l’ITP sobre la compra d’habitatge quan aquest es destini a usos diferents a l’habitatge habitual.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=19"
     },
-    "programa:junts-vivienda-1": {
+    "programa:erc-vivienda-7": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 94",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=94",
-      "quote": "augmentar progressivament els fons estatals destinats a polítiques d’habitatge, per a situar-los en la mitjana europea, del 0,6 % del PIB",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=94:~:text=augmentar%20progressivament%20els%20fons,0%2C6%20%25%20del%20PIB"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 20",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=20",
+      "quote": "Imposar noves limitacions i obligacions fiscals als fons voltors i grans tenidors que operin al mercat destinant pisos i cases a usos diferents dels d’habitatge habitual.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=20"
     },
-    "programa:junts-vivienda-2": {
+    "programa:frente-amplio-vivienda-1": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 95",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95",
-      "quote": "Exigir la transmissió a la Generalitat i als ajuntaments del 30% dels pisos buits que la SAREB té a Catalunya",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95:~:text=Exigir%20la%20transmissi%C3%B3%20a,SAREB%20t%C3%A9%20a%20Catalunya"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 10",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=10",
+      "quote": "Asignación presupuestaria permanente del 1 % del PIB anual (aprox. 17.000 M€/ año) consagrada a la creación del parque público de vivienda.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=10:~:text=Asignaci%C3%B3n%20presupuestaria%20permanente%20del,parque%20p%C3%BAblico%20de%20vivienda."
+    },
+    "programa:frente-amplio-vivienda-10": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 18",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=18",
+      "quote": "Crearemos un impuesto del 10 % sobre el valor de los pisos que afectará a las empresas desde el primer inmueble y a los particulares a partir del cuarto",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=18:~:text=Crearemos%20un%20impuesto%20del,a%20partir%20del%20cuarto"
+    },
+    "programa:frente-amplio-vivienda-2": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 10",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=10",
+      "quote": "Aprobación de la Ley de Expropiación de Viviendas a Propietarios Corporativos Privados",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=10:~:text=Aprobaci%C3%B3n%20de%20la%20Ley,a%20Propietarios%20Corporativos%20Privados"
+    },
+    "programa:frente-amplio-vivienda-3": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 13",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=13",
+      "quote": "el techo máximo de la mensualidad será la cifra menor resultante de comparar el 25 % de la renta neta media por hogar de la sección censal y el tope fijado por el índice SERPAVI",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=13:~:text=el%20techo%20m%C3%A1ximo%20de,por%20el%20%C3%ADndice%20SERPAVI"
+    },
+    "programa:frente-amplio-vivienda-4": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 11",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=11",
+      "quote": "Prohibiremos por ley la compra de viviendas residenciales para cualquier fin que no sea la residencia habitual y permanente de la persona compradora",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=11:~:text=Prohibiremos%20por%20ley%20la,de%20la%20persona%20compradora"
+    },
+    "programa:frente-amplio-vivienda-9": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 17",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=17",
+      "quote": "Derogaremos de forma inmediata y definitiva el régimen fiscal especial regulado para las Sociedades Anónimas Cotizadas de Inversión en el Mercado",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=17:~:text=Derogaremos%20de%20forma%20inmediata,Inversi%C3%B3n%20en%20el%20Mercado"
     },
     "programa:junts-vivienda-3": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 96",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=96",
-      "quote": "Impulsar un canvi en profunditat de la Llei d’Arrendaments Urbans (LAU)",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=96"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 17",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=17",
+      "quote": "Recuperar la deducció del 15% a l’IRPF pel lloguer de l’habitatge habitual.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=17"
+    },
+    "programa:junts-vivienda-4": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 17",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=17",
+      "quote": "Prohibir fins al 2028 que les entitats financeres i les seves immobiliàries, els fons d’inversió i les entitats de gestió d’actius comprin habitatges.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=17"
+    },
+    "programa:junts-vivienda-5": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 18",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=18",
+      "quote": "Exigir la cessió sense cost a la Generalitat i als ajuntaments de la totalitat dels habitatges i el sòl que la SAREB i Casa 47 tenen a Catalunya",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=18:~:text=Exigir%20la%20cessi%C3%B3%20sense,47%20tenen%20a%20Catalunya"
+    },
+    "programa:junts-vivienda-6": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 17",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=17",
+      "quote": "Reduir del 10% al 5% l’IVA de la compra d’habitatge nou i de l’autopromoció destinats a residència habitual",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=17:~:text=Reduir%20del%2010%25%20al,destinats%20a%20resid%C3%A8ncia%20habitual"
     },
     "programa:junts-vivienda-7": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 95",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95",
-      "quote": "Limitar les reduccions dels rendiments del lloguer a l’IRPF quan els lloguers es trobin per sota de l'Índex de Referència de Preus del Lloguer",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=95:~:text=Limitar%20les%20reduccions%20dels,de%20Preus%20del%20Lloguer"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 60",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=60",
+      "quote": "Derogar els articles de la Llei 12/2023 que envaeixen la competència exclusiva de Catalunya en habitatge, començant pels de contenció de preus i zones tensionades",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=60:~:text=Derogar%20els%20articles%20de,preus%20i%20zones%20tensionades"
     },
     "programa:junts-vivienda-8": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 98",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=98",
-      "quote": "Transformar el “Bono Joven” en una veritable renda per a l’emancipació́ juvenil",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=98"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 18",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=18",
+      "quote": "Transformar el Bo Jove en una veritable renda d’emancipació juvenil, amb més pressupost i adaptada a la mitjana de preus de l’habitatge de Catalunya",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=18"
+    },
+    "programa:junts-vivienda-9": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 18",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=18",
+      "quote": "Condicionar els beneficis fiscals de les SOCIMI a la promoció efectiva d’habitatge de lloguer assequible.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=18"
     },
     "programa:pnv-vivienda-1": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 45",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45",
-      "quote": "Abogamos por políticas que fomenten el alquiler y la promoción de vivienda pública sufi ciente para hacer frente a esta realidad",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45:~:text=Abogamos%20por%20pol%C3%ADticas%20que,frente%20a%20esta%20realidad"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 7",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=7",
+      "quote": "Agilizar los trámites urbanísticos para facilitar la construcción de nuevas viviendas, con plazos razonables y garantías legales.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=7:~:text=Agilizar%20los%20tr%C3%A1mites%20urban%C3%ADsticos,razonables%20y%20garant%C3%ADas%20legales."
     },
     "programa:pnv-vivienda-2": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 45",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45",
-      "quote": "Pero no podemos compartir las propuestas que erosionen nuestro autogobierno y menoscaben al Parlamento Vasco",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45:~:text=Pero%20no%20podemos%20compartir,menoscaben%20al%20Parlamento%20Vasco"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 7",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=7",
+      "quote": "Movilizar viviendas vacías y rehabilitar edificios para aumentar la oferta residencial.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=7:~:text=Movilizar%20viviendas%20vac%C3%ADas%20y,aumentar%20la%20oferta%20residencial."
     },
-    "programa:pnv-vivienda-3": {
+    "programa:pnv-vivienda-5": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 46",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46",
-      "quote": "EAJ-PNV se compromete igualmente a seguir impulsando acuerdos como el logrado para la ciudad de Donostia con los terrenos de Loiola, donde se construirán cientos de viviendas.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46:~:text=EAJ%2DPNV%20se%20compromete%20igualmente,construir%C3%A1n%20cientos%20de%20viviendas."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 8",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=8",
+      "quote": "Reducir las prácticas especulativas que encarecen la vivienda y dificultan el acceso al alquiler y la compra.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=8:~:text=Reducir%20las%20pr%C3%A1cticas%20especulativas,alquiler%20y%20la%20compra."
     },
-    "programa:pnv-vivienda-4": {
+    "programa:pnv-vivienda-7": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 46",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46",
-      "quote": "Y abogaremos por un equilibrio entre arrendatario y arrendador que asegure los derechos de ambas partes.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=46:~:text=Y%20abogaremos%20por%20un,derechos%20de%20ambas%20partes."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 8",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=8",
+      "quote": "Promover medidas específicas para facilitar el acceso de las personas jóvenes a su primera vivienda, tanto en régimen de alquiler como en propiedad.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=8:~:text=Promover%20medidas%20espec%C3%ADficas%20para,alquiler%20como%20en%20propiedad."
+    },
+    "programa:podemos-vivienda-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 8",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=8",
+      "quote": "Aprobaremos una reduc - ción extraordinaria del 40 % de los precios del alquiler, aplicable a los contratos vigentes, sus renovaciones y prórrogas",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=8:~:text=Aprobaremos%20una%20reduc%20%2D,sus%20renovaciones%20y%20pr%C3%B3rrogas"
+    },
+    "programa:podemos-vivienda-10": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 22",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=22",
+      "quote": "Modificaremos la tributación de las viviendas vacías cuadruplicando el tipo de IRPF aplicable a las rentas imputadas de viviendas que no constituyan vivienda del contribuyente.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=22:~:text=Modificaremos%20la%20tributaci%C3%B3n%20de,constituyan%20vivienda%20del%20contribuyente."
+    },
+    "programa:podemos-vivienda-3": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 8",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=8",
+      "quote": "Prohibiremos la adquisición y acumulación de viviendas que no estén destinadas a residencia habitual.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=8:~:text=Prohibiremos%20la%20adquisici%C3%B3n%20y,destinadas%20a%20residencia%20habitual."
+    },
+    "programa:podemos-vivienda-4": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 8",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=8",
+      "quote": "Impulsaremos la expropia - ción de uso por interés social de las viviendas que superen las diez en manos de grandes tenedores",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=8:~:text=Impulsaremos%20la%20expropia%20%2D,manos%20de%20grandes%20tenedores"
+    },
+    "programa:podemos-vivienda-7": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 10",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=10",
+      "quote": "Incorporaremos al parque público de vivienda la totalidad de las viviendas vacías y en construcción propiedad de la SAREB",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=10:~:text=Incorporaremos%20al%20parque%20p%C3%BAblico%20de%20vivienda%20la%20totalidad,vac%C3%ADas%20y%20en%20construcci%C3%B3n%20propiedad%20de%20la%20SAREB"
+    },
+    "programa:podemos-vivienda-8": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 11",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=11",
+      "quote": "estableceremos la obligación de reservar al menos el 50% de las nuevas viviendas previstas en los planes urbanísticos al alquiler social",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=11:~:text=estableceremos%20la%20obligaci%C3%B3n%20de,urban%C3%ADsticos%20al%20alquiler%20social"
+    },
+    "programa:podemos-vivienda-9": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 11",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=11",
+      "quote": "Prohibiremos la venta al sector privado de las viviendas que formen parte del parque público de vivienda.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=11:~:text=Prohibiremos%20la%20venta%20al,parque%20p%C3%BAblico%20de%20vivienda."
     },
     "programa:pp-vivienda-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
-      "quote": "Derogaremos la ley de vivienda, que ha generado inseguridad jurídica y no resuelve ninguno de los problemas de fondo del mercado de la vivienda.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=Derogaremos%20la%20ley%20de,mercado%20de%20la%20vivienda."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 41",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=41",
+      "quote": "Movilizaremos suelo público y privado en colaboración con las Comunidades Autónomas y las entidades locales. Aprobaremos una nueva Ley del Suelo",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=41:~:text=Movilizaremos%20suelo%20p%C3%BAblico%20y,nueva%20Ley%20del%20Suelo"
     },
     "programa:pp-vivienda-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
-      "quote": "LLEVAREMOS A CABO UN PROGRAMA DE AVALES DESTINADO A JÓVENES de hasta 35 años, a fin de garantizar la concesión de créditos hipotecarios por valor de hasta un 95% de la totalidad del precio de la vivienda.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=LLEVAREMOS%20A%20CABO%20UN,precio%20de%20la%20vivienda."
-    },
-    "programa:pp-vivienda-3": {
-      "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
-      "quote": "MOVILIZAREMOS EL SUELO DE TITULARIDAD PÚBLICA destinado a redes públicas de vivienda, tanto patrimonial como demanial, con destino a fórmulas de promoción de vivienda en alquiler asequible.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=MOVILIZAREMOS%20EL%20SUELO%20DE,vivienda%20en%20alquiler%20asequible."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 42",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=42",
+      "quote": "Eliminaremos las zonas tensionadas y el índice de precios, que han introducido más intervención, más incertidumbre y menos oferta en el mercado del alquiler.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=42:~:text=Eliminaremos%20las%20zonas%20tensionadas,el%20mercado%20del%20alquiler."
     },
     "programa:pp-vivienda-4": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 34",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34",
-      "quote": "IMPULSAREMOS UNA LEY DE SEGURIDAD JURÍDICA EN MATERIA DE URBANISMO, que garantice la perdurabilidad de los planes urbanísticos cuando se impugnen cuestiones no estructurantes de los mismos.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=34:~:text=IMPULSAREMOS%20UNA%20LEY%20DE,estructurantes%20de%20los%20mismos."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 43",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43",
+      "quote": "Reduciremos el IVA de la compra de primera vivienda del 10% al 4% para menores de 40 años",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43:~:text=Reduciremos%20el%20IVA%20de,menores%20de%2040%20a%C3%B1os"
     },
-    "programa:pp-vivienda-9": {
+    "programa:pp-vivienda-5": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 32",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=32",
-      "quote": "Bonificaremos el Impuesto de Transmisiones y de Actos Jurídicos Documentados o el IBI por compra de una vivienda en el rural",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=32:~:text=Bonificaremos%20el%20Impuesto%20de,vivienda%20en%20el%20rural"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 43",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43",
+      "quote": "Ampliaremos el aval público, que cubre hasta el 20% del valor de la vivienda, a los compradores menores de 40 años",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43:~:text=Ampliaremos%20el%20aval%20p%C3%BAblico%2C,menores%20de%2040%20a%C3%B1os"
     },
-    "programa:psoe-vivienda-1": {
+    "programa:pp-vivienda-6": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 222",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=222",
-      "quote": "El objetivo será alcanzar el 20% de vivienda pública en régimen de alquiler en los próximos años",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=222:~:text=El%20objetivo%20ser%C3%A1%20alcanzar,en%20los%20pr%C3%B3ximos%20a%C3%B1os"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 43",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43",
+      "quote": "podrán aportar hasta 2.000 euros al año a una cuenta de ahorro para la compra de su primera vivienda, con una deducción fiscal del 20% de lo aportado.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43:~:text=podr%C3%A1n%20aportar%20hasta%202.000,20%25%20de%20lo%20aportado."
+    },
+    "programa:pp-vivienda-7": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 43",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43",
+      "quote": "Los inquilinos tendrán una deducción en el IRPF por el alquiler de su vivienda habitual, graduada según sus ingresos",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=43:~:text=Los%20inquilinos%20tendr%C3%A1n%20una,graduada%20seg%C3%BAn%20sus%20ingresos"
     },
     "programa:psoe-vivienda-2": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 221",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=221",
-      "quote": "Desarrollaremos las medidas contempladas para la contención de los precios de la vivienda.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=221:~:text=Desarrollaremos%20las%20medidas%20contempladas,precios%20de%20la%20vivienda."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 27",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=27",
+      "quote": "Movilizar anualmente un 1% del PIB para garantizar el acceso a la vivienda.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=27:~:text=Movilizar%20anualmente%20un%201%25,acceso%20a%20la%20vivienda."
+    },
+    "programa:psoe-vivienda-3": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 28",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=28",
+      "quote": "Constituir un parque público estatal de 100.000 viviendas mediante la construcción y adquisición",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=28:~:text=Constituir%20un%20parque%20p%C3%BAblico,la%20construcci%C3%B3n%20y%20adquisici%C3%B3n"
     },
     "programa:psoe-vivienda-4": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 223",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=223",
-      "quote": "destinen, por lo menos, el 50% a la construcción de viviendas en régimen de alquiler social y alquiler asequible.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=223:~:text=destinen%2C%20por%20lo%20menos%2C,social%20y%20alquiler%20asequible."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 31",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=31",
+      "quote": "Se gravará con un impuesto progresivo la posesión de todas aquellas viviendas de grandes propietarios y fondos buitre que no se destinen a alquiler residencial",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=31:~:text=Se%20gravar%C3%A1%20con%20un,destinen%20a%20alquiler%20residencial"
     },
     "programa:psoe-vivienda-5": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 226",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226",
-      "quote": "Desarrollaremos y aplicaremos la nueva línea de avales del Instituto de Crédito Oficial (ICO) de 2.500 millones de euros para ayudar a los jóvenes menores de 35 años.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226:~:text=Desarrollaremos%20y%20aplicaremos%20la%20nueva%20l%C3%ADnea%20de%20avales%20del%20Instituto%20de%20Cr%C3%A9dito%20Oficial%20%28ICO%29%20de%202.500%20millones%20de%20euros%20para%20ayudar%20a%20los%20j%C3%B3venes%20menores%20de%2035%20a%C3%B1os."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 30",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=30",
+      "quote": "Congelar temporalmente las rentas que superen los índices de referencia, evitando incrementos abusivos en los mercados tensionados.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=30:~:text=Congelar%20temporalmente%20las%20rentas,en%20los%20mercados%20tensionados."
     },
     "programa:psoe-vivienda-6": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 226",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226",
-      "quote": "una cuenta de ahorro bonificada para la compra de una primera vivienda. Podrán abrirla jóvenes de hasta 39 años",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=226:~:text=una%20cuenta%20de%20ahorro,de%20hasta%2039%20a%C3%B1os"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 31",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=31",
+      "quote": "Desplegar el Programa TUCASA y ampliar su dotación en caso de que se agoten los 10.000 millones de euros",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=31:~:text=Desplegar%20el%20Programa%20TUCASA,10.000%20millones%20de%20euros"
     },
-    "programa:sumar-vivienda-1": {
+    "programa:psoe-vivienda-8": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 76",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76",
-      "quote": "Invertiremos sostenidamente, durante diez años, el 1% del PIB en construcción, compra, movilización y rehabilitación de vivienda",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76:~:text=Invertiremos%20sostenidamente%2C%20durante%20diez,y%20rehabilitaci%C3%B3n%20de%20vivienda"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 27",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=27",
+      "quote": "con el objetivo de que supongan al menos la cuarta parte del total de nuevas viviendas.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=27:~:text=con%20el%20objetivo%20de,total%20de%20nuevas%20viviendas."
     },
-    "programa:sumar-vivienda-10": {
+    "programa:vox-vivienda-1": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 76",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76",
-      "quote": "condicionar los beneficios fiscales en el impuesto de sociedades para las SOCIMIS, EDAVS, y las sociedades y fondos de inversión inmobiliarios",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=76:~:text=condicionar%20los%20beneficios%20fiscales,fondos%20de%20inversi%C3%B3n%20inmobiliarios"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 23",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=23",
+      "quote": "Derogación de la Ley de Vivienda. Incentivos fiscales al alquiler de larga",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=23:~:text=Derogaci%C3%B3n%20de%20la%20Ley,al%20alquiler%20de%20larga"
     },
-    "programa:sumar-vivienda-2": {
+    "programa:vox-vivienda-3": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 78",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=78",
-      "quote": "haremos obligatoria la declaración de zona de mercado tensionado en las áreas geográficas en las que se cumplan objetivamente los requisitos que la Ley de Vivienda establece",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=78:~:text=haremos%20obligatoria%20la%20declaraci%C3%B3n,Ley%20de%20Vivienda%20establece"
-    },
-    "programa:sumar-vivienda-4": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 77",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77",
-      "quote": "La cuantía del bono será de 1.000€ por hogar y ayudará a sufragar una parte del aumento de la hipoteca.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77:~:text=por%20el%20BCE.-,La%20cuant%C3%ADa%20del%20bono,aumento%20de%20la%20hipoteca."
-    },
-    "programa:sumar-vivienda-6": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 79",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=79",
-      "quote": "Desarrollaremos una normativa específica para que en suelo urbano consolidado se garantice una reserva del 30% para vivienda protegida.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=79:~:text=Desarrollaremos%20una%20normativa%20espec%C3%ADfica,30%25%20para%20vivienda%20protegida."
-    },
-    "programa:sumar-vivienda-7": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 77",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77",
-      "quote": "Convertiremos la Sareb en una herramienta pública que tenga como objetivo garantizar el derecho a la vivienda.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77:~:text=Convertiremos%20la%20Sareb%20en,derecho%20a%20la%20vivienda."
-    },
-    "programa:sumar-vivienda-8": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 77",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77",
-      "quote": "el alquiler social obligatorio para grandes tenedores, la dación en pago, obligaciones de resultado para las Administraciones públicas en materia de vivienda alternativa frente a los desahucios",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=77:~:text=el%20alquiler%20social%20obligatorio,frente%20a%20los%20desahucios"
-    },
-    "programa:vox-vivienda-10": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 42",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42",
-      "quote": "Fomentaremos que los propietarios pongan sus viviendas vacías en alquiler a través del incremento de los beneficios fiscales a las rentas de alquiler",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42:~:text=Fomentaremos%20que%20los%20propietarios,las%20rentas%20de%20alquiler"
-    },
-    "programa:vox-vivienda-11": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 78",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78",
-      "quote": "bonificaremos el ITP en cuota del 100% para compra de vivienda habitual , cuyo precio sea inferior o igual a 300.000 euros",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78:~:text=bonificaremos%20el%20ITP%20en,igual%20a%20300.000%20euros"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 24",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=24",
+      "quote": "Tipo 0% de IVA para la compra de tu primera vivienda habitual -de nueva construcción- y bonificación 100% del ITP para la compra de tu primera vivienda habitual -de segunda mano-.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=24:~:text=Tipo%200%25%20de%20IVA,habitual%20%2Dde%20segunda%20mano%2D."
     },
     "programa:vox-vivienda-4": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 40",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40",
-      "quote": "que asegure un correcto, ágil y armónico desarrollo ur",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40:~:text=que%20asegure%20un%20correcto%2C,y%20arm%C3%B3nico%20desarrollo%20ur"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 23",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=23",
+      "quote": "Reforma de la Ley del Suelo. Volver a ver grúas en los cielos. Incrementar de manera sustancial y sostenida en el tiempo la construcción de vivienda nueva",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=23:~:text=Reforma%20de%20la%20Ley,construcci%C3%B3n%20de%20vivienda%20nueva"
     },
     "programa:vox-vivienda-5": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 40",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40",
-      "quote": "Modificaremos la Ley del Impuesto sobre el Valor Añadido con el fin de eliminar el IVA en la adquisición de la primera vivienda habitual.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40:~:text=Modificaremos%20la%20Ley%20del,la%20primera%20vivienda%20habitual."
-    },
-    "programa:vox-vivienda-6": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 40",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40",
-      "quote": "Recuperaremos la deducción por vivienda habitual en la declaración de la Renta.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=40:~:text=Recuperaremos%20la%20deducci%C3%B3n%20por,declaraci%C3%B3n%20de%20la%20Renta."
-    },
-    "programa:vox-vivienda-7": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 43",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=43",
-      "quote": "Derogaremos la Ley por el derecho a la vivienda aprobada por el gobierno de Sánchez",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=43:~:text=Derogaremos%20la%20Ley%20por,el%20gobierno%20de%20S%C3%A1nchez"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 23",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=23",
+      "quote": "Aumentar con urgencia la construcción de vivienda protegida para las familias españolas median - te su promoción y colaboración público-privada",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=23:~:text=Aumentar%20con%20urgencia%20la,promoci%C3%B3n%20y%20colaboraci%C3%B3n%20p%C3%BAblico%2Dprivada"
     },
     "programa:vox-vivienda-8": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 42",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42",
-      "quote": "Acabaremos con la expropiación temporal de inmuebles y con el control de rentas en el contrato de arrendamiento",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=42:~:text=Acabaremos%20con%20la%20expropiaci%C3%B3n,el%20contrato%20de%20arrendamiento"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 25",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=25",
+      "quote": "Fiscalidad agravada y disuasoria para compradores no comunitarios y ope - raciones especulativas de fondos o sociedades.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=25:~:text=Fiscalidad%20agravada%20y%20disuasoria,de%20fondos%20o%20sociedades."
     }
   },
   "intro": {
-    "text": "Este tema trata del acceso a la vivienda: qué hacer cuando una vivienda es ocupada sin permiso, cuánto regular los alquileres y qué medidas priorizar para ampliar la oferta asequible. En el Congreso, PP, Vox, Junts y PNV votaron por permitir expulsar a los ocupantes en 24-48 horas, el PSOE por una ley urgente sin ese plazo, y Sumar, Podemos, ERC, Bildu y BNG por mantener la regulación actual. En sus programas de 2023, Sumar propone topes de precio al alquiler en todas las zonas tensionadas, ERC que cada comunidad decida y Vox retirar la regulación vigente.",
-    "summary": "Ocupación de viviendas, regulación del alquiler, vivienda pública y ayudas a la compra: posturas de los partidos en votaciones y programas."
+    "text": "Se decide cuánto debe intervenir la ley en el alquiler, cómo actuar ante la ocupación de viviendas sin permiso y qué medidas priorizar para facilitar el acceso a la vivienda. En el Congreso, PP, Vox, Junts y PNV votaron por permitir expulsar a los ocupantes en 24-48 horas, PSOE por una ley urgente sin ese plazo y Sumar, Podemos, ERC, Bildu y BNG por mantener la regulación actual. En su programa, Podemos y BNG proponen un tope general al alquiler; PSOE y Frente Amplio, limitarlo en las zonas tensionadas, y PP, Vox y Junts, no limitar los precios.",
+    "summary": "Alquiler, ocupación, grandes tenedores y ayudas a la compra de vivienda: qué han votado los partidos y qué proponen en sus programas."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "a8785bbb3780be15"
+  "updated": "2026-11-22",
+  "hash": "b7235274a2f547f6"
 }

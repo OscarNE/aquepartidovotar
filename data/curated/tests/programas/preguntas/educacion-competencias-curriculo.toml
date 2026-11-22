@@ -1,24 +1,20 @@
-# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
-# Por qué: Vox plantea devolver al Estado las competencias y aprobar una ley nacional con contenidos comunes; PP propone estándares nacionales de evaluación al final de cada etapa; PNV pide respetar el reparto competencial y poder adaptar el perfil de salida; ERC reclama competencias exclusivas sobre currículos, Bildu blindar sus modelos curriculares y BNG leyes gallegas propias.
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: PP propone una PAU común y Vox unificar currículo, evaluaciones e inspección con EVAU única; ERC y Junts piden eliminar el distrito único universitario; BNG leyes educativas gallegas propias; PNV preservar las competencias vascas.
 
 id = "educacion-competencias-curriculo"
 tema = "educacion"
-texto = "¿Cómo debería repartirse entre el Estado y las comunidades autónomas la decisión sobre los contenidos y el modelo educativo?"
-contexto = "Hoy las competencias en educación se reparten entre el Estado y las comunidades autónomas, y algunas comunidades tienen lengua propia además del castellano."
-propuestas = ["vox-educacion-2", "vox-educacion-1", "pp-educacion-4", "pnv-educacion-1", "erc-educacion-2", "bildu-educacion-1", "bng-educacion-6"]
+texto = "¿Quién debe tener la última palabra sobre el currículo, las evaluaciones y el acceso a la universidad?"
+contexto = "Hoy las comunidades autónomas gestionan la educación. Unificar criterios da igualdad entre territorios; descentralizar permite adaptarlos a cada realidad."
+propuestas = ["pp-educacion-9", "vox-educacion-1", "erc-educacion-4", "erc-educacion-8", "junts-educacion-4", "bng-educacion-5", "pnv-educacion-1"]
 
 [[respuestas]]
-id = "estado-todo"
-texto = "El Estado debería recuperar las competencias y fijar una única ley y unos mismos contenidos para todo el país"
+id = "unificar-estado"
+texto = "El Estado, con currículo, evaluaciones y prueba de acceso a la universidad comunes."
 
 [[respuestas]]
-id = "estado-comun"
-texto = "El Estado debería fijar contenidos y evaluaciones comunes, y las comunidades limitarse a gestionar los centros"
+id = "mantener-reparto"
+texto = "El reparto actual, con una prueba de acceso común pero con competencias autonómicas."
 
 [[respuestas]]
-id = "ccaa-adaptar"
-texto = "Las comunidades deberían poder adaptar el currículo estatal a su realidad dentro del reparto competencial actual"
-
-[[respuestas]]
-id = "ccaa-exclusivas"
-texto = "Las comunidades con lengua propia deberían tener competencias exclusivas sobre su currículo y su modelo educativo"
+id = "mas-competencias"
+texto = "Las comunidades, con más competencias propias, como leyes educativas y distrito universitario propios."

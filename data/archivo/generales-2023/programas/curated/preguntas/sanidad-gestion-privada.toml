@@ -1,0 +1,17 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Recoge la división sobre el peso de los centros privados en la sanidad pública. BNG, Bildu y Sumar proponen modificar la Ley 15/1997 o un plan de desprivatización para reforzar lo público. El PSOE defiende una sanidad pública y rechaza la privatización. Vox propone reforzar los conciertos con la sanidad privada para reducir las listas de espera.
+# Revisión final (sanidad-gestion-privada@bc0c361e7e1261cf): reescribir. «Suprimir» y «reducir» solo cambian en intensidad: Sumar (desprivatización), Bildu (derogar Ley 15/1997), BNG (gestión exclusivamente pública) y PSOE no los separan. Ninguna propuesta defiende «mantenerlos como están». Vox propone reforzar los conciertos.
+
+id = "sanidad-gestion-privada"
+tema = "sanidad"
+texto = "¿Qué papel deberían tener los centros privados que atienden a pacientes de la sanidad pública mediante conciertos?"
+contexto = "Los conciertos son acuerdos por los que centros privados atienden a pacientes de la sanidad pública, por ejemplo a personas en lista de espera. Unas propuestas buscan que la atención pública se preste en centros públicos y otras, usar más los conciertos."
+propuestas = ["bildu-sanidad-1", "bng-sanidad-1", "sumar-sanidad-1", "psoe-sanidad-6", "vox-sanidad-3"]
+
+[[respuestas]]
+id = "solo-publica"
+texto = "Reducirlos o suprimirlos: la atención pública debe prestarse en centros de gestión pública."
+
+[[respuestas]]
+id = "ampliar-conciertos"
+texto = "Reforzarlos: usarlos más para atender a pacientes públicos y reducir las esperas."

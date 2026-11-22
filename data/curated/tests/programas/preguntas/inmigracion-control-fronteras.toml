@@ -1,24 +1,24 @@
-# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
-# Por qué: Vox propone un bloqueo naval, despliegue militar y expulsión inmediata. El PP plantea potenciar la inspección fronteriza, aplicar sistemas europeos y agilizar retornos mediante acuerdos. El PNV propone reformar la legislación de extranjería para dar trazabilidad al cumplimiento de los tratados en el rechazo en frontera. Sumar, ERC y Bildu piden acabar con las devoluciones en caliente, y ERC añade poner fin a los acuerdos de externalización de fronteras.
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Vox propone militarizar la frontera; PP, más agentes, vallas y rechazo también de entradas a nado; Frente Amplio, Podemos y BNG derogar el rechazo y las devoluciones en caliente; PSOE y ERC ampliar vías legales y seguras.
 
 id = "inmigracion-control-fronteras"
 tema = "inmigracion"
-texto = "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?"
-contexto = "Los programas de los partidos difieren en cómo gestionar la frontera: unos proponen reforzar el control y las expulsiones, otros reformar el rechazo en frontera y otros cambiar los acuerdos con terceros países."
-propuestas = ["vox-inmigracion-5", "vox-inmigracion-7", "vox-inmigracion-2", "pp-inmigracion-2", "pp-inmigracion-1", "pnv-inmigracion-3", "sumar-inmigracion-3", "erc-inmigracion-4", "erc-inmigracion-5", "bildu-inmigracion-3"]
+texto = "¿Cómo debería gestionar España el control de sus fronteras?"
+contexto = "Hay quien prioriza frenar las entradas irregulares y quien prioriza garantizar derechos y vías de acceso. Las medidas tienen costes y consecuencias humanitarias y de seguridad distintas."
+propuestas = ["vox-inmigracion-11", "vox-inmigracion-10", "pp-inmigracion-2", "pp-inmigracion-3", "frente-amplio-inmigracion-3", "podemos-inmigracion-1", "bng-inmigracion-2", "psoe-inmigracion-2", "erc-inmigracion-3"]
 
 [[respuestas]]
-id = "control-militar"
-texto = "Reforzar la frontera con medios militares y navales, y expulsar de inmediato a quienes hayan entrado de forma irregular."
+id = "militarizar"
+texto = "Proteger la frontera con participación de las Fuerzas Armadas y reforzar el rechazo en la frontera."
 
 [[respuestas]]
-id = "control-y-retornos"
-texto = "Reforzar la inspección y los sistemas de control fronterizo europeos, y agilizar los retornos mediante acuerdos con países de origen o tránsito."
+id = "refuerzo-policial"
+texto = "Reforzar agentes y vallas, con identificación rápida y devolución de quienes entren irregularmente."
 
 [[respuestas]]
-id = "rechazo-con-registro"
-texto = "Mantener el control y los acuerdos con otros países, y reformar la ley para que cada rechazo en frontera quede registrado y se pueda comprobar que respeta los tratados."
+id = "derogar-rechazo"
+texto = "Acabar con el rechazo en frontera y las devoluciones en caliente, y garantizar el derecho a solicitar asilo."
 
 [[respuestas]]
-id = "fin-rechazos-sumarios"
-texto = "Prohibir los rechazos inmediatos en frontera sin examinar cada caso, y poner fin a los acuerdos para que otros países contengan la migración."
+id = "vias-legales"
+texto = "Centrar el esfuerzo en ampliar vías legales y seguras de entrada y una política europea solidaria."

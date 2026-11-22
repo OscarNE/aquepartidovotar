@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PSOE y BNG proponen abolir la prostitución, prohibiendo el proxenetismo y castigando a proxenetas y clientes; PP y ERC plantean leyes integrales contra la trata y la explotación sin mencionar la abolición ni la regularización; Podemos une su ley contra la trata y la explotación con regularización para víctimas y mujeres en contextos de prostitución.
+
+id = "igualdad-prostitucion"
+tema = "igualdad"
+texto = "¿Qué enfoque debería adoptar la ley respecto a la prostitución?"
+contexto = "Los programas proponen enfoques distintos: algunos actúan sobre la prostitución en sí y otros se centran en la trata y la explotación."
+propuestas = ["psoe-igualdad-4", "bng-igualdad-5", "pp-igualdad-3", "erc-igualdad-3", "podemos-igualdad-6"]
+
+[[respuestas]]
+id = "abolir"
+texto = "Abolirla por ley: prohibir el proxenetismo y sancionar a quienes la organizan o la contratan."
+
+[[respuestas]]
+id = "solo-trata"
+texto = "Aprobar una ley contra la trata que persiga a las redes y proteja a las víctimas, sin tocar la situación de la prostitución."
+
+[[respuestas]]
+id = "regularizar-apoyo"
+texto = "Aprobar una ley contra la trata y la explotación que además dé regularización y apoyo a quienes ejercen la prostitución."

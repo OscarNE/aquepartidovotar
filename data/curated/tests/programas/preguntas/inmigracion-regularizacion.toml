@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Frente Amplio, Podemos, Bildu y BNG proponen un procedimiento de regularización permanente o estable; PNV propone avanzar en los procesos que ya prevé la legislación; PP (prohibir por ley las regularizaciones masivas y hacer excepcional el arraigo) y Junts (oponerse a las masivas por decreto) restringen la regularización; Vox establece que quien entra de forma ilegal no podrá regularizar su situación.
+
+id = "inmigracion-regularizacion"
+tema = "inmigracion"
+texto = "¿Qué criterio debería seguir España para conceder permiso de residencia a las personas extranjeras que viven en el país sin él?"
+contexto = "La ley actual prevé vías individuales para obtener la residencia estando ya en España, como el arraigo (permiso que se concede por vínculos sociales o laborales con el país). Los partidos discrepan sobre si la regularización, es decir, conceder permiso de residencia a quien no lo tiene, debe hacerse con un procedimiento permanente, con las vías ya previstas o con límites más estrictos."
+propuestas = ["frente-amplio-inmigracion-1", "podemos-inmigracion-3", "bildu-inmigracion-1", "bng-inmigracion-1", "pnv-inmigracion-5", "pp-inmigracion-6", "junts-inmigracion-3", "vox-inmigracion-1"]
+
+[[respuestas]]
+id = "permanente"
+texto = "Crear un procedimiento de regularización estable y permanente, abierto siempre que se cumplan los requisitos."
+
+[[respuestas]]
+id = "vias-actuales"
+texto = "Aplicar y desarrollar las vías de regularización que ya prevé la ley, sin crear un procedimiento nuevo."
+
+[[respuestas]]
+id = "solo-individual"
+texto = "Prohibir las regularizaciones masivas y permitir solo la regularización individual en casos excepcionales."
+
+[[respuestas]]
+id = "sin-regularizar"
+texto = "No permitir en ningún caso la regularización de quien haya entrado de forma irregular en España."

@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Las propuestas dibujan dos posturas: Vox propone excluir de la sanidad a los extranjeros en situación ilegal salvo urgencia grave, mientras que Podemos y BNG proponen acceso universal sin exclusión por situación administrativa.
+
+id = "sanidad-inmigrantes-acceso"
+tema = "sanidad"
+texto = "¿Qué cobertura de la sanidad pública debería tener una persona extranjera que reside en España sin autorización administrativa?"
+contexto = "Las propuestas difieren sobre si el acceso a la sanidad pública debe depender de la situación administrativa de la persona."
+propuestas = ["vox-sanidad-3", "podemos-sanidad-9", "bng-sanidad-5"]
+
+[[respuestas]]
+id = "universal-total"
+texto = "Debería tener la misma cobertura sanitaria pública que el resto de personas residentes, sin distinción por su situación administrativa."
+
+[[respuestas]]
+id = "solo-urgencias"
+texto = "Debería tener cobertura sanitaria pública solo en casos de urgencia grave, sin acceso al resto de la atención."

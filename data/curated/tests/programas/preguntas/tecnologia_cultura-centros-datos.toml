@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: BNG propone límites vinculantes a la implantación de macrocentros de datos privados; Podemos y Bildu condicionan su instalación a requisitos de eficiencia energética y sostenibilidad; Frente Amplio plantea un gravamen (tasa nube) sobre los servicios digitales vinculados a ellos; PP ofrece trato fiscal favorable durante siete años a proyectos tecnológicos, entre ellos la IA.
+
+id = "tecnologia_cultura-centros-datos"
+tema = "tecnologia_cultura"
+texto = "¿Qué debería hacer el Estado ante la instalación de grandes centros de datos, por ejemplo los de inteligencia artificial?"
+contexto = "Estos centros consumen mucha energía y agua, y también pueden atraer inversión y empleo tecnológico."
+propuestas = ["bng-tecnologia_cultura-10", "podemos-tecnologia_cultura-7", "bildu-tecnologia_cultura-6", "frente-amplio-tecnologia_cultura-10", "pp-tecnologia_cultura-2"]
+
+[[respuestas]]
+id = "limitar"
+texto = "Limitar por ley el número de centros privados que pueden instalarse."
+
+[[respuestas]]
+id = "requisitos"
+texto = "Permitirlos solo si cumplen requisitos de eficiencia y sostenibilidad."
+
+[[respuestas]]
+id = "impuesto"
+texto = "Permitirlos y crear un impuesto sobre los servicios digitales asociados."
+
+[[respuestas]]
+id = "incentivos"
+texto = "Atraerlos con un trato fiscal más favorable a estos proyectos."

@@ -21,7 +21,6 @@ from aqpv import llm, packs
 from aqpv.paths import CLEAN
 from aqpv.sources import programas as src
 
-ELECCION = "generales-2023"
 TEMAS_POR_LLAMADA = 4
 
 
@@ -36,7 +35,7 @@ def canon(texto: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
-def _paginas(eleccion: str = ELECCION) -> dict[str, list[str]]:
+def _paginas(eleccion: str) -> dict[str, list[str]]:
     """partido -> textos de sus páginas (índice 0 = página 1)."""
     d = pl.read_parquet(CLEAN / "programas" / "paginas.parquet").filter(
         pl.col("eleccion") == eleccion
@@ -52,7 +51,9 @@ def _contexto(titulo: str, paginas: list[str]) -> str:
     return f"Programa electoral: {titulo}\n\n{cuerpo}"
 
 
-def items(eleccion: str = ELECCION) -> list[tuple[str, dict]]:
+def items(eleccion: str | None = None) -> list[tuple[str, dict]]:
+    """Los (partido, tema) de la elección que dice el test de programas (su test.toml)."""
+    eleccion = eleccion or packs.eleccion_programas()
     paginas = _paginas(eleccion)
     out = []
     for p in src.programas():

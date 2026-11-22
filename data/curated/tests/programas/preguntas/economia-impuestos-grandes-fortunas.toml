@@ -1,24 +1,20 @@
-# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
-# Por qué: PP propone eliminar el impuesto a las grandes fortunas, y Vox suprimir además Patrimonio, Sucesiones y Donaciones. PSOE plantea evaluar la prórroga y ajustes de los gravámenes, incluido el de grandes fortunas. Sumar, Bildu y BNG quieren el impuesto permanente; Sumar y BNG con mayor progresividad y tipos más altos.
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Frente Amplio, Podemos, ERC y BNG proponen impuestos permanentes sobre grandes fortunas. El PSOE solo sube la tributación de las rentas del capital superiores a 300.000 €, sin proponer un impuesto al patrimonio. Junts (eliminar el impuesto de sucesiones y donaciones) y Vox (bajar el IRPF) proponen reducir impuestos en lugar de aumentar la tributación de la riqueza.
 
 id = "economia-impuestos-grandes-fortunas"
 tema = "economia"
-texto = "¿Qué cambios, si alguno, deberían hacerse en los impuestos que gravan el patrimonio y las herencias, incluido el de las grandes fortunas?"
-contexto = "En España existen impuestos sobre el patrimonio, sobre sucesiones y donaciones, y un impuesto específico a las grandes fortunas. Los partidos proponen tratamientos muy distintos para este conjunto de impuestos."
-propuestas = ["pp-economia-2", "vox-economia-3", "psoe-economia-3", "sumar-economia-1", "bildu-economia-1", "bng-economia-5"]
+texto = "¿Cómo debería tributar la riqueza más alta en España?"
+contexto = "La riqueza elevada puede gravarse mediante impuestos sobre el patrimonio, sobre las rentas del capital o sobre las herencias, o mediante rebajas generales de impuestos. Los partidos defienden enfoques distintos."
+propuestas = ["frente-amplio-economia-2", "podemos-economia-7", "erc-economia-1", "bng-economia-5", "psoe-economia-1", "junts-economia-3", "vox-economia-1"]
 
 [[respuestas]]
-id = "suprimir-todos"
-texto = "Suprimir el impuesto a las grandes fortunas y también los de patrimonio, sucesiones y donaciones."
+id = "impuesto-permanente-fortunas"
+texto = "Con un impuesto estatal permanente sobre los grandes patrimonios."
 
 [[respuestas]]
-id = "suprimir-grandes-fortunas"
-texto = "Suprimir solo el impuesto a las grandes fortunas y mantener los demás impuestos como están."
+id = "mas-rentas-capital"
+texto = "Con tipos más altos sobre las rentas del capital elevadas, sin impuesto al patrimonio."
 
 [[respuestas]]
-id = "mantener-con-ajustes"
-texto = "Mantener el impuesto a las grandes fortunas con los ajustes que resulten de revisar su funcionamiento."
-
-[[respuestas]]
-id = "permanente-tipos-altos"
-texto = "Hacer permanente el impuesto a las grandes fortunas y subir sus tipos para los patrimonios más elevados."
+id = "no-subir-reducir"
+texto = "Sin aumentar su tributación, y con una bajada general de impuestos."

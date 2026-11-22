@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -831,12 +837,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -845,80 +852,98 @@
       ],
       "questions": [
         {
-          "id": "pensiones-competencias-territorio",
+          "id": "pensiones-gestion-territorial",
           "level": 20,
-          "prompt": "¿Qué administración debería encargarse de la Seguridad Social y las pensiones?",
-          "context": "Hoy la Seguridad Social tiene una caja y una regulación estatales. Algunos partidos proponen transferir parte de su gestión a determinadas comunidades; otros defienden mantenerla como un sistema único.",
+          "prompt": "¿Qué administración debería gestionar la Seguridad Social y el pago de las pensiones?",
+          "context": "Hoy la Seguridad Social se gestiona desde el Estado, con un único presupuesto para toda España. Algunos partidos proponen mantener este modelo y otros, que determinados territorios gestionen una parte o la totalidad.",
           "answers": [
             {
-              "id": "estatal",
-              "label": "El Estado, con una caja y una regulación únicas para todo el país",
+              "id": "estado-toda-espana",
+              "label": "El Estado gestiona la Seguridad Social en toda España, con un único fondo común.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-pensiones-3",
+                    "programa:pp-pensiones-6"
+                  ]
                 },
                 "psoe": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:psoe-pensiones-3"
+                  ]
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-pensiones-2"
+                    "programa:vox-pensiones-3"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-pensiones-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-pensiones-7"
                   ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:erc-pensiones-2"
+                  ]
                 },
                 "junts": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-pensiones-4"
+                    "programa:junts-pensiones-1"
                   ]
                 },
                 "bildu": {
-                  "effect": -2,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-pensiones-4"
+                    "programa:bildu-pensiones-6"
                   ]
                 },
                 "pnv": {
                   "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-pensiones-1"
+                    "programa:pnv-pensiones-8"
                   ]
                 },
                 "bng": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-pensiones-1"
+                    "programa:bng-pensiones-8"
                   ]
                 }
               }
             },
             {
-              "id": "transferir-regimen",
-              "label": "Las comunidades que lo pidan gestionarían la caja y el pago, con normas comunes",
+              "id": "vasco-navarra-economica",
+              "label": "Euskadi y Navarra gestionan los ingresos y pagos de la Seguridad Social en su territorio.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-pensiones-3"
+                  ]
                 },
                 "psoe": {
                   "effect": 0,
@@ -930,12 +955,15 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": -1,
+                "frente-amplio": {
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-pensiones-2"
-                  ]
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "erc": {
                   "effect": 0,
@@ -943,43 +971,46 @@
                   "sources": []
                 },
                 "junts": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:junts-pensiones-4"
+                    "programa:junts-pensiones-1"
                   ]
                 },
                 "bildu": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-pensiones-4"
+                    "programa:bildu-pensiones-6"
                   ]
                 },
                 "pnv": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-pensiones-1"
-                  ]
-                },
-                "bng": {
                   "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-pensiones-1"
+                    "programa:pnv-pensiones-8"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-pensiones-8"
                   ]
                 }
               }
             },
             {
-              "id": "transferir-total",
-              "label": "Las comunidades que lo pidan tendrían todas las competencias, incluida la regulación",
+              "id": "comunidades-gestion-completa",
+              "label": "Las comunidades que lo pidan gestionan toda la Seguridad Social y las pensiones en su territorio.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-pensiones-3",
+                    "programa:pp-pensiones-6"
+                  ]
                 },
                 "psoe": {
                   "effect": 0,
@@ -991,12 +1022,15 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": -2,
+                "frente-amplio": {
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-pensiones-2"
-                  ]
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "erc": {
                   "effect": 0,
@@ -1007,29 +1041,28 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-pensiones-3",
-                    "programa:junts-pensiones-4"
+                    "programa:junts-pensiones-1"
                   ]
                 },
                 "bildu": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-pensiones-4"
+                    "programa:bildu-pensiones-6"
                   ]
                 },
                 "pnv": {
-                  "effect": -1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-pensiones-1"
+                    "programa:pnv-pensiones-8"
                   ]
                 },
                 "bng": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-pensiones-1"
+                    "programa:bng-pensiones-8"
                   ]
                 }
               }
@@ -1037,53 +1070,55 @@
           ]
         },
         {
-          "id": "pensiones-financiacion",
+          "id": "pensiones-edad-jubilacion",
           "level": 50,
-          "prompt": "¿Cómo deberían financiarse principalmente las pensiones públicas?",
-          "context": "Hoy las pensiones públicas se pagan sobre todo con las cotizaciones sociales de trabajadores y empresas, y también con aportaciones de los Presupuestos del Estado. Los programas difieren en qué fuente debería tener más peso.",
+          "prompt": "¿Qué debería hacerse con la edad ordinaria de jubilación?",
+          "context": "La edad ordinaria de jubilación es la que fija la ley para cobrar la pensión completa. Las propuestas van desde cambiar esa edad hasta mantenerla y fomentar con medidas fiscales que algunas personas sigan trabajando.",
           "answers": [
             {
-              "id": "presupuestos",
-              "label": "Con más aportación de los Presupuestos del Estado, que asumirían los gastos que no son pensiones contributivas",
+              "id": "bajar-63",
+              "label": "Adelantar la edad ordinaria de jubilación hasta los 63 años.",
               "positions": {
                 "pp": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pp-pensiones-2"
+                  ]
                 },
                 "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-pensiones-7"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-pensiones-3"
+                    "programa:frente-amplio-pensiones-2"
                   ]
                 },
-                "erc": {
+                "podemos": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-pensiones-2",
-                    "programa:erc-pensiones-4"
+                    "programa:podemos-pensiones-1"
                   ]
                 },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
                 "junts": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:junts-pensiones-7"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "bildu": {
                   "effect": 0,
@@ -1093,11 +1128,342 @@
                   ]
                 },
                 "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "volver-65",
+              "label": "Volver a fijar la edad ordinaria de jubilación en los 65 años.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-pensiones-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-pensiones-3",
-                    "programa:pnv-pensiones-5"
+                    "programa:frente-amplio-pensiones-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-pensiones-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-pensiones-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-sin-cambios",
+              "label": "Mantener la edad ordinaria actual, sin subirla ni bajarla ni añadir medidas fiscales.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-pensiones-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-pensiones-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-pensiones-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-pensiones-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-1",
+                    "programa:bng-pensiones-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-incentivos",
+              "label": "Mantener la edad ordinaria actual y ofrecer deducciones en el IRPF a quien siga trabajando.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-pensiones-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-pensiones-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-pensiones-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-pensiones-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-pensiones-3"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pensiones-financiacion-cotizaciones",
+          "level": 50,
+          "prompt": "Si hubiera que elegir un único eje de refuerzo para financiar las pensiones públicas, ¿cuál debería ser el prioritario?",
+          "context": "Las pensiones públicas se financian sobre todo con las cotizaciones sociales de trabajadores y empresas. Los programas plantean reforzar esa financiación por vías distintas, que pueden combinarse. Se pregunta cuál debería tener prioridad.",
+          "answers": [
+            {
+              "id": "crecimiento",
+              "label": "Aumentar los ingresos mediante crecimiento económico, más empleo, mejores salarios y mayor natalidad.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-pensiones-1",
+                    "programa:vox-pensiones-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "cotizaciones",
+              "label": "Aumentar las cotizaciones de salarios altos y empresas, subiendo o eliminando el límite máximo de cotización.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-pensiones-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-pensiones-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-pensiones-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-pensiones-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-pensiones-6"
                   ]
                 },
                 "bng": {
@@ -1110,50 +1476,47 @@
               }
             },
             {
-              "id": "cotizaciones-ampliadas",
-              "label": "Con más ingresos por cotizaciones, gracias a que haya más cotizantes y bases de cotización más altas",
+              "id": "impuestos",
+              "label": "Aportar fondos de los presupuestos, con impuestos sobre beneficios empresariales y rentas del capital.",
               "positions": {
                 "pp": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-pensiones-2"
-                  ]
+                  "sources": []
                 },
                 "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-pensiones-7"
-                  ]
-                },
-                "vox": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:vox-pensiones-1"
+                    "programa:psoe-pensiones-3"
                   ]
                 },
-                "sumar": {
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-pensiones-3"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-pensiones-4"
+                    "programa:erc-pensiones-3"
                   ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-pensiones-7"
-                  ]
+                  "sources": []
                 },
                 "bildu": {
                   "effect": 0,
@@ -1164,12 +1527,12 @@
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-pensiones-8"
+                    "programa:pnv-pensiones-6"
                   ]
                 },
                 "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
                     "programa:bng-pensiones-5"
                   ]
@@ -1266,136 +1629,192 @@
     },
     "programa:bildu-pensiones-1": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 5",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5",
-      "quote": "Aumento inmediato de las pensiones mínimas hasta los 1.080€, asumiendo también la capacidad propia para complementar estas pensiones",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5:~:text=Aumento%20inmediato%20de%20las,para%20complementar%20estas%20pensiones"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 7",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=7",
+      "quote": "Blindar el carácter público de las pensiones/el sistema público de pensiones rechazando cualquier intento de recorte, privatización o aumento de la edad de jubilación y periodo de cómputo.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=7:~:text=Blindar%20el%20car%C3%A1cter%20p%C3%BAblico,y%20periodo%20de%20c%C3%B3mputo."
     },
-    "programa:bildu-pensiones-4": {
+    "programa:bildu-pensiones-6": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 5",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 8",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=8",
       "quote": "Transferencia del Régimen Económico de la Seguridad Social a las instituciones vascas y navarras.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=5:~:text=Transferencia%20del%20R%C3%A9gimen%20Econ%C3%B3mico,instituciones%20vascas%20y%20navarras."
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=8:~:text=Transferencia%20del%20R%C3%A9gimen%20Econ%C3%B3mico,instituciones%20vascas%20y%20navarras."
     },
     "programa:bng-pensiones-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 11",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11",
-      "quote": "transferencia das competencias en materia de Seguranza Social e pensións, co obxectivo de garantir un sistema sanitario e de atención social ben financiado e unhas pensións dignas",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11:~:text=transferencia%20das%20competencias%20en%20materia%20de%20Seguranza%20Social,atenci%C3%B3n%20social%20ben%20financiado%20e%20unhas%20pensi%C3%B3ns%20dignas"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 18",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=18",
+      "quote": "Derrogación das reformas das pensións aprobadas en 2011, 2013, 2021 e 2023.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=18:~:text=Derrogaci%C3%B3n%20das%20reformas%20das,2013%2C%202021%20e%202023."
+    },
+    "programa:bng-pensiones-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 19",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=19",
+      "quote": "Recuperación da xubilación ordinaria aos 65 anos e a parcial aos 61 anos.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=19:~:text=Recuperaci%C3%B3n%20da%20xubilaci%C3%B3n%20ordinaria,parcial%20aos%2061%20anos."
     },
     "programa:bng-pensiones-5": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 18",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=18",
-      "quote": "Garantía de sostemento do sistema público de pensións a través da supresión do veto ao financiamento público, con cargo aos orzamentos e aos impostos que gravan a riqueza.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=18:~:text=Garant%C3%ADa%20de%20sostemento%20do,que%20gravan%20a%20riqueza."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 19",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=19",
+      "quote": "eliminando o tope máximo ás bases de cotización, así como a revisión e redución das bonificacións e descontos nas cotizacións empresariais.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=19:~:text=eliminando%20o%20tope%20m%C3%A1ximo,descontos%20nas%20cotizaci%C3%B3ns%20empresariais."
+    },
+    "programa:bng-pensiones-8": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 9",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=9",
+      "quote": "Transferencia das competencias en materia de Seguranza Social e pensións, co obxectivo de garantir un sistema sanitario e de atención social ben financiado e unhas pensións dignas",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=9:~:text=Transferencia%20das%20competencias%20en%20materia%20de%20Seguranza%20Social,atenci%C3%B3n%20social%20ben%20financiado%20e%20unhas%20pensi%C3%B3ns%20dignas"
     },
     "programa:erc-pensiones-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 96",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96",
-      "quote": "Establir un pla de compensació i retorn de les quantitats sostretes de la caixa de la Seguretat Social per mitjà de despeses impròpies.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96:~:text=Establir%20un%20pla%20de,mitj%C3%A0%20de%20despeses%20impr%C3%B2pies."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 26",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=26",
+      "quote": "establir mecanismes d’actualització de les prestacions vinculats a l’IPC de cada territori",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=26"
     },
-    "programa:erc-pensiones-4": {
+    "programa:erc-pensiones-3": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 96",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96",
-      "quote": "ha de ser finançada per les aportacions dels pressupostos públics, no per les aportacions dels treballadors en actiu.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=96:~:text=ha%20de%20ser%20finan%C3%A7ada,dels%20treballadors%20en%20actiu."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 25",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=25",
+      "quote": "la resposta no pot ser retallar drets ni privatitzar les pensions, sinó reforçar-ne el finançament.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=25:~:text=la%20resposta%20no%20pot,sin%C3%B3%20refor%C3%A7ar%2Dne%20el%20finan%C3%A7ament."
     },
-    "programa:junts-pensiones-3": {
+    "programa:erc-pensiones-7": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 100",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100",
-      "quote": "S’ha d’introduir un mecanisme que incorpori la variable “cost de la vida” a l’hora de calcular els imports de les prestacions",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 27",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=27",
+      "quote": "nous trams per als ingressos superiors als 6.000 euros mensuals",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=27:~:text=nous%20trams%20per%20als,als%206.000%20euros%20mensuals"
     },
-    "programa:junts-pensiones-4": {
+    "programa:frente-amplio-pensiones-1": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 103",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=103",
-      "quote": "Transferir les competències de la seguretat social al govern de Catalunya",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=103:~:text=Transferir%20les%20compet%C3%A8ncies%20de,al%20govern%20de%20Catalunya"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 57",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=57",
+      "quote": "ubicaremos el derecho a la pensión pública y su revalorización automática con arreglo al IPC, que ninguna sea inferior al SMI",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=57:~:text=ubicaremos%20el%20derecho%20a,sea%20inferior%20al%20SMI"
     },
-    "programa:junts-pensiones-7": {
+    "programa:frente-amplio-pensiones-2": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 100",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100",
-      "quote": "Seguir avançant en la separació de les fonts de finançament de la Seguretat Social és una de les vies per reduir aquest dèficit.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=100:~:text=Seguir%20avan%C3%A7ant%20en%20la,per%20reduir%20aquest%20d%C3%A8ficit."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 58",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=58",
+      "quote": "Devolveremos la edad de jubilación a los 65 años, que nos fue arrebatada sin diálogo ni justificación en la reforma realizada en 2011.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=58:~:text=Devolveremos%20la%20edad%20de,reforma%20realizada%20en%202011."
     },
-    "programa:pnv-pensiones-1": {
+    "programa:frente-amplio-pensiones-7": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 33",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33",
-      "quote": "exigimos la transferencia de las competencias de gestión del régimen económico de la Seguridad Social, dentro de su carácter unitario y del respeto al principio de solidaridad.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33:~:text=exigimos%20la%20transferencia%20de,al%20principio%20de%20solidaridad."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 58",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=58",
+      "quote": "Continuaremos elevando progresivamente el tope máximo de cotización y reforzaremos el mecanismo de equidad intergeneracional con una aportación adicional de las empresas más automatizadas.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=58:~:text=Continuaremos%20elevando%20progresivamente%20el,las%20empresas%20m%C3%A1s%20automatizadas."
     },
-    "programa:pnv-pensiones-3": {
+    "programa:junts-pensiones-1": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 33",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33",
-      "quote": "las cotizaciones deben ser destinadas exclusivamente a fi nanciar prestaciones contributivas",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=33:~:text=las%20cotizaciones%20deben%20ser,fi%20nanciar%20prestaciones%20contributivas"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 68",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68",
+      "quote": "Seguretat Social i pensions: assumir-ne la gestió, amb tots els recursos necessaris, i desplegar una Agència Catalana de Protecció Social",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68:~:text=Seguretat%20Social%20i%20pensions%3A,Catalana%20de%20Protecci%C3%B3%20Social"
     },
-    "programa:pnv-pensiones-5": {
+    "programa:pnv-pensiones-6": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 34",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34",
-      "quote": "Revisar y, en su caso, eliminar los gastos impropios del Sistema de Seguridad Social entre los que se encuentran las exenciones, bonifi caciones y reducciones de la cotización",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34:~:text=Revisar%20y%2C%20en%20su,reducciones%20de%20la%20cotizaci%C3%B3n"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 31",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=31",
+      "quote": "Abogar por un sistema público de pensiones suficiente, sostenible y basado en la solidaridad entre generaciones, reforzando sus fuentes de financiación",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=31:~:text=Abogar%20por%20un%20sistema,sus%20fuentes%20de%20financiaci%C3%B3n"
     },
     "programa:pnv-pensiones-8": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 34",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34",
-      "quote": "aquellas personas migrantes que cuenten con contrato de trabajo no necesiten pasar por el proceso de arraigo actualmente vigente.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=34:~:text=aquellas%20personas%20migrantes%20que%20cuenten%20con%20contrato%20de,pasar%20por%20el%20proceso%20de%20arraigo%20actualmente%20vigente."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 31",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=31",
+      "quote": "Asegurar la culminación de la transferencia a Euskadi de la gestión del régimen económico de la Seguridad Social, conforme al Estatuto de Gernika",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=31:~:text=Asegurar%20la%20culminaci%C3%B3n%20de,al%20Estatuto%20de%20Gernika"
+    },
+    "programa:podemos-pensiones-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 41",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=41",
+      "quote": "Reformaremos el sistema de pensiones para adelantar la edad ordinaria de jubilación a los 63 años",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=41:~:text=Reformaremos%20el%20sistema%20de,a%20los%2063%20a%C3%B1os"
+    },
+    "programa:podemos-pensiones-4": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 44",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=44",
+      "quote": "Suprimiremos la base máxima de cotización y estableceremos un sistema de cotización progresiva",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=44:~:text=Suprimiremos%20la%20base%20m%C3%A1xima,sistema%20de%20cotizaci%C3%B3n%20progresiva"
+    },
+    "programa:podemos-pensiones-7": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 45",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=45",
+      "quote": "Integraremos en el sistema público de Seguridad Social las mutualidades de previsión social que actualmente operan como alternativa al Régimen Especial de Traba - jadores Autónomos",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=45:~:text=Integraremos%20en%20el%20sistema,Traba%20%2D%20jadores%20Aut%C3%B3nomos"
     },
     "programa:pp-pensiones-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 20",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=20",
-      "quote": "Impulsaremos la contributividad del sistema y lo dotaremos de mayor transparencia y accesibilidad, de modo que todos los trabajadores puedan acceder con mayor sencillez a la estimación de la pensión futura.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=20:~:text=Impulsaremos%20la%20contributividad%20del,de%20la%20pensi%C3%B3n%20futura."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 34",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=34",
+      "quote": "Incentivaremos la jubilación activa mediante deducciones en el IRPF.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=34:~:text=Incentivaremos%20la%20jubilaci%C3%B3n%20activa,deducciones%20en%20el%20IRPF."
     },
-    "programa:psoe-pensiones-7": {
+    "programa:pp-pensiones-3": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 172",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=172",
-      "quote": "Rellenaremos la hucha de las pensiones. El Fondo de Reserva de la Seguridad Social estará dotado con más de 20.000 millones de euros en 2027.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=172:~:text=Rellenaremos%20la%20hucha%20de,de%20euros%20en%202027."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 14",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=14",
+      "quote": "Blindaremos legalmente la caja única de la Seguridad Social: las cotizaciones seguirán financiando las pensiones y prestaciones en toda España, sin dividir los recursos por territorios.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=14:~:text=Blindaremos%20legalmente%20la%20caja,los%20recursos%20por%20territorios."
     },
-    "programa:sumar-pensiones-2": {
+    "programa:pp-pensiones-6": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 34",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=34",
-      "quote": "el sistema de la Seguridad Social es una función del Estado de la que está excluida toda operación de lucro privado",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=34:~:text=el%20sistema%20de%20la%20Seguridad%20Social%20es%20una,que%20est%C3%A1%20excluida%20toda%20operaci%C3%B3n%20de%20lucro%20privado"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 25",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=25",
+      "quote": "No habrá cesiones en materia de igualdad básica, Hacienda general, Seguridad Social, Defensa y Fuerzas Armadas",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=25:~:text=No%20habr%C3%A1%20cesiones%20en,Defensa%20y%20Fuerzas%20Armadas"
     },
-    "programa:sumar-pensiones-3": {
+    "programa:psoe-pensiones-2": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 15",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=15",
-      "quote": "También se seguirá reforzando el sistema público de pensiones con más ingresos, derivados tanto de los nuevos mecanismos de financiación como del aumento de cotizantes y de mayores bases de cotización.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=15:~:text=Tambi%C3%A9n%20se%20seguir%C3%A1%20reforzando,mayores%20bases%20de%20cotizaci%C3%B3n."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 39",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=39",
+      "quote": "Acelerar el despliegue de la cuota de solidaridad para completar su aplicación durante la próxima legislatura y fortalecer el carácter redistributivo del sistema.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=39:~:text=Acelerar%20el%20despliegue%20de,car%C3%A1cter%20redistributivo%20del%20sistema."
+    },
+    "programa:psoe-pensiones-3": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 40",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=40",
+      "quote": "asumiendo el Estado la financiación de prestaciones y complementos de naturaleza no contributiva",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=40:~:text=asumiendo%20el%20Estado%20la,de%20naturaleza%20no%20contributiva"
     },
     "programa:vox-pensiones-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 25",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=25",
-      "quote": "La solución estructural a largo plazo debe ser el incremento de la natalidad frente al invierno demográfico",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=25:~:text=La%20soluci%C3%B3n%20estructural%20a,frente%20al%20invierno%20demogr%C3%A1fico"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 10",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=10",
+      "quote": "Garantizar la sostenibilidad del sistema de pensiones. Revitalizar la economía, impulsar el empleo, mejorar los salarios y aumentar la riqueza.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=10:~:text=Garantizar%20la%20sostenibilidad%20del,y%20aumentar%20la%20riqueza."
+    },
+    "programa:vox-pensiones-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 11",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=11",
+      "quote": "es necesario impulsar medidas de apoyo a las familias, fomento de la natalidad y ayuda a la crianza, contribuyendo a revertir el envejecimiento demográfico",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=11:~:text=es%20necesario%20impulsar%20medidas,revertir%20el%20envejecimiento%20demogr%C3%A1fico"
+    },
+    "programa:vox-pensiones-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 51",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=51",
+      "quote": "Cotización a la Seguridad Social financiada por el Estado para los españoles dedicados al cuidado de sus hijos.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=51:~:text=Cotizaci%C3%B3n%20a%20la%20Seguridad,cuidado%20de%20sus%20hijos."
     }
   },
   "intro": {
-    "text": "Este tema trata del sistema de pensiones: si se puede cobrar la pensión y trabajar a la vez, si policías y guardias civiles deben jubilarse antes, cómo pagar el permiso parental y qué administración gestiona la Seguridad Social. En el Congreso, PP, PSOE, Sumar, ERC y PNV votaron por facilitar que se combinen pensión y trabajo, y Vox, Podemos, Junts, Bildu y BNG, en contra. También en el Congreso, PP y Vox apoyaron adelantar la jubilación de policías y guardias civiles. En sus programas de 2023, Sumar defiende una caja estatal única, mientras Junts y BNG proponen transferir todas las competencias a las comunidades que lo pidan.",
-    "summary": "Pensiones y Seguridad Social: compatibilidad con el trabajo, jubilación anticipada, permiso parental, financiación y gestión territorial."
+    "text": "Se decide si una persona jubilada puede cobrar la pensión y seguir trabajando, a qué edad jubilarse, cómo financiar las pensiones y quién gestiona la Seguridad Social. En el Congreso, PP, PSOE, Sumar, ERC y PNV votaron por facilitar que se combinen pensión y trabajo, frente a Vox, Podemos, Junts, Bildu y BNG; PP y Vox apoyaron adelantar la jubilación de policías y guardias civiles. En su programa, Podemos propone adelantar la edad de jubilación a los 63 años, Frente Amplio y BNG volver a los 65 y PP mantenerla con deducciones a quien siga trabajando.",
+    "summary": "Compatibilidad entre pensión y trabajo, edad de jubilación, financiación y gestión de la Seguridad Social: votaciones y programas de los partidos."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "e972002fb9fcea4b"
+  "updated": "2026-11-22",
+  "hash": "4e1ca2eb41f83e8e"
 }

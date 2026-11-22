@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Podemos propone un cupo laboral trans en el empleo público; PSOE y BNG proponen impulsar la inclusión laboral sin cupo; PP plantea combatir la discriminación en general.
+
+id = "lgtbi-cupo-laboral-trans"
+tema = "lgtbi"
+texto = "¿Qué medidas deberían adoptarse para el empleo de las personas trans?"
+contexto = "Hay quien defiende acciones positivas con reservas de plazas y quien prefiere medidas generales contra la discriminación."
+propuestas = ["podemos-lgtbi-1", "psoe-lgtbi-3", "bng-lgtbi-5", "pp-lgtbi-3"]
+
+[[respuestas]]
+id = "cupo-publico"
+texto = "Reservar un cupo de plazas en el empleo público para personas trans."
+
+[[respuestas]]
+id = "medidas-inclusion-laboral"
+texto = "Promover medidas de inclusión laboral y social sin cupos obligatorios."
+
+[[respuestas]]
+id = "antidiscriminacion-general"
+texto = "Aplicar solo la lucha general contra la discriminación, igual para todos."

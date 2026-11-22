@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Podemos propone convertir el IMV en renta universal incondicionada; Frente Amplio y Bildu quieren subir la prestación (hasta el 60 % de la renta mediana) o ampliar requisitos para llegar a más gente; el PSOE plantea automatizar su concesión sin cambiar el diseño; Vox lo limitaría a españoles y el PP daría prioridad en ayudas a quien tenga arraigo real y verificable.
+
+id = "social-ingreso-minimo-acceso"
+tema = "social"
+texto = "¿Qué criterios de acceso debería tener el Ingreso Mínimo Vital, la ayuda estatal para hogares con pocos recursos?"
+contexto = "El Ingreso Mínimo Vital es una prestación estatal para hogares con ingresos bajos. Las propuestas de los partidos difieren en quién puede recibirlo y con qué requisitos."
+propuestas = ["podemos-social-4", "frente-amplio-social-2", "bildu-social-3", "psoe-social-3", "vox-social-4", "pp-social-9"]
+
+[[respuestas]]
+id = "universal"
+texto = "Convertirlo en una renta para toda la población, sin condición de nivel de renta"
+
+[[respuestas]]
+id = "ampliar-cobertura"
+texto = "Mantener la condición de renta, con mayor cuantía y requisitos más flexibles para llegar a más hogares"
+
+[[respuestas]]
+id = "mantener-agilizar"
+texto = "Mantener requisitos y cuantías actuales, con una concesión más ágil y automática"
+
+[[respuestas]]
+id = "vinculo-espana"
+texto = "Mantener la condición de renta, y limitar el acceso según la nacionalidad o el arraigo en España"

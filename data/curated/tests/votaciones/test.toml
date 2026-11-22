@@ -1,3 +1,7 @@
 # Cómo se presenta este test en la web (metadata.test de quiz-votaciones.json).
 titulo = "Según lo que han votado"
 descripcion = "Compara tus respuestas con lo que ha votado cada partido en el Congreso durante la XV legislatura (2023-2026)."
+# Partidos que no salen en este test: sin votos propios en la legislatura. Frente Amplio
+# es una coalición electoral del 29-N; los votos son los de Sumar (decisión del
+# 2026-11-22).
+partidos_fuera = ["frente-amplio"]

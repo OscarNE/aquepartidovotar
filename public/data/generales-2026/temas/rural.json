@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -650,12 +656,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -664,50 +671,61 @@
       ],
       "questions": [
         {
-          "id": "rural-lobo",
+          "id": "rural-mercosur-importaciones",
           "level": 20,
-          "prompt": "¿Qué estatus legal debería tener el lobo en España?",
-          "context": "En España existen distintas figuras legales de protección de especies silvestres, y los partidos proponen cambiar el estatus del lobo en direcciones diferentes.",
+          "prompt": "¿Qué debería hacer España para que los alimentos importados de fuera de la UE cumplan las normas de producción, incluido el acuerdo UE-Mercosur?",
+          "context": "Los alimentos importados de fuera de la UE pueden producirse con normas ambientales, sanitarias y laborales distintas de las europeas. El acuerdo comercial UE-Mercosur es uno de los casos más debatidos.",
           "answers": [
             {
-              "id": "amenazadas",
-              "label": "Protegerlo en todo el país, incluyéndolo en el catálogo de especies amenazadas",
+              "id": "rechazar-mercosur",
+              "label": "Rechazar el acuerdo UE-Mercosur y otros tratados que obliguen a competir con productores sujetos a normas distintas.",
               "positions": {
                 "pp": {
-                  "effect": -1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pp-rural-1"
+                    "programa:pp-rural-4"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
                   "sources": [
-                    "programa:vox-rural-3"
+                    "programa:psoe-rural-2"
                   ]
                 },
-                "sumar": {
+                "vox": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-rural-11"
+                    "programa:vox-rural-1"
                   ]
                 },
-                "erc": {
+                "frente-amplio": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-rural-9"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-rural-2"
+                  ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-rural-3"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
@@ -717,54 +735,69 @@
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-rural-4"
+                  ]
                 },
                 "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-rural-1"
+                  ]
                 }
               }
             },
             {
-              "id": "control-norte",
-              "label": "Retirar la protección solo al norte del Duero, para permitir el control de su población",
+              "id": "condicion-en-cada-acuerdo",
+              "label": "Aceptar cada acuerdo comercial solo si incluye una cláusula que obligue a lo importado a cumplir las mismas normas que a los productores europeos.",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-rural-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:vox-rural-3"
+                    "programa:pp-rural-4"
                   ]
                 },
-                "sumar": {
-                  "effect": -2,
+                "psoe": {
+                  "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-rural-11"
+                    "programa:psoe-rural-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-rural-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-rural-9"
                   ]
                 },
                 "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-rural-2"
+                  ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-rural-3"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
@@ -772,45 +805,56 @@
                   "sources": []
                 },
                 "pnv": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-rural-4"
+                  ]
                 },
                 "bng": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bng-rural-1"
+                  ]
                 }
               }
             },
             {
-              "id": "sacar-listado",
-              "label": "Retirar la protección en todo el país, excluyéndolo del listado de especies protegidas",
+              "id": "exigencia-general",
+              "label": "Aplicar a todo alimento importado, con o sin acuerdo comercial, las normas europeas mediante una exigencia general y más controles.",
               "positions": {
                 "pp": {
-                  "effect": 0,
+                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-rural-1"
+                    "programa:pp-rural-4"
                   ]
                 },
                 "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-rural-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-rural-1"
+                  ]
+                },
+                "frente-amplio": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "vox": {
+                "podemos": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-rural-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-rural-11"
+                    "programa:podemos-rural-9"
                   ]
                 },
                 "erc": {
@@ -819,9 +863,11 @@
                   "sources": []
                 },
                 "junts": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-rural-3"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
@@ -829,9 +875,11 @@
                   "sources": []
                 },
                 "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-rural-4"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
@@ -843,14 +891,14 @@
           ]
         },
         {
-          "id": "rural-tauromaquia-apoyo",
+          "id": "rural-grandes-propietarios-tierra",
           "level": 50,
-          "prompt": "¿Qué trato deberían dar las administraciones públicas del Estado a la tauromaquia?",
-          "context": "La tauromaquia está regulada por una ley estatal de 2013 que la protege como patrimonio cultural. Los programas electorales plantean medidas distintas sobre esa ley, sobre su apoyo económico y sobre la propia práctica.",
+          "prompt": "¿Qué instrumento debería priorizar la política pública en relación con la propiedad y el uso de la tierra agraria?",
+          "context": "Los programas proponen instrumentos distintos para la tierra agraria: limitar ciertas compras, condicionar las ayudas europeas, crear bancos públicos de tierras o incentivar fiscalmente la cesión a jóvenes agricultores. Se pide elegir el que se considere prioritario.",
           "answers": [
             {
-              "id": "abolir",
-              "label": "Abolir las corridas de toros y derogar la ley que las protege como patrimonio cultural.",
+              "id": "limitar-compras",
+              "label": "Limitar por ley la compra de tierras de cultivo por fondos de inversión y grandes empresas.",
               "positions": {
                 "pp": {
                   "effect": 0,
@@ -858,30 +906,97 @@
                   "sources": []
                 },
                 "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-rural-1"
+                  ]
+                },
+                "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:vox-rural-7"
+                    "programa:frente-amplio-rural-3"
                   ]
                 },
-                "sumar": {
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-rural-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "condicionar-ayudas",
+              "label": "Dejar esas compras libres, pero excluir a esos compradores de las ayudas agrarias europeas.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-rural-2"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
                   "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-rural-10"
+                    "programa:frente-amplio-rural-4"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-rural-2"
                   ]
                 },
                 "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-rural-8"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "junts": {
                   "effect": 0,
@@ -906,8 +1021,8 @@
               }
             },
             {
-              "id": "derogar-ley",
-              "label": "Derogar la ley que las protege como patrimonio cultural, sin prohibir las corridas.",
+              "id": "banco-publico",
+              "label": "Crear un banco público de tierras que facilite a jóvenes y nuevos agricultores el acceso a fincas.",
               "positions": {
                 "pp": {
                   "effect": 0,
@@ -915,45 +1030,52 @@
                   "sources": []
                 },
                 "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-rural-3"
+                  ]
+                },
+                "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-rural-7"
-                  ]
-                },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-rural-10"
+                    "programa:frente-amplio-rural-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-rural-1"
                   ]
                 },
                 "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
                   "effect": 1,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:erc-rural-8"
+                    "programa:pnv-rural-2"
                   ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
                 },
                 "bng": {
                   "effect": 0,
@@ -963,13 +1085,15 @@
               }
             },
             {
-              "id": "mantener",
-              "label": "Mantener la ley actual de protección cultural, sin añadir ventajas fiscales ni créditos específicos.",
+              "id": "incentivo-fiscal",
+              "label": "Dar ventajas fiscales a quien venda o arriende fincas rústicas a jóvenes agricultores o profesionales.",
               "positions": {
                 "pp": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pp-rural-5"
+                  ]
                 },
                 "psoe": {
                   "effect": 0,
@@ -977,87 +1101,33 @@
                   "sources": []
                 },
                 "vox": {
-                  "effect": -1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
                     "programa:vox-rural-7"
                   ]
                 },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-rural-10"
-                  ]
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-rural-8"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "apoyar",
-              "label": "Mantener la ley actual y añadir ventajas fiscales y créditos específicos para el sector taurino.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-rural-7"
+                    "programa:junts-rural-5"
                   ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-rural-10"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-rural-8"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
                 },
                 "bildu": {
                   "effect": 0,
@@ -1065,9 +1135,11 @@
                   "sources": []
                 },
                 "pnv": {
-                  "effect": 0,
+                  "effect": 1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-rural-2"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
@@ -1248,54 +1320,138 @@
         "bng": "yes"
       }
     },
-    "programa:erc-rural-8": {
+    "programa:bng-rural-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 106",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=106",
-      "quote": "Insistirem en l’abolició de les curses de braus i de tota altra pràctica encara legal, com el tir al colomí, que causi patim ent i mort als animals.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=106"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 48",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=48",
+      "quote": "Rexeitamento de acordos comerciais multilaterais prexudiciais para o sector agrario de Galiza, en particular o UE-Mercosur",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=48:~:text=Rexeitamento%20de%20acordos%20comerciais,en%20particular%20o%20UE%2DMercosur"
     },
-    "programa:pp-rural-1": {
+    "programa:erc-rural-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 31",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=31",
-      "quote": "RESTABLECEREMOS LA SITUACIÓN DE PROTECCIÓN DEL LOBO , previa a 2021, para extraer las poblaciones al norte del Duero del Listado de Especies Silvestres",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=31:~:text=RESTABLECEREMOS%20LA%20SITUACI%C3%93N%20DE,Listado%20de%20Especies%20Silvestres"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 32",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=32",
+      "quote": "El govern espanyol ha de rebutjar la ratificació de l’acord de lliure comerç UE-Mercosur i oposar-se a l’aplicació provisional mentre no es pronunciï el T JUE.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=32:~:text=El%20govern%20espanyol%20ha%20de%20rebutjar%20la%20ratificaci%C3%B3,provisional%20mentre%20no%20es%20pronunci%C3%AF%20el%20T%20JUE."
     },
-    "programa:sumar-rural-10": {
+    "programa:frente-amplio-rural-3": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 56",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=56",
-      "quote": "Derogación de la Ley 18/2013 de protección cultural y patrimonial de la tauromaquia.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=56:~:text=Derogaci%C3%B3n%20de%20la%20Ley,patrimonial%20de%20la%20tauromaquia."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 88",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=88",
+      "quote": "fomentando la creación de un banco público de tierras estatal para la regulación del mercado de tierras, de los precios de la misma y el control de su uso para evitar la especulación.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=88:~:text=fomentando%20la%20creaci%C3%B3n%20de,para%20evitar%20la%20especulaci%C3%B3n."
     },
-    "programa:sumar-rural-11": {
+    "programa:frente-amplio-rural-4": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 52",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=52",
-      "quote": "Revisión del Catálogo Español de Especies Amenazadas con la inclusión del lobo ibérico o la tórtola europea",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=52:~:text=Revisi%C3%B3n%20del%20Cat%C3%A1logo%20Espa%C3%B1ol,o%20la%20t%C3%B3rtola%20europea"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 88",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=88",
+      "quote": "Excluiremos de las ayudas a los fondos de inversión y grandes sociedades mercantiles.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=88:~:text=Excluiremos%20de%20las%20ayudas,y%20grandes%20sociedades%20mercantiles."
     },
-    "programa:vox-rural-3": {
+    "programa:junts-rural-3": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 150",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=150",
-      "quote": "Exclusión del lobo del Listado de Especies",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=150:~:text=Exclusi%C3%B3n%20del%20lobo%20del%20Listado%20de%20Especies"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 75",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=75",
+      "quote": "Incloure clàusules mirall en els acords comercials internacionals, perquè els productes importats de tercers països compleixin les mateixes exigències ambientals, sanitàries i laborals que els productors europeus.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=75:~:text=Incloure%20cl%C3%A0usules%20mirall%20en,que%20els%20productors%20europeus."
+    },
+    "programa:junts-rural-5": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 75",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=75",
+      "quote": "Establir una exempció fiscal per als propietaris que transmetin o arrendin finques rústiques a joves agricultors o a agricultors professionals.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=75:~:text=Establir%20una%20exempci%C3%B3%20fiscal,o%20a%20agricultors%20professionals."
+    },
+    "programa:pnv-rural-2": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 17",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=17",
+      "quote": "Facilitar el relevo generacional en la agricultura y la ganadería, mediante cotizaciones reducidas para jóvenes que se incorporen al sector, medidas para la transmisión de explotaciones",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=17:~:text=Facilitar%20el%20relevo%20generacional%20en%20la%20agricultura%20y,al%20sector%2C%20medidas%20para%20la%20transmisi%C3%B3n%20de%20explotaciones"
+    },
+    "programa:pnv-rural-4": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 18",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=18",
+      "quote": "Impulsar condiciones comerciales equivalentes para los productos importados, reforzando los controles, la trazabilidad y los mecanismos de protección de los sectores más sensibles.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=18:~:text=Impulsar%20condiciones%20comerciales%20equivalentes,los%20sectores%20m%C3%A1s%20sensibles."
+    },
+    "programa:podemos-rural-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 110",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=110",
+      "quote": "crearemos un Banco Público de Tierras para facilitar el acceso a la actividad agraria a jóvenes, cooperativas y proyectos agroecológicos.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=110:~:text=crearemos%20un%20Banco%20P%C3%BAblico,cooperativas%20y%20proyectos%20agroecol%C3%B3gicos."
+    },
+    "programa:podemos-rural-2": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 111",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=111",
+      "quote": "Moratoria indefinida a la apertura de nuevas macroexplota - ciones y a la compra de tierras fértiles por parte de fondos buitre y grandes corporaciones.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=111:~:text=Moratoria%20indefinida%20a%20la%20apertura%20de%20nuevas%20macroexplota,por%20parte%20de%20fondos%20buitre%20y%20grandes%20corporaciones."
+    },
+    "programa:podemos-rural-9": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 115",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=115",
+      "quote": "Establecer la obligación de que todos los productos que entren de terceros países se equiparen a los estándares de producción de la Unión Europea",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=115:~:text=Establecer%20la%20obligaci%C3%B3n%20de,de%20la%20Uni%C3%B3n%20Europea"
+    },
+    "programa:pp-rural-4": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 50",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=50",
+      "quote": "Los alimentos importados cumplirán exigencias de seguridad alimentaria y producción equivalentes a las nuestras.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=50:~:text=Los%20alimentos%20importados%20cumplir%C3%A1n,equivalentes%20a%20las%20nuestras."
+    },
+    "programa:pp-rural-5": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 50",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=50",
+      "quote": "Los jóvenes que se incorporen cobrarán por anticipado hasta el 70% de la ayuda de la PAC a la incorporación y tendrán ventajas fiscales especiales.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=50:~:text=Los%20j%C3%B3venes%20que%20se,tendr%C3%A1n%20ventajas%20fiscales%20especiales."
+    },
+    "programa:psoe-rural-1": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 69",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=69",
+      "quote": "El paquete comenzará por la aprobación de una Ley de Agricultura Familiar y Profesional",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=69:~:text=El%20paquete%20comenzar%C3%A1%20por,Agricultura%20Familiar%20y%20Profesional"
+    },
+    "programa:psoe-rural-2": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 69",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=69",
+      "quote": "Defender una PAC fuerte, suficiente y orientada a quienes viven del campo, priorizando las explotaciones profesionales, familiares y de pequeña y mediana dimensión.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=69:~:text=Defender%20una%20PAC%20fuerte%2C,peque%C3%B1a%20y%20mediana%20dimensi%C3%B3n."
+    },
+    "programa:psoe-rural-3": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 69",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=69",
+      "quote": "Promover una política nacional de bancos de tierras , facilitando el acceso de jóvenes y nuevos agricultores a explotaciones viables y sostenibles",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=69:~:text=Promover%20una%20pol%C3%ADtica%20nacional,explotaciones%20viables%20y%20sostenibles"
+    },
+    "programa:vox-rural-1": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 33",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=33",
+      "quote": "Rechazo explícito al acuerdo UE-Mercosur y de todo acuerdo comercial que obligue a nuestros productores a competir en desigualdad de condicio - nes. Inclusión de cláusulas espejo.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=33:~:text=Rechazo%20expl%C3%ADcito%20al%20acuerdo,Inclusi%C3%B3n%20de%20cl%C3%A1usulas%20espejo."
     },
     "programa:vox-rural-7": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 151",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151",
-      "quote": "Apoyaremos con medidas fiscales y crediticias la",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=151:~:text=Apoyaremos%20con%20medidas%20fiscales%20y%20crediticias%20la"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 10",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=10",
+      "quote": "Tipos mínimos y bonificaciones y deducciones reforzadas para los residentes españoles de estas zonas",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=10:~:text=Tipos%20m%C3%ADnimos%20y%20bonificaciones,espa%C3%B1oles%20de%20estas%20zonas"
     }
   },
   "intro": {
-    "text": "El tema trata de cómo apoyar al campo: a qué explotaciones dirigir las ayudas, cómo responder cuando una catástrofe daña explotaciones agrarias, qué protección dar al lobo y qué trato dar a la tauromaquia. En el Congreso, Sumar y Podemos votaron por priorizar las explotaciones familiares y pequeñas, y PP, Vox, ERC, Junts, PNV y BNG apoyaron seguros agrarios que cubran los ingresos. En sus programas de 2023, Sumar propone incluir al lobo entre las especies amenazadas, el PP retirarle la protección al norte del Duero y Vox en todo el país. También en esos programas, Vox propone ventajas fiscales para el sector taurino, que Sumar y ERC rechazan.",
-    "summary": "Ayudas a las explotaciones agrarias, respuesta a catástrofes en el campo, protección legal del lobo y trato público a la tauromaquia."
+    "text": "Se decide cómo repartir las ayudas al campo, cómo responder a las catástrofes, qué exigir a los alimentos importados y cómo facilitar el acceso a la tierra. En el Congreso, PP, Vox, ERC, Junts, PNV y BNG votaron apoyar seguros agrarios que cubran los ingresos, y Sumar y Podemos, orientar las ayudas a las explotaciones familiares y pequeñas. En su programa, Vox, ERC y BNG proponen rechazar el acuerdo UE-Mercosur, mientras PP, Podemos y PNV prefieren exigir las normas europeas a todo alimento importado. Para la tierra, en su programa PSOE, Frente Amplio y Podemos proponen un banco público, y Junts, ventajas fiscales para ceder fincas a jóvenes.",
+    "summary": "Ayudas a las explotaciones agrarias, respuesta a catástrofes, normas para alimentos importados y acceso a la tierra agraria."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "026a2f6757941e4a"
+  "updated": "2026-11-22",
+  "hash": "77d7682da50b8f0b"
 }

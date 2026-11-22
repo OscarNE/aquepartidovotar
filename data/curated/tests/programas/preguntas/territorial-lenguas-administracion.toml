@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP propone que los debates del Congreso se hagan en castellano y Vox que desconocer lenguas regionales no impida acceder a plazas sanitarias. PSOE consolida las cooficiales en las Cortes y las extiende a la atención de la Administración General del Estado en los territorios donde son oficiales. Bildu y ERC buscan garantizar el uso de su lengua ante todas las administraciones o instituciones del Estado. Junts va más allá y exige el catalán a jueces, fiscales y letrados judiciales que ejerzan en Cataluña.
+
+id = "territorial-lenguas-administracion"
+tema = "territorial"
+texto = "¿Qué papel deben tener las lenguas cooficiales en las instituciones del Estado y en el acceso a puestos públicos?"
+contexto = "Se refiere al uso de las lenguas cooficiales en el Congreso, en la Administración General del Estado y en los requisitos lingüísticos para determinados puestos públicos."
+propuestas = ["pp-territorial-9", "vox-territorial-5", "psoe-territorial-5", "bildu-territorial-5", "erc-territorial-5", "junts-territorial-4"]
+
+[[respuestas]]
+id = "castellano-comun"
+texto = "El castellano como lengua de los debates del Congreso, sin exigir lenguas cooficiales para acceder a plazas públicas."
+
+[[respuestas]]
+id = "uso-territorial"
+texto = "Uso de las cooficiales en las Cortes y en la atención de la Administración estatal en sus territorios."
+
+[[respuestas]]
+id = "uso-todo-estado"
+texto = "Uso de cualquier lengua oficial ante todas las administraciones e instituciones del Estado."
+
+[[respuestas]]
+id = "uso-y-requisito"
+texto = "Uso en todas las instituciones del Estado y, además, exigir la lengua propia a jueces y fiscales del territorio."

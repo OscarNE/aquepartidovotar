@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Código Penal, policía, poder judicial, CGPJ, terrorismo",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Seguridad y justicia",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,668 +28,740 @@
  ],
  "propuestas": [
   {
-   "cita": "incluyendo la modificación del sistema de elección de los miembros del Consejo de manera que sean los jueces y magistrados los que elijan a los 12 vocales de procedencia judicial",
-   "eleccion": "generales-2023",
+   "cita": "Recuperaremos en el Código Penal el delito de sedición, adaptado a la legislación contemporánea, y el de convocatoria de referéndum ilegal.",
+   "eleccion": "generales-2026",
    "id": "pp-seguridad_justicia-1",
-   "pagina": 75,
+   "pagina": 15,
    "partido": "pp",
-   "resumen": "Reformar el sistema de elección del CGPJ para que jueces y magistrados elijan a los 12 vocales de procedencia judicial"
+   "resumen": "Recuperar en el Código Penal el delito de sedición y el de convocatoria de referéndum ilegal"
   },
   {
-   "cita": "Recuperaremos el delito de sedición en el Có digo Penal, mejorando y actualizando su tipificación, para castigar las formas más graves de deslealtad constitucional.",
-   "eleccion": "generales-2023",
+   "cita": "Se aplicará al asesino que oculte el cadáver o se niegue a revelar dónde está, y a los depredadores sexuales, pederastas y violadores reincidentes.",
+   "eleccion": "generales-2026",
    "id": "pp-seguridad_justicia-2",
-   "pagina": 72,
+   "pagina": 17,
    "partido": "pp",
-   "resumen": "Recuperar el delito de sedición en el Código Penal"
+   "resumen": "Ampliar la prisión permanente revisable a quien oculte el cadáver de su víctima y a depredadores sexuales reincidentes"
   },
   {
-   "cita": "RECUPERAREMOS LA MAL VERSACIÓN en su formulación anterior a la reforma de 2022, adecuando su definición y penas a los estándares europeos.",
-   "eleccion": "generales-2023",
+   "cita": "Reformaremos el delito de desórdenes públicos para ampliar las conductas castigadas y endurecer las penas por participar en disturbios violentos",
+   "eleccion": "generales-2026",
    "id": "pp-seguridad_justicia-3",
-   "pagina": 72,
-   "partido": "pp",
-   "resumen": "Recuperar la malversación en su formulación anterior a la reforma de 2022"
-  },
-  {
-   "cita": "AMPLIAREMOS LA PRISIÓN PERMANENTE REVISABLE para los condenados por un delito de asesinato con ocultación de cadáver.",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-4",
-   "pagina": 81,
-   "partido": "pp",
-   "resumen": "Ampliar la prisión permanente revisable al asesinato con ocultación de cadáver"
-  },
-  {
-   "cita": "REFORMAREMOS EL CÓDIGO PENAL EN LO REFERENTE A LA MUL TIRREINCIDENCIA en hurtos y estafas",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-5",
-   "pagina": 81,
-   "partido": "pp",
-   "resumen": "Reformar el Código Penal en multirreincidencia en hurtos y estafas"
-  },
-  {
-   "cita": "REFORZAREMOS LAS PENAS POR DELITO DE USURPACIÓN en el Código Penal con hasta 3 años de cárcel.",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-6",
-   "pagina": 82,
-   "partido": "pp",
-   "resumen": "Desalojos de okupas en 24 horas y penas de hasta 3 años por usurpación"
-  },
-  {
-   "cita": "IMPULSAREMOS UN NUEVO RÉGIMEN JURÍDICO DEL FISCAL GENERAL DEL E STAD O que incluya mecanismos de mayor transparencia, independencia e imparcialidad",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-7",
-   "pagina": 75,
-   "partido": "pp",
-   "resumen": "Nuevo régimen del Fiscal General con mandato de 5 años y mayor autonomía del Ministerio Fiscal"
-  },
-  {
-   "cita": "Incrementaremos en 1.000 plazas la plantilla de jueces y fiscales a lo largo de la legislatura.",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-8",
-   "pagina": 75,
-   "partido": "pp",
-   "resumen": "Aumentar en 1.000 plazas la plantilla de jueces y fiscales"
-  },
-  {
-   "cita": "reformaremos la ley para considerar a la Policía Nacional, la Guardia Civil y la Policía Local como profesiones de riesgo",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-9",
-   "pagina": 80,
-   "partido": "pp",
-   "resumen": "Equiparación salarial de Policía y Guardia Civil y consideración como profesiones de riesgo"
-  },
-  {
-   "cita": "GARANTIZAREMOS QUE LOS BENEFICIOS PENITENCIARIOS a los que pudieran acceder los condenados por terrorismo vayan siempre ligados a su colaboración",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-10",
-   "pagina": 80,
-   "partido": "pp",
-   "resumen": "Imprescriptibilidad de los delitos de terrorismo y beneficios penitenciarios ligados a colaboración"
-  },
-  {
-   "cita": "REFORMAREMOS LA LEY ORGÁNICA DEL TRIBUNAL CONSTITUCIONAL para devolverle su prestigio institucional",
-   "eleccion": "generales-2023",
-   "id": "pp-seguridad_justicia-11",
-   "pagina": 71,
-   "partido": "pp",
-   "resumen": "Reforma de la Ley Orgánica del Tribunal Constitucional"
-  },
-  {
-   "cita": "seguiremos exigiendo la inmediata renovación del Consejo General del Poder Judicial con el sistema actual de doble legitimación en su elección",
-   "eleccion": "generales-2023",
-   "id": "psoe-seguridad_justicia-1",
-   "pagina": 248,
-   "partido": "psoe",
-   "resumen": "Reclamar la renovación inmediata del CGPJ con el sistema actual de doble legitimación"
-  },
-  {
-   "cita": "se impulsará la reforma Legislativa normativa para garantizar el desalojo de los ocupas ilegales en un plazo máximo de 48 horas",
-   "eleccion": "generales-2023",
-   "id": "psoe-seguridad_justicia-2",
-   "pagina": 251,
-   "partido": "psoe",
-   "resumen": "Garantizar por reforma legal el desalojo de ocupas ilegales en un máximo de 48 horas"
-  },
-  {
-   "cita": "Incrementaremos el número de jueces y fiscales, para aproximarnos a las ratios de la Unión Europea de jueces/habitantes.",
-   "eleccion": "generales-2023",
-   "id": "psoe-seguridad_justicia-3",
-   "pagina": 248,
-   "partido": "psoe",
-   "resumen": "Aumentar el número de jueces y fiscales hasta acercarse a las ratios de la UE"
-  },
-  {
-   "cita": "Promoveremos la reforma integral de la Ley de Enjuiciamient o Criminal, modernizando y haciendo más garantista y ágil el proceso penal",
-   "eleccion": "generales-2023",
-   "id": "psoe-seguridad_justicia-4",
-   "pagina": 250,
-   "partido": "psoe",
-   "resumen": "Reforma integral de la Ley de Enjuiciamiento Criminal"
-  },
-  {
-   "cita": "Vamos a seguir desplegando agentes y reforzando las plantillas de las Fuerzas y Cuerpos de Seguridad del Estado en cada comarca y pueblo de España.",
-   "eleccion": "generales-2023",
-   "id": "psoe-seguridad_justicia-5",
-   "pagina": 237,
-   "partido": "psoe",
-   "resumen": "Seguir aumentando efectivos de Policía Nacional y Guardia Civil, también en el medio rural"
-  },
-  {
-   "cita": "incluiremos las terapias de conversión como un delito tipificado en el código penal",
-   "eleccion": "generales-2023",
-   "id": "psoe-seguridad_justicia-6",
-   "pagina": 215,
-   "partido": "psoe",
-   "resumen": "Tipificar las terapias de conversión como delito en el Código Penal"
-  },
-  {
-   "cita": "Defenderemos la supresión de los aforamientos de los cargos públicos en los casos ajenos al ejercicio de la actividad propia de su cargo.",
-   "eleccion": "generales-2023",
-   "id": "psoe-seguridad_justicia-7",
-   "pagina": 246,
-   "partido": "psoe",
-   "resumen": "Suprimir los aforamientos ajenos al ejercicio del cargo"
-  },
-  {
-   "cita": "aumentando las penas conforme al principio de proporcionalidad",
-   "eleccion": "generales-2023",
-   "id": "vox-seguridad_justicia-1",
    "pagina": 16,
-   "partido": "vox",
-   "resumen": "Reintroducir los delitos de referéndum ilegal, sedición, traición y malversación, con penas mayores"
+   "partido": "pp",
+   "resumen": "Endurecer el delito de desórdenes públicos y restablecer la agravante de ocultar el rostro en actos violentos"
   },
   {
-   "cita": "Aprobaremos una Ley Orgánica para modificar el sistema de elección de los vocales del Consejo General del Poder Judicial",
-   "eleccion": "generales-2023",
+   "cita": "Aprobaremos una ley para que el propietario pueda recuperar su vivienda en 48 horas desde el primer día.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-4",
+   "pagina": 43,
+   "partido": "pp",
+   "resumen": "Desalojo de okupas en 48 horas por orden judicial y nulidad del empadronamiento del ocupa"
+  },
+  {
+   "cita": "Los jueces y magistrados de todas las categorías elegirán a los doce vocales judiciales del Consejo General del Poder Judicial.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-5",
+   "pagina": 27,
+   "partido": "pp",
+   "resumen": "Los jueces elegirán a los doce vocales judiciales del CGPJ y se impedirá el bloqueo de su renovación"
+  },
+  {
+   "cita": "El fiscal general tendrá un mandato único de cinco años y, como recomienda la Comisión Europea, no cesará con el Gobierno que lo propuso.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-6",
+   "pagina": 26,
+   "partido": "pp",
+   "resumen": "Fiscal general con mandato único de cinco años, informe vinculante del CGPJ y cese automático si es procesado"
+  },
+  {
+   "cita": "Derogaremos la Ley de Amnistía y prohibiremos que el derecho de gracia se utilice como contraprestación política para formar o mantener un Gobierno.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-7",
+   "pagina": 25,
+   "partido": "pp",
+   "resumen": "Derogar la Ley de Amnistía y prohibir indultos por corrupción, terrorismo o delitos contra el orden constitucional"
+  },
+  {
+   "cita": "no habrá tercer grado ni libertad condicional para los condenados por terrorismo sin arrepentimiento veraz y sin una colaboración efectiva y verificable con la Justicia",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-8",
+   "pagina": 37,
+   "partido": "pp",
+   "resumen": "Sin tercer grado ni libertad condicional para terroristas sin arrepentimiento y colaboración con la Justicia; prohibir homenajes a etarras"
+  },
+  {
+   "cita": "Reconoceremos a Policía Nacional y Guardia Civil como profesiones de riesgo, culminaremos el acuerdo de equiparación salarial y actualizaremos las dietas.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-9",
+   "pagina": 17,
+   "partido": "pp",
+   "resumen": "Protección jurídica y profesión de riesgo para policías y guardias civiles, con equiparación salarial"
+  },
+  {
+   "cita": "Castigaremos como delito propio la captación y utilización de menores para cometer delitos.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-10",
+   "pagina": 16,
+   "partido": "pp",
+   "resumen": "Castigar como delito la captación de menores por bandas y endurecer el internamiento en delitos graves"
+  },
+  {
+   "cita": "Declararemos zona de especial singularidad el litoral andaluz, con refuerzos de plantilla e incentivos para los agentes.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-11",
+   "pagina": 15,
+   "partido": "pp",
+   "resumen": "Reforzar unidades contra el crimen organizado y declarar zona de especial singularidad el litoral andaluz"
+  },
+  {
+   "cita": "Ampliaremos las competencias de la Audiencia Nacional frente al narcotráfico, el blanqueo y el crimen organizado.",
+   "eleccion": "generales-2026",
+   "id": "pp-seguridad_justicia-12",
+   "pagina": 18,
+   "partido": "pp",
+   "resumen": "Crear las plazas de jueces, fiscales y funcionarios necesarias y ampliar competencias de la Audiencia Nacional"
+  },
+  {
+   "cita": "Aprobar una nueva Ley de Seguridad Ciudadana que sustituya a la Ley Orgánica 4/2015, garantizando los derechos de reunión y manifestación, un régimen sancionador preciso, identificaciones sin discriminación y cámaras corporales",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-1",
+   "pagina": 99,
+   "partido": "psoe",
+   "resumen": "Aprobar una nueva Ley de Seguridad Ciudadana que sustituya a la Ley Orgánica 4/2015, con cámaras corporales en Policía Nacional y Guardia Civil"
+  },
+  {
+   "cita": "Reforzar la autonomía del Ministerio Fiscal, con un mandato de cinco años para la Fiscalía General del Estado desvinculado de la legislatura",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-2",
+   "pagina": 100,
+   "partido": "psoe",
+   "resumen": "Reforzar la autonomía de la Fiscalía con mandato de cinco años para el Fiscal General y nueva Ley de Enjuiciamiento Criminal que atribuya la instrucción a la Fiscalía"
+  },
+  {
+   "cita": "Incrementar y redistribuir los efectivos de Policía Nacional y Guardia Civil según la población , la dispersión territorial y las jubilaciones",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-3",
+   "pagina": 99,
+   "partido": "psoe",
+   "resumen": "Incrementar y redistribuir efectivos de Policía Nacional y Guardia Civil, reforzando seguridad rural y patrullas de proximidad"
+  },
+  {
+   "cita": "Intensificar la lucha contra el narcotráfico , la delincuencia organizada, la trata y el terrorismo, con el primer Plan Nacional Integral contra el Narcotráfico",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-4",
+   "pagina": 99,
+   "partido": "psoe",
+   "resumen": "Primer Plan Nacional Integral contra el Narcotráfico y mayor lucha contra delincuencia organizada, trata y terrorismo"
+  },
+  {
+   "cita": "Ampliar las plantillas judiciales y fiscales y acabar con el abuso de la temporalidad mediante un proceso de regularización de jueces y fiscales sustitutos",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-5",
+   "pagina": 100,
+   "partido": "psoe",
+   "resumen": "Ampliar plantillas judiciales y fiscales y regularizar a jueces y fiscales sustitutos"
+  },
+  {
+   "cita": "juicios por despido y desahucio en un máximo de tres meses, desalojo de viviendas ocupadas en 48 horas y más jueces y fiscales",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-6",
+   "pagina": 100,
+   "partido": "psoe",
+   "resumen": "Juicios por despido y desahucio en máximo tres meses y desalojo de viviendas ocupadas en 48 horas"
+  },
+  {
+   "cita": "Reformar el acceso a las carreras judicial y fiscal con pruebas anonimizadas y casos prácticos, un sistema público y opcional de preparación y el blindaje de las Becas Seré",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-7",
+   "pagina": 100,
+   "partido": "psoe",
+   "resumen": "Reformar el acceso a las carreras judicial y fiscal con pruebas anonimizadas y blindar las Becas Seré"
+  },
+  {
+   "cita": "Extender a todo el territorio el modelo Barnahus y ampliar las secciones de violencia sobre la infancia",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-8",
+   "pagina": 100,
+   "partido": "psoe",
+   "resumen": "Extender el modelo Barnahus a todo el territorio y ampliar secciones de violencia sobre la infancia"
+  },
+  {
+   "cita": "Suprimir los aforamientos de los cargos públicos para los delitos ajenos al ejercicio de su cargo.",
+   "eleccion": "generales-2026",
+   "id": "psoe-seguridad_justicia-9",
+   "pagina": 90,
+   "partido": "psoe",
+   "resumen": "Suprimir los aforamientos por delitos ajenos al cargo"
+  },
+  {
+   "cita": "Los que cometen los peores delitos deben tener las máxi - mas condenas.",
+   "eleccion": "generales-2026",
+   "id": "vox-seguridad_justicia-1",
+   "pagina": 45,
+   "partido": "vox",
+   "resumen": "Ampliar la prisión permanente revisable"
+  },
+  {
+   "cita": "Reducción de la edad de responsabilidad penal del menor y plantear la eliminación de inimputabilidad para ciertos delitos violentos como los homicidios o las agresiones sexuales.",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-2",
-   "pagina": 127,
+   "pagina": 45,
    "partido": "vox",
-   "resumen": "Que los propios jueces elijan a los vocales del CGPJ, sin injerencia de partidos"
+   "resumen": "Reducir la edad de responsabilidad penal del menor y plantear eliminar la inimputabilidad en delitos violentos"
   },
   {
-   "cita": "Trabajaremos por la existencia de un único Alto Tribunal",
-   "eleccion": "generales-2023",
+   "cita": "sean elegidos mediante voto personal, directo y secreto por y entre los propios jue - ces y magistrados",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-3",
-   "pagina": 126,
+   "pagina": 55,
    "partido": "vox",
-   "resumen": "Integrar el Tribunal Constitucional en una Sala Sexta del Supremo"
+   "resumen": "Elegir por y entre los jueces los doce vocales judiciales del CGPJ"
   },
   {
-   "cita": "Prohibiremos los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial",
-   "eleccion": "generales-2023",
+   "cita": "agravar el tipo delictivo de la malversación de cauda - les públicos y prohibir los indultos para delitos relacio - nados con la corrupción política",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-4",
-   "pagina": 127,
+   "pagina": 56,
    "partido": "vox",
-   "resumen": "Prohibir indultos por corrupción política, forma de Estado o integridad territorial"
+   "resumen": "Agravar la malversación y prohibir indultos en corrupción política"
   },
   {
-   "cita": "Rechazaremos cualquier intento de atribuir la",
-   "eleccion": "generales-2023",
+   "cita": "Ilegalización de los partidos políticos, asociaciones u organizaciones de cualquier tipo que atenten contra la soberanía e inde - pendencia de España, su unidad e integridad territorial.",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-5",
-   "pagina": 127,
+   "pagina": 56,
    "partido": "vox",
-   "resumen": "Rechazar que la instrucción penal pase al Ministerio Fiscal"
+   "resumen": "Ilegalizar partidos y organizaciones que atenten contra la unidad e integridad territorial"
   },
   {
-   "cita": "Supresión progresiva – mediante reducción de",
-   "eleccion": "generales-2023",
+   "cita": "Garantizar la efectiva imprescriptibi - lidad de todos los delitos de terrorismo. Fin de los privi - legios penitenciarios de los condenados por terrorismo.",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-6",
-   "pagina": 10,
+   "pagina": 57,
    "partido": "vox",
-   "resumen": "Suprimir progresivamente las policías autonómicas e integrarlas en los cuerpos nacionales"
+   "resumen": "Imprescriptibilidad de los delitos de terrorismo y fin de privilegios penitenciarios"
   },
   {
-   "cita": "Derogaremos la Ley de violencia de género y de toda norma que derive de la teoría de género",
-   "eleccion": "generales-2023",
+   "cita": "garantizando que respondan con todos sus bienes pre - sentes y futuros por la totalidad del perjuicio econó - mico causado a las arcas públicas",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-7",
-   "pagina": 128,
+   "pagina": 57,
    "partido": "vox",
-   "resumen": "Derogar la Ley de violencia de género y eliminar los Juzgados de Violencia sobre la Mujer"
+   "resumen": "Responsabilidad patrimonial personal de cargos públicos condenados por corrupción"
   },
   {
-   "cita": "Un nuevo Código Penal y Ley Penal del Menor elevarán las penas para los crímenes",
-   "eleccion": "generales-2023",
+   "cita": "Derogar las leyes que han criminalizado a los hom - bres y desprotegido a las mujeres.",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-8",
-   "pagina": 93,
+   "pagina": 30,
    "partido": "vox",
-   "resumen": "Endurecer penas por crímenes violentos con nuevo Código Penal y Ley Penal del Menor"
+   "resumen": "Derogar las leyes de género"
   },
   {
-   "cita": "Suprimiremos las Fiscalías especiales con finalidad",
-   "eleccion": "generales-2023",
+   "cita": "Reconocimiento de la profesión y servi - cio en la Guardia Civil y el Cuerpo Nacional de Policía como profesión de riesgo.",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-9",
-   "pagina": 128,
+   "pagina": 46,
    "partido": "vox",
-   "resumen": "Suprimir las Fiscalías ideológicas de Memoria Democrática y Delitos de Odio"
+   "resumen": "Reconocer a policías y guardias civiles como profesión de riesgo"
   },
   {
-   "cita": "Promoveremos la investigación de todos los crímenes de ETA aún no resueltos",
-   "eleccion": "generales-2023",
+   "cita": "Restablecimiento inmediato del Or - ganismo de Coordinación del Narcotráfico (OCON) Sur.",
+   "eleccion": "generales-2026",
    "id": "vox-seguridad_justicia-10",
-   "pagina": 129,
+   "pagina": 46,
    "partido": "vox",
-   "resumen": "Investigar los crímenes de ETA aún no resueltos"
+   "resumen": "Restablecer la OCON Sur contra el narcotráfico"
   },
   {
-   "cita": "Se eliminará la prisión permanente revisable.",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-1",
-   "pagina": 133,
-   "partido": "sumar",
-   "resumen": "Eliminar la prisión permanente revisable y reformar el sistema de penas hacia penas comunitarias y reinserción"
+   "cita": "Derogaremos por completo la Ley Mordaza.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-1",
+   "pagina": 142,
+   "partido": "frente-amplio",
+   "resumen": "Derogar por completo la Ley Mordaza"
   },
   {
-   "cita": "se prohibirá el uso de pelotas de goma y otros materiales antidisturbios altamente dañinos para la integridad física de las personas.",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-2",
-   "pagina": 132,
-   "partido": "sumar",
-   "resumen": "Prohibir las pelotas de goma y otros materiales antidisturbios altamente lesivos y regular el uso de la fuerza policial"
+   "cita": "Prohibiremos las pelotas de goma y otros materiales antidisturbios muy lesivos, regularemos el uso de la fuerza y de las cámaras corporales, garantizaremos la identificación visible de los agentes",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-2",
+   "pagina": 145,
+   "partido": "frente-amplio",
+   "resumen": "Prohibir pelotas de goma y controles por perfil racial, regular el uso de la fuerza y crear un órgano independiente que investigue malos tratos policiales"
   },
   {
-   "cita": "Desmilitarización de la Guardia Civil, como reivindican muchos profesionales del cuerpo y respalda el Código Europeo de Ética Policial.",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-3",
-   "pagina": 131,
-   "partido": "sumar",
+   "cita": "Desmilitarizaremos la Guardia Civil, como reivindica la Asociación Unificada de Guardias Civiles y respalda el Código Europeo de Ética de la Policía.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-3",
+   "pagina": 144,
+   "partido": "frente-amplio",
    "resumen": "Desmilitarizar la Guardia Civil"
   },
   {
-   "cita": "Prohibiremos de forma expresa el uso de perfiles raciales y restringiremos la práctica de paradas policiales de identificación",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-4",
+   "cita": "Los vocales del turno judicial se seguirán eligiendo por mayoría de tres quintos, pero si en dos meses no hay acuerdo, las Cámaras podrán elegirlos en segunda votación por mayoría absoluta.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-4",
+   "pagina": 148,
+   "partido": "frente-amplio",
+   "resumen": "Reformar la LOPJ para desbloquear la renovación del CGPJ por mayoría absoluta en segunda votación tras dos meses"
+  },
+  {
+   "cita": "Aprobaremos un plan plurianual de plazas para que España alcance en dos legislaturas la media europea de jueces y fiscales por habitante",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-5",
+   "pagina": 149,
+   "partido": "frente-amplio",
+   "resumen": "Plan plurianual para alcanzar en dos legislaturas la media europea de jueces y fiscales por habitante"
+  },
+  {
+   "cita": "Derogaremos los artículos del Código Penal que castigan los delitos contra los sentimientos religiosos o de escarnio público, los delitos contra la Corona",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-6",
+   "pagina": 142,
+   "partido": "frente-amplio",
+   "resumen": "Derogar delitos del Código Penal contra sentimientos religiosos, la Corona, símbolos y enaltecimiento del terrorismo"
+  },
+  {
+   "cita": "Ampliaremos el derecho a la asistencia jurídica gratuita y reforzaremos el turno de oficio, para que defenderse ante un tribunal no dependa de lo que cada persona tenga en la cuenta corriente.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-7",
+   "pagina": 149,
+   "partido": "frente-amplio",
+   "resumen": "Ampliar justicia gratuita y turno de oficio"
+  },
+  {
+   "cita": "Crearemos una Oficina Independiente contra la Corrupción, dotada con recursos suficientes y plena capacidad para investigar y sancionar.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-seguridad_justicia-8",
+   "pagina": 142,
+   "partido": "frente-amplio",
+   "resumen": "Crear una Oficina Independiente contra la Corrupción"
+  },
+  {
+   "cita": "Derogaremos la Ley de Reforma de la Ley Orgánica de protección de la seguridad ciudadana, y promoveremos una nueva regulación garantista que proteja la libertad de expresión, reunión y manifestación",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-1",
+   "pagina": 133,
+   "partido": "podemos",
+   "resumen": "Derogar la Ley Mordaza, prohibir las pelotas de goma y fijar detención máxima de 48 horas con Habeas Corpus reforzado"
+  },
+  {
+   "cita": "Crearemos un nuevo delito de utilización de estructuras y recursos de seguridad del Estado para delinquir, con penas agravadas por el uso de recursos públicos",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-2",
    "pagina": 132,
-   "partido": "sumar",
-   "resumen": "Reformar o derogar la 'ley mordaza' y limitar las paradas de identificación, prohibiendo los perfiles raciales"
+   "partido": "podemos",
+   "resumen": "Prohibir la infiltración policial en movimientos sociales y crear un delito de uso de estructuras de seguridad del Estado para delinquir"
   },
   {
-   "cita": "Supresión de la justicia militar e integración en la jurisdicción ordinaria.",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-5",
-   "pagina": 129,
-   "partido": "sumar",
-   "resumen": "Suprimir la justicia militar e integrarla en la jurisdicción ordinaria"
+   "cita": "Todos los agentes deberán llevar un número de identificación perfectamente visible desde cual - quier ángulo.",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-3",
+   "pagina": 132,
+   "partido": "podemos",
+   "resumen": "Identificación visible de todos los agentes, cámaras corporales y fin de los perfilamientos raciales"
   },
   {
-   "cita": "nuestro grupo parlamentario propondrá a las presidencias del Congreso y del Senado que convoquen sin demora un pleno para activar el proceso de renovación del Consejo General del Poder Judicial.",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-6",
-   "pagina": 129,
-   "partido": "sumar",
-   "resumen": "Renovar el CGPJ reforzando el protagonismo del Parlamento y convocar de inmediato el pleno de renovación"
-  },
-  {
-   "cita": "se atribuya la instrucción al Ministerio Fiscal, creando la figura del juez de garantías para el control de las medidas a adoptar que afecten a derechos fundamentales.",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-7",
-   "pagina": 128,
-   "partido": "sumar",
-   "resumen": "Atribuir la instrucción penal al Ministerio Fiscal con un juez de garantías"
-  },
-  {
-   "cita": "el incremento del número de jueces por habitante o un nuevo modelo de oficina judicial, entre otras",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-8",
-   "pagina": 123,
-   "partido": "sumar",
-   "resumen": "Plan de choque en la Administración de justicia, con más jueces y nuevo modelo de oficina judicial"
-  },
-  {
-   "cita": "Propondremos una comisión parlamentaria para reabrir el debate sobre el modelo policial español.",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-9",
+   "cita": "proponemos la supresión de la Audiencia Nacional, creada en 1977 en el contexto de la disolución del aparato jurisdic - cional franquista",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-4",
    "pagina": 131,
-   "partido": "sumar",
-   "resumen": "Comisión parlamentaria para reabrir el debate sobre el modelo policial"
+   "partido": "podemos",
+   "resumen": "Suprimir la Audiencia Nacional y redistribuir sus competencias"
   },
   {
-   "cita": "Recuperación de la justicia universal penal como medio para evitar la impunidad de acciones que atentan contra los derechos más fundamentales del ser humano",
-   "eleccion": "generales-2023",
-   "id": "sumar-seguridad_justicia-10",
-   "pagina": 129,
-   "partido": "sumar",
-   "resumen": "Recuperar la justicia universal penal"
-  },
-  {
-   "cita": "Impuls d’una llei d’ Amnistia, per acabar amb tota la repressió política contra l’independentisme",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-1",
-   "pagina": 16,
-   "partido": "erc",
-   "resumen": "Impulsar una ley de amnistía para acabar con toda la represión política contra el independentismo"
-  },
-  {
-   "cita": "Derogació de la llei mordassa i revisió del marc normatiu que restringeix drets fonamental s com el de la protesta, mobilització, llibertat d’expressió.",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-2",
-   "pagina": 16,
-   "partido": "erc",
-   "resumen": "Derogar la ley mordaza y revisar el marco que restringe protesta, movilización y libertad de expresión"
-  },
-  {
-   "cita": "Derogació de la cadena perpètua (presó permanent revisable).",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-3",
-   "pagina": 20,
-   "partido": "erc",
-   "resumen": "Derogar la cadena perpetua (prisión permanente revisable)"
-  },
-  {
-   "cita": "Impuls de la iniciativa de reforma del Codi Penal elaborada per Esquerra Republicana per la protecció de la llibertat d’expressió, despenalització de les injúries a la Corona",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-4",
-   "pagina": 21,
-   "partido": "erc",
-   "resumen": "Reformar el Código Penal para proteger la libertad de expresión y despenalizar las injurias a la Corona"
-  },
-  {
-   "cita": "Modificació de la Llei Orgànica del Poder Judicial per tal que en democratitzi els continguts, sistemes d’accés a la carrera judicial i fiscal i relació amb la ciutadania.",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-5",
-   "pagina": 20,
-   "partido": "erc",
-   "resumen": "Reformar la Ley Orgánica del Poder Judicial para democratizar el acceso a la carrera judicial y fiscal y su relación con la ciudadanía"
-  },
-  {
-   "cita": "Tornar a impulsar una Comissió d'Investigació sobre les clavegueres de l'Estat per tal de demostrar l'actuació antidemocràtica de l'Estat",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-6",
-   "pagina": 21,
-   "partido": "erc",
-   "resumen": "Reabrir una comisión de investigación sobre las cloacas del Estado y activar comisiones sobre el espionaje (Pegasus)"
-  },
-  {
-   "cita": "Reclamar la participació efectiva del Cos de Mossos d’Esquadra en els òrgans de cooperació i coordinació policials internacionals i transfr onterers",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-7",
-   "pagina": 27,
-   "partido": "erc",
-   "resumen": "Exigir que los Mossos participen en los órganos policiales internacionales y antiterroristas, y traspasar tráfico y seguridad vial"
-  },
-  {
-   "cita": "Establir un organisme independent de supervisió de les actuacions policials, amb facultat per a rebre queixes i tramitar-les.",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-8",
-   "pagina": 41,
-   "partido": "erc",
-   "resumen": "Crear un organismo independiente de supervisión de la actuación policial y prohibir los perfiles raciales"
-  },
-  {
-   "cita": "Impulsar la mediació penal i la justícia restaurativa en el Dret penal espanyol donant compliment a les directrius de la Unió Europea.",
-   "eleccion": "generales-2023",
-   "id": "erc-seguridad_justicia-9",
-   "pagina": 21,
-   "partido": "erc",
-   "resumen": "Impulsar la mediación penal y la justicia restaurativa"
-  },
-  {
-   "cita": "Cal tornar a plantejar la derogació d’aquest article i, davant la previsible negativa, portar la posició de l’estat espanyol davant dels organismes internacionals i europeus.",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-1",
-   "pagina": 25,
-   "partido": "junts",
-   "resumen": "Derogar el artículo 384 bis de la LECrim que permite suspender a representantes políticos por simple acusación de terrorismo o rebelión"
-  },
-  {
-   "cita": "cal derogar els articles que permeten la inelegibilitat sobrevinguda de representants electes sense sentència ferma (articles 6.2 apartat b i 6.4 de la Llei reguladora del règim electoral)",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-2",
-   "pagina": 25,
-   "partido": "junts",
-   "resumen": "Derogar la inelegibilidad sobrevenida de cargos electos sin sentencia firme"
-  },
-  {
-   "cita": "Junts ja va presentar la passada legislatura una proposició de llei per eliminar les funcions judicials d’aquest òrgan de caràcter administratiu",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-3",
-   "pagina": 24,
-   "partido": "junts",
-   "resumen": "Eliminar las funciones judiciales del Tribunal de Cuentas"
-  },
-  {
-   "cita": "Junts ja ha presentat una iniciativa per modificar la LOPJ de forma que es forci la renovació del CGPJ destituint els seus membres quan finalitzin el seu mandat.",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-4",
-   "pagina": 24,
-   "partido": "junts",
-   "resumen": "Forzar la renovación del CGPJ destituyendo a sus miembros al acabar su mandato"
-  },
-  {
-   "cita": "la resolució del conflicte amb Espanya passa per l’amnistia per a tots els represaliats i represaliades.",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-5",
-   "pagina": 24,
-   "partido": "junts",
-   "resumen": "Amnistía para todos los represaliados del proceso"
-  },
-  {
-   "cita": "cal continuar mantenir en la reforma de la llei mordassa les línies vermelles de les bales de goma, les devolucions en calent en frontera",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-6",
-   "pagina": 24,
-   "partido": "junts",
-   "resumen": "Mantener como líneas rojas en la reforma de la Ley mordaza las balas de goma y las devoluciones en caliente"
-  },
-  {
-   "cita": "Cal plantejar la reversió de la reforma de la Llei orgànica del Tribunal Constitucional aprovada el 2015",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-7",
-   "pagina": 26,
-   "partido": "junts",
-   "resumen": "Revertir la reforma de 2015 de la Ley orgánica del Tribunal Constitucional"
-  },
-  {
-   "cita": "perquè Guàrdia Civil i Policia Nacional deixin d’exercir a Catalunya les competències que ara exerceixen, que seran assumides pels cossos de seguretat catalans.",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-8",
+   "cita": "Impulsaremos una reforma procesal que encomiende al Ministerio Fiscal la instrucción de las causas penales bajo la supervisión de un juez o jueza de garantías",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-5",
    "pagina": 130,
-   "partido": "junts",
-   "resumen": "Guardia Civil y Policía Nacional dejan de ejercer en Cataluña, con sus competencias asumidas por los cuerpos catalanes"
+   "partido": "podemos",
+   "resumen": "Atribuir la instrucción penal a la Fiscalía bajo un juez de garantías"
   },
   {
-   "cita": "modificar l’article 231 de la Llei orgànica del Poder Judicial de forma que es substitueixi la regulació actual per una altra que prevegi expressament que els procediments judicials hauran de passar a realitzar-se en la llengua oficial",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-9",
-   "pagina": 25,
-   "partido": "junts",
-   "resumen": "Garantizar procedimientos judiciales en catalán a petición de parte y competencia lingüística de jueces"
+   "cita": "Supresión de los aforamientos y reducción del peso político del Tribunal Supremo.",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-6",
+   "pagina": 128,
+   "partido": "podemos",
+   "resumen": "Suprimir los aforamientos"
   },
   {
-   "cita": "cal desenvolupar les previsions estatutàries i donar lloc a la creació del Consell de Justícia de Catalunya.",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-10",
-   "pagina": 123,
-   "partido": "junts",
-   "resumen": "Crear el Consejo de Justicia de Cataluña"
+   "cita": "la elección de los doce vocales del turno judicial por el Congreso requiera mayoría abso - luta y el respaldo de al menos la mitad de los grupos parlamentarios",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-7",
+   "pagina": 129,
+   "partido": "podemos",
+   "resumen": "Reforzar la mayoría para elegir vocales del CGPJ"
   },
   {
-   "cita": "desallotjament cautelar en 48h en els supòsits d’ocupacions que pertorbin la convivència o que tinguin caràcter delinqüencial",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-11",
-   "pagina": 126,
-   "partido": "junts",
-   "resumen": "Desalojo cautelar en 48 h de ocupaciones que perturben la convivencia o son delictivas"
+   "cita": "Derogar la Ley Orgánica 1/2014, de 13 de marzo, de modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, relativa a la justicia universal",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-8",
+   "pagina": 131,
+   "partido": "podemos",
+   "resumen": "Restablecer la jurisdicción universal derogando la LO 1/2014"
   },
   {
-   "cita": "La presó permanent revisable és un substitut de la cadena perpètua i vulnera els principis de reinserció",
-   "eleccion": "generales-2023",
-   "id": "junts-seguridad_justicia-12",
-   "pagina": 126,
-   "partido": "junts",
-   "resumen": "Oponerse a la prisión permanente revisable"
+   "cita": "ampliaremos el acceso al recurso de amparo ante el Tribunal Cons - titucional para incluir los derechos económicos, sociales y culturales.",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-9",
+   "pagina": 132,
+   "partido": "podemos",
+   "resumen": "Ampliar el recurso de amparo a los derechos económicos, sociales y culturales"
   },
   {
-   "cita": "Derogar los artículos sobre las “faltas de respeto” y la “desobediencia” injustificadas, que suponen la mayor parte de las sanciones",
-   "eleccion": "generales-2023",
-   "id": "bildu-seguridad_justicia-1",
-   "pagina": 12,
-   "partido": "bildu",
-   "resumen": "Derogar la Ley Mordaza, empezando por los artículos sobre 'faltas de respeto' y 'desobediencia' injustificadas"
+   "cita": "Prohibiremos la contratación con las administraciones públicas de empresas privadas implicadas en casos de corrupción desde que existan indicios judiciales de su participación",
+   "eleccion": "generales-2026",
+   "id": "podemos-seguridad_justicia-10",
+   "pagina": 133,
+   "partido": "podemos",
+   "resumen": "Prohibir contratar con empresas con indicios judiciales de corrupción"
   },
   {
-   "cita": "Prohibir el uso de las pelotas de goma y las devoluciones en caliente.",
-   "eleccion": "generales-2023",
-   "id": "bildu-seguridad_justicia-2",
-   "pagina": 12,
-   "partido": "bildu",
-   "resumen": "Prohibir las pelotas de goma y las devoluciones en caliente"
-  },
-  {
-   "cita": "Crear un mecanismo externo e independiente de supervisión e investigación de las actuaciones policiales como garantía de control sobre la actividad de los diferentes cuerpos",
-   "eleccion": "generales-2023",
-   "id": "bildu-seguridad_justicia-3",
-   "pagina": 12,
-   "partido": "bildu",
-   "resumen": "Crear un mecanismo externo e independiente de supervisión e investigación de las actuaciones policiales"
-  },
-  {
-   "cita": "Ampliar la Ley de Memoria Democrática para incluir en la misma garantías de reconocimiento, justicia y reparación para todas las víctimas de todas las fases históricas",
-   "eleccion": "generales-2023",
-   "id": "bildu-seguridad_justicia-4",
-   "pagina": 12,
-   "partido": "bildu",
-   "resumen": "Ampliar la Ley de Memoria Democrática para reconocer y reparar a las víctimas del franquismo, la tortura, el terrorismo de Estado y la ultraderecha"
-  },
-  {
-   "cita": "Acabar con la Ley de Secretos Oficiales para asegurar una legislación que asegure claridad, accesibilidad, información y protección de los derechos individuales",
-   "eleccion": "generales-2023",
-   "id": "bildu-seguridad_justicia-5",
-   "pagina": 13,
-   "partido": "bildu",
-   "resumen": "Acabar con la Ley de Secretos Oficiales para esclarecer episodios como la muerte de Mikel Zabalza o el 3 de Marzo de Gasteiz"
-  },
-  {
-   "cita": "combatiremos los discursos y delitos de odio, agresiones y ataques.",
-   "eleccion": "generales-2023",
-   "id": "bildu-seguridad_justicia-6",
-   "pagina": 11,
-   "partido": "bildu",
-   "resumen": "Combatir los discursos y delitos de odio contra el colectivo LGTBIQ+"
-  },
-  {
-   "cita": "la organización judicial culmine en Euskadi en el Tribunal Superior de Justicia del País Vasco, ante el cual se agotarían las sucesivas instancias procesales",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-1",
-   "pagina": 9,
-   "partido": "pnv",
-   "resumen": "Organizar la justicia para que culmine en el Tribunal Superior de Justicia del País Vasco, con Consejo Vasco de Justicia y la Ertzaintza como Policía judicial"
-  },
-  {
-   "cita": "EAJ-PNV rechaza la denominada prisión permanente revisable, que supone la instauración de hecho de la cadena perpetua.",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-2",
-   "pagina": 10,
-   "partido": "pnv",
-   "resumen": "Rechazar la prisión permanente revisable por ser de hecho cadena perpetua"
-  },
-  {
-   "cita": "Reforma del Código Penal en lo relativo a diversos tipos penales que constriñen la libertad de expresión.",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-3",
+   "cita": "cal derogar aquesta Llei i revisar tot el marc normatiu que restringeix drets fonamentals, com ara els de protesta, mobilització i llibertat d’expressió.",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-1",
    "pagina": 8,
-   "partido": "pnv",
-   "resumen": "Reformar el Código Penal en los delitos que restringen la libertad de expresión"
+   "partido": "erc",
+   "resumen": "Derogar la Ley mordassa y revisar el marco normativo que restringe derechos de protesta y expresión"
   },
   {
-   "cita": "Promover la reforma de la Ley Orgánica del Poder Judicial a fi n de permitir a las autoridades investigar y procesar a toda persona sospechosa de un crimen de derecho humanitario internacional",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-4",
-   "pagina": 10,
-   "partido": "pnv",
-   "resumen": "Reformar la Ley Orgánica del Poder Judicial para establecer la jurisdicción universal"
+   "cita": "Suprimir els delictes d’ofensa als sentiments religiosos i d’injúries i calúmnies contra la Corona i contra les assemblees legislatives.",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-2",
+   "pagina": 8,
+   "partido": "erc",
+   "resumen": "Suprimir del Código Penal los delitos de ofensa a sentimientos religiosos e injurias a la Corona"
   },
   {
-   "cita": "Oposición frontal a leyes que suponen retrocesos en la preservación de los derechos individuales y colectivos de la ciudadanía.",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-5",
-   "pagina": 7,
-   "partido": "pnv",
-   "resumen": "Oposición a retrocesos de derechos como la ley mordaza"
+   "cita": "Crear el Consell de Justícia de Catalunya. Estructurar el govern judicial propi a Catalunya i, per a això, cal impulsar la reforma de la Llei Orgànica del Poder Judicial",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-3",
+   "pagina": 15,
+   "partido": "erc",
+   "resumen": "Crear el Consell de Justícia de Catalunya como órgano desconcentrado del CGPJ, reformando la LOPJ"
   },
   {
-   "cita": "Para ahondar en el control político y judicial de las actuaciones del CNI, en especial en lo relativo a aquellas intervenciones con afección a derechos fundamentales",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-6",
+   "cita": "Cal garantir la competència del Cos de Mossos d’Esquadra com a policia integral al conjunt del país, sense excepcions.",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-4",
+   "pagina": 14,
+   "partido": "erc",
+   "resumen": "Garantizar a los Mossos competencia como policía integral, incluidos puertos y aeropuertos"
+  },
+  {
+   "cita": "Fer possible l’accés del Cos de Mossos d’Esquadra a les bases de dades d’àmbit estatal per protegir la seguretat ciutadana, la investigació criminal, la lluita contra el crim organitzat i el terrorisme",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-5",
+   "pagina": 43,
+   "partido": "erc",
+   "resumen": "Acceso de los Mossos a bases de datos estatales y participación en órganos de cooperación antiterrorista"
+  },
+  {
+   "cita": "Cal continuar apostant pel desplegament de noves places de jutges i jutgesses a Catalunya, garantint el compliment de l’acord a iniciativa d’Esquerra Republicana per incorporar 180 places entre 2026 i 2027",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-6",
+   "pagina": 43,
+   "partido": "erc",
+   "resumen": "Incorporar 180 plazas de jueces en Cataluña entre 2026 y 2027 para agilizar procedimientos"
+  },
+  {
+   "cita": "Promoure una revisió del tractament penal de la tinença i l’ús il·lícit d’armes de foc, la possessió d’armes blanques prohibides i els robatoris de cable, amb l’objectiu d’incrementar-ne les penes.",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-7",
+   "pagina": 43,
+   "partido": "erc",
+   "resumen": "Endurecer las penas por delitos con armas y robo de cable"
+  },
+  {
+   "cita": "Impulsar la reforma del Codi Penal per reforçar les conseqüències dels delictes de maltractament i garantir que els animals retirats a persones condemnades no tornin a estar en les seves mans.",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-8",
+   "pagina": 36,
+   "partido": "erc",
+   "resumen": "Reformar el Código Penal para endurecer el maltrato animal"
+  },
+  {
+   "cita": "Reclamar el traspàs immediat de les competències plenes en matèria de trànsit i seguretat viària als governs de Catalunya, el País Valencià i les Illes Balears",
+   "eleccion": "generales-2026",
+   "id": "erc-seguridad_justicia-9",
+   "pagina": 43,
+   "partido": "erc",
+   "resumen": "Traspaso de competencias de tráfico y seguridad vial a Cataluña"
+  },
+  {
+   "cita": "La Llei orgànica 1/2026, de 8 d’abril, en matèria de multireincidència, impulsada per Junts per Catalunya, s’ha d’aplicar de debò amb més recursos judicials i més coordinació entre Mossos, fiscalia, jutjats i ajuntaments.",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-1",
+   "pagina": 23,
+   "partido": "junts",
+   "resumen": "Aplicar efectivamente la ley contra la multireincidencia, con más recursos judiciales y coordinación entre Mossos, fiscalía, jutjats y ajuntaments"
+  },
+  {
+   "cita": "Desnonar les ocupacions il·legals en un màxim de 48 hores, mitjançant un judici immediat, i garantir l’atenció pública a les persones en situació de vulnerabilitat.",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-2",
+   "pagina": 17,
+   "partido": "junts",
+   "resumen": "Desalojar las ocupaciones ilegales en un máximo de 48 horas mediante juicio inmediato"
+  },
+  {
+   "cita": "Suprimir l’Audiència Nacional, una excepcionalitat jurisdiccional hereva del Tribunal de Orden Público franquista contrària als estàndards europeus d’independència i imparcialitat judicial",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-3",
+   "pagina": 14,
+   "partido": "junts",
+   "resumen": "Suprimir la Audiencia Nacional y redistribuir sus competencias"
+  },
+  {
+   "cita": "Crear i posar en funcionament el Consell de Justícia de Catalunya d’acord amb l’Estatut d’Autonomia.",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-4",
+   "pagina": 14,
+   "partido": "junts",
+   "resumen": "Crear el Consejo de Justicia de Cataluña y consolidar el TSJC como última instancia, con traspaso integral de personal y medios"
+  },
+  {
+   "cita": "Reformar la definició de terrorisme de l’article 573 del Codi Penal i aproximar-la a la Directiva (UE) 2017/541",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-5",
    "pagina": 13,
-   "partido": "pnv",
-   "resumen": "Actualizar las leyes del CNI reforzando el control político y judicial"
+   "partido": "junts",
+   "resumen": "Reformar la definición de terrorismo del Código Penal según la Directiva europea y derogar la ley mordaza"
   },
   {
-   "cita": "Nueva Ley de Secretos Ofi ciales que acabe con la actual",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-7",
-   "pagina": 12,
-   "partido": "pnv",
-   "resumen": "Nueva Ley de Secretos Oficiales con desclasificación automática"
+   "cita": "Derogar la Llei orgànica de protecció de la seguretat ciutadana i reformar la Llei orgànica de forces i cossos de seguretat perquè respectin la distribució de competències",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-6",
+   "pagina": 23,
+   "partido": "junts",
+   "resumen": "Derogar la Ley de seguridad ciudadana y reconocer a la Generalitat la dirección de la seguridad pública en Cataluña"
   },
   {
-   "cita": "Es necesario disponer de legislación adecuada para enfrentar el fenómeno, con la proporcionalidad necesaria para conjugarla con el pleno respeto a aquellos derechos y libertades",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-8",
-   "pagina": 10,
-   "partido": "pnv",
-   "resumen": "Legislación antiterrorista proporcionada, sin aplicaciones expansivas"
+   "cita": "Delegar als Mossos d’Esquadra la seguretat i el control d’accés a l’espai Schengen als ports i aeroports de Catalunya, i arribar fins a 26.800 agents el 2032.",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-7",
+   "pagina": 49,
+   "partido": "junts",
+   "resumen": "Que los Mossos asuman funciones policiales en puertos, aeropuertos y control fronterizo, hasta 26.800 agentes en 2032"
   },
   {
-   "cita": "entendemos que deberían ser eliminados en su totalidad, tanto respecto a cargos públicos como al resto de servidores públicos",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-9",
-   "pagina": 13,
-   "partido": "pnv",
-   "resumen": "Suprimir los aforamientos y la inviolabilidad del Rey en actos no institucionales"
+   "cita": "Reformar l’accés a la carrera judicial inspirant-se en el model alemany , amb una doble avaluació (abans i després d’un període de pràctiques remunerades)",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-8",
+   "pagina": 14,
+   "partido": "junts",
+   "resumen": "Despolitizar el CGPJ, acabar con su prórroga indefinida y reformar el acceso a la carrera judicial inspirándose en el modelo alemán"
   },
   {
-   "cita": "Adopción de las medidas recomendadas por Relatores de organismos internacionales, públicos y privados, así como por Defensorías de la ciudadanía",
-   "eleccion": "generales-2023",
-   "id": "pnv-seguridad_justicia-10",
-   "pagina": 10,
-   "partido": "pnv",
-   "resumen": "Adoptar medidas para prevenir y reparar malos tratos y torturas en detención"
+   "cita": "Derogar la presó permanent revisable i la restricció estatal de la justícia universal.",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-9",
+   "pagina": 15,
+   "partido": "junts",
+   "resumen": "Derogar la prisión permanente revisable y la restricción de la justicia universal"
   },
   {
-   "cita": "derrogación íntegra da Lei Mordaza por favorecer a discrecionalidade policial e indefensión das e dos cidadáns.",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-1",
-   "pagina": 27,
-   "partido": "bng",
-   "resumen": "Derogar íntegramente la Ley Mordaza, incluyendo prohibir las pelotas de goma y las devoluciones en caliente"
+   "cita": "Establir el coneixement de la llengua catalana com a requisit obligatori per a jutges, fiscals i lletrats judicials que exerceixin a Catalunya.",
+   "eleccion": "generales-2026",
+   "id": "junts-seguridad_justicia-10",
+   "pagina": 15,
+   "partido": "junts",
+   "resumen": "Exigir el catalán como requisito para jueces, fiscales y letrados que ejerzan en Cataluña"
   },
   {
-   "cita": "derrogación da prisión permanente revisábel, por ser unha forma encuberta de manter a cadea perpetua e ir en contra do principio de reinserción social",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-2",
-   "pagina": 27,
-   "partido": "bng",
-   "resumen": "Derogar la prisión permanente revisable y las medidas de libertad vigilada posteriores a la pena"
-  },
-  {
-   "cita": "derrogación da Lei de Amnistía de 1977, que segue a impedir as reivindicacións e o amparo xudicial das vítimas de crimes contra a súa vida e dignidade",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-3",
-   "pagina": 28,
-   "partido": "bng",
-   "resumen": "Derogar la Ley de Amnistía de 1977 y reconocer la imprescriptibilidad de los delitos de genocidio y lesa humanidad"
-  },
-  {
-   "cita": "traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito, para o que será despregado o corpo da Policía Galega.",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-4",
-   "pagina": 11,
-   "partido": "bng",
-   "resumen": "Traspasar a Galicia las competencias de seguridad pública, policía judicial y fiscal y tráfico, con despliegue de la Policía Galega"
-  },
-  {
-   "cita": "derrogación do delito de desordes públicas agravadas, por limitar e afectar o libre exercicio dos dereitos fundamentais de reunión e manifestación.",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-5",
-   "pagina": 28,
-   "partido": "bng",
-   "resumen": "Derogar el delito de desórdenes públicos agravados y el de ofensas a símbolos nacionales"
-  },
-  {
-   "cita": "Creación de xulgados exclusivos de violencia machista, nos que tamén se inclúa o tratamento dos delitos sexuais, en Lugo, Ourense, Compostela, Ferrol e Pontevedra.",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-6",
+   "cita": "Acabar con el uso de las pelotas de goma mediante su sustitución por medios menos lesivos y la im - plantación de protocolos específicos de actuación.",
+   "eleccion": "generales-2026",
+   "id": "bildu-seguridad_justicia-1",
    "pagina": 22,
-   "partido": "bng",
-   "resumen": "Crear juzgados exclusivos de violencia machista, incluidos delitos sexuales, en Lugo, Ourense, Compostela, Ferrol y Pontevedra"
+   "partido": "bildu",
+   "resumen": "Derogar la Ley Mordaza: sustituir las pelotas de goma por medios menos lesivos y rebajar la desobediencia de grave a leve."
   },
   {
-   "cita": "Peche dos Centros de Internamento para Estranxeiros (CIEs) no Estado español e fin das deportacións",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-7",
-   "pagina": 20,
-   "partido": "bng",
-   "resumen": "Cerrar los CIE y acabar con las deportaciones"
+   "cita": "Eliminar los delitos del código penal que restringen la libertad de expresión y opinión.",
+   "eleccion": "generales-2026",
+   "id": "bildu-seguridad_justicia-2",
+   "pagina": 22,
+   "partido": "bildu",
+   "resumen": "Despenalizar las críticas a la Corona e instituciones, los delitos contra sentimientos religiosos y el enaltecimiento del terrorismo."
   },
   {
-   "cita": "Supresión das deputacións provinciais, co traspaso de competencias e funcións á Galiza e aos concellos, evitando a creación de estruturas institucionais substitutivas.",
-   "eleccion": "generales-2023",
-   "id": "bng-seguridad_justicia-8",
+   "cita": "Delimitar el concepto de “discurso de odio” para que cumpla con el objetivo de proteger a colectivos vul - nerables",
+   "eleccion": "generales-2026",
+   "id": "bildu-seguridad_justicia-3",
+   "pagina": 22,
+   "partido": "bildu",
+   "resumen": "Delimitar el concepto de discurso de odio para proteger solo a colectivos vulnerables y evitar que se use contra la disidencia."
+  },
+  {
+   "cita": "Garantizar la aplicación de la legislación penitenciaria ordinaria a todas las personas presas y poner fin a todas las medidas de excepción en esta materia.",
+   "eleccion": "generales-2026",
+   "id": "bildu-seguridad_justicia-4",
+   "pagina": 27,
+   "partido": "bildu",
+   "resumen": "Aplicar la legislación penitenciaria ordinaria a todas las personas presas y acabar con las medidas de excepción."
+  },
+  {
+   "cita": "Retirar las condecoraciones a los agentes de las Fuerzas y Cuerpos de Seguridad del Estado involucrados en vulneraciones de derechos humanos.",
+   "eleccion": "generales-2026",
+   "id": "bildu-seguridad_justicia-5",
+   "pagina": 27,
+   "partido": "bildu",
+   "resumen": "Retirar condecoraciones a agentes de las fuerzas de seguridad implicados en vulneraciones de derechos humanos."
+  },
+  {
+   "cita": "Impulsar en la Comunidad Autónoma Vasca y en la Comunidad Foral de Navarra, el repliegue de las Fuerzas y Cuerpos de Seguridad del Estado",
+   "eleccion": "generales-2026",
+   "id": "bildu-seguridad_justicia-6",
+   "pagina": 27,
+   "partido": "bildu",
+   "resumen": "Impulsar el repliegue de las fuerzas de seguridad del Estado en la CAV y Navarra."
+  },
+  {
+   "cita": "Derogar la Ley de Secretos Oficiales, en vigor desde el franquismo, para asegurar una legislación que ga - rantice la transparencia",
+   "eleccion": "generales-2026",
+   "id": "bildu-seguridad_justicia-7",
+   "pagina": 27,
+   "partido": "bildu",
+   "resumen": "Derogar la Ley de Secretos Oficiales."
+  },
+  {
+   "cita": "Defender el reconocimiento efectivo de la Ertzaintza como policía integral de Euskadi, respetando sus competencias y garantizando su capacidad para ejercer plenamente las funciones que le corresponden.",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-1",
+   "pagina": 24,
+   "partido": "pnv",
+   "resumen": "Reconocer a la Ertzaintza como policía integral de Euskadi con plena capacidad para ejercer sus funciones"
+  },
+  {
+   "cita": "Impulsar las reformas legales necesarias para garantizar una respuesta judicial ágil, eficaz y proporcionada frente a quienes cometen delitos de manera reiterada",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-2",
+   "pagina": 24,
+   "partido": "pnv",
+   "resumen": "Combatir la multirreincidencia con reformas legales que den una respuesta judicial ágil y proporcionada"
+  },
+  {
+   "cita": "Favorecer las reformas necesarias para que la organización judicial culmine en el Tribunal Superior de Justicia del País Vasco, ante el que se agoten las sucesivas instancias procesales",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-3",
+   "pagina": 39,
+   "partido": "pnv",
+   "resumen": "Que la organización judicial culmine en el Tribunal Superior de Justicia del País Vasco, salvo la jurisdicción reservada al Supremo"
+  },
+  {
+   "cita": "Impulsar la creación de un Consejo Vasco de Justicia, con capacidad para ejercer las funciones de gobierno del Poder Judicial en Euskadi que le atribuya el nuevo marco jurídico.",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-4",
+   "pagina": 39,
+   "partido": "pnv",
+   "resumen": "Crear un Consejo Vasco de Justicia con funciones de gobierno del Poder Judicial en Euskadi"
+  },
+  {
+   "cita": "Promover el reconocimiento de la Ertzaintza como Policía judicial en el ámbito vasco, con capacidad plena para ejercer las funciones correspondientes.",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-5",
+   "pagina": 39,
+   "partido": "pnv",
+   "resumen": "Reconocer a la Ertzaintza como Policía judicial en el ámbito vasco"
+  },
+  {
+   "cita": "Impulsar la reforma de la legislación conocida como «ley mordaza», eliminando las restricciones desproporcionadas al ejercicio de derechos y libertades.",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-6",
+   "pagina": 27,
+   "partido": "pnv",
+   "resumen": "Reformar la «ley mordaza» y los delitos de opinión sobre la Corona e instituciones"
+  },
+  {
+   "cita": "Rechazar la prisión permanente revisable y defender un sistema penitenciario orientado a la reeducación y la reinserción, respetuoso con los derechos de las personas privadas de libertad.",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-7",
+   "pagina": 28,
+   "partido": "pnv",
+   "resumen": "Rechazar la prisión permanente revisable y orientar el sistema penitenciario a la reinserción"
+  },
+  {
+   "cita": "Favorecer la reforma de la Ley Orgánica del Poder Judicial para recuperar una jurisdicción universal efectiva, facilitando la investigación de crímenes internacionales graves",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-8",
+   "pagina": 28,
+   "partido": "pnv",
+   "resumen": "Recuperar una jurisdicción universal efectiva reformando la Ley Orgánica del Poder Judicial"
+  },
+  {
+   "cita": "Asegurar la aprobación de una nueva Ley de Secretos Oficiales, que sustituya la legislación vigente, establezca criterios objetivos de clasificación y fije plazos concretos de desclasificación automática.",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-9",
+   "pagina": 40,
+   "partido": "pnv",
+   "resumen": "Aprobar una nueva Ley de Secretos Oficiales con desclasificación automática"
+  },
+  {
+   "cita": "Asegurar el acceso recíproco y pleno de la Ertzaintza a las bases de datos policiales europeas, facilitando el intercambio de información con las agencias de seguridad de otros Estados.",
+   "eleccion": "generales-2026",
+   "id": "pnv-seguridad_justicia-10",
+   "pagina": 24,
+   "partido": "pnv",
+   "resumen": "Participación directa de la Ertzaintza en la cooperación policial europea y acceso a sus bases de datos"
+  },
+  {
+   "cita": "íntegra da Lei Mordaza por favorecer a discrecionalidade policial, a criminalización do dereito de reunión e manifestación",
+   "eleccion": "generales-2026",
+   "id": "bng-seguridad_justicia-1",
    "pagina": 30,
    "partido": "bng",
-   "resumen": "Suprimir las diputaciones provinciales y la administración periférica del Estado"
+   "resumen": "Derogar íntegramente la Ley Mordaza"
+  },
+  {
+   "cita": "prisión permanente revisábel, por ser unha forma encuberta de manter a cadea perpetua",
+   "eleccion": "generales-2026",
+   "id": "bng-seguridad_justicia-2",
+   "pagina": 30,
+   "partido": "bng",
+   "resumen": "Derogar la prisión permanente revisable"
+  },
+  {
+   "cita": "delito de desordes públicas agravadas, por limitar e afectar o libre exercicio dos dereitos fundamentais",
+   "eleccion": "generales-2026",
+   "id": "bng-seguridad_justicia-3",
+   "pagina": 30,
+   "partido": "bng",
+   "resumen": "Derogar el delito de desórdenes públicos agravados"
+  },
+  {
+   "cita": "Traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito, para o que será despregado o corpo da Policía Galega.",
+   "eleccion": "generales-2026",
+   "id": "bng-seguridad_justicia-4",
+   "pagina": 9,
+   "partido": "bng",
+   "resumen": "Transferir seguridad pública, policía judicial y tráfico, desplegando la Policía Galega"
+  },
+  {
+   "cita": "Transferencia a Galiza das competencias en materia de Institucións Penitenciarias co obxectivo de avanzar cara á unha lexislación penitenciaria actualizada",
+   "eleccion": "generales-2026",
+   "id": "bng-seguridad_justicia-5",
+   "pagina": 31,
+   "partido": "bng",
+   "resumen": "Transferir las competencias penitenciarias hacia una legislación más garantista"
+  },
+  {
+   "cita": "a Lei de Amnistía de 1977, que segue a impedir as reivindicacións e o amparo xudicial das vítimas",
+   "eleccion": "generales-2026",
+   "id": "bng-seguridad_justicia-6",
+   "pagina": 31,
+   "partido": "bng",
+   "resumen": "Derogar la Ley de Amnistía de 1977"
+  },
+  {
+   "cita": "vetando a policía preditiva e o uso da IA para substituír as decisións xudiciais.",
+   "eleccion": "generales-2026",
+   "id": "bng-seguridad_justicia-7",
+   "pagina": 77,
+   "partido": "bng",
+   "resumen": "Vetar la policía predictiva y la IA que sustituya decisiones judiciales"
   }
  ],
  "sin_postura": [],

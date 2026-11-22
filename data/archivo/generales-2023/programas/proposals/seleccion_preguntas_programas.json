@@ -1,0 +1,2150 @@
+{
+ "parametros": {
+  "n": 50,
+  "niveles": [
+   10,
+   30,
+   50
+  ],
+  "min_calidad": 3,
+  "penalizacion": 0.1,
+  "binaria": 0.1
+ },
+ "seleccion": [
+  "territorial-encaje-cataluna",
+  "trabajo-despido-reforma",
+  "memoria-ley-vigente",
+  "sanidad-cartera-copagos",
+  "ue_exterior-ayuda-militar-ucrania",
+  "vivienda-control-alquileres",
+  "igualdad-ley-violencia-genero",
+  "inmigracion-irregulares-situacion",
+  "bioetica-aborto-regimen",
+  "defensa-gasto-militar",
+  "seguridad_justicia-prision-permanente",
+  "tecnologia_cultura-apoyo-fiscal-cultura",
+  "economia-impuesto-grandes-fortunas",
+  "educacion-competencias-curriculo",
+  "medio_ambiente-gestion-agua",
+  "institucional-monarquia-republica",
+  "pensiones-competencias-territorio",
+  "social-ayuda-hijos",
+  "lgtbi-menores-tratamientos",
+  "rural-lobo",
+  "territorial-autodeterminacion",
+  "sanidad-competencias",
+  "vivienda-ayudas-compra",
+  "trabajo-jornada-laboral",
+  "economia-irpf-modelo",
+  "defensa-exportacion-armas",
+  "inmigracion-control-fronteras",
+  "educacion-concertada-papel",
+  "medio_ambiente-politica-climatica",
+  "seguridad_justicia-modelo-policial",
+  "bioetica-eutanasia",
+  "memoria-gasto-publico",
+  "institucional-eleccion-cgpj",
+  "pensiones-financiacion",
+  "ue_exterior-israel-palestina",
+  "social-ingreso-minimo-alcance",
+  "igualdad-juzgados-violencia",
+  "tecnologia_cultura-competencias-cultura",
+  "rural-tauromaquia-apoyo",
+  "lgtbi-deporte-femenino",
+  "territorial-reparto-competencias",
+  "vivienda-parque-publico",
+  "sanidad-modelo-gestion",
+  "educacion-acceso-universidad",
+  "trabajo-salario-minimo",
+  "economia-reglas-fiscales-deficit",
+  "medio_ambiente-centrales-nucleares",
+  "defensa-otan-europa",
+  "inmigracion-ayudas-empadronamiento",
+  "seguridad_justicia-ley-mordaza-policia"
+ ],
+ "evaluaciones": [
+  {
+   "id": "bioetica-aborto-regimen",
+   "tema": "bioetica",
+   "grupo": "ley-aborto",
+   "asuntos": [
+    "aborto"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.802,
+   "ronda": 0,
+   "problemas": "La opción de derogar añade 'alternativas como la adopción' y las otras llevan ejemplos distintos; conviene igualar longitud y matiz. Además, 'derogar' no aclara si se prohíbe del todo.",
+   "descartada": null,
+   "ajustada": 0.802,
+   "posicion": 9,
+   "nivel": 10
+  },
+  {
+   "id": "bioetica-eutanasia",
+   "tema": "bioetica",
+   "grupo": "eutanasia",
+   "asuntos": [
+    "eutanasia"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.681,
+   "ronda": 0,
+   "problemas": "'Revisar' incluye detalle del Comité de Bioética que no tienen las otras; no indica en qué dirección se revisa.",
+   "descartada": null,
+   "ajustada": 0.681,
+   "posicion": 31,
+   "nivel": 50
+  },
+  {
+   "id": "bioetica-gestacion-subrogada",
+   "tema": "bioetica",
+   "grupo": "gestacion-subrogada",
+   "asuntos": [
+    "gestacion-subrogada"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.631,
+   "ronda": 1,
+   "problemas": "Contexto algo escueto; la opción 'delito' usa 'actuar contra ella' vago.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "bioetica-ley-aborto",
+   "tema": "bioetica",
+   "grupo": "ley-aborto",
+   "asuntos": [
+    "aborto"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.75,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.769,
+   "ronda": 1,
+   "problemas": "'Restringir' y 'aplicar' pueden combinarse; la opción de derogar incluye añadidos (adopción) y la de derecho es más matizada; 'equitativa' es vocabulario de un bando.",
+   "descartada": "duplicada (grupo ley-aborto)"
+  },
+  {
+   "id": "bioetica-objecion-conciencia",
+   "tema": "bioetica",
+   "grupo": "objecion-conciencia-aborto",
+   "asuntos": [
+    "aborto",
+    "objecion-conciencia"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.8,
+   "relevancia": 0.6,
+   "binaria": true,
+   "puntuacion": 0.478,
+   "ronda": 1,
+   "problemas": "Falta la postura de limitar la objeción; 'sin otros requisitos' frente a 'registros' es asimétrico, aunque corresponde a propuestas.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "defensa-exportacion-armas",
+   "tema": "defensa",
+   "grupo": "exportacion-armas",
+   "asuntos": [
+    "exportacion-armas"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.95,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.739,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": null,
+   "ajustada": 0.739,
+   "posicion": 26,
+   "nivel": 30
+  },
+  {
+   "id": "defensa-gasto-militar",
+   "tema": "defensa",
+   "grupo": "gasto-defensa",
+   "asuntos": [
+    "gasto-defensa"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.9,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.789,
+   "ronda": 0,
+   "problemas": "El contexto menciona el coste alternativo pero no la seguridad; 'reforzar al máximo' es algo cargado.",
+   "descartada": null,
+   "ajustada": 0.789,
+   "posicion": 10,
+   "nivel": 10
+  },
+  {
+   "id": "defensa-otan-europa",
+   "tema": "defensa",
+   "grupo": "otan-defensa",
+   "asuntos": [
+    "defensa-europea",
+    "otan"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.672,
+   "ronda": 0,
+   "problemas": "Las opciones 2, 3 y 4 son matices de la relación OTAN-UE que un votante confunde fácilmente; 'sustituir gradualmente' vs 'ejército UE en OTAN' no es obvio.",
+   "descartada": null,
+   "ajustada": 0.672,
+   "posicion": 48,
+   "nivel": 50
+  },
+  {
+   "id": "defensa-ucrania",
+   "tema": "defensa",
+   "grupo": "ucrania-apoyo",
+   "asuntos": [
+    "ucrania"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.9,
+   "relevancia": 0.8,
+   "binaria": true,
+   "puntuacion": 0.615,
+   "ronda": 1,
+   "problemas": "Contexto dice 'invasión rusa', premisa aceptada pero encuadra; 'mientras sea necesario' es más favorable que la otra opción.",
+   "descartada": "duplicada (grupo ucrania-apoyo)"
+  },
+  {
+   "id": "economia-banca-energeticas",
+   "tema": "economia",
+   "grupo": "impuestos-banca-energeticas",
+   "asuntos": [
+    "impuesto-banca",
+    "impuesto-energeticas"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.635,
+   "ronda": 2,
+   "problemas": "Contexto largo y algo técnico (impuesto de sociedades); la opción de analizar más adelante es poco comprometida.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "economia-gravamen-banca-energeticas",
+   "tema": "economia",
+   "grupo": "economia-gravamen-banca-energeticas",
+   "asuntos": [],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.65,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.706,
+   "ronda": 0,
+   "problemas": "El contexto es asimétrico y crítico con los gravámenes ('solo sobre esos dos sectores'); 'prorrogar con ajustes' y 'permanentes' se solapan algo.",
+   "descartada": "adoptada, pero no apta (claridad 3, neutralidad 2, distinguibles 3): edítala o déjala fuera"
+  },
+  {
+   "id": "economia-impuesto-grandes-fortunas",
+   "tema": "economia",
+   "grupo": "impuesto-grandes-fortunas",
+   "asuntos": [
+    "impuesto-grandes-fortunas"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.772,
+   "ronda": 0,
+   "problemas": "'Grandes fortunas' ya es un término algo cargado; 'temporal' y 'permanente' son claras pero la temporal es poco nítida.",
+   "descartada": null,
+   "ajustada": 0.772,
+   "posicion": 13,
+   "nivel": 30
+  },
+  {
+   "id": "economia-impuestos-grandes-fortunas",
+   "tema": "economia",
+   "grupo": "impuesto-grandes-fortunas",
+   "asuntos": [
+    "impuesto-grandes-fortunas",
+    "impuesto-patrimonio",
+    "sucesiones"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.7,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.722,
+   "ronda": 0,
+   "problemas": "Agrupa varios impuestos complejos; 'mantener con ajustes que resulten de revisar' es vago frente a 'permanente y subir tipos'; faltan matices sobre sucesiones.",
+   "descartada": "duplicada (grupo impuesto-grandes-fortunas)"
+  },
+  {
+   "id": "economia-irpf-modelo",
+   "tema": "economia",
+   "grupo": "irpf-modelo",
+   "asuntos": [
+    "irpf"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.6,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.756,
+   "ronda": 0,
+   "problemas": "Las opciones no son excluyentes (se pueden combinar) y mezclan objetivos distintos; la última junta rentas altas e inversiones. 'Casi todas las rentas' es vago.",
+   "descartada": null,
+   "ajustada": 0.756,
+   "posicion": 25,
+   "nivel": 30
+  },
+  {
+   "id": "economia-reglas-fiscales-deficit",
+   "tema": "economia",
+   "grupo": "deficit-deuda",
+   "asuntos": [
+    "deficit-deuda"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.7,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.685,
+   "ronda": 0,
+   "problemas": "Jerga ('déficit estructural', 'prioridad constitucional'); respuestas largas y heterogéneas con varios asuntos; consolidar y eliminar se solapan.",
+   "descartada": null,
+   "ajustada": 0.685,
+   "posicion": 46,
+   "nivel": 50
+  },
+  {
+   "id": "educacion-acceso-universidad",
+   "tema": "educacion",
+   "grupo": "prueba-acceso-universidad",
+   "asuntos": [
+    "pau-acceso-universidad"
+   ],
+   "adoptada": true,
+   "division": 0.333,
+   "calidad": 1.0,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.711,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": null,
+   "ajustada": 0.711,
+   "posicion": 44,
+   "nivel": 50
+  },
+  {
+   "id": "educacion-competencias-contenidos",
+   "tema": "educacion",
+   "grupo": "competencias-educacion",
+   "asuntos": [
+    "competencias-educativas"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.719,
+   "ronda": 0,
+   "problemas": "'Estado fija contenidos comunes y CCAA gestionan el resto' se confunde con 'mantener el reparto actual'.",
+   "descartada": "duplicada (grupo competencias-educacion)"
+  },
+  {
+   "id": "educacion-competencias-curriculo",
+   "tema": "educacion",
+   "grupo": "competencias-educacion",
+   "asuntos": [
+    "competencias-educativas"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.772,
+   "ronda": 0,
+   "problemas": "'Estado-todo' y 'estado-comun' se parecen algo; la última es más específica.",
+   "descartada": null,
+   "ajustada": 0.772,
+   "posicion": 14,
+   "nivel": 30
+  },
+  {
+   "id": "educacion-concertada",
+   "tema": "educacion",
+   "grupo": "escuela-concertada",
+   "asuntos": [
+    "escuela-concertada"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.719,
+   "ronda": 2,
+   "problemas": "Las respuestas tienen longitudes y matices desiguales; 'subsidiaria' y 'actualizar' pueden confundirse en parte.",
+   "descartada": "duplicada (grupo escuela-concertada)"
+  },
+  {
+   "id": "educacion-concertada-papel",
+   "tema": "educacion",
+   "grupo": "escuela-concertada",
+   "asuntos": [
+    "escuela-concertada"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.719,
+   "ronda": 0,
+   "problemas": "Las respuestas intermedias son más largas y matizadas; la opción de cheque escolar añade ejemplo; la pregunta habla de 'papel' pero mezcla financiación y elección.",
+   "descartada": null,
+   "ajustada": 0.719,
+   "posicion": 28,
+   "nivel": 30
+  },
+  {
+   "id": "educacion-lengua-vehicular",
+   "tema": "educacion",
+   "grupo": "lengua-vehicular-ensenanza",
+   "asuntos": [
+    "lengua-vehicular",
+    "lenguas-cooficiales"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.85,
+   "relevancia": 0.8,
+   "binaria": true,
+   "puntuacion": 0.598,
+   "ronda": 2,
+   "problemas": "Redacción ligeramente favorable a cada lado con distinta formulación; la primera opción es más detallada.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "educacion-religion",
+   "tema": "educacion",
+   "grupo": "religion-escuela",
+   "asuntos": [
+    "religion-escuela"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.95,
+   "relevancia": 0.6,
+   "binaria": true,
+   "puntuacion": 0.528,
+   "ronda": 1,
+   "problemas": "El contexto menciona los acuerdos con la Santa Sede, dato que algo inclina hacia el cambio.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "igualdad-conciliacion-permisos",
+   "tema": "igualdad",
+   "grupo": "conciliacion-permisos",
+   "asuntos": [
+    "conciliacion",
+    "permisos-parentales"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.55,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.598,
+   "ronda": 0,
+   "problemas": "Las opciones son herramientas distintas, no excluyentes; 'contratar madres' excluye a los padres y es una formulación sesgada; contexto menciona instrumentos con tono desigual.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "igualdad-delito-sexual-consentimiento",
+   "tema": "igualdad",
+   "grupo": "igualdad-delito-sexual-consentimiento",
+   "asuntos": [],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.4,
+   "relevancia": 0.8,
+   "binaria": true,
+   "puntuacion": 0.411,
+   "ronda": 2,
+   "problemas": "Las respuestas mezclan dos asuntos (derogar y endurecer penas vs. consentimiento y asistencia jurídica); no son simétricas ni excluyentes y la segunda es mucho más larga y matizada.",
+   "descartada": "no apta (claridad 3, neutralidad 2, distinguibles 3) tras 2 reformulación(es)"
+  },
+  {
+   "id": "igualdad-juzgados-violencia",
+   "tema": "igualdad",
+   "grupo": "juzgados-violencia-mujer",
+   "asuntos": [
+    "juzgados-violencia-mujer",
+    "violencia-genero"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.706,
+   "ronda": 0,
+   "problemas": "Ampliar competencias incluye además especializar jueces, más largo; 'extender' y 'ampliar' pueden confundirse algo.",
+   "descartada": null,
+   "ajustada": 0.606,
+   "posicion": 37,
+   "nivel": 50
+  },
+  {
+   "id": "igualdad-ley-violencia-genero",
+   "tema": "igualdad",
+   "grupo": "ley-violencia-genero",
+   "asuntos": [
+    "violencia-genero"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.8,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.822,
+   "ronda": 0,
+   "problemas": "Las dos opciones de derogar son muy parecidas para un votante; la pregunta es más larga y las opciones desiguales en matices.",
+   "descartada": null,
+   "ajustada": 0.822,
+   "posicion": 7,
+   "nivel": 10
+  },
+  {
+   "id": "igualdad-prostitucion-subrogada",
+   "tema": "igualdad",
+   "grupo": "prostitucion-trata",
+   "asuntos": [
+    "prostitucion",
+    "trata"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.8,
+   "relevancia": 0.6,
+   "binaria": true,
+   "puntuacion": 0.515,
+   "ronda": 0,
+   "problemas": "La opción abolicionista incluye matiz (no sancionar a las mujeres) más largo que la otra; falta la postura regulacionista, aunque se respalde solo en propuestas existentes.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "inmigracion-ayudas-empadronamiento",
+   "tema": "inmigracion",
+   "grupo": "ayudas-migrantes-situacion-administrativa",
+   "asuntos": [
+    "ayudas-sociales-migrantes",
+    "empadronamiento"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": true,
+   "puntuacion": 0.665,
+   "ronda": 0,
+   "problemas": "El contexto y la pregunta mezclan ayudas sociales y sanidad; la opción de residencia legal añade la cláusula sobre el empadronamiento, asimétrica.",
+   "descartada": null,
+   "ajustada": 0.665,
+   "posicion": 49,
+   "nivel": 50
+  },
+  {
+   "id": "inmigracion-cie-internamiento",
+   "tema": "inmigracion",
+   "grupo": "cie",
+   "asuntos": [
+    "cie",
+    "expulsiones"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.669,
+   "ronda": 0,
+   "problemas": "Término CIE algo técnico; la opción de mantener añade 'acelerar expulsiones', más cargada.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "inmigracion-control-fronteras",
+   "tema": "inmigracion",
+   "grupo": "control-fronteras",
+   "asuntos": [
+    "control-fronteras",
+    "devoluciones-en-caliente"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.7,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.722,
+   "ronda": 0,
+   "problemas": "Respuestas largas y técnicas; 'control-y-retornos' y 'rechazo-con-registro' se parecen (ambas mantienen acuerdos y control); 'rechazos sumarios' es jerga.",
+   "descartada": null,
+   "ajustada": 0.722,
+   "posicion": 27,
+   "nivel": 30
+  },
+  {
+   "id": "inmigracion-irregulares-situacion",
+   "tema": "inmigracion",
+   "grupo": "regularizacion-irregulares",
+   "asuntos": [
+    "expulsiones",
+    "regularizacion-migrantes"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.8,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.822,
+   "ronda": 0,
+   "problemas": "Regularizar a todas y a quienes tengan contrato se parecen un poco; 'retornos-delitos' y 'expulsar-todas' difieren en alcance pero el votante puede dudar. Formulación 'a todas' ambigua en género y alcance.",
+   "descartada": null,
+   "ajustada": 0.822,
+   "posicion": 8,
+   "nivel": 10
+  },
+  {
+   "id": "inmigracion-menores-no-acompanados",
+   "tema": "inmigracion",
+   "grupo": "menores-migrantes-no-acompanados",
+   "asuntos": [
+    "menores-migrantes"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.75,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.628,
+   "ronda": 2,
+   "problemas": "'acoger-proteccion' y 'acoger-residencia' son parecidas (ambas quedarse); 'volver de inmediato con sus familias' es redacción cargada y presupone familia localizable.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "inmigracion-regularizacion-irregulares",
+   "tema": "inmigracion",
+   "grupo": "regularizacion-irregulares",
+   "asuntos": [
+    "expulsiones",
+    "regularizacion-migrantes"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.75,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.769,
+   "ronda": 0,
+   "problemas": "Regularización permanente, extraordinaria y por contrato se solapan; 'retorno-agil' y 'expulsion-general' también se parecen; opciones de longitud y matiz desiguales.",
+   "descartada": "duplicada (grupo regularizacion-irregulares)"
+  },
+  {
+   "id": "institucional-consultas-autodeterminacion",
+   "tema": "institucional",
+   "grupo": "consultas-autodeterminacion",
+   "asuntos": [
+    "autodeterminacion",
+    "referendum-territorial"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.719,
+   "ronda": 1,
+   "problemas": "'consultas' y 'autodeterminacion' se parecen para un votante (ambas sí, sin autorización): hay que aclarar la diferencia entre consulta no vinculante y referéndum vinculante.",
+   "descartada": "duplicada (grupo consultas-autodeterminacion)"
+  },
+  {
+   "id": "institucional-consultas-territoriales",
+   "tema": "institucional",
+   "grupo": "consultas-autodeterminacion",
+   "asuntos": [
+    "autodeterminacion",
+    "referendum-territorial"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.95,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.835,
+   "ronda": 0,
+   "problemas": "La última opción es algo más larga (añade quién vota); el contexto es neutro.",
+   "descartada": "duplicada (grupo consultas-autodeterminacion)"
+  },
+  {
+   "id": "institucional-delito-sedicion",
+   "tema": "institucional",
+   "grupo": "sedicion-amnistia",
+   "asuntos": [
+    "amnistia",
+    "cataluna",
+    "sedicion"
+   ],
+   "adoptada": true,
+   "division": 0.333,
+   "calidad": 0.75,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.628,
+   "ronda": 0,
+   "problemas": "Pregunta mezcla Código Penal y procesados; 'hechos de otoño de 2017' eufemístico; opciones con distinto detalle.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "institucional-eleccion-cgpj",
+   "tema": "institucional",
+   "grupo": "eleccion-cgpj",
+   "asuntos": [
+    "cgpj"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.652,
+   "ronda": 0,
+   "problemas": "'parlamento' y 'sistema-actual' se confunden pues el actual ya implica al Parlamento; 'nuevo-organo' dice 'elegidos democráticamente', expresión que inclina.",
+   "descartada": null,
+   "ajustada": 0.652,
+   "posicion": 33,
+   "nivel": 50
+  },
+  {
+   "id": "institucional-monarquia-republica",
+   "tema": "institucional",
+   "grupo": "monarquia",
+   "asuntos": [
+    "monarquia"
+   ],
+   "adoptada": true,
+   "division": 0.333,
+   "calidad": 0.95,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.694,
+   "ronda": 0,
+   "problemas": "La opción de reforma es más larga y matizada que las demás.",
+   "descartada": null,
+   "ajustada": 0.694,
+   "posicion": 16,
+   "nivel": 30
+  },
+  {
+   "id": "institucional-senado-diputaciones",
+   "tema": "institucional",
+   "grupo": "senado-diputaciones",
+   "asuntos": [
+    "diputaciones",
+    "senado"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.75,
+   "relevancia": 0.4,
+   "binaria": false,
+   "puntuacion": 0.494,
+   "ronda": 2,
+   "problemas": "Pregunta doble (Senado y diputaciones) y tema técnico; aun así las opciones se distinguen.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "lgtbi-deporte-femenino",
+   "tema": "lgtbi",
+   "grupo": "deporte-femenino-trans",
+   "asuntos": [
+    "deporte-femenino",
+    "personas-trans"
+   ],
+   "adoptada": true,
+   "division": 0.333,
+   "calidad": 0.95,
+   "relevancia": 0.6,
+   "binaria": true,
+   "puntuacion": 0.528,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": null,
+   "ajustada": 0.528,
+   "posicion": 40,
+   "nivel": 50
+  },
+  {
+   "id": "lgtbi-ley-trans",
+   "tema": "lgtbi",
+   "grupo": "ley-trans",
+   "asuntos": [
+    "ley-trans"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.598,
+   "ronda": 0,
+   "problemas": "Contexto largo con referencia legal; 'ampliar' es vaga sobre a quién; derogar y sustituir tiene matiz de diálogo que la otra no.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "lgtbi-menores-transicion",
+   "tema": "lgtbi",
+   "grupo": "menores-trans-tratamientos",
+   "asuntos": [
+    "ley-trans",
+    "menores-trans"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.598,
+   "ronda": 1,
+   "problemas": "Pregunta con varios asuntos; 'con prudencia' y 'pactada' dan tono favorable a la opción intermedia; la opción de prohibir añade derogar la ley.",
+   "descartada": "duplicada (grupo menores-trans-tratamientos)"
+  },
+  {
+   "id": "lgtbi-menores-tratamientos",
+   "tema": "lgtbi",
+   "grupo": "menores-trans-tratamientos",
+   "asuntos": [
+    "ley-trans",
+    "menores-trans"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.9,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.648,
+   "ronda": 0,
+   "problemas": "Contexto algo inclinado al presentar 'protección' frente a 'autonomía'; sin más problemas relevantes.",
+   "descartada": null,
+   "ajustada": 0.648,
+   "posicion": 19,
+   "nivel": 30
+  },
+  {
+   "id": "lgtbi-sanidad-publica",
+   "tema": "lgtbi",
+   "grupo": "menores-trans-tratamientos",
+   "asuntos": [
+    "ley-trans",
+    "menores-trans"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.598,
+   "ronda": 1,
+   "problemas": "Solapa casi totalmente con e3; la opción de nueva ley con diálogo es más matizada que las otras; 'cartera común' es técnico.",
+   "descartada": "duplicada (grupo menores-trans-tratamientos)"
+  },
+  {
+   "id": "medio_ambiente-centrales-nucleares",
+   "tema": "medio_ambiente",
+   "grupo": "centrales-nucleares",
+   "asuntos": [
+    "energia-nuclear"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.681,
+   "ronda": 0,
+   "problemas": "Las opciones están redactadas con distinta carga: 'apoyar su inversión' frente a 'gestionando sus residuos'. El contexto es algo favorable a la nuclear al empezar por sus ventajas.",
+   "descartada": null,
+   "ajustada": 0.681,
+   "posicion": 47,
+   "nivel": 50
+  },
+  {
+   "id": "medio_ambiente-eolica-territorio",
+   "tema": "medio_ambiente",
+   "grupo": "ubicacion-renovables",
+   "asuntos": [
+    "energias-renovables"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.8,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.578,
+   "ronda": 1,
+   "problemas": "'Ley de zonas acordada con comunidades' y 'decide la comunidad' pueden confundirse; la tercera añade 'más exigentes', sesgada hacia más control.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "medio_ambiente-gestion-agua",
+   "tema": "medio_ambiente",
+   "grupo": "politica-agua",
+   "asuntos": [
+    "agua",
+    "trasvases"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.735,
+   "ronda": 0,
+   "problemas": "Pregunta pide 'la medida principal' y las opciones agrupan varias medidas; ligeramente mezcladas.",
+   "descartada": null,
+   "ajustada": 0.735,
+   "posicion": 15,
+   "nivel": 30
+  },
+  {
+   "id": "medio_ambiente-objetivos-climaticos",
+   "tema": "medio_ambiente",
+   "grupo": "objetivos-climaticos",
+   "asuntos": [
+    "acuerdo-paris",
+    "ley-cambio-climatico"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.55,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.635,
+   "ronda": 0,
+   "problemas": "El contexto presenta costes de endurecer y 'aleja de acuerdos' al relajar, pero no beneficios; la opción 'derogar y salir de París' junta dos medidas y no hay opción de relajar sin derogar; 'Acuerdo de París' puede ser poco claro.",
+   "descartada": "duplicada (grupo objetivos-climaticos)"
+  },
+  {
+   "id": "medio_ambiente-politica-climatica",
+   "tema": "medio_ambiente",
+   "grupo": "objetivos-climaticos",
+   "asuntos": [
+    "acuerdo-paris",
+    "ley-cambio-climatico"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.719,
+   "ronda": 0,
+   "problemas": "La opción de derogar añade retirarse del Acuerdo de París (dos medidas en una); contexto ligeramente desigual.",
+   "descartada": null,
+   "ajustada": 0.719,
+   "posicion": 29,
+   "nivel": 30
+  },
+  {
+   "id": "memoria-financiacion-organismos",
+   "tema": "memoria",
+   "grupo": "ley-memoria-democratica",
+   "asuntos": [
+    "memoria-democratica"
+   ],
+   "adoptada": false,
+   "division": 0.778,
+   "calidad": 0.5,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.693,
+   "ronda": 2,
+   "problemas": "Las opciones 3 y 4 son ambas derogación y se distinguen por matices (sustituir vs. dejar de financiar); la 1 y la 2 se parecen (mantener y reforzar vs. ampliar); vocabulario cargado ('reconciliación', 'reparación').",
+   "descartada": "duplicada (grupo ley-memoria-democratica)"
+  },
+  {
+   "id": "memoria-gasto-publico",
+   "tema": "memoria",
+   "grupo": "financiacion-memoria",
+   "asuntos": [
+    "memoria-democratica"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.95,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.769,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": null,
+   "ajustada": 0.669,
+   "posicion": 32,
+   "nivel": 50
+  },
+  {
+   "id": "memoria-ley-amnistia-1977",
+   "tema": "memoria",
+   "grupo": "memoria-ley-amnistia-1977",
+   "asuntos": [],
+   "adoptada": true,
+   "division": 0.778,
+   "calidad": 0.4,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.593,
+   "ronda": 0,
+   "problemas": "Pregunta compleja que mezcla amnistía y memoria; las opciones combinan dos asuntos y no cubren derogar la amnistía de modo simétrico; contexto cita partidos y es largo.",
+   "descartada": "adoptada, pero no apta (claridad 2, neutralidad 3, distinguibles 3): edítala o déjala fuera"
+  },
+  {
+   "id": "memoria-ley-memoria-democratica",
+   "tema": "memoria",
+   "grupo": "ley-memoria-democratica",
+   "asuntos": [
+    "memoria-democratica"
+   ],
+   "adoptada": false,
+   "division": 1.0,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.817,
+   "ronda": 1,
+   "problemas": "'Derogarla y aprobar una norma distinta' es vaga; 'ampliar derechos' es expresión algo cargada.",
+   "descartada": "duplicada (grupo ley-memoria-democratica)"
+  },
+  {
+   "id": "memoria-ley-vigente",
+   "tema": "memoria",
+   "grupo": "ley-memoria-democratica",
+   "asuntos": [
+    "memoria-democratica"
+   ],
+   "adoptada": true,
+   "division": 0.889,
+   "calidad": 0.9,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.863,
+   "ronda": 0,
+   "problemas": "'Derogar y sustituir con otro enfoque' es vago.",
+   "descartada": null,
+   "ajustada": 0.863,
+   "posicion": 3,
+   "nivel": 10
+  },
+  {
+   "id": "memoria-secretos-oficiales",
+   "tema": "memoria",
+   "grupo": "secretos-oficiales",
+   "asuntos": [
+    "secretos-oficiales"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.75,
+   "relevancia": 0.4,
+   "binaria": false,
+   "puntuacion": 0.531,
+   "ronda": 2,
+   "problemas": "Tema técnico y de nicho; las opciones 2 y 3 son difíciles de separar (nueva ley sin plazos vs. reformar la actual); pregunta larga.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "pensiones-competencias",
+   "tema": "pensiones",
+   "grupo": "competencias-seguridad-social",
+   "asuntos": [
+    "seguridad-social-competencias"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.635,
+   "ronda": 0,
+   "problemas": "Las opciones 2 y 3 son técnicas (gestión económica vs competencias) y se confunden; simplificar la diferencia.",
+   "descartada": "duplicada (grupo competencias-seguridad-social)"
+  },
+  {
+   "id": "pensiones-competencias-territorio",
+   "tema": "pensiones",
+   "grupo": "competencias-seguridad-social",
+   "asuntos": [
+    "seguridad-social-competencias"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.669,
+   "ronda": 0,
+   "problemas": "Matiz entre transferir caja/pago y transferir regulación algo técnico; contexto dice 'determinadas comunidades'.",
+   "descartada": null,
+   "ajustada": 0.669,
+   "posicion": 17,
+   "nivel": 30
+  },
+  {
+   "id": "pensiones-complementarias",
+   "tema": "pensiones",
+   "grupo": "pensiones-complementarias",
+   "asuntos": [
+    "planes-de-pensiones"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.598,
+   "ronda": 1,
+   "problemas": "Las opciones 2 y 3 se parecen (ambas complementos privados); la 3 es más larga y la 1 incluye 'gestores privados' con carga; el contexto menciona riesgo de mercados.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "pensiones-edad-jubilacion",
+   "tema": "pensiones",
+   "grupo": "pensiones-edad-jubilacion",
+   "asuntos": [],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.5,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.685,
+   "ronda": 0,
+   "problemas": "fijar-65 y no-aumentar se confunden (ambas mantienen la edad); modalidades-voluntarias no es excluyente con las demás.",
+   "descartada": "adoptada, pero no apta (claridad 4, neutralidad 4, distinguibles 2): edítala o déjala fuera"
+  },
+  {
+   "id": "pensiones-financiacion",
+   "tema": "pensiones",
+   "grupo": "financiacion-pensiones",
+   "asuntos": [
+    "pensiones-financiacion"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": true,
+   "puntuacion": 0.619,
+   "ronda": 0,
+   "problemas": "La primera respuesta añade una explicación (asumir gastos no contributivos) y la segunda una justificación (más cotizantes y bases altas), con distinta carga; conviene igualar longitud y evitar el matiz de 'gracias a que'. 'Bases de cotización' es algo técnico.",
+   "descartada": null,
+   "ajustada": 0.619,
+   "posicion": 34,
+   "nivel": 50
+  },
+  {
+   "id": "rural-competencias",
+   "tema": "rural",
+   "grupo": "pac-competencias",
+   "asuntos": [
+    "pac"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.8,
+   "relevancia": 0.4,
+   "binaria": false,
+   "puntuacion": 0.548,
+   "ronda": 2,
+   "problemas": "Tema técnico (PAC, plan estratégico, bilateral); la tercera opción es poco comprensible para un votante corriente.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "rural-lobo",
+   "tema": "rural",
+   "grupo": "proteccion-lobo",
+   "asuntos": [
+    "lobo"
+   ],
+   "adoptada": true,
+   "division": 0.333,
+   "calidad": 0.9,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.611,
+   "ronda": 0,
+   "problemas": "Los términos 'catálogo' y 'listado' son técnicos y se parecen; 'control de su población' es eufemismo ligero.",
+   "descartada": null,
+   "ajustada": 0.611,
+   "posicion": 20,
+   "nivel": 30
+  },
+  {
+   "id": "rural-lobo-proteccion",
+   "tema": "rural",
+   "grupo": "proteccion-lobo",
+   "asuntos": [
+    "lobo"
+   ],
+   "adoptada": true,
+   "division": 0.333,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.594,
+   "ronda": 0,
+   "problemas": "'Régimen actual' puede no ser conocido por el ciudadano; 'especie amenazada' es jerga legal.",
+   "descartada": "duplicada (grupo proteccion-lobo)"
+  },
+  {
+   "id": "rural-regadio",
+   "tema": "rural",
+   "grupo": "regadio",
+   "asuntos": [
+    "agua",
+    "regadio"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.8,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.615,
+   "ronda": 2,
+   "problemas": "'Superintensivo' es poco claro; las opciones difieren en longitud y matiz; las dos últimas añaden otras medidas (financiación, conexiones entre cuencas).",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "rural-tauromaquia",
+   "tema": "rural",
+   "grupo": "tauromaquia",
+   "asuntos": [
+    "tauromaquia"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.8,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.578,
+   "ronda": 1,
+   "problemas": "Pregunta sobre 'papel del Estado' pero opciones incluyen prohibición; la opción prohibir incluye ley; contexto dice 'retirarle reconocimiento' y no prohibición; opciones de longitud desigual.",
+   "descartada": "duplicada (grupo tauromaquia)"
+  },
+  {
+   "id": "rural-tauromaquia-apoyo",
+   "tema": "rural",
+   "grupo": "tauromaquia",
+   "asuntos": [
+    "tauromaquia"
+   ],
+   "adoptada": true,
+   "division": 0.333,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.594,
+   "ronda": 0,
+   "problemas": "La opción 'apoyar' es más larga y detallada.",
+   "descartada": null,
+   "ajustada": 0.594,
+   "posicion": 39,
+   "nivel": 50
+  },
+  {
+   "id": "sanidad-cartera-copagos",
+   "tema": "sanidad",
+   "grupo": "cartera-servicios-copagos",
+   "asuntos": [
+    "cartera-sanitaria",
+    "copago"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.839,
+   "ronda": 0,
+   "problemas": "El contexto es largo; ampliar por fases vs para todos requiere atención.",
+   "descartada": null,
+   "ajustada": 0.839,
+   "posicion": 4,
+   "nivel": 10
+  },
+  {
+   "id": "sanidad-cobertura-extranjeros",
+   "tema": "sanidad",
+   "grupo": "acceso-sanidad-extranjeros",
+   "asuntos": [
+    "sanidad-migrantes"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.95,
+   "relevancia": 1.0,
+   "binaria": true,
+   "puntuacion": 0.698,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "sanidad-competencias",
+   "tema": "sanidad",
+   "grupo": "competencias-sanidad",
+   "asuntos": [
+    "competencias-sanitarias"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.95,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.806,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": null,
+   "ajustada": 0.806,
+   "posicion": 22,
+   "nivel": 30
+  },
+  {
+   "id": "sanidad-competencias-territoriales",
+   "tema": "sanidad",
+   "grupo": "competencias-sanidad",
+   "asuntos": [
+    "competencias-sanitarias"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.772,
+   "ronda": 0,
+   "problemas": "Las opciones difieren en longitud; 'mantener' y 'estado-coordina' pueden solaparse levemente.",
+   "descartada": "duplicada (grupo competencias-sanidad)"
+  },
+  {
+   "id": "sanidad-gestion-privada",
+   "tema": "sanidad",
+   "grupo": "gestion-privada-sanidad",
+   "asuntos": [
+    "conciertos-sanitarios"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.9,
+   "relevancia": 0.8,
+   "binaria": true,
+   "puntuacion": 0.652,
+   "ronda": 0,
+   "problemas": "'Gestión pública' y 'conciertos' son términos algo técnicos; la opción de reforzar incluye justificación ('reducir las esperas') y la otra también, ligera asimetría.",
+   "descartada": "duplicada (grupo gestion-privada-sanidad)"
+  },
+  {
+   "id": "sanidad-modelo-gestion",
+   "tema": "sanidad",
+   "grupo": "gestion-privada-sanidad",
+   "asuntos": [
+    "conciertos-sanitarios"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.785,
+   "ronda": 2,
+   "problemas": "Contexto y respuestas algo asimétricos: la opción 'Limitado' añade 'pública, gratuita y universal' (vocabulario de un bando) y las etiquetas Ninguno/Limitado/Mayor no se corresponden bien con el texto.",
+   "descartada": null,
+   "ajustada": 0.785,
+   "posicion": 43,
+   "nivel": 50
+  },
+  {
+   "id": "sanidad-prestaciones-copago",
+   "tema": "sanidad",
+   "grupo": "cartera-servicios-copagos",
+   "asuntos": [
+    "cartera-sanitaria",
+    "copago"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.681,
+   "ronda": 0,
+   "problemas": "Las respuestas extremas usan 'ampliar mucho'; la tercera opción mezcla mantener con vetar nuevos copagos. Contexto solo menciona costes de una opción.",
+   "descartada": "duplicada (grupo cartera-servicios-copagos)"
+  },
+  {
+   "id": "seguridad_justicia-ley-mordaza-policia",
+   "tema": "seguridad_justicia",
+   "grupo": "ley-seguridad-ciudadana",
+   "asuntos": [
+    "ley-mordaza"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.75,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.635,
+   "ronda": 0,
+   "problemas": "Ley llamada 'ley mordaza' no se nombra; contexto largo; 'Reformar' da ejemplos solo de un sesgo (antidisturbios, identificaciones).",
+   "descartada": null,
+   "ajustada": 0.635,
+   "posicion": 50,
+   "nivel": 50
+  },
+  {
+   "id": "seguridad_justicia-modelo-policial",
+   "tema": "seguridad_justicia",
+   "grupo": "policias-autonomicas",
+   "asuntos": [
+    "policias-autonomicas"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.85,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.698,
+   "ronda": 0,
+   "problemas": "La opción 'estatal-reforzado' añade 'más agentes', que es un elemento ajeno al reparto de responsabilidades.",
+   "descartada": null,
+   "ajustada": 0.698,
+   "posicion": 30,
+   "nivel": 30
+  },
+  {
+   "id": "seguridad_justicia-prision-permanente",
+   "tema": "seguridad_justicia",
+   "grupo": "prision-permanente-revisable",
+   "asuntos": [
+    "prision-permanente-revisable"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.9,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.789,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": null,
+   "ajustada": 0.789,
+   "posicion": 11,
+   "nivel": 30
+  },
+  {
+   "id": "seguridad_justicia-renovacion-cgpj",
+   "tema": "seguridad_justicia",
+   "grupo": "eleccion-cgpj",
+   "asuntos": [
+    "cgpj"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.631,
+   "ronda": 1,
+   "problemas": "Pregunta algo institucional; 'papel mayor que el actual' es vago.",
+   "descartada": "duplicada (grupo eleccion-cgpj)"
+  },
+  {
+   "id": "social-ayuda-hijos",
+   "tema": "social",
+   "grupo": "ayuda-familias-hijos",
+   "asuntos": [
+    "ayudas-por-hijo"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.6,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.652,
+   "ronda": 0,
+   "problemas": "Pregunta de instrumento principal con opciones no excluyentes en la práctica; obliga a elegir una vía y excluye deducciones fiscales.",
+   "descartada": null,
+   "ajustada": 0.652,
+   "posicion": 18,
+   "nivel": 30
+  },
+  {
+   "id": "social-dependencia-modelo",
+   "tema": "social",
+   "grupo": "ley-dependencia",
+   "asuntos": [
+    "dependencia"
+   ],
+   "adoptada": false,
+   "division": 0.778,
+   "calidad": 0.45,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.609,
+   "ronda": 2,
+   "problemas": "Las opciones son medidas de naturaleza distinta (financiación, evaluación, servicios, plazos, modelo de gestión), no posturas alternativas sobre un mismo eje; 'evaluar la ley' es poco concreta y 'ánimo de lucro' es una expresión cargada.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "social-gestion-imv",
+   "tema": "social",
+   "grupo": "gestion-imv",
+   "asuntos": [
+    "ingreso-minimo-vital"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.95,
+   "relevancia": 0.6,
+   "binaria": true,
+   "puntuacion": 0.565,
+   "ronda": 1,
+   "problemas": "La opción de comunidades añade 'que la adaptarían a su territorio' (matiz positivo) mientras la estatal añade 'única prestación'.",
+   "descartada": "duplicada (grupo gestion-imv)"
+  },
+  {
+   "id": "social-gestion-prestaciones-territorio",
+   "tema": "social",
+   "grupo": "gestion-imv",
+   "asuntos": [
+    "ingreso-minimo-vital"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.9,
+   "relevancia": 0.6,
+   "binaria": true,
+   "puntuacion": 0.585,
+   "ronda": 0,
+   "problemas": "Tema de relevancia media; 'que la unirían a sus propias rentas' es algo confuso.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "social-ingreso-minimo-alcance",
+   "tema": "social",
+   "grupo": "alcance-imv",
+   "asuntos": [
+    "ingreso-minimo-vital"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.5,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.619,
+   "ronda": 1,
+   "problemas": "Opciones mezclan ejes distintos (ampliar, condicionar, nacionalidad, consolidar); 'mantener' aparece en tres y 'consolidar' se confunde con mantener el acceso actual; falta postura de reducir/recortar.",
+   "descartada": null,
+   "ajustada": 0.619,
+   "posicion": 36,
+   "nivel": 50
+  },
+  {
+   "id": "tecnologia_cultura-apoyo-fiscal-cultura",
+   "tema": "tecnologia_cultura",
+   "grupo": "apoyo-cultura-instrumento",
+   "asuntos": [
+    "iva-cultura",
+    "mecenazgo"
+   ],
+   "adoptada": true,
+   "division": 0.778,
+   "calidad": 0.95,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.776,
+   "ronda": 0,
+   "problemas": "Las opciones no son excluyentes en la práctica (instrumento principal), pero se entienden bien.",
+   "descartada": null,
+   "ajustada": 0.776,
+   "posicion": 12,
+   "nivel": 30
+  },
+  {
+   "id": "tecnologia_cultura-ayudas-medios",
+   "tema": "tecnologia_cultura",
+   "grupo": "medios-comunicacion-ayudas",
+   "asuntos": [
+    "medios-comunicacion",
+    "rtve"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.55,
+   "relevancia": 0.4,
+   "binaria": false,
+   "puntuacion": 0.465,
+   "ronda": 2,
+   "problemas": "Las opciones son medidas de ejes distintos (subvenciones, medios públicos, concentración, productoras) que no se excluyen entre sí; el tema interesa poco al votante medio.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "tecnologia_cultura-competencias-cultura",
+   "tema": "tecnologia_cultura",
+   "grupo": "competencias-cultura-deporte",
+   "asuntos": [
+    "competencias-cultura"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 0.4,
+   "binaria": false,
+   "puntuacion": 0.602,
+   "ronda": 0,
+   "problemas": "Tema de baja prioridad; 'leyes y pactos estatales' añade detalle solo a una opción.",
+   "descartada": null,
+   "ajustada": 0.602,
+   "posicion": 38,
+   "nivel": 50
+  },
+  {
+   "id": "tecnologia_cultura-datos-plataformas",
+   "tema": "tecnologia_cultura",
+   "grupo": "tecnologia_cultura-datos-plataformas",
+   "asuntos": [],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.45,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.498,
+   "ronda": 2,
+   "problemas": "'autorizacion-previa', 'registro-obligatorio' y 'supervision-agencia' se confunden entre sí (todas son control administrativo); además 'registro' y 'algoritmos' son técnicos y no hay opción de no intervenir.",
+   "descartada": "no apta (claridad 3, neutralidad 4, distinguibles 2) tras 2 reformulación(es)"
+  },
+  {
+   "id": "tecnologia_cultura-iva-cultura",
+   "tema": "tecnologia_cultura",
+   "grupo": "iva-cultura-deporte",
+   "asuntos": [
+    "iva-cultura",
+    "mecenazgo"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.9,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.685,
+   "ronda": 1,
+   "problemas": "",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "tecnologia_cultura-menores-pantallas-apuestas",
+   "tema": "tecnologia_cultura",
+   "grupo": "menores-pantallas-apuestas",
+   "asuntos": [
+    "apuestas",
+    "redes-sociales-menores"
+   ],
+   "adoptada": true,
+   "division": 0.444,
+   "calidad": 0.6,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.548,
+   "ronda": 0,
+   "problemas": "Cada opción trata un ámbito distinto (redes, videojuegos, apuestas) en vez de posturas alternativas; no son excluyentes y la de videojuegos es técnica ('premios aleatorios').",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "territorial-autodeterminacion",
+   "tema": "territorial",
+   "grupo": "consultas-autodeterminacion",
+   "asuntos": [
+    "autodeterminacion",
+    "referendum-territorial"
+   ],
+   "adoptada": true,
+   "division": 0.778,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.876,
+   "ronda": 0,
+   "problemas": "Las dos últimas opciones comparten el rechazo al referéndum y se distinguen solo por penalizar; el contexto afirma la situación constitucional como hecho.",
+   "descartada": null,
+   "ajustada": 0.876,
+   "posicion": 21,
+   "nivel": 30
+  },
+  {
+   "id": "territorial-competencias",
+   "tema": "territorial",
+   "grupo": "reparto-competencias",
+   "asuntos": [
+    "competencias-autonomicas"
+   ],
+   "adoptada": false,
+   "division": 0.667,
+   "calidad": 0.8,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.822,
+   "ronda": 2,
+   "problemas": "'delimitar' y 'cooperacion' son parecidas (ambas mantienen el reparto actual y solo cambian el mecanismo), y un votante dudaría entre ellas.",
+   "descartada": "duplicada (grupo reparto-competencias)"
+  },
+  {
+   "id": "territorial-encaje-cataluna",
+   "tema": "territorial",
+   "grupo": "encaje-cataluna",
+   "asuntos": [
+    "autogobierno",
+    "cataluna"
+   ],
+   "adoptada": true,
+   "division": 0.778,
+   "calidad": 0.95,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.909,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": null,
+   "ajustada": 0.909,
+   "posicion": 1,
+   "nivel": 10
+  },
+  {
+   "id": "territorial-financiacion",
+   "tema": "territorial",
+   "grupo": "territorial-financiacion",
+   "asuntos": [],
+   "adoptada": true,
+   "division": 0.889,
+   "calidad": 0.7,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.73,
+   "ronda": 0,
+   "problemas": "Muy técnica; 'modelo-comun' y 'suelo-estatal' se parecen y 'regimen-propio' y 'titularidad-total' también.",
+   "descartada": "adoptada, pero no apta (claridad 2, neutralidad 4, distinguibles 3): edítala o déjala fuera"
+  },
+  {
+   "id": "territorial-lenguas",
+   "tema": "territorial",
+   "grupo": "lenguas-cooficiales-estado",
+   "asuntos": [
+    "lenguas-cooficiales"
+   ],
+   "adoptada": false,
+   "division": 0.667,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.756,
+   "ronda": 2,
+   "problemas": "La opción 'presencia-plena' es más larga y detallada que las demás y añade el requisito para funcionarios; la formulación del español como 'lengua común' es la de un bando.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "territorial-policias-autonomicas",
+   "tema": "territorial",
+   "grupo": "policias-autonomicas",
+   "asuntos": [
+    "policias-autonomicas"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.9,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.648,
+   "ronda": 0,
+   "problemas": "",
+   "descartada": "duplicada (grupo policias-autonomicas)"
+  },
+  {
+   "id": "territorial-reparto-competencias",
+   "tema": "territorial",
+   "grupo": "reparto-competencias",
+   "asuntos": [
+    "competencias-autonomicas"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.839,
+   "ronda": 0,
+   "problemas": "Las opciones extremas mencionan justicia y competencias que se solapan en ejemplos; 'delimitar' añade matiz 'evitar duplicidades' que la hace más atractiva por defecto.",
+   "descartada": null,
+   "ajustada": 0.839,
+   "posicion": 41,
+   "nivel": 50
+  },
+  {
+   "id": "trabajo-convenios-competencias",
+   "tema": "trabajo",
+   "grupo": "competencias-laborales",
+   "asuntos": [
+    "competencias-laborales",
+    "negociacion-colectiva"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.8,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.652,
+   "ronda": 2,
+   "problemas": "Terminología técnica ('negociación colectiva', 'convenios autonómicos') poco accesible y asunto de poco interés para el votante medio.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "trabajo-despido-mochila",
+   "tema": "trabajo",
+   "grupo": "reforma-laboral-despido",
+   "asuntos": [
+    "despido",
+    "mochila-austriaca",
+    "reforma-laboral"
+   ],
+   "adoptada": true,
+   "division": 0.778,
+   "calidad": 0.6,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.726,
+   "ronda": 0,
+   "problemas": "La opción de mantener regulación se redacta con 'no derogar las reformas', y 'causa-y-readmision' puede combinarse con indemnización de 45 días, no son plenamente excluyentes.",
+   "descartada": "duplicada (grupo reforma-laboral-despido)"
+  },
+  {
+   "id": "trabajo-despido-reforma",
+   "tema": "trabajo",
+   "grupo": "reforma-laboral-despido",
+   "asuntos": [
+    "despido",
+    "mochila-austriaca",
+    "reforma-laboral"
+   ],
+   "adoptada": true,
+   "division": 0.889,
+   "calidad": 0.8,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.896,
+   "ronda": 0,
+   "problemas": "'Derogar la reforma actual para reducir cargas a las empresas' es redacción más valorativa; 'mantener' y 'reforzar garantías' se parecen algo.",
+   "descartada": null,
+   "ajustada": 0.896,
+   "posicion": 2,
+   "nivel": 10
+  },
+  {
+   "id": "trabajo-jornada-laboral",
+   "tema": "trabajo",
+   "grupo": "jornada-laboral",
+   "asuntos": [
+    "jornada-laboral"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.772,
+   "ronda": 0,
+   "problemas": "Pilotos y flexibilizar comparten 'mantener el máximo legal'; la opción de reducir añade 'manteniendo el salario', más matizada.",
+   "descartada": null,
+   "ajustada": 0.772,
+   "posicion": 24,
+   "nivel": 30
+  },
+  {
+   "id": "trabajo-reforma-laboral",
+   "tema": "trabajo",
+   "grupo": "trabajo-reforma-laboral",
+   "asuntos": [],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.4,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.585,
+   "ronda": 0,
+   "problemas": "Contexto y respuesta 'para evitar incertidumbre' sesgan a favor de mantener; respuestas con cargas desiguales; 'derogar-proteger' y 'reforzar' se solapan en protección laboral y no se explica qué es la reforma.",
+   "descartada": "adoptada, pero no apta (claridad 3, neutralidad 2, distinguibles 3): edítala o déjala fuera"
+  },
+  {
+   "id": "trabajo-salario-minimo",
+   "tema": "trabajo",
+   "grupo": "salario-minimo",
+   "asuntos": [
+    "salario-minimo"
+   ],
+   "adoptada": true,
+   "division": 0.778,
+   "calidad": 0.55,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.709,
+   "ronda": 0,
+   "problemas": "Mezcla criterios no excluyentes (60% del salario medio y sobre IPC pueden combinarse); 'sobre IPC' y 'cifra por ley' no son criterios comparables.",
+   "descartada": null,
+   "ajustada": 0.709,
+   "posicion": 45,
+   "nivel": 50
+  },
+  {
+   "id": "ue_exterior-ayuda-militar-ucrania",
+   "tema": "ue_exterior",
+   "grupo": "ucrania-apoyo",
+   "asuntos": [
+    "ucrania"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.839,
+   "ronda": 0,
+   "problemas": "La primera respuesta agrupa varias medidas (armas, sanciones); 'sin ampliar armas' vs 'dejar de enviar' es un matiz claro pero la segunda omite las sanciones.",
+   "descartada": null,
+   "ajustada": 0.839,
+   "posicion": 5,
+   "nivel": 10
+  },
+  {
+   "id": "ue_exterior-gasto-defensa",
+   "tema": "ue_exterior",
+   "grupo": "gasto-defensa",
+   "asuntos": [
+    "gasto-defensa"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.8,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.644,
+   "ronda": 1,
+   "problemas": "Primera respuesta añade 'reforzar efectivos' y la segunda es muy específica (reducir a la mitad armamento); 'mantener el compromiso' de contexto confuso.",
+   "descartada": "duplicada (grupo gasto-defensa)"
+  },
+  {
+   "id": "ue_exterior-israel-palestina",
+   "tema": "ue_exterior",
+   "grupo": "israel-palestina",
+   "asuntos": [
+    "israel",
+    "palestina"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.5,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.619,
+   "ronda": 0,
+   "problemas": "'reconocer-ya' y 'reconocer-y-limitar' no son excluyentes en sentido estricto (la segunda incluye la primera); 'sin esperar a un acuerdo' y la mezcla de dos asuntos (reconocimiento y armas) enturbian.",
+   "descartada": null,
+   "ajustada": 0.619,
+   "posicion": 35,
+   "nivel": 50
+  },
+  {
+   "id": "ue_exterior-otan-pertenencia",
+   "tema": "ue_exterior",
+   "grupo": "otan-defensa",
+   "asuntos": [
+    "defensa-europea",
+    "otan"
+   ],
+   "adoptada": false,
+   "division": 0.444,
+   "calidad": 0.85,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.631,
+   "ronda": 1,
+   "problemas": "'sustituir-gradual' y 'salir' se distinguen, pero la pregunta es de poca saliencia electoral actual.",
+   "descartada": "duplicada (grupo otan-defensa)"
+  },
+  {
+   "id": "ue_exterior-sahara",
+   "tema": "ue_exterior",
+   "grupo": "ue_exterior-sahara",
+   "asuntos": [],
+   "adoptada": true,
+   "division": 0.778,
+   "calidad": 0.65,
+   "relevancia": 0.6,
+   "binaria": false,
+   "puntuacion": 0.676,
+   "ronda": 0,
+   "problemas": "El contexto presenta el cambio como 'acercamiento a Marruecos' (premisa discutible); la opción de mantener añade 'prioridad a relación estable' y 'mediación-onu' y 'revertir' se pueden confundir.",
+   "descartada": "adoptada, pero no apta (claridad 3, neutralidad 2, distinguibles 3): edítala o déjala fuera"
+  },
+  {
+   "id": "ue_exterior-ucrania-armas",
+   "tema": "ue_exterior",
+   "grupo": "ucrania-apoyo",
+   "asuntos": [
+    "ucrania"
+   ],
+   "adoptada": false,
+   "division": 0.333,
+   "calidad": 0.75,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.628,
+   "ronda": 1,
+   "problemas": "Las dos últimas respuestas ('sin armas') se parecen; la segunda mezcla financiación de reconstrucción; la primera incluye sanciones.",
+   "descartada": "duplicada (grupo ucrania-apoyo)"
+  },
+  {
+   "id": "vivienda-ayudas-compra",
+   "tema": "vivienda",
+   "grupo": "ayudas-compra-vivienda",
+   "asuntos": [
+    "ayudas-compra-vivienda"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.802,
+   "ronda": 0,
+   "problemas": "La pregunta 'si debe hacerlo' sin opción de no intervenir; la respuesta de vivienda pública es la única con 'en lugar de'.",
+   "descartada": null,
+   "ajustada": 0.802,
+   "posicion": 23,
+   "nivel": 30
+  },
+  {
+   "id": "vivienda-control-alquileres",
+   "tema": "vivienda",
+   "grupo": "control-alquileres",
+   "asuntos": [
+    "alquiler",
+    "zonas-tensionadas"
+   ],
+   "adoptada": true,
+   "division": 0.667,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.839,
+   "ronda": 0,
+   "problemas": "Opciones 'incentivos' y 'oferta pública' se definen por negación de topes; algunas respuestas más largas.",
+   "descartada": null,
+   "ajustada": 0.839,
+   "posicion": 6,
+   "nivel": 10
+  },
+  {
+   "id": "vivienda-okupacion",
+   "tema": "vivienda",
+   "grupo": "okupacion",
+   "asuntos": [
+    "okupacion"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.75,
+   "relevancia": 0.8,
+   "binaria": false,
+   "puntuacion": 0.702,
+   "ronda": 0,
+   "problemas": "Las dos primeras respuestas se parecen (desalojo en 24-48 h) y 'sea cual sea el caso' es énfasis cargado; la opción intermedia es más matizada.",
+   "descartada": "fuera de cupo"
+  },
+  {
+   "id": "vivienda-parque-publico",
+   "tema": "vivienda",
+   "grupo": "oferta-vivienda-asequible",
+   "asuntos": [
+    "suelo",
+    "vivienda-publica"
+   ],
+   "adoptada": true,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.802,
+   "ronda": 0,
+   "problemas": "Las opciones no son excluyentes en la práctica, pero al pedir la 'principal' funcionan.",
+   "descartada": null,
+   "ajustada": 0.802,
+   "posicion": 42,
+   "nivel": 50
+  },
+  {
+   "id": "vivienda-vivienda-publica",
+   "tema": "vivienda",
+   "grupo": "oferta-vivienda-asequible",
+   "asuntos": [
+    "suelo",
+    "vivienda-publica"
+   ],
+   "adoptada": false,
+   "division": 0.556,
+   "calidad": 0.85,
+   "relevancia": 1.0,
+   "binaria": false,
+   "puntuacion": 0.802,
+   "ronda": 1,
+   "problemas": "",
+   "descartada": "duplicada (grupo oferta-vivienda-asequible)"
+  }
+ ]
+}

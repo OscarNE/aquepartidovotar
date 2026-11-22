@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Frente Amplio, Podemos, PSOE y Bildu proponen cumplir o mantener el calendario de cierre vigente; Junts propone revisar el calendario de las centrales catalanas si las renovables no garantizan el suministro; PP y Vox proponen eliminar el calendario y mantener o prolongar la vida de las centrales.
+
+id = "medio_ambiente-calendario-nuclear"
+tema = "medio_ambiente"
+texto = "¿Qué debería hacerse con el calendario de cierre de las centrales nucleares en España?"
+contexto = "Actualmente existe un calendario de cierre escalonado de las centrales nucleares españolas. Las propuestas de los partidos difieren sobre si mantenerlo, revisarlo o eliminarlo."
+propuestas = ["frente-amplio-medio_ambiente-6", "podemos-medio_ambiente-3", "psoe-medio_ambiente-2", "bildu-medio_ambiente-2", "junts-medio_ambiente-1", "pp-medio_ambiente-1", "vox-medio_ambiente-1"]
+
+[[respuestas]]
+id = "mantener-calendario"
+texto = "Mantener el calendario de cierre vigente, sin cambios en las fechas previstas"
+
+[[respuestas]]
+id = "revisar-catalanas"
+texto = "Revisar el calendario solo si hay riesgo para el suministro eléctrico"
+
+[[respuestas]]
+id = "eliminar-calendario"
+texto = "Eliminar el calendario de cierre y ampliar la vida útil de las centrales"

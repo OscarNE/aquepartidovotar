@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
+# Por qué: ERC y BNG proponen una edad ordinaria de 65 años; Bildu rechaza cualquier aumento de la edad de jubilación; Junts vincula cualquier retraso de la edad legal al aumento de la esperanza de vida; y el PSOE plantea nuevas modalidades de jubilación parcial y activa, voluntarias y flexibles.
+
+id = "pensiones-edad-jubilacion"
+tema = "pensiones"
+texto = "¿Qué debería hacerse con la edad legal de jubilación?"
+contexto = "La edad de jubilación determina durante cuántos años se cotiza y durante cuántos se cobra la pensión. Los programas de los partidos plantean enfoques distintos sobre si debe cambiarse, cómo y con qué criterio."
+propuestas = ["erc-pensiones-1", "bng-pensiones-4", "bildu-pensiones-3", "junts-pensiones-2", "psoe-pensiones-4"]
+
+[[respuestas]]
+id = "fijar-65"
+texto = "Fijar la edad ordinaria de jubilación en 65 años."
+
+[[respuestas]]
+id = "no-aumentar"
+texto = "Impedir cualquier aumento de la edad legal de jubilación."
+
+[[respuestas]]
+id = "ligar-esperanza"
+texto = "Permitir retrasar la edad legal solo en proporción a la esperanza de vida."
+
+[[respuestas]]
+id = "modalidades-voluntarias"
+texto = "Añadir modalidades voluntarias de jubilación parcial y activa, sin tocar la edad legal."

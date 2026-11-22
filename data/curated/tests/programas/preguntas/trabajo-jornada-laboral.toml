@@ -1,24 +1,24 @@
-# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 61b8cb5bdf59f120) y reformulada 2 vez/veces tras la revisión.
-# Por qué: Sumar, Bildu y BNG proponen reducir la jornada por ley sin reducción salarial (Sumar 37,5 h en 2024 y diálogo hacia 32 h; Bildu 32 h; BNG 35 h). PSOE continúa un piloto de reducción de jornada en industria y un plan de trabajo flexible con semana de cuatro días, y ERC plantea la semana de 4 días. El PP propone flexibilidad horaria y banco de horas sin afectar a las horas trabajadas ni al salario. La última opción recoge la postura de no impulsar cambios, que ningún programa del pack plantea expresamente.
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Junts se opone a la jornada de 37,5 horas; PSOE y ERC proponen 37,5 h (PSOE incentiva 35 h por convenio); BNG propone 35 h y avanzar a 32; Podemos 35 h y luego 30; Frente Amplio y Bildu 32 horas.
 
 id = "trabajo-jornada-laboral"
 tema = "trabajo"
-texto = "¿Qué debería hacerse con la duración máxima de la jornada laboral?"
-contexto = "La duración máxima de la jornada se fija por ley y se concreta en convenios colectivos. Los programas electorales plantean opciones distintas: modificar ese máximo por ley, probar fórmulas nuevas en algunas empresas, cambiar la organización de los horarios o no tocar la regulación actual."
-propuestas = ["sumar-trabajo-1", "bildu-trabajo-2", "bng-trabajo-2", "psoe-trabajo-5", "psoe-trabajo-4", "erc-trabajo-6", "pp-trabajo-6"]
+texto = "¿Qué hay que hacer con la jornada laboral semanal máxima?"
+contexto = "La jornada legal máxima actual es de 40 horas semanales. Reducirla puede mejorar el tiempo libre, pero supone costes y ajustes para las empresas."
+propuestas = ["junts-trabajo-9", "psoe-trabajo-2", "erc-trabajo-1", "bng-trabajo-2", "podemos-trabajo-2", "frente-amplio-trabajo-2", "bildu-trabajo-1"]
 
 [[respuestas]]
-id = "reducir-por-ley"
-texto = "Reducir por ley el máximo de horas semanales para todos los sectores, manteniendo el salario"
+id = "mantener"
+texto = "Mantenerla como está y que cada empresa o sector pacte lo que quiera, sin imponer una reducción legal."
 
 [[respuestas]]
-id = "pilotos-voluntarios"
-texto = "Mantener el máximo legal y probar reducciones de jornada o semanas de cuatro días en empresas concretas"
+id = "37-5"
+texto = "Reducirla por ley a 37,5 horas semanales sin bajar el salario."
 
 [[respuestas]]
-id = "flexibilizar-horarios"
-texto = "Mantener el máximo legal y permitir a las empresas repartir las horas con más flexibilidad en el año"
+id = "35"
+texto = "Reducirla a 35 horas semanales sin bajar el salario."
 
 [[respuestas]]
-id = "sin-cambios"
-texto = "Mantener la regulación actual del máximo legal y de los horarios, sin nuevas reducciones ni fórmulas"
+id = "32-30"
+texto = "Reducirla de forma más profunda, a 32 horas o incluso 30 semanales, o a cuatro días, sin bajar el salario."

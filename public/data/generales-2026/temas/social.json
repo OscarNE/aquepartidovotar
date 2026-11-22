@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -499,12 +505,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -513,25 +520,27 @@
       ],
       "questions": [
         {
-          "id": "social-ayuda-hijos",
+          "id": "social-ayuda-crianza",
           "level": 20,
-          "prompt": "¿Cuál debería ser el instrumento principal del Estado para apoyar a las familias con hijos?",
-          "context": "Los programas plantean apoyar a las familias con hijos por vías distintas: pagos mensuales, servicios públicos o tiempo de permiso laboral. Cada vía tiene un coste y llega a un número distinto de hogares.",
+          "prompt": "¿Qué tipo de ayuda económica debería dar el Estado a las familias con hijos?",
+          "context": "Las ayudas a las familias con hijos pueden darse a todos los hogares con menores o dirigirse a los de menor renta. También pueden darse como pago directo o a través del IRPF.",
           "answers": [
             {
-              "id": "universal",
-              "label": "Una prestación mensual por hijo para todas las familias, con independencia de sus ingresos.",
+              "id": "universal-fija",
+              "label": "Una prestación mensual de la misma cuantía para todas las familias con menores, sea cual sea su renta",
               "positions": {
                 "pp": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pp-social-5"
+                  ]
                 },
                 "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:psoe-social-5"
+                    "programa:psoe-social-1"
                   ]
                 },
                 "vox": {
@@ -539,25 +548,32 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-social-2"
+                    "programa:frente-amplio-social-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-social-5"
                   ]
                 },
                 "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-social-5"
-                  ]
-                },
-                "junts": {
                   "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-social-3"
+                    "programa:erc-social-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-social-8"
                   ]
                 },
                 "bildu": {
@@ -568,7 +584,9 @@
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-social-5"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
@@ -578,11 +596,11 @@
               }
             },
             {
-              "id": "dirigida",
-              "label": "Ayudas económicas por hijo solo para las familias con menos ingresos.",
+              "id": "universal-complemento",
+              "label": "Una prestación para todos los hogares con menores, con un complemento adicional para los de renta baja",
               "positions": {
                 "pp": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
                     "programa:pp-social-5"
@@ -592,50 +610,53 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-social-5"
+                    "programa:psoe-social-1"
                   ]
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:vox-social-6"
+                    "programa:frente-amplio-social-1",
+                    "programa:frente-amplio-social-2"
                   ]
                 },
-                "sumar": {
-                  "effect": 0,
+                "podemos": {
+                  "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-social-1",
-                    "programa:sumar-social-2"
+                    "programa:podemos-social-5"
                   ]
                 },
                 "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:erc-social-5"
+                    "programa:erc-social-3"
                   ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-social-3"
+                    "programa:junts-social-8"
                   ]
                 },
                 "bildu": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-social-1"
-                  ]
+                  "sources": []
                 },
                 "pnv": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-social-1"
+                    "programa:pnv-social-5"
                   ]
                 },
                 "bng": {
@@ -646,46 +667,57 @@
               }
             },
             {
-              "id": "servicios",
-              "label": "Servicios gratuitos para la infancia, como la educación de 0 a 3 años.",
+              "id": "solo-vulnerables",
+              "label": "Ayudas directas reservadas a las familias vulnerables y a los menores en riesgo, sin prestación general",
               "positions": {
                 "pp": {
-                  "effect": 2,
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-social-3"
+                    "programa:pp-social-5"
                   ]
                 },
                 "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:psoe-social-4"
+                    "programa:psoe-social-1"
                   ]
                 },
                 "vox": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:vox-social-4"
+                  ]
                 },
-                "sumar": {
-                  "effect": 2,
+                "frente-amplio": {
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:sumar-social-9"
+                    "programa:frente-amplio-social-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-social-5"
                   ]
                 },
                 "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:erc-social-6"
+                    "programa:erc-social-3"
                   ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-social-8"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
@@ -693,22 +725,22 @@
                   "sources": []
                 },
                 "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-social-5"
+                  ]
+                },
+                "bng": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
-                },
-                "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-social-7"
-                  ]
                 }
               }
             },
             {
-              "id": "permisos",
-              "label": "Permisos de nacimiento y cuidado más largos para madres y padres.",
+              "id": "deducciones",
+              "label": "Deducciones fiscales por hijos en el IRPF, con un pago reembolsable para quienes tienen rentas bajas",
               "positions": {
                 "pp": {
                   "effect": 0,
@@ -716,10 +748,10 @@
                   "sources": []
                 },
                 "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-social-9"
+                    "programa:psoe-social-1"
                   ]
                 },
                 "vox": {
@@ -727,24 +759,33 @@
                   "confidence": "estimated",
                   "sources": []
                 },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-social-8"
+                    "programa:frente-amplio-social-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-social-5"
                   ]
                 },
                 "erc": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:erc-social-9"
+                    "programa:erc-social-3"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-social-8"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
@@ -766,137 +807,14 @@
           ]
         },
         {
-          "id": "social-ingreso-minimo-alcance",
+          "id": "social-ingreso-minimo-acceso",
           "level": 50,
-          "prompt": "¿Cuál debería ser el cambio principal en el ingreso mínimo vital respecto a quién puede recibirlo y con qué condiciones?",
-          "context": "El ingreso mínimo vital es una prestación estatal para hogares con rentas bajas. Las propuestas sobre él difieren en a quién se dirige, qué se exige para cobrarlo y cuánto gasto público supone.",
+          "prompt": "¿Qué criterios de acceso debería tener el Ingreso Mínimo Vital, la ayuda estatal para hogares con pocos recursos?",
+          "context": "El Ingreso Mínimo Vital es una prestación estatal para hogares con ingresos bajos. Las propuestas de los partidos difieren en quién puede recibirlo y con qué requisitos.",
           "answers": [
             {
-              "id": "ampliar",
-              "label": "Ampliar el número de beneficiarios y subir las cuantías, con requisitos más sencillos.",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-social-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-social-5"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-social-1"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-social-3"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-social-2",
-                    "programa:junts-social-4"
-                  ]
-                },
-                "bildu": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-social-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-social-2"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "condicionar",
-              "label": "Mantener el acceso actual, pero exigir participar en itinerarios de inserción laboral para cobrarlo.",
-              "positions": {
-                "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-social-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-social-1"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-social-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "prioridad-nacional",
-              "label": "Mantener la prestación, pero dar prioridad a los ciudadanos españoles en el acceso a las ayudas.",
+              "id": "universal",
+              "label": "Convertirlo en una renta para toda la población, sin condición de nivel de renta",
               "positions": {
                 "pp": {
                   "effect": 0,
@@ -904,89 +822,38 @@
                   "sources": []
                 },
                 "psoe": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
                   "sources": [
-                    "programa:vox-social-6"
+                    "programa:psoe-social-3"
                   ]
                 },
-                "sumar": {
+                "vox": {
                   "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-social-1"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-social-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "consolidar",
-              "label": "Mantener su alcance actual, consolidándolo e integrando en él otras prestaciones no contributivas.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-social-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-social-2",
-                    "programa:psoe-social-5"
+                    "programa:vox-social-4"
                   ]
                 },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
+                "frente-amplio": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-social-1"
+                    "programa:frente-amplio-social-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-social-4"
                   ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-social-3"
+                    "programa:erc-social-2"
                   ]
                 },
                 "junts": {
@@ -997,7 +864,304 @@
                   ]
                 },
                 "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-social-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-social-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ampliar-cobertura",
+              "label": "Mantener la condición de renta, con mayor cuantía y requisitos más flexibles para llegar a más hogares",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-social-3"
+                  ]
+                },
+                "vox": {
                   "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-social-4"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-social-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-social-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-social-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-social-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-social-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-social-3",
+                    "programa:bng-social-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-agilizar",
+              "label": "Mantener requisitos y cuantías actuales, con una concesión más ágil y automática",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-social-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-social-4"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-social-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-social-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-social-2"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-social-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-social-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-social-3"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "vinculo-espana",
+              "label": "Mantener la condición de renta, y limitar el acceso según la nacionalidad o el arraigo en España",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-social-9"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-social-3"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-social-4"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-social-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-social-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-social-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "social-dependencia-modelo-cuidados",
+          "level": 50,
+          "prompt": "En la atención a personas dependientes, ¿qué tipo de servicio o ayuda debería recibir más recursos públicos?",
+          "context": "La atención a la dependencia puede apoyarse en residencias y otros servicios fuera del hogar, en servicios en el domicilio o en ayudas a familiares que cuidan. Cada vía tiene costes y formas de gestión distintas.",
+          "answers": [
+            {
+              "id": "red-publica",
+              "label": "Residencias y servicios de la red pública, con los fondos de dependencia dirigidos a esa red",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-social-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-social-5",
+                    "programa:psoe-social-6"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-social-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-social-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-social-1",
+                    "programa:podemos-social-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-social-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-social-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
                     "programa:bildu-social-1"
@@ -1006,7 +1170,156 @@
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-social-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-social-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ayuda-domicilio",
+              "label": "Servicios en el domicilio, como la ayuda a domicilio y los planes para mayores que viven en casa",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-social-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-social-6",
+                    "programa:psoe-social-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-social-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-social-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-social-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-social-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-social-1"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-social-1"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-social-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-social-8"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cuidador-familiar",
+              "label": "Prestaciones y cotizaciones a la Seguridad Social para los familiares que cuidan a la persona dependiente",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-social-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": []
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-social-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-social-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-social-7"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-social-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-social-2"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
@@ -1130,171 +1443,262 @@
     },
     "programa:bildu-social-1": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 7",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=7",
-      "quote": "Ampliar el alcance del IMV elevando los máximos de renta para hacerlo accesible a más personas y aumentando las cuantías en un mínimo del 12%",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=7:~:text=Ampliar%20el%20alcance%20del,un%20m%C3%ADnimo%20del%2012%25"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 12",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=12",
+      "quote": "Modificar cuestiones relativas al copago en la ley de dependencia, con el objetivo de excluir el copago relativo a los cuidados personales",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=12:~:text=Modificar%20cuestiones%20relativas%20al,a%20los%20cuidados%20personales"
+    },
+    "programa:bildu-social-2": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 12",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=12",
+      "quote": "Dar pasos en el derecho subjetivo a los cuidados, empezando por la retroactividad de las prestaciones económicas por la dependencia desde la fecha de solicitud.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=12:~:text=Dar%20pasos%20en%20el,la%20fecha%20de%20solicitud."
+    },
+    "programa:bildu-social-3": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 13",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=13",
+      "quote": "Transferencia integral de la competencia del Ingreso Mínimo Vital. Transitoriamente, y hasta que la transferencia sea efectiva, ampliar las condiciones y requisitos para hacerlo accesible a más personas.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=13:~:text=Transferencia%20integral%20de%20la,accesible%20a%20m%C3%A1s%20personas."
     },
     "programa:bng-social-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 14",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=14",
-      "quote": "Reclamar a transferencia á Galiza do Ingreso Mínimo Vital (IMV) para garantir unha xestión máis áxil e acaída á realidade galega",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=14:~:text=Reclamar%20a%20transferencia%20%C3%A1,aca%C3%ADda%20%C3%A1%20realidade%20galega"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 40",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=40",
+      "quote": "Exixir que os fondos públicos destinados ao SAAD contribúen a blindar e fortalecer a rede pública de coidados",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=40:~:text=Exixir%20que%20os%20fondos,rede%20p%C3%BAblica%20de%20coidados"
     },
-    "programa:bng-social-7": {
+    "programa:bng-social-3": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 24",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=24",
-      "quote": "achega económica da Administración Xeral do Estado no financiamento da gratuidade das escolas infantís galegas",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=24:~:text=achega%20econ%C3%B3mica%20da%20Administraci%C3%B3n,das%20escolas%20infant%C3%ADs%20galegas"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 21",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=21",
+      "quote": "Reclamar a transferencia a Galiza do Ingreso Mínimo Vital (IMV) para garantir unha xestión máis áxil e acaída á realidade galega",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=21:~:text=Reclamar%20a%20transferencia%20a,aca%C3%ADda%20%C3%A1%20realidade%20galega"
+    },
+    "programa:bng-social-4": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 21",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=21",
+      "quote": "Elevar, con carácter global, o investimento en materia de protección social até o situar, como mínimo, no gasto medio do conxunto da Unión Europea",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=21:~:text=Elevar%2C%20con%20car%C3%A1cter%20global%2C,conxunto%20da%20Uni%C3%B3n%20Europea"
+    },
+    "programa:bng-social-8": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 40",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=40",
+      "quote": "Reclamar mellores condicións laborais para as traballadoras dos coidados, a comezar polas traballadoras do SAF e das residencias de maiores.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=40:~:text=Reclamar%20mellores%20condici%C3%B3ns%20laborais,das%20residencias%20de%20maiores."
+    },
+    "programa:erc-social-1": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 41",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=41",
+      "quote": "Garantir el finançament de la Llei d’Autonomia Personal i Atenció a la Dependència.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=41:~:text=201.-,Garantir%20el%20finan%C3%A7ament%20de,Atenci%C3%B3%20a%20la%20Depend%C3%A8ncia."
+    },
+    "programa:erc-social-2": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 28",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=28",
+      "quote": "Exigir a l’Estat els recursos necessaris per adaptar l’ingrés mínim vital al cost de la vida a Catalunya.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=28"
     },
     "programa:erc-social-3": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 57",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=57",
-      "quote": "així com la resta de prestacions no contributives de l’Estat realitzant, si s’escau, les modificacions legislatives oportunes",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=57:~:text=aix%C3%AD%20com%20la%20resta,les%20modificacions%20legislatives%20oportunes"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 21",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=21",
+      "quote": "La distribució d’una prestació universal per criança a partir de 200 euros per família que s’elevi en aquells territoris amb un cost de vida més alt",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=21"
     },
-    "programa:erc-social-5": {
+    "programa:erc-social-7": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 57",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=57",
-      "quote": "Establir una prestació universal per a la criança de fills, per fomentar la natalitat i que les persones puguin tenir els fills que vulguin tenir.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=57:~:text=Establir%20una%20prestaci%C3%B3%20universal,fills%20que%20vulguin%20tenir."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 24",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24",
+      "quote": "Garantir que cuidar un familiar no suposi perdre drets de Seguretat Social ni oportunitats laborals, assegurant les cotitzacions de les persones cuidadores no professionals",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24:~:text=Garantir%20que%20cuidar%20un,persones%20cuidadores%20no%20professionals"
     },
-    "programa:erc-social-6": {
+    "programa:frente-amplio-social-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 59",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=59",
-      "quote": "Incrementar de forma progressiva els recursos destinats a polítiques familiars fins a arribar a un 2,5% del PIB.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=59:~:text=Incrementar%20de%20forma%20progressiva,un%202%2C5%25%20del%20PIB."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 21",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=21",
+      "quote": "Aprobaremos la Ley de Prestación Universal por Crianza que concederá 200 € al mes por cada menor de 18 años a cargo.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=21:~:text=Aprobaremos%20la%20Ley%20de,18%20a%C3%B1os%20a%20cargo."
     },
-    "programa:erc-social-9": {
+    "programa:frente-amplio-social-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 57",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=57",
-      "quote": "Ampliar el permís per maternitat fins als sis mesos, perquè les mares que ho vulguin puguin allargar la lactància dels nadons",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=57:~:text=Ampliar%20el%20perm%C3%ADs%20per,la%20lact%C3%A0ncia%20dels%20nadons"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 22",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=22",
+      "quote": "Hay que avanzar hacia que la prestación del IMV alcance el 60 % de la renta mediana de la comunidad autónoma de residencia",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=22:~:text=Hay%20que%20avanzar%20hacia,comunidad%20aut%C3%B3noma%20de%20residencia"
+    },
+    "programa:frente-amplio-social-3": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 23",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=23",
+      "quote": "Despliegue presupuestario del Sistema de Atención a la Dependencia para ele - var la inversión pública del 0,8 % al 1,7 % del PIB en 2030",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=23:~:text=Despliegue%20presupuestario%20del%20Sistema,del%20PIB%20en%202030"
+    },
+    "programa:junts-social-1": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 39",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=39",
+      "quote": "inclòs el finançament del 50 % de la despesa pública en dependència que correspon a l’Estat, amb liquidació transparent i calendari de pagament.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=39:~:text=incl%C3%B2s%20el%20finan%C3%A7ament%20del,i%20calendari%20de%20pagament."
     },
     "programa:junts-social-2": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 91",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=91",
-      "quote": "Vetllar per aconseguir la gestió de l’IMV per part de la Generalitat de Catalunya, reordenant i integrant així la Renda Garantida de Ciutadania i l'Ingrés Mínim Vital.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=91"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 44",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=44",
+      "quote": "Consolidar la gestió de l’ingrés mínim vital a Catalunya, i ampliar-la si escau, amb accés a les dades i coordinació amb la renda garantida de ciutadania.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=44:~:text=Consolidar%20la%20gesti%C3%B3%20de,renda%20garantida%20de%20ciutadania."
     },
-    "programa:junts-social-3": {
+    "programa:junts-social-8": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 92",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=92",
-      "quote": "És evident que ha de donar un salt significatiu per ser un veritable ajut per a la criança dels fills i, en un futur, tenir caràcter universal.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=92:~:text=%C3%89s%20evident%20que%20ha,futur%2C%20tenir%20car%C3%A0cter%20universal."
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 45",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=45",
+      "quote": "estudiar mecanismes reemborsables o prestacions equivalents perquè el suport arribi també a les rendes baixes",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=45:~:text=estudiar%20mecanismes%20reemborsables%20o,a%20les%20rendes%20baixes"
     },
-    "programa:junts-social-4": {
+    "programa:pnv-social-2": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 102",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=102",
-      "quote": "Elevar la quantia de les pensions no contributives per discapacitat a fi que s’equiparin, almenys, a l’Indicador públic de renda d’efectes múltiples (IPREM) vigent.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=102"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 33",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=33",
+      "quote": "Favorecer una prestación económica digna para las personas cuidadoras no profesionales que hayan abandonado su actividad laboral o reducido su jornada para atender a familiares dependientes",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=33:~:text=Favorecer%20una%20prestaci%C3%B3n%20econ%C3%B3mica,atender%20a%20familiares%20dependientes"
     },
-    "programa:pnv-social-1": {
+    "programa:pnv-social-3": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 45",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45",
-      "quote": "El compromiso de EAJ-PNV es suscribir la estrategia europea de garantía infantil",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=45:~:text=El%20compromiso%20de%20EAJ%2DPNV%20es%20suscribir%20la%20estrategia%20europea%20de%20garant%C3%ADa%20infantil"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 33",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=33",
+      "quote": "Favorecer un Fondo Personal para Cuidados en la Comunidad, que permita combinar prestaciones, servicios y apoyos de acuerdo con las necesidades de cada persona",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=33:~:text=Favorecer%20un%20Fondo%20Personal,necesidades%20de%20cada%20persona"
+    },
+    "programa:pnv-social-5": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 35",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=35",
+      "quote": "Reforzar las políticas de prevención y lucha contra la pobreza infantil, garantizando una protección adecuada a la infancia y la adolescencia en situación de vulnerabilidad",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=35:~:text=Reforzar%20las%20pol%C3%ADticas%20de,en%20situaci%C3%B3n%20de%20vulnerabilidad"
+    },
+    "programa:podemos-social-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 62",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=62",
+      "quote": "Creación de un Sistema Estatal de Cuidados y Conciliación (SECC) que se constituya como el cuarto pilar del Estado del Bienestar.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=62:~:text=Creaci%C3%B3n%20de%20un%20Sistema,del%20Estado%20del%20Bienestar."
+    },
+    "programa:podemos-social-2": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 63",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=63",
+      "quote": "Se llevará a cabo un proceso de desprivatización del sistema de residencias en España con el horizonte de que su gestión sea pública y directa al 100%.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=63:~:text=Se%20llevar%C3%A1%20a%20cabo%20un%20proceso%20de%20desprivatizaci%C3%B3n,su%20gesti%C3%B3n%20sea%20p%C3%BAblica%20y%20directa%20al%20100%25."
+    },
+    "programa:podemos-social-3": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 46",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=46",
+      "quote": "estable - ciendo una prestación económica vinculada al grado de dependencia equivalente al 100 % del SMI para el grado III, al 70 % para el grado II y al 40 % para el grado I",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=46:~:text=estable%20%2D%20ciendo%20una%20prestaci%C3%B3n%20econ%C3%B3mica%20vinculada%20al,y%20al%2040%20%25%20para%20el%20grado%20I"
+    },
+    "programa:podemos-social-4": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 45",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=45",
+      "quote": "Potenciaremos el Ingreso Mínimo Vital con el objetivo de convertirlo en una renta universal incondicio - nada para todos los ciudadanos y ciudadanas.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=45:~:text=Potenciaremos%20el%20Ingreso%20M%C3%ADnimo,los%20ciudadanos%20y%20ciudadanas."
+    },
+    "programa:podemos-social-5": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 60",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=60",
+      "quote": "Establecer una prestación mensual por cada hija o hijo, desde el nacimiento hasta los 21 años, equivalente al 15 % del Salario Mínimo Interprofesional (SMI).",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=60:~:text=Establecer%20una%20prestaci%C3%B3n%20mensual,Salario%20M%C3%ADnimo%20Interprofesional%20%28SMI%29."
     },
     "programa:pp-social-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 19",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=19",
-      "quote": "condicionaremos la percepción a la participación en itinerarios de inserción laboral",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=19:~:text=condicionaremos%20la%20percepci%C3%B3n%20a,itinerarios%20de%20inserci%C3%B3n%20laboral"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 35",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35",
+      "quote": "Impulsaremos un Pacto de Estado por la Dependencia para asegurar una financiación estable y plurianual de acuerdo con las Comunidades Autónomas y haremos efectiva la aportación estatal del 50% del coste público del sistema.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35:~:text=Impulsaremos%20un%20Pacto%20de,coste%20p%C3%BAblico%20del%20sistema."
     },
-    "programa:pp-social-3": {
+    "programa:pp-social-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 53",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=53",
-      "quote": "LA EDUCACIÓN DE 0-3 SERÁ UNIVERSAL Y GRATUITA y estará cofinanciada por el Estado y las Comunidades Autónomas al 50%",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=53:~:text=LA%20EDUCACI%C3%93N%20DE%200%2D3%20SER%C3%81%20UNIVERSAL%20Y%20GRATUITA,el%20Estado%20y%20las%20Comunidades%20Aut%C3%B3nomas%20al%2050%25"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 35",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35",
+      "quote": "el Estado cotizará por quien deje de trabajar o reduzca su jornada para cuidar a un familiar dependiente",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35:~:text=el%20Estado%20cotizar%C3%A1%20por,a%20un%20familiar%20dependiente"
     },
     "programa:pp-social-5": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 55",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=55",
-      "quote": "PROMOVEREMOS AYUDAS CONTRA LA POBREZA INFANTIL, donde España impulse y coordine un despliegue acelerado de la Garantía Infantil Europea",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=55:~:text=PROMOVEREMOS%20AYUDAS%20CONTRA%20LA,la%20Garant%C3%ADa%20Infantil%20Europea"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 45",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=45",
+      "quote": "Reduciremos drásticamente la pobreza infantil reforzando las ayudas a las familias vulnerables, el apoyo educativo y la protección de los menores en riesgo.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=45:~:text=Reduciremos%20dr%C3%A1sticamente%20la%20pobreza,los%20menores%20en%20riesgo."
     },
-    "programa:psoe-social-2": {
+    "programa:pp-social-9": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 189",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=189",
-      "quote": "Culminaremos la integración de prestaciones no contributivas en torno al IMV.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=189:~:text=Culminaremos%20la%20integraci%C3%B3n%20de,en%20torno%20al%20IMV."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 32",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32",
+      "quote": "Estableceremos criterios de prioridad en el acceso a determinadas ayudas, prestaciones y recursos públicos para procurar la asignación prioritaria a quienes mantengan un arraigo real, duradero y verificable con España.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32:~:text=Estableceremos%20criterios%20de%20prioridad,y%20verificable%20con%20Espa%C3%B1a."
     },
-    "programa:psoe-social-4": {
+    "programa:psoe-social-1": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 183",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=183",
-      "quote": "Garantizamos en colaboración con las CCAA el acceso a la atención temprana para menores de 6 años.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=183:~:text=Garantizamos%20en%20colaboraci%C3%B3n%20con,menores%20de%206%20a%C3%B1os."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 56",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=56",
+      "quote": "Prestación estatal por crianza para todos los hogares con menores de edad, con un diseño fiscal redistributivo y una protección adicional para los hogares de renta baja",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=56:~:text=Prestaci%C3%B3n%20estatal%20por%20crianza,hogares%20de%20renta%20baja"
+    },
+    "programa:psoe-social-3": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 38",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=38",
+      "quote": "Crear pasarelas que automaticen y simplifiquen la concesión del IMV, utilizando datos de renta y patrimonio más recientes.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=38:~:text=Crear%20pasarelas%20que%20automaticen,y%20patrimonio%20m%C3%A1s%20recientes."
     },
     "programa:psoe-social-5": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 182",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=182",
-      "quote": "Consolidar el Ingreso Mínimo Vital y el Complemento de Ayuda a la Infancia –hasta llegar a al menos un millón de niños, niñas y adolescentes",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=182:~:text=Consolidar%20el%20Ingreso%20M%C3%ADnimo,ni%C3%B1os%2C%20ni%C3%B1as%20y%20adolescentes"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 57",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57",
+      "quote": "Asegurar la plena aplicación de la reforma de los sistemas de discapacidad y dependencia (Ley 4/2026), con una programación económica plurianual",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57:~:text=Asegurar%20la%20plena%20aplicaci%C3%B3n,una%20programaci%C3%B3n%20econ%C3%B3mica%20plurianual"
+    },
+    "programa:psoe-social-6": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 57",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57",
+      "quote": "Consolidar el Servicio de Ayuda a Domicilio como servicio público esencial del sistema de dependencia",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=57:~:text=Consolidar%20el%20Servicio%20de,del%20sistema%20de%20dependencia"
     },
     "programa:psoe-social-9": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 173",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=173",
-      "quote": "Extender la prestación por nacimiento y cuidado (antes paternidad y maternidad) hasta las 20 semanas",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=173:~:text=Extender%20la%20prestaci%C3%B3n%20por,hasta%20las%2020%20semanas"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 58",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=58",
+      "quote": "Desplegar el Plan “A Tu Lado” para envejecer en casa, con autonomía y compañía.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=58"
     },
-    "programa:sumar-social-1": {
+    "programa:vox-social-1": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 86",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=86",
-      "quote": "incluir a las personas jóvenes de entre 18 y 23 años como potenciales beneficiarios de la prestación y garantizar que las menores de 30 años puedan acceder al IMV",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=86:~:text=incluir%20a%20las%20personas,puedan%20acceder%20al%20IMV"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 52",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=52",
+      "quote": "Reforzar el presupuesto en dependencia, las ayudas para el cuidado en el hogar, el apoyo a familiares a cargo.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=52:~:text=Reforzar%20el%20presupuesto%20en,a%20familiares%20a%20cargo."
     },
-    "programa:sumar-social-2": {
+    "programa:vox-social-4": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 93",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=93",
-      "quote": "una nueva prestación universal por cada hijo e hija menores de 18 años que será de 200€ al mes",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=93:~:text=una%20nueva%20prestaci%C3%B3n%20universal,de%20200%E2%82%AC%20al%20mes"
-    },
-    "programa:sumar-social-8": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 94",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=94",
-      "quote": "Nos comprometemos a remunerar y ampliar el permiso parental, recientemente creado, a diez semanas hasta los 12 años",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=94:~:text=Nos%20comprometemos%20a%20remunerar,hasta%20los%2012%20a%C3%B1os"
-    },
-    "programa:sumar-social-9": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 94",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=94",
-      "quote": "Vamos a legislar para implementar progresivamente el derecho universal a comedores escolares gratuitos en todos los tramos de la enseñanza obligatoria.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=94:~:text=Vamos%20a%20legislar%20para,de%20la%20ense%C3%B1anza%20obligatoria."
-    },
-    "programa:vox-social-6": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 64",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=64",
-      "quote": "Estableceremos la prioridad nacional en las ayudas sociales y los programas de acceso a la vivienda.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=64:~:text=Estableceremos%20la%20prioridad%20nacional,acceso%20a%20la%20vivienda."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 19",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=19",
+      "quote": "El Ingreso Mínimo Vital atenderá únicamente las nece - sidades de los españoles con menos recursos .",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=19:~:text=El%20Ingreso%20M%C3%ADnimo%20Vital,con%20menos%20recursos%20."
     }
   },
   "intro": {
-    "text": "El tema trata de cómo apoyar a las familias con hijos y de qué condiciones poner al Ingreso Mínimo Vital. En el Congreso, PP y Junts votaron por vincular esa prestación a la búsqueda activa de empleo, y PSOE, Sumar, Podemos, ERC, Bildu y BNG, por mantenerla sin esa exigencia. En el Congreso, PP y Vox apoyaron la gratuidad de la educación infantil de 0 a 3 años, y la mayoría de los demás, fijar ratios máximas por aula en esa etapa. En sus programas de 2023, Vox propone dar prioridad a los ciudadanos españoles en las ayudas y Sumar y Bildu, ampliar beneficiarios y cuantías.",
-    "summary": "Preguntas sobre el apoyo a las familias con hijos, la educación infantil de 0 a 3 años y las condiciones del Ingreso Mínimo Vital."
+    "text": "Este tema reúne cómo apoyar a las familias con hijos, qué condiciones debe tener el Ingreso Mínimo Vital y a qué dedicar los recursos de la dependencia. En el Congreso votaron vincular esa prestación a la búsqueda activa de empleo PP y Junts, frente al rechazo de PSOE, Sumar, Podemos, ERC, Bildu y BNG. En el Congreso, PP y Vox apoyaron la gratuidad de la educación infantil de 0 a 3 años, y PSOE y Sumar, entre otros, fijar ratios máximas por aula. En su programa, Vox propone limitar el Ingreso Mínimo Vital según la nacionalidad o el arraigo, y Podemos, convertirlo en una renta universal.",
+    "summary": "Preguntas sobre ayudas a familias con hijos, el Ingreso Mínimo Vital y la atención a la dependencia, con la postura de cada partido."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "e60ac685ff9c0cad"
+  "updated": "2026-11-22",
+  "hash": "ae278527362b293b"
 }
