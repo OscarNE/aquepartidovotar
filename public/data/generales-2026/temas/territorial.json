@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -987,12 +993,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -1001,91 +1008,321 @@
       ],
       "questions": [
         {
-          "id": "territorial-encaje-cataluna",
+          "id": "territorial-autodeterminacion",
           "level": 20,
-          "prompt": "¿Qué debería hacerse con el encaje de Cataluña en España?",
-          "context": "Los programas de los partidos proponen caminos distintos sobre el nivel de autogobierno de las comunidades autónomas y el modo de decidir el estatus de Cataluña.",
+          "prompt": "¿Debería poder celebrarse en algún territorio de España un referéndum sobre su separación del Estado y, en ese caso, quién debería decidir su convocatoria?",
+          "context": "Los partidos discrepan sobre si cabe una consulta de este tipo y sobre quién tendría la capacidad de convocarla.",
           "answers": [
             {
-              "id": "menos-autogobierno",
-              "label": "Reducir el autogobierno autonómico, devolviendo al Estado competencias como educación, sanidad, seguridad y justicia.",
+              "id": "no-cabe",
+              "label": "No, ningún territorio debería poder celebrar un referéndum sobre separarse de España.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pp-territorial-5"
+                    "programa:pp-territorial-2"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-territorial-2"
-                  ]
+                  "sources": []
                 },
                 "vox": {
                   "effect": 2,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
                     "programa:vox-territorial-1",
-                    "programa:vox-territorial-5"
+                    "programa:vox-territorial-2"
                   ]
                 },
-                "sumar": {
+                "frente-amplio": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-territorial-1",
-                    "programa:sumar-territorial-6"
+                    "programa:frente-amplio-territorial-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-territorial-1"
                   ]
                 },
                 "erc": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-territorial-10",
-                    "programa:erc-territorial-6"
+                    "programa:erc-territorial-1"
                   ]
                 },
                 "junts": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-territorial-5",
-                    "programa:junts-territorial-9"
+                    "programa:junts-territorial-2"
                   ]
                 },
                 "bildu": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-territorial-3",
-                    "programa:bildu-territorial-6"
+                    "programa:bildu-territorial-2"
                   ]
                 },
                 "pnv": {
-                  "effect": -2,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-territorial-2",
-                    "programa:pnv-territorial-3"
+                    "programa:pnv-territorial-3",
+                    "programa:pnv-territorial-9"
                   ]
                 },
                 "bng": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-territorial-3",
-                    "programa:bng-territorial-4",
                     "programa:bng-territorial-5"
                   ]
                 }
               }
             },
             {
-              "id": "marco-actual-reformado",
-              "label": "Mantener el autogobierno autonómico actual, mejorando la financiación y la coordinación entre administraciones.",
+              "id": "ley-estatal",
+              "label": "Sí, si una norma estatal general fija en qué casos y cómo puede convocarse.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-territorial-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-territorial-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "pacto-estado",
+              "label": "Sí, si el Gobierno central y el territorio lo negocian y acuerdan caso a caso.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-2",
+                    "programa:pp-territorial-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-2",
+                    "programa:vox-territorial-6"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-territorial-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-territorial-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-2",
+                    "programa:pnv-territorial-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-1",
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "decide-territorio",
+              "label": "Sí, y el propio territorio debería poder convocarlo sin depender del Estado.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-2"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-territorial-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-2"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-5"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "territorial-financiacion-fiscal",
+          "level": 50,
+          "prompt": "¿Cómo debería organizarse la financiación de las comunidades autónomas: quién recauda los impuestos y cómo se fija lo que cada una aporta y recibe?",
+          "context": "Hoy la mayoría de comunidades comparten un sistema de financiación común. El País Vasco y Navarra recaudan sus propios impuestos y pagan una cantidad al Estado. Las propuestas difieren en si el sistema debe ser el mismo para todas o admitir acuerdos propios con cada territorio.",
+          "answers": [
+            {
+              "id": "sistema-comun",
+              "label": "Un sistema común con las mismas reglas para todas las comunidades, sin acuerdos propios con ninguna.",
               "positions": {
                 "pp": {
                   "effect": 2,
@@ -1096,722 +1333,141 @@
                   ]
                 },
                 "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-territorial-1",
-                    "programa:psoe-territorial-2",
-                    "programa:psoe-territorial-3"
+                    "programa:psoe-territorial-1"
                   ]
                 },
                 "vox": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-4"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-territorial-2",
+                    "programa:frente-amplio-territorial-4"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-territorial-1",
-                    "programa:vox-territorial-10",
-                    "programa:vox-territorial-7"
-                  ]
-                },
-                "sumar": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-territorial-2",
-                    "programa:sumar-territorial-7"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-territorial-3"
+                    "programa:erc-territorial-2",
+                    "programa:erc-territorial-4"
                   ]
                 },
                 "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:junts-territorial-3",
-                    "programa:junts-territorial-5"
+                    "programa:junts-territorial-1"
                   ]
                 },
                 "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:bildu-territorial-3",
-                    "programa:bildu-territorial-5",
-                    "programa:bildu-territorial-6"
+                    "programa:bildu-territorial-4"
                   ]
                 },
                 "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:pnv-territorial-2",
-                    "programa:pnv-territorial-6"
+                    "programa:pnv-territorial-4"
                   ]
                 },
                 "bng": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
+                    "programa:bng-territorial-1",
                     "programa:bng-territorial-2"
                   ]
                 }
               }
             },
             {
-              "id": "nuevo-pacto-votado",
-              "label": "Ampliar el autogobierno con un nuevo pacto con la Generalitat, que se votaría en Cataluña dentro de España.",
+              "id": "recaudacion-propia-pactada",
+              "label": "Un sistema en el que los territorios que lo pidan recauden sus impuestos y pacten con el Estado lo que aportan.",
               "positions": {
                 "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pp-territorial-1"
+                    "programa:pp-territorial-4"
                   ]
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:psoe-territorial-1",
+                    "programa:psoe-territorial-7"
+                  ]
                 },
                 "vox": {
-                  "effect": -2,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
                     "programa:vox-territorial-1",
-                    "programa:vox-territorial-3",
-                    "programa:vox-territorial-7"
+                    "programa:vox-territorial-4"
                   ]
                 },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-territorial-1",
-                    "programa:sumar-territorial-3"
-                  ]
-                },
-                "erc": {
+                "frente-amplio": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-territorial-1",
-                    "programa:erc-territorial-10",
-                    "programa:erc-territorial-6"
+                    "programa:frente-amplio-territorial-3",
+                    "programa:frente-amplio-territorial-4"
                   ]
                 },
-                "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-territorial-2",
-                    "programa:junts-territorial-5",
-                    "programa:junts-territorial-9"
-                  ]
-                },
-                "bildu": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-territorial-1",
-                    "programa:bildu-territorial-2",
-                    "programa:bildu-territorial-6"
-                  ]
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-territorial-1"
-                  ]
-                },
-                "bng": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-territorial-5"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "referendum-independencia",
-              "label": "Acordar con el Estado un referéndum en Cataluña en el que se decida si pasa a ser un Estado independiente.",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-territorial-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-territorial-6",
-                    "programa:vox-territorial-8"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-territorial-3"
-                  ]
-                },
-                "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-territorial-1"
-                  ]
-                },
-                "junts": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-territorial-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-territorial-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-territorial-1",
-                    "programa:bng-territorial-5"
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "id": "territorial-autodeterminacion",
-          "level": 50,
-          "prompt": "¿Qué debería ocurrir con las consultas de autodeterminación en una parte de España?",
-          "context": "Actualmente la Constitución no regula referendos de autodeterminación en una parte del territorio. Los partidos discrepan sobre si debe existir algún cauce legal para votar sobre la relación de un territorio con el Estado y sobre cómo tratar las consultas no autorizadas.",
-          "answers": [
-            {
-              "id": "referendo-pactado",
-              "label": "Se debería permitir un referéndum acordado con el Estado en el que se pueda votar la independencia del territorio",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-territorial-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-territorial-6",
-                    "programa:vox-territorial-7",
-                    "programa:vox-territorial-8"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-territorial-1",
-                    "programa:sumar-territorial-3"
-                  ]
-                },
-                "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-territorial-1"
-                  ]
-                },
-                "junts": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-territorial-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-territorial-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-territorial-1"
-                  ]
-                },
-                "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-territorial-1",
-                    "programa:bng-territorial-5"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "votar-pacto",
-              "label": "Se debería permitir una votación en el territorio solo para ratificar un nuevo acuerdo con el Estado, sin incluir la independencia",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-territorial-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-territorial-6",
-                    "programa:vox-territorial-7"
-                  ]
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-territorial-3"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-territorial-1"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-territorial-1",
-                    "programa:junts-territorial-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-territorial-2"
-                  ]
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-territorial-1",
-                    "programa:pnv-territorial-4"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-territorial-2",
-                    "programa:bng-territorial-5"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "sin-referendo-dialogo",
-              "label": "No se debería permitir ninguna votación de este tipo; los cambios deberían tratarse dentro del marco constitucional actual",
-              "positions": {
-                "pp": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-territorial-1",
-                    "programa:pp-territorial-3"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-territorial-2",
-                    "programa:psoe-territorial-3"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-territorial-6",
-                    "programa:vox-territorial-7"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-territorial-3"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-territorial-1"
-                  ]
-                },
-                "junts": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-territorial-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-territorial-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-territorial-1",
-                    "programa:pnv-territorial-2"
-                  ]
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-territorial-1",
-                    "programa:bng-territorial-5"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "tipificar-consultas",
-              "label": "No se debería permitir ninguna votación de este tipo, y las convocadas sin autorización deberían ser delito en el Código Penal",
-              "positions": {
-                "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-territorial-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-territorial-6"
-                  ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-territorial-3"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-territorial-1",
-                    "programa:erc-territorial-2"
-                  ]
-                },
-                "junts": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-territorial-1",
-                    "programa:junts-territorial-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-territorial-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-territorial-1"
-                  ]
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-territorial-5"
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "id": "territorial-reparto-competencias",
-          "level": 50,
-          "prompt": "¿Qué reparto de competencias debería haber entre el Estado y las comunidades autónomas?",
-          "context": "Competencias como la educación, la sanidad, la seguridad o la justicia pueden gestionarse desde el Estado o desde las comunidades autónomas.",
-          "answers": [
-            {
-              "id": "devolver-estado",
-              "label": "Devolver al Estado competencias como educación, sanidad, seguridad y justicia.",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-territorial-5"
-                  ]
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-territorial-2",
-                    "programa:psoe-territorial-3"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-territorial-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-territorial-1"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-territorial-10",
-                    "programa:erc-territorial-4",
-                    "programa:erc-territorial-6"
-                  ]
-                },
-                "junts": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:junts-territorial-9"
-                  ]
-                },
-                "bildu": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-territorial-3",
-                    "programa:bildu-territorial-6"
-                  ]
-                },
-                "pnv": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-territorial-2"
-                  ]
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-territorial-3",
-                    "programa:bng-territorial-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "delimitar",
-              "label": "Mantener las competencias actuales, delimitándolas mejor para evitar duplicidades.",
-              "positions": {
-                "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-territorial-5"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-territorial-2"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-territorial-1"
-                  ]
-                },
-                "sumar": {
+                "podemos": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
                 "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-territorial-6"
-                  ]
-                },
-                "junts": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-territorial-5",
-                    "programa:junts-territorial-9"
-                  ]
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-territorial-3"
-                  ]
-                },
-                "pnv": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-territorial-3"
-                  ]
-                },
-                "bng": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-territorial-3",
-                    "programa:bng-territorial-6"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "mas-traspasos",
-              "label": "Traspasar más competencias a las comunidades, como policía, transporte o justicia.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-territorial-5"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-territorial-1",
-                    "programa:vox-territorial-5"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-territorial-1",
-                    "programa:sumar-territorial-3"
-                  ]
-                },
-                "erc": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-territorial-10",
-                    "programa:erc-territorial-11",
-                    "programa:erc-territorial-6"
+                    "programa:erc-territorial-2",
+                    "programa:erc-territorial-4"
                   ]
                 },
                 "junts": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:junts-territorial-5",
-                    "programa:junts-territorial-9"
+                    "programa:junts-territorial-1"
                   ]
                 },
                 "bildu": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-territorial-3",
-                    "programa:bildu-territorial-6"
+                    "programa:bildu-territorial-4"
                   ]
                 },
                 "pnv": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pnv-territorial-11",
-                    "programa:pnv-territorial-3",
+                    "programa:pnv-territorial-2",
+                    "programa:pnv-territorial-4",
                     "programa:pnv-territorial-5"
                   ]
                 },
@@ -1819,8 +1475,324 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-territorial-3",
-                    "programa:bng-territorial-4"
+                    "programa:bng-territorial-1",
+                    "programa:bng-territorial-2"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "territorial-lenguas-administracion",
+          "level": 50,
+          "prompt": "¿Qué papel deben tener las lenguas cooficiales en las instituciones del Estado y en el acceso a puestos públicos?",
+          "context": "Se refiere al uso de las lenguas cooficiales en el Congreso, en la Administración General del Estado y en los requisitos lingüísticos para determinados puestos públicos.",
+          "answers": [
+            {
+              "id": "castellano-comun",
+              "label": "El castellano como lengua de los debates del Congreso, sin exigir lenguas cooficiales para acceder a plazas públicas.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-9"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-territorial-5"
+                  ]
+                },
+                "vox": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-territorial-5"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-territorial-4",
+                    "programa:podemos-territorial-5"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-5"
+                  ]
+                },
+                "junts": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-territorial-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-5"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-8"
+                  ]
+                },
+                "bng": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-8"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "uso-territorial",
+              "label": "Uso de las cooficiales en las Cortes y en la atención de la Administración estatal en sus territorios.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-10",
+                    "programa:pp-territorial-9"
+                  ]
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-territorial-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-territorial-1",
+                    "programa:frente-amplio-territorial-5"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-territorial-4",
+                    "programa:podemos-territorial-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-territorial-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-5"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-8"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-8"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "uso-todo-estado",
+              "label": "Uso de cualquier lengua oficial ante todas las administraciones e instituciones del Estado.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-territorial-10",
+                    "programa:pp-territorial-9"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-territorial-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-territorial-1",
+                    "programa:vox-territorial-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-territorial-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-territorial-4",
+                    "programa:podemos-territorial-5"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-territorial-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-territorial-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-territorial-5"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-territorial-8"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-territorial-8"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "uso-y-requisito",
+              "label": "Uso en todas las instituciones del Estado y, además, exigir la lengua propia a jueces y fiscales del territorio.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-territorial-9"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-territorial-5"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-territorial-5"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-territorial-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-territorial-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-territorial-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-territorial-5"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-territorial-8"
                   ]
                 }
               }
@@ -2169,355 +2141,306 @@
         "bng": "yes"
       }
     },
-    "programa:bildu-territorial-1": {
-      "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 14",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14",
-      "quote": "El reconocimiento del derecho a decidir como mecanismo democrático para dicha solución, basada en la voluntad y decisión de la ciudadanía vasca.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14:~:text=El%20reconocimiento%20del%20derecho,de%20la%20ciudadan%C3%ADa%20vasca."
-    },
     "programa:bildu-territorial-2": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 14",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14",
-      "quote": "El respeto tanto del Gobierno español como de sus instituciones a los acuerdos y propuestas políticas que alcancen las fuerzas políticas en los correspondientes parlamentos de Gasteiz e Iruñea",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=14:~:text=El%20respeto%20tanto%20del,de%20Gasteiz%20e%20Iru%C3%B1ea"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 24",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=24",
+      "quote": "El reconocimiento del derecho a decidir del pueblo vasco como mecanismo democrático y legítimo para dicha solución",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=24:~:text=El%20reconocimiento%20del%20derecho,leg%C3%ADtimo%20para%20dicha%20soluci%C3%B3n"
     },
-    "programa:bildu-territorial-3": {
+    "programa:bildu-territorial-4": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 15",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15",
-      "quote": "Exigiremos la transferencia de todas las competencias pendientes contempladas en el Estatuto Vasco y el Amejoramiento Navarro, así como nuevos instrumentos",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=15:~:text=Exigiremos%20la%20transferencia%20de,as%C3%AD%20como%20nuevos%20instrumentos"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 24",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=24",
+      "quote": "acordar un nuevo modelo de negociación y cálculo para el Cupo y la Aportación, que acabe con la actual situación de desigualdad que perjudica los intereses de la sociedad vasca.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=24:~:text=acordar%20un%20nuevo%20modelo,de%20la%20sociedad%20vasca."
     },
     "programa:bildu-territorial-5": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 16",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16",
-      "quote": "trabajaremos para acordar una nueva forma de negociación de estas herramientas, de igual a igual, transparente y justa",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16:~:text=trabajaremos%20para%20acordar%20una,igual%2C%20transparente%20y%20justa"
-    },
-    "programa:bildu-territorial-6": {
-      "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 16",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16",
-      "quote": "defenderemos nuestro autogobierno y todas sus capacidades de cualquier invasión o intento de recentralización de nuestros instrumentos propios.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=16:~:text=defenderemos%20nuestro%20autogobierno%20y,de%20nuestros%20instrumentos%20propios."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 25",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=25",
+      "quote": "Garantizar la atención y uso del euskera en todas las administraciones del estado, asegurando el derecho de la ciudadanía vasca a interactuar y ser atendida en nuestra lengua",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=25:~:text=Garantizar%20la%20atenci%C3%B3n%20y,atendida%20en%20nuestra%20lengua"
     },
     "programa:bng-territorial-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 10",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=10",
-      "quote": "a Galiza poida asumir a soberanía por medio dun proceso constituínte propio na perspectiva de creación dun estado galego soberano, a República da Galiza",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=10:~:text=a%20Galiza%20poida%20asumir,a%20Rep%C3%BAblica%20da%20Galiza"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 8",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=8",
+      "quote": "Un novo modelo de financiamento baseado no concerto económico e na bilateralidade co Estado.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=8:~:text=Un%20novo%20modelo%20de,na%20bilateralidade%20co%20Estado."
     },
     "programa:bng-territorial-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 11",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11",
-      "quote": "Un novo modelo de financiamento baseado no concerto económico e na bilateralidade co Estado.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11:~:text=Un%20novo%20modelo%20de,na%20bilateralidade%20co%20Estado."
-    },
-    "programa:bng-territorial-3": {
-      "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 11",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11",
-      "quote": "traspaso das competencias en materia de seguranza pública, policía xudicial e fiscal, así como garda de tránsito, para o que será despregado o corpo da Policía Galega.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=11:~:text=traspaso%20das%20competencias%20en,corpo%20da%20Polic%C3%ADa%20Galega."
-    },
-    "programa:bng-territorial-4": {
-      "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 12",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=12",
-      "quote": "Traspaso AP-9 (Ferrol-A Coruña-Vigo) e AP53 (Santiago-Lalín) e nacionalización destas infraestruturas",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=12:~:text=Traspaso%20AP%2D9%20%28Ferrol%2DA%20Coru%C3%B1a%2DVigo%29,e%20nacionalizaci%C3%B3n%20destas%20infraestruturas"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 9",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=9",
+      "quote": "capacidade plena de Galiza para implantar unha política fiscal propia, que responda a criterios de xustiza e redistribución social",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=9:~:text=capacidade%20plena%20de%20Galiza,xustiza%20e%20redistribuci%C3%B3n%20social"
     },
     "programa:bng-territorial-5": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 28",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28",
-      "quote": "posibilitaren a convocatoria de referendos vinculantes en asuntos de interese, incluído o dereito de autodeterminación",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28:~:text=posibilitaren%20a%20convocatoria%20de,o%20dereito%20de%20autodeterminaci%C3%B3n"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 32",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=32",
+      "quote": "referendos vinculantes en asuntos de interese, incluído o dereito de autodeterminación",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=32:~:text=referendos%20vinculantes%20en%20asuntos,o%20dereito%20de%20autodeterminaci%C3%B3n"
     },
-    "programa:bng-territorial-6": {
+    "programa:bng-territorial-8": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 30",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=30",
-      "quote": "Supresión das deputacións provinciais, co traspaso de competencias e funcións á Galiza e aos concellos",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=30:~:text=Supresi%C3%B3n%20das%20deputaci%C3%B3ns%20provinciais%2C,Galiza%20e%20aos%20concellos"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 73",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=73",
+      "quote": "Oficialidade plena do galego na Unión Europea.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=73:~:text=Oficialidade%20plena%20do%20galego%20na%20Uni%C3%B3n%20Europea."
     },
     "programa:erc-territorial-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
-      "quote": "Negociar la convocatòria d’un referèndum d’autodeterminació a Catalunya amb acompanyament internacional.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12"
-    },
-    "programa:erc-territorial-10": {
-      "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 111",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=111",
-      "quote": "Traspassar la titularitat, els recursos i la gestió dels aeroports i ports dels Països Catalans a la Generalitat de Catalunya, a la Generalitat Valenciana i al Govern de les Illes Balears.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=111:~:text=Traspassar%20la%20titularitat%2C%20els,de%20les%20Illes%20Balears."
-    },
-    "programa:erc-territorial-11": {
-      "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 91",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=91",
-      "quote": "que superin el Salari Mínim estatal. Cal guanyar sobirania",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=91:~:text=que%20superin%20el%20Salari,estatal.%20Cal%20guanyar%20sobirania"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 8",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=8",
+      "quote": "Negociar la convocatòria d’un referèndum d’autodeterminació a Catalunya amb acompanyament internacional, amb la Unió Europea i el Consell d’Europa com a facilitadors",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=8"
     },
     "programa:erc-territorial-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 16",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=16",
-      "quote": "Impuls d’una llei d’ Amnistia, per acabar amb tota la repressió política contra l’independentisme",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=16"
-    },
-    "programa:erc-territorial-3": {
-      "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 65",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=65",
-      "quote": "Exigir un nou sistema de finançament que acabi amb l’arbitrarietat de l’actual sistema de finançament.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=65"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 12",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=12",
+      "quote": "garantia l’ingrés directe dels impostos i el compliment del principi d’ordinalitat de la despesa per població ajustada, i suposava uns ingressos addicionals de 4.700 MEUR anuals per a Catalunya.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=12"
     },
     "programa:erc-territorial-4": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 24",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=24",
-      "quote": "de les províncies amb el traspàs de la competència i els recursos de l’organització territorial a les autonomies",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=24:~:text=de%20les%20prov%C3%ADncies%20amb,territorial%20a%20les%20autonomies"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 14",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=14",
+      "quote": "Fer efectiu el traspàs de les competències en la recaptació d’impostos estatals a l’Agència Tributària de Catalunya.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=14"
     },
-    "programa:erc-territorial-6": {
+    "programa:erc-territorial-5": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 112",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=112",
-      "quote": "Traspassar de forma integral el servei de Rodalies. Traspassant els recursos econòmics pertinents i transferir la titularitat de la infraestructura ferroviària",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=112:~:text=Traspassar%20de%20forma%20integral,de%20la%20infraestructura%20ferrovi%C3%A0ria"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 9",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=9",
+      "quote": "Aprovar una Llei del plurilingüisme per reforçar els drets lingüístics i garantir una protecció més efectiva de les llengües oficials diferents del castellà.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=9:~:text=Aprovar%20una%20Llei%20del,oficials%20diferents%20del%20castell%C3%A0."
+    },
+    "programa:frente-amplio-territorial-1": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 140",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=140",
+      "quote": "avanzar hacia un modelo de Estado republicano federal y plurinacional, que regule el referéndum",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=140:~:text=avanzar%20hacia%20un%20modelo%20de%20Estado%20republicano%20federal%20y%20plurinacional%2C%20que%20regule%20el%20refer%C3%A9ndum"
+    },
+    "programa:frente-amplio-territorial-2": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 103",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=103",
+      "quote": "Destinaremos al menos un 2,3 % del PIB adicional al sistema de financiación autonómica cada año.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=103:~:text=Destinaremos%20al%20menos%20un,financiaci%C3%B3n%20auton%C3%B3mica%20cada%20a%C3%B1o."
+    },
+    "programa:frente-amplio-territorial-3": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 104",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=104",
+      "quote": "Condonación de deuda autonómica condicionada a la prohibición de efectuar dumping fiscal",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=104:~:text=Condonaci%C3%B3n%20de%20deuda%20auton%C3%B3mica,de%20efectuar%20dumping%20fiscal"
+    },
+    "programa:frente-amplio-territorial-4": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 105",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=105",
+      "quote": "fijaremos por ley un mínimo común de tributación en ambos impuestos en todo el territorio.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=105:~:text=fijaremos%20por%20ley%20un,en%20todo%20el%20territorio."
+    },
+    "programa:frente-amplio-territorial-5": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 32",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=32",
+      "quote": "garantizando la inmersión lingüística en catalán como lengua vehicular en Cataluña.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=32:~:text=garantizando%20la%20inmersi%C3%B3n%20ling%C3%BC%C3%ADstica,lengua%20vehicular%20en%20Catalu%C3%B1a."
     },
     "programa:junts-territorial-1": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 24",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24",
-      "quote": "la resolució del conflicte amb Espanya passa per l’amnistia per a tots els represaliats i represaliades.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24:~:text=la%20resoluci%C3%B3%20del%20conflicte,els%20represaliats%20i%20represaliades."
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 68",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68",
+      "quote": "Desplegar el concert econòmic amb una llei específica fora del règim comú i dotar l’ATC dels recursos per assumir totes les funcions tributàries.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68:~:text=Desplegar%20el%20concert%20econ%C3%B2mic,totes%20les%20funcions%20tribut%C3%A0ries."
     },
     "programa:junts-territorial-2": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 27",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=27",
-      "quote": "han d’arribar a reconèixer el dret d’autodeterminació de Catalunya i la seva voluntat d’esdevenir un estat",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=27"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 13",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=13",
+      "quote": "Garantir el dret de Catalunya a la seva autodeterminació emprant tots els mitjans democràtics necessaris.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=13:~:text=Garantir%20el%20dret%20de,els%20mitjans%20democr%C3%A0tics%20necessaris."
     },
-    "programa:junts-territorial-3": {
+    "programa:junts-territorial-4": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 34",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=34",
-      "quote": "Aplicar el principi d’ordinalitat per tal d’invertir la injusta discriminació que el sistema de finançament atorga a Catalunya",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=34"
-    },
-    "programa:junts-territorial-5": {
-      "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 57",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=57",
-      "quote": "La Generalitat ha de tenir la titularitat de tots els impostos suportats a Catalunya",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=57:~:text=La%20Generalitat%20ha%20de%20tenir%20la%20titularitat%20de%20tots%20els%20impostos%20suportats%20a%20Catalunya"
-    },
-    "programa:junts-territorial-9": {
-      "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 130",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=130",
-      "quote": "perquè Guàrdia Civil i Policia Nacional deixin d’exercir a Catalunya les competències que ara exerceixen, que seran assumides pels cossos de seguretat catalans.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=130:~:text=perqu%C3%A8%20Gu%C3%A0rdia%20Civil%20i,cossos%20de%20seguretat%20catalans."
-    },
-    "programa:pnv-territorial-1": {
-      "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 6",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6",
-      "quote": "EAJ-PNV defenderá el reconocimiento nacional de Euskadi y la bilateralidad en relación con el Estado a través de un ejercicio compartido de la soberanía.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6:~:text=EAJ%2DPNV%20defender%C3%A1%20el%20reconocimiento,compartido%20de%20la%20soberan%C3%ADa."
-    },
-    "programa:pnv-territorial-11": {
-      "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 50",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=50",
-      "quote": "insistiremos en las transferencias a Euskadi del conjunto de infraestructuras de transporte: puertos, aeropuertos y ferrocarriles",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=50:~:text=insistiremos%20en%20las%20transferencias,puertos%2C%20aeropuertos%20y%20ferrocarriles"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 15",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=15",
+      "quote": "Establir el coneixement de la llengua catalana com a requisit obligatori per a jutges, fiscals i lletrats judicials que exerceixin a Catalunya.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=15:~:text=Establir%20el%20coneixement%20de,que%20exerceixin%20a%20Catalunya."
     },
     "programa:pnv-territorial-2": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 6",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6",
-      "quote": "EAJ-PNV se seguirá oponiendo frontalmente a la visión y tentación recentralizadora existente que pueda afectar a Euskadi.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6:~:text=EAJ%2DPNV%20se%20seguir%C3%A1%20oponiendo,pueda%20afectar%20a%20Euskadi."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 39",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39",
+      "quote": "Avanzar hacia un Concierto Político que traslade los principios de pacto y bilateralidad al ámbito institucional.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39:~:text=Avanzar%20hacia%20un%20Concierto,bilateralidad%20al%20%C3%A1mbito%20institucional."
     },
     "programa:pnv-territorial-3": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 5",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=5",
-      "quote": "seguiremos reclamando la/uni00A0transferencia del régimen económico de la Seguridad Social/uni00A0en cumplimiento del vigente Estatuto de Gernika",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=5:~:text=seguiremos%20reclamando%20la%2Funi00A0transferencia%20del,vigente%20Estatuto%20de%20Gernika"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 39",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39",
+      "quote": "Favorecer una nueva relación política entre Euskadi y el Estado basada en el reconocimiento de la realidad nacional vasca, el respeto a la voluntad democrática de la sociedad vasca",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39:~:text=Favorecer%20una%20nueva%20relaci%C3%B3n,de%20la%20sociedad%20vasca"
     },
     "programa:pnv-territorial-4": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 6",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6",
-      "quote": "debiendo reconocerse, para iniciar el camino de su solución, el derecho de su ciudadanía a pronunciarse sobre su situación y, en su caso, incorporación al Territorio Histórico",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=6:~:text=debiendo%20reconocerse%2C%20para%20iniciar,incorporaci%C3%B3n%20al%20Territorio%20Hist%C3%B3rico"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 39",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39",
+      "quote": "Aumentar nuestras capacidades financiero-fiscales promoviendo la modificación de la Ley del Concierto económico y el convenio económico.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39:~:text=Aumentar%20nuestras%20capacidades%20financiero%2Dfiscales,y%20el%20convenio%20econ%C3%B3mico."
     },
     "programa:pnv-territorial-5": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 9",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9",
-      "quote": "la organización judicial culmine en Euskadi en el Tribunal Superior de Justicia del País Vasco",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=9:~:text=la%20organizaci%C3%B3n%20judicial%20culmine,Justicia%20del%20Pa%C3%ADs%20Vasco"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 21",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=21",
+      "quote": "Ampliar la capacidad normativa de las Haciendas Forales en el IVA y los Impuestos Especiales.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=21:~:text=Ampliar%20la%20capacidad%20normativa,y%20los%20Impuestos%20Especiales."
     },
-    "programa:pnv-territorial-6": {
+    "programa:pnv-territorial-8": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 17",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17",
-      "quote": "EAJ-PNV defenderá modifi car la Ley de Estabilidad Presupuestaria y Sostenibilidad Financiera para aplicarla, atendiendo a la situación de partida de las fi nanzas públicas de las CC.AA.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17:~:text=EAJ%2DPNV%20defender%C3%A1%20modifi%20car,p%C3%BAblicas%20de%20las%20CC.AA."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 41",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=41",
+      "quote": "Promover la oficialidad del euskera, el catalán y el gallego en la Unión Europea, garantizando su presencia y utilización efectiva en las instituciones comunitarias.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=41:~:text=Promover%20la%20oficialidad%20del,en%20las%20instituciones%20comunitarias."
     },
-    "programa:pp-territorial-1": {
+    "programa:pnv-territorial-9": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 72",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=72",
-      "quote": "Recuperaremos el delito de sedición en el Có digo Penal, mejorando y actualizando su tipificación, para castigar las formas más graves de deslealtad constitucional.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=72:~:text=Recuperaremos%20el%20delito%20de,graves%20de%20deslealtad%20constitucional."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 38",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=38",
+      "quote": "Apoyar el derecho de la ciudadanía de Trebiño y Villaverde Turtzioz a pronunciarse democráticamente sobre su futuro",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=38:~:text=Apoyar%20el%20derecho%20de,democr%C3%A1ticamente%20sobre%20su%20futuro"
+    },
+    "programa:podemos-territorial-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 128",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=128",
+      "quote": "Esta reforma constitucional permitirá, por primera vez, que la ciudadanía decida de forma separada y directa entre monar - quía y república",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=128:~:text=Esta%20reforma%20constitucional%20permitir%C3%A1%2C,%2D%20qu%C3%ADa%20y%20rep%C3%BAblica"
+    },
+    "programa:podemos-territorial-4": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 85",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=85",
+      "quote": "Garantiza - remos la promoción y enseñanza de las lenguas cooficiales y propias de los distintos pueblos del Estado",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=85:~:text=Garantiza%20%2D%20remos%20la,distintos%20pueblos%20del%20Estado"
+    },
+    "programa:podemos-territorial-5": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 76",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=76",
+      "quote": "Preservar las cuotas de pantalla para las Lenguas Oficiales del Estado y fomentar su uso en la producción audiovisual",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=76:~:text=Preservar%20las%20cuotas%20de,en%20la%20producci%C3%B3n%20audiovisual"
+    },
+    "programa:pp-territorial-10": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 32",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32",
+      "quote": "Aseguraremos que las Administraciones de los territorios con cooficialidad se dirijan a los ciudadanos en la lengua oficial o en la cooficial, a elección del ciudadano.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=32:~:text=Aseguraremos%20que%20las%20Administraciones,a%20elecci%C3%B3n%20del%20ciudadano."
+    },
+    "programa:pp-territorial-2": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 15",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=15",
+      "quote": "Recuperaremos en el Código Penal el delito de sedición, adaptado a la legislación contemporánea, y el de convocatoria de referéndum ilegal.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=15:~:text=Recuperaremos%20en%20el%20C%C3%B3digo,convocatoria%20de%20refer%C3%A9ndum%20ilegal."
     },
     "programa:pp-territorial-3": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 79",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79",
-      "quote": "ACORDAREMOS UNA REFORMA DEL SISTEMA DE FINANCIACIÓN AUTONÓMICA que sustituya al vigente desde hace 15 años y lo negociaremos con todas las Comunidades Autónomas",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79:~:text=ACORDAREMOS%20UNA%20REFORMA%20DEL,todas%20las%20Comunidades%20Aut%C3%B3nomas"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 33",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=33",
+      "quote": "Se aprobará un fondo de nivelación transitorio, financiado con recursos del Estado, que estará vigente hasta el momento en que entre en vigor el nuevo sistema de financiación.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=33:~:text=Se%20aprobar%C3%A1%20un%20fondo,nuevo%20sistema%20de%20financiaci%C3%B3n."
     },
     "programa:pp-territorial-4": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 78",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=78",
-      "quote": "IMPULSAREMOS LA CONTINUIDAD Y FUNCIONAMIENTO DE LA CONFERENCIA DE PRESIDENTES institucionalizándola como cúspide de la cooperación",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=78:~:text=IMPULSAREMOS%20LA%20CONTINUIDAD%20Y,c%C3%BAspide%20de%20la%20cooperaci%C3%B3n"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 33",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=33",
+      "quote": "Ninguna de las Comunidades que actualmente integran el régimen común saldrá de él ni habrá nuevos regímenes singulares negociados bilateralmente",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=33:~:text=Ninguna%20de%20las%20Comunidades,reg%C3%ADmenes%20singulares%20negociados%20bilateralmente"
     },
-    "programa:pp-territorial-5": {
+    "programa:pp-territorial-7": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 79",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79",
-      "quote": "DELIMITAREMOS CON MA YOR PRECISIÓN EL MARCO COMPETENCIAL de cada una de las administraciones, evitando los solapamientos innecesarios",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=79:~:text=DELIMITAREMOS%20CON%20MA%20YOR,evitando%20los%20solapamientos%20innecesarios"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 25",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=25",
+      "quote": "No habrá cesiones en materia de igualdad básica, Hacienda general, Seguridad Social, Defensa y Fuerzas Armadas, política exterior y política migratoria y fronteras",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=25:~:text=No%20habr%C3%A1%20cesiones%20en,pol%C3%ADtica%20migratoria%20y%20fronteras"
+    },
+    "programa:pp-territorial-9": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 37",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=37",
+      "quote": "Propondremos la reforma del Reglamento de la Cámara para que los debates parlamentarios se desarrollen en la lengua común de todos los españoles.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=37:~:text=Propondremos%20la%20reforma%20del,de%20todos%20los%20espa%C3%B1oles."
     },
     "programa:psoe-territorial-1": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 234",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=234",
-      "quote": "Impulsaremos la aprobación en el plazo máximo de un año de un nuevo sistema de financiación autonómica",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=234:~:text=Impulsaremos%20la%20aprobaci%C3%B3n%20en,sistema%20de%20financiaci%C3%B3n%20auton%C3%B3mica"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 60",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=60",
+      "quote": "Impulsaremos el nuevo sistema de financiación autonómica propuesto por el Gobierno de España y aprobado en el Consejo de Política Fiscal y Financiera, que aporta 21.000 millones de euros adicionales",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=60:~:text=Impulsaremos%20el%20nuevo%20sistema,millones%20de%20euros%20adicionales"
     },
-    "programa:psoe-territorial-2": {
+    "programa:psoe-territorial-5": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 231",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231",
-      "quote": "Aprobaremos una Ley de Cohesión Territorial y fomento de la colaboración que permita poner en práctica las lecciones aprendidas durante la pandemia",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231:~:text=Aprobaremos%20una%20Ley%20de,aprendidas%20durante%20la%20pandemia"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 91",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=91",
+      "quote": "Consolidaremos el uso de las lenguas cooficiales en las Cortes Generales y lo extenderemos a la atención de la Administración General del Estado en los territorios donde son oficiales.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=91:~:text=Consolidaremos%20el%20uso%20de,territorios%20donde%20son%20oficiales."
     },
-    "programa:psoe-territorial-3": {
+    "programa:psoe-territorial-7": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 231",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231",
-      "quote": "Reconoceremos a la Conferencia de Presidentes como el máximo órgano de cogobernanza política con el desarrollo del nuevo Reglamento",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=231:~:text=Reconoceremos%20a%20la%20Conferencia,desarrollo%20del%20nuevo%20Reglamento"
-    },
-    "programa:sumar-territorial-1": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 120",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=120",
-      "quote": "España es una realidad plurinacional, un país de países, en el que todas las naciones y comunidades políticas deben desarrollarse en un marco igualitario y solidario.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=120:~:text=Espa%C3%B1a%20es%20una%20realidad,marco%20igualitario%20y%20solidario."
-    },
-    "programa:sumar-territorial-2": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 121",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=121",
-      "quote": "acordando un nuevo modelo que incluya un suelo fiscal para prestar unos servicios públicos de calidad, ya que el actual está caducado desde 2014.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=121:~:text=acordando%20un%20nuevo%20modelo,est%C3%A1%20caducado%20desde%202014."
-    },
-    "programa:sumar-territorial-3": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 122",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=122",
-      "quote": "el nuevo pacto político entre Catalunya y el Estado debe pasar por las urnas.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=122:~:text=el%20nuevo%20pacto%20pol%C3%ADtico,pasar%20por%20las%20urnas."
-    },
-    "programa:sumar-territorial-6": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 16",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=16",
-      "quote": "En el impuesto sobre sucesiones y donaciones se establecerá un mínimo en el conjunto de España que las comunidades autónomas no podrán rebajar.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=16:~:text=En%20el%20impuesto%20sobre,aut%C3%B3nomas%20no%20podr%C3%A1n%20rebajar."
-    },
-    "programa:sumar-territorial-7": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 18",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=18",
-      "quote": "la Conferencia de Presidentes y Presidentas debe ser convocada al menos una vez al año",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=18:~:text=la%20Conferencia%20de%20Presidentes,una%20vez%20al%20a%C3%B1o"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 92",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=92",
+      "quote": "Desarrollaremos plenamente el Régimen Económico y Fiscal de Canarias y su condición de región ultraperiférica, y aprobaremos un plan integral para Ceuta y Melilla",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=92:~:text=Desarrollaremos%20plenamente%20el%20R%C3%A9gimen,para%20Ceuta%20y%20Melilla"
     },
     "programa:vox-territorial-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 8",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8",
-      "quote": "proponemos la devolución inmediata al Estado de las competencias en Educación, Sa - nidad, Seguridad y Justicia.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8:~:text=proponemos%20la%20devoluci%C3%B3n%20inmediata,nidad%2C%20Seguridad%20y%20Justicia."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 28",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=28",
+      "quote": "España es un solo mercado y una sola Nación. Ley de Unidad de Mercado. Lo que es legal en una región de España, lo es en toda España.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=28:~:text=Espa%C3%B1a%20es%20un%20solo,es%20en%20toda%20Espa%C3%B1a."
     },
-    "programa:vox-territorial-10": {
+    "programa:vox-territorial-2": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 78",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78",
-      "quote": "la gestión y recaudación de todos los tributos estatales, cedidos o no, se realizará por la AEAT",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=78:~:text=la%20gesti%C3%B3n%20y%20recaudaci%C3%B3n,realizar%C3%A1%20por%20la%20AEAT"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 56",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=56",
+      "quote": "Ilegalización de los partidos políticos, asociaciones u organizaciones de cualquier tipo que atenten contra la soberanía e inde - pendencia de España, su unidad e integridad territorial.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=56:~:text=Ilegalizaci%C3%B3n%20de%20los%20partidos,unidad%20e%20integridad%20territorial."
     },
-    "programa:vox-territorial-3": {
+    "programa:vox-territorial-4": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 8",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8",
-      "quote": "Suprimiremos todos los privilegios legales y fiscales am - parados en supuestos “derechos históricos” que provocan",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=8"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 20",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=20",
+      "quote": "la igualdad y los derechos de todos los españoles con independencia del lugar de España en el que residan",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=20:~:text=la%20igualdad%20y%20los,en%20el%20que%20residan"
     },
     "programa:vox-territorial-5": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 10",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10",
-      "quote": "Supresión progresiva – mediante reducción de competen - cias y efectivos – de las policías autonómicas e incorpora - ción de sus miembros a los cuerpos nacionales.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 37",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=37",
+      "quote": "Garantizar que el desco - nocimiento de las lenguas regionales no sea en ningún caso impedimento para el acceso por oposición a pla - zas de personal sanitario",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=37:~:text=Garantizar%20que%20el%20desco,zas%20de%20personal%20sanitario"
     },
     "programa:vox-territorial-6": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 16",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16",
-      "quote": "Reintroduciremos los delitos de referéndum ilegal, sedi - ción, traición y malversación de caudales públicos",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16:~:text=Reintroduciremos%20los%20delitos%20de,malversaci%C3%B3n%20de%20caudales%20p%C3%BAblicos"
-    },
-    "programa:vox-territorial-7": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 16",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16",
-      "quote": "Suspenderemos inmediatamente la autonomía de aque - llas comunidades cuyos gobiernos utilicen recursos e ins - trumentos del autogobierno regional para atentar contra la unidad de España.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16:~:text=Suspenderemos%20inmediatamente%20la%20autonom%C3%ADa,la%20unidad%20de%20Espa%C3%B1a."
-    },
-    "programa:vox-territorial-8": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 16",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16",
-      "quote": "Fin de las subvenciones públicas e ilegalización de los par - tidos, asociaciones u ONGs que persigan la destrucción de la unidad territorial",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=16:~:text=Fin%20de%20las%20subvenciones,de%20la%20unidad%20territorial"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 43",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=43",
+      "quote": "garantizar que las selecciones nacionales representen a España en las competiciones internacionales, reforzando la Uni - dad Nacional frente a las cesiones al separatismo.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=43:~:text=garantizar%20que%20las%20selecciones,las%20cesiones%20al%20separatismo."
     }
   },
   "intro": {
-    "text": "El tema reúne el reparto de competencias entre el Estado y las comunidades, cómo decide el Estado sus inversiones territoriales, la ley de amnistía y el encaje de Cataluña, incluidas las consultas de autodeterminación. En el Congreso, PSOE, Sumar, Podemos, ERC, Junts, Bildu, PNV y BNG votaron a favor de la amnistía, y PP y Vox, en contra; Vox también rechazó traspasar nuevas competencias a las comunidades que las pidan. En sus programas de 2023, ERC, Bildu y BNG proponen un referéndum acordado sobre la independencia, Sumar una votación solo para ratificar un nuevo acuerdo, y PP y Vox, tipificar como delito las consultas no autorizadas.",
-    "summary": "Preguntas sobre el modelo territorial: competencias autonómicas, inversiones del Estado, ley de amnistía, encaje de Cataluña y referendos."
+    "text": "Se decide cómo se reparten competencias e inversiones entre el Estado y las comunidades autónomas, qué hacer con la ley de amnistía, cómo se financian las comunidades, si cabe un referéndum de separación y qué uso tienen las lenguas cooficiales en las instituciones. En el Congreso, PSOE, Sumar, Junts y PNV votaron a favor de la amnistía, y PP y Vox, en contra. En su programa, ERC, Junts, Bildu, PNV y BNG proponen que los territorios que lo pidan recauden sus impuestos y pacten lo que aportan, mientras el PP defiende un sistema común con las mismas reglas para todas.",
+    "summary": "Preguntas sobre el modelo territorial: competencias, inversiones, amnistía, financiación autonómica, referéndum y lenguas cooficiales."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "3c53089d6fe40a97"
+  "updated": "2026-11-22",
+  "hash": "f4f5695b736c30b0"
 }

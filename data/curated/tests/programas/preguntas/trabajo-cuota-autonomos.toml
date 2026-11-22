@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP propone cuota cero el primer año (y el segundo con ingresos bajos) y Junts cuota cero a jóvenes hasta 35 años durante tres años: la cuota depende de la antigüedad. Vox, Frente Amplio y ERC proponen cuota cero o reducida por debajo del SMI y cuota progresiva por tramos de ingresos por encima. Podemos propone un porcentaje progresivo del beneficio.
+
+id = "trabajo-cuota-autonomos"
+tema = "trabajo"
+texto = "¿Cómo debería calcularse la cuota a la Seguridad Social de los autónomos?"
+contexto = "Las propuestas de los partidos difieren en si la cuota debe depender de cuánto tiempo lleva activo el autónomo, de cuánto ingresa por escalones o de un porcentaje de lo que gana. Cada opción cambia lo que paga cada autónomo y lo que recauda la Seguridad Social."
+propuestas = ["pp-trabajo-1", "junts-trabajo-3", "vox-trabajo-1", "frente-amplio-trabajo-9", "erc-trabajo-5", "podemos-trabajo-7"]
+
+[[respuestas]]
+id = "exencion-inicio"
+texto = "Los autónomos nuevos, o los jóvenes, no pagan cuota durante los primeros años de actividad, sea cual sea lo que ganen."
+
+[[respuestas]]
+id = "cero-bajo-minimo-escalones"
+texto = "No pagan cuota quienes ganan menos que el salario mínimo anual. Por encima de esa cifra pagan una cuota fija que sube por escalones de ingresos."
+
+[[respuestas]]
+id = "porcentaje-beneficio"
+texto = "Pagan un porcentaje de su beneficio real, que sube a medida que ganan más, sin escalones fijos de ingresos."

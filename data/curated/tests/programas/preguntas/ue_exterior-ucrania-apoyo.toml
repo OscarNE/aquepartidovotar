@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Junts proponen mantener el apoyo militar, económico y humanitario y las sanciones a Rusia; ERC y Frente Amplio combinan la solidaridad o ayuda a Ucrania con la vía diplomática y la negociación; Podemos propone alto el fuego y mediación, y el BNG pide cesar el envío de armas y una salida negociada.
+
+id = "ue_exterior-ucrania-apoyo"
+tema = "ue_exterior"
+texto = "¿Qué posición debería adoptar España ante la guerra de Ucrania?"
+contexto = "España participa en la respuesta internacional a la guerra en Ucrania. Los programas difieren en el tipo de ayuda que debe darse y en el papel que debe tener la negociación."
+propuestas = ["pp-ue_exterior-2", "junts-ue_exterior-2", "erc-ue_exterior-3", "frente-amplio-ue_exterior-9", "podemos-ue_exterior-7", "bng-ue_exterior-2"]
+
+[[respuestas]]
+id = "apoyo-militar-sanciones"
+texto = "Mantener el apoyo militar, económico y político a Ucrania y las sanciones a Rusia."
+
+[[respuestas]]
+id = "ayuda-con-diplomacia"
+texto = "Mantener la ayuda a Ucrania, sobre todo la europea, y dar a la negociación un papel central."
+
+[[respuestas]]
+id = "alto-fuego-sin-armas"
+texto = "Impulsar un alto el fuego y una mediación internacional, y dejar de enviar armas."

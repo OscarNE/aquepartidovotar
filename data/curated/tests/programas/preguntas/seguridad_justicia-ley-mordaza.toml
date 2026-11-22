@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Frente Amplio, Podemos, Bildu, BNG y Junts plantean derogar la ley (Podemos y Frente Amplio con una nueva regulación garantista); el PSOE propone sustituirla por una ley nueva con cámaras corporales y régimen sancionador preciso; el PNV, reformar la norma eliminando restricciones desproporcionadas; el PP no propone cambiarla y plantea endurecer el delito de desórdenes públicos.
+
+id = "seguridad_justicia-ley-mordaza"
+tema = "seguridad_justicia"
+texto = "¿Qué debería hacerse con la Ley Orgánica 4/2015 de protección de la seguridad ciudadana?"
+contexto = "Esta ley regula las manifestaciones, las identificaciones policiales y las sanciones administrativas por conductas en la vía pública. Los partidos plantean posturas distintas sobre ella."
+propuestas = ["frente-amplio-seguridad_justicia-1", "podemos-seguridad_justicia-1", "bildu-seguridad_justicia-1", "bng-seguridad_justicia-1", "junts-seguridad_justicia-6", "psoe-seguridad_justicia-1", "pnv-seguridad_justicia-6", "pp-seguridad_justicia-3"]
+
+[[respuestas]]
+id = "derogar"
+texto = "Derogarla y no sustituirla por una norma equivalente."
+
+[[respuestas]]
+id = "sustituir"
+texto = "Derogarla y aprobar en su lugar una ley nueva."
+
+[[respuestas]]
+id = "reformar"
+texto = "Conservarla y modificar solo algunos de sus artículos."
+
+[[respuestas]]
+id = "endurecer"
+texto = "No modificarla y endurecer las penas por disturbios violentos."

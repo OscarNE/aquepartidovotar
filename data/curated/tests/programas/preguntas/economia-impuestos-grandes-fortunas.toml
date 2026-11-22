@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Frente Amplio, Podemos, ERC y BNG proponen impuestos permanentes sobre grandes fortunas. El PSOE solo sube la tributación de las rentas del capital superiores a 300.000 €, sin proponer un impuesto al patrimonio. Junts (eliminar el impuesto de sucesiones y donaciones) y Vox (bajar el IRPF) proponen reducir impuestos en lugar de aumentar la tributación de la riqueza.
+
+id = "economia-impuestos-grandes-fortunas"
+tema = "economia"
+texto = "¿Cómo debería tributar la riqueza más alta en España?"
+contexto = "La riqueza elevada puede gravarse mediante impuestos sobre el patrimonio, sobre las rentas del capital o sobre las herencias, o mediante rebajas generales de impuestos. Los partidos defienden enfoques distintos."
+propuestas = ["frente-amplio-economia-2", "podemos-economia-7", "erc-economia-1", "bng-economia-5", "psoe-economia-1", "junts-economia-3", "vox-economia-1"]
+
+[[respuestas]]
+id = "impuesto-permanente-fortunas"
+texto = "Con un impuesto estatal permanente sobre los grandes patrimonios."
+
+[[respuestas]]
+id = "mas-rentas-capital"
+texto = "Con tipos más altos sobre las rentas del capital elevadas, sin impuesto al patrimonio."
+
+[[respuestas]]
+id = "no-subir-reducir"
+texto = "Sin aumentar su tributación, y con una bajada general de impuestos."

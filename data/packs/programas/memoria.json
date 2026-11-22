@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Memoria democrática, franquismo, víctimas",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Memoria histórica",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,356 +28,468 @@
  ],
  "propuestas": [
   {
-   "cita": "IMPULSAREMOS, DEROGANDO LA MAL LLAMADA LEY DE MEMORIA DEMOCRÁ TICA, una nueva norma consensuada que refuerce los principios democráticos y la reconciliación nacional",
-   "eleccion": "generales-2023",
+   "cita": "Derogaremos la mal llamada «ley de memoria democrática», corredactada por Bildu",
+   "eleccion": "generales-2026",
    "id": "pp-memoria-1",
-   "pagina": 72,
+   "pagina": 37,
    "partido": "pp",
-   "resumen": "Derogar la Ley de Memoria Democrática y sustituirla por una norma consensuada de reconciliación"
+   "resumen": "Derogar la Ley de Memoria Democrática y sustituirla por una ley de concordia que proteja la investigación histórica y mantenga la búsqueda de desaparecidos."
   },
   {
-   "cita": "UTILIZAREMOS TODOS LOS MEDIOS que pone a disposición de la Justicia el Estado de Derecho para investigar los 379 crímenes de ETA aún sin resolver.",
-   "eleccion": "generales-2023",
+   "cita": "no habrá tercer grado ni libertad condicional para los condenados por terrorismo sin arrepentimiento veraz y sin una colaboración efectiva y verificable con la Justicia",
+   "eleccion": "generales-2026",
    "id": "pp-memoria-2",
-   "pagina": 80,
+   "pagina": 37,
    "partido": "pp",
-   "resumen": "Investigar con todos los medios los 379 crímenes de ETA sin resolver"
+   "resumen": "Hacer efectiva la prohibición de homenajes a terroristas y condicionar beneficios penitenciarios a la colaboración con la Justicia."
   },
   {
-   "cita": "GARANTIZAREMOS LA IMPRESCRIPTIBILIDAD DE LOS DELITOS DE TERRORISMO Y MODIFICAREMOS EL DELITO DE HOMENAJE y exaltación de los terroristas o sus organizaciones",
-   "eleccion": "generales-2023",
+   "cita": "La memoria de las víctimas de ETA incluirá la verdad sobre los crímenes sin resolver que el Estado se compromete a esclarecer y a publicar cada año.",
+   "eleccion": "generales-2026",
    "id": "pp-memoria-3",
-   "pagina": 80,
+   "pagina": 37,
    "partido": "pp",
-   "resumen": "Imprescriptibilidad de los delitos de terrorismo y modificar el delito de homenaje para evitar la humillación a las víctimas"
+   "resumen": "Esclarecer y publicar cada año los crímenes sin resolver de ETA, con las víctimas del terrorismo en lugar central."
   },
   {
-   "cita": "protegeremos los derechos de las víctimas de delitos de terrorismo, estableciendo los mecanismos de investigación adecuados para determinar la autoría no esclarecida; aprobaremos el Estatuto de la Persona Desaparecida.",
-   "eleccion": "generales-2023",
+   "cita": "Los currículos de Historia se elaborarán con las Reales Academias y las sociedades científicas, y no con el Gobierno de turno.",
+   "eleccion": "generales-2026",
    "id": "pp-memoria-4",
-   "pagina": 76,
+   "pagina": 38,
    "partido": "pp",
-   "resumen": "Aprobar el Estatuto de la Persona Desaparecida y proteger a las víctimas del terrorismo"
+   "resumen": "Currículos de Historia elaborados con Reales Academias y sociedades científicas, incluyendo la Transición y el daño del terrorismo."
   },
   {
-   "cita": "Desarrollaremos en su integridad la Ley de Memoria Democrática , completando las actuaciones del Plan de Exhumaciones",
-   "eleccion": "generales-2023",
+   "cita": "Completar el Plan de Exhumaciones , finalizar el Censo de las Víctimas de la Guerra y la Dictadura y ampliar las medidas de reconocimiento y reparación.",
+   "eleccion": "generales-2026",
    "id": "psoe-memoria-1",
-   "pagina": 252,
+   "pagina": 98,
    "partido": "psoe",
-   "resumen": "Desarrollar íntegramente la Ley de Memoria Democrática: exhumar todas las fosas localizadas, banco de ADN y registro de víctimas"
+   "resumen": "Completar el Plan de Exhumaciones y el Censo de Víctimas de la Guerra y la Dictadura"
   },
   {
-   "cita": "impulsando la extinción de las fundaciones y la ilegalización de las asociaciones entre cuyos fines se encuentre la apología del franquismo",
-   "eleccion": "generales-2023",
+   "cita": "Culminar la resignificación del Valle de Cuelgamuros , mediante la puesta en marcha de su Centro de Interpretación.",
+   "eleccion": "generales-2026",
    "id": "psoe-memoria-2",
-   "pagina": 253,
+   "pagina": 98,
    "partido": "psoe",
-   "resumen": "Retirar símbolos franquistas y ilegalizar asociaciones y fundaciones que hagan apología del franquismo"
+   "resumen": "Culminar la resignificación de Cuelgamuros con su Centro de Interpretación"
   },
   {
-   "cita": "Culminaremos la resignificación del Valle de Cuelgamuros como Lugar de Memoria Democrática y procederemos a la creación de un centro de interpretación.",
-   "eleccion": "generales-2023",
+   "cita": "Ampliar la red de Lugares de Memoria Democrática, retirar simbología franquista y avanzar en la eliminación de entidades que hagan apología de la dictadura.",
+   "eleccion": "generales-2026",
    "id": "psoe-memoria-3",
-   "pagina": 253,
+   "pagina": 98,
    "partido": "psoe",
-   "resumen": "Culminar la resignificación del Valle de Cuelgamuros y crear un centro de interpretación"
+   "resumen": "Ampliar Lugares de Memoria, retirar simbología franquista y eliminar entidades que hagan apología de la dictadura"
   },
   {
-   "cita": "Impulsaremos la creación de un gran Centro de la Memoria Democrática, con la finalidad de salvaguardar la dignidad de las víctimas",
-   "eleccion": "generales-2023",
+   "cita": "Impulsar la Memoria Democrática en la educación, la investigación y la divulgación, culminando el Centro de la Memoria Democrática y ampliando la red de cátedras universitarias.",
+   "eleccion": "generales-2026",
    "id": "psoe-memoria-4",
-   "pagina": 253,
+   "pagina": 98,
    "partido": "psoe",
-   "resumen": "Crear un gran Centro de la Memoria Democrática"
+   "resumen": "Impulsar la memoria democrática en educación e investigación y culminar el Centro de la Memoria Democrática"
   },
   {
-   "cita": "Continuaremos y extenderemos las acciones de reconocimiento del exilio republicano español",
-   "eleccion": "generales-2023",
+   "cita": "Promover el estudio y la conmemoración de las elecciones de 1977 y la Constitución de 1978 con motivo de su 50 aniversario.",
+   "eleccion": "generales-2026",
    "id": "psoe-memoria-5",
-   "pagina": 253,
+   "pagina": 98,
    "partido": "psoe",
-   "resumen": "Reconocer el exilio republicano y a las víctimas en campos nazis"
+   "resumen": "Conmemorar las elecciones de 1977 y la Constitución de 1978 en su 50 aniversario"
   },
   {
-   "cita": "Crearemos la comisión de trabajo sobre la Memoria y la reconciliación con el Pueblo Gitano en Esp aña",
-   "eleccion": "generales-2023",
-   "id": "psoe-memoria-6",
-   "pagina": 219,
-   "partido": "psoe",
-   "resumen": "Crear comisión sobre memoria y reconciliación con el Pueblo Gitano"
-  },
-  {
-   "cita": "Derogación de toda legislación de “memoria histórica” o “democrática”.",
-   "eleccion": "generales-2023",
+   "cita": "Superación de las divisivas leyes ideológicas que en - frentan a los españoles , tales como la de Memoria De - mocrática, que dañan la convivencia",
+   "eleccion": "generales-2026",
    "id": "vox-memoria-1",
-   "pagina": 158,
+   "pagina": 30,
    "partido": "vox",
-   "resumen": "Derogar toda la legislación de memoria histórica o democrática"
+   "resumen": "Superar las leyes ideológicas como la de Memoria Democrática, que según el programa dividen a los españoles"
   },
   {
-   "cita": "Aprobación de una Ley de Concordia que fomente el",
-   "eleccion": "generales-2023",
+   "cita": "Promover la investigación de todos los crímenes de ETA aún no re - sueltos e impulsar la consideración de todos y cada uno de los delitos cometidos por la organización terrorista ETA como crímenes de lesa humanidad",
+   "eleccion": "generales-2026",
    "id": "vox-memoria-2",
-   "pagina": 158,
+   "pagina": 57,
    "partido": "vox",
-   "resumen": "Aprobar una Ley de Concordia"
+   "resumen": "Investigar los crímenes de ETA aún no resueltos y declararlos de lesa humanidad para que no prescriban"
   },
   {
-   "cita": "como la de Memoria Democrática y la de Delitos de Odio y Discriminación",
-   "eleccion": "generales-2023",
+   "cita": "Fin de los privi - legios penitenciarios de los condenados por terrorismo.",
+   "eleccion": "generales-2026",
    "id": "vox-memoria-3",
-   "pagina": 128,
+   "pagina": 57,
    "partido": "vox",
-   "resumen": "Suprimir las Fiscalías de Memoria Democrática y de Delitos de Odio"
+   "resumen": "Fin de los privilegios penitenciarios de los condenados por terrorismo"
   },
   {
-   "cita": "Ley de memoria, dignidad y justicia para las víctimas del terrorismo",
-   "eleccion": "generales-2023",
-   "id": "vox-memoria-4",
-   "pagina": 175,
-   "partido": "vox",
-   "resumen": "Ley de memoria, dignidad y justicia para las víctimas del terrorismo"
+   "cita": "Desarrollo reglamentario de la Ley de Memoria Democrática que recoja el dere - cho a la reparación de todas las víctimas de la dictadura franquista",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-memoria-1",
+   "pagina": 146,
+   "partido": "frente-amplio",
+   "resumen": "Desarrollo reglamentario de la Ley de Memoria Democrática con reparación integral como derecho subjetivo."
   },
   {
-   "cita": "cerraremos todos los chiringuitos públicos ideológicos regados con dinero público como los chiringuitos LGTB, de memoria histórica",
-   "eleccion": "generales-2023",
-   "id": "vox-memoria-5",
-   "pagina": 83,
-   "partido": "vox",
-   "resumen": "Cerrar organismos de memoria histórica financiados con dinero público"
+   "cita": "Continuaremos con el proceso judicial iniciado para el cierre de la Fundación Francisco Franco, Fundación Primo de Rivera, Fun - dación Blas Piñar y la Fundación Privada Ramón Serrano Suñer.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-memoria-2",
+   "pagina": 146,
+   "partido": "frente-amplio",
+   "resumen": "Continuar el proceso judicial para cerrar las fundaciones franquistas."
   },
   {
-   "cita": "Abordaremos de forma urgente el desarrollo reglamentario de la Ley de Memoria Democrática de 2022",
-   "eleccion": "generales-2023",
-   "id": "sumar-memoria-1",
-   "pagina": 134,
-   "partido": "sumar",
-   "resumen": "Desarrollo reglamentario urgente de la Ley de Memoria Democrática: censo de víctimas, banco de ADN, reforma de la Ley de Secretos Oficiales y revocación de condecoraciones franquistas"
+   "cita": "Resignificación democrática de Cuelgamuros: Impulsaremos la desacralización del conjunto monumental y su transformación en un espacio público de memoria democrática.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-memoria-3",
+   "pagina": 147,
+   "partido": "frente-amplio",
+   "resumen": "Resignificar Cuelgamuros como espacio público de memoria democrática."
   },
   {
-   "cita": "Aumentaremos progresivamente la dotación presupuestaria anual prevista para las tareas de localización, exhumación e identificación de las personas desaparecidas",
-   "eleccion": "generales-2023",
-   "id": "sumar-memoria-2",
-   "pagina": 134,
-   "partido": "sumar",
-   "resumen": "Aumentar la dotación presupuestaria para localizar, exhumar e identificar a las personas desaparecidas en la guerra y la dictadura"
+   "cita": "garantizaremos la creación de un Centro de Memoria de la Cárcel de Carabanchel en los terrenos de la antigua prisión",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-memoria-4",
+   "pagina": 147,
+   "partido": "frente-amplio",
+   "resumen": "Crear un Centro de Memoria en la antigua cárcel de Carabanchel."
   },
   {
-   "cita": "Resignificación profunda del Valle de Cuelgamuros como lugar de reinterpretación crítica de la guerra y la dictadura.",
-   "eleccion": "generales-2023",
-   "id": "sumar-memoria-3",
+   "cita": "Aprobaremos una Ley sobre Bebés Robados. Impulsaremos la aprobación de una ley específica que recoja las reivindicaciones de las asociaciones de víctimas",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-memoria-5",
+   "pagina": 147,
+   "partido": "frente-amplio",
+   "resumen": "Aprobar una Ley sobre Bebés Robados."
+  },
+  {
+   "cita": "Desarrollaremos las recomendaciones de la comisión técnica prevista en la Ley de Memoria Democrática para reconocer y reparar las vulneraciones de derechos humanos cometidas entre 1978 y 1983",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-memoria-6",
+   "pagina": 146,
+   "partido": "frente-amplio",
+   "resumen": "Reparar a las víctimas de la Transición (1978-1983)."
+  },
+  {
+   "cita": "Seguiremos con el proceso de devoluciones de los bienes incautados por la República y no devueltos por el franquismo a sus legítimos dueños.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-memoria-7",
+   "pagina": 37,
+   "partido": "frente-amplio",
+   "resumen": "Devolver bienes incautados por la República y no devueltos por el franquismo."
+  },
+  {
+   "cita": "Desarrollaremos de forma inmediata todos los aspectos pendientes de aplicación de la Ley de Memoria Democrática",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-1",
+   "pagina": 137,
+   "partido": "podemos",
+   "resumen": "Cumplimiento efectivo de la Ley de Memoria Democrática: exhumaciones, Banco de ADN, nulidad de sentencias franquistas y retirada de símbolos"
+  },
+  {
+   "cita": "Reformaremos la Ley de Amnistía de 1977 para que deje de ser un obstáculo para la investigación y el enjuiciamiento de los crímenes internacionales",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-2",
    "pagina": 135,
-   "partido": "sumar",
-   "resumen": "Resignificar el Valle de Cuelgamuros con un centro de interpretación y continuar las exhumaciones"
+   "partido": "podemos",
+   "resumen": "Reformar la Ley de Amnistía de 1977 para poder investigar los crímenes de la dictadura y la Transición"
   },
   {
-   "cita": "Impulsaremos una ley de «bebés robados» que garantice verdad, justicia y reparación para todas las víctimas y familias.",
-   "eleccion": "generales-2023",
-   "id": "sumar-memoria-4",
+   "cita": "Crearemos una Oficina Estatal de Atención a las Víctimas de la Transición, que proporcione asistencia jurídica, psicológica y administrativa a las víctimas y sus familiares",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-3",
    "pagina": 135,
-   "partido": "sumar",
-   "resumen": "Aprobar una ley de «bebés robados» que garantice verdad, justicia y reparación"
+   "partido": "podemos",
+   "resumen": "Crear una Oficina Estatal de Atención a las Víctimas de la Transición"
   },
   {
-   "cita": "Apoyaremos el reconocimiento y la reparación de la represión sufrida por las mujeres durante el franquismo",
-   "eleccion": "generales-2023",
-   "id": "sumar-memoria-5",
-   "pagina": 134,
-   "partido": "sumar",
-   "resumen": "Reconocer y reparar la represión sufrida por mujeres y personas LGTBI+ durante el franquismo, con comisiones de estudio"
-  },
-  {
-   "cita": "Impulsaremos la formación en materia de memoria democrática, en todos los niveles del sistema educativo",
-   "eleccion": "generales-2023",
-   "id": "sumar-memoria-6",
+   "cita": "la creación de una fiscalía especializada y de un banco estatal de ADN gratuito que facilite la búsqueda y la recuperación de la identidad de las personas afectadas.",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-4",
    "pagina": 135,
-   "partido": "sumar",
-   "resumen": "Incluir la memoria democrática y la represión franquista en el currículo y libros de texto"
+   "partido": "podemos",
+   "resumen": "Ley de bebés robados con fiscalía especializada y banco estatal de ADN gratuito"
   },
   {
-   "cita": "Avanzaremos en la creación del Inventario Estatal de Lugares de Memoria Democrática, en coordinación con las comunidades autónomas",
-   "eleccion": "generales-2023",
-   "id": "sumar-memoria-7",
-   "pagina": 135,
-   "partido": "sumar",
-   "resumen": "Crear el Inventario Estatal de Lugares de Memoria Democrática y desarrollar centros de interpretación (Carabanchel, Vía Laietana, Castuera)"
+   "cita": "Ley de Verdad, Justicia y Reparación para las víctimas del Patronato de Protección a la Mujer.",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-5",
+   "pagina": 136,
+   "partido": "podemos",
+   "resumen": "Ley de verdad, justicia y reparación para las víctimas del Patronato de Protección a la Mujer"
   },
   {
-   "cita": "Derogació de la llei d’amnistia de 15 d’octubre de 1977 i de la Llei orgànica 1/2014 de modificació de la Llei orgànica 6/1985 del Poder Judicial",
-   "eleccion": "generales-2023",
-   "id": "erc-memoria-1",
-   "pagina": 34,
-   "partido": "erc",
-   "resumen": "Derogar la ley de amnistía de 1977 y la reforma de la justicia universal de 2014"
-  },
-  {
-   "cita": "Garantir el compliment de la Llei de Memòria Democràtica encara que no sigui la que nosaltres hauríem volgut.",
-   "eleccion": "generales-2023",
-   "id": "erc-memoria-2",
-   "pagina": 34,
-   "partido": "erc",
-   "resumen": "Garantizar el cumplimiento de la Ley de Memoria Democrática"
-  },
-  {
-   "cita": "Acomplir l’anul·lació de les condemnes imposades per consells de guerra sumaríssims franquistes",
-   "eleccion": "generales-2023",
-   "id": "erc-memoria-3",
-   "pagina": 34,
-   "partido": "erc",
-   "resumen": "Anular las condenas de los consejos de guerra franquistas"
-  },
-  {
-   "cita": "Reclamar els drets a la veritat i a la reparació dels nadons robats, amb el suport econòmic escaient.",
-   "eleccion": "generales-2023",
-   "id": "erc-memoria-4",
-   "pagina": 34,
-   "partido": "erc",
-   "resumen": "Reclamar verdad y reparación para los bebés robados"
-  },
-  {
-   "cita": "Promoure una política activa d’exhumació de víctimes desaparegudes, identificació de cossos i recerca de noves possibles fosses",
-   "eleccion": "generales-2023",
-   "id": "erc-memoria-5",
-   "pagina": 35,
-   "partido": "erc",
-   "resumen": "Promover exhumaciones, identificación de cuerpos y búsqueda de fosas"
-  },
-  {
-   "cita": "Transferència a la Generalitat de la Comissaria de la Via Laietana i de la resta d’espais que tenen un significat en la memòria repressiva del règim.",
-   "eleccion": "generales-2023",
-   "id": "erc-memoria-6",
-   "pagina": 35,
-   "partido": "erc",
-   "resumen": "Transferir a la Generalitat la comisaría de Via Laietana y otros espacios de memoria represiva"
-  },
-  {
-   "cita": "Derogació de totes les lleis franquistes.",
-   "eleccion": "generales-2023",
-   "id": "erc-memoria-7",
-   "pagina": 21,
-   "partido": "erc",
-   "resumen": "Derogar todas las leyes franquistas"
-  },
-  {
-   "cita": "la cessió a la Generalitat de Catalunya l’edifici de la Comissaria de la Policia Nacional de Via Laietana (Barcelona) per ubicar -hi la seu del Memorial Democràtic",
-   "eleccion": "generales-2023",
-   "id": "junts-memoria-1",
-   "pagina": 127,
-   "partido": "junts",
-   "resumen": "Cesión a la Generalitat de la comisaría de Via Laietana para sede del Memorial Democràtic sobre la represión franquista"
-  },
-  {
-   "cita": "Cal posar en evidència aquesta mancança d’origen del règim polític-constitucional espanyol homologant la llei de memòria espanyola amb lleis d’altres països",
-   "eleccion": "generales-2023",
-   "id": "junts-memoria-2",
-   "pagina": 23,
-   "partido": "junts",
-   "resumen": "Homologar la ley de memoria española con las de países con pasado dictatorial, denunciando que mantiene la impunidad de los crímenes franquistas"
-  },
-  {
-   "cita": "Segueix vigent la llei de secrets oficials franquista. Cal exigir una nova legislació que doni transparència a la corrupció i als crims d’Estat",
-   "eleccion": "generales-2023",
-   "id": "junts-memoria-3",
-   "pagina": 23,
-   "partido": "junts",
-   "resumen": "Exigir una nueva legislación de secretos oficiales que dé transparencia a la corrupción y los crímenes de Estado"
-  },
-  {
-   "cita": "Recuperació del patrimoni espoliat per l’Estat: Ateneus, Fons de la Generalitat a l’Arxiu de la Corona d’Aragó, Papers de Salamanca, Arxiu d’Àvila.",
-   "eleccion": "generales-2023",
-   "id": "junts-memoria-4",
+   "cita": "incluyendo la transformación del Valle de Cuelgamuros, la creación de espacios de memoria y homenaje en antiguos centros de represión",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-6",
    "pagina": 138,
+   "partido": "podemos",
+   "resumen": "Transformar el Valle de Cuelgamuros y eliminar símbolos franquistas como el Arco de la Victoria"
+  },
+  {
+   "cita": "Recuperaremos todos los bienes de titularidad pública, comunal o pertenecientes legítimamente a otras administraciones y entidades que hayan sido inmatriculados indebi - damente por la Iglesia católica.",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-7",
+   "pagina": 134,
+   "partido": "podemos",
+   "resumen": "Recuperar los bienes públicos inmatriculados indebidamente por la Iglesia católica"
+  },
+  {
+   "cita": "se desclasificarán todos aquellos documentos que tengan más de 20 años y que tengan que ver con la operativa de la Casa Real y del GAL.",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-8",
+   "pagina": 133,
+   "partido": "podemos",
+   "resumen": "Nueva Ley de Secretos Oficiales con desclasificación automática a 20 años, incluidos documentos de la Casa Real y el GAL"
+  },
+  {
+   "cita": "Declararemos un día festivo nacional para la celebración de la Memoria Democrática que incluirá actos institucionales de recono - cimiento a las víctimas.",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-9",
+   "pagina": 136,
+   "partido": "podemos",
+   "resumen": "Declarar un día festivo nacional de la Memoria Democrática"
+  },
+  {
+   "cita": "resignificaremos el 12 de octubre, dejando atrás su carácter de exaltación de la conquista y la colonización de América",
+   "eleccion": "generales-2026",
+   "id": "podemos-memoria-10",
+   "pagina": 137,
+   "partido": "podemos",
+   "resumen": "Impulsar políticas de memoria colonial y resignificar el 12 de octubre"
+  },
+  {
+   "cita": "Traspassar la titularitat de l’edifici de la Prefectura Superior de la Policia Nacional de Via Laietana 43 a la Generalitat de Catalunya, conjuntament amb el fons arxivístic",
+   "eleccion": "generales-2026",
+   "id": "erc-memoria-1",
+   "pagina": 8,
+   "partido": "erc",
+   "resumen": "Convertir la comisaría de Via Laietana 43 en centro memorialístico, traspasando el edificio y su fondo archivístico a la Generalitat."
+  },
+  {
+   "cita": "Finalitzar l’Auditoria de Béns Espoliats pel Franquisme a Entitats i Associacions.",
+   "eleccion": "generales-2026",
+   "id": "erc-memoria-2",
+   "pagina": 8,
+   "partido": "erc",
+   "resumen": "Finalizar la auditoría de bienes expoliados por el franquismo a entidades y asociaciones, para establecer responsabilidades y restitución o compensación."
+  },
+  {
+   "cita": "Aprovar una llei estatal de desaparició forçosa de menors per garantir veritat, justícia i reparació.",
+   "eleccion": "generales-2026",
+   "id": "erc-memoria-3",
+   "pagina": 8,
+   "partido": "erc",
+   "resumen": "Aprobar una ley estatal sobre desaparición forzosa de menores que garantice verdad, justicia y reparación."
+  },
+  {
+   "cita": "Reconèixer la realitat de les Víctimes del Servei Militar Obligatori (1976-2001) i treballar per aconseguir veritat i reparació.",
+   "eleccion": "generales-2026",
+   "id": "erc-memoria-4",
+   "pagina": 8,
+   "partido": "erc",
+   "resumen": "Reconocer a las víctimas del servicio militar obligatorio (1976-2001), desclasificar archivos y asumir responsabilidad política del Estado."
+  },
+  {
+   "cita": "Aplicar l’impost sobre béns immobles a totes les propietats de les confessions religioses, sense excepcionalitats",
+   "eleccion": "generales-2026",
+   "id": "erc-memoria-5",
+   "pagina": 8,
+   "partido": "erc",
+   "resumen": "Aplicar el impuesto sobre bienes inmuebles a todas las propiedades de confesiones religiosas, dejando sin efecto los acuerdos con la Santa Sede."
+  },
+  {
+   "cita": "Exigir la cessió de la prefectura de la Via Laietana, 43, per ubicar-hi la seu del Memorial Democràtic.",
+   "eleccion": "generales-2026",
+   "id": "junts-memoria-1",
+   "pagina": 15,
    "partido": "junts",
-   "resumen": "Recuperar el patrimonio expoliado, incluidos los Papeles de Salamanca"
+   "resumen": "Exigir la cesión de la Jefatura de Via Laietana 43 para ubicar el Memorial Democràtic"
   },
   {
-   "cita": "Ampliar la Ley de Memoria Democrática para incluir en la misma garantías de reconocimiento, justicia y reparación para todas las víctimas de todas las fases históricas",
-   "eleccion": "generales-2023",
+   "cita": "Exigir l’obertura immediata i completa dels arxius militars, judicials i administratius sobre abusos i morts de soldats durant el servei militar obligatori.",
+   "eleccion": "generales-2026",
+   "id": "junts-memoria-2",
+   "pagina": 15,
+   "partido": "junts",
+   "resumen": "Apertura de archivos militares y reconocimiento de responsabilidad estatal por abusos y muertes en el servicio militar obligatorio (1976-2001)"
+  },
+  {
+   "cita": "Promoure una declaració institucional en què l’Estat assumeixi la responsabilitat política per la manca de protecció d’aquests joves així com una comissió d’investigació parlamentària sobre els fets.",
+   "eleccion": "generales-2026",
+   "id": "junts-memoria-3",
+   "pagina": 15,
+   "partido": "junts",
+   "resumen": "Comisión de investigación parlamentaria y declaración institucional sobre las víctimas de la mili"
+  },
+  {
+   "cita": "Derogar la llei franquista de secrets oficials i aprovarne una de nova basada en els estàndards europeus, amb terminis estrictes de desclassificació",
+   "eleccion": "generales-2026",
+   "id": "junts-memoria-4",
+   "pagina": 13,
+   "partido": "junts",
+   "resumen": "Derogar la ley franquista de secretos oficiales y aprobar una nueva con plazos estrictos de desclasificación"
+  },
+  {
+   "cita": "Suprimir l’Audiència Nacional, una excepcionalitat jurisdiccional hereva del Tribunal de Orden Público franquista",
+   "eleccion": "generales-2026",
+   "id": "junts-memoria-5",
+   "pagina": 14,
+   "partido": "junts",
+   "resumen": "Suprimir la Audiencia Nacional, heredera del Tribunal de Orden Público franquista"
+  },
+  {
+   "cita": "Completar el retorn dels papers de Salamanca.",
+   "eleccion": "generales-2026",
+   "id": "junts-memoria-6",
+   "pagina": 25,
+   "partido": "junts",
+   "resumen": "Completar el retorno de los papeles de Salamanca"
+  },
+  {
+   "cita": "reconèixer la continuïtat històrica de les federacions esportives catalanes creades abans del 1936 i anul·lar les ordres de dissolució franquistes.",
+   "eleccion": "generales-2026",
+   "id": "junts-memoria-7",
+   "pagina": 64,
+   "partido": "junts",
+   "resumen": "Anular las órdenes franquistas de disolución de federaciones deportivas catalanas anteriores a 1936"
+  },
+  {
+   "cita": "Ampliar la Ley de Memoria Democrática para reconocer la condición de víctimas de vulneraciones de derechos humanos a colectivos que todavía no tienen tal reconocimiento",
+   "eleccion": "generales-2026",
    "id": "bildu-memoria-1",
-   "pagina": 12,
+   "pagina": 27,
    "partido": "bildu",
-   "resumen": "Ampliar la Ley de Memoria Democrática para reconocer y reparar a las víctimas del franquismo, la tortura, el terrorismo de Estado y la ultraderecha"
+   "resumen": "Ampliar la Ley de Memoria Democrática para reconocer como víctimas a más colectivos (franquismo, tortura, guerra sucia, ultraderecha)."
   },
   {
-   "cita": "Acabar con la Ley de Secretos Oficiales para asegurar una legislación que asegure claridad, accesibilidad, información y protección de los derechos individuales",
-   "eleccion": "generales-2023",
+   "cita": "Derogar la Ley de Secretos Oficiales, en vigor desde el franquismo, para asegurar una legislación que ga - rantice la transparencia, la accesibilidad, la información",
+   "eleccion": "generales-2026",
    "id": "bildu-memoria-2",
-   "pagina": 13,
+   "pagina": 27,
    "partido": "bildu",
-   "resumen": "Acabar con la Ley de Secretos Oficiales para esclarecer casos como Mikel Zabalza, Germán Rodríguez y el 3 de Marzo de Gasteiz"
+   "resumen": "Derogar la Ley de Secretos Oficiales para esclarecer casos como Mikel Zabalza, Germán Rodríguez o el 3 de Marzo de Gasteiz."
   },
   {
-   "cita": "Una memoria inclusiva, completa, que aborde todas las vivencias, todos los sufrimientos y vele por los derechos de todas las victimas sin excepción.",
-   "eleccion": "generales-2023",
+   "cita": "Retirar las condecoraciones a los agentes de las Fuerzas y Cuerpos de Seguridad del Estado involucrados en vulneraciones de derechos humanos.",
+   "eleccion": "generales-2026",
    "id": "bildu-memoria-3",
-   "pagina": 12,
+   "pagina": 27,
    "partido": "bildu",
-   "resumen": "Defender una memoria inclusiva que atienda a todas las víctimas sin excepción"
+   "resumen": "Retirar condecoraciones a agentes de seguridad implicados en vulneraciones de derechos humanos."
   },
   {
-   "cita": "Garantizar el ejercicio efectivo de los derechos a la verdad, memoria, justicia y reparación de las víctimas de crímenes de derecho internacional humanitario cometidos durante la Guerra Civil y el Franquismo.",
-   "eleccion": "generales-2023",
+   "cita": "Garantizar la aplicación de la legislación penitenciaria ordinaria a todas las personas presas y poner fin a todas las medidas de excepción en esta materia.",
+   "eleccion": "generales-2026",
+   "id": "bildu-memoria-4",
+   "pagina": 27,
+   "partido": "bildu",
+   "resumen": "Aplicar la legislación penitenciaria ordinaria a todas las personas presas y acabar con medidas de excepción."
+  },
+  {
+   "cita": "Promover la aplicación íntegra de la legislación de Memoria Histórica y Memoria Democrática, garantizando los derechos a la verdad, la justicia y la reparación de las víctimas de la Guerra Civil y la dictadura franquista.",
+   "eleccion": "generales-2026",
    "id": "pnv-memoria-1",
-   "pagina": 9,
+   "pagina": 40,
    "partido": "pnv",
-   "resumen": "Plena aplicación de las leyes de Memoria Histórica y Democrática, garantizando verdad, justicia y reparación a las víctimas de la Guerra Civil y el franquismo"
+   "resumen": "Aplicar íntegramente la legislación de Memoria Histórica y Democrática, con verdad, justicia y reparación para víctimas de la Guerra Civil y el franquismo"
   },
   {
-   "cita": "defenderemos aquellas iniciativas y modifi caciones legislativas necesarias en orden a allanar el acceso de las víctimas de la Guerra Civil y del franquismo a la justicia",
-   "eleccion": "generales-2023",
+   "cita": "Asegurar la aprobación de una nueva Ley de Secretos Oficiales, que sustituya la legislación vigente, establezca criterios objetivos de clasificación y fije plazos concretos de desclasificación automática.",
+   "eleccion": "generales-2026",
    "id": "pnv-memoria-2",
-   "pagina": 9,
+   "pagina": 40,
    "partido": "pnv",
-   "resumen": "Reformas legislativas para que las víctimas del franquismo accedan a la justicia, frente a la interpretación de los tribunales basada en prescripción y Ley de Amnistía de 1977"
+   "resumen": "Aprobar una nueva Ley de Secretos Oficiales con criterios objetivos y desclasificación automática"
   },
   {
-   "cita": "sometida a plazos tasados que,/uni00A0una vez transcurridos, supongan la desclasifi cación/uni00A0automática de los documentos.",
-   "eleccion": "generales-2023",
+   "cita": "Promover la desclasificación de los documentos oficiales relacionados con los sucesos del 3 de marzo de 1976 en Vitoria-Gasteiz, para contribuir al esclarecimiento de los hechos y al reconocimiento y reparación de las víctimas.",
+   "eleccion": "generales-2026",
    "id": "pnv-memoria-3",
-   "pagina": 13,
+   "pagina": 40,
    "partido": "pnv",
-   "resumen": "Nueva Ley de Secretos Oficiales con desclasificación automática por plazos, para facilitar la investigación de abusos y el trabajo de historiadores"
+   "resumen": "Desclasificar documentos sobre los sucesos del 3 de marzo de 1976 en Vitoria-Gasteiz"
   },
   {
-   "cita": "no cejaremos en reclamar el esclarecimiento de la causa y circunstancias, entre otros, de la muerte de Mikel Zabalza",
-   "eleccion": "generales-2023",
+   "cita": "Asegurar el esclarecimiento de las circunstancias de la muerte de Mikel Zabalza, facilitando el acceso a la documentación oficial que pueda contribuir a conocer la verdad.",
+   "eleccion": "generales-2026",
    "id": "pnv-memoria-4",
-   "pagina": 12,
+   "pagina": 40,
    "partido": "pnv",
-   "resumen": "Esclarecer hechos de violencia policial y política del pasado (Zabalza, 3 de marzo de 1976 en Vitoria, Aldana, Sanfermines 1978)"
+   "resumen": "Esclarecer la muerte de Mikel Zabalza facilitando el acceso a la documentación oficial"
   },
   {
-   "cita": "investigar a fondo las denuncias que pudieran producirse y las que en/uni00A0el pasado se formularon",
-   "eleccion": "generales-2023",
+   "cita": "Promover la desclasificación de la documentación relacionada con el atentado del bar Aldana de Alonsotegi, ocurrido el 20 de enero de 1980, y el esclarecimiento de los hechos y las responsabilidades correspondientes.",
+   "eleccion": "generales-2026",
    "id": "pnv-memoria-5",
-   "pagina": 10,
+   "pagina": 40,
    "partido": "pnv",
-   "resumen": "Investigar denuncias de torturas del pasado y reconocer y reparar a las víctimas aunque el ilícito haya prescrito"
+   "resumen": "Desclasificar documentación sobre el atentado del bar Aldana de Alonsotegi (1980)"
   },
   {
-   "cita": "derrogación da Lei de Amnistía de 1977, que segue a impedir as reivindicacións e o amparo xudicial das vítimas de crimes contra a súa vida e dignidade cometidos durante o réxime franquista",
-   "eleccion": "generales-2023",
+   "cita": "Asegurar el acceso a la documentación oficial sobre la actuación policial durante los Sanfermines de 1978, para avanzar en el conocimiento de la verdad y la reparación de las víctimas.",
+   "eleccion": "generales-2026",
+   "id": "pnv-memoria-6",
+   "pagina": 40,
+   "partido": "pnv",
+   "resumen": "Acceso a documentación sobre la actuación policial en Sanfermines de 1978"
+  },
+  {
+   "cita": "Reconocer y reparar las vulneraciones específicas de los derechos de las mujeres durante la dictadura franquista, especialmente las sufridas por las víctimas del Patronato de Protección a la Mujer, con participación de las víctimas y de Gogora.",
+   "eleccion": "generales-2026",
+   "id": "pnv-memoria-7",
+   "pagina": 26,
+   "partido": "pnv",
+   "resumen": "Reconocer y reparar las vulneraciones de derechos de las mujeres bajo el franquismo, en especial las víctimas del Patronato de Protección a la Mujer"
+  },
+  {
+   "cita": "Derrogar a Lei de Amnistía de 1977, que segue a impedir as reivindicacións e o amparo xudicial das vítimas de crimes",
+   "eleccion": "generales-2026",
    "id": "bng-memoria-1",
-   "pagina": 28,
+   "pagina": 31,
    "partido": "bng",
-   "resumen": "Derogar la Ley de Amnistía de 1977 y reconocer la imprescriptibilidad del genocidio y lesa humanidad"
+   "resumen": "Derogar la Ley de Amnistía de 1977"
   },
   {
-   "cita": "o BNG seguirá a loitar pola recuperación dos demais bens espoliados polo ditador Francisco Franco e pola súa familia (Casa das Cunchas, Casa Cornide, Esculturas de Abraham e Isaac...).",
-   "eleccion": "generales-2023",
+   "cita": "Recoñecer o Pazo de Meirás como Lugar de Memoria centrado no espolio e nas vítimas do franquismo.",
+   "eleccion": "generales-2026",
    "id": "bng-memoria-2",
-   "pagina": 28,
+   "pagina": 31,
    "partido": "bng",
-   "resumen": "Seguir luchando por recuperar los bienes expoliados por Franco y su familia"
+   "resumen": "Pazo de Meirás como Lugar de Memoria"
   },
   {
-   "cita": "a Lei de Memoria democrática, que mantén na impunidade os crimes do franquismo",
-   "eleccion": "generales-2023",
+   "cita": "Revisar o acordo polo que se declara as illas de San Simón e San Antón como lugar de memoria democrática",
+   "eleccion": "generales-2026",
    "id": "bng-memoria-3",
-   "pagina": 6,
+   "pagina": 31,
    "partido": "bng",
-   "resumen": "Critica que la Ley de Memoria Democrática mantiene la impunidad de los crímenes del franquismo"
+   "resumen": "Revisar la declaración de San Simón y San Antón como lugar de memoria"
+  },
+  {
+   "cita": "Modificar a Lei de Memoria co obxectivo de rachar coa impunidade do franquismo e que garanta a tutela xudicial efectiva das vítimas e das súas familias.",
+   "eleccion": "generales-2026",
+   "id": "bng-memoria-4",
+   "pagina": 31,
+   "partido": "bng",
+   "resumen": "Modificar la Ley de Memoria para acabar con la impunidad del franquismo"
+  },
+  {
+   "cita": "Garantir a retirada efectiva da simboloxía, a prohibición de actos públicos de exaltación franquista",
+   "eleccion": "generales-2026",
+   "id": "bng-memoria-5",
+   "pagina": 31,
+   "partido": "bng",
+   "resumen": "Retirada de simbología franquista y prohibición de actos de exaltación"
+  },
+  {
+   "cita": "Derrogar a Lei de Segredos Oficiais e a Lei de Seguranza Nacional e así garantir a plena transparencia",
+   "eleccion": "generales-2026",
+   "id": "bng-memoria-6",
+   "pagina": 32,
+   "partido": "bng",
+   "resumen": "Derogar las leyes de Secretos Oficiales y de Seguridad Nacional"
   }
  ],
  "sin_postura": [],

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox apuesta por sostener las pensiones con crecimiento, empleo, salarios y natalidad. Frente Amplio, Podemos y BNG actúan sobre las cotizaciones: Frente Amplio sube el tope y añade una aportación de empresas automatizadas, y Podemos y BNG suprimen la base máxima. BNG y ERC proponen además financiarlas con presupuestos, impuestos o aportaciones de beneficios empresariales y rentas del capital.
+
+id = "pensiones-financiacion-cotizaciones"
+tema = "pensiones"
+texto = "Si hubiera que elegir un único eje de refuerzo para financiar las pensiones públicas, ¿cuál debería ser el prioritario?"
+contexto = "Las pensiones públicas se financian sobre todo con las cotizaciones sociales de trabajadores y empresas. Los programas plantean reforzar esa financiación por vías distintas, que pueden combinarse. Se pregunta cuál debería tener prioridad."
+propuestas = ["vox-pensiones-1", "vox-pensiones-2", "frente-amplio-pensiones-7", "podemos-pensiones-4", "bng-pensiones-5", "erc-pensiones-3"]
+
+[[respuestas]]
+id = "crecimiento"
+texto = "Aumentar los ingresos mediante crecimiento económico, más empleo, mejores salarios y mayor natalidad."
+
+[[respuestas]]
+id = "cotizaciones"
+texto = "Aumentar las cotizaciones de salarios altos y empresas, subiendo o eliminando el límite máximo de cotización."
+
+[[respuestas]]
+id = "impuestos"
+texto = "Aportar fondos de los presupuestos, con impuestos sobre beneficios empresariales y rentas del capital."

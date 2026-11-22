@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: PP propone una PAU común y Vox unificar currículo, evaluaciones e inspección con EVAU única; ERC y Junts piden eliminar el distrito único universitario; BNG leyes educativas gallegas propias; PNV preservar las competencias vascas.
+
+id = "educacion-competencias-curriculo"
+tema = "educacion"
+texto = "¿Quién debe tener la última palabra sobre el currículo, las evaluaciones y el acceso a la universidad?"
+contexto = "Hoy las comunidades autónomas gestionan la educación. Unificar criterios da igualdad entre territorios; descentralizar permite adaptarlos a cada realidad."
+propuestas = ["pp-educacion-9", "vox-educacion-1", "erc-educacion-4", "erc-educacion-8", "junts-educacion-4", "bng-educacion-5", "pnv-educacion-1"]
+
+[[respuestas]]
+id = "unificar-estado"
+texto = "El Estado, con currículo, evaluaciones y prueba de acceso a la universidad comunes."
+
+[[respuestas]]
+id = "mantener-reparto"
+texto = "El reparto actual, con una prueba de acceso común pero con competencias autonómicas."
+
+[[respuestas]]
+id = "mas-competencias"
+texto = "Las comunidades, con más competencias propias, como leyes educativas y distrito universitario propios."

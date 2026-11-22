@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Sistema educativo, universidades, becas, concertada",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Educación",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,556 +28,652 @@
  ],
  "propuestas": [
   {
-   "cita": "REFORMAREMOS LA LOMLOE (conocida como ley Celaá) e impulsaremos un Acuerdo Social, basado en los principios del artículo 27 de la Constitución",
-   "eleccion": "generales-2023",
+   "cita": "Acordaremos con docentes, inspectores, expertos y familias un nuevo marco educativo que sustituya a la LOMLOE.",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-1",
-   "pagina": 50,
+   "pagina": 51,
    "partido": "pp",
-   "resumen": "Reformar la LOMLOE e impulsar un Acuerdo Social por la estabilidad educativa, potenciando esfuerzo y mérito"
+   "resumen": "Sustituir la LOMLOE por un nuevo marco educativo y reforzar la lectura y el cálculo en primaria"
   },
   {
-   "cita": "LA EDUCACIÓN DE 0-3 SERÁ UNIVERSAL Y GRATUITA y estará cofinanciada por el Estado y las Comunidades Autónomas al 50%",
-   "eleccion": "generales-2023",
+   "cita": "Los conciertos durarán al menos seis años en todas las etapas, con módulos que cubran el coste real, para que la plaza concertada sea gratuita de verdad.",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-2",
-   "pagina": 53,
+   "pagina": 51,
    "partido": "pp",
-   "resumen": "Educación de 0 a 3 años universal y gratuita, cofinanciada al 50% por Estado y CCAA"
+   "resumen": "Libre elección de centro en el municipio y conciertos de al menos seis años con módulos que cubran el coste real"
   },
   {
-   "cita": "DEFENDEREMOS LA LIBERTAD DE LOS PADRES PARA ELEGIR EL CENTRO Y EL TIPO DE EDUCACIÓN que quieren para sus hijos: ya sean éstos centros públicos, privados o concertados",
-   "eleccion": "generales-2023",
+   "cita": "LOS CENTROS DE EDUCACIÓN ESPECIAL NO SE CERRARÁN.",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-3",
    "pagina": 51,
    "partido": "pp",
-   "resumen": "Defender la libertad de los padres para elegir centro público, privado o concertado, ordinario o especial"
+   "resumen": "Mantener los centros de educación especial"
   },
   {
-   "cita": "definiremos estándares nacionales de evaluación en el final de cada etapa que incentiven a alumnos, profesores y familias a realizar un esfuerzo",
-   "eleccion": "generales-2023",
+   "cita": "exigiremos una nota mínima para acceder al grado de Magisterio",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-4",
-   "pagina": 50,
+   "pagina": 51,
    "partido": "pp",
-   "resumen": "Programa de tutorías extraordinario y estándares nacionales de evaluación al final de cada etapa"
+   "resumen": "Prestigiar la docencia: nota mínima en Magisterio, incentivos y defensa jurídica del docente agredido"
   },
   {
-   "cita": "IMPLANTAREMOS UNA PRUEBA DE ACCESO A LA UNIVERSIDAD (EBAU) COMÚN para todo el territorio nacional",
-   "eleccion": "generales-2023",
+   "cita": "En la ESO volverá a pasarse de curso con las asignaturas aprobadas.",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-5",
    "pagina": 52,
    "partido": "pp",
-   "resumen": "Prueba de acceso a la universidad (EBAU) común para todo el territorio nacional"
+   "resumen": "Volver a pasar de curso en la ESO con las asignaturas aprobadas"
   },
   {
-   "cita": "Garantizaremos una financiación adecuada que tenga en cuenta no solo el número de estudiantes sino el porcentaje que se gradúan y su empleabilidad.",
-   "eleccion": "generales-2023",
+   "cita": "Quien elija un ciclo de FP de alta demanda de empleo no pagará matrícula.",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-6",
    "pagina": 52,
    "partido": "pp",
-   "resumen": "Revisar la LOSU y financiar universidades según graduados y empleabilidad"
+   "resumen": "Ampliar plazas de FP según empleo, FP dual con reglas comunes y matrícula gratuita en ciclos de alta demanda"
   },
   {
-   "cita": "Ampliaremos la política de becas en todas las etapas (no universitaria y universitaria)",
-   "eleccion": "generales-2023",
+   "cita": "La beca será un derecho por ley para quien la necesite y apruebe, con los mismos umbrales en la universidad que en la FP.",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-7",
-   "pagina": 51,
+   "pagina": 52,
    "partido": "pp",
-   "resumen": "Ampliar el sistema de becas en todas las etapas"
+   "resumen": "Beca como derecho por ley y becas de excelencia"
   },
   {
-   "cita": "Avanzaremos en la dualización real de la Formación Profesional implicando a las empresas, fomentando la colaboración público-privada",
-   "eleccion": "generales-2023",
+   "cita": "Las universidades tendrán libertad para organizarse a cambio de rendir cuentas ante la sociedad",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-8",
-   "pagina": 51,
+   "pagina": 52,
    "partido": "pp",
-   "resumen": "Potenciar la FP dual con implicación de las empresas y nuevas plazas públicas en sectores en auge"
+   "resumen": "Autonomía universitaria a cambio de rendición de cuentas"
   },
   {
-   "cita": "Generalizaremos la enseñanza de un segundo idioma extranjero en la enseñanza secundaria.",
-   "eleccion": "generales-2023",
+   "cita": "IMPLANTAREMOS UNA PRUEBA DE ACCESO A LA UNIVERSIDAD (PAU) COMÚN.",
+   "eleccion": "generales-2026",
    "id": "pp-educacion-9",
-   "pagina": 51,
+   "pagina": 32,
    "partido": "pp",
-   "resumen": "Generalizar un segundo idioma extranjero en secundaria y mejorar la enseñanza bilingüe"
+   "resumen": "PAU común en todo el territorio"
   },
   {
-   "cita": "estableceremos la gratuidad de los estudios universitarios y de FP superior para aquellos alumnos que vayan aprobando las asignaturas a la primera",
-   "eleccion": "generales-2023",
+   "cita": "Acordaremos con las Comunidades Autónomas que el Estado financie la mitad del coste de cada plaza de cero a tres años",
+   "eleccion": "generales-2026",
+   "id": "pp-educacion-10",
+   "pagina": 44,
+   "partido": "pp",
+   "resumen": "Escuela infantil de 0 a 3 años gratuita, financiada a medias con las CCAA"
+  },
+  {
+   "cita": "Garantizaremos el derecho constitucional de recibir enseñanza en castellano en todas las etapas del sistema educativo y en toda la Nación",
+   "eleccion": "generales-2026",
+   "id": "pp-educacion-11",
+   "pagina": 32,
+   "partido": "pp",
+   "resumen": "Garantizar la enseñanza en castellano en toda España"
+  },
+  {
+   "cita": "Universalizar la educación de 0 a 3 años , promoviendo su inclusión plena en el sistema, aumentando progresivamente la oferta de escuelas infantiles públicas",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-1",
-   "pagina": 116,
+   "pagina": 51,
    "partido": "psoe",
-   "resumen": "Gratuidad de matrícula universitaria y de FP superior para quien apruebe a la primera, y más becas"
+   "resumen": "Universalizar la educación de 0 a 3 años con más escuelas infantiles públicas"
   },
   {
-   "cita": "universalizando la escolarización de 0 a 18 años, no mediante la obligatoriedad sino promoviendo de forma gradual una oferta suficiente de plazas públicas gratuitas",
-   "eleccion": "generales-2023",
+   "cita": "Ampliar y mejorar el sistema de becas y limitar la capacidad máxima por aula, incrementando la financiación y cobertura de las ayudas al estudio",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-2",
-   "pagina": 103,
+   "pagina": 52,
    "partido": "psoe",
-   "resumen": "Universalizar la escolarización de 0 a 3 años con plazas públicas gratuitas y oferta de FP"
+   "resumen": "Ampliar becas y limitar la ratio por aula"
   },
   {
-   "cita": "Combatiremos la segregación escolar mediante la actualización de los módulos y de otros costes de funcionamiento de los centros concertados",
-   "eleccion": "generales-2023",
+   "cita": "Aprobar el Estatuto del Docente para dignificar y reforzar la profesión docente, simplificando las cargas burocráticas, impulsando un plan nacional de bienestar docente",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-3",
-   "pagina": 107,
+   "pagina": 52,
    "partido": "psoe",
-   "resumen": "Combatir la segregación escolar actualizando los módulos de los centros concertados"
+   "resumen": "Aprobar el Estatuto del Docente"
   },
   {
-   "cita": "diseñaremos e implementaremos, en coordinación con las CCAA, la nueva carrera docente y aprobaremos el Estatuto del Docente",
-   "eleccion": "generales-2023",
+   "cita": "Reducir la tasa de abandono escolar temprano por debajo del 10% antes de 2030, reforzando la prevención, el apoyo, las segundas oportunidades",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-4",
-   "pagina": 107,
+   "pagina": 52,
    "partido": "psoe",
-   "resumen": "Aprobar el Estatuto del Docente y una nueva carrera docente"
+   "resumen": "Reducir el abandono escolar temprano por debajo del 10 % antes de 2030"
   },
   {
-   "cita": "Impulsaremos una bajada de ratio en aquellos centros que presenten un proyecto de mejora.",
-   "eleccion": "generales-2023",
+   "cita": "Impulsar la gratuidad de la matrícula del primer curso de grado en las universidades públicas de todo el país.",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-5",
-   "pagina": 105,
+   "pagina": 54,
    "partido": "psoe",
-   "resumen": "Bajar ratios en centros con proyecto de mejora"
+   "resumen": "Gratuidad de la matrícula del primer curso de grado en universidades públicas"
   },
   {
-   "cita": "crearemos un Programa de conciliación en el ámbito escolar. Un programa de cooperación territorial que facilite una oferta gratuita de actividades extraescolares",
-   "eleccion": "generales-2023",
+   "cita": "Aprobar una nueva Ley de Equidad en el Acceso a la Universidad Pública que garantice una financiación suficiente, estable y de calidad para las universidades públicas",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-6",
-   "pagina": 109,
+   "pagina": 54,
    "partido": "psoe",
-   "resumen": "Programa de conciliación escolar con actividades extraescolares gratuitas en centros públicos"
+   "resumen": "Nueva Ley de Equidad en el Acceso a la Universidad Pública con financiación estable"
   },
   {
-   "cita": "Reforzaremos las convocatorias de empleo público para renovar las plantillas y reducir la precariedad y la temporalidad laboral del personal universitario.",
-   "eleccion": "generales-2023",
+   "cita": "evitando modelos orientados exclusivamente al beneficio económico, con mayores garantías de calidad y presencialidad en las titulaciones que así lo requieran, especialmente en el ámbito sanitario.",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-7",
-   "pagina": 116,
+   "pagina": 55,
    "partido": "psoe",
-   "resumen": "Reforzar el empleo público universitario para reducir la precariedad"
+   "resumen": "Reforzar la regulación de calidad de universidades, evitando modelos orientados solo al beneficio"
   },
   {
-   "cita": "Formación para 3 millones de personas en formación profesional cada año, de los cuales 1.400.000 serán jóvenes matriculados",
-   "eleccion": "generales-2023",
+   "cita": "Aseguraremos becas Erasmus al alcance de hasta 1.000 y 1.500€ mensuales, en función de los ingresos.",
+   "eleccion": "generales-2026",
    "id": "psoe-educacion-8",
-   "pagina": 113,
+   "pagina": 54,
    "partido": "psoe",
-   "resumen": "Formación para 3 millones de personas en FP cada año"
+   "resumen": "Becas Erasmus de hasta 1.000-1.500 € mensuales según ingresos"
   },
   {
-   "cita": "Aprobaremos una Ley Nacional de Educación duradera que establezca unos contenidos comunes",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-1",
-   "pagina": 32,
-   "partido": "vox",
-   "resumen": "Aprobar una Ley Nacional de Educación con contenidos comunes"
-  },
-  {
-   "cita": "Iniciaremos el proceso de devolución al Estado de las competencias en Educación.",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-2",
-   "pagina": 32,
-   "partido": "vox",
-   "resumen": "Devolver al Estado las competencias en Educación, previa consulta por el art. 92 CE"
-  },
-  {
-   "cita": "Implantación de una prueba única de acceso a la Univer - sidad en todo el territorio nacional.",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-3",
-   "pagina": 32,
-   "partido": "vox",
-   "resumen": "Prueba única de acceso a la Universidad y evaluaciones nacionales"
-  },
-  {
-   "cita": "Perseguiremos a las autoridades educativas que impi - dan el derecho de los alumnos a formarse en español",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-4",
-   "pagina": 33,
-   "partido": "vox",
-   "resumen": "Sancionar a las autoridades que impidan educar en español mediante inspección estatal"
-  },
-  {
-   "cita": "Blindaremos la libre elección de centro educativo en to - dos los niveles a través de un cheque escolar",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-5",
-   "pagina": 33,
-   "partido": "vox",
-   "resumen": "Cheque escolar para libre elección de centro"
-  },
-  {
-   "cita": "garantizar el conocimiento previo y aceptación de los padres de cualquier contenido afectivo-sexual o ideológico que puedan recibir sus hijos en el aula",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-6",
-   "pagina": 33,
-   "partido": "vox",
-   "resumen": "Exigir conocimiento previo y aceptación de los padres de contenidos afectivo-sexuales o ideológicos"
-  },
-  {
-   "cita": "Se mejorará el sistema de becas en las etapas universitaria y preuniversitaria",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-7",
-   "pagina": 34,
-   "partido": "vox",
-   "resumen": "Mejorar las becas universitarias y preuniversitarias"
-  },
-  {
-   "cita": "Impediremos que los alumnos puedan pasar de curso y con - seguir titulaciones con asignaturas suspensas.",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-8",
-   "pagina": 34,
-   "partido": "vox",
-   "resumen": "Impedir pasar de curso y titular con asignaturas suspensas"
-  },
-  {
-   "cita": "el sistema de acceso a la función pública docente tendrá carácter nacional",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-9",
-   "pagina": 34,
-   "partido": "vox",
-   "resumen": "Acceso nacional a la función pública docente por mérito y capacidad"
-  },
-  {
-   "cita": "Defenderemos los centros de educación diferenciada, ga - rantizando su accesibilidad",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-10",
-   "pagina": 34,
-   "partido": "vox",
-   "resumen": "Defender los centros de educación diferenciada"
-  },
-  {
-   "cita": "Recuperación y promoción de las Humanidades como ele - mento imprescindible y transversal de la enseñanza a todos los niveles",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-11",
-   "pagina": 35,
-   "partido": "vox",
-   "resumen": "Recuperar las Humanidades en la enseñanza"
-  },
-  {
-   "cita": "Incluiremos en los currículos contenidos sobre la historia de España, la identidad nacional y la aportación de España a la civilización",
-   "eleccion": "generales-2023",
-   "id": "vox-educacion-12",
-   "pagina": 35,
-   "partido": "vox",
-   "resumen": "Incluir en los currículos historia de España e identidad nacional"
-  },
-  {
-   "cita": "es necesario alcanzar de manera inmediata el 5% del PIB en gasto educativo, y avanzar progresivamente hacia el 7%.",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-1",
-   "pagina": 154,
-   "partido": "sumar",
-   "resumen": "Alcanzar de inmediato el 5 % del PIB en gasto educativo y avanzar al 7 %, con una Ley de Financiación del Sistema Público Educativo"
-  },
-  {
-   "cita": "será necesario revisar la normativa de conciertos educativos para que la red concertada sea realmente subsidiaria de la pública",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-2",
-   "pagina": 155,
-   "partido": "sumar",
-   "resumen": "Revisar los conciertos para que la concertada sea subsidiaria de la pública, y suprimir los que discriminen o seleccionen al alumnado"
-  },
-  {
-   "cita": "Universalización de la cobertura pública gratuita de la etapa educativa de cero a tres años y su inclusión plena en el sistema educativo.",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-3",
-   "pagina": 154,
-   "partido": "sumar",
-   "resumen": "Universalizar la educación gratuita de 0 a 3 años en la red pública"
-  },
-  {
-   "cita": "Ninguna religión ni simbología religiosa formarán parte del currículo ni del horario lectivo obligatorios.",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-4",
-   "pagina": 156,
-   "partido": "sumar",
-   "resumen": "Educación laica: ninguna religión formará parte del currículo ni del horario obligatorios"
-  },
-  {
-   "cita": "Gratuidad de todas las etapas educativas en los centros públicos, obligatorias y no obligatorias.",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-5",
-   "pagina": 157,
-   "partido": "sumar",
-   "resumen": "Bajar ratios, aumentar plantillas docentes y gratuidad de todas las etapas en centros públicos, incluidos ecocomedores"
-  },
-  {
-   "cita": "Red pública suficiente de centros de Formación Profesional que garantice la cobertura de estos estudios, comprometida con el trabajo decente, y que consiga revertir el peso actual de la oferta privada",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-6",
-   "pagina": 154,
-   "partido": "sumar",
-   "resumen": "Red pública suficiente de Formación Profesional y nueva ley de FP que revierta el peso de la oferta privada"
-  },
-  {
-   "cita": "Obligación, como mínimo, de cumplir la referencia de la Ley Orgánica del Sistema Universitario (LOSU) de destinar el 1% del PIB a financiación pública de las universidades públicas.",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-7",
-   "pagina": 164,
-   "partido": "sumar",
-   "resumen": "Garantizar al menos el 1 % del PIB para universidades públicas y avanzar a la gratuidad de matrícula empezando por primer curso"
-  },
-  {
-   "cita": "Se eliminará el sistema variable de becas, de modo que los y las estudiantes conocerán con suficiente antelación si pueden contar con una ayuda al estudio y la cuantía de la misma.",
-   "eleccion": "generales-2023",
-   "id": "sumar-educacion-8",
-   "pagina": 103,
-   "partido": "sumar",
-   "resumen": "Ampliar becas, abonarlas en el primer trimestre y eliminar el sistema de beca variable"
-  },
-  {
-   "cita": "combatre l’ofensiva reaccionària i catalanòfoba de la dreta i l’extrema dreta a les escoles",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-1",
-   "pagina": 128,
-   "partido": "erc",
-   "resumen": "Defender el modelo de inmersión lingüística y combatir la ofensiva contra el catalán en las escuelas"
-  },
-  {
-   "cita": "Demanar les competències exclusives en l’elaboració dels currículums de les etapes obligatòries i postobligatòries per a la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears.",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-2",
-   "pagina": 127,
-   "partido": "erc",
-   "resumen": "Competencias exclusivas sobre currículos para Cataluña, País Valenciano y Baleares"
-  },
-  {
-   "cita": "Crear un Fons de Compensació Educativa per a cofinançar les polítiques actives en matèria d'educació encaminades a la millora de la qualitat del sistema.",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-3",
-   "pagina": 128,
-   "partido": "erc",
-   "resumen": "Crear un Fondo de Compensación Educativa para acabar con la infrafinanciación"
-  },
-  {
-   "cita": "universalitzar el primer cicle d'educació infantil 0-3 anys.",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-4",
-   "pagina": 128,
-   "partido": "erc",
-   "resumen": "Universalizar el ciclo 0-3 años de educación infantil con transferencias financieras"
-  },
-  {
-   "cita": "Transferir a la Generalitat de Catalunya el ple exercici de les competències en gestió de beques i ajudes a l'estudi",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-5",
-   "pagina": 128,
-   "partido": "erc",
-   "resumen": "Transferir la gestión de becas a la Generalitat"
-  },
-  {
-   "cita": "Revertir les retallades en el finançament basal de les universitats, exigint a l’Estat la transferència del 2% del PIB per a Universitats.",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-6",
-   "pagina": 129,
-   "partido": "erc",
-   "resumen": "Transferir el 2% del PIB a universidades y revertir recortes"
-  },
-  {
-   "cita": "preus públics que avanci cap a la gratuïtat, amb un sistema de beques ambiciós i sense discriminacions",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-7",
-   "pagina": 129,
-   "partido": "erc",
-   "resumen": "Precios universitarios que avancen hacia la gratuidad y sistema de becas ambicioso"
-  },
-  {
-   "cita": "obliguen a oferir religió catòlica en l’educació reglada",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-8",
-   "pagina": 32,
-   "partido": "erc",
-   "resumen": "Eliminar la religión confesional de la enseñanza reglada anulando los acuerdos con la Santa Sede"
-  },
-  {
-   "cita": "Impulsar la remuneració de les pràctiques curriculars. Lluitar contra la precarització del jovent amb la remuneració de les pràctiques",
-   "eleccion": "generales-2023",
-   "id": "erc-educacion-9",
+   "cita": "Fomentar la ampliación de las plazas públicas de Formación Profesional Media y Superior, asegurando que nadie quede sin acceso a la formación deseada por falta de oferta.",
+   "eleccion": "generales-2026",
+   "id": "psoe-educacion-9",
    "pagina": 53,
-   "partido": "erc",
-   "resumen": "Remunerar las prácticas curriculares"
+   "partido": "psoe",
+   "resumen": "Ampliar plazas públicas de FP Media y Superior"
   },
   {
-   "cita": "Ens comprometem a defensar la immersió lingüística com a eina de cohesió social.",
-   "eleccion": "generales-2023",
-   "id": "junts-educacion-1",
-   "pagina": 113,
-   "partido": "junts",
-   "resumen": "Defender la inmersión lingüística con el catalán como lengua vehicular"
+   "cita": "unificar currículo, evaluaciones nacionales e inspección. Reválidas y EVAU única. Se garantizará la educación en español en todo el territorio nacional.",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-1",
+   "pagina": 41,
+   "partido": "vox",
+   "resumen": "Unificar currículo, evaluaciones e inspección, con reválidas y EVAU única, y garantizar la educación en español"
   },
   {
-   "cita": "Cal universalitzar la gratuïtat de l’ensenyament postobligatori (1618 anys) a tot el servei d’educació de Catalunya.",
-   "eleccion": "generales-2023",
-   "id": "junts-educacion-2",
-   "pagina": 114,
-   "partido": "junts",
-   "resumen": "Universalizar la gratuidad de la enseñanza postobligatoria (16-18 años)"
+   "cita": "Garantizar la libre elección de centro educativo en todos los niveles para que las familias elijan libre - mente el modelo educativo que desean",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-2",
+   "pagina": 41,
+   "partido": "vox",
+   "resumen": "Libre elección de centro educativo en todos los niveles"
   },
   {
-   "cita": "Cal regular la carrera professional docent i el sistema d’ingrés a la professió docent mitjançant un període d’acreditació de pràctica docent (MIR docent)",
-   "eleccion": "generales-2023",
-   "id": "junts-educacion-3",
-   "pagina": 114,
-   "partido": "junts",
-   "resumen": "Crear un MIR docente para acceder a la profesión"
+   "cita": "Derogación de la LOMLOE y re - cuperación de una enseñanza basada en el esfuerzo, el saber, el mérito, la exigencia, la disciplina y la res - ponsabilidad personal.",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-3",
+   "pagina": 41,
+   "partido": "vox",
+   "resumen": "Derogar la LOMLOE y recuperar enseñanza basada en esfuerzo y mérito; sin móviles en clase y plan contra el acoso"
   },
   {
-   "cita": "Exigir de nou al Govern de l'Estat el traspàs de la competència i els fons de les beques i ajuts a l'estudi",
-   "eleccion": "generales-2023",
-   "id": "junts-educacion-4",
-   "pagina": 115,
-   "partido": "junts",
-   "resumen": "Traspasar la competencia y fondos de becas"
+   "cita": "Mejorar el sistema de becas en las etapas universitaria y preuniversitaria",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-4",
+   "pagina": 41,
+   "partido": "vox",
+   "resumen": "Mejorar el sistema de becas universitarias y preuniversitarias"
   },
   {
-   "cita": "La inversió en universitats avui representa el 0,40% del PIB, s’ha d’incrementar fins al 0,60% del PIB en cinc anys",
-   "eleccion": "generales-2023",
-   "id": "junts-educacion-5",
-   "pagina": 116,
-   "partido": "junts",
-   "resumen": "Subir la inversión universitaria del 0,40 % al 0,60 % del PIB en cinco años"
+   "cita": "Establecimiento de un número máximo por aula de alumnos procedentes de otras culturas o con dominio insuficiente del español.",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-5",
+   "pagina": 42,
+   "partido": "vox",
+   "resumen": "Límite de alumnos de otras culturas o con poco español por aula y aulas de nivelación"
   },
   {
-   "cita": "Garantir l'ús de la llengua catalana al sistema universitari i de recerca de Catalunya.",
-   "eleccion": "generales-2023",
-   "id": "junts-educacion-6",
-   "pagina": 117,
-   "partido": "junts",
-   "resumen": "Garantizar el uso del catalán en universidades y centros de investigación"
+   "cita": "Fin de los menús halal en los comedores escolares.",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-6",
+   "pagina": 42,
+   "partido": "vox",
+   "resumen": "Prohibir burka y niqab, acabar con menús halal y con el programa de Lengua Árabe y Cultura Marroquí"
   },
   {
-   "cita": "Blindar nuestros modelos educativos y curriculares y sus características lingüísticas, no permitiendo ningún tipo de intromisión ni cambio impuesto",
-   "eleccion": "generales-2023",
-   "id": "bildu-educacion-1",
-   "pagina": 15,
-   "partido": "bildu",
-   "resumen": "Blindar los modelos educativos y curriculares propios y su carácter lingüístico frente a intromisiones"
+   "cita": "Prioridad nacional para escoger centro para los hijos, en la concesión de ayudas y subvenciones educativas",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-7",
+   "pagina": 42,
+   "partido": "vox",
+   "resumen": "Prioridad nacional en centros, ayudas y plazas; apuesta por la Formación Profesional"
   },
   {
-   "cita": "» SMI propio y adaptado » I+D+i",
-   "eleccion": "generales-2023",
-   "id": "bildu-educacion-2",
-   "pagina": 15,
-   "partido": "bildu",
-   "resumen": "Transferir la competencia de becas y la I+D+i a las instituciones vascas y navarras"
+   "cita": "Garantizar la libertad de cátedra de los profesores en las aulas frente a las imposiciones de la corrección política.",
+   "eleccion": "generales-2026",
+   "id": "vox-educacion-8",
+   "pagina": 42,
+   "partido": "vox",
+   "resumen": "Garantizar la libertad de cátedra en la universidad"
   },
   {
-   "cita": "un modelo que respeta/uni00A0que las CC.AA. podamos adecuar el perfi l de salida del/uni00A0alumnado/uni00A0a nuestra singularidad propia.",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-1",
-   "pagina": 48,
-   "partido": "pnv",
-   "resumen": "Respetar el reparto competencial en educación y el modelo educativo propio, incluido adaptar el perfil de salida del alumnado"
+   "cita": "Aprobaremos una Ley de Financiación Educativa que blinde legalmente un porcentaje mínimo de inversión estatal",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-1",
+   "pagina": 31,
+   "partido": "frente-amplio",
+   "resumen": "Ley de Financiación Educativa que garantice el 7 % del PIB en 2030"
   },
   {
-   "cita": "Seguiremos incidiendo en que se respete nuestro modelo de EBAU, y que se tenga en cuenta la cultura de trabajo de nuestro propio profesorado",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-2",
-   "pagina": 48,
-   "partido": "pnv",
-   "resumen": "Respetar el modelo vasco de EBAU y las competencias autonómicas en las pruebas de acceso a la universidad"
+   "cita": "El objetivo es que el 100 % de los fondos públicos vayan destinados a la educación pública.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-2",
+   "pagina": 31,
+   "partido": "frente-amplio",
+   "resumen": "Dirigir todos los fondos públicos a la educación pública"
   },
   {
-   "cita": "defenderemos/uni00A0la creación de un marco vasco de cualifi caciones y especializaciones profesionales que nos garantice que la formación profesional/uni00A0esté actualizada en todo momento",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-3",
-   "pagina": 49,
-   "partido": "pnv",
-   "resumen": "Crear un marco vasco de cualificaciones y especializaciones profesionales y seguir integrando toda la formación profesional en un modelo único"
+   "cita": "15 en Primaria y FP, 20 en Secundaria y 23 en Bachillerato",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-3",
+   "pagina": 31,
+   "partido": "frente-amplio",
+   "resumen": "Ratios máximas por aula fijadas por ley"
   },
   {
-   "cita": "se debe impulsar el reconocimiento del específi co ámbito de la formación dual universitaria.",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-4",
-   "pagina": 30,
-   "partido": "pnv",
-   "resumen": "Extender la formación profesional dual a todos los niveles, incluida la dual universitaria"
+   "cita": "Estableceremos la gratuidad total y universal del servicio de comedor escolar",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-4",
+   "pagina": 22,
+   "partido": "frente-amplio",
+   "resumen": "Gratuidad del comedor escolar en Infantil y Primaria públicas"
   },
   {
-   "cita": "Reivindicar la transferencia de la homologación de títulos extranjeros universitarios de manera que se agilice este proceso",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-5",
-   "pagina": 49,
-   "partido": "pnv",
-   "resumen": "Transferir la homologación de títulos universitarios extranjeros"
-  },
-  {
-   "cita": "Reivindicar el euskara como eje del sistema universitario y de/uni00A0ciencia/uni00A0de excelencia en Euskadi",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-6",
-   "pagina": 49,
-   "partido": "pnv",
-   "resumen": "Euskera como eje del sistema universitario y colaboración eurorregional universitaria"
-  },
-  {
-   "cita": "El impulso de la colaboración universidad-empresa y, singularmente, eliminar toda barrera a la articulación de titulaciones ofi ciales universitarias duales",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-7",
-   "pagina": 49,
-   "partido": "pnv",
-   "resumen": "Eliminar barreras a las titulaciones universitarias duales y promover la colaboración universidad-empresa"
-  },
-  {
-   "cita": "Un marco de inversión ambicioso para llegar a niveles de inversión en línea con los países más avanzados.",
-   "eleccion": "generales-2023",
-   "id": "pnv-educacion-8",
-   "pagina": 49,
-   "partido": "pnv",
-   "resumen": "Aumentar la inversión en ciencia hasta niveles de los países más avanzados"
-  },
-  {
-   "cita": "Promover un modelo educativo fundamentado no dereito universal á educación de todos e todas as galegas de 0 a 18 anos e obrigatoria de 3 a 18 anos",
-   "eleccion": "generales-2023",
-   "id": "bng-educacion-1",
+   "cita": "Duplicaremos las becas en las etapas educativas obligatorias para alumnado de la escuela pública",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-5",
    "pagina": 32,
+   "partido": "frente-amplio",
+   "resumen": "Duplicar becas de familias vulnerables en etapas obligatorias"
+  },
+  {
+   "cita": "Integraremos plenamente el primer ciclo de educación infantil en el sistema educativo",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-6",
+   "pagina": 25,
+   "partido": "frente-amplio",
+   "resumen": "Universalizar la educación 0-3 integrándola en el sistema educativo"
+  },
+  {
+   "cita": "Fijación estatal por ley de un máximo de 18 horas lectivas en Secundaria, Bachillerato, FP y Régimen Especial",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-7",
+   "pagina": 32,
+   "partido": "frente-amplio",
+   "resumen": "Máximo de horas lectivas docentes"
+  },
+  {
+   "cita": "requisitos de funcionamiento docente e investigador idénticos a la pública",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-8",
+   "pagina": 33,
+   "partido": "frente-amplio",
+   "resumen": "Exigir a universidades privadas los mismos requisitos que a las públicas"
+  },
+  {
+   "cita": "Eliminaremos cualquier tipo de concierto o subvención pública a escuelas que promuevan la segregación educativa por sexos",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-educacion-9",
+   "pagina": 150,
+   "partido": "frente-amplio",
+   "resumen": "Eliminar conciertos a escuelas que segreguen por sexo o religión"
+  },
+  {
+   "cita": "Avanzaremos hacia una única red educativa de gestión pública directa, poniendo fin progresivamente a la privatización de la ense - ñanza",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-1",
+   "pagina": 79,
+   "partido": "podemos",
+   "resumen": "Avanzar hacia una única red educativa pública de gestión directa, con moratoria a nuevos conciertos y reabsorción voluntaria de la concertada"
+  },
+  {
+   "cita": "Suprimiremos la enseñanza de cualquier religión en cualquier colegio.",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-2",
+   "pagina": 83,
+   "partido": "podemos",
+   "resumen": "Suprimir la enseñanza de religión en todos los colegios"
+  },
+  {
+   "cita": "Fijar nuevas ratios máximas en 15 alumnos y alumnas en Primaria, 20 en Secundaria y 23 en Bachillerato.",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-3",
+   "pagina": 79,
+   "partido": "podemos",
+   "resumen": "Reducir ratios en todas las etapas (15 en Primaria, 20 en Secundaria, 23 en Bachillerato)"
+  },
+  {
+   "cita": "Nuestro objetivo será alcanzar una inversión pública en educación equivalente al 7 % del PIB durante la próxima legisla - tura.",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-4",
+   "pagina": 80,
+   "partido": "podemos",
+   "resumen": "Inversión pública en educación del 7% del PIB y educación infantil 0-3 universal, gratuita y pública"
+  },
+  {
+   "cita": "Incrementaremos un 30 % los salarios del personal de los centros públicos",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-5",
+   "pagina": 81,
+   "partido": "podemos",
+   "resumen": "Subir un 30% los salarios del personal de centros públicos"
+  },
+  {
+   "cita": "la gratuidad total de las tasas de grado, máster y doctorado en las universidades públicas",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-6",
+   "pagina": 85,
+   "partido": "podemos",
+   "resumen": "Gratuidad total de tasas universitarias y becas-salario de hasta 800 euros mensuales"
+  },
+  {
+   "cita": "Estableceremos una moratoria indefinida a la creación de nuevas universidades privadas",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-7",
+   "pagina": 86,
+   "partido": "podemos",
+   "resumen": "Moratoria indefinida a nuevas universidades privadas"
+  },
+  {
+   "cita": "Plan Estatal de Gratuidad y Reutilización para garantizar que todo el alumnado pueda acceder gratuitamente a los libros de texto",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-8",
+   "pagina": 82,
+   "partido": "podemos",
+   "resumen": "Gratuidad universal de libros, material escolar, comedores, transporte y extraescolares"
+  },
+  {
+   "cita": "Incrementaremos la inversión pública en ciencia e innovación hasta alcanzar el 2 % del PIB.",
+   "eleccion": "generales-2026",
+   "id": "podemos-educacion-9",
+   "pagina": 87,
+   "partido": "podemos",
+   "resumen": "Inversión en ciencia del 2% del PIB y carrera investigadora estable"
+  },
+  {
+   "cita": "Destinar el 6 % del PIB estatal a l’educació i posar fi a l’infrafinançament del sistema educatiu, assegurant els recursos necessaris per reforçar l’escola pública, reduir les ràtios i millorar les condicions salarials del professorat.",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-1",
+   "pagina": 11,
+   "partido": "erc",
+   "resumen": "Destinar el 6 % del PIB estatal a educación, reducir ratios y mejorar salarios docentes"
+  },
+  {
+   "cita": "Establir un sistema de finançament estatal suficient i estable per fer efectiu l’accés universal i gratuït de tots els infants a una plaça educativa pública de 0 a 3 anys",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-2",
+   "pagina": 11,
+   "partido": "erc",
+   "resumen": "Financiación estatal para la educación pública y gratuita de 0 a 3 años con implantación progresiva"
+  },
+  {
+   "cita": "Defensar un model d’escola pública, laica, gratuïta i de qualitat, amb el català com a llengua vehicular i d’acollida, com a eina de cohesió social, inclusió i igualtat d’oportunitats.",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-3",
+   "pagina": 10,
+   "partido": "erc",
+   "resumen": "Blindar la escuela catalana pública, laica y gratuita con el catalán como lengua vehicular y la inmersión"
+  },
+  {
+   "cita": "Reclamar la plena sobirania de Catalunya per decidir, regular i gestionar el seu sistema educatiu, sense subordinació a les imposicions de l’Estat espanyol.",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-4",
+   "pagina": 11,
+   "partido": "erc",
+   "resumen": "Exigir las competencias exclusivas en educación para Cataluña"
+  },
+  {
+   "cita": "Assumir el compromís d’incrementar plurianualment la inversió estatal en universitats en un 0,07 % del PIB per assolir una despesa pública de l’1 % del PIB el 2030",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-5",
+   "pagina": 45,
+   "partido": "erc",
+   "resumen": "Aumentar la inversión estatal en universidades hasta el 1 % del PIB en 2030"
+  },
+  {
+   "cita": "Reduir la precarietat i la temporalitat, accelerar la contractació indefinida del personal investigador, millorar les retribucions i garantir una carrera professional digna",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-6",
+   "pagina": 45,
+   "partido": "erc",
+   "resumen": "Reducir la precariedad y temporalidad en universidades y centros de investigación"
+  },
+  {
+   "cita": "Ampliar les competències de l’Agència per a la Qualitat del Sistema Universitari de Catalunya (AQU) perquè assumeixi la totalitat dels processos d’avaluació, certificació i acreditació",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-7",
+   "pagina": 45,
+   "partido": "erc",
+   "resumen": "Dar a la agencia catalana AQU las competencias de evaluación y acreditación universitarias, hoy en ANECA"
+  },
+  {
+   "cita": "Eliminar el districte únic universitari. Cal que Catalunya pugui planificar l’accés a la universitat d’acord amb les necessitats del país.",
+   "eleccion": "generales-2026",
+   "id": "erc-educacion-8",
+   "pagina": 45,
+   "partido": "erc",
+   "resumen": "Eliminar el distrito único universitario"
+  },
+  {
+   "cita": "L ’escola catalana, amb el català com a llengua vehicular , és una línia vermella: cap llei ni cap tribunal no ha de decidir com s’ensenya a les aules de Catalunya.",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-1",
+   "pagina": 19,
+   "partido": "junts",
+   "resumen": "Defender la inmersión lingüística y el catalán como lengua vehicular en la escuela, como línea roja."
+  },
+  {
+   "cita": "Actualització dels mòduls de l’ensenyament concertat per tal d’adequar-los als costos reals.",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-2",
+   "pagina": 54,
+   "partido": "junts",
+   "resumen": "Alcanzar el 6 % del PIB en educación y actualizar los módulos de la concertada a costes reales."
+  },
+  {
+   "cita": "Cal universalitzar la gratuïtat de l’ensenyament postobligatori (16-18 anys) a tot el Servei d’Educació de Catalunya.",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-3",
+   "pagina": 54,
+   "partido": "junts",
+   "resumen": "Financiación pública estatal de la educación 0-3 y gratuidad universal de la enseñanza postobligatoria (16-18)."
+  },
+  {
+   "cita": "Aprovar la nostra Proposició de llei per crear un districte universitari propi a Catalunya i acabar amb el districte únic estatal, perquè les regles d’accés a les universitats catalanes es decideixin aquí.",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-4",
+   "pagina": 60,
+   "partido": "junts",
+   "resumen": "Crear un distrito universitario propio y traspasar totalmente las becas, con un sistema progresivo de becas salario."
+  },
+  {
+   "cita": "La inversió en universitats, que avui representa el 0,40 % del PIB, s’ha d’incrementar fins al 0,6 % del PIB en cinc anys",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-5",
+   "pagina": 54,
+   "partido": "junts",
+   "resumen": "Subir la inversión universitaria del 0,40 % al 0,6 % del PIB en cinco años y eliminar la tasa de reposición."
+  },
+  {
+   "cita": "Retornar el 100 % de l’IVA de la recerca, tal com estableix la normativa europea.",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-6",
+   "pagina": 54,
+   "partido": "junts",
+   "resumen": "Devolver el 100 % del IVA de la investigación y aumentar la inversión en grandes infraestructuras de investigación."
+  },
+  {
+   "cita": "I correspon al Parlament de Catalunya regular i acordar la naturalesa dels concerts.",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-7",
+   "pagina": 53,
+   "partido": "junts",
+   "resumen": "Derogar la LODE, que aún regula los conciertos, y que el Parlament de Catalunya regule su naturaleza."
+  },
+  {
+   "cita": "Aprovar un Estatut del becari que garanteixi una remuneració digna a tots els estudiants en pràctiques",
+   "eleccion": "generales-2026",
+   "id": "junts-educacion-8",
+   "pagina": 60,
+   "partido": "junts",
+   "resumen": "Aprobar un Estatuto del becario con remuneración digna para estudiantes en prácticas."
+  },
+  {
+   "cita": "Apostamos por una bajada de ratios como una oportunidad para mejorar la calidad educativa.",
+   "eleccion": "generales-2026",
+   "id": "bildu-educacion-1",
+   "pagina": 11,
+   "partido": "bildu",
+   "resumen": "Bajar las ratios para mejorar la calidad y la atención personalizada"
+  },
+  {
+   "cita": "Aumentar la financiación, acercándonos progresivamente al 6% de inversión definido por la UNESCO.",
+   "eleccion": "generales-2026",
+   "id": "bildu-educacion-2",
+   "pagina": 12,
+   "partido": "bildu",
+   "resumen": "Aumentar la financiación educativa hacia el 6 % del PIB que define la UNESCO"
+  },
+  {
+   "cita": "Apostar por la estabilización de las profesionales, mejorando sus condiciones laborales y aumentando la formación para adecuarse a las nuevas necesidades.",
+   "eleccion": "generales-2026",
+   "id": "bildu-educacion-3",
+   "pagina": 11,
+   "partido": "bildu",
+   "resumen": "Estabilizar al profesorado y mejorar sus condiciones laborales y formación"
+  },
+  {
+   "cita": "Apoyaremos cambios normativos que tengan por objetivo reforzar la atención del alumnado con necesi - dades educativas especiales.",
+   "eleccion": "generales-2026",
+   "id": "bildu-educacion-4",
+   "pagina": 12,
+   "partido": "bildu",
+   "resumen": "Apoyar cambios normativos para reforzar la atención al alumnado con necesidades educativas especiales"
+  },
+  {
+   "cita": "Preservar las competencias educativas de Euskadi, evitando interferencias estatales en los ámbitos de decisión que corresponden a las instituciones vascas.",
+   "eleccion": "generales-2026",
+   "id": "pnv-educacion-1",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Preservar las competencias educativas de Euskadi frente a interferencias estatales"
+  },
+  {
+   "cita": "Defender la capacidad normativa del Sistema Vasco de Becas, para mantener una política propia de apoyo al estudio adaptada a la realidad de Euskadi.",
+   "eleccion": "generales-2026",
+   "id": "pnv-educacion-2",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Defender la capacidad normativa del Sistema Vasco de Becas"
+  },
+  {
+   "cita": "Fortalecer la Formación Profesional Dual, favoreciendo la colaboración entre los centros formativos y las empresas y su conexión con las oportunidades de empleo.",
+   "eleccion": "generales-2026",
+   "id": "pnv-educacion-3",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Fortalecer la Formación Profesional Dual conectada con las empresas y el empleo"
+  },
+  {
+   "cita": "Defender la capacidad de Euskadi para decidir sobre la gobernanza de sus universidades e impulsar su participación en proyectos universitarios europeos.",
+   "eleccion": "generales-2026",
+   "id": "pnv-educacion-4",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Defender la capacidad de Euskadi para decidir la gobernanza de sus universidades y su participación en proyectos europeos"
+  },
+  {
+   "cita": "Impulsar una educación inclusiva, plurilingüe e intercultural, que garantice los derechos de la infancia y la adolescencia y la igualdad de oportunidades.",
+   "eleccion": "generales-2026",
+   "id": "pnv-educacion-5",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Educación inclusiva, plurilingüe e intercultural"
+  },
+  {
+   "cita": "Reforzar la coeducación y la educación afectivo-sexual en igualdad, promoviendo el respeto a la diversidad y la prevención de cualquier forma de discriminación y violencia.",
+   "eleccion": "generales-2026",
+   "id": "pnv-educacion-6",
+   "pagina": 10,
+   "partido": "pnv",
+   "resumen": "Reforzar coeducación y educación afectivo-sexual"
+  },
+  {
+   "cita": "Impulsar una regulación de las prácticas formativas que garantice los derechos del alumnado y preserve su carácter educativo",
+   "eleccion": "generales-2026",
+   "id": "pnv-educacion-7",
+   "pagina": 9,
+   "partido": "pnv",
+   "resumen": "Regular las prácticas formativas garantizando derechos del alumnado y respetando la FP Dual"
+  },
+  {
+   "cita": "sustentado nunha única rede de ensino, a pública, con servizos complementarios, con libros de texto, material escolar e actividades extraescolares gratuítas",
+   "eleccion": "generales-2026",
+   "id": "bng-educacion-1",
+   "pagina": 34,
    "partido": "bng",
-   "resumen": "Educación pública, universal y gratuita de 0 a 18 años, obligatoria de 3 a 18, con una única red pública, laica y coeducativa"
+   "resumen": "Educación pública, universal y gratuita de 0 a 18 años, obligatoria de 3 a 18, con una única red pública y fin de la concertada"
   },
   {
    "cita": "No camiño da supresión dos concertos en todos os niveis educativos, eliminación destes no ensino non-obrigatorio",
-   "eleccion": "generales-2023",
+   "eleccion": "generales-2026",
    "id": "bng-educacion-2",
-   "pagina": 33,
+   "pagina": 35,
    "partido": "bng",
-   "resumen": "Suprimir progresivamente los conciertos educativos y vigilar la eliminación de los de centros que segregan por sexo"
+   "resumen": "Suprimir progresivamente los conciertos educativos, empezando por la enseñanza no obligatoria y los centros que segregan por sexo"
   },
   {
    "cita": "A materia de Relixión non formará parte do currículo escolar",
-   "eleccion": "generales-2023",
+   "eleccion": "generales-2026",
    "id": "bng-educacion-3",
-   "pagina": 33,
+   "pagina": 35,
    "partido": "bng",
-   "resumen": "Sacar la religión del currículo escolar y renegociar el concordato"
+   "resumen": "Sacar la asignatura de Religión del currículo y renegociar el concordato"
   },
   {
-   "cita": "apostando polo crecemento dos orzamentos destinados á educación até lle dedicar, como mínimo, 7 % do PIB",
-   "eleccion": "generales-2023",
+   "cita": "apostando polo crecemento dos orzamentos destinados á educación até lle dedicar, como mínimo, 7% do PIB",
+   "eleccion": "generales-2026",
    "id": "bng-educacion-4",
-   "pagina": 34,
+   "pagina": 35,
    "partido": "bng",
-   "resumen": "Destinar al menos el 7 % del PIB a educación y 1,5 % del PIB a universidades públicas"
+   "resumen": "Destinar al menos el 7% del PIB a educación"
   },
   {
-   "cita": "Transferir a competencia da xestión e da concesión de bolsas e axudas ao estudo universitario",
-   "eleccion": "generales-2023",
+   "cita": "que Galiza poida organizar e ordenar o sistema educativo mediante unha Lei galega de educación que regule o noso sistema educativo até o Bacharelato",
+   "eleccion": "generales-2026",
    "id": "bng-educacion-5",
    "pagina": 34,
    "partido": "bng",
-   "resumen": "Transferir a Galicia las competencias de becas y ayudas al estudio universitario"
+   "resumen": "Leyes educativas gallegas propias (educación, FP, enseñanzas artísticas, sistema universitario) y transferencia de competencias"
   },
   {
-   "cita": "mediante unha Lei Galega de Educación que regule o noso sistema educativo até o Bacharelato, unha Lei Galega da Formación Profesional",
-   "eleccion": "generales-2023",
+   "cita": "Incrementar o financiamento das universidade públicas, tomando como referencia o 1,5% do PIB",
+   "eleccion": "generales-2026",
    "id": "bng-educacion-6",
-   "pagina": 32,
+   "pagina": 36,
    "partido": "bng",
-   "resumen": "Leyes gallegas de educación, FP, enseñanzas artísticas y sistema universitario"
+   "resumen": "Financiar las universidades públicas con referencia al 1,5% del PIB y eliminar la precariedad del profesorado"
   },
   {
-   "cita": "Garantir o dereito a estudar e realizar os exames da UNEd en galego, nomeadamente nos centros situados na Galiza.",
-   "eleccion": "generales-2023",
+   "cita": "Transferir a competencia da xestión e da concesión de bolsas e axudas ao estudo universitario",
+   "eleccion": "generales-2026",
    "id": "bng-educacion-7",
-   "pagina": 61,
+   "pagina": 36,
    "partido": "bng",
-   "resumen": "Garantizar el derecho a estudiar y examinarse en gallego en la UNED"
+   "resumen": "Transferir a Galiza las becas y ayudas al estudio universitario y la UNED"
+  },
+  {
+   "cita": "Programas específicos de financiamento de vivenda para o estudantado, en especial a través de residencias públicas universitarias.",
+   "eleccion": "generales-2026",
+   "id": "bng-educacion-8",
+   "pagina": 36,
+   "partido": "bng",
+   "resumen": "Residencias públicas universitarias y financiación del transporte universitario"
   }
  ],
  "sin_postura": [],

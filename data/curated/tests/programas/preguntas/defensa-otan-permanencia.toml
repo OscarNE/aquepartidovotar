@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: El PP propone seguir en la OTAN y reforzar los contingentes españoles; Junts y PSOE apuestan por una defensa europea más integrada (Junts, expresamente complementaria de la OTAN); ERC plantea una UE con autonomía estratégica y estrategia de seguridad propia respecto de la OTAN; Podemos, BNG y Bildu proponen salir de la OTAN, y Podemos y BNG además acabar con la presencia militar estadounidense.
+
+id = "defensa-otan-permanencia"
+tema = "defensa"
+texto = "¿Qué relación debería tener España con la OTAN?"
+contexto = "España es miembro de la OTAN, lo que implica compromisos con los aliados y la presencia de tropas y bases de Estados Unidos en territorio español. Los partidos difieren en si debe seguir en la alianza y en qué papel ha de tener la defensa europea."
+propuestas = ["pp-defensa-3", "junts-defensa-2", "psoe-defensa-2", "erc-defensa-2", "podemos-defensa-1", "bng-defensa-1", "bng-defensa-3", "bildu-defensa-1"]
+
+[[respuestas]]
+id = "reforzar"
+texto = "Seguir en la OTAN y reforzar los contingentes españoles cuando sea necesario."
+
+[[respuestas]]
+id = "complementar"
+texto = "Seguir en la OTAN y avanzar hacia una defensa europea más integrada que la complemente."
+
+[[respuestas]]
+id = "autonomia-ue"
+texto = "Dar prioridad a una defensa y una estrategia de seguridad propias de la UE, con autonomía respecto de la OTAN."
+
+[[respuestas]]
+id = "salir"
+texto = "Salir de la OTAN y poner fin a la presencia militar estadounidense en España."

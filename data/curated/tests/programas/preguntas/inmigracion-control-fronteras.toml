@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Vox propone militarizar la frontera; PP, más agentes, vallas y rechazo también de entradas a nado; Frente Amplio, Podemos y BNG derogar el rechazo y las devoluciones en caliente; PSOE y ERC ampliar vías legales y seguras.
+
+id = "inmigracion-control-fronteras"
+tema = "inmigracion"
+texto = "¿Cómo debería gestionar España el control de sus fronteras?"
+contexto = "Hay quien prioriza frenar las entradas irregulares y quien prioriza garantizar derechos y vías de acceso. Las medidas tienen costes y consecuencias humanitarias y de seguridad distintas."
+propuestas = ["vox-inmigracion-11", "vox-inmigracion-10", "pp-inmigracion-2", "pp-inmigracion-3", "frente-amplio-inmigracion-3", "podemos-inmigracion-1", "bng-inmigracion-2", "psoe-inmigracion-2", "erc-inmigracion-3"]
+
+[[respuestas]]
+id = "militarizar"
+texto = "Proteger la frontera con participación de las Fuerzas Armadas y reforzar el rechazo en la frontera."
+
+[[respuestas]]
+id = "refuerzo-policial"
+texto = "Reforzar agentes y vallas, con identificación rápida y devolución de quienes entren irregularmente."
+
+[[respuestas]]
+id = "derogar-rechazo"
+texto = "Acabar con el rechazo en frontera y las devoluciones en caliente, y garantizar el derecho a solicitar asilo."
+
+[[respuestas]]
+id = "vias-legales"
+texto = "Centrar el esfuerzo en ampliar vías legales y seguras de entrada y una política europea solidaria."

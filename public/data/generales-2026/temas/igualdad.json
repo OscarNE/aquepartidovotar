@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -654,12 +660,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -668,192 +675,55 @@
       ],
       "questions": [
         {
-          "id": "igualdad-ley-violencia-genero",
+          "id": "igualdad-leyes-violencia-genero",
           "level": 20,
-          "prompt": "¿Qué debería hacerse con la actual ley integral contra la violencia de género, que se centra en la violencia ejercida contra las mujeres por sus parejas o exparejas?",
-          "context": "La ley vigente regula la violencia contra las mujeres en el ámbito de la pareja. Los partidos proponen mantenerla con el Pacto de Estado, ampliar su alcance o derogarla.",
+          "prompt": "¿Qué cambios, si los hay, haría en las leyes actuales sobre violencia de género?",
+          "context": "Existen leyes específicas sobre violencia de género. Los partidos plantean posturas distintas sobre si deben derogarse, ampliarse a más formas de violencia o mantenerse reforzando su aplicación.",
           "answers": [
             {
-              "id": "mantener-actualizar",
-              "label": "Mantener la ley actual y desarrollarla con el Pacto de Estado, evaluando y actualizando sus medidas.",
+              "id": "derogar-sustituir",
+              "label": "Derogarlas y sustituirlas por otras normas de protección de las víctimas de violencia.",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": [
                     "programa:pp-igualdad-1"
                   ]
                 },
                 "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-igualdad-4"
+                    "programa:psoe-igualdad-1",
+                    "programa:psoe-igualdad-2"
                   ]
                 },
                 "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-igualdad-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-igualdad-4"
-                  ]
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-igualdad-1"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-igualdad-1",
-                    "programa:junts-igualdad-2"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-igualdad-2"
-                  ]
-                },
-                "pnv": {
                   "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-igualdad-1"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-igualdad-3",
-                    "programa:bng-igualdad-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "ampliar-todas-formas",
-              "label": "Ampliar la ley para que cubra todas las formas de violencia contra las mujeres, dentro y fuera de la pareja.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-igualdad-2",
-                    "programa:pp-igualdad-5"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-igualdad-4",
-                    "programa:psoe-igualdad-5"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:vox-igualdad-1",
-                    "programa:vox-igualdad-4"
+                    "programa:vox-igualdad-2"
                   ]
                 },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-igualdad-4"
+                    "programa:frente-amplio-igualdad-1",
+                    "programa:frente-amplio-igualdad-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-igualdad-3"
                   ]
                 },
                 "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-igualdad-1",
-                    "programa:erc-igualdad-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-igualdad-1"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-igualdad-2"
-                  ]
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-igualdad-6",
-                    "programa:pnv-igualdad-7"
-                  ]
-                },
-                "bng": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-igualdad-1",
-                    "programa:bng-igualdad-2",
-                    "programa:bng-igualdad-3"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "derogar-norma-general",
-              "label": "Derogar la ley y proteger a todas las víctimas de violencia en el hogar con una norma común, sin distinguir por sexo.",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-igualdad-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-igualdad-4"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-igualdad-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-igualdad-4"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
                     "programa:erc-igualdad-1"
@@ -863,102 +733,190 @@
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-igualdad-1"
+                    "programa:junts-igualdad-3"
                   ]
                 },
                 "bildu": {
                   "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-igualdad-2"
+                    "programa:bildu-igualdad-1",
+                    "programa:bildu-igualdad-3"
                   ]
                 },
                 "pnv": {
-                  "effect": -2,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-igualdad-1"
+                    "programa:pnv-igualdad-2",
+                    "programa:pnv-igualdad-3"
                   ]
                 },
                 "bng": {
-                  "effect": -2,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bng-igualdad-1",
-                    "programa:bng-igualdad-3"
+                    "programa:bng-igualdad-1"
                   ]
                 }
               }
             },
             {
-              "id": "derogar-sin-sustituto",
-              "label": "Derogar la ley y aplicar solo el Código Penal general, sin una norma específica para este tipo de violencia.",
+              "id": "ampliar-formas",
+              "label": "Reformarlas para ampliar su alcance a más formas de violencia, como la económica, la digital o la vicaria.",
               "positions": {
                 "pp": {
-                  "effect": -2,
+                  "effect": 0,
                   "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-igualdad-1",
+                    "programa:psoe-igualdad-2",
+                    "programa:psoe-igualdad-3"
+                  ]
+                },
+                "vox": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-igualdad-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-igualdad-2"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-igualdad-3",
+                    "programa:podemos-igualdad-9"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-igualdad-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-igualdad-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-igualdad-1",
+                    "programa:bildu-igualdad-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-igualdad-2",
+                    "programa:pnv-igualdad-3"
+                  ]
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-1",
+                    "programa:bng-igualdad-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-reforzar",
+              "label": "Mantener su contenido actual y reforzar su aplicación con más medios y coordinación.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:pp-igualdad-1",
+                    "programa:pp-igualdad-2",
                     "programa:pp-igualdad-4"
                   ]
                 },
                 "psoe": {
-                  "effect": -2,
+                  "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-igualdad-4"
+                    "programa:psoe-igualdad-1"
                   ]
                 },
                 "vox": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-igualdad-1"
+                    "programa:vox-igualdad-1",
+                    "programa:vox-igualdad-3"
                   ]
                 },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "estimated",
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-igualdad-4"
+                    "programa:frente-amplio-igualdad-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-igualdad-1"
                   ]
                 },
                 "erc": {
-                  "effect": -2,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:erc-igualdad-1",
                     "programa:erc-igualdad-2"
                   ]
                 },
                 "junts": {
-                  "effect": -1,
+                  "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-igualdad-1",
-                    "programa:junts-igualdad-2"
+                    "programa:junts-igualdad-3",
+                    "programa:junts-igualdad-5"
                   ]
                 },
                 "bildu": {
-                  "effect": -1,
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-igualdad-2"
+                    "programa:bildu-igualdad-1"
                   ]
                 },
                 "pnv": {
-                  "effect": -2,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:pnv-igualdad-1",
-                    "programa:pnv-igualdad-7"
+                    "programa:pnv-igualdad-2",
+                    "programa:pnv-igualdad-4"
                   ]
                 },
                 "bng": {
-                  "effect": -2,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:bng-igualdad-1",
                     "programa:bng-igualdad-3"
                   ]
                 }
@@ -967,149 +925,14 @@
           ]
         },
         {
-          "id": "igualdad-juzgados-violencia",
+          "id": "igualdad-prostitucion",
           "level": 50,
-          "prompt": "¿Qué debería hacerse con los juzgados de violencia sobre la mujer?",
-          "context": "En España existen juzgados especializados en violencia sobre la mujer. Los programas electorales proponen desde suprimirlos hasta extender su presencia por el territorio o ampliar los delitos que juzgan.",
+          "prompt": "¿Qué enfoque debería adoptar la ley respecto a la prostitución?",
+          "context": "Los programas proponen enfoques distintos: algunos actúan sobre la prostitución en sí y otros se centran en la trata y la explotación.",
           "answers": [
             {
-              "id": "suprimir",
-              "label": "Suprimirlos, de modo que los juzgados ordinarios se encarguen de estos casos.",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-igualdad-4",
-                    "programa:pp-igualdad-5"
-                  ]
-                },
-                "psoe": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-igualdad-4"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-igualdad-4"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-igualdad-4"
-                  ]
-                },
-                "erc": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-igualdad-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-igualdad-1"
-                  ]
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-igualdad-2"
-                  ]
-                },
-                "pnv": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-igualdad-7"
-                  ]
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-igualdad-1"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "mantener",
-              "label": "Mantenerlos como están, con las competencias y la implantación territorial actuales.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-igualdad-5"
-                  ]
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-igualdad-4"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-igualdad-4"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-igualdad-4"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-igualdad-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-igualdad-7"
-                  ]
-                },
-                "bng": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-igualdad-1"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "extender-territorio",
-              "label": "Extender su implantación a más lugares del territorio, sin cambiar los delitos que juzgan.",
+              "id": "abolir",
+              "label": "Abolirla por ley: prohibir el proxenetismo y sancionar a quienes la organizan o la contratan.",
               "positions": {
                 "pp": {
                   "effect": 0,
@@ -1124,23 +947,238 @@
                   ]
                 },
                 "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-igualdad-4"
-                  ]
-                },
-                "sumar": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-igualdad-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-igualdad-6"
+                  ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-igualdad-2"
+                    "programa:erc-igualdad-3"
                   ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "solo-trata",
+              "label": "Aprobar una ley contra la trata que persiga a las redes y proteja a las víctimas, sin tocar la situación de la prostitución.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-igualdad-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-igualdad-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-igualdad-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-igualdad-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-igualdad-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "regularizar-apoyo",
+              "label": "Aprobar una ley contra la trata y la explotación que además dé regularización y apoyo a quienes ejercen la prostitución.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-igualdad-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-igualdad-4"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-igualdad-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-igualdad-6"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-igualdad-3"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-igualdad-5"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "igualdad-paridad-listas",
+          "level": 50,
+          "prompt": "¿Cómo debería garantizarse la presencia de mujeres en listas electorales y cargos públicos?",
+          "context": "La ley de paridad actual exige representación equilibrada; se debate cuánto reforzarla o flexibilizarla.",
+          "answers": [
+            {
+              "id": "paridad-total",
+              "label": "Garantizar por ley que las mujeres ocupen la mitad de los puestos en todos los niveles del Estado.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-igualdad-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-igualdad-4"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-igualdad-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "junts": {
                   "effect": 0,
@@ -1159,59 +1197,57 @@
                 },
                 "bng": {
                   "effect": 1,
-                  "confidence": "documented",
+                  "confidence": "estimated",
                   "sources": [
-                    "programa:bng-igualdad-1"
+                    "programa:bng-igualdad-4"
                   ]
                 }
               }
             },
             {
-              "id": "ampliar-competencias",
-              "label": "Ampliar los delitos que juzgan, como los sexuales, y especializar a sus jueces y fiscales.",
+              "id": "cremallera-minimo",
+              "label": "Mantener la lista cremallera como mínimo, permitiendo más mujeres seguidas en puestos elegibles.",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-igualdad-5"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:psoe-igualdad-4"
+                    "programa:psoe-igualdad-9"
                   ]
                 },
                 "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-igualdad-4"
-                  ]
-                },
-                "sumar": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-igualdad-4"
-                  ]
+                  "sources": []
                 },
-                "erc": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-igualdad-1",
-                    "programa:erc-igualdad-2"
+                    "programa:frente-amplio-igualdad-4"
                   ]
                 },
-                "junts": {
-                  "effect": 1,
+                "podemos": {
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-igualdad-1"
+                    "programa:podemos-igualdad-7"
                   ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "bildu": {
                   "effect": 0,
@@ -1219,18 +1255,79 @@
                   "sources": []
                 },
                 "pnv": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-igualdad-6",
-                    "programa:pnv-igualdad-7"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "bng": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bng-igualdad-1"
+                    "programa:bng-igualdad-4"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "seguimiento",
+              "label": "Mantener la ley actual y reforzar su seguimiento con informes públicos.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-igualdad-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-igualdad-4"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-igualdad-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-igualdad-4"
                   ]
                 }
               }
@@ -1336,159 +1433,278 @@
         "bng": "abstain"
       }
     },
+    "programa:bildu-igualdad-1": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 19",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19",
+      "quote": "Avanzar en el reconocimiento y penalización de la violencia vicaria. Identificar así tanto sus causas como consecuencias. Desarrollaremos medidas de prevención y reparación para combatirla.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19:~:text=Avanzar%20en%20el%20reconocimiento%20y%20penalizaci%C3%B3n%20de%20la,Desarrollaremos%20medidas%20de%20prevenci%C3%B3n%20y%20reparaci%C3%B3n%20para%20combatirla."
+    },
     "programa:bildu-igualdad-2": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 10",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10",
-      "quote": "Además de reforzar la lucha contra la violencia machista desde todos los ámbitos, trabajaremos por la igualdad real y efectiva desde los valores transformadores feministas",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10:~:text=Adem%C3%A1s%20de%20reforzar%20la,los%20valores%20transformadores%20feministas"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 19",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19",
+      "quote": "Prevenir las violencias sexuales en el ámbito digital, que comprenden la difusión de actos de violencia sexual a través de medios tecnológicos.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19:~:text=Prevenir%20las%20violencias%20sexuales,trav%C3%A9s%20de%20medios%20tecnol%C3%B3gicos."
+    },
+    "programa:bildu-igualdad-3": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 19",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19",
+      "quote": "Combatir los discursos antifeministas y los discursos que niegan y normalizan la violencia machista.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19:~:text=Combatir%20los%20discursos%20antifeministas,normalizan%20la%20violencia%20machista."
     },
     "programa:bng-igualdad-1": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
-      "quote": "Creación de xulgados exclusivos de violencia machista, nos que tamén se inclúa o tratamento dos delitos sexuais, en Lugo, Ourense, Compostela, Ferrol e Pontevedra.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Creaci%C3%B3n%20de%20xulgados%20exclusivos,Compostela%2C%20Ferrol%20e%20Pontevedra."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 24",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=24",
+      "quote": "realizar unha reforma lexislativa integral que garanta a cobertura de todos os tipos de violencias contra as mulleres na lei orgánica correspondente e que outorgue rango de lei efectivo á violencia vicaria",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=24:~:text=realizar%20unha%20reforma%20lexislativa,efectivo%20%C3%A1%20violencia%20vicaria"
     },
     "programa:bng-igualdad-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
-      "quote": "Revisar a lexislación en materia de violencia sexual, de forma que o consentimento sexa o elemento central, en liña coas exixencias e acordos do Convenio de Istambul",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Revisar%20a%20lexislaci%C3%B3n%20en,do%20Convenio%20de%20Istambul"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 25",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=25",
+      "quote": "Introducir o termo feminicidio na lexislación española e impulsar un Estatuto de Vítima de Feminicidio para unha abordaxe integral da violencia machista.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=25:~:text=Introducir%20o%20termo%20feminicidio,integral%20da%20violencia%20machista."
     },
     "programa:bng-igualdad-3": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
-      "quote": "Introdución do termo feminicidio na lexislación española e impulso dun Estatuto de Vítima de Feminicidio para unha abordaxe integral da violencia machista.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Introduci%C3%B3n%20do%20termo%20feminicidio,integral%20da%20violencia%20machista."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 25",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=25",
+      "quote": "Xeneralizar a elaboración de informes forenses de valoración de risco complementarios aos policiais, así como revisar periodicamente o sistema VioGén",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=25:~:text=Xeneralizar%20a%20elaboraci%C3%B3n%20de,periodicamente%20o%20sistema%20VioG%C3%A9n"
     },
     "programa:bng-igualdad-4": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 22",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22",
-      "quote": "Impulso das mudanzas necesarias para estender os mecanismos de xeolocalización do agresor a partir daqueles casos con valoración de risco medio.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=22:~:text=Impulso%20das%20mudanzas%20necesarias,valoraci%C3%B3n%20de%20risco%20medio."
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 25",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=25",
+      "quote": "modificando a Lei de paridade, Lei Orgánica 2/2024, para permitir a presenza de correlativa de máis mulleres nas listas electorais.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=25:~:text=modificando%20a%20Lei%20de,mulleres%20nas%20listas%20electorais."
+    },
+    "programa:bng-igualdad-5": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 26",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=26",
+      "quote": "Impulsar medidas estratéxicas conducentes á abolición da prostitución desde unha perspectiva que puna e persiga o proxeneta e prostituidor",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=26:~:text=Impulsar%20medidas%20estrat%C3%A9xicas%20conducentes,o%20proxeneta%20e%20prostituidor"
     },
     "programa:erc-igualdad-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 46",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46",
-      "quote": "Ampliar la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género , per tal que contempli la prevenció i la reparació per a totes les formes i àmbits de les violències contra les dones",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46:~:text=Ampliar%20la%20Ley%20Org%C3%A1nica,viol%C3%A8ncies%20contra%20les%20dones"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 24",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24",
+      "quote": "Reformar la Llei orgànica 1/2004 i la resta de legislació estatal per garantir la prevenció, detecció, protecció i reparació davant totes les violències masclistes, incloses l’econòmica, la vicària i la digital.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24:~:text=masclista.-,Reformar%20la%20Llei%20org%C3%A0nica,vic%C3%A0ria%20i%20la%20digital."
     },
     "programa:erc-igualdad-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 46",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46",
-      "quote": "Ampliació dels Jutjats especialitzats, convertint els Jutjats de VIDO en jutjats de violències masclistes (incloent tots els àmbits i formes, per descomptat també les violències sexuals).",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=46:~:text=Ampliaci%C3%B3%20dels%20Jutjats%20especialitzats%2C,tamb%C3%A9%20les%20viol%C3%A8ncies%20sexuals%29."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 24",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24",
+      "quote": "Establir garanties normatives, pressupostàries i institucionals que assegurin la continuïtat de les polítiques feministes, els serveis d’atenció i els recursos de prevenció de les violències masclistes.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24:~:text=Establir%20garanties%20normatives%2C%20pressupost%C3%A0ries,de%20les%20viol%C3%A8ncies%20masclistes."
     },
-    "programa:junts-igualdad-1": {
+    "programa:erc-igualdad-3": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 111",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111",
-      "quote": "Impulsar polítiques de sensibilització i prevenció sobre les violències masclistes, que incloguin un acompanyament a la víctima en tot el procés",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111:~:text=Impulsar%20pol%C3%ADtiques%20de%20sensibilitzaci%C3%B3,en%20tot%20el%20proc%C3%A9s"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 24",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24",
+      "quote": "Aprovar una llei integral contra el tràfic i l’explotació d’éssers humans. Reforçar la prevenció, la persecució dels delictes i la protecció i reparació de les víctimes, especialment dones i nenes explotades sexualment.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24:~:text=Aprovar%20una%20llei%20integral,i%20nenes%20explotades%20sexualment."
     },
-    "programa:junts-igualdad-2": {
+    "programa:frente-amplio-igualdad-1": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 111",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111",
-      "quote": "Incloure en la legislació processal per tal que en casos de violència masclista la declaració de les dones i la dels menors sigui prova preconstituïda.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=111:~:text=Incloure%20en%20la%20legislaci%C3%B3,menors%20sigui%20prova%20preconstitu%C3%AFda."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 38",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=38",
+      "quote": "Asignaremos de forma obligatoria por ley al menos un 5 % del presupuesto no financiero del Estado a políticas de igualdad efectiva entre mujeres y hombres (superando el 4,4 % actual).",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=38:~:text=Asignaremos%20de%20forma%20obligatoria,el%204%2C4%20%25%20actual%29."
     },
-    "programa:pnv-igualdad-1": {
+    "programa:frente-amplio-igualdad-2": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 8",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=8",
-      "quote": "Cumplimiento en su integridad de las medias suscritas en el Pacto de Estado contra la Violencia de Género.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=8:~:text=Cumplimiento%20en%20su%20integridad,la%20Violencia%20de%20G%C3%A9nero."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 38",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=38",
+      "quote": "Estableceremos la suspensión cautelar automática del régimen de visitas, estancia y comunicaciones respecto al progenitor investigado por violencia machista, violencia vicaria, delitos contra la libertad sexual o violencia grave a menores",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=38:~:text=Estableceremos%20la%20suspensi%C3%B3n%20cautelar,violencia%20grave%20a%20menores"
     },
-    "programa:pnv-igualdad-6": {
+    "programa:frente-amplio-igualdad-4": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 27",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27",
-      "quote": "Desde EAJ-PNV hemos defendido que debe ser el consentimiento el elemento que determine si hay o no delito sexual",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27:~:text=Desde%20EAJ%2DPNV%20hemos%20defendido,o%20no%20delito%20sexual"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 37",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=37",
+      "quote": "Proponemos un modelo de listas en el que el formato cremallera se aplique como garantía mínima, permitiendo la presencia consecutiva de mujeres en puestos elegibles",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=37:~:text=Proponemos%20un%20modelo%20de,mujeres%20en%20puestos%20elegibles"
     },
-    "programa:pnv-igualdad-7": {
+    "programa:frente-amplio-igualdad-7": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 27",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27",
-      "quote": "Modifi car la legislación para la especialización en violencia sexual de la fi scalía y jueces que sirvan en los juzgados especializados de violencia sobre la mujer",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=27:~:text=Modifi%20car%20la%20legislaci%C3%B3n%20para%20la%20especializaci%C3%B3n%20en,los%20juzgados%20especializados%20de%20violencia%20sobre%20la%20mujer"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 39",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=39",
+      "quote": "Asignación de al menos 250 millones de euros para la atención integral a mu - jeres víctimas de trata y explotación sexual",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=39:~:text=Asignaci%C3%B3n%20de%20al%20menos,trata%20y%20explotaci%C3%B3n%20sexual"
+    },
+    "programa:junts-igualdad-3": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 33",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=33",
+      "quote": "La declaració de la víctima s’ha de poder fer com a prova preconstituïda quan la llei ho permeti, perquè no l’hagi de repetir una vegada i una altra",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=33:~:text=La%20declaraci%C3%B3%20de%20la,vegada%20i%20una%20altra"
+    },
+    "programa:junts-igualdad-4": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 33",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=33",
+      "quote": "Tancar els buits legals davant la creació i difusió sense consentiment d’imatges íntimes manipulades amb intel·ligència artificial i la suplantació d’identitat per assetjar sexualment",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=33"
+    },
+    "programa:junts-igualdad-5": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 34",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=34",
+      "quote": "Reclamar la transferència efectiva dels recursos econòmics estatals destinats a les polítiques d’igualtat i contra les violències masclistes",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=34:~:text=Reclamar%20la%20transfer%C3%A8ncia%20efectiva,contra%20les%20viol%C3%A8ncies%20masclistes"
+    },
+    "programa:pnv-igualdad-2": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 26",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26",
+      "quote": "Asegurar el cumplimiento íntegro de las medidas estatales del Pacto de Estado contra la Violencia de Género renovado en 2025, especialmente en materia de violencia digital, económica y protección de las víctimas.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26:~:text=Asegurar%20el%20cumplimiento%20%C3%ADntegro,protecci%C3%B3n%20de%20las%20v%C3%ADctimas."
+    },
+    "programa:pnv-igualdad-3": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 26",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26",
+      "quote": "Favorecer una regulación que reconozca y defina adecuadamente la violencia vicaria, garantizando su prevención y tratamiento en los sistemas de protección y atención.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26:~:text=Favorecer%20una%20regulaci%C3%B3n%20que,de%20protecci%C3%B3n%20y%20atenci%C3%B3n."
+    },
+    "programa:pnv-igualdad-4": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 26",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26",
+      "quote": "Promover nuevos órganos judiciales especializados y reforzar las secciones de Violencia sobre la Mujer en Euskadi, especialmente en Vitoria-Gasteiz y Barakaldo, con medios humanos y materiales suficientes.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=26:~:text=Promover%20nuevos%20%C3%B3rganos%20judiciales,humanos%20y%20materiales%20suficientes."
+    },
+    "programa:podemos-igualdad-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 51",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=51",
+      "quote": "Creación de un fondo de contingencia de mil millones de euros para las políticas contra todas las formas de violencia machista",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=51:~:text=Creaci%C3%B3n%20de%20un%20fondo%20de%20contingencia%20de%20mil,pol%C3%ADticas%20contra%20todas%20las%20formas%20de%20violencia%20machista"
+    },
+    "programa:podemos-igualdad-3": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 56",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=56",
+      "quote": "Por eso se actualizará esta definición conforme a lo que exige el Convenio de Estambul, se ampliará para abordar también nuevas formas de violencias machistas como la política y la digital",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=56:~:text=Por%20eso%20se%20actualizar%C3%A1,pol%C3%ADtica%20y%20la%20digital"
+    },
+    "programa:podemos-igualdad-6": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 55",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=55",
+      "quote": "Aprobación de la Ley Integral contra todas las formas de Trata de personas y Explotación.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=55:~:text=Aprobaci%C3%B3n%20de%20la%20Ley,de%20personas%20y%20Explotaci%C3%B3n."
+    },
+    "programa:podemos-igualdad-7": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 58",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=58",
+      "quote": "Las mujeres somos la mitad de la población y por ello debemos ocupar la mitad de los puestos en todos los niveles del Estado.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=58:~:text=Las%20mujeres%20somos%20la,los%20niveles%20del%20Estado."
+    },
+    "programa:podemos-igualdad-9": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 51",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=51",
+      "quote": "Combatir los discursos de odio en internet responsabilizando a los propietarios de las redes sociales o plataformas digitales en las que tengan lugar los mismos",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=51:~:text=Combatir%20los%20discursos%20de,tengan%20lugar%20los%20mismos"
     },
     "programa:pp-igualdad-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 62",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62",
-      "quote": "CUMPLIREMOS EL PACTO DE ESTADO CONTRA LA VIOLENCIA DE GÉNERO PROMOVIDO POR EL PARTIDO POPULAR, evaluando cada una de sus medidas y actualizando los contenidos para una mayor efectividad",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62:~:text=CUMPLIREMOS%20EL%20PACTO%20DE,para%20una%20mayor%20efectividad"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 17",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17",
+      "quote": "El sistema pasará a depender del Ministerio del Interior, con supervisión continua de las fuerzas de seguridad, y conservaremos íntegros sus datos para que sirvan como prueba.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17:~:text=El%20sistema%20pasar%C3%A1%20a,que%20sirvan%20como%20prueba."
     },
     "programa:pp-igualdad-2": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 62",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62",
-      "quote": "Modificaremos la ley para tipificar la violencia digital y luchar contra la violencia de control, amenazas o violencia psicológica a través de los móviles y otros dispositivos digitales.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62:~:text=Modificaremos%20la%20ley%20para,y%20otros%20dispositivos%20digitales."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 17",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17",
+      "quote": "Integraremos los servicios asistenciales autonómicos y municipales en VioGen para que Policía, Justicia y asistencia actúen sin dejar espacios de desprotección.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17:~:text=Integraremos%20los%20servicios%20asistenciales,dejar%20espacios%20de%20desprotecci%C3%B3n."
+    },
+    "programa:pp-igualdad-3": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 17",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17",
+      "quote": "Aprobaremos una ley integral contra la trata de seres humanos para proteger a las víctimas y perseguir a las redes que se lucran con ellas.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17:~:text=Aprobaremos%20una%20ley%20integral,se%20lucran%20con%20ellas."
     },
     "programa:pp-igualdad-4": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 62",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62",
-      "quote": "REFORZAREMOS LAS UNIDADES DE ATENCIÓN DE LA FAMILIA Y DE LA MUJER (UFAM) de la Policía Nacional y los Equipos Mujer-Menor (EMUME) de la Guardia Civil.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=62:~:text=REFORZAREMOS%20LAS%20UNIDADES%20DE,de%20la%20Guardia%20Civil."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 17",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17",
+      "quote": "Dotaremos de más medios y mayor especialización a las secciones de violencia sobre la mujer de los tribunales.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=17:~:text=Dotaremos%20de%20m%C3%A1s%20medios%20y%20mayor%20especializaci%C3%B3n%20a,de%20violencia%20sobre%20la%20mujer%20de%20los%20tribunales."
     },
-    "programa:pp-igualdad-5": {
+    "programa:psoe-igualdad-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 63",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=63",
-      "quote": "REFORMAREMOS LA LEY ORGÁNICA DEL PODER JUDICIAL para atribuir la competencia a los Juzgados de Violencia Sobre la Mujer de todos los delitos comprendidos en el ámbito de aplicación del Convenio de Estambul.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=63:~:text=REFORMAREMOS%20LA%20LEY%20ORG%C3%81NICA,del%20Convenio%20de%20Estambul."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 82",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=82",
+      "quote": "Aprobar una nueva Estrategia Estatal para combatir las Violencias Machistas, profundizando en la prevención, protección y respuesta frente a las nuevas formas de violencia contra las mujeres.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=82:~:text=Aprobar%20una%20nueva%20Estrategia,violencia%20contra%20las%20mujeres."
+    },
+    "programa:psoe-igualdad-2": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 82",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=82",
+      "quote": "Aprobar una Ley Orgánica contra la Violencia Vicaria como manifestación de la violencia de género, para garantizar la protección, prevención y atención a las víctimas.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=82:~:text=Aprobar%20una%20Ley%20Org%C3%A1nica,atenci%C3%B3n%20a%20las%20v%C3%ADctimas."
+    },
+    "programa:psoe-igualdad-3": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 84",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=84",
+      "quote": "Tipificar como delito específico la creación y difusión de deepfakes sexuales, adaptando el Código Penal a los desafíos planteados por la inteligencia artificial generativa.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=84:~:text=Tipificar%20como%20delito%20espec%C3%ADfico,la%20inteligencia%20artificial%20generativa."
     },
     "programa:psoe-igualdad-4": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 152",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=152",
-      "quote": "Creación de las Unidades de Valoración Forense y de Juzgados especializados en Violencia contra la Mujer en todo el territorio nacional",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=152:~:text=Creaci%C3%B3n%20de%20las%20Unidades,todo%20el%20territorio%20nacional"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 83",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=83",
+      "quote": "Aprobar una Ley Orgánica contra la Trata de Seres Humanos, y una Ley Orgánica Abolicionista del Sistema Prostitucional, prohibiendo el proxenetismo en todas sus formas",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=83:~:text=Aprobar%20una%20Ley%20Org%C3%A1nica%20contra%20la%20Trata%20de,Prostitucional%2C%20prohibiendo%20el%20proxenetismo%20en%20todas%20sus%20formas"
     },
-    "programa:psoe-igualdad-5": {
+    "programa:psoe-igualdad-9": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 153",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=153",
-      "quote": "Extenderemos el acceso a recursos socioeconómicos como víctimas directas de la violencia de género a efectos administrativos hasta los 2 6 años",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=153:~:text=Extenderemos%20el%20acceso%20a,los%202%206%20a%C3%B1os"
-    },
-    "programa:sumar-igualdad-4": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 111",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=111",
-      "quote": "Blindar el Pacto de Estado contra la Violencia de Género.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=111:~:text=Blindar%20el%20Pacto%20de,la%20Violencia%20de%20G%C3%A9nero."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 86",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=86",
+      "quote": "Reforzar el seguimiento y cumplimiento de la Ley de Paridad , mediante la elaboración de informes públicos periódicos sobre la representación equilibrada de mujeres y hombres",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=86:~:text=Reforzar%20el%20seguimiento%20y,de%20mujeres%20y%20hombres"
     },
     "programa:vox-igualdad-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 10",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10",
-      "quote": "Derogaremos la Ley Integral de Violencia de Género , que consagra la",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=10:~:text=Derogaremos%20la%20Ley%20Integral,%2C%20que%20consagra%20la"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 30",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=30",
+      "quote": "Derogar las leyes que han criminalizado a los hom - bres y desprotegido a las mujeres.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=30:~:text=Derogar%20las%20leyes%20que,desprotegido%20a%20las%20mujeres."
     },
-    "programa:vox-igualdad-4": {
+    "programa:vox-igualdad-2": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 128",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=128",
-      "quote": "Eliminaremos los Juzgados de Violencia sobre la mujer.",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=128:~:text=Eliminaremos%20los%20Juzgados%20de%20Violencia%20sobre%20la%20mujer."
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 30",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=30",
+      "quote": "Poner fin a la criminalización de la mitad de la población y al desamparo que sufren familias enteras expuestas a ser perjudicadas por el fenómeno creciente de denuncias falsas.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=30:~:text=Poner%20fin%20a%20la%20criminalizaci%C3%B3n%20de%20la%20mitad,perjudicadas%20por%20el%20fen%C3%B3meno%20creciente%20de%20denuncias%20falsas."
+    },
+    "programa:vox-igualdad-3": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 46",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=46",
+      "quote": "Reforzar la prevención, la protección policial y judicial y la asistencia integral a las víctimas, evitando que ninguna mujer quede des - amparada.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=46:~:text=Reforzar%20la%20prevenci%C3%B3n%2C%20la,quede%20des%20%2D%20amparada."
     }
   },
   "intro": {
-    "text": "Aquí se decide si la ley debe obligar a una presencia equilibrada de mujeres y hombres en listas y órganos de dirección, y qué hacer con la ley integral contra la violencia de género o con los juzgados especializados. En el Congreso, PP y Vox votaron en contra de imponer esa paridad por ley, que apoyó el resto de grupos. En sus programas de 2023, PP, PSOE y PNV proponen mantener la ley de violencia de género y actualizarla; Sumar y ERC, ampliarla a todas las formas de violencia contra las mujeres, y Vox, derogarla y sustituirla por una norma común sin distinguir por sexo.",
-    "summary": "Paridad obligatoria, ley integral contra la violencia de género y juzgados especializados: qué votan y qué proponen los partidos."
+    "text": "Se decide si la ley debe imponer la paridad en listas y órganos de dirección, cómo cambiar las leyes de violencia de género y qué enfoque dar a la prostitución. En el Congreso votaron a favor de exigir por ley esa presencia equilibrada casi todos los grupos, salvo PP y Vox, que lo rechazaron. En su programa, PSOE, Podemos, ERC, Bildu y BNG proponen ampliar las leyes de violencia de género a más formas de violencia, Vox propone derogarlas y PP y PNV, mantenerlas reforzando su aplicación. Sobre la prostitución, en su programa PSOE y BNG proponen abolirla y Podemos, regularizarla con apoyo a quienes la ejercen.",
+    "summary": "Paridad obligatoria, leyes de violencia de género y prostitución: qué han votado y qué proponen los partidos en materia de igualdad."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "d40baa820e834166"
+  "updated": "2026-11-22",
+  "hash": "92074dfc883a8f13"
 }

@@ -1,0 +1,366 @@
+{
+ "economia-impuesto-banca-energeticas@174e354019928e85": {
+  "defectos": [
+   "las respuestas «permanentes» y «permanentes-con-exenciones» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "no-nuevos": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": -2,
+    "frente-amplio": -2,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": -2,
+    "pp": 1,
+    "psoe": 0,
+    "vox": 1
+   },
+   "permanentes": {
+    "bildu": 2,
+    "bng": 2,
+    "erc": 1,
+    "frente-amplio": 2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 0,
+    "vox": -1
+   },
+   "permanentes-con-exenciones": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 2,
+    "frente-amplio": 1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": -1,
+    "psoe": 0,
+    "vox": -1
+   }
+  },
+  "pregunta": {
+   "contexto": "Estos gravámenes se crearon como extraordinarios; su continuidad aumenta la recaudación pero afecta a los beneficios de esos sectores.",
+   "respuestas": [
+    {
+     "id": "permanentes",
+     "texto": "Sí, mantenerlos de forma permanente y reforzarlos."
+    },
+    {
+     "id": "permanentes-con-exenciones",
+     "texto": "Sí, permanentes, pero con exenciones para quien invierta en transición energética."
+    },
+    {
+     "id": "no-nuevos",
+     "texto": "No, no deben existir; es preferible bajar la carga fiscal de la energía."
+    }
+   ],
+   "texto": "¿Debería haber impuestos permanentes sobre los beneficios de la banca y las grandes energéticas?"
+  },
+  "puede_reescribir": true,
+  "tema": "economia"
+ },
+ "educacion-tasas-universitarias@d183e7bc83fe3b8b": {
+  "defectos": [
+   "las respuestas «becas-derecho» y «mejorar-becas» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "becas-derecho": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 2,
+    "psoe": 1,
+    "vox": 1
+   },
+   "gratuidad-primer-curso": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": 0,
+    "psoe": 2,
+    "vox": 0
+   },
+   "gratuidad-total": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -1,
+    "psoe": 1,
+    "vox": 0
+   },
+   "mejorar-becas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 0,
+    "frente-amplio": 0,
+    "junts": 1,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 1,
+    "psoe": 1,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "Reducir tasas aumenta el gasto público; las becas lo concentran en quien las necesita.",
+   "respuestas": [
+    {
+     "id": "gratuidad-total",
+     "texto": "Matrícula gratuita para todo el alumnado en grado, máster y doctorado."
+    },
+    {
+     "id": "gratuidad-primer-curso",
+     "texto": "Matrícula gratuita solo en el primer curso de grado."
+    },
+    {
+     "id": "becas-derecho",
+     "texto": "Mantener las matrículas y garantizar una beca como derecho a quien la necesite y apruebe."
+    },
+    {
+     "id": "mejorar-becas",
+     "texto": "Mejorar el sistema de becas actual sin cambios en la matrícula."
+    }
+   ],
+   "texto": "¿Cómo debería financiarse el acceso a la universidad pública para el alumnado?"
+  },
+  "puede_reescribir": true,
+  "tema": "educacion"
+ },
+ "institucional-monarquia-modelo@2eb6846dba9bd6b0": {
+  "defectos": [
+   "las respuestas «mantener-actual» y «mantener-reformada» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura",
+   "las respuestas «referendum» y «republica» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "mantener-actual": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -2,
+    "frente-amplio": -2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   },
+   "mantener-reformada": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -1,
+    "frente-amplio": -1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": -1,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   },
+   "referendum": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 1,
+    "frente-amplio": 1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   },
+   "republica": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 2,
+    "frente-amplio": 2,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "La Constitución establece la monarquía parlamentaria como forma política del Estado. Modificar aspectos de la Jefatura del Estado exigiría una reforma constitucional.",
+   "respuestas": [
+    {
+     "id": "mantener-actual",
+     "texto": "Mantener la monarquía tal y como está regulada actualmente en la Constitución"
+    },
+    {
+     "id": "mantener-reformada",
+     "texto": "Mantener la monarquía, eliminando la inviolabilidad del Rey y reforzando la transparencia de la Casa Real"
+    },
+    {
+     "id": "referendum",
+     "texto": "Convocar un referéndum para que la ciudadanía elija entre monarquía y república"
+    },
+    {
+     "id": "republica",
+     "texto": "Sustituir la monarquía por una república con Jefatura del Estado elegida"
+    }
+   ],
+   "texto": "¿Qué debería pasar con la monarquía como forma de Jefatura del Estado?"
+  },
+  "puede_reescribir": true,
+  "tema": "institucional"
+ },
+ "lgtbi-familias-filiacion@751f5c3c59dd8ce0": {
+  "defectos": [
+   "las respuestas «reformar-solo-reconocimiento» y «reformar-y-ampliar-reproduccion» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "mantener-normas": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": -2,
+    "frente-amplio": -1,
+    "junts": 1,
+    "pnv": 1,
+    "podemos": -2,
+    "pp": 0,
+    "psoe": 1,
+    "vox": 0
+   },
+   "reformar-solo-reconocimiento": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 2,
+    "frente-amplio": 1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 1,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   },
+   "reformar-y-ampliar-reproduccion": {
+    "bildu": 0,
+    "bng": 0,
+    "erc": 1,
+    "frente-amplio": 1,
+    "junts": 0,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": 0,
+    "psoe": 0,
+    "vox": 0
+   }
+  },
+  "pregunta": {
+   "contexto": "Afecta a quién se reconoce legalmente como madre o padre de un menor, a las ayudas y prestaciones para las familias y al acceso a los tratamientos de reproducción asistida en la sanidad pública.",
+   "respuestas": [
+    {
+     "id": "mantener-normas",
+     "texto": "Mantener las normas actuales sobre familia, sin cambios, y garantizar que se apliquen en todo el país."
+    },
+    {
+     "id": "reformar-solo-reconocimiento",
+     "texto": "Cambiar las normas para igualar a todas las familias en filiación y prestaciones, sin modificar quién accede a la reproducción asistida pública."
+    },
+    {
+     "id": "reformar-y-ampliar-reproduccion",
+     "texto": "Hacer esos cambios y, además, abrir la reproducción asistida pública a lesbianas, bisexuales y personas trans que puedan gestar."
+    }
+   ],
+   "texto": "¿Qué debería hacer el Estado respecto a cómo reconoce la ley a las distintas formas de familia, como las parejas del mismo sexo o las familias con personas trans?"
+  },
+  "puede_reescribir": true,
+  "tema": "lgtbi"
+ },
+ "vivienda-control-alquileres@7470ad065db972b3": {
+  "defectos": [
+   "las respuestas «sin-limites-mas-oferta» y «incentivos-fiscales» solo se diferencian en intensidad (mismo signo para cada partido): para el resultado son la misma postura"
+  ],
+  "efectos": {
+   "incentivos-fiscales": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": 0,
+    "frente-amplio": -2,
+    "junts": 2,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": -1,
+    "vox": 1
+   },
+   "limite-general": {
+    "bildu": 1,
+    "bng": 2,
+    "erc": 0,
+    "frente-amplio": 1,
+    "junts": -2,
+    "pnv": 0,
+    "podemos": 2,
+    "pp": -2,
+    "psoe": -1,
+    "vox": -2
+   },
+   "limite-zonas-tensionadas": {
+    "bildu": 1,
+    "bng": 1,
+    "erc": 0,
+    "frente-amplio": 2,
+    "junts": -2,
+    "pnv": 0,
+    "podemos": 0,
+    "pp": -2,
+    "psoe": 2,
+    "vox": -2
+   },
+   "sin-limites-mas-oferta": {
+    "bildu": -2,
+    "bng": -2,
+    "erc": 0,
+    "frente-amplio": -2,
+    "junts": 2,
+    "pnv": 0,
+    "podemos": -2,
+    "pp": 2,
+    "psoe": -2,
+    "vox": 2
+   }
+  },
+  "pregunta": {
+   "contexto": "Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna.",
+   "respuestas": [
+    {
+     "id": "limite-general",
+     "texto": "Fijar por ley una rebaja o un tope de los precios del alquiler en general."
+    },
+    {
+     "id": "limite-zonas-tensionadas",
+     "texto": "Limitar por ley las subidas solo en las zonas declaradas tensionadas."
+    },
+    {
+     "id": "sin-limites-mas-oferta",
+     "texto": "No fijar límites de precio y eliminar las zonas tensionadas para ampliar la oferta."
+    },
+    {
+     "id": "incentivos-fiscales",
+     "texto": "No fijar límites de precio y dar deducciones fiscales a inquilinos y propietarios."
+    }
+   ],
+   "texto": "¿Qué debería hacer la ley con los precios del alquiler?"
+  },
+  "puede_reescribir": true,
+  "tema": "vivienda"
+ }
+}

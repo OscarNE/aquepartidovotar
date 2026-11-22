@@ -1,0 +1,21 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Revisión final (vivienda-control-alquileres@7470ad065db972b3): reescribir. «sin-limites-mas-oferta» e «incentivos-fiscales» tienen el mismo signo para todos los partidos. PP, Vox y Junts proponen a la vez quitar zonas tensionadas (pp-vivienda-2, vox-vivienda-1, junts-vivienda-7) y deducciones (pp-vivienda-7, junts-vivienda-3). Por eso las uno en una sola respuesta.
+# Por qué: Podemos propone rebajar un 40 % los alquileres y Frente Amplio y BNG topar precios; PSOE congela rentas por encima de los índices en zonas tensionadas. PP, Vox y Junts quieren derogar zonas tensionadas o la Ley de Vivienda; PP y Vox prefieren incentivos fiscales.
+
+id = "vivienda-control-alquileres"
+tema = "vivienda"
+texto = "¿Qué debería hacer la ley con los precios del alquiler?"
+contexto = "Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna."
+propuestas = ["podemos-vivienda-1", "frente-amplio-vivienda-3", "psoe-vivienda-5", "bng-vivienda-1", "pp-vivienda-2", "vox-vivienda-1", "junts-vivienda-7", "pp-vivienda-7"]
+
+[[respuestas]]
+id = "limite-general"
+texto = "Fijar por ley una rebaja o un tope de los precios del alquiler en general."
+
+[[respuestas]]
+id = "limite-zonas-tensionadas"
+texto = "Limitar por ley las subidas solo en las zonas declaradas tensionadas."
+
+[[respuestas]]
+id = "sin-limites"
+texto = "No limitar precios, eliminar las zonas tensionadas y dar deducciones fiscales al alquiler."

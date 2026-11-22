@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Salario mínimo, reforma laboral, jornada, sindicatos, autónomos",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Trabajo",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,628 +28,724 @@
  ],
  "propuestas": [
   {
-   "cita": "APROBAREMOS LA TARIFA 0 PARA NUEVOS AUTÓNOMOS DURANTE EL PRIMER AÑO.",
-   "eleccion": "generales-2023",
+   "cita": "Los nuevos autónomos no pagarán cuota a la Seguridad Social durante su primer año, ni durante el segundo si sus ingresos no llegan al salario mínimo.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-1",
-   "pagina": 20,
+   "pagina": 46,
    "partido": "pp",
-   "resumen": "Tarifa 0 para nuevos autónomos el primer año"
+   "resumen": "Nuevos autónomos sin cuota el primer año (y el segundo si ingresan menos del SMI) y protección por defecto de su vivienda habitual."
   },
   {
-   "cita": "ACTUALIZAREMOS EL SALARIO MÍNIMO INTERPROFESIONAL EN EL MARCO DEL DIÁLOGO SOCIAL. Involucraremos a sindicatos, empresarios y expertos en la toma de decisiones sobre el SMI.",
-   "eleccion": "generales-2023",
+   "cita": "SI ERES AUTÓNOMO Y FACTURAS MENOS DE 85.000 EUROS, NO TENDRÁS QUE COBRAR NI DECLARAR EL IVA.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-2",
-   "pagina": 19,
+   "pagina": 46,
    "partido": "pp",
-   "resumen": "Actualizar el SMI en el marco del diálogo social con sindicatos, empresarios y expertos"
+   "resumen": "Autónomos que facturen menos de 85.000 € no cobrarán ni declararán IVA; declaraciones semestrales y bonificación de cotizaciones por contratar."
   },
   {
-   "cita": "Introduciremos cuentas individuales para los trabajadores, portables, que puedan usar ante diversas contingencias de su vida laboral",
-   "eleccion": "generales-2023",
+   "cita": "bonificaremos el 100% de las cotizaciones empresariales por el primer trabajador durante un año y el 50% por el segundo.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-3",
-   "pagina": 20,
+   "pagina": 46,
    "partido": "pp",
-   "resumen": "Crear cuentas individuales portables para los trabajadores, nutridas con parte de las cotizaciones de la empresa"
+   "resumen": "Bonificar el 100 % de la cotización empresarial por el primer trabajador durante un año y el 50 % por el segundo."
   },
   {
-   "cita": "APROBAREMOS UNA REFORMA INTEGRAL DE LAS POLÍTICAS ACTIVAS DE EMPLEO, basada en la ampliación y mejora de la calidad de la oferta de formación, otorgando mayor libertad de elección al trabajador desempleado.",
-   "eleccion": "generales-2023",
+   "cita": "Ampliaremos los supuestos que dan derecho a la prestación por cese de actividad y eliminaremos la burocracia que hoy la deniega.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-4",
-   "pagina": 19,
+   "pagina": 46,
    "partido": "pp",
-   "resumen": "Reforma integral de las políticas activas de empleo con libertad de elección de formación para el desempleado"
+   "resumen": "Ampliar la prestación por cese de actividad y la Ley de Segunda Oportunidad."
   },
   {
-   "cita": "condicionaremos la percepción a la participación en itinerarios de inserción laboral.",
-   "eleccion": "generales-2023",
+   "cita": "Las empresas que mantengan sus plantillas más estables que la media de su sector cotizarán menos por desempleo.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-5",
-   "pagina": 19,
+   "pagina": 46,
    "partido": "pp",
-   "resumen": "Condicionar el IMV a itinerarios de inserción laboral"
+   "resumen": "Cotizar menos por desempleo las empresas con plantillas más estables y publicar mensualmente los fijos discontinuos sin trabajar."
   },
   {
-   "cita": "POTENCIAREMOS LA FLEXIBILIDAD DEL HORARIO LABORAL Y UN BANCO DE HORAS, para que las empresas ofrezcan más flexibilidad a los trabajadores sin afectar ni a las horas trabajadas ni al salario.",
-   "eleccion": "generales-2023",
+   "cita": "Cada trabajador tendrá un cheque de formación, que conservará, aunque cambie de empresa, para formarse donde elija.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-6",
-   "pagina": 53,
+   "pagina": 45,
    "partido": "pp",
-   "resumen": "Potenciar flexibilidad horaria y banco de horas sin afectar a horas ni salario"
+   "resumen": "Cheque de formación para cada trabajador, financiado con las cuotas de formación existentes."
   },
   {
-   "cita": "REDUCIREMOS LOS COSTES LABORALES PARA LA CONTRATACIÓN en las provincias autorizadas por la Unión Europea por su escasa población –Soria, Cuenca y Teruel.",
-   "eleccion": "generales-2023",
+   "cita": "Protegeremos mejor a quien padezca enfermedades severas y de larga duración con hasta el 100% de la base reguladora.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-7",
-   "pagina": 32,
+   "pagina": 46,
    "partido": "pp",
-   "resumen": "Reducir costes laborales de contratación en Soria, Cuenca y Teruel"
+   "resumen": "Reforzar mutuas y gestión de la incapacidad temporal, perseguir el absentismo injustificado y proteger hasta el 100 % a enfermos graves."
   },
   {
-   "cita": "QUE REDUZCA A LA MITAD EN ESTA LEGISLATURA LA BRECHA DE PARTICIPACIÓN EN EL MERCADO LABORAL",
-   "eleccion": "generales-2023",
+   "cita": "Extenderemos el uso de los bancos de horas para que los trabajadores con hijos o con personas dependientes a su cargo puedan adaptar parte de su jornada",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-8",
-   "pagina": 21,
+   "pagina": 44,
    "partido": "pp",
-   "resumen": "Plan contra el desempleo femenino que reduzca a la mitad la brecha de participación laboral"
+   "resumen": "Bancos de horas, horarios flexibles y teletrabajo para conciliar; ampliar permisos por nacimiento con más flexibilidad."
   },
   {
-   "cita": "Aproximaremos el TRADE (trabajador autónomo económicamente dependiente) al trabajo por cuenta ajena en términos de protección social.",
-   "eleccion": "generales-2023",
+   "cita": "Los autónomos que vuelvan a su actividad tras el permiso tendrán bonificada al 100% su cuota durante dos años.",
+   "eleccion": "generales-2026",
    "id": "pp-trabajo-9",
-   "pagina": 20,
+   "pagina": 44,
    "partido": "pp",
-   "resumen": "Aproximar el TRADE a la protección social del trabajo por cuenta ajena"
+   "resumen": "Incentivos a empresas por trabajadores con hijos pequeños y cuota de autónomos bonificada al 100 % dos años tras el permiso."
   },
   {
-   "cita": "Garantizaremos en el Estatuto de los trabajadores que el SMI se acompase al 60% del salario medio",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-1",
-   "pagina": 26,
-   "partido": "psoe",
-   "resumen": "Garantizar que el SMI se acompase al 60% del salario medio en el Estatuto de los Trabajadores"
-  },
-  {
-   "cita": "No es momento de parar o volver atrás, de derogar las reformas en marcha y generar incertidumbre e inseguridad jurídica",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-2",
-   "pagina": 21,
-   "partido": "psoe",
-   "resumen": "Mantener la reforma laboral y no derogar reformas en marcha"
-  },
-  {
-   "cita": "Impulsaremos con los agentes sociales un Pacto por el Pleno Empleo para acelerar el círculo virtuoso de formación y colocación",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-3",
-   "pagina": 25,
-   "partido": "psoe",
-   "resumen": "Pacto por el Pleno Empleo con paro estructural por debajo del 8%"
-  },
-  {
-   "cita": "Pondremos en marcha un Plan Nacional para que las empresas ofrezcan una mejor conciliación mediante jornadas híbridas que combinen lo presencial con lo remoto, horarios más adaptables, y la posibilidad de concentrar en cuatro días su semana laboral",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-4",
-   "pagina": 33,
-   "partido": "psoe",
-   "resumen": "Plan Nacional para el trabajo flexible: jornadas híbridas y semana de cuatro días"
-  },
-  {
-   "cita": "Continuaremos impulsando el proyecto piloto de reducción de jornada laboral para empresas industriales con medidas destinadas a la reducción de las jornadas laborales sin merma salarial.",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-5",
-   "pagina": 50,
-   "partido": "psoe",
-   "resumen": "Continuar el piloto de reducción de jornada sin merma salarial en industria"
-  },
-  {
-   "cita": "Consolidaremos y evaluaremos las mejoras en protección social para autónomos aprobadas en la última legislatura.",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-6",
-   "pagina": 30,
-   "partido": "psoe",
-   "resumen": "Consolidar y evaluar la protección social de autónomos y reforzar el Consejo de Trabajo Autónomo"
-  },
-  {
-   "cita": "Plan de Choque contr a el desempleo juvenil con el mecanismo Pack “FORMACIÓN + EMPLEO” en 12 meses de formación en alternancia con un contrato laboral.",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-7",
-   "pagina": 133,
-   "partido": "psoe",
-   "resumen": "Plan de choque contra el desempleo juvenil con formación en alternancia y contrato"
-  },
-  {
-   "cita": "Impulsaremos la aprobación definitiva del Estatuto del Becario mediante dialogo, el acuerdo y pacto con los agentes sociales.",
-   "eleccion": "generales-2023",
-   "id": "psoe-trabajo-8",
-   "pagina": 128,
-   "partido": "psoe",
-   "resumen": "Aprobar el Estatuto del Becario con los agentes sociales"
-  },
-  {
-   "cita": "Derogaremos la reforma laboral de Yolanda Díaz que ha maquillado las cifras de temporalidad sin adoptar medidas reales contra la precariedad",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-1",
-   "pagina": 24,
-   "partido": "vox",
-   "resumen": "Derogar la reforma laboral de Yolanda Díaz"
-  },
-  {
-   "cita": "Impulsaremos la subida de todos los salarios , especialmente los más bajos.",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-2",
-   "pagina": 22,
-   "partido": "vox",
-   "resumen": "Impulsar la subida de todos los salarios, especialmente los bajos, reduciendo cargas a las empresas"
-  },
-  {
-   "cita": "bonificando al 100% los nuevos empleos creados durante el primer año para cualquier edad, y al 50% en el segundo año",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-3",
-   "pagina": 22,
-   "partido": "vox",
-   "resumen": "Bonificar al 100% las cotizaciones de nuevos contratos indefinidos el primer año y al 50% el segundo"
-  },
-  {
-   "cita": "Garantizaremos efectivamente el derecho al trabajo prohibiendo las acciones coactivas en las huelgas políticas.",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-4",
-   "pagina": 22,
-   "partido": "vox",
-   "resumen": "Prohibir las acciones coactivas en las huelgas políticas"
-  },
-  {
-   "cita": "acabar con la figura del falso autónomo que afecta a todos los ámbitos laborales",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-5",
-   "pagina": 23,
-   "partido": "vox",
-   "resumen": "Acabar con la figura del falso autónomo"
-  },
-  {
-   "cita": "Exigiremos la fiscalización, control y reducción de los liberados sindicales",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-6",
-   "pagina": 26,
-   "partido": "vox",
-   "resumen": "Fiscalizar y reducir los liberados sindicales"
-  },
-  {
-   "cita": "rechazando cualquier política de cuotas que perjudica a aquellas mujeres que han alcanzado sus logros por mérito y capacidad",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-7",
-   "pagina": 24,
-   "partido": "vox",
-   "resumen": "Rechazar las cuotas de género en el empleo"
-  },
-  {
-   "cita": "a quienes empleen a inmigrantes sin permiso de residencia en condiciones de explotación",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-8",
-   "pagina": 23,
-   "partido": "vox",
-   "resumen": "Sancionar a quienes empleen a inmigrantes sin permiso en condiciones de explotación"
-  },
-  {
-   "cita": "incluyendo una supervisión adecuada, una compensación de gastos o salario sufi",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-9",
-   "pagina": 25,
-   "partido": "vox",
-   "resumen": "Dar a los becarios supervisión, compensación y respeto de horarios"
-  },
-  {
-   "cita": "Avanzaremos hacia un marco jurídico y laboral adaptado a las cada vez más comunes circunstancias de teletrabajo",
-   "eleccion": "generales-2023",
-   "id": "vox-trabajo-10",
-   "pagina": 24,
-   "partido": "vox",
-   "resumen": "Adaptar el marco jurídico al teletrabajo"
-  },
-  {
-   "cita": "En 2024 se establecerá por ley una jornada laboral máxima de 37 ,5 horas y se abrirá un proceso de diálogo social para seguir reduciendo la jornada hasta alcanzar las 32 horas semanales.",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-1",
-   "pagina": 7,
-   "partido": "sumar",
-   "resumen": "Jornada máxima legal de 37,5 horas en 2024 y diálogo social para llegar a 32 horas semanales, sin reducción salarial."
-  },
-  {
-   "cita": "Subiremos el salario mínimo interprofesional por encima del IPC anual para mantener la ganancia de poder adquisitivo de las personas que lo cobran.",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-2",
-   "pagina": 7,
-   "partido": "sumar",
-   "resumen": "Subir el SMI por encima del IPC cada año."
-  },
-  {
-   "cita": "haciendo del contrato indefinido a tiempo completo la forma normal de empleo",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-3",
-   "pagina": 7,
-   "partido": "sumar",
-   "resumen": "Hacer del contrato indefinido a tiempo completo la forma normal de empleo."
-  },
-  {
-   "cita": "Estableceremos garantías para las personas trabajadoras frente al despido mediante un sistema restaurativo y disuasorio",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-4",
-   "pagina": 27,
-   "partido": "sumar",
-   "resumen": "Reforzar garantías frente al despido con readmisión o indemnización adicional y causalidad reforzada."
-  },
-  {
-   "cita": "la garantía del derecho de las personas trabajadoras a la desconexión digital, incluyendo la prohibición de la empresa de contactar con ellas fuera de la jornada laboral.",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-5",
-   "pagina": 24,
-   "partido": "sumar",
-   "resumen": "Garantizar el derecho a la desconexión digital y limitar el control empresarial, con auditoría algorítmica."
-  },
-  {
-   "cita": "se podrá acoger a una cotización fija bonificada sin pérdida de derechos de protección.",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-6",
-   "pagina": 30,
-   "partido": "sumar",
-   "resumen": "Cotización fija bonificada para autónomos con ingresos bajos y derechos para autónomos dependientes de un cliente."
-  },
-  {
-   "cita": "Extenderemos el derecho de libertad sindical a los miembros de la Guardia Civil.",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-7",
-   "pagina": 33,
-   "partido": "sumar",
-   "resumen": "Reforzar sindicatos, negociación colectiva y participación en la empresa; extender libertad sindical a la Guardia Civil."
-  },
-  {
-   "cita": "Facilitaremos que empresas en crisis puedan ser recuperadas por personas trabajadoras por medio de cooperativas de trabajo asociado",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-8",
-   "pagina": 32,
-   "partido": "sumar",
-   "resumen": "Impulsar la economía social y cooperativa con ayudas, ley marco y recuperación de empresas en crisis por sus trabajadores."
-  },
-  {
-   "cita": "no podrán adoptar medidas de despido colectivo, modificación sustancial de las condiciones de trabajo o inaplicación de condiciones de trabajo previstas en convenio",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-9",
-   "pagina": 27,
-   "partido": "sumar",
-   "resumen": "Limitar deslocalizaciones: prohibir despidos colectivos a empresas que trasladen fuera del EEE y exigir devolver ayudas."
-  },
-  {
-   "cita": "para que, al final de la legislatura, el porcentaje de temporalidad del empleo público sea análogo al del empleo privado, o incluso menor.",
-   "eleccion": "generales-2023",
-   "id": "sumar-trabajo-10",
+   "cita": "Haremos compatibles las pensiones de discapacidad con el empleo y ampliaremos los apoyos para adaptar los puestos de trabajo",
+   "eleccion": "generales-2026",
+   "id": "pp-trabajo-10",
    "pagina": 35,
-   "partido": "sumar",
-   "resumen": "Reducir la temporalidad en el empleo público hasta igualarla o bajarla de la del sector privado."
+   "partido": "pp",
+   "resumen": "Hacer compatibles las pensiones de discapacidad con el empleo."
   },
   {
-   "cita": "Recuperació d’una indemnització mínima de 45 dies de salari per any treballat amb un topall de 42 mensualitats per acomiadaments improcedents",
-   "eleccion": "generales-2023",
+   "cita": "Blindar por ley el SMI por encima del 60% del salario medio y actualizarlo periódicamente según los precios, los salarios, la productividad",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-1",
+   "pagina": 37,
+   "partido": "psoe",
+   "resumen": "Blindar por ley un SMI superior al 60 % del salario medio."
+  },
+  {
+   "cita": "Completar la reducción de la jornada a 37,5 horas e incentivar los avances en la negociación colectiva hacia las 35 horas.",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-2",
+   "pagina": 41,
+   "partido": "psoe",
+   "resumen": "Completar la reducción de jornada a 37,5 horas e incentivar las 35 horas por negociación colectiva."
+  },
+  {
+   "cita": "Implantar un registro horario digital fiable, que recoja las jornadas laborales reales, haciendo efectivo el derecho al descanso y la desconexión digital",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-3",
+   "pagina": 41,
+   "partido": "psoe",
+   "resumen": "Registro horario digital fiable y más Inspección de Trabajo contra horas extra ilegales."
+  },
+  {
+   "cita": "Reformar el despido improcedente para garantizar una reparación efectiva, proporcionada y disuasoria",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-4",
+   "pagina": 41,
+   "partido": "psoe",
+   "resumen": "Reformar el despido improcedente para que la reparación sea disuasoria."
+  },
+  {
+   "cita": "Aprobar una Ley de Negociación Colectiva que refuerce el papel de los sindicatos y las organizaciones empresariales",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-5",
+   "pagina": 43,
+   "partido": "psoe",
+   "resumen": "Aprobar una Ley de Negociación Colectiva que refuerce a sindicatos y patronales."
+  },
+  {
+   "cita": "cuando la jornada pactada, incluidas las horas complementarias, supere el 80 % de la jornada ordinaria, el contrato se considere celebrado a jornada completa.",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-6",
+   "pagina": 43,
+   "partido": "psoe",
+   "resumen": "Considerar a jornada completa los contratos parciales que superen el 80 % de la jornada."
+  },
+  {
+   "cita": "Reconoceremos su derecho a la protección por desempleo, tanto en las prácticas curriculares como en las extracurriculares.",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-7",
+   "pagina": 42,
+   "partido": "psoe",
+   "resumen": "Protección por desempleo para becarios."
+  },
+  {
+   "cita": "poner fin progresivamente a la alternatividad de las mutualidades, reservándolas a la previsión social complementaria.",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-8",
+   "pagina": 42,
+   "partido": "psoe",
+   "resumen": "Poner fin progresivamente a la alternatividad de las mutualidades para autónomos."
+  },
+  {
+   "cita": "Promover que las empresas compartan sus beneficios y ganancias de productividad con sus plantillas",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-9",
+   "pagina": 38,
+   "partido": "psoe",
+   "resumen": "Promover el reparto de beneficios y productividad con las plantillas."
+  },
+  {
+   "cita": "Incentivar la contratación de personas mayores de 45 años con el Plan Nuevo Rumbo, a través de incentivos laborales para las empresas",
+   "eleccion": "generales-2026",
+   "id": "psoe-trabajo-10",
+   "pagina": 43,
+   "partido": "psoe",
+   "resumen": "Plan Nuevo Rumbo para contratar a mayores de 45 años."
+  },
+  {
+   "cita": "Cuota de cero euros si los ingresos no llegan al Salario Mínimo In - terprofesional y, superado dicho umbral, una cuota progresiva desde los 50 euros en función de sus in - gresos.",
+   "eleccion": "generales-2026",
+   "id": "vox-trabajo-1",
+   "pagina": 9,
+   "partido": "vox",
+   "resumen": "Cuota de autónomos de cero euros por debajo del SMI y progresiva desde 50 euros por encima"
+  },
+  {
+   "cita": "Derogar la legislación laboral de Sánchez que ha agravado la precariedad, desincentivado la contrata - ción y empeorado una situación ya de por sí insoste - nible",
+   "eleccion": "generales-2026",
+   "id": "vox-trabajo-2",
+   "pagina": 13,
+   "partido": "vox",
+   "resumen": "Derogar la legislación laboral de Sánchez"
+  },
+  {
+   "cita": "Aprobación de un Plan Nacional de Reindustrializa - ción enfocado a contrarrestar las deslocalizaciones, la competencia desleal, la pérdida de empleo indus - trial",
+   "eleccion": "generales-2026",
+   "id": "vox-trabajo-3",
+   "pagina": 12,
+   "partido": "vox",
+   "resumen": "Plan Nacional de Reindustrialización para frenar la pérdida de empleo industrial"
+  },
+  {
+   "cita": "Reducir progresiva - mente hasta su eliminación total las subvenciones a partidos, sindicatos, patronales, ONGs, observatorios y otros organismos ideológicos.",
+   "eleccion": "generales-2026",
+   "id": "vox-trabajo-4",
+   "pagina": 29,
+   "partido": "vox",
+   "resumen": "Reducir progresivamente las subvenciones a sindicatos"
+  },
+  {
+   "cita": "Reforzar los derechos de conciliación de la vida perso - nal, familiar y profesional de todos los trabajadores",
+   "eleccion": "generales-2026",
+   "id": "vox-trabajo-5",
+   "pagina": 53,
+   "partido": "vox",
+   "resumen": "Reforzar derechos de conciliación"
+  },
+  {
+   "cita": "Garantizaremos por ley una subida progresiva del Salario Mínimo Interprofesional (SMI) manteniendo un suelo permanente equivalente al 60 % del salario medio neto de la economía.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-1",
+   "pagina": 51,
+   "partido": "frente-amplio",
+   "resumen": "Fijar por ley el SMI en un suelo del 60 % del salario medio neto"
+  },
+  {
+   "cita": "Reduciremos la jornada laboral limitando el tiempo de trabajo efectivo de forma progresiva hasta las 32 horas semanales.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-2",
+   "pagina": 56,
+   "partido": "frente-amplio",
+   "resumen": "Reducir progresivamente la jornada a 32 horas semanales"
+  },
+  {
+   "cita": "Modificaremos el Estatuto de los Trabajadores para que los convenios colectivos incluyan obligatoriamente cláusulas de revisión salarial que preserven el poder adquisitivo.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-3",
+   "pagina": 51,
+   "partido": "frente-amplio",
+   "resumen": "Cláusulas de revisión salarial ligadas al IPC obligatorias en convenios"
+  },
+  {
+   "cita": "Crearemos un gravamen estatal para las empresas con una cifra de facturación superior a 50 millones de euros cuyo beneficio crezca mientras los salarios de su plantilla se quedan atrás.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-4",
+   "pagina": 51,
+   "partido": "frente-amplio",
+   "resumen": "Gravamen del 30 % a grandes empresas cuyo beneficio crezca mientras los salarios se quedan atrás"
+  },
+  {
+   "cita": "Consolidaremos la ultraactividad indefinida de los convenios, limitaremos la inaplicación a situaciones económicas graves acreditadas",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-5",
+   "pagina": 51,
+   "partido": "frente-amplio",
+   "resumen": "Ultraactividad indefinida y prevalencia del convenio sectorial"
+  },
+  {
+   "cita": "Presunción de laboralidad por cuenta ajena para todo el trabajo en plataformas digitales",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-6",
+   "pagina": 52,
+   "partido": "frente-amplio",
+   "resumen": "Presunción de laboralidad en plataformas digitales"
+  },
+  {
+   "cita": "Recuperaremos la autorización administrativa previa para despidos colectivos (o devolución de ayudas públicas en empresas con beneficios)",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-7",
+   "pagina": 53,
+   "partido": "frente-amplio",
+   "resumen": "Recuperar autorización administrativa previa en despidos colectivos"
+  },
+  {
+   "cita": "Elevaremos el porcentaje de la prestación contributiva por desempleo del 70 % al 80 % de la base reguladora durante los primeros seis meses",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-8",
+   "pagina": 53,
+   "partido": "frente-amplio",
+   "resumen": "Subir la prestación contributiva por desempleo al 80 % durante seis meses"
+  },
+  {
+   "cita": "la mantendremos mientras los ingresos reales de la persona trabajadora autónoma sean inferiores al SMI anual",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-9",
+   "pagina": 92,
+   "partido": "frente-amplio",
+   "resumen": "Tarifa plana de autónomos mantenida mientras los ingresos sean inferiores al SMI"
+  },
+  {
+   "cita": "Reformaremos la LOLS para que plantillas de microempresas (de 6 o menos empleados) elijan un delegado sindical compartido",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-10",
+   "pagina": 54,
+   "partido": "frente-amplio",
+   "resumen": "Delegado sindical compartido para microempresas"
+  },
+  {
+   "cita": "Pondremos en marcha un Plan de Empleo Garantizado.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-11",
+   "pagina": 101,
+   "partido": "frente-amplio",
+   "resumen": "Plan de Empleo Garantizado"
+  },
+  {
+   "cita": "Abriremos una línea de crédito público gestionada por el ICO de 3.000 millones de euros anuales destinada a empresas de menos de 50 trabajadores",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-trabajo-12",
+   "pagina": 92,
+   "partido": "frente-amplio",
+   "resumen": "Línea ICO de 3.000 M€ anuales para pequeñas empresas"
+  },
+  {
+   "cita": "Aumentaremos el SMI hasta los 1.800 euros al mes en una legislatura para garantizar salarios dignos",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-1",
+   "pagina": 41,
+   "partido": "podemos",
+   "resumen": "Subir el SMI a 1.800 euros mensuales en una legislatura"
+  },
+  {
+   "cita": "Reduciremos la jornada laboral a 30 horas semanales durante la legislatura, comenzando con una bajada a 35 horas",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-2",
+   "pagina": 41,
+   "partido": "podemos",
+   "resumen": "Reducir la jornada a 30 horas semanales sin bajar salarios, empezando por 35"
+  },
+  {
+   "cita": "Garantizar la subida automática de los salarios conforme al coste de la vida.",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-3",
+   "pagina": 41,
+   "partido": "podemos",
+   "resumen": "Subida salarial automática ligada al coste de la vida"
+  },
+  {
+   "cita": "Elaboraremos un nuevo Estatuto de los Trabajadores y Trabajadoras para derogar los efectos de las reformas laborales de 2010 y 2012",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-4",
+   "pagina": 42,
+   "partido": "podemos",
+   "resumen": "Nuevo Estatuto de los Trabajadores que derogue los efectos de las reformas laborales de 2010 y 2012"
+  },
+  {
+   "cita": "Prohibiremos la realización de horas extraordinarias sin compensación en descanso",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-5",
+   "pagina": 42,
+   "partido": "podemos",
+   "resumen": "Prohibir las horas extra sin compensación en descanso"
+  },
+  {
+   "cita": "Extenderemos la presunción de laboralidad a todas las plataformas digitales",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-6",
+   "pagina": 43,
+   "partido": "podemos",
+   "resumen": "Extender la presunción de laboralidad a todas las plataformas digitales"
+  },
+  {
+   "cita": "Estableceremos un sistema de cotización para los autónomos que consista en un porcentaje progresivo de su beneficio",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-7",
+   "pagina": 23,
+   "partido": "podemos",
+   "resumen": "Cotización de autónomos como porcentaje progresivo del beneficio"
+  },
+  {
+   "cita": "Potenciaremos el Ingreso Mínimo Vital con el objetivo de convertirlo en una renta universal incondicio - nada para todos los ciudadanos y ciudadanas.",
+   "eleccion": "generales-2026",
+   "id": "podemos-trabajo-8",
+   "pagina": 45,
+   "partido": "podemos",
+   "resumen": "Renta universal incondicionada a partir del Ingreso Mínimo Vital"
+  },
+  {
+   "cita": "Reduir la durada màxima de la jornada laboral setmanal a 37 hores i mitja sense reducció salarial.",
+   "eleccion": "generales-2026",
    "id": "erc-trabajo-1",
-   "pagina": 89,
+   "pagina": 26,
    "partido": "erc",
-   "resumen": "Derogar las reformas laborales y recuperar indemnización de 45 días por año"
+   "resumen": "Reducir la jornada máxima semanal a 37,5 horas sin reducción salarial, con registro horario digital y derecho a la desconexión."
   },
   {
-   "cita": "amb l’increment del salari mínim interprofessional a 1.250 euros i amb l’establiment d’una escala salarial 1/12",
-   "eleccion": "generales-2023",
+   "cita": "Derogar els aspectes de les reformes laborals de 2010 i 2012 que continuen vigents.",
+   "eleccion": "generales-2026",
    "id": "erc-trabajo-2",
-   "pagina": 90,
+   "pagina": 26,
    "partido": "erc",
-   "resumen": "Subir el SMI a 1.250 euros y escala salarial 1/12"
+   "resumen": "Derogar los aspectos vigentes de las reformas laborales de 2010 y 2012, recuperando la indemnización de 45 días por año y la autorización administrativa previa en despidos colectivos."
   },
   {
-   "cita": "Habilitació a la Generalitat de Catalunya, la Generalitat Valenciana i el Govern de les Illes Balears per establir Salaris Mínims Interprofessionals",
-   "eleccion": "generales-2023",
+   "cita": "permetre que en aquest tipus de cessaments no operi cap tipus de topall màxim a l’hora de fixar la indemnització.",
+   "eleccion": "generales-2026",
    "id": "erc-trabajo-3",
-   "pagina": 91,
+   "pagina": 26,
    "partido": "erc",
-   "resumen": "Permitir a las comunidades fijar SMI propios superiores"
+   "resumen": "Eliminar el tope en la indemnización por despidos sin causa, conforme a la resolución del Comité Europeo de Derechos Sociales."
   },
   {
-   "cita": "Prohibició de subcontractació de serveis inherents a la pròpia activitat de l’empresa garantint una pertinença a l’empresa principal del nucli productiu",
-   "eleccion": "generales-2023",
+   "cita": "Transferir les competències a la Generalitat de Catalunya per establir un salari mínim català (SMC) a 1.460 €.",
+   "eleccion": "generales-2026",
    "id": "erc-trabajo-4",
-   "pagina": 91,
+   "pagina": 20,
    "partido": "erc",
-   "resumen": "Prohibir subcontratar actividades inherentes a la empresa"
+   "resumen": "Subir el SMI estatal hasta el 60 % del salario medio y permitir a la Generalitat fijar un salario mínimo catalán de 1.460 €."
   },
   {
-   "cita": "Creació de trams de cotització superior per treballadors autònoms amb beneficis nets a partir de 100.000 i 200.000 euros per tal de finançar el sistema amb criteris de redistribució i progressivitat.",
-   "eleccion": "generales-2023",
+   "cita": "Adaptar les quotes als ingressos reals i a la capacitat econòmica de cada professional, establint trams progressius que garanteixin que qui menys ingressi, menys cotitzi.",
+   "eleccion": "generales-2026",
    "id": "erc-trabajo-5",
-   "pagina": 92,
+   "pagina": 26,
    "partido": "erc",
-   "resumen": "Cotización de autónomos con tramos superiores para altos beneficios"
+   "resumen": "Cuotas progresivas para autónomos según ingresos reales, con cuotas reducidas bajo el SMI."
   },
   {
-   "cita": "Millorar la llei de treball a distància i plantejar la setmana de 4 dies com a eines per conciliar la vida personal amb la laboral.",
-   "eleccion": "generales-2023",
+   "cita": "Crear un subsidi per als autònoms més grans de 52 anys que hagin cessat l’activitat",
+   "eleccion": "generales-2026",
    "id": "erc-trabajo-6",
-   "pagina": 92,
+   "pagina": 27,
    "partido": "erc",
-   "resumen": "Plantear la semana de 4 días y mejorar el teletrabajo"
+   "resumen": "Equiparar la protección social de los autónomos a la de los asalariados y crear subsidio para mayores de 52 años."
   },
   {
-   "cita": "Traspàs integral de la Inspecció de Treball i Seguretat Social a la",
-   "eleccion": "generales-2023",
+   "cita": "Eximir els treballadors autònoms del pagament de les quotes des del moment en què es produeixi una situació de malaltia greu",
+   "eleccion": "generales-2026",
    "id": "erc-trabajo-7",
-   "pagina": 91,
+   "pagina": 27,
    "partido": "erc",
-   "resumen": "Traspasar la Inspección de Trabajo a las comunidades"
+   "resumen": "Cuota cero para autónomos con enfermedad grave."
   },
   {
-   "cita": "El salari mínim interprofessional ha d’augmentar dels 1080€ actuals fins als 1319€ del salari mig europeu. La Generalitat ha de poder-lo fixar per Catalunya.",
-   "eleccion": "generales-2023",
+   "cita": "s’inverteixi la càrrega de la prova, de manera que el treballador demandant únicament hagi d’aportar indicis de laboralitat.",
+   "eleccion": "generales-2026",
+   "id": "erc-trabajo-8",
+   "pagina": 27,
+   "partido": "erc",
+   "resumen": "Reforzar la lucha contra los falsos autónomos invirtiendo la carga de la prueba en ciertos procedimientos."
+  },
+  {
+   "cita": "garantir la participació efectiva de la representació legal de les persones treballadores en els consells d’administració de les empreses",
+   "eleccion": "generales-2026",
+   "id": "erc-trabajo-9",
+   "pagina": 26,
+   "partido": "erc",
+   "resumen": "Participación de la representación de los trabajadores en los consejos de administración con cuotas mínimas."
+  },
+  {
+   "cita": "Completar el traspàs integral de la Inspecció de Treball i Seguretat Social.",
+   "eleccion": "generales-2026",
+   "id": "erc-trabajo-10",
+   "pagina": 15,
+   "partido": "erc",
+   "resumen": "Traspasar a la Generalitat la Inspección de Trabajo y las políticas pasivas de empleo (prestaciones por desempleo)."
+  },
+  {
+   "cita": "Ampliar els permisos parentals retribuïts i impulsar, conjuntament amb les administracions competents, mesures que permetin disposar de més temps per a la criança",
+   "eleccion": "generales-2026",
+   "id": "erc-trabajo-11",
+   "pagina": 26,
+   "partido": "erc",
+   "resumen": "Ampliar los permisos parentales retribuidos y crear permiso retribuido por duelo gestacional."
+  },
+  {
+   "cita": "Impulsar un salari mínim català que avanci progressivament cap al 60% del salari mitjà català, amb diàleg social",
+   "eleccion": "generales-2026",
    "id": "junts-trabajo-1",
-   "pagina": 90,
-   "partido": "junts",
-   "resumen": "Subir el SMI hasta el salario medio europeo (1.319 €) y que la Generalitat pueda fijar un SMI catalán, aproximándose a 1.400-1.500 €."
-  },
-  {
-   "cita": "Per crear més ocupació estable, proposem articular l’anomenada “motxilla austríaca”",
-   "eleccion": "generales-2023",
-   "id": "junts-trabajo-2",
-   "pagina": 63,
-   "partido": "junts",
-   "resumen": "Implantar la «mochila austríaca»: fondo de capitalización para trabajadores y nuevo sistema de indemnizaciones por despido."
-  },
-  {
-   "cita": "Necessitem més recursos destinats a polítiques actives d’ocupació (1% del PIB) i és la Generalitat qui els ha de gestionar.",
-   "eleccion": "generales-2023",
-   "id": "junts-trabajo-3",
-   "pagina": 64,
-   "partido": "junts",
-   "resumen": "Destinar el 1 % del PIB a políticas activas de empleo, gestionadas por la Generalitat, y traspasar las políticas pasivas."
-  },
-  {
-   "cita": "Modificar la llei de reforma del Règim Especial de Treballadors Autònoms (RETA) per establir un sistema progressiu de cotitzacions en funció dels ingressos reals",
-   "eleccion": "generales-2023",
-   "id": "junts-trabajo-4",
-   "pagina": 69,
-   "partido": "junts",
-   "resumen": "Cotización progresiva de autónomos según ingresos reales, tarifa cero para ingresos bajos y tarifa plana reducida 2 años."
-  },
-  {
-   "cita": "Reduir la taxa d’atur catalana fins un percentatge semblant al de la UE, 6,3%.",
-   "eleccion": "generales-2023",
-   "id": "junts-trabajo-5",
-   "pagina": 62,
-   "partido": "junts",
-   "resumen": "Reducir el paro catalán al 6,3 % creando 185.000 empleos en cuatro años."
-  },
-  {
-   "cita": "Impulsar un nou marc de relacions laboral que permeti la creació d’un marc propi de relacions laboral així com l’impuls de pactes d’empresa.",
-   "eleccion": "generales-2023",
-   "id": "junts-trabajo-6",
-   "pagina": 63,
-   "partido": "junts",
-   "resumen": "Crear un marco propio de relaciones laborales catalán con prevalencia de convenios y pactos de empresa."
-  },
-  {
-   "cita": "una regulació específica per a les persones que treballen vinculades a plataformes digitals, garantint els seus drets laborals",
-   "eleccion": "generales-2023",
-   "id": "junts-trabajo-7",
    "pagina": 70,
    "partido": "junts",
-   "resumen": "Regular a quienes trabajan para plataformas digitales garantizando sus derechos laborales."
+   "resumen": "Salario mínimo catalán propio, avanzando hacia el 60% del salario medio catalán"
   },
   {
-   "cita": "Serà una prioritat vigilar i sancionar la contractació fraudulenta i l’economia submergida per lluitar contra la precarietat",
-   "eleccion": "generales-2023",
-   "id": "junts-trabajo-8",
-   "pagina": 64,
+   "cita": "Frenar les pujades indiscriminades de quotes dels autònoms i adequar la cotització als rendiments reals",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-2",
+   "pagina": 69,
    "partido": "junts",
-   "resumen": "Moderar cotizaciones de personas con baja empleabilidad y reforzar la lucha contra la contratación fraudulenta."
+   "resumen": "Frenar subidas indiscriminadas de cuotas de autónomos y adecuar la cotización a rendimientos reales"
   },
   {
-   "cita": "Indemnización por despido de 45 días. • Salarios de tramitación",
-   "eleccion": "generales-2023",
+   "cita": "Reformar el RETA per establir una quota zero per a joves autònoms de fins a 35 anys durant els 3 primers anys d’activitat",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-3",
+   "pagina": 61,
+   "partido": "junts",
+   "resumen": "Cuota cero en el RETA para jóvenes autónomos hasta 35 años durante tres años"
+  },
+  {
+   "cita": "Ampliar el límit d’hores extraordinàries perquè qui ho vulgui pugui treballar més i cobrar més, amb hores voluntàries, registrades i remunerades",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-4",
+   "pagina": 70,
+   "partido": "junts",
+   "resumen": "Ampliar el límite de horas extraordinarias voluntarias y mejorar su fiscalidad"
+  },
+  {
+   "cita": "Aprovar un Estatut del Treballador de Catalunya i potenciar el Tribunal Laboral de Catalunya.",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-5",
+   "pagina": 70,
+   "partido": "junts",
+   "resumen": "Aprobar un Estatuto del Trabajador de Catalunya y potenciar el Tribunal Laboral"
+  },
+  {
+   "cita": "Impulsar un pla contra l’absentisme laboral que combini prevenció, millor gestió de les baixes i control del frau",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-6",
+   "pagina": 70,
+   "partido": "junts",
+   "resumen": "Plan contra el absentismo laboral"
+  },
+  {
+   "cita": "Aprovar un Estatut del becari que garanteixi una remuneració digna a tots els estudiants en pràctiques",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-7",
+   "pagina": 60,
+   "partido": "junts",
+   "resumen": "Estatuto del becario con remuneración digna"
+  },
+  {
+   "cita": "Prestacions d’atur: traspassar-ne la gestió a Catalunya i integrar-la amb les polítiques d’orientació, formació i ocupació del SOC.",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-8",
+   "pagina": 68,
+   "partido": "junts",
+   "resumen": "Traspaso de la gestión de las prestaciones de desempleo a Catalunya"
+  },
+  {
+   "cita": "Oposició a la imposició de la jornada laboral de 37 ,5 hores.",
+   "eleccion": "generales-2026",
+   "id": "junts-trabajo-9",
+   "pagina": 88,
+   "partido": "junts",
+   "resumen": "Oposición a la jornada de 37,5 horas"
+  },
+  {
+   "cita": "Reducción de la jornada laboral hasta las 32 horas semanales o la jornada de 4 días sin reducción salarial.",
+   "eleccion": "generales-2026",
    "id": "bildu-trabajo-1",
-   "pagina": 3,
+   "pagina": 6,
    "partido": "bildu",
-   "resumen": "Recuperar la indemnización por despido de 45 días y los salarios de tramitación"
+   "resumen": "Reducir la jornada a 32 horas semanales sin bajar salario, con transición para pymes"
   },
   {
-   "cita": "Reducción de la jornada laboral hasta las 32 horas semanales sin reducción salarial ni modificación de condiciones",
-   "eleccion": "generales-2023",
+   "cita": "Modificación del Estatuto de los Trabajadores para que las CCAA puedan establecer su propio SMI en atención a la realidad socioeconómica",
+   "eleccion": "generales-2026",
    "id": "bildu-trabajo-2",
-   "pagina": 3,
+   "pagina": 6,
    "partido": "bildu",
-   "resumen": "Reducir la jornada laboral a 32 horas semanales sin reducción salarial"
+   "resumen": "Permitir SMI autonómico propio, con la Carta Social Europea como referencia"
   },
   {
-   "cita": "Fin de la estatalización de los convenios, recuperando la prioridad aplicativa de los convenios propios de ámbito vasco, provincial y autonómico",
-   "eleccion": "generales-2023",
+   "cita": "Indemnización por despido improcedente de al menos 45 días, cumpliendo con la resolución del Comité Europeo de Derechos Sociales",
+   "eleccion": "generales-2026",
    "id": "bildu-trabajo-3",
-   "pagina": 3,
+   "pagina": 6,
    "partido": "bildu",
-   "resumen": "Dar prioridad aplicativa a los convenios propios vascos y autonómicos frente a los estatales"
+   "resumen": "Indemnización por despido improcedente de al menos 45 días y salarios de tramitación"
   },
   {
-   "cita": "Exigiremos el aumento del SMI hasta los 1.200€, asumiendo además la capacidad para establecer un SMI propio acorde a nuestra realidad",
-   "eleccion": "generales-2023",
+   "cita": "Recuperar en el Estatuto de los Trabajadores la necesaria autorización previa de la autoridad laboral en los Expedientes de Regulación de Empleo",
+   "eleccion": "generales-2026",
    "id": "bildu-trabajo-4",
-   "pagina": 3,
+   "pagina": 6,
    "partido": "bildu",
-   "resumen": "Subir el SMI a 1.200 € y crear un SMI propio vasco, al 60 % del salario medio"
+   "resumen": "Restablecer la autorización administrativa previa en los ERE"
   },
   {
-   "cita": "Medidas específicas orientadas a mujeres y personas jóvenes que atajen la brecha salarial que hoy sufren esos sectores, así como la precariedad, temporalidad y parcialidad",
-   "eleccion": "generales-2023",
+   "cita": "mediante la implantación del registro horario digital obligatorio accesible a la Inspección de Trabajo, así como establecer por ley el recargo de las horas extras.",
+   "eleccion": "generales-2026",
    "id": "bildu-trabajo-5",
-   "pagina": 3,
+   "pagina": 6,
    "partido": "bildu",
-   "resumen": "Medidas contra la brecha salarial y la precariedad de mujeres y jóvenes"
+   "resumen": "Registro horario digital obligatorio y recargo legal de horas extras"
   },
   {
-   "cita": "Trabajaremos por la transferencia de la Inspección de Trabajo para contar con un instrumento fundamental para la protección de los y las trabajadoras.",
-   "eleccion": "generales-2023",
+   "cita": "Transferencia completa de la competencia de Inspección de Trabajo incluida la capacidad para realizar las convocatorias para la cobertura de las plazas necesarias",
+   "eleccion": "generales-2026",
    "id": "bildu-trabajo-6",
-   "pagina": 4,
+   "pagina": 7,
    "partido": "bildu",
-   "resumen": "Transferir la Inspección de Trabajo y ampliar su plantilla mientras tanto"
+   "resumen": "Transferir la Inspección de Trabajo y reconocer el Marco Vasco y Navarro de Relaciones Laborales"
   },
   {
-   "cita": "Propondremos el reconocimiento y establecimiento efectivo del Marco Vasco y Navarro de Relaciones Laborales para la negociación colectiva",
-   "eleccion": "generales-2023",
+   "cita": "Realizar mejoras en las condiciones laborales de las empleadas de hogar para una equiparación laboral plena con el resto de trabajadores y trabajadoras",
+   "eleccion": "generales-2026",
    "id": "bildu-trabajo-7",
-   "pagina": 4,
+   "pagina": 7,
    "partido": "bildu",
-   "resumen": "Establecer el Marco Vasco y Navarro de Relaciones Laborales para la negociación colectiva"
+   "resumen": "Mejorar condiciones de empleadas de hogar hasta equipararlas con el resto"
   },
   {
-   "cita": "Trabajaremos también para lograr la transferencia de la competencia sobre las políticas pasivas de Empleo.",
-   "eleccion": "generales-2023",
-   "id": "bildu-trabajo-8",
-   "pagina": 4,
-   "partido": "bildu",
-   "resumen": "Transferir las políticas pasivas de empleo"
-  },
-  {
-   "cita": "debiendo, por tanto, refl ejarse la prevalencia de los convenios colectivos de Comunidad Autónoma sobre los estatales cuando resulten más favorables para los y las trabajadoras.",
-   "eleccion": "generales-2023",
+   "cita": "la competencia plena para establecer un salario mínimo propio, adaptado al coste de vida y siempre por encima del mínimo estatal.",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-1",
-   "pagina": 30,
+   "pagina": 9,
    "partido": "pnv",
-   "resumen": "Prevalencia de los convenios colectivos autonómicos sobre los estatales cuando sean más favorables, y marco propio de relaciones laborales para Euskadi."
+   "resumen": "Competencia plena para un salario mínimo propio vasco, siempre por encima del estatal, mediante diálogo social"
   },
   {
-   "cita": "hacen absolutamente imprescindible contar con un marco autónomo propio de relaciones laborales que permita estructurar un mercado vasco de trabajo",
-   "eleccion": "generales-2023",
+   "cita": "Proteger un marco propio de relaciones laborales y la prevalencia de los convenios colectivos vascos, en los términos previstos legalmente",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-2",
-   "pagina": 29,
+   "pagina": 9,
    "partido": "pnv",
-   "resumen": "Reclamar un marco autónomo vasco de relaciones laborales y modificar el ámbito de eficacia de los convenios."
+   "resumen": "Proteger la prevalencia de los convenios colectivos vascos cuando sean más favorables"
   },
   {
-   "cita": "Ampliando los límites de la cobertura por desempleo hasta un máximo de 36 meses, vinculando dichas ayudas a la participación en procesos destinados a su empleabilidad.",
-   "eleccion": "generales-2023",
+   "cita": "reforzando la Inspección de Trabajo para combatir el fraude laboral, la contratación irregular, las falsas personas autónomas, la economía sumergida",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-3",
-   "pagina": 31,
+   "pagina": 9,
    "partido": "pnv",
-   "resumen": "Ampliar la cobertura por desempleo hasta 36 meses, vinculada a la empleabilidad."
+   "resumen": "Reforzar la Inspección de Trabajo contra fraude, falsos autónomos y economía sumergida"
   },
   {
-   "cita": "Implantación de la Formación Profesional Dual a todos los niveles.",
-   "eleccion": "generales-2023",
+   "cita": "Ampliar la cobertura de la prestación por desempleo hasta un máximo de 36 meses, vinculándola a procesos de mejora de la empleabilidad",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-4",
-   "pagina": 30,
+   "pagina": 9,
    "partido": "pnv",
-   "resumen": "Extender la formación profesional dual a todos los niveles, incluida la universitaria."
+   "resumen": "Ampliar la prestación por desempleo hasta 36 meses vinculada a mejora de empleabilidad"
   },
   {
-   "cita": "se han de promover medidas de impulso a la contratación de empleo joven, tanto en lo que hace a fórmulas de contratación específi ca, como en lo que hace a las ayudas que se han de implementar.",
-   "eleccion": "generales-2023",
+   "cita": "Mejorar la protección de las personas autónomas cuando cesa su actividad, aproximándola progresivamente a la prestación por desempleo",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-5",
-   "pagina": 30,
+   "pagina": 15,
    "partido": "pnv",
-   "resumen": "Impulsar la contratación de jóvenes con medidas contra su precarización."
+   "resumen": "Acercar la prestación por cese de actividad de autónomos a la de desempleo"
   },
   {
-   "cita": "impulsar mecanismos que permitan vincular los salarios a la productividad para permitir que las empresas sean más competitivas",
-   "eleccion": "generales-2023",
+   "cita": "Permitir la compatibilidad temporal de la prestación por cese de actividad con el inicio de un nuevo proyecto empresarial",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-6",
-   "pagina": 30,
+   "pagina": 15,
    "partido": "pnv",
-   "resumen": "Pacto por el Empleo y el Desarrollo Económico, con vinculación de salarios a productividad."
+   "resumen": "Compatibilizar la prestación por cese de actividad con iniciar un nuevo proyecto"
   },
   {
-   "cita": "en la necesidad de elevar el cupo de reserva de empleo público para personas con discapacidad, promover su acceso en el sector privado y establecer garantías para el cumplimiento de las cuotas previstas.",
-   "eleccion": "generales-2023",
+   "cita": "Facilitar que las plantillas puedan hacerse cargo de empresas viables mediante cooperativas o sociedades laborales, utilizando para ello la capitalización de la prestación por desempleo.",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-7",
-   "pagina": 31,
+   "pagina": 15,
    "partido": "pnv",
-   "resumen": "Elevar el cupo de reserva de empleo público para personas con discapacidad y garantizar las cuotas."
+   "resumen": "Capitalizar el desempleo para que las plantillas asuman empresas viables como cooperativas o sociedades laborales"
   },
   {
-   "cita": "proceso de convergencia del sistema de protección de los trabajadores autónomos con los trabajadores por cuenta ajena",
-   "eleccion": "generales-2023",
+   "cita": "Asegurar la aplicación de la normativa europea sobre transparencia retributiva, para detectar y corregir las desigualdades salariales entre mujeres y hombres.",
+   "eleccion": "generales-2026",
    "id": "pnv-trabajo-8",
-   "pagina": 31,
+   "pagina": 9,
    "partido": "pnv",
-   "resumen": "Converger la protección de los autónomos con la de los asalariados, y reconocer la singularidad de las cooperativas de trabajo asociado."
+   "resumen": "Aplicar la normativa europea de transparencia retributiva"
   },
   {
-   "cita": "Incrementar la lucha contra el fraude en el empleo y la economía sumergida, pues limita los derechos de las personas trabajadoras y la competitividad empresarial.",
-   "eleccion": "generales-2023",
-   "id": "pnv-trabajo-9",
-   "pagina": 31,
-   "partido": "pnv",
-   "resumen": "Intensificar la lucha contra el fraude en el empleo y la economía sumergida."
-  },
-  {
-   "cita": "incorporando en los pliegos de contratación criterios de adjudicación para la igualdad de mujeres y hombres.",
-   "eleccion": "generales-2023",
-   "id": "pnv-trabajo-10",
-   "pagina": 29,
-   "partido": "pnv",
-   "resumen": "Incluir criterios de igualdad de género en los pliegos de contratación de la Administración General del Estado."
-  },
-  {
-   "cita": "derrogación íntegra das contrarreformas laborais que consolidaron a mudanza aprobada en 2021 e impulso dunha modificación integral do Estatuto do traballo",
-   "eleccion": "generales-2023",
+   "cita": "Derrogar integramente das contrarreformas laborais que consolidaron a mudanza aprobada en 2021 e impulsar unha modificación integral do Estatuto do Traballo",
+   "eleccion": "generales-2026",
    "id": "bng-trabajo-1",
-   "pagina": 16,
+   "pagina": 15,
    "partido": "bng",
-   "resumen": "Derogación íntegra de las reformas laborales y restitución de indemnización de 45 días, autorización administrativa en despidos colectivos y salarios de tramitación"
+   "resumen": "Derogar íntegramente las reformas laborales y reformar el Estatuto de los Trabajadores"
   },
   {
-   "cita": "Promover a implantación da xornada laboral de 35 horas semanais sen redución salarial.",
-   "eleccion": "generales-2023",
+   "cita": "Promover a implantación da xornada laboral de 35 horas semanais sen redución salarial, e avanzar no horizonte da xornada de 32 horas semanais en 4 xornadas.",
+   "eleccion": "generales-2026",
    "id": "bng-trabajo-2",
-   "pagina": 16,
+   "pagina": 15,
    "partido": "bng",
-   "resumen": "Jornada de 35 horas semanales sin reducción salarial"
+   "resumen": "Jornada de 35 horas sin reducción salarial, avanzando hacia 32 horas en 4 jornadas"
   },
   {
-   "cita": "Incremento do Salario Mínimo Interprofesional até o situar no 60 % do salario medio, tal e como fixa a Carta Social Europea.",
-   "eleccion": "generales-2023",
+   "cita": "Incrementar o Salario Mínimo Interprofesional até o situar no 60 % do salario medio, tal e como fixa a Carta Social Europea conforme aos datos do EUROSTAT.",
+   "eleccion": "generales-2026",
    "id": "bng-trabajo-3",
-   "pagina": 16,
+   "pagina": 15,
    "partido": "bng",
    "resumen": "Subir el SMI al 60 % del salario medio"
   },
   {
-   "cita": "A prevalencia dos convenios sectoriais sobre o da empresa —non só nos salarios— así como a prevalencia dos convenios de ámbito provincial ou galego sobre os convenios de ámbito estatal",
-   "eleccion": "generales-2023",
+   "cita": "Desenvolver un Marco Galego de Relacións Laborais, é dicir, ter como obxectivo convenios de ámbito galego, mais tamén que, en todo caso, os convenios de nivel superior ao de empresa teñan prevalencia",
+   "eleccion": "generales-2026",
    "id": "bng-trabajo-4",
    "pagina": 16,
    "partido": "bng",
-   "resumen": "Prevalencia de los convenios sectoriales y gallegos sobre los de empresa y estatales"
+   "resumen": "Marco Galego de Relaciones Laborales con prevalencia de convenios gallegos sobre los estatales"
   },
   {
-   "cita": "Eliminar as Empresas de traballo temporal (Ett), a subcontratación en cadea e as falsas/os autónomas/os.",
-   "eleccion": "generales-2023",
+   "cita": "Eliminar as Empresas de Traballo Temporal (ETT) e as axencias privadas de colocación, a subcontratación en cadea, as falsas/os autónomas/os",
+   "eleccion": "generales-2026",
    "id": "bng-trabajo-5",
-   "pagina": 17,
+   "pagina": 16,
    "partido": "bng",
-   "resumen": "Eliminar las ETT, la subcontratación en cadena y los falsos autónomos"
+   "resumen": "Eliminar las ETT, agencias privadas de colocación, subcontratación en cadena y falsos autónomos"
   },
   {
-   "cita": "transferencia das competencias en materia de relacións laborais, co obxectivo de que a Galiza teña plena capacidade lexislativa e normativa para estabelecer un marco galego de relacións laborais",
-   "eleccion": "generales-2023",
+   "cita": "Prestación contributiva: Elevar a súa contía ao 75% da base reguladora os primeiros 180 días e 65% despois, non podendo ser nunca inferior ao SMI.",
+   "eleccion": "generales-2026",
    "id": "bng-trabajo-6",
-   "pagina": 11,
-   "partido": "bng",
-   "resumen": "Transferir las competencias laborales para crear un marco gallego de relaciones laborales"
-  },
-  {
-   "cita": "a redución obrigatoria da xornada laboral nas actividades máis perigosas, entre outras medidas.",
-   "eleccion": "generales-2023",
-   "id": "bng-trabajo-7",
    "pagina": 17,
    "partido": "bng",
-   "resumen": "Plan contra la siniestralidad laboral con reducción obligatoria de jornada en actividades peligrosas"
+   "resumen": "Elevar la prestación contributiva por desempleo al 75 % de la base reguladora"
   },
   {
-   "cita": "Incrementar a progresividade do novo sistema de cotización das traballadoras e traballadores autónomos en función dos seus ingresos reais.",
-   "eleccion": "generales-2023",
+   "cita": "Traballar para aproximar progresivamente os dereitos das persoas autónomas aos das persoas traballadoras por conta allea , especialmente en materia de incapacidade temporal",
+   "eleccion": "generales-2026",
+   "id": "bng-trabajo-7",
+   "pagina": 51,
+   "partido": "bng",
+   "resumen": "Acercar los derechos de los autónomos a los de cuenta ajena"
+  },
+  {
+   "cita": "Suprimir por lei a taxa de reposición; taxa de interinidade máxima do 5%; procesos selectivos executábeis en 12 meses.",
+   "eleccion": "generales-2026",
    "id": "bng-trabajo-8",
    "pagina": 18,
    "partido": "bng",
-   "resumen": "Mayor progresividad de la cotización de autónomos según ingresos reales"
+   "resumen": "Suprimir la tasa de reposición y limitar la interinidad al 5 % en el empleo público"
+  },
+  {
+   "cita": "Limitar a duración máxima dos períodos de proba a 15 días e esixir causa motivada para a súa non superación.",
+   "eleccion": "generales-2026",
+   "id": "bng-trabajo-9",
+   "pagina": 17,
+   "partido": "bng",
+   "resumen": "Limitar los períodos de prueba a 15 días"
+  },
+  {
+   "cita": "Recoñecer a participación institucional real das centrais sindicais coa condición legal de máis representativas fronte a exclusión práctica das non estatais.",
+   "eleccion": "generales-2026",
+   "id": "bng-trabajo-10",
+   "pagina": 15,
+   "partido": "bng",
+   "resumen": "Reconocer a los sindicatos no estatales la condición de más representativos"
   }
  ],
  "sin_postura": [],

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Las propuestas se dividen en cuatro posturas. PSOE plantea una prestación por crianza para todos los hogares con protección adicional para rentas bajas. Frente Amplio (200 €/mes), Podemos (15 % del SMI) y ERC (desde 200 € por familia) proponen una prestación universal de cuantía común, que ERC eleva en territorios con mayor coste de vida. PP propone reforzar las ayudas a familias vulnerables. Junts propone revisar las deducciones por hijos y estudiar mecanismos reembolsables para rentas bajas.
+
+id = "social-ayuda-crianza"
+tema = "social"
+texto = "¿Qué tipo de ayuda económica debería dar el Estado a las familias con hijos?"
+contexto = "Las ayudas a las familias con hijos pueden darse a todos los hogares con menores o dirigirse a los de menor renta. También pueden darse como pago directo o a través del IRPF."
+propuestas = ["psoe-social-1", "frente-amplio-social-1", "podemos-social-5", "erc-social-3", "pp-social-5", "junts-social-8"]
+
+[[respuestas]]
+id = "universal-fija"
+texto = "Una prestación mensual de la misma cuantía para todas las familias con menores, sea cual sea su renta"
+
+[[respuestas]]
+id = "universal-complemento"
+texto = "Una prestación para todos los hogares con menores, con un complemento adicional para los de renta baja"
+
+[[respuestas]]
+id = "solo-vulnerables"
+texto = "Ayudas directas reservadas a las familias vulnerables y a los menores en riesgo, sin prestación general"
+
+[[respuestas]]
+id = "deducciones"
+texto = "Deducciones fiscales por hijos en el IRPF, con un pago reembolsable para quienes tienen rentas bajas"

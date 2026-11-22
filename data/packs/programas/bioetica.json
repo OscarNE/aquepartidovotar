@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Aborto, eutanasia, gestación subrogada",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Bioética",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,200 +28,241 @@
  ],
  "propuestas": [
   {
-   "cita": "INTRODUCIREMOS EN LA LEGISLACIÓN EN MATERIA DE INTERRUPCIÓN VOLUNTARIA DEL EMBARAZO EL CONSENTIMIENTO de los titulares de la patria potestad previo a la realización del aborto en las jóvenes menores de edad.",
-   "eleccion": "generales-2023",
+   "cita": "aprobaremos una ley nacional de cuidados paliativos con el fin de que nadie se vea empujado a la aceleración de la muerte por falta de alternativas ni tenga que afrontarla en soledad.",
+   "eleccion": "generales-2026",
    "id": "pp-bioetica-1",
-   "pagina": 47,
+   "pagina": 54,
    "partido": "pp",
-   "resumen": "Exigir consentimiento de quienes ostentan la patria potestad para el aborto de menores de edad"
+   "resumen": "Aprobar una ley nacional de cuidados paliativos para que nadie sea empujado a acelerar su muerte por falta de alternativas."
   },
   {
-   "cita": "GARANTIZAREMOS EL EJERCICIO DEL DERECHO A LA OBJECIÓN DE CONCIENCIA de los profesionales sanitarios.",
-   "eleccion": "generales-2023",
+   "cita": "El concebido no nacido computará para determinar las ayudas y beneficios que correspondan a la familia.",
+   "eleccion": "generales-2026",
    "id": "pp-bioetica-2",
-   "pagina": 47,
-   "partido": "pp",
-   "resumen": "Garantizar el derecho a la objeción de conciencia de los profesionales sanitarios"
-  },
-  {
-   "cita": "revisaremos la Ley de Eutanasia tomando en consideración la opinión del Comité de Bioética.",
-   "eleccion": "generales-2023",
-   "id": "pp-bioetica-3",
-   "pagina": 48,
-   "partido": "pp",
-   "resumen": "Impulsar los cuidados paliativos con normativa específica y revisar la Ley de Eutanasia oyendo al Comité de Bioética"
-  },
-  {
-   "cita": "Impulsaremos que se habiliten “Zonas de seguridad” alrededor de las clínicas para reforzar la seguridad de las mujeres",
-   "eleccion": "generales-2023",
-   "id": "psoe-bioetica-1",
-   "pagina": 160,
-   "partido": "psoe",
-   "resumen": "Garantizar la IVE en igualdad en todas las comunidades y zonas de seguridad alrededor de las clínicas"
-  },
-  {
-   "cita": "Blindaremos el matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo, el derecho a la muerte digna",
-   "eleccion": "generales-2023",
-   "id": "psoe-bioetica-2",
-   "pagina": 235,
-   "partido": "psoe",
-   "resumen": "Blindar el aborto y la muerte digna como derechos fundamentales"
-  },
-  {
-   "cita": "Ante una derecha que quiere derogar esta ley, su defensa está garantizada por nosotras y nosotros",
-   "eleccion": "generales-2023",
-   "id": "psoe-bioetica-3",
-   "pagina": 197,
-   "partido": "psoe",
-   "resumen": "Defender la ley de eutanasia frente a quienes quieren derogarla"
-  },
-  {
-   "cita": "Actuaremos contra las agencias que promocionan y hacen negocio con la gestación subrogada, promoviendo las medidas legislativas necesarias.",
-   "eleccion": "generales-2023",
-   "id": "psoe-bioetica-4",
-   "pagina": 159,
-   "partido": "psoe",
-   "resumen": "Oponerse a la gestación subrogada y actuar contra las agencias que la promocionan"
-  },
-  {
-   "cita": "Seguiremos apoyando a nivel europeo no solo la consideración como delito de la gestación subrogada",
-   "eleccion": "generales-2023",
-   "id": "psoe-bioetica-5",
-   "pagina": 159,
-   "partido": "psoe",
-   "resumen": "Apoyar a nivel europeo considerar delito la gestación subrogada y fomentar la adopción"
-  },
-  {
-   "cita": "comenzaremos por la derogación de la Ley de la Eutanasia y la Ley del aborto libre.",
-   "eleccion": "generales-2023",
-   "id": "vox-bioetica-1",
-   "pagina": 170,
-   "partido": "vox",
-   "resumen": "Derogar las leyes de eutanasia y aborto"
-  },
-  {
-   "cita": "la posibilidad de escuchar el latido fetal y la realización de una ecografía 4D.",
-   "eleccion": "generales-2023",
-   "id": "vox-bioetica-2",
-   "pagina": 170,
-   "partido": "vox",
-   "resumen": "Ofrecer a la embarazada información, atención psicosocial, latido fetal y ecografía 4D"
-  },
-  {
-   "cita": "promoveremos la adopción nacional y el acogimiento familiar como alternativa al aborto.",
-   "eleccion": "generales-2023",
-   "id": "vox-bioetica-3",
-   "pagina": 170,
-   "partido": "vox",
-   "resumen": "Promover la adopción y el acogimiento como alternativa al aborto"
-  },
-  {
-   "cita": "una Ley de Cuidados Paliativos que asegure el cuidado de las personas en las fases críticas y terminales de la vida",
-   "eleccion": "generales-2023",
-   "id": "vox-bioetica-4",
-   "pagina": 58,
-   "partido": "vox",
-   "resumen": "Aprobar una Ley de Cuidados Paliativos"
-  },
-  {
-   "cita": "Garantizaremos el ejercicio del derecho a la objeción de conciencia por el personal médico o administrativo",
-   "eleccion": "generales-2023",
-   "id": "vox-bioetica-5",
-   "pagina": 171,
-   "partido": "vox",
-   "resumen": "Garantizar la objeción de conciencia del personal sanitario"
-  },
-  {
-   "cita": "Rechazaremos prácticas como los vientres de alquiler y toda actividad que cosifique",
-   "eleccion": "generales-2023",
-   "id": "vox-bioetica-6",
-   "pagina": 174,
-   "partido": "vox",
-   "resumen": "Rechazar los vientres de alquiler"
-  },
-  {
-   "cita": "Es prioritario poner en marcha en las comunidades autónomas los registros de objetores de conciencia que recoge la ley",
-   "eleccion": "generales-2023",
-   "id": "sumar-bioetica-1",
-   "pagina": 111,
-   "partido": "sumar",
-   "resumen": "Garantizar el acceso al aborto en la sanidad pública y poner en marcha los registros de objetores en las comunidades autónomas"
-  },
-  {
-   "cita": "Legalizaremos el uso del cannabis con fines medicinales.",
-   "eleccion": "generales-2023",
-   "id": "sumar-bioetica-2",
-   "pagina": 92,
-   "partido": "sumar",
-   "resumen": "Legalizar el cannabis medicinal y regular el cannabis, despenalizando producción y consumo propio sin ánimo de lucro (asociaciones cannábicas)"
-  },
-  {
-   "cita": "reconociendo la necesidad de tener una muerte digna, en coherencia con lo establecido en la Ley de Regulación de la Eutanasia",
-   "eleccion": "generales-2023",
-   "id": "sumar-bioetica-3",
-   "pagina": 99,
-   "partido": "sumar",
-   "resumen": "Garantizar cuidados paliativos en domicilio y muerte digna en coherencia con la Ley de Regulación de la Eutanasia"
-  },
-  {
-   "cita": "se promoverá el acceso a técnicas de reproducción asistida financiadas por el sector público para mujeres hasta los 45 años de edad",
-   "eleccion": "generales-2023",
-   "id": "sumar-bioetica-4",
-   "pagina": 109,
-   "partido": "sumar",
-   "resumen": "Financiar la reproducción asistida pública hasta los 45 años, sin discriminar a mujeres lesbianas o sin pareja"
-  },
-  {
-   "cita": "Garantir l'aplicació efectiva i generalitzada de la legislació sobre l'avortament (Llei orgànica 1/2023) a través d'un augment dels serveis a nivell local",
-   "eleccion": "generales-2023",
-   "id": "erc-bioetica-1",
    "pagina": 44,
-   "partido": "erc",
-   "resumen": "Garantizar la aplicación efectiva de la ley del aborto y el acceso universal, con atención a mujeres migrantes irregulares"
+   "partido": "pp",
+   "resumen": "El concebido no nacido computará para determinar ayudas y beneficios familiares."
   },
   {
-   "cita": "el dret a l’accés a la interrupció voluntària de l’embaràs amb equitat territorial o l’anticoncepció gratuïta de llarga durada",
-   "eleccion": "generales-2023",
-   "id": "erc-bioetica-2",
-   "pagina": 47,
-   "partido": "erc",
-   "resumen": "Garantizar el acceso a la interrupción voluntaria del embarazo con equidad territorial"
+   "cita": "facilitaremos la congelación de óvulos para mujeres jóvenes, mejorando las oportunidades de acceso a la reproducción asistida en el Sistema Nacional de Salud",
+   "eleccion": "generales-2026",
+   "id": "pp-bioetica-3",
+   "pagina": 44,
+   "partido": "pp",
+   "resumen": "Facilitar la congelación de óvulos y mejorar el acceso a la reproducción asistida en el Sistema Nacional de Salud."
   },
   {
-   "cita": "Avançar en el debat sobre la possibilitat de regulació de la maternitat subrogada.",
-   "eleccion": "generales-2023",
-   "id": "junts-bioetica-1",
-   "pagina": 93,
-   "partido": "junts",
-   "resumen": "Avanzar en el debate sobre regular la gestación subrogada y clarificar la situación jurídica de los menores nacidos así en el extranjero"
+   "cita": "Blindar constitucionalmente el derecho a la interrupción voluntaria del embarazo. Impulsaremos la reforma del artículo 43 de la Constitución, iniciada en 2026",
+   "eleccion": "generales-2026",
+   "id": "psoe-bioetica-1",
+   "pagina": 81,
+   "partido": "psoe",
+   "resumen": "Blindar constitucionalmente el derecho al aborto reformando el artículo 43"
   },
   {
-   "cita": "Tras liderar esta pasada legislatura la reivindicación para regular el uso terapéutico del cannabis, insistiremos en que se cumpla el mandato de la Cámara",
-   "eleccion": "generales-2023",
-   "id": "pnv-bioetica-1",
-   "pagina": 46,
-   "partido": "pnv",
-   "resumen": "Regular el uso medicinal del cannabis cumpliendo el mandato de la Cámara"
+   "cita": "Garantizar la muerte digna y el ejercicio efectivo del derecho a la eutanasia, de acuerdo con la legislación vigente.",
+   "eleccion": "generales-2026",
+   "id": "psoe-bioetica-2",
+   "pagina": 50,
+   "partido": "psoe",
+   "resumen": "Garantizar la muerte digna y el derecho a la eutanasia"
   },
   {
-   "cita": "EAJ-PNV rechaza la denominada prisión permanente revisable, que supone la instauración de hecho de la cadena perpetua.",
-   "eleccion": "generales-2023",
-   "id": "pnv-bioetica-2",
+   "cita": "Fortalecer la protección frente a la explotación reproductiva , reforzando la prohibición de la gestación por sustitución y la persecución de las actividades de intermediación y promoción.",
+   "eleccion": "generales-2026",
+   "id": "psoe-bioetica-3",
+   "pagina": 81,
+   "partido": "psoe",
+   "resumen": "Reforzar la prohibición de la gestación subrogada y perseguir su intermediación"
+  },
+  {
+   "cita": "garantizando la máxima protección jurídica del matrimonio igualitario, el derecho a la interrupción voluntaria del embarazo y la eutanasia.",
+   "eleccion": "generales-2026",
+   "id": "psoe-bioetica-4",
+   "pagina": 89,
+   "partido": "psoe",
+   "resumen": "Blindar jurídicamente aborto, eutanasia y matrimonio igualitario"
+  },
+  {
+   "cita": "adaptando el marco regulatorio de la crioconservación de ovocitos para blindar la capacidad de decisión de las mujeres sobre la conservación, uso o destino de sus óvulos",
+   "eleccion": "generales-2026",
+   "id": "psoe-bioetica-5",
+   "pagina": 50,
+   "partido": "psoe",
+   "resumen": "Adaptar la regulación de la crioconservación de ovocitos"
+  },
+  {
+   "cita": "Reforzar las garantías y controles en los procesos de donación de óvulos , asegurando la protección de la salud, la dignidad y los derechos de las mujeres.",
+   "eleccion": "generales-2026",
+   "id": "psoe-bioetica-6",
+   "pagina": 81,
+   "partido": "psoe",
+   "resumen": "Reforzar garantías en la donación de óvulos"
+  },
+  {
+   "cita": "Defensa del derecho a la vida desde su concepción hasta la muerte natural y fin de la cultura de la muerte. Garantizar la objeción de conciencia de los profesiona - les sanitarios y farmacéuticos y potenciar los cuidados paliativos.",
+   "eleccion": "generales-2026",
+   "id": "vox-bioetica-1",
+   "pagina": 52,
+   "partido": "vox",
+   "resumen": "Defender el derecho a la vida desde la concepción hasta la muerte natural, garantizar la objeción de conciencia sanitaria y potenciar los cuidados paliativos"
+  },
+  {
+   "cita": "Reformaremos el artículo 43 de la Constitución para incluir el derecho al aborto",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-bioetica-1",
+   "pagina": 28,
+   "partido": "frente-amplio",
+   "resumen": "Reformar el artículo 43 de la Constitución para incluir el derecho al aborto."
+  },
+  {
+   "cita": "Garantía del aborto (IVE): Estrategia para garantizar la IVE en centros públicos en todas las comunidades autónomas y ciudades autónomas",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-bioetica-2",
+   "pagina": 28,
+   "partido": "frente-amplio",
+   "resumen": "Garantizar la IVE en centros públicos de todas las comunidades, con formación obligatoria."
+  },
+  {
+   "cita": "Dere - cho a la interrupción voluntaria del embarazo, a la eutanasia y al suicidio asistido.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-bioetica-3",
+   "pagina": 150,
+   "partido": "frente-amplio",
+   "resumen": "Regular el derecho a la eutanasia y al suicidio asistido."
+  },
+  {
+   "cita": "Tipificaremos la violencia obstétrica, crearemos un ca - nal de denuncia confidencial",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-bioetica-4",
+   "pagina": 28,
+   "partido": "frente-amplio",
+   "resumen": "Tipificar la violencia obstétrica mediante una Ley Integral de Salud Obstétrica."
+  },
+  {
+   "cita": "Eliminaremos todas las referencias al aborto consentido dentro del Código Penal.",
+   "eleccion": "generales-2026",
+   "id": "podemos-bioetica-1",
+   "pagina": 51,
+   "partido": "podemos",
+   "resumen": "Blindar el aborto: eliminarlo del Código Penal e incorporarlo a la Constitución como derecho fundamental"
+  },
+  {
+   "cita": "Garantizaremos el ejercicio efectivo del derecho a una muerte digna.",
+   "eleccion": "generales-2026",
+   "id": "podemos-bioetica-2",
+   "pagina": 94,
+   "partido": "podemos",
+   "resumen": "Garantizar el derecho a una muerte digna reforzando recursos y agilizando los procedimientos de eutanasia"
+  },
+  {
+   "cita": "Combatir la explotación reproductiva y la publicidad de servi - cios de gestación subrogada.",
+   "eleccion": "generales-2026",
+   "id": "podemos-bioetica-3",
+   "pagina": 57,
+   "partido": "podemos",
+   "resumen": "Combatir la explotación reproductiva y la publicidad de la gestación subrogada, prohibida por ley"
+  },
+  {
+   "cita": "Derecho a métodos como la ligadura de trompas, en el sistema de salud pública y con la simple decisión de las mujeres sin importar su edad ni si tienen o no hijos.",
+   "eleccion": "generales-2026",
+   "id": "podemos-bioetica-4",
+   "pagina": 56,
+   "partido": "podemos",
+   "resumen": "Acceso a métodos anticonceptivos irreversibles como la ligadura de trompas en la sanidad pública, sin límite de edad"
+  },
+  {
+   "cita": "Todos los anticonceptivos, también los de urgencia, serán gratuitos, en los centros públicos y en la farmacia",
+   "eleccion": "generales-2026",
+   "id": "podemos-bioetica-5",
+   "pagina": 57,
+   "partido": "podemos",
+   "resumen": "Anticoncepción gratuita, incluida la de urgencia, financiando todos los métodos"
+  },
+  {
+   "cita": "Despenalización del cannabis y legalización de su uso con fines medicinales y recreativos.",
+   "eleccion": "generales-2026",
+   "id": "podemos-bioetica-6",
+   "pagina": 133,
+   "partido": "podemos",
+   "resumen": "Despenalizar el cannabis y legalizar su uso medicinal y recreativo"
+  },
+  {
+   "cita": "Reconocer la violencia obstétrica. Incluir esta violencia en la Ley 1/2023",
+   "eleccion": "generales-2026",
+   "id": "podemos-bioetica-7",
+   "pagina": 56,
+   "partido": "podemos",
+   "resumen": "Reconocer la violencia obstétrica en la ley de salud sexual y reproductiva"
+  },
+  {
+   "cita": "Blindar el derecho al aborto. Para ello, daremos los pasos y propondremos todas las medidas necesarias para garantizar el acceso libre, seguro, confidencial y digno al aborto.",
+   "eleccion": "generales-2026",
+   "id": "bildu-bioetica-1",
+   "pagina": 19,
+   "partido": "bildu",
+   "resumen": "Blindar el derecho al aborto garantizando acceso libre, seguro, confidencial y digno."
+  },
+  {
+   "cita": "medidas concretas de protección en torno a los centros sanitarios que practican interrupciones volunta - rias del embarazo como perímetros de protección, protocolos preventivos",
+   "eleccion": "generales-2026",
+   "id": "bildu-bioetica-2",
+   "pagina": 19,
+   "partido": "bildu",
+   "resumen": "Proteger frente al acoso en centros que practican abortos: perímetros de protección, protocolos y recogida de datos."
+  },
+  {
+   "cita": "Modificar la ley Orgánica 3/2021 de 4 de marzo, de regulación de la Eutanasia para garantizar el derecho a recibir la prestación de todas las personas, que abarque por igual el sufrimiento de origen físico, como psíquico.",
+   "eleccion": "generales-2026",
+   "id": "bildu-bioetica-3",
    "pagina": 10,
-   "partido": "pnv",
-   "resumen": "Rechazar la prisión permanente revisable por ser cadena perpetua de hecho"
+   "partido": "bildu",
+   "resumen": "Reformar la ley de eutanasia para incluir el sufrimiento psíquico y blindarla frente a la intromisión judicial de terceros."
   },
   {
-   "cita": "Impulsar as mudanzas legais necesarias para impedir esta práctica a través de terceiros países.",
-   "eleccion": "generales-2023",
+   "cita": "Avanzar en la detección, prevención y sensibilización de la violencia obstétrica de la mano de colectivos feministas especializados en la materia.",
+   "eleccion": "generales-2026",
+   "id": "bildu-bioetica-4",
+   "pagina": 10,
+   "partido": "bildu",
+   "resumen": "Avanzar en la detección y prevención de la violencia obstétrica."
+  },
+  {
+   "cita": "Proteger el ejercicio efectivo de los derechos sexuales y reproductivos de las mujeres, garantizando el acceso libre y seguro a los servicios sanitarios.",
+   "eleccion": "generales-2026",
+   "id": "pnv-bioetica-1",
+   "pagina": 26,
+   "partido": "pnv",
+   "resumen": "Proteger el acceso libre y seguro de las mujeres a los servicios de salud sexual y reproductiva"
+  },
+  {
+   "cita": "Modificar la Ley de Seguridad Ciudadana para establecer perímetros de protección de al menos 150 metros alrededor de los centros donde se practica la interrupción voluntaria del embarazo",
+   "eleccion": "generales-2026",
+   "id": "pnv-bioetica-2",
+   "pagina": 26,
+   "partido": "pnv",
+   "resumen": "Perímetros de protección de 150 metros en torno a clínicas de interrupción voluntaria del embarazo"
+  },
+  {
+   "cita": "Favorecer la regulación del uso medicinal del cannabis, estableciendo las condiciones sanitarias y de seguridad necesarias para su utilización terapéutica.",
+   "eleccion": "generales-2026",
+   "id": "pnv-bioetica-3",
+   "pagina": 32,
+   "partido": "pnv",
+   "resumen": "Regular el uso medicinal del cannabis"
+  },
+  {
+   "cita": "Oposición firme e contundente ante calquera intento de legalización, regulamentación e banalización dos ventres de alugueiro",
+   "eleccion": "generales-2026",
    "id": "bng-bioetica-1",
-   "pagina": 23,
+   "pagina": 26,
    "partido": "bng",
-   "resumen": "Oposición a legalizar la gestación subrogada y medidas para impedirla a través de terceros países"
+   "resumen": "Oposición a legalizar la gestación subrogada y cerrar la vía de terceros países"
   }
  ],
  "sin_postura": [
-  "bildu"
+  "erc",
+  "junts"
  ],
  "tema": "bioetica"
 }

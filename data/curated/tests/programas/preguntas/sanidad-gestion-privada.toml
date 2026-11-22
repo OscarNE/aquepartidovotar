@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Podemos, Frente Amplio, Bildu y BNG proponen derogar la Ley 15/1997 o dejar solo lo público; el PSOE quiere la gestión directa como preferente; Vox fomenta la colaboración público-privada para reducir demoras; Junts defiende el modelo catalán de colaboración público-social frente a medidas uniformizadoras.
+
+id = "sanidad-gestion-privada"
+tema = "sanidad"
+texto = "¿Qué papel debería tener la gestión privada en el sistema sanitario público?"
+contexto = "Hay hospitales y servicios públicos que se gestionan con empresas privadas mediante conciertos o concesiones. Unos defienden que ayuda a reducir esperas; otros, que debilita lo público."
+propuestas = ["podemos-sanidad-1", "frente-amplio-sanidad-2", "psoe-sanidad-3", "vox-sanidad-2", "bng-sanidad-1", "junts-sanidad-4", "bildu-sanidad-1"]
+
+[[respuestas]]
+id = "solo-publica"
+texto = "Toda la sanidad financiada con dinero público debería gestionarse solo con medios públicos."
+
+[[respuestas]]
+id = "publica-preferente"
+texto = "La gestión pública directa debería ser la preferente, con la privada solo en casos limitados."
+
+[[respuestas]]
+id = "colaboracion-si-reduce"
+texto = "Debería fomentarse la colaboración con la privada cuando ayude a reducir demoras, con controles."
+
+[[respuestas]]
+id = "modelo-autonomico"
+texto = "Cada comunidad debería decidir su propio modelo de colaboración con entidades privadas o sociales."

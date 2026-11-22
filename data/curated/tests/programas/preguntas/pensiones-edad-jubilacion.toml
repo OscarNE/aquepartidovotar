@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Podemos propone adelantar la edad ordinaria a 63 años; Frente Amplio y BNG, recuperar los 65; Bildu rechaza aumentar la edad de jubilación; el PP propone incentivar la jubilación activa con deducciones en el IRPF, sin proponer cambiar la edad.
+
+id = "pensiones-edad-jubilacion"
+tema = "pensiones"
+texto = "¿Qué debería hacerse con la edad ordinaria de jubilación?"
+contexto = "La edad ordinaria de jubilación es la que fija la ley para cobrar la pensión completa. Las propuestas van desde cambiar esa edad hasta mantenerla y fomentar con medidas fiscales que algunas personas sigan trabajando."
+propuestas = ["podemos-pensiones-1", "frente-amplio-pensiones-2", "bng-pensiones-3", "bildu-pensiones-1", "pp-pensiones-2"]
+
+[[respuestas]]
+id = "bajar-63"
+texto = "Adelantar la edad ordinaria de jubilación hasta los 63 años."
+
+[[respuestas]]
+id = "volver-65"
+texto = "Volver a fijar la edad ordinaria de jubilación en los 65 años."
+
+[[respuestas]]
+id = "mantener-sin-cambios"
+texto = "Mantener la edad ordinaria actual, sin subirla ni bajarla ni añadir medidas fiscales."
+
+[[respuestas]]
+id = "mantener-incentivos"
+texto = "Mantener la edad ordinaria actual y ofrecer deducciones en el IRPF a quien siga trabajando."

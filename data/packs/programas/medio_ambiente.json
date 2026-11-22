@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Clima, renovables, nuclear, agua, transición energética",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Medio ambiente y energía",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,700 +28,772 @@
  ],
  "propuestas": [
   {
-   "cita": "PROPONDREMOS, CON EL VISTO BUENO DEL CONSEJO DE SEGURIDAD NUCLEAR, LA EXTENSIÓN DE LA VIDA ÚTIL DE LAS CENTRALES NUCLEARES EXISTENTES",
-   "eleccion": "generales-2023",
+   "cita": "ELIMINAREMOS EL CALENDARIO DE CIERRE DE ALMARAZ, ASCÓ, VANDELLÓS, COFRENTES Y TRILLO.",
+   "eleccion": "generales-2026",
    "id": "pp-medio_ambiente-1",
-   "pagina": 38,
+   "pagina": 54,
    "partido": "pp",
-   "resumen": "Extender la vida útil de las centrales nucleares existentes con el visto bueno del CSN"
+   "resumen": "Eliminar el calendario de cierre de las nucleares y tramitar la extensión de su vida útil en cien días"
   },
   {
-   "cita": "crearemos una Autoridad Nacional del Agua para el conjunto del territorio.",
-   "eleccion": "generales-2023",
+   "cita": "Eliminaremos de inmediato el impuesto del 7% a la producción eléctrica y reduciremos la carga fiscal del recibo.",
+   "eleccion": "generales-2026",
    "id": "pp-medio_ambiente-2",
-   "pagina": 37,
+   "pagina": 54,
    "partido": "pp",
-   "resumen": "Pacto Nacional del Agua y Autoridad Nacional del Agua"
+   "resumen": "Eliminar de inmediato el impuesto del 7% a la producción eléctrica y crear una Tarifa Social Única"
   },
   {
-   "cita": "IMPULSAREMOS UN PLAN DE MODERNIZACIÓN DE LAS INFRAESTRUCTURAS DEL ESTADO, PRESAS Y CANALES",
-   "eleccion": "generales-2023",
+   "cita": "todas las tecnologías competirán en igualdad en subastas, ayudas y regulación.",
+   "eleccion": "generales-2026",
    "id": "pp-medio_ambiente-3",
+   "pagina": 54,
+   "partido": "pp",
+   "resumen": "Neutralidad tecnológica: todas las tecnologías competirán en igualdad en subastas y ayudas"
+  },
+  {
+   "cita": "Pondremos freno a la imposición de calendarios imposibles.",
+   "eleccion": "generales-2026",
+   "id": "pp-medio_ambiente-4",
+   "pagina": 55,
+   "partido": "pp",
+   "resumen": "Revisar los ritmos de la descarbonización y frenar calendarios climáticos considerados imposibles"
+  },
+  {
+   "cita": "Dentro del Plan Nacional de Infraestructuras, movilizaremos hasta 40.000 millones de euros en inversiones hasta 2030.",
+   "eleccion": "generales-2026",
+   "id": "pp-medio_ambiente-5",
    "pagina": 37,
    "partido": "pp",
-   "resumen": "Plan de modernización de presas y canales"
+   "resumen": "Pacto Nacional del Agua con hasta 40.000 millones hasta 2030 en regadíos, desalación y reutilización"
   },
   {
-   "cita": "introduciremos una “tasa por hito” que, con cargo al promotor del proyecto, financie el incremento de los medios necesarios",
-   "eleccion": "generales-2023",
-   "id": "pp-medio_ambiente-4",
-   "pagina": 38,
-   "partido": "pp",
-   "resumen": "Agilizar permisos de renovables con una tasa por hito a cargo del promotor"
-  },
-  {
-   "cita": "Crearemos un Bono Social Único (BSU), como un pago directo al consumidor, que sustituirá y mejorará los actuales bonos eléctrico y térmico",
-   "eleccion": "generales-2023",
-   "id": "pp-medio_ambiente-5",
-   "pagina": 38,
-   "partido": "pp",
-   "resumen": "Crear un Bono Social Único como pago directo"
-  },
-  {
-   "cita": "EVITAREMOS LAS MEDIDAS EXCEPCIONALES (Y ELIMINAREMOS LAS EXISTENTES) DE INTERVENCIÓN DEL MERCADO MAYORISTA ELÉCTRICO.",
-   "eleccion": "generales-2023",
+   "cita": "En 18 meses resolveremos, con un plan de choque, los problemas que frenan la conexión de estos proyectos.",
+   "eleccion": "generales-2026",
    "id": "pp-medio_ambiente-6",
-   "pagina": 39,
+   "pagina": 54,
    "partido": "pp",
-   "resumen": "Evitar y eliminar intervenciones excepcionales en el mercado mayorista eléctrico"
+   "resumen": "Plan de choque de 18 meses para desbloquear el acceso a la red eléctrica"
   },
   {
-   "cita": "FOMENTAREMOS EL DESARROLLO DEL HIDRÓGENO VERDE COMO VECTOR ENERGÉTICO Y DE ALMACENAMIENTO .",
-   "eleccion": "generales-2023",
+   "cita": "Ninguna central de gas o hidroeléctrica que permita disponer de electricidad cuando se necesita cerrará sin una alternativa cuya capacidad para sustituirla esté técnicamente acreditada.",
+   "eleccion": "generales-2026",
    "id": "pp-medio_ambiente-7",
-   "pagina": 39,
+   "pagina": 55,
    "partido": "pp",
-   "resumen": "Fomentar el hidrógeno verde y biogás/biometano"
+   "resumen": "Ninguna central de gas o hidroeléctrica cerrará sin alternativa acreditada; impulso al almacenamiento"
   },
   {
-   "cita": "Acometeremos las inversiones necesarias para cumplir con la normativa comunitaria en materia ambiental, como el Plan Vertido Cero del Mar Menor.",
-   "eleccion": "generales-2023",
+   "cita": "No impondremos obligaciones adicionales, no aceleraremos los tiempos ni desaprovecharemos las inversiones, infraestructuras y capacidades que ya tiene España.",
+   "eleccion": "generales-2026",
    "id": "pp-medio_ambiente-8",
-   "pagina": 38,
+   "pagina": 55,
    "partido": "pp",
-   "resumen": "Plan Vertido Cero del Mar Menor y protección de Doñana y Tablas de Daimiel"
+   "resumen": "Economía circular sin obligaciones adicionales ni aceleración de plazos"
   },
   {
-   "cita": "La nueva regulación de la franja litoral estará orientada a ofrecer seguridad jurídica a las instalaciones presentes en esta zona",
-   "eleccion": "generales-2023",
+   "cita": "Reformaremos la Ley de Montes para mantener la prevención durante todo el año, con gestión activa del monte",
+   "eleccion": "generales-2026",
    "id": "pp-medio_ambiente-9",
-   "pagina": 30,
+   "pagina": 20,
    "partido": "pp",
-   "resumen": "Reformular la regulación del litoral para dar seguridad jurídica a instalaciones"
+   "resumen": "Reformar la Ley de Montes para gestión activa y prevención de incendios todo el año"
   },
   {
-   "cita": "IMPULSAREMOS UN PLAN DE AUTOMOCIÓN ESPAÑA 2030 RECUPERANDO LA MESA DE AUTOMOCIÓN QUE EL GOBIERNO HA ABANDONADO",
-   "eleccion": "generales-2023",
-   "id": "pp-medio_ambiente-10",
-   "pagina": 26,
-   "partido": "pp",
-   "resumen": "Plan de Automoción 2030 con puntos de recarga y descarbonización"
-  },
-  {
-   "cita": "IMPULSAREMOS EL DESARROLLO DE LAS INTERCONEXIONES ENERGÉTICAS bajo criterios técnicos y económicos",
-   "eleccion": "generales-2023",
-   "id": "pp-medio_ambiente-11",
-   "pagina": 39,
-   "partido": "pp",
-   "resumen": "Impulsar interconexiones energéticas con reparto proporcional del coste"
-  },
-  {
-   "cita": "Aprobaremos una ley para identificar, junto a las comunidades autónomas y las entidades locales, las áreas idóneas para el desarrollo de renovables",
-   "eleccion": "generales-2023",
+   "cita": "Impulsar el despliegue de energías renovables , para alcanzar el 81% de generación eléctrica en 2030",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-1",
-   "pagina": 74,
+   "pagina": 65,
    "partido": "psoe",
-   "resumen": "Ley para identificar áreas idóneas para renovables con comunidades autónomas y entidades locales"
+   "resumen": "Alcanzar el 81% de generación eléctrica renovable en 2030 con Zonas de Aceleración Renovable"
   },
   {
-   "cita": "Este nuevo plan integrará las necesidades para la gestión de residuos radioactivos y las futuras",
-   "eleccion": "generales-2023",
+   "cita": "Mantener el calendario de cierre de las centrales nucleares hasta 2035 y desarrollar proyectos de transición justa en las comarcas afectadas",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-2",
-   "pagina": 74,
+   "pagina": 66,
    "partido": "psoe",
-   "resumen": "Plan General de Residuos Radiactivos con desmantelamiento ordenado y progresivo de las nucleares"
+   "resumen": "Mantener el calendario de cierre nuclear hasta 2035 con transición justa en las comarcas"
   },
   {
-   "cita": "nos comprometemos a revisar periódicamente , siempre al alza, los compromisos climáticos marcados en la Ley de Cambio Climático y Transición Energética",
-   "eleccion": "generales-2023",
+   "cita": "aprobar un plan nacional para promover el bombeo hidroeléctrico. A probar una hoja de ruta para el abandono progresivo de los combustibles fósiles",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-3",
-   "pagina": 88,
+   "pagina": 65,
    "partido": "psoe",
-   "resumen": "Revisar siempre al alza los compromisos climáticos de España"
+   "resumen": "Hoja de ruta para el abandono progresivo de los combustibles fósiles y plan de bombeo hidroeléctrico"
   },
   {
-   "cita": "Protegeremos el 30% de los espacios terrestres y el 30% de los marinos para el año 2030.",
-   "eleccion": "generales-2023",
+   "cita": "Acelerar el despliegue del almacenamiento energético, la gestión de la demanda, el hidrógeno renovable y las interconexiones internacionales",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-4",
-   "pagina": 90,
+   "pagina": 65,
    "partido": "psoe",
-   "resumen": "Proteger el 30% de espacios terrestres y marinos en 2030"
+   "resumen": "Acelerar almacenamiento, hidrógeno renovable e interconexiones"
   },
   {
-   "cita": "Nos hemos comprometido a duplicar en 2027 la capacidad de las desaladoras, dotándolas de fuentes de energía renovable",
-   "eleccion": "generales-2023",
+   "cita": "Crear la Agencia Estatal de Protección Civil y Emergencias para mejorar la coordinación y la capacidad de respuesta ante riesgos y catástrofes",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-5",
-   "pagina": 91,
+   "pagina": 67,
    "partido": "psoe",
-   "resumen": "Duplicar la capacidad de desalación en 2027 con renovables y duplicar la reutilización"
+   "resumen": "Ley de Adaptación al Cambio Climático, Agencia Estatal de Protección Civil y Centro de Predicción de Fenómenos Extremos"
   },
   {
-   "cita": "Reconoceremos el derecho a un medio ambiente saludable y a la seguridad climática",
-   "eleccion": "generales-2023",
+   "cita": "Garantizar el acceso universal al agua potable , consolidando su calidad, accesibilidad y asequibilidad mediante un mínimo vital para los hogares vulnerables con su blindaje en la Constitución.",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-6",
-   "pagina": 87,
+   "pagina": 68,
    "partido": "psoe",
-   "resumen": "Reconocer el derecho a un medio ambiente saludable y a la seguridad climática"
+   "resumen": "Garantizar acceso universal al agua potable con mínimo vital y blindaje constitucional"
   },
   {
-   "cita": "Una fiscalidad verde bajo la premisa de “quien contamina paga”, que irá acompañada de medidas compensatorias",
-   "eleccion": "generales-2023",
+   "cita": "Crear bancos públicos de agua en las confederaciones hidrográficas para mejorar la gestión, disponibilidad y reasignación de recursos hídricos",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-7",
-   "pagina": 39,
+   "pagina": 68,
    "partido": "psoe",
-   "resumen": "Fiscalidad verde bajo el principio quien contamina paga, con medidas compensatorias"
+   "resumen": "Bancos públicos de agua en las confederaciones hidrográficas"
   },
   {
-   "cita": "Reformaremos la Ley de Aguas, para blindar el derecho ciudadano de acceso al agua.",
-   "eleccion": "generales-2023",
+   "cita": "Reducir el vertido de residuos por debajo del 30 % en 2030 , impulsando la prevención, la reutilización y el reciclaje",
+   "eleccion": "generales-2026",
    "id": "psoe-medio_ambiente-8",
-   "pagina": 91,
+   "pagina": 66,
    "partido": "psoe",
-   "resumen": "Reformar la Ley de Aguas para blindar el acceso al agua"
+   "resumen": "Reducir el vertido de residuos por debajo del 30% en 2030"
   },
   {
-   "cita": "Derogación inmediata de la ley de cambio climático y transición energética",
-   "eleccion": "generales-2023",
+   "cita": "Culminar la restauración de los principales espacios naturales estratégicos , con actuaciones integrales en Doñana, el Mar Menor, la Albufera, el Delta del Ebro y las Tablas de Daimiel.",
+   "eleccion": "generales-2026",
+   "id": "psoe-medio_ambiente-9",
+   "pagina": 72,
+   "partido": "psoe",
+   "resumen": "Restaurar Doñana, Mar Menor, Albufera, Delta del Ebro y Tablas de Daimiel"
+  },
+  {
+   "cita": "Defender y profundizar el Pacto Verde Europeo , garantizando que la simplificación administrativa no suponga una reducción de la ambición climática",
+   "eleccion": "generales-2026",
+   "id": "psoe-medio_ambiente-10",
+   "pagina": 73,
+   "partido": "psoe",
+   "resumen": "Defender y profundizar el Pacto Verde Europeo"
+  },
+  {
+   "cita": "Se garantizará la supervivencia de las centrales nu - cleares actuales, derogando el calendario de cierre.",
+   "eleccion": "generales-2026",
    "id": "vox-medio_ambiente-1",
-   "pagina": 119,
+   "pagina": 12,
    "partido": "vox",
-   "resumen": "Derogar la ley de cambio climático para explotar los recursos naturales"
+   "resumen": "Mantener las centrales nucleares y derogar el calendario de cierre"
   },
   {
-   "cita": "Abandonaremos todos los acuerdos lesivos para la",
-   "eleccion": "generales-2023",
+   "cita": "Eliminar el tope a la inversión en redes para que España tenga la red eléctrica que necesita para crecer, contratar y construir vivienda.",
+   "eleccion": "generales-2026",
    "id": "vox-medio_ambiente-2",
-   "pagina": 119,
+   "pagina": 11,
    "partido": "vox",
-   "resumen": "Abandonar el Acuerdo de París"
+   "resumen": "Eliminar el tope a la inversión en redes eléctricas"
   },
   {
-   "cita": "Fomentaremos la inversión y actualización del parque de generación nuclear",
-   "eleccion": "generales-2023",
+   "cita": "Fin a las restricciones para poder explorar, investi - gar y explotar nuestros recursos naturales y yaci - mientos minerales.",
+   "eleccion": "generales-2026",
    "id": "vox-medio_ambiente-3",
-   "pagina": 117,
+   "pagina": 12,
    "partido": "vox",
-   "resumen": "Ampliar la vida útil de las nucleares"
+   "resumen": "Eliminar restricciones a explorar y explotar recursos naturales y minerales"
   },
   {
-   "cita": "Estimularemos la disponibilidad de un mix energético que incluya energía fotovoltaica",
-   "eleccion": "generales-2023",
+   "cita": "Plan Nacional del Agua. Interconexión de todas las cuencas que permita una gestión más eficiente del agua",
+   "eleccion": "generales-2026",
    "id": "vox-medio_ambiente-4",
-   "pagina": 117,
-   "partido": "vox",
-   "resumen": "Mix con fotovoltaica, eólica, hidráulica y nuclear"
-  },
-  {
-   "cita": "Supresión de los impuestos que pesan sobre la",
-   "eleccion": "generales-2023",
-   "id": "vox-medio_ambiente-5",
-   "pagina": 116,
-   "partido": "vox",
-   "resumen": "Suprimir impuestos de la factura de la luz"
-  },
-  {
-   "cita": "Plan Nacional del Agua bajo los principios de solidaridad y bien común",
-   "eleccion": "generales-2023",
-   "id": "vox-medio_ambiente-6",
-   "pagina": 109,
+   "pagina": 61,
    "partido": "vox",
    "resumen": "Plan Nacional del Agua con interconexión de cuencas"
   },
   {
-   "cita": "Exigiremos, en el seno de la Unión Europea, la supresión del mercado de emisiones de CO2",
-   "eleccion": "generales-2023",
+   "cita": "Acabar con todas las imposiciones climáticas como el Pacto Verde que cas - tigan nuestra industria, nuestro campo o que coartan la libertad de circulación de los españoles",
+   "eleccion": "generales-2026",
+   "id": "vox-medio_ambiente-5",
+   "pagina": 29,
+   "partido": "vox",
+   "resumen": "Eliminar imposiciones climáticas como el Pacto Verde y las ZBE"
+  },
+  {
+   "cita": "Impedir la destrucción de la riqueza agrícola y el pa - trimonio natural para la instalación descontrolada de macro plantas de energías renovables, solar y eólica.",
+   "eleccion": "generales-2026",
+   "id": "vox-medio_ambiente-6",
+   "pagina": 34,
+   "partido": "vox",
+   "resumen": "Frenar las macroplantas renovables descontroladas"
+  },
+  {
+   "cita": "Bajada masiva de los impuestos de la energía eléc - trica a familias, empresas e industrias españolas. Fin de la doble imposición.",
+   "eleccion": "generales-2026",
    "id": "vox-medio_ambiente-7",
-   "pagina": 119,
+   "pagina": 11,
    "partido": "vox",
-   "resumen": "Suprimir el mercado de emisiones de CO2 de la UE"
+   "resumen": "Bajar los impuestos de la electricidad"
   },
   {
-   "cita": "reforzaremos los informes de afección medioambiental y de usos del suelo",
-   "eleccion": "generales-2023",
-   "id": "vox-medio_ambiente-8",
-   "pagina": 111,
-   "partido": "vox",
-   "resumen": "Reforzar informes ambientales antes de macroproyectos renovables"
+   "cita": "Compromiso presupuestario legal para destinar el 3,5 % del PIB anual a proyectos de transi - ción ecológica justa, descarbonización industrial, adaptación al cambio climáti - co e infraestructuras verdes.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-1",
+   "pagina": 60,
+   "partido": "frente-amplio",
+   "resumen": "Inversión legal del 3,5 % del PIB anual en transición ecológica"
   },
   {
-   "cita": "facilitar el pastoreo de ganadería extensiva, realización de",
-   "eleccion": "generales-2023",
-   "id": "vox-medio_ambiente-9",
-   "pagina": 110,
-   "partido": "vox",
-   "resumen": "Medidas de prevención de incendios"
+   "cita": "Reduciremos las emisiones respecto a 1990 un 38 % en 2035, un 85 % en 2040 y alcanzaremos la neutralidad climática en 2050",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-2",
+   "pagina": 60,
+   "partido": "frente-amplio",
+   "resumen": "Reducir emisiones un 38 % en 2035 y 85 % en 2040, y neutralidad en 2050"
   },
   {
-   "cita": "Se procederá a la derogación de la ley para el",
-   "eleccion": "generales-2023",
-   "id": "vox-medio_ambiente-10",
-   "pagina": 109,
-   "partido": "vox",
-   "resumen": "Derogar la ley del Mar Menor"
+   "cita": "Modificaremos la legislación actual para establecer la titularidad pública de las redes de distribución eléctrica y de gas.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-3",
+   "pagina": 63,
+   "partido": "frente-amplio",
+   "resumen": "Titularidad pública de las redes de distribución eléctrica y de gas"
   },
   {
-   "cita": "Paralizaremos la reforma de la Ley de Costas",
-   "eleccion": "generales-2023",
-   "id": "vox-medio_ambiente-11",
-   "pagina": 112,
-   "partido": "vox",
-   "resumen": "Paralizar la reforma de la Ley de Costas"
+   "cita": "Crearemos una comercializadora pública de referencia, que distribuya energía a los hogares y rompa el oligopolio y su integración vertical.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-4",
+   "pagina": 63,
+   "partido": "frente-amplio",
+   "resumen": "Crear una comercializadora pública de referencia"
   },
   {
-   "cita": "90% de energía renovable en la generación de electricidad en 2030.",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-1",
-   "pagina": 41,
-   "partido": "sumar",
-   "resumen": "Endurecer la Ley de Cambio Climático: -55% emisiones en 2030, 90% renovables en electricidad y neutralidad en 2040"
+   "cita": "La comercializadora pública ofrecerá de partida tres horas diarias gratuitas en la franja solar, y las grandes comercializadoras estarán obligadas por ley a incluirlas en su oferta.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-5",
+   "pagina": 64,
+   "partido": "frente-amplio",
+   "resumen": "Tres horas de luz gratis al día en la franja solar"
   },
   {
-   "cita": "Sumar se compromete a mantener el calendario de cierre del parque nuclear español, aplicando una moratoria a cualquier nueva iniciativa nuclear",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-2",
-   "pagina": 48,
-   "partido": "sumar",
-   "resumen": "Mantener el calendario de cierre nuclear, con moratoria a nuevas iniciativas"
+   "cita": "Cumpliremos el calendario de cierre de las centrales nucleares. Almaraz I y II cerrarán en los plazos previstos (2027-2028), sin beneficios fiscales",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-6",
+   "pagina": 64,
+   "partido": "frente-amplio",
+   "resumen": "Cerrar las nucleares según el calendario previsto (Almaraz 2027-2028)"
   },
   {
-   "cita": "Detención de las nuevas inversiones y subvenciones al gas natural y a otros combustibles fósiles.",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-3",
-   "pagina": 42,
-   "partido": "sumar",
-   "resumen": "Detener inversiones y subvenciones al gas y otros fósiles"
+   "cita": "Eliminaremos las subvenciones a los combustibles fósiles y las ayudas en las crisis se darán según la renta.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-7",
+   "pagina": 64,
+   "partido": "frente-amplio",
+   "resumen": "Eliminar subvenciones a fósiles"
   },
   {
-   "cita": "Rehabilitación de 500.000 viviendas al año, abordando el aislamiento térmico",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-4",
-   "pagina": 10,
-   "partido": "sumar",
-   "resumen": "Rehabilitar 500.000 viviendas al año con eficiencia energética"
+   "cita": "Antes de 2030, todas las comunidades de vecinos con un tejado o una azotea útiles tendrán una instalación solar de autoconsumo compartido.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-8",
+   "pagina": 62,
+   "partido": "frente-amplio",
+   "resumen": "Plan de Tejados Solares en comunidades de vecinos antes de 2030"
   },
   {
-   "cita": "Recuperación de la titularidad pública de los aprovechamientos hidroeléctricos según vaya caducando su concesión",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-5",
-   "pagina": 48,
-   "partido": "sumar",
-   "resumen": "Recuperar la titularidad pública de las hidroeléctricas al caducar las concesiones"
+   "cita": "Agua como bien público: Ciclo del agua 100 % de gestión pública directa, prohi - bición legal de cortes de suministro por motivos económicos y planes de ahorro/ eficiencia.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-9",
+   "pagina": 73,
+   "partido": "frente-amplio",
+   "resumen": "Ciclo del agua 100 % de gestión pública directa"
   },
   {
-   "cita": "Impedir definitivamente la integración vertical de actividades de generación, distribución y comercialización en empresas del mismo grupo.",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-6",
-   "pagina": 47,
-   "partido": "sumar",
-   "resumen": "Impedir la integración vertical de generación, distribución y comercialización eléctricas"
+   "cita": "Moratoria a la expansión de infraestructuras de alto impacto , tales como las grandes infraestructuras hidráulicas, como nuevos proyectos de embalses, tras - vases o megabalsas",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-10",
+   "pagina": 74,
+   "partido": "frente-amplio",
+   "resumen": "Moratoria a nuevos embalses, trasvases y megabalsas"
   },
   {
-   "cita": "Estableceremos el carácter público de la gestión del ciclo integral del agua a través de una ley orgánica, evitando cualquier atisbo de privatización del recurso o su gestión.",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-7",
-   "pagina": 49,
-   "partido": "sumar",
-   "resumen": "Gestión pública del ciclo integral del agua por ley orgánica"
+   "cita": "Prohibiremos la publicidad fósil, como en su día se hizo con el tabaco .",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-11",
+   "pagina": 61,
+   "partido": "frente-amplio",
+   "resumen": "Prohibir la publicidad fósil"
   },
   {
-   "cita": "Este sistema asegurará un consumo mínimo vital garantizado para los primeros 1.500 kWh/año (*), con un IVA superreducido del 4%",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-8",
-   "pagina": 45,
-   "partido": "sumar",
-   "resumen": "Tarifa eléctrica progresiva con mínimo vital con IVA del 4%"
+   "cita": "Prohibiremos vuelos domésticos que dispongan de una alternativa competitiva en tren de 2,5 horas",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-medio_ambiente-12",
+   "pagina": 68,
+   "partido": "frente-amplio",
+   "resumen": "Prohibir vuelos domésticos con alternativa en tren de 2,5 horas"
   },
   {
-   "cita": "para lograr el objetivo de que el 10% de la energía eléctrica demandada en 2030 proceda de instalaciones de autoconsumo.",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-9",
-   "pagina": 46,
-   "partido": "sumar",
-   "resumen": "Fomentar autoconsumo colectivo y comunidades energéticas, con objetivo del 10% de la demanda en 2030"
+   "cita": "emisiones de gases de efecto invernadero al menos un 55 % para 2030 respecto a 1990, con la ambición de alcanzar el 65 %, y adelantaremos a 2040 el horizonte de neutralidad climática.",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-1",
+   "pagina": 95,
+   "partido": "podemos",
+   "resumen": "Reducir emisiones al menos un 55 % en 2030 y adelantar la neutralidad climática a 2040"
   },
   {
-   "cita": "proponemos un plan nacional urgente en el ámbito de la cuenca del Mar Menor, con la adecuada dotación presupuestaria para revertir su catástrofe ecológica y regenerarlo.",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-10",
-   "pagina": 52,
-   "partido": "sumar",
-   "resumen": "Plan de emergencia para restaurar el Mar Menor"
+   "cita": "alcanzar al menos un 95 % de generación eléctrica renovable en 2035, avan - zando hacia un sistema completamente descarbonizado en 2040.",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-2",
+   "pagina": 98,
+   "partido": "podemos",
+   "resumen": "Alcanzar un 95 % de electricidad renovable en 2035"
   },
   {
-   "cita": "Reformaremos la Ley de Costas para ampliar de 20 metros a 100 metros la zona de servidumbre de protección",
-   "eleccion": "generales-2023",
-   "id": "sumar-medio_ambiente-11",
-   "pagina": 52,
-   "partido": "sumar",
-   "resumen": "Ampliar la zona de servidumbre de protección de la Ley de Costas de 20 a 100 metros"
+   "cita": "Defenderemos el cumplimiento del calendario de cierre de las centrales nucleares, comenzando por Almaraz",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-3",
+   "pagina": 103,
+   "partido": "podemos",
+   "resumen": "Cumplir el calendario de cierre nuclear empezando por Almaraz, con transición justa"
   },
   {
-   "cita": "Incrementar els objectiu s de descarbonització previstos a la Llei 7/2021 fins al 55% l’any 2030 en relació amb les emissions de 1990",
-   "eleccion": "generales-2023",
+   "cita": "El Estado adquirirá, a través de la Empresa Pública de Energía, la mayoría absoluta del accionariado de Repsol.",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-4",
+   "pagina": 18,
+   "partido": "podemos",
+   "resumen": "Nacionalizar Repsol mediante la Empresa Pública de Energía"
+  },
+  {
+   "cita": "Reforma completa del mercado eléctrico para pagar el MWh según su coste de producción y acabar con los beneficios caídos del cielo.",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-5",
+   "pagina": 19,
+   "partido": "podemos",
+   "resumen": "Reforma del mercado eléctrico para pagar según coste de producción"
+  },
+  {
+   "cita": "Estableceremos un impuesto de entre el 7 y el 15 % de los beneficios de las grandes empresas más contaminantes de nuestro país",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-6",
+   "pagina": 19,
+   "partido": "podemos",
+   "resumen": "Impuesto de entre el 7 y el 15 % a los beneficios de las grandes empresas contaminantes"
+  },
+  {
+   "cita": "se reservará un mínimo del 30% de las participaciones de cada nueva planta para que puedan ser adquiridas, si así lo desean, por los vecinos y vecinas o por las entidades locales correspondientes.",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-7",
+   "pagina": 101,
+   "partido": "podemos",
+   "resumen": "Consulta vecinal y 30 % de participaciones locales en nuevas plantas renovables"
+  },
+  {
+   "cita": "se pondrá en marcha una moratoria inmediata a la apertura de sistemas de regadíos hiperintensivos en manos de grandes propieta - rios",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-8",
+   "pagina": 108,
+   "partido": "podemos",
+   "resumen": "Moratoria a regadíos hiperintensivos en manos de grandes propietarios"
+  },
+  {
+   "cita": "Doñana tendrá personalidad jurídica, con derecho a existir y a ser protegida, conservada y restaurada",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-9",
+   "pagina": 98,
+   "partido": "podemos",
+   "resumen": "Personalidad jurídica para Doñana y cierre de regadíos ilegales"
+  },
+  {
+   "cita": "Frenaremos la ampliación del aeropuerto de El Prat, del aeropuerto Madrid-Ba - rajas y del puerto de Valencia",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-10",
+   "pagina": 103,
+   "partido": "podemos",
+   "resumen": "Frenar ampliaciones de El Prat, Barajas y puerto de Valencia"
+  },
+  {
+   "cita": "Garantizaremos la gratuidad de todo el transporte público de viajeros, incluyendo los servicios urbanos",
+   "eleccion": "generales-2026",
+   "id": "podemos-medio_ambiente-11",
+   "pagina": 19,
+   "partido": "podemos",
+   "resumen": "Gratuidad universal del transporte público"
+  },
+  {
+   "cita": "Cal assegurar el compliment amb els objectius de reducció d’emissions de CO2 d’almenys el 65 % el 2030 i del 95 % el 2040, respecte a 1990.",
+   "eleccion": "generales-2026",
    "id": "erc-medio_ambiente-1",
-   "pagina": 99,
+   "pagina": 32,
    "partido": "erc",
-   "resumen": "Elevar el objetivo de descarbonización de la ley de cambio climático al 55% en 2030"
+   "resumen": "Cumplir objetivos de reducción de emisiones de CO2 del 65 % en 2030 y 95 % en 2040"
   },
   {
-   "cita": "Prioritzar el transport per tren davant l’avió, tant de persones com de mercaderies, imposant limitacions als vols quan hi ha alternativa en tren.",
-   "eleccion": "generales-2023",
+   "cita": "passem d’un esquema vertical i concentrat a un model energètic 100 % renovable, descentralitzat, distribuït i de proximitat (km0).",
+   "eleccion": "generales-2026",
    "id": "erc-medio_ambiente-2",
-   "pagina": 99,
+   "pagina": 29,
    "partido": "erc",
-   "resumen": "Prioritizar el tren sobre el avión, limitando vuelos con alternativa ferroviaria"
+   "resumen": "Modelo energético 100 % renovable, descentralizado y de proximidad, con autoconsumo y comunidades energéticas"
   },
   {
-   "cita": "Aplicar un impost sobre el carboni per tal de desincentivar la seva emissió i estimular l’aparició d’un nou model de producció i consum descarbonitzat",
-   "eleccion": "generales-2023",
+   "cita": "Modificar la legislació per ampliar l’àmbit de l’autoconsum col·lectiu fins als 10 km amb caràcter general i fins als 20.000 metres (20 km) en àrees rurals",
+   "eleccion": "generales-2026",
    "id": "erc-medio_ambiente-3",
-   "pagina": 102,
+   "pagina": 30,
    "partido": "erc",
-   "resumen": "Aplicar un impuesto sobre el carbono"
+   "resumen": "Ampliar el autoconsumo colectivo hasta 10 km (20 km en zonas rurales)"
   },
   {
-   "cita": "Impedir les pràctiques oligopolístiques en els sectors energètics, mitjançant la modificació de les lleis bàsiques, per: a) trencar la integració vertical del sistema elèctric",
-   "eleccion": "generales-2023",
+   "cita": "Recuperar i traspassar la gestió i la titularitat pública de les centrals hidroelèctriques a la Generalitat de Catalunya a mesura que vagin caducant les concessions.",
+   "eleccion": "generales-2026",
    "id": "erc-medio_ambiente-4",
-   "pagina": 103,
+   "pagina": 30,
    "partido": "erc",
-   "resumen": "Impedir prácticas oligopolísticas eléctricas: romper la integración vertical y hacer públicas las redes de distribución"
+   "resumen": "Traspasar a la Generalitat las centrales hidroeléctricas al caducar las concesiones"
   },
   {
-   "cita": "Recuperar i traspassar la gestió i la titularitat pública de les centrals hidroelèctriques a la Generalitat de Catalunya, la Generalitat Valenciana i al Govern de les Illes Balears.",
-   "eleccion": "generales-2023",
+   "cita": "Eliminar les exempcions al combustible d’aviació i navegació, promovent les modificacions de normatives europees que pertoquin.",
+   "eleccion": "generales-2026",
    "id": "erc-medio_ambiente-5",
-   "pagina": 103,
-   "partido": "erc",
-   "resumen": "Traspasar la gestión y titularidad pública de las centrales hidroeléctricas a las comunidades"
-  },
-  {
-   "cita": "Impulsar una auditoria dels costos reals del sistema elèctric: models de producció, transport i distribució, amb l’objectiu de modificar l’actual sistema de subhasta elèctrica",
-   "eleccion": "generales-2023",
-   "id": "erc-medio_ambiente-6",
-   "pagina": 102,
-   "partido": "erc",
-   "resumen": "Revisar el sistema marginalista de precios de la electricidad y auditar los costes reales del sistema"
-  },
-  {
-   "cita": "Revocar la reforma elèctrica espanyola per eliminar l’impost a l’autoconsum i instaurar un sistema de primes raonables a les energies renovables.",
-   "eleccion": "generales-2023",
-   "id": "erc-medio_ambiente-7",
-   "pagina": 78,
-   "partido": "erc",
-   "resumen": "Revocar la reforma eléctrica del impuesto al autoconsumo y facilitar el autoconsumo compartido"
-  },
-  {
-   "cita": "Exigir la contribució de l’Estat al Fons de Transició Nuclear de la Generalitat de Catalunya, amb el mateix import que aporta anualment l’administració catalana",
-   "eleccion": "generales-2023",
-   "id": "erc-medio_ambiente-8",
-   "pagina": 103,
-   "partido": "erc",
-   "resumen": "Exigir que el Estado contribuya al Fondo de Transición Nuclear con la recaudación del sector nuclear"
-  },
-  {
-   "cita": "Modificar el Pla Hidrològic de l’Ebre per garantir els cabals ecològic s, l’equilibri mediambiental i fer un ús eficient de l’aigua.",
-   "eleccion": "generales-2023",
-   "id": "erc-medio_ambiente-9",
-   "pagina": 100,
-   "partido": "erc",
-   "resumen": "Modificar la Ley de Costas y el Plan Hidrológico del Ebro; fondo estatal contra la sequía"
-  },
-  {
-   "cita": "Garantir el dret a la reparació de les persones consumidores.",
-   "eleccion": "generales-2023",
-   "id": "erc-medio_ambiente-10",
-   "pagina": 100,
-   "partido": "erc",
-   "resumen": "Reducir productos de un solo uso, garantizar el derecho a la reparación y avanzar hacia residuo cero"
-  },
-  {
-   "cita": "Reclamar la promulgació d’una nova Llei d’aigües que permeti a la Generalitat la gestió integral de totes les conques de Catalunya, inclòs el tram català de l’Ebre",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-1",
-   "pagina": 46,
-   "partido": "junts",
-   "resumen": "Gestión integral de todas las cuencas de Cataluña, incluido el tramo catalán del Ebro, mediante nueva Ley de aguas"
-  },
-  {
-   "cita": "Exigir a l’Estat espanyol la derogació del Real Decret que fixa els cabals mínims a la desembocadura de l’Ebre",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-2",
-   "pagina": 46,
-   "partido": "junts",
-   "resumen": "Derogar el Real Decreto de caudales mínimos en la desembocadura del Ebro para conservar el Delta"
-  },
-  {
-   "cita": "Establir un preu de l’electricitat no lineal amb tres trams de consum que afavoreixi el dret al subministrament elèctric bàsic a preus assequibles i penalitzi per contra el sobreconsum",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-3",
-   "pagina": 87,
-   "partido": "junts",
-   "resumen": "Precio de la electricidad no lineal con tres tramos que penalice el sobreconsumo"
-  },
-  {
-   "cita": "Aprovar immediatament la regulació sobre comunitats energètiques sense deixar-se de transposar res de la Directiva. Han de poder generar, compartir, i vendre.",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-4",
-   "pagina": 86,
-   "partido": "junts",
-   "resumen": "Regular comunidades energéticas con capacidad de generar, compartir y vender"
-  },
-  {
-   "cita": "La Generalitat ha de tenir la plena competència per a gestionar amb tots els efectes l’activitat de distribució d’energia al territori",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-5",
-   "pagina": 87,
-   "partido": "junts",
-   "resumen": "Competencia plena de la Generalitat en distribución de energía"
-  },
-  {
-   "cita": "Treure a la nuclear i la gran hidràulica de la subhasta elèctrica i tancar contractes a llarg termini.",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-6",
-   "pagina": 88,
-   "partido": "junts",
-   "resumen": "Sacar la nuclear y la gran hidráulica de la subasta eléctrica"
-  },
-  {
-   "cita": "Promoure la instal·lació massiva de fotovoltaica particular, eliminant les barreres administratives i tècniques.",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-7",
-   "pagina": 85,
-   "partido": "junts",
-   "resumen": "Fomentar la fotovoltaica particular eliminando barreras"
-  },
-  {
-   "cita": "Promoure un pla de reconversió del parc de vehicles de més de 10 anys per vehicles menys contaminants i elèctrics",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-8",
-   "pagina": 86,
-   "partido": "junts",
-   "resumen": "Plan de reconversión del parque de vehículos de más de 10 años hacia eléctricos"
-  },
-  {
-   "cita": "Urgeix adaptar la fiscalitat a un model de fiscalitat verda, sense incrementar la pressió fiscal global.",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-9",
-   "pagina": 58,
-   "partido": "junts",
-   "resumen": "Fiscalidad verde sin aumentar la presión fiscal global"
-  },
-  {
-   "cita": "Impulsar sistemes de devolució, dipòsit i retorn (SD DR) d’envasos, després d’avaluar i testar la seva viabilitat d’implantació.",
-   "eleccion": "generales-2023",
-   "id": "junts-medio_ambiente-10",
-   "pagina": 144,
-   "partido": "junts",
-   "resumen": "Impulsar sistemas de depósito, devolución y retorno de envases"
-  },
-  {
-   "cita": "Revisar la Ley de Cambio Climático y Transición Energética ampliando y aumentando los objetivos de descarbonización y reducción de emisiones para 2030 para alcanzar la neutralidad climática en 2040.",
-   "eleccion": "generales-2023",
-   "id": "bildu-medio_ambiente-1",
-   "pagina": 9,
-   "partido": "bildu",
-   "resumen": "Revisar la Ley de Cambio Climático para endurecer objetivos de 2030 y lograr la neutralidad climática en 2040"
-  },
-  {
-   "cita": "Reforzar la apuesta por la generación energética renovable con nuevas inversiones que incluyan y aseguren una planificación justa y respetuosa",
-   "eleccion": "generales-2023",
-   "id": "bildu-medio_ambiente-2",
-   "pagina": 9,
-   "partido": "bildu",
-   "resumen": "Reforzar la generación renovable con inversiones y planificación respetuosa con cada territorio"
-  },
-  {
-   "cita": "Proponer y ejecutar desde la Presidencia de la UE el cambio y transformación del sistema marginalista de fijación de precios energéticos europeos",
-   "eleccion": "generales-2023",
-   "id": "bildu-medio_ambiente-3",
-   "pagina": 9,
-   "partido": "bildu",
-   "resumen": "Reformar el sistema marginalista de precios energéticos europeo desde la Presidencia de la UE"
-  },
-  {
-   "cita": "Impulsar y facilitar mediante los cambios legislativos correspondientes la creación de empresas públicas de comercialización de electricidad en todas las escalas institucionales.",
-   "eleccion": "generales-2023",
-   "id": "bildu-medio_ambiente-4",
-   "pagina": 9,
-   "partido": "bildu",
-   "resumen": "Crear empresas públicas de comercialización eléctrica en todas las escalas institucionales"
-  },
-  {
-   "cita": "Deberán endurecerse asimismo los mecanismos de control y sanción sobre las empresas energéticas que hacen una utilización irregular de los pantanos",
-   "eleccion": "generales-2023",
-   "id": "bildu-medio_ambiente-5",
-   "pagina": 9,
-   "partido": "bildu",
-   "resumen": "Nueva política de sequía con regulación, control y ahorro, y mayor sanción a las eléctricas que usen irregularmente los embalses"
-  },
-  {
-   "cita": "Prorrogar indefinidamente el tope al gas y la contención de precios de la generación eléctrica hasta que los precios retrocedan",
-   "eleccion": "generales-2023",
-   "id": "bildu-medio_ambiente-6",
-   "pagina": 5,
-   "partido": "bildu",
-   "resumen": "Prorrogar indefinidamente el tope al gas y la contención de precios de la generación eléctrica"
-  },
-  {
-   "cita": "Los proyectos de comunidades energéticas tendrán prioridad de acceso a la red frente a proyectos de mayor potencia.",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-1",
-   "pagina": 20,
-   "partido": "pnv",
-   "resumen": "Impulsar comunidades energéticas con prioridad de acceso a la red"
-  },
-  {
-   "cita": "Mantener los sistemas actuales de protección a los consumidores energéticos vulnerables y en riesgo de exclusión social",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-2",
-   "pagina": 20,
-   "partido": "pnv",
-   "resumen": "Mantener el bono social eléctrico y térmico para consumidores vulnerables"
-  },
-  {
-   "cita": "Debe evitarse que el hidrógeno venga de fuera, y para ello será necesario apoyar los proyectos tanto de producción como de consumo",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-3",
-   "pagina": 23,
-   "partido": "pnv",
-   "resumen": "Desarrollar el hidrógeno verde con tecnología propia"
-  },
-  {
-   "cita": "Subastas de energía entre instalaciones, únicamente off-shore y con un máximo de potencia instalada por año",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-4",
-   "pagina": 23,
-   "partido": "pnv",
-   "resumen": "Promover la eólica marina con subastas específicas off-shore"
-  },
-  {
-   "cita": "asegurarse de que la cantidad presupuestada cubre el 100% de los costes subvencionables.",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-5",
-   "pagina": 21,
-   "partido": "pnv",
-   "resumen": "Compensar al 100% los costes indirectos de CO2 a la industria"
-  },
-  {
-   "cita": "un plan renove para la sustitución de vehículos convencionales con quince años o más de antigüedad por nuevos modelos de bajas emisiones.",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-6",
-   "pagina": 25,
-   "partido": "pnv",
-   "resumen": "Plan renove para vehículos de 15 años o más"
-  },
-  {
-   "cita": "mediante fórmulas PPA con garantía del Estado, más allá de la del fondo de garantía para los consumidores electrointensivos",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-7",
-   "pagina": 21,
-   "partido": "pnv",
-   "resumen": "Contratos PPA con garantía del Estado para industria"
-  },
-  {
-   "cita": "Es necesario transitar desde la economía lineal a la economía circular",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-8",
-   "pagina": 24,
-   "partido": "pnv",
-   "resumen": "Impulsar la economía circular"
-  },
-  {
-   "cita": "la seguridad del abastecimiento y su suministro siempre deben quedar en manos de la gestión pública.",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-9",
-   "pagina": 24,
-   "partido": "pnv",
-   "resumen": "Gestión pública del abastecimiento de agua"
-  },
-  {
-   "cita": "bajo el axioma de que quien contamina paga sin perjuicio de los regímenes fi scales Forales de Concierto y Convenio Económico",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-10",
-   "pagina": 25,
-   "partido": "pnv",
-   "resumen": "Fiscalidad energética verde: quien contamina paga, respetando el Concierto"
-  },
-  {
-   "cita": "apoyar la aprobación de la normativa de ajuste de carbono en frontera europea",
-   "eleccion": "generales-2023",
-   "id": "pnv-medio_ambiente-11",
    "pagina": 22,
+   "partido": "erc",
+   "resumen": "Recuperar impuesto a las grandes energéticas y fiscalidad verde (eliminar exenciones al combustible de aviación y navegación)"
+  },
+  {
+   "cita": "Exigir la contribució obligatòria de l’Estat al Fons de Transició Nuclear de la Generalitat de Catalunya per un import equivalent al que aporta anualment l’administració catalana",
+   "eleccion": "generales-2026",
+   "id": "erc-medio_ambiente-6",
+   "pagina": 31,
+   "partido": "erc",
+   "resumen": "Exigir contribución estatal al Fondo de Transición Nuclear de la Generalitat"
+  },
+  {
+   "cita": "Modificar el Pla Hidrològic de l’Ebre i garantir els cabals ecològics i l’equilibri mediambiental. Cal protegir el Delta de l’Ebre i el conjunt de l’ecosistema del riu.",
+   "eleccion": "generales-2026",
+   "id": "erc-medio_ambiente-7",
+   "pagina": 31,
+   "partido": "erc",
+   "resumen": "Modificar el Plan Hidrológico del Ebro y proteger el Delta y los caudales ecológicos"
+  },
+  {
+   "cita": "Reclamar la modificació de la via de finançament establerta al RDL 4/2023 per convertir els 435 milions d’euros en una injecció directament estatal a fons perdut",
+   "eleccion": "generales-2026",
+   "id": "erc-medio_ambiente-8",
+   "pagina": 31,
+   "partido": "erc",
+   "resumen": "Financiación estatal a fondo perdido de las desalinizadoras de la Tordera y el Foix"
+  },
+  {
+   "cita": "Condicionar l’autorització estatal de les línies d’evacuació elèctrica, especialment les de molt alta tensió (MAT), a l’informe favorable de l’òrgan competent en biodiversitat de la Generalitat de Catalunya.",
+   "eleccion": "generales-2026",
+   "id": "erc-medio_ambiente-9",
+   "pagina": 30,
+   "partido": "erc",
+   "resumen": "Condicionar las líneas de muy alta tensión al informe favorable de biodiversidad de la Generalitat"
+  },
+  {
+   "cita": "ampliar la Zona d’Especial Protecció per a les Aus (ZEPA) del delta del Llobregat de 935 ha a 2.372 ha",
+   "eleccion": "generales-2026",
+   "id": "erc-medio_ambiente-10",
+   "pagina": 32,
+   "partido": "erc",
+   "resumen": "Ampliar la ZEPA del Delta del Llobregat de 935 a 2.372 ha"
+  },
+  {
+   "cita": "Impulsar un programa ambiciós d’inversió pública en tecnologies verdes crítiques per a la transició ecològica i l’autonomia estratègica europea",
+   "eleccion": "generales-2026",
+   "id": "erc-medio_ambiente-11",
+   "pagina": 22,
+   "partido": "erc",
+   "resumen": "Programa público de inversión en tecnologías verdes críticas y cláusula de inversión verde en las reglas fiscales"
+  },
+  {
+   "cita": "Desenvolupar la normativa estatal necessària per permetre l’ús d’aigua regenerada en activitats industrials i ramaderes que no suposin risc per a la salut pública",
+   "eleccion": "generales-2026",
+   "id": "erc-medio_ambiente-12",
+   "pagina": 32,
+   "partido": "erc",
+   "resumen": "Permitir agua regenerada en industria cárnica y ganadera"
+  },
+  {
+   "cita": "Revisar el calendari de tancament de les centrals nuclears catalanes per tal de garantir el subministrament a les empreses i les llars si es dona el cas que les energies renovables no puguin assegurar el volum demandat.",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-1",
+   "pagina": 78,
+   "partido": "junts",
+   "resumen": "Revisar el calendario de cierre de las centrales nucleares catalanas para garantizar el suministro"
+  },
+  {
+   "cita": "Estendre l’opció de l’autoconsum ampliant l’actual limitació als 5 km a 100 km",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-2",
+   "pagina": 77,
+   "partido": "junts",
+   "resumen": "Ampliar el límite de autoconsumo compartido de 5 a 100 km y abrir los nudos de evacuación"
+  },
+  {
+   "cita": "Assolir la neutralitat climàtica abans del 2050, reduint més del 55% de les emissions de gasos d’efecte hivernacle abans del 2030",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-3",
+   "pagina": 81,
+   "partido": "junts",
+   "resumen": "Neutralidad climática antes de 2050 y reducir más del 55% de emisiones antes de 2030"
+  },
+  {
+   "cita": "Traspassar a la Generalitat la gestió de la part catalana de la conca hidrogràfica de l’Ebre.",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-4",
+   "pagina": 81,
+   "partido": "junts",
+   "resumen": "Traspasar a la Generalitat la gestión de la parte catalana de la cuenca del Ebro"
+  },
+  {
+   "cita": "Garantir la seguretat hídrica estructural mitjançant el desplegament de plantes de dessalinització i regeneració, la modernització dels canals de reg i la reducció de pèrdues a les xarxes de distribució per sota del 10%.",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-5",
+   "pagina": 81,
+   "partido": "junts",
+   "resumen": "Seguridad hídrica: desalación, regeneración, modernizar canales y reducir pérdidas de red por debajo del 10%"
+  },
+  {
+   "cita": "Igualar a tot l’Estat els peatges d’accés a la xarxa de mitja tensió acabant amb la discriminació als consumidors",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-6",
+   "pagina": 77,
+   "partido": "junts",
+   "resumen": "Igualar en todo el Estado los peajes eléctricos de media tensión y recuperar competencias de planificación y autorización eléctrica"
+  },
+  {
+   "cita": "Aprovar un nou marc de bonificacions fiscals per a les llars i les pimes que instal·lin plaques solars i altres sistemes d’autoconsum renovable.",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-7",
+   "pagina": 81,
+   "partido": "junts",
+   "resumen": "Bonificaciones fiscales para placas solares y autoconsumo en hogares y pymes"
+  },
+  {
+   "cita": "Implantar un sistema de dipòsit, devolució i retorn (SDR) d’envasos per augmentar la taxa de reciclatge.",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-8",
+   "pagina": 81,
+   "partido": "junts",
+   "resumen": "Implantar un sistema de depósito, devolución y retorno de envases"
+  },
+  {
+   "cita": "Reduir al 10% l’IVA de la llum i el gas natural, garantint que la rebaixa es traslladi a la factura de les famílies i les pimes.",
+   "eleccion": "generales-2026",
+   "id": "junts-medio_ambiente-9",
+   "pagina": 69,
+   "partido": "junts",
+   "resumen": "Rebajar al 10% el IVA de la luz y el gas"
+  },
+  {
+   "cita": "Revisión al alza de los objetivos de la planificación de energía y clima (PNIEC), con el objetivo de adelantar la descarbonización, al menos, a 2045.",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-1",
+   "pagina": 15,
+   "partido": "bildu",
+   "resumen": "Revisar al alza el PNIEC para adelantar la descarbonización al menos a 2045."
+  },
+  {
+   "cita": "Calendario nuclear: Apostaremos por mantener el calendario de cierre nuclear definido en el PNIEC.",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-2",
+   "pagina": 15,
+   "partido": "bildu",
+   "resumen": "Mantener el calendario de cierre nuclear del PNIEC."
+  },
+  {
+   "cita": "Eliminar las subvenciones directas e indirectas a los com - bustibles fósiles, desde la equiparación del impuesto especial de hidrocarburos hasta la eliminación de la exención al queroseno de aviación.",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-3",
+   "pagina": 18,
+   "partido": "bildu",
+   "resumen": "Eliminar subvenciones a combustibles fósiles, incluida la exención al queroseno de aviación."
+  },
+  {
+   "cita": "Introducción de un gravamen especial a los vuelos privados e imple - mentar una tasación finalista a los billetes de aviación para promover combustibles alternativos como el e-SAF.",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-4",
+   "pagina": 18,
+   "partido": "bildu",
+   "resumen": "Gravar los vuelos privados y crear una tasa finalista en billetes de avión para combustibles alternativos."
+  },
+  {
+   "cita": "Facilitar, a través del marco normativo, el marco fiscal y el apoyo económico directo, la expansión del autoconsumo, las comunidades energéticas",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-5",
+   "pagina": 16,
+   "partido": "bildu",
+   "resumen": "Impulsar autoconsumo y comunidades energéticas con marco normativo, fiscal y apoyo directo."
+  },
+  {
+   "cita": "Recuperar el impuesto a la energéticas que PNV, UPN, PP, VOX y JUNTS tumbaron, haciéndolo perma - nente.",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-6",
+   "pagina": 14,
+   "partido": "bildu",
+   "resumen": "Impuesto permanente a los beneficios extraordinarios de las grandes energéticas, concertado con las haciendas forales."
+  },
+  {
+   "cita": "subvenciones progresivas en función del nivel de renta que, para las personas más vulnerables puede llegar al 100%, destinadas a la rehabilitación energética profunda de las viviendas.",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-7",
+   "pagina": 18,
+   "partido": "bildu",
+   "resumen": "Ayudas a la rehabilitación energética, hasta el 100 % para hogares vulnerables, y a sustituir calderas fósiles por bombas de calor."
+  },
+  {
+   "cita": "Recuperar el mecanismo de intervención sobre el precio del gas utilizado para generación eléctrica en situaciones extraordinarias de encarecimiento",
+   "eleccion": "generales-2026",
+   "id": "bildu-medio_ambiente-8",
+   "pagina": 8,
+   "partido": "bildu",
+   "resumen": "Recuperar un mecanismo de tope al precio del gas para generación eléctrica y reformar el mercado eléctrico europeo."
+  },
+  {
+   "cita": "Reducir de forma permanente el Impuesto Especial sobre la Electricidad al 0,5 %, dentro de los límites permitidos por la normativa europea.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-1",
+   "pagina": 16,
    "partido": "pnv",
-   "resumen": "Apoyar el ajuste de carbono en frontera europeo"
+   "resumen": "Reducir de forma permanente el Impuesto Especial sobre la Electricidad al 0,5 %"
   },
   {
-   "cita": "Impulsar unha tarifa eléctrica galega que considere, a través de redución nas peaxes do transporte, o papel da Galiza de nación excedentaria na produción eléctrica",
-   "eleccion": "generales-2023",
+   "cita": "Establecer mecanismos de seguimiento, incentivos y penalizaciones para garantizar la ejecución de las redes eléctricas planificadas, evitando que las inversiones aprobadas acumulen retrasos injustificados.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-2",
+   "pagina": 15,
+   "partido": "pnv",
+   "resumen": "Acelerar las inversiones en redes eléctricas con seguimiento, incentivos y penalizaciones"
+  },
+  {
+   "cita": "Favorecer el almacenamiento energético y activar los mecanismos de capacidad necesarios, para reforzar la estabilidad del sistema y garantizar el suministro eléctrico.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-3",
+   "pagina": 15,
+   "partido": "pnv",
+   "resumen": "Fomentar el almacenamiento energético y los mecanismos de capacidad"
+  },
+  {
+   "cita": "Favorecer el desarrollo del biometano, el hidrógeno renovable y otros combustibles de bajas emisiones, especialmente para procesos industriales y transportes difíciles de electrificar",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-4",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Desarrollar biometano, hidrógeno renovable y otros combustibles de bajas emisiones con fiscalidad incentivadora"
+  },
+  {
+   "cita": "Asegurar un régimen transitorio de apoyo a la cogeneración industrial de alta eficiencia e impulsar nuevas subastas, favoreciendo la continuidad y modernización de las instalaciones.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-5",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Régimen transitorio de apoyo a la cogeneración industrial y refuerzo de infraestructuras de gas natural"
+  },
+  {
+   "cita": "Mantener la protección de las personas consumidoras de energía en situación de vulnerabilidad, incluidos los bonos sociales eléctrico y térmico, y preservar la Tarifa de Último Recurso del gas natural.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-6",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Mantener bonos sociales y la Tarifa de Último Recurso del gas"
+  },
+  {
+   "cita": "Facilitar el autoconsumo compartido y las comunidades energéticas, reduciendo los plazos de tramitación y favoreciendo la generación renovable próxima al consumo.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-7",
+   "pagina": 16,
+   "partido": "pnv",
+   "resumen": "Facilitar autoconsumo compartido y comunidades energéticas"
+  },
+  {
+   "cita": "Favorecer una reforma integral de la Ley de Costas, que aporte seguridad jurídica, permita adaptar el litoral al cambio climático y respete las competencias de Euskadi.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-8",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Reforma integral de la Ley de Costas y plan de protección de la costa vasca"
+  },
+  {
+   "cita": "Favorecer una estrategia de adaptación al cambio climático con financiación suficiente, priorizando la prevención de inundaciones, temporales, incendios y fenómenos meteorológicos extremos.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-9",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Estrategia de adaptación climática con financiación suficiente"
+  },
+  {
+   "cita": "Reforzar las inversiones en abastecimiento, saneamiento y depuración de aguas, mejorando la eficiencia de las redes, la seguridad de las presas y la prevención de la contaminación.",
+   "eleccion": "generales-2026",
+   "id": "pnv-medio_ambiente-10",
+   "pagina": 17,
+   "partido": "pnv",
+   "resumen": "Reforzar inversiones en abastecimiento, saneamiento y depuración de aguas"
+  },
+  {
+   "cita": "Retirar os POEM e declarar o litoral galego como espazo non apto para a instalación de parques eólicos mariños offshore",
+   "eleccion": "generales-2026",
    "id": "bng-medio_ambiente-1",
-   "pagina": 48,
+   "pagina": 54,
    "partido": "bng",
-   "resumen": "Impulsar una tarifa eléctrica gallega con reducción de peajes, por ser Galicia excedentaria en producción"
+   "resumen": "Declarar el litoral gallego no apto para eólica marina y retirar los POEM"
   },
   {
-   "cita": "Retirada dos POEM e declaración do litoral galego como espazo non apto para a instalación de parques eólicos mariños offshore",
-   "eleccion": "generales-2023",
+   "cita": "Impulsar unha tarifa eléctrica galega que considere, a través de redución nas peaxes do transporte, o papel de Galiza de nación excedentaria",
+   "eleccion": "generales-2026",
    "id": "bng-medio_ambiente-2",
-   "pagina": 49,
+   "pagina": 54,
    "partido": "bng",
-   "resumen": "Retirar los POEM y declarar el litoral gallego no apto para eólica marina offshore"
+   "resumen": "Impulsar una tarifa eléctrica gallega"
   },
   {
-   "cita": "Reformar a lei do sector eléctrico, de forma que a Galiza poida decidir sobre as instalacións enerxéticas de máis de 50MW",
-   "eleccion": "generales-2023",
+   "cita": "Recuperar as garantías ambientais e a participación cidadá na implantación de proxectos eólicos",
+   "eleccion": "generales-2026",
    "id": "bng-medio_ambiente-3",
-   "pagina": 49,
+   "pagina": 54,
    "partido": "bng",
-   "resumen": "Transferir las competencias energéticas y que Galicia decida sobre instalaciones de más de 50 MW"
+   "resumen": "Recuperar garantías ambientales y participación en proyectos eólicos"
   },
   {
-   "cita": "Recuperar as garantías ambientais e a participación cidadá na implantación de proxectos eólicos, rectificando as medidas incorporadas no RDL 20/2022",
-   "eleccion": "generales-2023",
+   "cita": "Comprometer o mantemento da prohibición da fractura hidráulica (fracking)",
+   "eleccion": "generales-2026",
    "id": "bng-medio_ambiente-4",
-   "pagina": 49,
-   "partido": "bng",
-   "resumen": "Recuperar garantías ambientales y participación en proyectos eólicos, y revisar los ya aprobados"
-  },
-  {
-   "cita": "Impulso á recuperación das concesións dos encoros (en moitos casos outorgadas durante o franquismo) e á súa transferencia á Galiza",
-   "eleccion": "generales-2023",
-   "id": "bng-medio_ambiente-5",
-   "pagina": 50,
-   "partido": "bng",
-   "resumen": "Recuperar las concesiones de los embalses para crear una empresa pública gallega de energía"
-  },
-  {
-   "cita": "Compromiso de mantemento da prohibición da fractura hidráulica (fracking) e doutras técnicas semellantes pola súa perigosidade para o medio e para a saúde.",
-   "eleccion": "generales-2023",
-   "id": "bng-medio_ambiente-6",
-   "pagina": 51,
+   "pagina": 56,
    "partido": "bng",
    "resumen": "Mantener la prohibición del fracking"
   },
   {
-   "cita": "garantindo o acceso da poboación cun mecanismo que supere a formulación do bono social e as súas carencias, e prohibindo definitivamente os cortes de subministro.",
-   "eleccion": "generales-2023",
-   "id": "bng-medio_ambiente-7",
-   "pagina": 50,
-   "partido": "bng",
-   "resumen": "Prohibir los cortes de suministro eléctrico y superar el bono social"
-  },
-  {
-   "cita": "Consideración das diferentes variedades de eucalipto como especie exótica invasora e inclusión no correspondente catálogo",
-   "eleccion": "generales-2023",
-   "id": "bng-medio_ambiente-8",
+   "cita": "Estabelecer unha participación pública obrigatoria mínima do 20% nos proxectos de investigación e explotación de minerais estratéxicos.",
+   "eleccion": "generales-2026",
+   "id": "bng-medio_ambiente-5",
    "pagina": 58,
    "partido": "bng",
-   "resumen": "Considerar el eucalipto especie exótica invasora y limitar su cultivo"
+   "resumen": "Participación pública mínima del 20 % en minerales estratégicos"
   },
   {
-   "cita": "Impulso de concursos de transición xusta para a Galiza respecto dos megavatios liberados no peche das centrais",
-   "eleccion": "generales-2023",
-   "id": "bng-medio_ambiente-9",
-   "pagina": 50,
+   "cita": "Considerar as diferentes variedades de eucalipto como especie exótica invasora",
+   "eleccion": "generales-2026",
+   "id": "bng-medio_ambiente-6",
+   "pagina": 69,
    "partido": "bng",
-   "resumen": "Concursos de transición justa para los megavatios liberados por el cierre de centrales"
+   "resumen": "Considerar el eucalipto especie invasora"
+  },
+  {
+   "cita": "O traspaso a Galiza de todas as competencias en materia de ambiente",
+   "eleccion": "generales-2026",
+   "id": "bng-medio_ambiente-7",
+   "pagina": 66,
+   "partido": "bng",
+   "resumen": "Transferir todas las competencias ambientales"
+  },
+  {
+   "cita": "Revisar e derrogar a prórroga concedida a ENCE na ría de Pontevedra",
+   "eleccion": "generales-2026",
+   "id": "bng-medio_ambiente-8",
+   "pagina": 68,
+   "partido": "bng",
+   "resumen": "Revocar la prórroga de ENCE en la ría de Pontevedra"
   }
  ],
  "sin_postura": [],

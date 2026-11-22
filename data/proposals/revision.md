@@ -1177,26 +1177,49 @@ _Se ha propuesto crear un impuesto a quien tiene muchas viviendas y quitar las v
 |---|---|---|---|
 | `programas/ait/institucional-monarquia-republica` | ait / reformar-estatuto | -2 | Rechaza cualquier forma de Estado; mantener la monarquía, aunque reformada, conserva una forma de Estado. |
 | `programas/ait/institucional-monarquia-republica` | ait / referendum | +0 | No trata referendos ni la elección entre monarquía y república; el rechazo al voto parlamentario es genérico. |
+| `programas/ait/lgtbi-cupo-laboral-trans` | ait / cupo-publico | +0 | No trata cupos, empleo público ni personas trans; solo condena opresiones en general. Valorarlo sería deducir. |
+| `programas/ait/lgtbi-cupo-laboral-trans` | ait / medidas-inclusion-laboral | +0 | No se pronuncia sobre medidas de inclusión laboral ni sobre el empleo de personas trans. |
+| `programas/ait/lgtbi-cupo-laboral-trans` | ait / antidiscriminacion-general | +0 | Condena opresiones por sexo u otras diferencias, pero no elige entre medidas generales y acción positiva; sería deducir. |
 | `programas/ait/medio_ambiente-politica-climatica` | ait / revisar-periodicamente | +0 | Defiende el medio ambiente en general, pero no trata leyes ni objetivos de emisiones ni su revisión periódica. |
+| `programas/ait/rural-grandes-propietarios-tierra` | ait / limitar-compras | +0 | Se opone al monopolio en general, pero no trata la limitación legal de la compra de tierras. |
+| `programas/ait/rural-grandes-propietarios-tierra` | ait / banco-publico | +0 | Habla de que los trabajadores tomen la tierra, no de bancos públicos de tierras. |
+| `programas/ait/rural-grandes-propietarios-tierra` | ait / incentivo-fiscal | +0 | No trata incentivos fiscales ni la cesión de fincas a jóvenes agricultores. |
 | `programas/ait/territorial-autodeterminacion` | ait / referendo-pactado | +0 | Su autodeterminación es de grupos económicos, no territorial; no trata referendos de independencia. |
 | `programas/alde/defensa-otan-europa` | alde / salir-otan | -1 | Valora las alianzas de países libres para la seguridad colectiva; renunciar a toda alianza militar se aleja de ello. |
 | `programas/alde/defensa-otan-europa` | alde / otan-base-ue-apoyo | +0 | Defiende alianzas en abstracto, pero no menciona la OTAN ni la defensa europea ni elige entre ambas. |
 | `programas/ale/igualdad-ley-violencia-genero` | ale / mantener-actualizar | +1 | Defiende combatir la violencia contra las mujeres; mantener la ley encaja en parte, aunque pide abarcar todas las formas. |
 | `programas/ale/territorial-encaje-cataluna` | ale / marco-actual-reformado | -1 | Defiende mayor autonomía o independencia según elijan los pueblos; mantener el autogobierno actual sin ampliarlo ni consultar se aleja. |
 | `programas/eca/inmigracion-control-fronteras` | eca / control-y-retornos | +0 | Se pone junto a refugiados e inmigrantes, pero no trata el control fronterizo ni los retornos; sería una deducción. |
+| `programas/eca/medio_ambiente-ritmo-climatico` | eca / adelantar | +0 | Defiende medidas científicas para proteger el planeta, pero no habla de plazos ni de objetivos de emisiones más exigentes. |
+| `programas/eca/medio_ambiente-ritmo-climatico` | eca / ralentizar | +0 | Se opone a la explotación capitalista que causa el cambio climático, pero no se pronuncia sobre los plazos de descarbonización. |
+| `programas/eca/medio_ambiente-ritmo-climatico` | eca / suprimir | +0 | Rechaza la Transición Verde de la UE y quiere proteger el planeta; no trata la supresión de obligaciones climáticas. |
 | `programas/eca/territorial-autodeterminacion` | eca / referendo-pactado | +0 | Solo dice que examina la secesión con criterio de clase; no fija postura sobre los referendos de autodeterminación. |
 | `programas/eca/territorial-autodeterminacion` | eca / votar-pacto | +0 | No trata las votaciones para ratificar acuerdos territoriales con el Estado. |
 | `programas/eca/territorial-autodeterminacion` | eca / sin-referendo-dialogo | +0 | No se pronuncia sobre el marco constitucional ni sobre si deben prohibirse las consultas. |
 | `programas/eca/territorial-autodeterminacion` | eca / tipificar-consultas | +0 | No trata que las consultas no autorizadas sean delito. |
 | `programas/ecpp/bioetica-eutanasia` | ecpp / revisar | +0 | Defiende la vida hasta la muerte natural, pero no dice si revisar la ley encaja o no; no permite decidirlo con claridad. |
+| `programas/egp/social-ingreso-minimo-acceso` | egp / universal | +0 | Solo menciona apoyo material 'where necessary'; no trata una renta universal ni la condición de renta. |
+| `programas/egp/social-ingreso-minimo-acceso` | egp / mantener-agilizar | +0 | No trata requisitos, cuantías ni la gestión de prestaciones; solo apoyo material genérico. |
 | `programas/egp/ue_exterior-ayuda-militar-ucrania` | egp / militar-y-sanciones | +0 | No trata apoyo militar a terceros países ni sanciones; la referencia a intervención militar no cubre esto. |
 | `programas/egp/ue_exterior-ayuda-militar-ucrania` | egp / apoyo-sin-armas-nuevas | +0 | No aborda el envío de armas ni la ayuda humanitaria a un país en guerra; sería deducción. |
 | `programas/egp/ue_exterior-ayuda-militar-ucrania` | egp / cesar-armas-negociar | +0 | El principio general de no violencia no trata el suministro de armas a un agredido; aplicarlo sería deducir. |
+| `programas/egp/ue_exterior-ucrania-apoyo` | egp / apoyo-militar-sanciones | +0 | Habla de intervención militar propia, no de suministrar armas a terceros ni de sanciones. |
+| `programas/egp/ue_exterior-ucrania-apoyo` | egp / ayuda-con-diplomacia | +1 | Sostiene que los conflictos entre Estados no se resuelven por la fuerza, lo que respalda una negociación central; la ayuda no se menciona. |
+| `programas/egp/ue_exterior-ucrania-apoyo` | egp / alto-fuego-sin-armas | +0 | No trata el envío de armas; además admite medios militares como último recurso. La postura no queda clara. |
+| `programas/ela/defensa-otan-permanencia` | ela / complementar | -1 | Pide independencia de seguridad respecto de EEUU y alternativas, no complementar la OTAN; tampoco pide salir de ella. |
 | `programas/ela/inmigracion-control-fronteras` | ela / rechazo-con-registro | +0 | Rechaza militarizar fronteras, pero no trata el registro de rechazos en frontera ni los acuerdos con terceros países. |
 | `programas/ela/medio_ambiente-politica-climatica` | ela / revisar-periodicamente | -1 | Fija neutralidad en 2040; conservar los objetivos actuales y aplazar su revisión es menos ambicioso que lo que propone. |
+| `programas/ela/ue_exterior-ucrania-apoyo` | ela / alto-fuego-sin-armas | +1 | Defiende la paz justa y la diplomacia, lo que encaja con la mediación; no pide alto el fuego ni dejar de enviar armas. |
+| `programas/gg/economia-intervencion-precios` | gg / bajar-impuestos | -1 | Quiere gravar la energía no renovable (combustibles, que la pregunta cita como esenciales); rebajarles impuestos se aleja de eso, en parte. |
+| `programas/gg/medio_ambiente-ritmo-climatico` | gg / mantener | +1 | Mantener los objetivos va en su dirección, pero la declaración pide una transición rápida; no consta que juzgue insuficientes los vigentes. |
+| `programas/gg/rural-grandes-propietarios-tierra` | gg / condicionar-ayudas | +0 | Solo pide revisar de forma genérica la propiedad exclusiva de recursos; no habla de ayudas agrarias ni de compradores de tierra. |
+| `programas/gg/rural-grandes-propietarios-tierra` | gg / incentivo-fiscal | +0 | No menciona ventajas fiscales ni ceder tierra a jóvenes agricultores; atribuírselo sería una deducción. |
 | `programas/gg/trabajo-despido-reforma` | gg / derogar-45 | +0 | Solo defiende el empleo seguro en general; no trata reformas laborales ni indemnizaciones por despido. |
 | `programas/gg/trabajo-despido-reforma` | gg / reforzar-garantias | +0 | El derecho genérico a un empleo seguro no trata las garantías frente al despido ni la reforma vigente. |
 | `programas/gg/ue_exterior-ayuda-militar-ucrania` | gg / cesar-armas-negociar | +0 | Principios pacifistas generales y admite fuerza con mandato ONU; no trata el apoyo armado a un país agredido ni Ucrania. |
+| `programas/ialp/educacion-competencias-curriculo` | ialp / mantener-reparto | +0 | Defiende la descentralización en general, pero no trata el reparto de competencias educativas ni una prueba de acceso común; no se puede situar el modelo intermedio. |
+| `programas/icr/lgtbi-cupo-laboral-trans` | icr / cupo-publico | +0 | No trata cupos ni empleo trans; el rechazo genérico a la política identitaria no basta sin deducir. |
+| `programas/icr/lgtbi-cupo-laboral-trans` | icr / medidas-inclusion-laboral | +0 | Se opone a discriminar a personas trans, pero no aborda medidas de inclusión laboral concretas. |
 | `programas/icr/sanidad-cartera-copagos` | icr / mantener-cartera | +0 | Pide sanidad garantizada y de calidad, pero no trata el alcance de la cartera ni la ampliación de prestaciones. |
 | `programas/icr/seguridad_justicia-ley-mordaza-policia` | icr / derogar | +0 | No menciona la ley; la crítica general a los límites a los derechos no basta para decidir. |
 | `programas/icr/seguridad_justicia-ley-mordaza-policia` | icr / reformar | +0 | No menciona la Ley de Seguridad Ciudadana ni su posible reforma. |
@@ -1204,40 +1227,62 @@ _Se ha propuesto crear un impuesto a quien tiene muchas viviendas y quitar las v
 | `programas/icr/social-ayuda-hijos` | icr / servicios | +0 | Habla de educación garantizada en general; no trata el apoyo a familias con hijos ni la etapa 0-3 años. |
 | `programas/icr/trabajo-salario-minimo` | icr / dialogo-social | +0 | Rechaza la colaboración de clases, pero no trata cómo fijar el salario mínimo. |
 | `programas/icr/ue_exterior-ayuda-militar-ucrania` | icr / apoyo-sin-armas-nuevas | +0 | Aprueba boicotear las armas, pero ve la guerra como interimperialista y no respalda apoyar a Ucrania; resultado mixto. |
+| `programas/icr/ue_exterior-israel-medidas` | icr / embargo-suspension | +0 | Condena que EEUU arme a Israel, pero no propone embargo ni suspender el acuerdo UE-Israel ni medidas para España. |
 | `programas/icr/ue_exterior-israel-palestina` | icr / reconocer-y-limitar | +1 | Condena que se envíen armas a Israel, lo que coincide con suspender ese comercio; no trata el reconocimiento de Palestina. |
 | `programas/idu/sanidad-modelo-gestion` | idu / publica-sin-ampliar | +0 | Fomenta iniciativa y elección en servicios en general; no menciona sanidad, financiación pública ni conciertos. Aplicarlo aquí sería deducción. |
 | `programas/il/defensa-exportacion-armas` | il / suspender-todas | +1 | Quiere frenar la difusión de armas, lo que toca las exportaciones, pero no pide suspenderlas todas; coincidencia parcial. |
+| `programas/il/economia-sector-publico-empresas` | il / ampliar-publico | +0 | Solo rechaza monopolios estatales; no trata la banca pública ni las participaciones del Estado en empresas. |
+| `programas/il/economia-sector-publico-empresas` | il / reducir-publico | +0 | Rechazar monopolios estatales no equivale a vender participaciones públicas; la declaración no lo trata. |
 | `programas/il/inmigracion-control-fronteras` | il / control-y-retornos | +1 | Defiende una migración controlada y gestionada, con límites; encaja con reforzar el control, aunque no habla de retornos. |
+| `programas/il/medio_ambiente-renovables-territorio` | il / garantias-ambientales | +0 | El principio de precaución es genérico; la declaración no trata dónde ni cómo instalar plantas renovables ni su evaluación ambiental. |
 | `programas/il/sanidad-cartera-copagos` | il / mantener-cartera | +0 | Pide acceso sanitario para todos, pero no dice qué prestaciones debe cubrir; deducir un rechazo a mantenerla no es explícito. |
 | `programas/is/defensa-exportacion-armas` | is / suspender-todas | +1 | Coincide en parte: pide suspender armas a partes en conflicto, no a cualquier país. |
-| `programas/is/defensa-gasto-militar` | is / mantener | +0 | Habla de desarme y menor nivel de armamento, no de mantener el gasto en defensa actual. |
+| `programas/is/defensa-gasto-militar` | is / modernizar | -1 | Pide desarme y el menor nivel posible de armamento; mantener el gasto y modernizar el material se aleja algo, aunque rechace el 5 %. |
+| `programas/is/rural-grandes-propietarios-tierra` | is / banco-publico | +0 | La reforma agraria solo se menciona para países pobres del Sur; no trata bancos públicos de tierras ni el acceso de jóvenes agricultores. |
 | `programas/is/social-ayuda-hijos` | is / universal | +0 | Menciona protección de la infancia y bienestar para todos, pero no el instrumento ni prestaciones por hijo universales. |
 | `programas/is/social-ayuda-hijos` | is / dirigida | +0 | No trata si las ayudas por hijo deban limitarse por renta; oponerse sería deducción. |
 | `programas/is/social-ingreso-minimo-alcance` | is / condicionar | +0 | Habla de participación activa en general, sin condicionar prestaciones a itinerarios laborales; vincularlo sería una deducción. |
 | `programas/iv/economia-impuesto-grandes-fortunas` | iv / temporal | +1 | Apoya gravar los patrimonios; una medida temporal encaja solo en parte. |
+| `programas/iv/economia-intervencion-precios` | iv / limites-temporales | +0 | Solo pide regular mercados en general; no trata límites de precios temporales en emergencias. |
 | `programas/iv/economia-reglas-fiscales-deficit` | iv / eliminar-deficit | -1 | Rechaza la austeridad fiscal; eliminar déficit y deuda revisando todo el gasto se aleja de esa postura. |
 | `programas/iv/economia-reglas-fiscales-deficit` | iv / consolidar | +0 | No trata la reducción del déficit estructural ni la renuncia a subir impuestos en general. |
 | `programas/iv/economia-reglas-fiscales-deficit` | iv / flexibilizar | +0 | Pide gran inversión para la transición, pero no dice nada sobre mantener o flexibilizar los límites de déficit. |
 | `programas/iv/economia-reglas-fiscales-deficit` | iv / rechazar-reglas | +1 | Abolir las deudas ilegítimas va contra la prioridad del pago de la deuda; no habla de los límites de déficit. |
+| `programas/iv/economia-sector-publico-empresas` | iv / mantener-estrategico | -1 | Exige expropiar la energía y la banca, es decir, ampliar lo público; conservar las participaciones actuales se queda corto. |
 | `programas/iv/educacion-concertada-papel` | iv / complementaria | +0 | Pide ampliar la escuela pública, pero no trata los conciertos ni su limitación; sería una deducción. |
 | `programas/iv/educacion-concertada-papel` | iv / mantener-actualizar | +0 | No menciona los centros concertados ni cómo se financian; rechazarlos sería una deducción a partir de su defensa de lo público. |
 | `programas/iv/inmigracion-irregulares-situacion` | iv / regularizar-contrato | +1 | Regularizar va en la línea de que nadie es ilegal, pero exigir contrato es más restrictivo. |
+| `programas/iv/inmigracion-regularizacion` | iv / vias-actuales | -1 | Niega que nadie sea ilegal y defiende libre residencia; limitarse a las vías legales actuales se queda corto. |
 | `programas/iv/medio_ambiente-gestion-agua` | iv / infraestructuras-conexion | +0 | No trata trasvases ni conexión de cuencas; la crítica a megaproyectos se refiere a países dominados. |
 | `programas/iv/medio_ambiente-gestion-agua` | iv / desalacion-reutilizacion | +0 | No trata desalación ni reutilización; el rechazo al tecnosolucionismo es general. |
+| `programas/iv/medio_ambiente-renovables-territorio` | iv / vetar-ubicaciones | +1 | Critica las renovables implantadas en tierras campesinas y comunitarias y prefiere energía descentralizada, pero no pide vetos por tipo de suelo. |
 | `programas/iv/sanidad-cartera-copagos` | iv / ampliar-gradual-colectivos | +0 | No trata qué prestaciones incluye la cartera sanitaria ni ampliarla por fases. |
 | `programas/iv/sanidad-cartera-copagos` | iv / mantener-cartera | -1 | Pide refinanciar masivamente la sanidad; mantenerla sin añadir nada se aleja de eso. |
+| `programas/iv/social-dependencia-modelo-cuidados` | iv / ayuda-domicilio | +0 | Defiende los cuidados socializados en general, sin distinguir la ayuda a domicilio de otras modalidades. |
 | `programas/iv/tecnologia_cultura-competencias-cultura` | iv / estado | +0 | No trata cómo se reparten las competencias de cultura y deporte entre el Estado y las comunidades. |
 | `programas/iv/tecnologia_cultura-competencias-cultura` | iv / transferir-todo | +0 | Su principio de descentralización es genérico; no habla de competencias autonómicas en cultura y deporte. |
 | `programas/iv/tecnologia_cultura-competencias-cultura` | iv / fondos-territorializados | +0 | No trata cómo se reparten los fondos estatales de cultura y deporte entre niveles de gobierno. |
 | `programas/iv/territorial-autodeterminacion` | iv / votar-pacto | +0 | Defiende la autodeterminación de los pueblos en general, pero no trata referendos territoriales ni votaciones de ratificación de pactos. |
 | `programas/iv/trabajo-jornada-laboral` | iv / pilotos-voluntarios | -1 | Pide reducir la jornada de forma colectiva y muy significativa, no pruebas en empresas concretas manteniendo el máximo legal. |
+| `programas/iv/ue_exterior-ucrania-apoyo` | iv / alto-fuego-sin-armas | -1 | Ve la paz en la victoria de la autodeterminación y apoya a Ucrania; dejar de enviar armas y pedir alto el fuego se aleja. |
+| `programas/iv/vivienda-control-alquileres` | iv / limite-zonas-tensionadas | +1 | Reclama control público del mercado inmobiliario; limitar solo en zonas tensionadas encaja en parte, pero es más restringido. |
 | `programas/patriots/defensa-gasto-militar` | patriots / aumentar-mas | +0 | Solo dice estar preparada para defenderse; no habla de gasto militar ni de cuánto aumentarlo. Sería una deducción. |
+| `programas/patriots/inmigracion-control-fronteras` | patriots / vias-legales | -1 | La declaración pone la prioridad fronteriza en proteger fronteras y frenar la migración ilegal; no habla de vías legales: se aleja, sin oponerse. |
+| `programas/pie/seguridad_justicia-ley-mordaza` | pie / derogar | +0 | Critica leyes represivas en general (2004); no trata esta ley ni su derogación. Asignarle postura sería deducción. |
+| `programas/pie/seguridad_justicia-ley-mordaza` | pie / sustituir | +0 | No trata esta ley ni una ley que la sustituya; la crítica genérica a leyes represivas no basta. |
+| `programas/pie/seguridad_justicia-ley-mordaza` | pie / reformar | +0 | No habla de conservar ni de reformar parcialmente esta ley; la crítica genérica no permite decidirlo. |
+| `programas/pie/seguridad_justicia-ley-mordaza` | pie / endurecer | +0 | Denuncia leyes contra los opositores, no habla de penas por disturbios violentos; oponerla sería deducción. |
 | `programas/ppe/defensa-gasto-militar` | ppe / mantener | +0 | No se pronuncia sobre el nivel de gasto nacional en defensa. |
 | `programas/ppe/defensa-gasto-militar` | ppe / cumplir-2 | +0 | No menciona el 2 % del PIB ni aumentos de gasto; habla de compartir recursos. |
 | `programas/ppe/defensa-gasto-militar` | ppe / aumentar-mas | +0 | No trata el volumen del gasto nacional; solo las capacidades comunes mediante recursos compartidos. |
-| `programas/ppe/trabajo-jornada-laboral` | ppe / reducir-por-ley | +0 | La frase genérica sobre trabajar más no aborda el máximo legal de horas semanales. |
-| `programas/ppe/trabajo-jornada-laboral` | ppe / pilotos-voluntarios | +0 | No trata la jornada máxima ni las pruebas de reducción en empresas concretas. |
-| `programas/ppe/trabajo-jornada-laboral` | ppe / sin-cambios | +0 | No trata la regulación de la jornada ni de los horarios; deducirlo forzaría la frase. |
+| `programas/ppe/inmigracion-control-fronteras` | ppe / derogar-rechazo | -1 | Pide reforzar el control fronterizo y combatir la migración irregular, aunque ayuda a perseguidos; suprimir el rechazo se aleja en parte. |
+| `programas/ppe/pensiones-edad-jubilacion` | ppe / mantener-sin-cambios | +0 | No menciona la edad de jubilación; «working longer» no precisa si se refiere a ella. |
+| `programas/ppe/trabajo-jornada-laboral` | ppe / mantener | +0 | «Working harder and longer» no habla de la jornada semanal legal ni de pactos sectoriales; deducirlo sería inferencia. |
+| `programas/ppe/trabajo-jornada-laboral` | ppe / 37-5 | +0 | La declaración no trata la jornada semanal máxima; la frase genérica sobre trabajar más no basta. |
+| `programas/ppe/trabajo-jornada-laboral` | ppe / 35 | +0 | La declaración no trata la jornada semanal máxima; la frase genérica sobre trabajar más no basta. |
+| `programas/ppe/trabajo-jornada-laboral` | ppe / 32-30 | +0 | La declaración no trata la jornada semanal máxima; la frase genérica sobre trabajar más no basta. |
+| `programas/pse/igualdad-paridad-listas` | pse / cremallera-minimo | +1 | Defiende el reparto igual del poder público; la cremallera lo asegura, pero permitir más mujeres va más allá del «por igual»: encaje parcial. |
+| `programas/uef/economia-impuestos-grandes-fortunas` | uef / no-subir-reducir | -1 | Propone, como ejemplo para financiar el presupuesto europeo, nuevos impuestos sobre los más ricos; se aleja de no aumentar su tributación. |
 | `programas/uef/inmigracion-control-fronteras` | uef / rechazo-con-registro | +0 | No trata rechazos en frontera ni su registro; la crítica a externalizar se refiere a cooperación sobre causas del desplazamiento, no a acuerdos de control. |
 | `votaciones/ait/medio_ambiente-pacto-verde-clima` | ait / mantener | +0 | Defiende una producción no dañina, pero no trata compromisos climáticos estatales ni internacionales; además rechaza el Estado. Sería deducción. |
 | `votaciones/ait/medio_ambiente-pacto-verde-clima` | ait / suavizar | +0 | No aborda rebajar exigencias regulatorias a campo e industria dentro de pactos estatales; la relación con su crítica al capitalismo es deductiva. |

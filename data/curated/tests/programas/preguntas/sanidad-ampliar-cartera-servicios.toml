@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Podemos, ERC y Frente Amplio proponen cobertura pública universal de dental y visión; el PSOE, incorporar de forma progresiva los tratamientos dentales básicos a la población adulta; Bildu, ampliar la cartera para colectivos históricamente desatendidos; PP y Vox centran sus propuestas en listas de espera y refuerzo asistencial, sin proponer ampliar la cartera.
+
+id = "sanidad-ampliar-cartera-servicios"
+tema = "sanidad"
+texto = "¿Debería la sanidad pública incorporar prestaciones como la atención dental o las gafas, y, en su caso, de qué manera?"
+contexto = "La cartera de servicios del Sistema Nacional de Salud define qué prestaciones se financian con dinero público. Hoy la cobertura pública de la atención dental y de la visual es limitada, y las propuestas difieren en si ampliarla, a quién y en qué plazo."
+propuestas = ["podemos-sanidad-6", "erc-sanidad-2", "frente-amplio-sanidad-4", "psoe-sanidad-2", "bildu-sanidad-3", "pp-sanidad-1", "vox-sanidad-2"]
+
+[[respuestas]]
+id = "cobertura-universal"
+texto = "Incluirlas para toda la población, con cobertura completa y gratuita."
+
+[[respuestas]]
+id = "ampliacion-gradual-adultos"
+texto = "Incluirlas gradualmente para todos los adultos, empezando por tratamientos básicos."
+
+[[respuestas]]
+id = "colectivos-concretos"
+texto = "Incluirlas solo para los colectivos con menos acceso, no para toda la población."
+
+[[respuestas]]
+id = "sin-ampliar"
+texto = "No incluirlas en la cartera y reforzar los servicios que ya cubre."

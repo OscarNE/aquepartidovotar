@@ -1,0 +1,16 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PSOE, Frente Amplio, Podemos y Bildu proponen blindar el aborto como derecho (reforma del artículo 43 de la Constitución, eliminación de referencias penales, acceso garantizado). Vox defiende el derecho a la vida desde la concepción hasta la muerte natural.
+
+id = "bioetica-aborto-proteccion-legal"
+tema = "bioetica"
+texto = "¿Qué rango y qué contenido debería tener la regulación del aborto en España?"
+contexto = "Hoy la interrupción voluntaria del embarazo se regula mediante ley. Algunas propuestas plantean incluirla en la Constitución; otras, que la ley proteja la vida desde la concepción."
+propuestas = ["psoe-bioetica-1", "frente-amplio-bioetica-1", "podemos-bioetica-1", "bildu-bioetica-1", "vox-bioetica-1"]
+
+[[respuestas]]
+id = "constitucional"
+texto = "Debe reconocerse como derecho en la Constitución, con acceso garantizado por ley."
+
+[[respuestas]]
+id = "vida-desde-concepcion"
+texto = "Debe primar la protección de la vida desde la concepción, con la ley como garante."

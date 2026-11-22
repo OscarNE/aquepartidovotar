@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP quiere recuperar el delito de convocatoria de referéndum ilegal y Vox ilegalizar partidos contra la integridad territorial, lo que apunta a que no cabe la consulta. Frente Amplio propone una república federal que regule el referéndum, es decir, un marco estatal general. ERC plantea negociar un referéndum de autodeterminación con acompañamiento internacional. Junts defiende garantizar la autodeterminación por todos los medios democráticos necesarios, Bildu pide reconocer el derecho a decidir del pueblo vasco y BNG propone referendos vinculantes incluida la autodeterminación, posturas que sitúan la decisión en el propio territorio.
+
+id = "territorial-autodeterminacion"
+tema = "territorial"
+texto = "¿Debería poder celebrarse en algún territorio de España un referéndum sobre su separación del Estado y, en ese caso, quién debería decidir su convocatoria?"
+contexto = "Los partidos discrepan sobre si cabe una consulta de este tipo y sobre quién tendría la capacidad de convocarla."
+propuestas = ["pp-territorial-2", "vox-territorial-2", "frente-amplio-territorial-1", "erc-territorial-1", "junts-territorial-2", "bildu-territorial-2", "bng-territorial-5"]
+
+[[respuestas]]
+id = "no-cabe"
+texto = "No, ningún territorio debería poder celebrar un referéndum sobre separarse de España."
+
+[[respuestas]]
+id = "ley-estatal"
+texto = "Sí, si una norma estatal general fija en qué casos y cómo puede convocarse."
+
+[[respuestas]]
+id = "pacto-estado"
+texto = "Sí, si el Gobierno central y el territorio lo negocian y acuerdan caso a caso."
+
+[[respuestas]]
+id = "decide-territorio"
+texto = "Sí, y el propio territorio debería poder convocarlo sin depender del Estado."

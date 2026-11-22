@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Junts se opone a la jornada de 37,5 horas; PSOE y ERC proponen 37,5 h (PSOE incentiva 35 h por convenio); BNG propone 35 h y avanzar a 32; Podemos 35 h y luego 30; Frente Amplio y Bildu 32 horas.
+
+id = "trabajo-jornada-laboral"
+tema = "trabajo"
+texto = "¿Qué hay que hacer con la jornada laboral semanal máxima?"
+contexto = "La jornada legal máxima actual es de 40 horas semanales. Reducirla puede mejorar el tiempo libre, pero supone costes y ajustes para las empresas."
+propuestas = ["junts-trabajo-9", "psoe-trabajo-2", "erc-trabajo-1", "bng-trabajo-2", "podemos-trabajo-2", "frente-amplio-trabajo-2", "bildu-trabajo-1"]
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla como está y que cada empresa o sector pacte lo que quiera, sin imponer una reducción legal."
+
+[[respuestas]]
+id = "37-5"
+texto = "Reducirla por ley a 37,5 horas semanales sin bajar el salario."
+
+[[respuestas]]
+id = "35"
+texto = "Reducirla a 35 horas semanales sin bajar el salario."
+
+[[respuestas]]
+id = "32-30"
+texto = "Reducirla de forma más profunda, a 32 horas o incluso 30 semanales, o a cuatro días, sin bajar el salario."

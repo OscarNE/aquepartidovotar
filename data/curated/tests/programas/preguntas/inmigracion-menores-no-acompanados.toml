@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Vox y PP proponen retorno con las familias (PP, Estado asume la atención en lugar del reparto); Podemos, reparto obligatorio; Junts, reparto con compensación; PNV, distribución equilibrada; PSOE, unidad de apoyo e itinerario común.
+
+id = "inmigracion-menores-no-acompanados"
+tema = "inmigracion"
+texto = "¿Qué debería hacerse con los menores extranjeros que llegan solos?"
+contexto = "Hoy la atención recae sobre todo en las comunidades donde llegan. Las alternativas difieren en quién asume el coste y en si se prevé el retorno."
+propuestas = ["vox-inmigracion-5", "pp-inmigracion-10", "podemos-inmigracion-6", "junts-inmigracion-7", "pnv-inmigracion-7", "psoe-inmigracion-4", "psoe-inmigracion-5"]
+
+[[respuestas]]
+id = "retorno"
+texto = "Devolverlos a sus familias o instituciones de origen, con el Estado asumiendo la atención inicial."
+
+[[respuestas]]
+id = "reparto-obligatorio"
+texto = "Establecer un reparto obligatorio entre comunidades con un fondo estatal de acogida."
+
+[[respuestas]]
+id = "reparto-compensado"
+texto = "Repartirlos teniendo en cuenta el esfuerzo ya realizado por cada territorio, con compensación económica."
+
+[[respuestas]]
+id = "apoyo-estatal"
+texto = "Mantener el sistema actual y reforzarlo con equipos de apoyo y un itinerario común para extutelados."

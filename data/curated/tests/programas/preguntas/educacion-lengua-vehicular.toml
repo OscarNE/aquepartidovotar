@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP y Vox proponen garantizar la enseñanza en castellano en toda España; ERC y Junts defienden el catalán como lengua vehicular de la escuela en Cataluña; PNV propone una educación plurilingüe, con varias lenguas.
+
+id = "educacion-lengua-vehicular"
+tema = "educacion"
+texto = "¿En qué lengua o lenguas debería impartirse la enseñanza en las comunidades que tienen lengua cooficial además del castellano?"
+contexto = "En varias comunidades hay una lengua cooficial además del castellano. Los programas difieren sobre qué lengua o lenguas deben usarse para enseñar en la escuela."
+propuestas = ["pp-educacion-11", "vox-educacion-1", "erc-educacion-3", "junts-educacion-1", "pnv-educacion-5"]
+
+[[respuestas]]
+id = "castellano-garantizado"
+texto = "El castellano debe garantizarse como lengua de enseñanza en todas las etapas y en todo el territorio."
+
+[[respuestas]]
+id = "lengua-propia-vehicular"
+texto = "La lengua cooficial propia debe ser la lengua principal de enseñanza en las escuelas de su territorio."
+
+[[respuestas]]
+id = "varias-lenguas"
+texto = "La enseñanza debe impartirse en varias lenguas, castellano y cooficial entre ellas, sin una única lengua principal."

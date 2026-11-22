@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Vox, ERC y BNG rechazan el acuerdo UE-Mercosur (Vox añade cláusulas espejo). Junts propone incluir cláusulas espejo, es decir, que los productos importados cumplan las mismas exigencias, en los acuerdos comerciales. PP, PNV y Podemos piden que todo producto importado cumpla exigencias o estándares equivalentes a los europeos, con más controles en el caso del PNV, sin condicionarlo a un acuerdo concreto.
+
+id = "rural-mercosur-importaciones"
+tema = "rural"
+texto = "¿Qué debería hacer España para que los alimentos importados de fuera de la UE cumplan las normas de producción, incluido el acuerdo UE-Mercosur?"
+contexto = "Los alimentos importados de fuera de la UE pueden producirse con normas ambientales, sanitarias y laborales distintas de las europeas. El acuerdo comercial UE-Mercosur es uno de los casos más debatidos."
+propuestas = ["vox-rural-1", "erc-rural-2", "bng-rural-1", "junts-rural-3", "pp-rural-4", "pnv-rural-4", "podemos-rural-9"]
+
+[[respuestas]]
+id = "rechazar-mercosur"
+texto = "Rechazar el acuerdo UE-Mercosur y otros tratados que obliguen a competir con productores sujetos a normas distintas."
+
+[[respuestas]]
+id = "condicion-en-cada-acuerdo"
+texto = "Aceptar cada acuerdo comercial solo si incluye una cláusula que obligue a lo importado a cumplir las mismas normas que a los productores europeos."
+
+[[respuestas]]
+id = "exigencia-general"
+texto = "Aplicar a todo alimento importado, con o sin acuerdo comercial, las normas europeas mediante una exigencia general y más controles."

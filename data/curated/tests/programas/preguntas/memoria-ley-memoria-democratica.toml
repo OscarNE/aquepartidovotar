@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PSOE, Podemos, Frente Amplio y PNV proponen aplicar y desarrollar la ley vigente; Bildu y BNG, modificarla para ampliar el reconocimiento de víctimas y la tutela judicial; PP propone derogarla (y sustituirla por otra ley) y Vox, superar leyes como esta, es decir, dejar de aplicarla.
+
+id = "memoria-ley-memoria-democratica"
+tema = "memoria"
+texto = "¿Qué debería hacerse con la actual Ley de Memoria Democrática?"
+contexto = "La ley regula, entre otras cuestiones, las exhumaciones, la reparación a las víctimas de la guerra y la dictadura y la retirada de símbolos. Los partidos defienden posturas distintas sobre su futuro."
+propuestas = ["pp-memoria-1", "vox-memoria-1", "psoe-memoria-1", "podemos-memoria-1", "pnv-memoria-1", "frente-amplio-memoria-1", "bildu-memoria-1", "bng-memoria-4"]
+
+[[respuestas]]
+id = "aplicar-sin-cambios"
+texto = "Conservar su contenido actual y completar su aplicación pendiente."
+
+[[respuestas]]
+id = "modificar-ampliar"
+texto = "Reformar su contenido para reconocer a más colectivos de víctimas y reforzar su tutela judicial."
+
+[[respuestas]]
+id = "derogar"
+texto = "Derogarla, de modo que deje de estar en vigor su regulación actual."

@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -723,12 +729,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -737,151 +744,259 @@
       ],
       "questions": [
         {
-          "id": "institucional-monarquia-republica",
+          "id": "institucional-cgpj-eleccion",
           "level": 20,
-          "prompt": "¿Qué debería hacerse respecto a la monarquía como forma de Estado?",
-          "context": "Las posturas van desde mantener la institución con su régimen actual hasta reformar su estatuto jurídico o someter la forma de Estado a consulta.",
+          "prompt": "¿Qué cambio, si alguno, debería hacerse en la forma de renovar el Consejo General del Poder Judicial (CGPJ), el órgano de gobierno de los jueces?",
+          "context": "El CGPJ tiene veinte vocales, de los que doce son de procedencia judicial. Su renovación requiere hoy un acuerdo en el Parlamento, y en ocasiones sus mandatos se han prorrogado más allá del plazo previsto.",
           "answers": [
             {
-              "id": "mantener",
-              "label": "Mantener la monarquía con su régimen jurídico actual, sin cambios",
+              "id": "jueces-eligen",
+              "label": "Los jueces y magistrados eligen directamente a los doce vocales judiciales, sin intervención del Parlamento.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-institucional-1",
-                    "programa:erc-institucional-2"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-institucional-3"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "reformar-estatuto",
-              "label": "Mantener la monarquía y reformar su estatuto: control de cuentas y límites a la inviolabilidad",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-institucional-2",
-                    "programa:erc-institucional-3"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-institucional-3"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "referendum",
-              "label": "Convocar un referéndum para elegir entre monarquía y república",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-institucional-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
                   "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-institucional-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-institucional-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-institucional-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-institucional-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-institucional-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-institucional-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "mayoria-absoluta",
+              "label": "El Parlamento sigue eligiéndolos, pero si no hay acuerdo en dos meses basta la mayoría absoluta.",
+              "positions": {
+                "pp": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-institucional-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-institucional-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-institucional-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-institucional-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-institucional-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-institucional-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            },
+            {
+              "id": "cese-sin-prorroga",
+              "label": "El Parlamento sigue eligiéndolos como hasta ahora, pero los vocales cesan al acabar su mandato, sin prórroga.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-institucional-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-institucional-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-institucional-7"
+                  ]
+                },
+                "podemos": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-institucional-6"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-institucional-2"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-institucional-7"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "institucional-monarquia-modelo",
+          "level": 50,
+          "prompt": "¿Qué debería pasar con la monarquía como forma de Jefatura del Estado?",
+          "context": "La Constitución establece la monarquía parlamentaria como forma política del Estado. Cambiar la forma de la Jefatura del Estado exigiría una reforma constitucional.",
+          "answers": [
+            {
+              "id": "mantener-monarquia",
+              "label": "Mantener la monarquía, con los ajustes que se consideren oportunos",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-institucional-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-institucional-1",
+                    "programa:podemos-institucional-2"
+                  ]
+                },
+                "erc": {
+                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:erc-institucional-1"
@@ -890,284 +1005,100 @@
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-institucional-10"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bildu-institucional-2"
+                  ]
                 },
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-institucional-3"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bng-institucional-2"
+                    "programa:bng-institucional-10"
                   ]
                 }
               }
-            }
-          ]
-        },
-        {
-          "id": "institucional-eleccion-cgpj",
-          "level": 50,
-          "prompt": "¿Quién debería elegir a los vocales del Consejo General del Poder Judicial (el órgano de gobierno de los jueces)?",
-          "context": "Hoy intervienen tanto el Parlamento como los jueces en el sistema de elección. Los partidos discrepan sobre quién debe tener el peso en esa elección.",
-          "answers": [
+            },
             {
-              "id": "jueces",
-              "label": "Los jueces y magistrados, que elegirían a los vocales de origen judicial",
+              "id": "republica",
+              "label": "Avanzar hacia una república, con un referéndum y una Jefatura del Estado elegida",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-institucional-1"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "psoe": {
-                  "effect": -1,
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-institucional-4"
-                  ]
+                  "sources": []
                 },
                 "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-institucional-1"
+                    "programa:frente-amplio-institucional-1"
                   ]
                 },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-institucional-1"
+                    "programa:podemos-institucional-1"
                   ]
                 },
                 "erc": {
                   "effect": 1,
-                  "confidence": "estimated",
+                  "confidence": "documented",
                   "sources": [
-                    "programa:erc-institucional-7"
+                    "programa:erc-institucional-1"
                   ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:junts-institucional-4"
+                    "programa:junts-institucional-10"
                   ]
                 },
                 "bildu": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bildu-institucional-2"
+                  ]
                 },
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-institucional-3"
+                  ]
                 },
                 "bng": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "sistema-actual",
-              "label": "Se mantendría el sistema actual, con intervención compartida del Parlamento y de los jueces",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "documented",
                   "sources": [
-                    "programa:pp-institucional-1"
+                    "programa:bng-institucional-10"
                   ]
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-institucional-4"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-institucional-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-institucional-1"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-institucional-7"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-institucional-4"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "parlamento",
-              "label": "El Parlamento, con más peso que en el sistema actual en la elección de los vocales",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-institucional-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-institucional-4"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-institucional-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-institucional-1"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-institucional-7"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-institucional-4"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "nuevo-organo",
-              "label": "Un nuevo órgano de gobierno judicial, con miembros elegidos democráticamente en vez del Consejo actual",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-institucional-1"
-                  ]
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-institucional-4"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-institucional-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-institucional-1"
-                  ]
-                },
-                "erc": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:erc-institucional-7"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-institucional-4"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
                 }
               }
             }
@@ -1404,96 +1335,110 @@
         "bng": "yes"
       }
     },
-    "programa:bng-institucional-2": {
+    "programa:bildu-institucional-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 28",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28",
-      "quote": "promoveremos e apoiaremos as mudanzas legais precisas que posibilitaren a convocatoria de referendos vinculantes en asuntos de interese, incluído o dereito de autodeterminación",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=28:~:text=promoveremos%20e%20apoiaremos%20as,o%20dereito%20de%20autodeterminaci%C3%B3n"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 22",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=22",
+      "quote": "despenalizar los artículos sobre las criticas a la corona y las instituciones del estado como los gobiernos o las fuerzas de seguridad",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=22:~:text=despenalizar%20los%20art%C3%ADculos%20sobre,las%20fuerzas%20de%20seguridad"
+    },
+    "programa:bng-institucional-10": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 30",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30",
+      "quote": "inxurias contra a Coroa, os Exércitos, as Forzas e Corpos de Seguranza, o Goberno e outras institucións do Estado",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=30:~:text=inxurias%20contra%20a%20Coroa%2C,outras%20instituci%C3%B3ns%20do%20Estado"
     },
     "programa:erc-institucional-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
-      "quote": "Donar suport a la convocatòria d’un referèndum sobre monarquia o república.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12:~:text=Donar%20suport%20a%20la,sobre%20monarquia%20o%20rep%C3%BAblica."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 8",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=8",
+      "quote": "Impulsar totes les iniciatives parlamentàries oportunes per fiscalitzar l’activitat del rei d’Espanya, la casa reial i la família reial i totes les iniciatives que puguin influir a l’hora de posar fi a aquesta institució",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=8:~:text=Impulsar%20totes%20les%20iniciatives,fi%20a%20aquesta%20instituci%C3%B3"
     },
-    "programa:erc-institucional-2": {
+    "programa:erc-institucional-6": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
-      "quote": "Aprovar una llei orgànica de fiscalització parlamentària i econòmica de la monarquia de les seves activitats i del compliment de les seves obligacions fiscals.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12:~:text=Aprovar%20una%20llei%20org%C3%A0nica,les%20seves%20obligacions%20fiscals."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 15",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=15",
+      "quote": "cal impulsar la reforma de la Llei Orgànica del Poder Judicial per fer possible la creació d’un Consell de Justícia de Catalunya, com a òrgan desconcentrat del CGPJ",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=15:~:text=cal%20impulsar%20la%20reforma,%C3%B2rgan%20desconcentrat%20del%20CGPJ"
     },
-    "programa:erc-institucional-3": {
+    "programa:frente-amplio-institucional-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 12",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12",
-      "quote": "Despenalitzar les injúries a la corona.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=12:~:text=Despenalitzar%20les%20inj%C3%BAries%20a%20la%20corona."
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 140",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=140",
+      "quote": "Nuestro horizonte es avanzar hacia una República Federal que nos permita al - canzar una democracia real en la que también elijamos la Jefatura del Estado.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=140:~:text=Nuestro%20horizonte%20es%20avanzar,la%20Jefatura%20del%20Estado."
     },
-    "programa:erc-institucional-7": {
+    "programa:frente-amplio-institucional-7": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 20",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=20",
-      "quote": "amb l’establiment d’un òrgan de govern dels jutges, que han de ser elegits democràticament, de manera paritària i amb criteris de mèrit i capacitat",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=20"
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 148",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=148",
+      "quote": "si en dos meses no hay acuerdo, las Cámaras podrán elegirlos en segunda votación por mayoría absoluta.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=148:~:text=si%20en%20dos%20meses,votaci%C3%B3n%20por%20mayor%C3%ADa%20absoluta."
     },
-    "programa:junts-institucional-4": {
+    "programa:junts-institucional-10": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 24",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24",
-      "quote": "Junts ja ha presentat una iniciativa per modificar la LOPJ de forma que es forci la renovació del CGPJ destituint els seus membres quan finalitzin el seu mandat.",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=24:~:text=Junts%20ja%20ha%20presentat,finalitzin%20el%20seu%20mandat."
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 15",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=15",
+      "quote": "Impedir que la Mesa del Congrés faci judicis preventius de constitucionalitat que bloquegin iniciatives abans del debat parlamentari en matèries com l’autodeterminació, l’amnistia o la monarquia.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=15"
+    },
+    "programa:junts-institucional-2": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 14",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=14",
+      "quote": "Modificar la LOPJ perquè els vocals del Consell General del Poder Judicial cessin efectivament quan finalitza el seu mandat, per impedir-ne la pròrroga indefinida i reduir l’ús partidista de l’òrgan.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=14"
     },
     "programa:pnv-institucional-3": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 13",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=13",
-      "quote": "entendemos que deberían ser eliminados en su totalidad, tanto respecto a cargos públicos como al resto de servidores públicos",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=13:~:text=entendemos%20que%20deber%C3%ADan%20ser,resto%20de%20servidores%20p%C3%BAblicos"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 27",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27",
+      "quote": "Favorecer la reforma del Código Penal en los delitos relacionados con la expresión de opiniones sobre la Corona, las instituciones y los símbolos del Estado, adecuando la legislación a los estándares europeos de libertad de expresión.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27:~:text=Favorecer%20la%20reforma%20del,de%20libertad%20de%20expresi%C3%B3n."
     },
-    "programa:pp-institucional-1": {
+    "programa:pnv-institucional-7": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 75",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=75",
-      "quote": "sean los jueces y magistrados los que elijan a los 12 vocales de procedencia judicial",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=75:~:text=sean%20los%20jueces%20y,vocales%20de%20procedencia%20judicial"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 39",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39",
+      "quote": "Impulsar la creación de un Consejo Vasco de Justicia, con capacidad para ejercer las funciones de gobierno del Poder Judicial en Euskadi que le atribuya el nuevo marco jurídico.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=39:~:text=Impulsar%20la%20creaci%C3%B3n%20de,el%20nuevo%20marco%20jur%C3%ADdico."
     },
-    "programa:psoe-institucional-4": {
+    "programa:podemos-institucional-1": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 248",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=248",
-      "quote": "seguiremos exigiendo la inmediata renovación del Consejo General del Poder Judicial con el sistema actual de doble legitimación en su elección",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=248:~:text=seguiremos%20exigiendo%20la%20inmediata,legitimaci%C3%B3n%20en%20su%20elecci%C3%B3n"
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 128",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=128",
+      "quote": "Impulsaremos la aprobación de una constitución republicana que incorpore los avances democráticos previstos en este capítulo.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=128:~:text=Impulsaremos%20la%20aprobaci%C3%B3n%20de%20una%20constituci%C3%B3n%20republicana%20que%20incorpore%20los%20avances%20democr%C3%A1ticos%20previstos%20en%20este%20cap%C3%ADtulo."
     },
-    "programa:sumar-institucional-1": {
+    "programa:podemos-institucional-2": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 129",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=129",
-      "quote": "La primera semana tras la constitución de las Cortes, nuestro grupo parlamentario propondrá a las presidencias del Congreso y del Senado que convoquen sin demora un pleno para activar el proceso de renovación del Consejo General del Poder Judicial.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=129:~:text=La%20primera%20semana%20tras,General%20del%20Poder%20Judicial."
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 128",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=128",
+      "quote": "Reformaremos el artí - culo 56.3 de la Constitución para eliminar la inviolabilidad del Rey",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=128:~:text=Reformaremos%20el%20art%C3%AD%20%2D,la%20inviolabilidad%20del%20Rey"
+    },
+    "programa:pp-institucional-3": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 27",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=27",
+      "quote": "Los jueces y magistrados de todas las categorías elegirán a los doce vocales judiciales del Consejo General del Poder Judicial.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=27:~:text=Los%20jueces%20y%20magistrados,General%20del%20Poder%20Judicial."
     },
     "programa:vox-institucional-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 127",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127",
-      "quote": "Aprobaremos una Ley Orgánica para modificar el sistema de elección de los vocales del Consejo General del Poder Judicial",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127:~:text=Aprobaremos%20una%20Ley%20Org%C3%A1nica,General%20del%20Poder%20Judicial"
-    },
-    "programa:vox-institucional-3": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 127",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127",
-      "quote": "Prohibiremos los indultos para delitos relacionados con la corrupción política, la forma política del Estado o la integridad territorial",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=127:~:text=Prohibiremos%20los%20indultos%20para,o%20la%20integridad%20territorial"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 55",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=55",
+      "quote": "los doce vocales de procedencia judicial del Consejo Ge - neral del Poder Judicial sean elegidos mediante voto personal, directo y secreto por y entre los propios jue - ces y magistrados",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=55:~:text=los%20doce%20vocales%20de,%2D%20ces%20y%20magistrados"
     }
   },
   "intro": {
-    "text": "Este tema trata de cómo responder a la corrupción, quién elige al órgano de gobierno de los jueces y qué hacer con la monarquía. En el Congreso, PP, Vox y Junts votaron por que el presidente dimitiera o se sometiera a una cuestión de confianza, y rechazaron crear una oficina anticorrupción y regular los lobbies, algo que apoyaron PSOE, Sumar, ERC, Bildu y BNG. En sus programas de 2023, PP y Vox proponen que los jueces elijan a los vocales de origen judicial y Sumar, dar más peso al Parlamento; ERC propone un referéndum entre monarquía y república.",
-    "summary": "Preguntas sobre responsabilidades políticas por corrupción, control de los lobbies, elección del Consejo General del Poder Judicial y monarquía."
+    "text": "Aquí se decide qué consecuencias políticas debe tener la corrupción para un Gobierno, cómo prevenirla, cómo se renueva el órgano de gobierno de los jueces y qué futuro tiene la monarquía. En el Congreso votaron que el presidente dimitiera o se sometiera a una cuestión de confianza PP, Vox y Junts, frente al rechazo del PSOE y la mayoría de los demás grupos. Esos tres votaron también contra crear una oficina anticorrupción y regular los lobbies. En su programa, PP y Vox proponen que los jueces elijan directamente a los doce vocales judiciales del CGPJ, y Frente Amplio y Podemos, avanzar hacia una república con un referéndum.",
+    "summary": "Preguntas sobre corrupción, control de los lobbies, renovación del CGPJ y monarquía, con lo que vota y propone cada partido."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "eb1814409be835d2"
+  "updated": "2026-11-22",
+  "hash": "7b84f17cedf40723"
 }

@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: PP y Junts plantean diplomacia, protección de la población civil y dos Estados sin medidas contra Israel; PSOE añade sanciones de la UE a quienes obstaculicen los dos Estados; Frente Amplio y ERC piden embargo de armas y suspender o denunciar el acuerdo UE-Israel; Podemos y Bildu proponen romper relaciones o aislar a Israel.
+
+id = "ue_exterior-israel-medidas"
+tema = "ue_exterior"
+texto = "¿Qué medidas debería adoptar España ante el conflicto entre Israel y Palestina?"
+contexto = "Los programas proponen desde la mediación diplomática hasta medidas de distinta intensidad en las relaciones con el Gobierno de Israel."
+propuestas = ["pp-ue_exterior-10", "junts-ue_exterior-3", "psoe-ue_exterior-1", "frente-amplio-ue_exterior-1", "frente-amplio-ue_exterior-2", "erc-ue_exterior-1", "podemos-ue_exterior-4", "bildu-ue_exterior-1"]
+
+[[respuestas]]
+id = "diplomacia"
+texto = "Impulsar la vía diplomática y la solución de dos Estados, sin adoptar medidas contra Israel."
+
+[[respuestas]]
+id = "sanciones-selectivas"
+texto = "Impulsar los dos Estados con sanciones de la UE a quienes obstaculicen esa solución."
+
+[[respuestas]]
+id = "embargo-suspension"
+texto = "Aprobar un embargo de armas a Israel y suspender el acuerdo de asociación UE-Israel."
+
+[[respuestas]]
+id = "ruptura"
+texto = "Romper las relaciones diplomáticas, culturales y comerciales con Israel."

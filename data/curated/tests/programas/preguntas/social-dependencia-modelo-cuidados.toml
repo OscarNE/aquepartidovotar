@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Las propuestas se dividen según la vía a la que dan más peso. Podemos (desprivatizar residencias hasta gestión 100 % pública) y BNG (fondos del SAAD a la red pública de cuidados) apuestan por la red pública. El PSOE destaca el servicio de ayuda a domicilio y el plan «A Tu Lado» para envejecer en casa. PP (el Estado cotiza por quien reduce jornada para cuidar), ERC (cotizaciones de cuidadores no profesionales), PNV (prestación digna a cuidadores), Vox (ayudas al cuidado en el hogar) y Podemos (prestación a cuidadores familiares según el grado) refuerzan el cuidado familiar.
+
+id = "social-dependencia-modelo-cuidados"
+tema = "social"
+texto = "En la atención a personas dependientes, ¿qué tipo de servicio o ayuda debería recibir más recursos públicos?"
+contexto = "La atención a la dependencia puede apoyarse en residencias y otros servicios fuera del hogar, en servicios en el domicilio o en ayudas a familiares que cuidan. Cada vía tiene costes y formas de gestión distintas."
+propuestas = ["podemos-social-2", "bng-social-2", "psoe-social-6", "psoe-social-9", "podemos-social-3", "pp-social-2", "erc-social-7", "pnv-social-2", "vox-social-1"]
+
+[[respuestas]]
+id = "red-publica"
+texto = "Residencias y servicios de la red pública, con los fondos de dependencia dirigidos a esa red"
+
+[[respuestas]]
+id = "ayuda-domicilio"
+texto = "Servicios en el domicilio, como la ayuda a domicilio y los planes para mayores que viven en casa"
+
+[[respuestas]]
+id = "cuidador-familiar"
+texto = "Prestaciones y cotizaciones a la Seguridad Social para los familiares que cuidan a la persona dependiente"

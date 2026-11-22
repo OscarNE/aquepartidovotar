@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -641,12 +647,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -655,216 +662,325 @@
       ],
       "questions": [
         {
-          "id": "lgtbi-menores-tratamientos",
+          "id": "lgtbi-cambio-registral-sexo",
           "level": 20,
-          "prompt": "¿Qué postura debería recoger la ley sobre el acceso de los menores de edad a tratamientos hormonales y cirugías de transición de género?",
-          "context": "Se debate cómo conciliar la protección de los menores ante decisiones de efectos duraderos con su autonomía y su acceso a la atención sanitaria. Esta pregunta se refiere solo a los tratamientos médicos, no al reconocimiento legal de la identidad.",
+          "prompt": "¿Cómo debería regularse el cambio de sexo en el Registro Civil?",
+          "context": "Actualmente la ley permite cambiar la mención registral del sexo por voluntad de la persona. Algunas opciones buscan más seguridad jurídica y otras más autonomía personal.",
           "answers": [
             {
-              "id": "prohibir",
-              "label": "Prohibir por ley estos tratamientos y cirugías a todos los menores de edad",
+              "id": "eliminar-autodeterminacion",
+              "label": "Eliminar la libre decisión de la persona y exigir otros criterios para cambiar el sexo registral.",
               "positions": {
                 "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-lgtbi-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-lgtbi-1"
+                    "programa:pp-lgtbi-1"
                   ]
                 },
-                "sumar": {
-                  "effect": -1,
+                "psoe": {
+                  "effect": -2,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-lgtbi-3",
-                    "programa:sumar-lgtbi-5"
+                    "programa:psoe-lgtbi-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-lgtbi-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-lgtbi-3"
                   ]
                 },
                 "erc": {
-                  "effect": -1,
+                  "effect": -2,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:erc-lgtbi-3",
-                    "programa:erc-lgtbi-4"
+                    "programa:erc-lgtbi-1"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
+                  "effect": -2,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-lgtbi-3"
+                    "programa:junts-lgtbi-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-lgtbi-2"
                   ]
                 },
                 "pnv": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-lgtbi-5"
+                  ]
                 },
                 "bng": {
-                  "effect": 0,
+                  "effect": -2,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bng-lgtbi-1"
+                  ]
                 }
               }
             },
             {
-              "id": "legislar-limites",
-              "label": "Regular el acceso a estos tratamientos con una ley nueva que fije condiciones y límites, sin prohibirlos ni garantizarlos",
+              "id": "mantener-ley",
+              "label": "Mantener la ley actual y aplicarla de forma efectiva en todo el territorio.",
               "positions": {
                 "pp": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-lgtbi-1",
-                    "programa:pp-lgtbi-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-lgtbi-1"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-lgtbi-1",
-                    "programa:sumar-lgtbi-5"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-lgtbi-4"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "acceso-sanidad-publica",
-              "label": "Garantizar a los menores el acceso a estos tratamientos dentro de la cartera común de la sanidad pública",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-lgtbi-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-lgtbi-1",
-                    "programa:vox-lgtbi-2"
+                    "programa:pp-lgtbi-1"
                   ]
                 },
-                "sumar": {
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-lgtbi-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-lgtbi-1"
+                  ]
+                },
+                "podemos": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-lgtbi-3"
+                    "programa:podemos-lgtbi-3"
                   ]
                 },
                 "erc": {
                   "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-lgtbi-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 1,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-lgtbi-3",
-                    "programa:erc-lgtbi-4"
+                    "programa:junts-lgtbi-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-lgtbi-2",
+                    "programa:bildu-lgtbi-5"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-lgtbi-4",
+                    "programa:pnv-lgtbi-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-lgtbi-1"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ampliar-no-binario",
+              "label": "Mantener la ley y ampliarla para reconocer también a las personas no binarias en los documentos.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-lgtbi-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-lgtbi-1"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-lgtbi-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-lgtbi-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-lgtbi-1"
                   ]
                 },
                 "junts": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-lgtbi-4"
+                  ]
                 },
                 "bildu": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:bildu-lgtbi-3"
+                    "programa:bildu-lgtbi-2"
                   ]
                 },
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:pnv-lgtbi-5"
+                  ]
                 },
                 "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-lgtbi-2"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ampliar-menores",
+              "label": "Ampliar la ley y quitar obstáculos para que los menores de 14 años puedan decidir su género.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-lgtbi-1"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-lgtbi-1"
+                  ]
+                },
+                "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-lgtbi-1"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-lgtbi-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-lgtbi-1"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-lgtbi-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-lgtbi-2"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-lgtbi-5"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-lgtbi-1"
+                  ]
                 }
               }
             }
           ]
         },
         {
-          "id": "lgtbi-deporte-femenino",
+          "id": "lgtbi-cupo-laboral-trans",
           "level": 50,
-          "prompt": "¿Qué criterio debería determinar quién puede competir en las categorías deportivas femeninas?",
-          "context": "Se debate cómo encajar la participación de las personas trans con las reglas de las competiciones deportivas.",
+          "prompt": "¿Qué medidas deberían adoptarse para el empleo de las personas trans?",
+          "context": "Hay quien defiende acciones positivas con reservas de plazas y quien prefiere medidas generales contra la discriminación.",
           "answers": [
             {
-              "id": "sexo-biologico",
-              "label": "El sexo biológico de cada deportista, también para las personas trans",
+              "id": "cupo-publico",
+              "label": "Reservar un cupo de plazas en el empleo público para personas trans.",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-lgtbi-4"
-                  ]
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "psoe": {
                   "effect": 0,
@@ -872,26 +988,26 @@
                   "sources": []
                 },
                 "vox": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-lgtbi-3"
-                  ]
+                  "sources": []
                 },
-                "sumar": {
-                  "effect": -1,
+                "frente-amplio": {
+                  "effect": 0,
                   "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-lgtbi-1",
-                    "programa:sumar-lgtbi-5"
+                    "programa:podemos-lgtbi-1"
                   ]
                 },
                 "erc": {
-                  "effect": -1,
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-lgtbi-5"
-                  ]
+                  "sources": []
                 },
                 "junts": {
                   "effect": 0,
@@ -911,48 +1027,49 @@
                 "bng": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:bng-lgtbi-5"
+                  ]
                 }
               }
             },
             {
-              "id": "inclusion-trans",
-              "label": "La inclusión de las personas trans, sin exigir el sexo biológico para competir",
+              "id": "medidas-inclusion-laboral",
+              "label": "Promover medidas de inclusión laboral y social sin cupos obligatorios.",
               "positions": {
                 "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-lgtbi-4"
-                  ]
-                },
-                "psoe": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
                 },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:vox-lgtbi-2",
-                    "programa:vox-lgtbi-3"
+                    "programa:psoe-lgtbi-3"
                   ]
                 },
-                "sumar": {
-                  "effect": 1,
+                "vox": {
+                  "effect": 0,
                   "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-lgtbi-1",
-                    "programa:sumar-lgtbi-5"
+                    "programa:podemos-lgtbi-1"
                   ]
                 },
                 "erc": {
-                  "effect": 1,
+                  "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-lgtbi-5"
-                  ]
+                  "sources": []
                 },
                 "junts": {
                   "effect": 0,
@@ -970,9 +1087,75 @@
                   "sources": []
                 },
                 "bng": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-lgtbi-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "antidiscriminacion-general",
+              "label": "Aplicar solo la lucha general contra la discriminación, igual para todos.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-lgtbi-3"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-lgtbi-3"
+                  ]
+                },
+                "vox": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-lgtbi-1"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-lgtbi-5"
+                  ]
                 }
               }
             }
@@ -1060,103 +1243,124 @@
         "bng": "yes"
       }
     },
-    "programa:bildu-lgtbi-3": {
+    "programa:bildu-lgtbi-2": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 10",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10",
-      "quote": "Defenderemos todos y cada uno de los avances y conquistas logradas para las personas LGTBIQ+, que amplían derechos y libertades.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=10:~:text=Defenderemos%20todos%20y%20cada,ampl%C3%ADan%20derechos%20y%20libertades."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 19",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19",
+      "quote": "no aceptaremos retrocesos en los derechos adquiridos, especialmente en la despatologización de las personas Trans.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19:~:text=no%20aceptaremos%20retrocesos%20en,de%20las%20personas%20Trans."
     },
-    "programa:erc-lgtbi-3": {
+    "programa:bildu-lgtbi-5": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 51",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51",
-      "quote": "Reconèixer legalment als menors trans de menys de dotze anys i proveir de mecanismes per rectificar-ne el sexe registral.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51:~:text=Recon%C3%A8ixer%20legalment%20als%20menors,rectificar%2Dne%20el%20sexe%20registral."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 19",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19",
+      "quote": "Desarrollar el contenido del artículo 50 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=19:~:text=Desarrollar%20el%20contenido%20del,de%20las%20personas%20trans"
     },
-    "programa:erc-lgtbi-4": {
+    "programa:bng-lgtbi-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 51",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51",
-      "quote": "Incloure a la cartera de serveis comuns del Sistema Nacional de Salud",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51:~:text=Incloure%20a%20la%20cartera,Sistema%20Nacional%20de%20Salud"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 29",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=29",
+      "quote": "Protección das persoas trans menores de 12 anos, respectando o seu dereito á autodeterminación de xénero.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=29:~:text=Protecci%C3%B3n%20das%20persoas%20trans%20menores%20de%2012%20anos%2C%20respectando%20o%20seu%20dereito%20%C3%A1%20autodeterminaci%C3%B3n%20de%20x%C3%A9nero."
     },
-    "programa:erc-lgtbi-5": {
+    "programa:bng-lgtbi-2": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 51",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51",
-      "quote": "Modificar la Llei 19/2007 contra la violència, el racisme, la xenofòbia i la intolerància en l’esport per tal d’incloure les persones trans",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=51"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 29",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=29",
+      "quote": "Recoñecemento das persoas non binarias.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=29:~:text=Reco%C3%B1ecemento%20das%20persoas%20non%20binarias."
+    },
+    "programa:bng-lgtbi-5": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 29",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=29",
+      "quote": "Promoción de medidas positivas para a inclusión laboral e social das persoas trans.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=29:~:text=Promoci%C3%B3n%20de%20medidas%20positivas,social%20das%20persoas%20trans."
+    },
+    "programa:erc-lgtbi-1": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 24",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24",
+      "quote": "Reconèixer legalment les identitats no-binàries. Adaptar la normativa relativa al Registre Civil, la documentació identificativa i els procediments administratius per garantir-ne el reconeixement sense requisits patologitzadors",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=24:~:text=Recon%C3%A8ixer%20legalment%20les%20identitats,reconeixement%20sense%20requisits%20patologitzadors"
+    },
+    "programa:frente-amplio-lgtbi-1": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 123",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=123",
+      "quote": "Desplegaremos de forma efectiva la Ley Trans, reconoceremos a las personas no binarias y protegeremos frente a la violencia intragénero.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=123:~:text=Desplegaremos%20de%20forma%20efectiva,a%20la%20violencia%20intrag%C3%A9nero."
+    },
+    "programa:junts-lgtbi-4": {
+      "type": "program",
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 36",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=36",
+      "quote": "Oposar-nos a qualsevol derogació o retallada de la Llei 4/2023 (trans i LGTBI) i de la Llei 15/2022 d’igualtat de tracte i no-discriminació",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=36:~:text=Oposar%2Dnos%20a%20qualsevol%20derogaci%C3%B3,de%20tracte%20i%20no%2Ddiscriminaci%C3%B3"
+    },
+    "programa:pnv-lgtbi-4": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 27",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27",
+      "quote": "Asegurar el desarrollo reglamentario del artículo 50 de la Ley 4/2023, garantizando procedimientos claros para adecuar la documentación expedida en España a la identidad de género de las personas extranjeras trans.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27:~:text=Asegurar%20el%20desarrollo%20reglamentario,las%20personas%20extranjeras%20trans."
+    },
+    "programa:pnv-lgtbi-5": {
+      "type": "program",
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 27",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27",
+      "quote": "Garantizar la aplicación efectiva de los derechos de las personas LGTBIQ+ y proteger los avances alcanzados frente a cualquier retroceso.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=27:~:text=Garantizar%20la%20aplicaci%C3%B3n%20efectiva,frente%20a%20cualquier%20retroceso."
+    },
+    "programa:podemos-lgtbi-1": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 52",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=52",
+      "quote": "Establecimiento de un cupo laboral trans en el empleo público para garantizar la inserción sociolaboral de las personas trans.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=52:~:text=Establecimiento%20de%20un%20cupo,de%20las%20personas%20trans."
+    },
+    "programa:podemos-lgtbi-3": {
+      "type": "program",
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 52",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=52",
+      "quote": "Eliminación de obstáculos para la libre determinación de género en las infancias trans menores de 14 años.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=52:~:text=Eliminaci%C3%B3n%20de%20obst%C3%A1culos%20para,menores%20de%2014%20a%C3%B1os."
     },
     "programa:pp-lgtbi-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 64",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=64",
-      "quote": "APROBAREMOS UNA NUEVA LEY QUE GARANTICE LOS DERECHOS DE LAS PERSONAS TRANSEXUALES, una ley que nacerá del diálogo con todos los sectores sociales y profesionales, buscando el consenso.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=64:~:text=APROBAREMOS%20UNA%20NUEVA%20LEY%20QUE%20GARANTICE%20LOS%20DERECHOS,los%20sectores%20sociales%20y%20profesionales%2C%20buscando%20el%20consenso."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 35",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35",
+      "quote": "Revisaremos las normas que hayan generado inseguridad jurídica en nombre de la igualdad, como la Ley Trans, y eliminaremos la libre autodeterminación registral del sexo",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35:~:text=Revisaremos%20las%20normas%20que,autodeterminaci%C3%B3n%20registral%20del%20sexo"
     },
-    "programa:pp-lgtbi-2": {
+    "programa:pp-lgtbi-3": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 42",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=42",
-      "quote": "rechazamos también la asunción de las posiciones más extremas ante la transexualidad: legislaremos con la máxima prudencia para conciliar la expresión de la identidad personal con el cuidado a las mujeres, a la infancia y a las familias.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=42:~:text=rechazamos%20tambi%C3%A9n%20la%20asunci%C3%B3n,y%20a%20las%20familias."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 35",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35",
+      "quote": "Combatiremos cualquier discriminación por razón de origen, sexo, edad, discapacidad, orientación sexual, religión o cualquier otra circunstancia personal.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=35:~:text=Combatiremos%20cualquier%20discriminaci%C3%B3n%20por,cualquier%20otra%20circunstancia%20personal."
     },
-    "programa:pp-lgtbi-4": {
+    "programa:psoe-lgtbi-1": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 109",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=109",
-      "quote": "Garantizaremos en las competiciones femeninas que el sexo biológico ordene las categorías deportivas",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=109:~:text=Garantizaremos%20en%20las%20competiciones,ordene%20las%20categor%C3%ADas%20deportivas"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 97",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=97",
+      "quote": "Garantizar que la Ley 4/2023 sea el suelo común de derechos de las personas LGTBI en toda España , de modo que ningún retroceso autonómico deje sin protección a nadie",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=97:~:text=Garantizar%20que%20la%20Ley,sin%20protecci%C3%B3n%20a%20nadie"
     },
-    "programa:sumar-lgtbi-1": {
+    "programa:psoe-lgtbi-3": {
       "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 114",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=114",
-      "quote": "Para Sumar, es una prioridad dar cumplimiento efectivo a las disposiciones contenidas en la Ley 4/2023 para la Igualdad Real y Efectiva de las Personas Trans",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=114:~:text=Para%20Sumar%2C%20es%20una,de%20las%20Personas%20Trans"
-    },
-    "programa:sumar-lgtbi-3": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 115",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=115",
-      "quote": "Debemos conseguir la completa erradicación de las mal llamadas «terapias de conversión»",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=115"
-    },
-    "programa:sumar-lgtbi-5": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 116",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=116",
-      "quote": "Defender el principio de autodeterminación y libre desarrollo de la personalidad y autonomía corporal de las personas trans, intersex y no binarias.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=116:~:text=Defender%20el%20principio%20de,intersex%20y%20no%20binarias."
-    },
-    "programa:vox-lgtbi-1": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 11",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11",
-      "quote": "Garantizaremos la imposibilidad de los tratamientos hormonales y la cirugía de «cambio de sexo» en los",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11"
-    },
-    "programa:vox-lgtbi-2": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 173",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=173",
-      "quote": "Derogaremos la ley Trans, Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=173:~:text=Derogaremos%20la%20ley%20Trans%2C,de%20las%20personas%20trans"
-    },
-    "programa:vox-lgtbi-3": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 11",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11",
-      "quote": "se vigilará que no se discrimine a ninguna mujer ante hombres que se autoperciban mujeres",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=11:~:text=se%20vigilar%C3%A1%20que%20no,que%20se%20autoperciban%20mujeres"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 97",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=97",
+      "quote": "Impulsar la inclusión social y laboral de las personas trans , garantizando el acceso y la continuidad de los tratamientos hormonales.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=97:~:text=Impulsar%20la%20inclusi%C3%B3n%20social,de%20los%20tratamientos%20hormonales."
     }
   },
   "intro": {
-    "text": "Este tema trata de qué hacer ante las llamadas terapias de conversión, cómo regular el acceso de los menores a tratamientos de transición de género y qué criterio decide quién compite en las categorías deportivas femeninas. En el Congreso, PSOE, Sumar, Podemos, ERC, Junts, Bildu y BNG votaron por castigar esas terapias en el Código Penal y aprobar además una estrategia estatal, y Vox, en contra de crear cualquier medida específica. En sus programas de 2023, Vox propone prohibir por ley esos tratamientos a todos los menores, y el PP, que en las categorías femeninas se compita según el sexo biológico.",
-    "summary": "Terapias de conversión, tratamientos de transición en menores y deporte femenino: qué han votado y qué proponen los partidos."
+    "text": "Se decide qué hacer ante las terapias de conversión, cómo regular el cambio de sexo en el Registro Civil y qué medidas aplicar al empleo de las personas trans. En el Congreso, PSOE, Sumar, ERC, Junts y Bildu, entre otros, votaron por castigarlas en el Código Penal y aprobar además una estrategia estatal de apoyo a las víctimas, mientras Vox votó por no crear medidas específicas. En su programa, PP propone eliminar la libre decisión de la persona para cambiar el sexo registral, PSOE y PNV mantener la ley actual, y Podemos, ERC y BNG ampliarla a las personas no binarias.",
+    "summary": "Terapias de conversión, cambio de sexo registral y empleo de personas trans: votaciones y propuestas de los partidos sobre derechos LGTBI."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "e3dbbd7ec8e89cc2"
+  "updated": "2026-11-22",
+  "hash": "73062f449d83ee81"
 }

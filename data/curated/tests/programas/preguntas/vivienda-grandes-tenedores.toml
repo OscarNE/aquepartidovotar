@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Frente Amplio y Podemos proponen expropiar o expropiar el uso de viviendas de grandes tenedores. Podemos, Bildu y Junts plantean prohibir o limitar compras por fondos o con fines no residenciales (Junts hasta 2028). PSOE, ERC y Vox proponen gravar o limitar fiscalmente a grandes propietarios y fondos. El PP propone construir más, con suelo y licencias ágiles, y no incluye medidas específicas contra ellos.
+
+id = "vivienda-grandes-tenedores"
+tema = "vivienda"
+texto = "¿Qué medida principal debería aplicarse a los fondos de inversión y las empresas que poseen muchas viviendas?"
+contexto = "Los grandes tenedores son fondos, sociedades y particulares con muchos inmuebles. Hay quien cree que su peso influye en los precios y quien cree que limitar su actividad puede reducir la inversión y la oferta. Cada respuesta describe una medida principal distinta."
+propuestas = ["frente-amplio-vivienda-2", "podemos-vivienda-4", "podemos-vivienda-3", "bildu-vivienda-4", "junts-vivienda-4", "psoe-vivienda-4", "erc-vivienda-7", "vox-vivienda-8", "pp-vivienda-1"]
+
+[[respuestas]]
+id = "expropiar"
+texto = "Expropiar, total o de uso, las viviendas que superen un número determinado."
+
+[[respuestas]]
+id = "prohibir-compra"
+texto = "Prohibir o limitar que compren más viviendas con fines distintos a residir."
+
+[[respuestas]]
+id = "fiscalidad"
+texto = "Permitirles operar, pero con una fiscalidad más exigente que la del resto."
+
+[[respuestas]]
+id = "sin-medidas"
+texto = "No aplicarles medidas específicas y actuar solo aumentando la construcción."

@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 2 vez/veces tras la revisión.
+# Por qué: Podemos propone comprar la mayoría de Repsol y crear una banca pública, y Frente Amplio crea un banco postal estatal y convierte la SEPI en agencia industrial pública. El PSOE se compromete a mantener la participación estatal en sectores estratégicos. El PP plantea vender las participaciones empresariales públicas no estratégicas.
+
+id = "economia-sector-publico-empresas"
+tema = "economia"
+texto = "¿Qué papel debe tener el Estado como propietario de empresas y bancos?"
+contexto = "El Estado puede tener participaciones en empresas y entidades financieras, o limitarse a regular los mercados. Los programas difieren en si esa presencia pública debe aumentar, mantenerse o reducirse."
+propuestas = ["podemos-economia-2", "podemos-economia-3", "frente-amplio-economia-8", "frente-amplio-economia-12", "psoe-economia-10", "pp-economia-4"]
+
+[[respuestas]]
+id = "ampliar-publico"
+texto = "Ampliar la presencia pública: crear banca estatal y más empresas públicas, y comprar participaciones en empresas privadas."
+
+[[respuestas]]
+id = "mantener-estrategico"
+texto = "Mantener la presencia pública en los sectores estratégicos: conservar las participaciones que el Estado tiene en ellos."
+
+[[respuestas]]
+id = "reducir-publico"
+texto = "Reducir la presencia pública: vender las participaciones empresariales del Estado que no sean estratégicas."

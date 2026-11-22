@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: Podemos plantea paridad del 50 % en todos los niveles; Frente Amplio y BNG reformar la ley para permitir más mujeres consecutivas; PSOE reforzar el seguimiento de la ley vigente.
+
+id = "igualdad-paridad-listas"
+tema = "igualdad"
+texto = "¿Cómo debería garantizarse la presencia de mujeres en listas electorales y cargos públicos?"
+contexto = "La ley de paridad actual exige representación equilibrada; se debate cuánto reforzarla o flexibilizarla."
+propuestas = ["podemos-igualdad-7", "frente-amplio-igualdad-4", "bng-igualdad-4", "psoe-igualdad-9"]
+
+[[respuestas]]
+id = "paridad-total"
+texto = "Garantizar por ley que las mujeres ocupen la mitad de los puestos en todos los niveles del Estado."
+
+[[respuestas]]
+id = "cremallera-minimo"
+texto = "Mantener la lista cremallera como mínimo, permitiendo más mujeres seguidas en puestos elegibles."
+
+[[respuestas]]
+id = "seguimiento"
+texto = "Mantener la ley actual y reforzar su seguimiento con informes públicos."

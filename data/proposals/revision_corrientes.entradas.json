@@ -69,6 +69,100 @@
    "texto": "¿Qué debería hacerse respecto a la monarquía como forma de Estado?"
   }
  },
+ "programas/ait/lgtbi-cupo-laboral-trans": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "La declaración no trata cupos ni empleo público de personas trans; solo condena opresiones en general.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Anarcho-syndicalism recognizes only economic differences, whether regional or national, that produce hierarchies, privileges and every kind of oppressions (because of race, sex and any false or real difference), and in the spirit of solidarity claims the right to self-determination for all economic groups.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Solo reconoce diferencias económicas; reservar plazas por identidad de género se aleja de esa idea.",
+     "valor": -1
+    },
+    "respuesta": "cupo-publico"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No se pronuncia sobre medidas de inclusión laboral concretas para personas trans.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Anarcho-syndicalism recognizes only economic differences, whether regional or national, that produce hierarchies, privileges and every kind of oppressions (because of race, sex and any false or real difference), and in the spirit of solidarity claims the right to self-determination for all economic groups.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Trata la discriminación por sexo u otras diferencias, pero no se pronuncia sobre medidas de inclusión concretas; resultado neutro.",
+     "valor": 0
+    },
+    "respuesta": "medidas-inclusion-laboral"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "Anarcho-syndicalism recognizes only economic differences, whether regional or national, that produce hierarchies, privileges and every kind of oppressions (because of race, sex and any false or real difference)",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Rechaza opresiones por sexo o cualquier diferencia; la igualdad general es compatible, aunque no trata el empleo trans ni la vía legal.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "Anarcho-syndicalism recognizes only economic differences, whether regional or national, that produce hierarchies, privileges and every kind of oppressions (because of race, sex and any false or real difference), and in the spirit of solidarity claims the right to self-determination for all economic groups.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Rechaza las opresiones por sexo u otras diferencias y no reconoce otras diferencias que las económicas; la igualdad general es compatible.",
+     "valor": 1
+    },
+    "respuesta": "antidiscriminacion-general"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Hay quien defiende acciones positivas con reservas de plazas y quien prefiere medidas generales contra la discriminación.",
+   "respuestas": [
+    {
+     "id": "cupo-publico",
+     "texto": "Reservar un cupo de plazas en el empleo público para personas trans."
+    },
+    {
+     "id": "medidas-inclusion-laboral",
+     "texto": "Promover medidas de inclusión laboral y social sin cupos obligatorios."
+    },
+    {
+     "id": "antidiscriminacion-general",
+     "texto": "Aplicar solo la lucha general contra la discriminación, igual para todos."
+    }
+   ],
+   "texto": "¿Qué medidas deberían adoptarse para el empleo de las personas trans?"
+  }
+ },
  "programas/ait/medio_ambiente-politica-climatica": {
   "casillas": [
    {
@@ -113,6 +207,104 @@
     }
    ],
    "texto": "¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?"
+  }
+ },
+ "programas/ait/rural-grandes-propietarios-tierra": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Se opone al monopolio en general, pero no trata la compra de tierras ni su limitación legal; sería deducción.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Anarcho-syndicalism is the staunch enemy of all social and economic monopoly, and aims at its abolition by the establishment of economic communities and administrative organs run by the workers in the field and factories",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Combate el monopolio económico y la concentración de propiedad; la limitación legal de compras encaja en parte, aunque la declaración rechaza la vía estatal.",
+     "valor": 1
+    },
+    "respuesta": "limitar-compras"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "La declaración habla de toma de la tierra por los trabajadores, no de bancos públicos de tierras ni acceso de jóvenes agricultores.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "to take possession of the land and the factories and enable themselves to administer them jointly",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Busca que los trabajadores accedan a la tierra, pero mediante un banco público, es decir, una función estatal; neutro.",
+     "valor": 0
+    },
+    "respuesta": "banco-publico"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No trata incentivos fiscales ni cesión de fincas a jóvenes agricultores.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "to take possession of the land and the factories and enable themselves to administer them jointly",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Facilita el acceso a la tierra de jóvenes agricultores, pero mediante ventajas fiscales estatales; resultado neutro.",
+     "valor": 0
+    },
+    "respuesta": "incentivo-fiscal"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas proponen instrumentos distintos para la tierra agraria: limitar ciertas compras, condicionar las ayudas europeas, crear bancos públicos de tierras o incentivar fiscalmente la cesión a jóvenes agricultores. Se pide elegir el que se considere prioritario.",
+   "respuestas": [
+    {
+     "id": "limitar-compras",
+     "texto": "Limitar por ley la compra de tierras de cultivo por fondos de inversión y grandes empresas."
+    },
+    {
+     "id": "condicionar-ayudas",
+     "texto": "Dejar esas compras libres, pero excluir a esos compradores de las ayudas agrarias europeas."
+    },
+    {
+     "id": "banco-publico",
+     "texto": "Crear un banco público de tierras que facilite a jóvenes y nuevos agricultores el acceso a fincas."
+    },
+    {
+     "id": "incentivo-fiscal",
+     "texto": "Dar ventajas fiscales a quien venda o arriende fincas rústicas a jóvenes agricultores o profesionales."
+    }
+   ],
+   "texto": "¿Qué instrumento debería priorizar la política pública en relación con la propiedad y el uso de la tierra agraria?"
   }
  },
  "programas/ait/territorial-autodeterminacion": {
@@ -389,6 +581,104 @@
    "texto": "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?"
   }
  },
+ "programas/eca/medio_ambiente-ritmo-climatico": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Habla de proteger el planeta con medidas científicas, pero no de plazos ni exigencia de objetivos.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "we will strive towards a socialist world that prioritizes scientific and well-founded measures to safeguard the planet for coming generations",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Prioriza medidas científicas para proteger el planeta; no fija plazos, así que encaja solo en parte.",
+     "valor": 1
+    },
+    "respuesta": "adelantar"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No trata los plazos de descarbonización; rechaza el capitalismo verde, sin pronunciarse sobre el ritmo.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "We oppose the capitalist exploitation of the planet and its resources, as it creates climate change, dangerous pollution and acts on extreme weather, which threaten the lives of the working people.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Se opone al daño climático del capitalismo; alargar plazos se aleja de proteger el planeta.",
+     "valor": -1
+    },
+    "respuesta": "ralentizar"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Rechaza la Transición Verde de la UE como herramienta del capital, pero propone proteger el planeta; no trata suprimir obligaciones.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "prioritizes scientific and well-founded measures to safeguard the planet for coming generations",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Busca proteger el planeta para futuras generaciones; suprimir las obligaciones climáticas es contrario a ello.",
+     "valor": -2
+    },
+    "respuesta": "suprimir"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Objetivos más exigentes reducen antes las emisiones, pero pueden suponer costes para industria, campo y familias; objetivos más flexibles alivian esos costes.",
+   "respuestas": [
+    {
+     "id": "adelantar",
+     "texto": "Fijar objetivos más exigentes y adelantar los plazos de reducción de emisiones"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener los objetivos climáticos europeos vigentes sin rebajarlos"
+    },
+    {
+     "id": "ralentizar",
+     "texto": "Revisar los plazos de descarbonización y alargarlos donde convenga"
+    },
+    {
+     "id": "suprimir",
+     "texto": "Suprimir las obligaciones climáticas de origen europeo y nacional"
+    }
+   ],
+   "texto": "¿Qué ritmo deberían seguir las políticas contra el cambio climático?"
+  }
+ },
  "programas/eca/territorial-autodeterminacion": {
   "casillas": [
    {
@@ -557,6 +847,80 @@
    "texto": "¿Qué debería hacerse con la actual ley de eutanasia?"
   }
  },
+ "programas/egp/social-ingreso-minimo-acceso": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "social and material support, sufficient to lead a dignified life and to fully participate in society",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "El apoyo social y material se plantea 'donde sea necesario', lo que no respalda ni excluye claramente una renta sin condición de renta.",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No trata una renta universal ni su condición de renta; solo apoyo material general 'donde sea necesario'.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "universal"
+   },
+   {
+    "a": {
+     "cita": "social and material support, sufficient to lead a dignified life and to fully participate in society",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Apoyo material compatible, pero sin mejorar la suficiencia que exige el texto.",
+     "valor": 1
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Habla de apoyo material general, no de requisitos, cuantías ni gestión del Ingreso Mínimo Vital.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "mantener-agilizar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "El Ingreso Mínimo Vital es una prestación estatal para hogares con ingresos bajos. Las propuestas de los partidos difieren en quién puede recibirlo y con qué requisitos.",
+   "respuestas": [
+    {
+     "id": "universal",
+     "texto": "Convertirlo en una renta para toda la población, sin condición de nivel de renta"
+    },
+    {
+     "id": "ampliar-cobertura",
+     "texto": "Mantener la condición de renta, con mayor cuantía y requisitos más flexibles para llegar a más hogares"
+    },
+    {
+     "id": "mantener-agilizar",
+     "texto": "Mantener requisitos y cuantías actuales, con una concesión más ágil y automática"
+    },
+    {
+     "id": "vinculo-espana",
+     "texto": "Mantener la condición de renta, y limitar el acceso según la nacionalidad o el arraigo en España"
+    }
+   ],
+   "texto": "¿Qué criterios de acceso debería tener el Ingreso Mínimo Vital, la ayuda estatal para hogares con pocos recursos?"
+  }
+ },
  "programas/egp/ue_exterior-ayuda-militar-ucrania": {
   "casillas": [
    {
@@ -649,6 +1013,150 @@
     }
    ],
    "texto": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?"
+  }
+ },
+ "programas/egp/ue_exterior-ucrania-apoyo": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No trata el apoyo militar a un país ni sanciones; solo admite intervención militar como último recurso con mandato de la ONU.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Greens want to see less military intervention and the implementation of the concept of a civil foreign and security policy.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Pide menos intervención militar y una política civil de seguridad; mantener apoyo militar va en sentido contrario, aunque no se nombra Ucrania.",
+     "valor": -1
+    },
+    "respuesta": "apoyo-militar-sanciones"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "No lasting solution to any conflict between individuals, social groups or States can be imposed by force.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Rechaza imponer soluciones por la fuerza, favoreciendo la negociación; la ayuda a Ucrania no se menciona.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "no lasting solution to any conflict between individuals, social groups or States can be imposed by force.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Sitúa la solución de los conflictos fuera de la imposición por la fuerza, a favor de la negociación; la ayuda no se precisa.",
+     "valor": 1
+    },
+    "respuesta": "ayuda-con-diplomacia"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "Greens want to see less military intervention and the implementation of the concept of a civil foreign and security policy.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Prioriza política civil y menos intervención militar, afín a mediación; no menciona Ucrania ni el envío de armas.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "This requires the development of powerful tools for conflict prevention and civil conflict management.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Propone prevención y gestión civil de conflictos, mediación y menos armas, lo que coincide con el texto.",
+     "valor": 2
+    },
+    "respuesta": "alto-fuego-sin-armas"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España participa en la respuesta internacional a la guerra en Ucrania. Los programas difieren en el tipo de ayuda que debe darse y en el papel que debe tener la negociación.",
+   "respuestas": [
+    {
+     "id": "apoyo-militar-sanciones",
+     "texto": "Mantener el apoyo militar, económico y político a Ucrania y las sanciones a Rusia."
+    },
+    {
+     "id": "ayuda-con-diplomacia",
+     "texto": "Mantener la ayuda a Ucrania, sobre todo la europea, y dar a la negociación un papel central."
+    },
+    {
+     "id": "alto-fuego-sin-armas",
+     "texto": "Impulsar un alto el fuego y una mediación internacional, y dejar de enviar armas."
+    }
+   ],
+   "texto": "¿Qué posición debería adoptar España ante la guerra de Ucrania?"
+  }
+ },
+ "programas/ela/defensa-otan-permanencia": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No aborda la permanencia en la OTAN ni una defensa europea integrada; solo pide independencia de EEUU y alternativas.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "European countries must ensure their security independence from the United States",
+     "nivel": "explicita",
+     "pagina": 3,
+     "razon": "Pide independencia de seguridad respecto de EEUU y alternativas europeas; compatible en parte, sin pedir salir de la OTAN.",
+     "valor": 1
+    },
+    "respuesta": "complementar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España es miembro de la OTAN, lo que implica compromisos con los aliados y la presencia de tropas y bases de Estados Unidos en territorio español. Los partidos difieren en si debe seguir en la alianza y en qué papel ha de tener la defensa europea.",
+   "respuestas": [
+    {
+     "id": "reforzar",
+     "texto": "Seguir en la OTAN y reforzar los contingentes españoles cuando sea necesario."
+    },
+    {
+     "id": "complementar",
+     "texto": "Seguir en la OTAN y avanzar hacia una defensa europea más integrada que la complemente."
+    },
+    {
+     "id": "autonomia-ue",
+     "texto": "Dar prioridad a una defensa y una estrategia de seguridad propias de la UE, con autonomía respecto de la OTAN."
+    },
+    {
+     "id": "salir",
+     "texto": "Salir de la OTAN y poner fin a la presencia militar estadounidense en España."
+    }
+   ],
+   "texto": "¿Qué relación debería tener España con la OTAN?"
   }
  },
  "programas/ela/inmigracion-control-fronteras": {
@@ -745,6 +1253,226 @@
     }
    ],
    "texto": "¿Qué debería hacer España con sus objetivos legales de reducción de emisiones?"
+  }
+ },
+ "programas/ela/ue_exterior-ucrania-apoyo": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "We aspire to build a Europe that applies international law fully and consistently, and actively promotes just peace and diplomacy.",
+     "nivel": "explicita",
+     "pagina": 3,
+     "razon": "Promueve paz justa y diplomacia, afín a la mediación; no menciona alto el fuego ni dejar de enviar armas.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "We aspire to build a Europe that applies international law fully and consistently, and actively promotes just peace and diplomacy.",
+     "nivel": "explicita",
+     "pagina": 3,
+     "razon": "Coincide con promover la paz justa y la diplomacia, y con rechazar la escalada militar.",
+     "valor": 2
+    },
+    "respuesta": "alto-fuego-sin-armas"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España participa en la respuesta internacional a la guerra en Ucrania. Los programas difieren en el tipo de ayuda que debe darse y en el papel que debe tener la negociación.",
+   "respuestas": [
+    {
+     "id": "apoyo-militar-sanciones",
+     "texto": "Mantener el apoyo militar, económico y político a Ucrania y las sanciones a Rusia."
+    },
+    {
+     "id": "ayuda-con-diplomacia",
+     "texto": "Mantener la ayuda a Ucrania, sobre todo la europea, y dar a la negociación un papel central."
+    },
+    {
+     "id": "alto-fuego-sin-armas",
+     "texto": "Impulsar un alto el fuego y una mediación internacional, y dejar de enviar armas."
+    }
+   ],
+   "texto": "¿Qué posición debería adoptar España ante la guerra de Ucrania?"
+  }
+ },
+ "programas/gg/economia-intervencion-precios": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "La declaración no trata instrumentos ante precios esenciales; su impuesto a energía no renovable es ambiental, no sobre precios de bienes esenciales.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Promovemos la aplicación de impuestos a la energía no renovable",
+     "nivel": "explicita",
+     "pagina": 11,
+     "razon": "La declaración promueve impuestos a la energía no renovable; rebajar impuestos sobre productos energéticos se aleja de eso.",
+     "valor": -1
+    },
+    "respuesta": "bajar-impuestos"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los precios de bienes esenciales como la energía, los combustibles o los alimentos básicos son objeto de debate cuando suben. Las propuestas van desde fijar límites a precios o márgenes hasta vigilar la competencia o cambiar los impuestos.",
+   "respuestas": [
+    {
+     "id": "limites-permanentes",
+     "texto": "Fijar de forma permanente precios máximos o límites a los márgenes en sectores esenciales."
+    },
+    {
+     "id": "limites-temporales",
+     "texto": "Fijar límites a los precios solo de forma temporal, durante situaciones de emergencia."
+    },
+    {
+     "id": "reforzar-competencia",
+     "texto": "No fijar precios; reforzar la CNMC para investigar mercados y sancionar abusos de posición dominante."
+    },
+    {
+     "id": "bajar-impuestos",
+     "texto": "No fijar precios; rebajar impuestos como el IVA sobre los productos esenciales."
+    }
+   ],
+   "texto": "¿Qué instrumentos debe usar el Estado ante los precios de los bienes y servicios esenciales?"
+  }
+ },
+ "programas/gg/medio_ambiente-ritmo-climatico": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "una transición rápida",
+     "nivel": "explicita",
+     "pagina": 10,
+     "razon": "Mantener objetivos es compatible en parte, pero la declaración pide una transición rápida, más ambiciosa.",
+     "valor": 1
+    },
+    "arbitro": {
+     "cita": "una transición rápida",
+     "nivel": "explicita",
+     "pagina": 10,
+     "razon": "Mantener objetivos vigentes va en la dirección de la transición, pero la declaración pide rapidez y el límite de 1,5 grados.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "limitar el aumento de la temperatura global a no más de 1.5 grados",
+     "nivel": "explicita",
+     "pagina": 10,
+     "razon": "Mantener objetivos sin reforzarlos no basta para el límite de 1,5 grados ni la transición rápida que propone.",
+     "valor": -1
+    },
+    "respuesta": "mantener"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Objetivos más exigentes reducen antes las emisiones, pero pueden suponer costes para industria, campo y familias; objetivos más flexibles alivian esos costes.",
+   "respuestas": [
+    {
+     "id": "adelantar",
+     "texto": "Fijar objetivos más exigentes y adelantar los plazos de reducción de emisiones"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener los objetivos climáticos europeos vigentes sin rebajarlos"
+    },
+    {
+     "id": "ralentizar",
+     "texto": "Revisar los plazos de descarbonización y alargarlos donde convenga"
+    },
+    {
+     "id": "suprimir",
+     "texto": "Suprimir las obligaciones climáticas de origen europeo y nacional"
+    }
+   ],
+   "texto": "¿Qué ritmo deberían seguir las políticas contra el cambio climático?"
+  }
+ },
+ "programas/gg/rural-grandes-propietarios-tierra": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Solo habla genéricamente de revisar propiedad y uso exclusivos de recursos; no trata instrumentos sobre tierra agraria.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Revisaremos la relación entre la propiedad exclusiva y el uso exclusivo de",
+     "nivel": "explicita",
+     "pagina": 10,
+     "razon": "El texto pide revisar la propiedad de la tierra, pero esta opción deja libres las compras y solo actúa sobre las ayudas.",
+     "valor": 0
+    },
+    "respuesta": "condicionar-ayudas"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No menciona ventajas fiscales ni jóvenes agricultores en relación con la tierra; sería deducción.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Revisaremos la relación entre la propiedad exclusiva y el uso exclusivo de",
+     "nivel": "explicita",
+     "pagina": 10,
+     "razon": "El texto busca ampliar el acceso a la tierra. Las ventajas fiscales a la cesión a jóvenes lo favorecen, aunque por una vía distinta.",
+     "valor": 1
+    },
+    "respuesta": "incentivo-fiscal"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas proponen instrumentos distintos para la tierra agraria: limitar ciertas compras, condicionar las ayudas europeas, crear bancos públicos de tierras o incentivar fiscalmente la cesión a jóvenes agricultores. Se pide elegir el que se considere prioritario.",
+   "respuestas": [
+    {
+     "id": "limitar-compras",
+     "texto": "Limitar por ley la compra de tierras de cultivo por fondos de inversión y grandes empresas."
+    },
+    {
+     "id": "condicionar-ayudas",
+     "texto": "Dejar esas compras libres, pero excluir a esos compradores de las ayudas agrarias europeas."
+    },
+    {
+     "id": "banco-publico",
+     "texto": "Crear un banco público de tierras que facilite a jóvenes y nuevos agricultores el acceso a fincas."
+    },
+    {
+     "id": "incentivo-fiscal",
+     "texto": "Dar ventajas fiscales a quien venda o arriende fincas rústicas a jóvenes agricultores o profesionales."
+    }
+   ],
+   "texto": "¿Qué instrumento debería priorizar la política pública en relación con la propiedad y el uso de la tierra agraria?"
   }
  },
  "programas/gg/trabajo-despido-reforma": {
@@ -869,6 +1597,122 @@
     }
    ],
    "texto": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?"
+  }
+ },
+ "programas/ialp/educacion-competencias-curriculo": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "Stressing the importance of decentralization, local decision-making, and the right of communities to self-govern",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Mantiene cierta descentralización pero con prueba común; compatible solo en parte con la descentralización defendida.",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "La declaración defende la descentralización en general y educación libre de control estatal, pero no trata el reparto de competencias educativas ni la prueba común.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "mantener-reparto"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Hoy las comunidades autónomas gestionan la educación. Unificar criterios da igualdad entre territorios; descentralizar permite adaptarlos a cada realidad.",
+   "respuestas": [
+    {
+     "id": "unificar-estado",
+     "texto": "El Estado, con currículo, evaluaciones y prueba de acceso a la universidad comunes."
+    },
+    {
+     "id": "mantener-reparto",
+     "texto": "El reparto actual, con una prueba de acceso común pero con competencias autonómicas."
+    },
+    {
+     "id": "mas-competencias",
+     "texto": "Las comunidades, con más competencias propias, como leyes educativas y distrito universitario propios."
+    }
+   ],
+   "texto": "¿Quién debe tener la última palabra sobre el currículo, las evaluaciones y el acceso a la universidad?"
+  }
+ },
+ "programas/icr/lgtbi-cupo-laboral-trans": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No se mencionan cupos ni empleo de personas trans; el rechazo a la política identitaria es general y no basta para deducirlo.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "we utterly reject identity politics, which, under the guise of defending the rights of a particular group, plays a reactionary and divisive role",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Rechaza la política identitaria de defensa de un grupo concreto; un cupo para personas trans encaja en esa crítica, aunque el texto no menciona cupos.",
+     "valor": -1
+    },
+    "respuesta": "cupo-publico"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Se opone a la discriminación de personas trans, pero no trata medidas de inclusión laboral concretas.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "we are opposed to oppression and discrimination of any sort, whether it be directed against women, people of colour, gay people, transgender people",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Se opone a la discriminación contra personas trans; las medidas de inclusión sin cupos son compatibles, aunque no se detallan.",
+     "valor": 1
+    },
+    "respuesta": "medidas-inclusion-laboral"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Hay quien defiende acciones positivas con reservas de plazas y quien prefiere medidas generales contra la discriminación.",
+   "respuestas": [
+    {
+     "id": "cupo-publico",
+     "texto": "Reservar un cupo de plazas en el empleo público para personas trans."
+    },
+    {
+     "id": "medidas-inclusion-laboral",
+     "texto": "Promover medidas de inclusión laboral y social sin cupos obligatorios."
+    },
+    {
+     "id": "antidiscriminacion-general",
+     "texto": "Aplicar solo la lucha general contra la discriminación, igual para todos."
+    }
+   ],
+   "texto": "¿Qué medidas deberían adoptarse para el empleo de las personas trans?"
   }
  },
  "programas/icr/sanidad-cartera-copagos": {
@@ -1161,6 +2005,56 @@
    "texto": "¿Qué tipo de apoyo debería prestar España a Ucrania en la guerra con Rusia?"
   }
  },
+ "programas/icr/ue_exterior-israel-medidas": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Critica el envío de armas de EEUU a Israel, pero no propone medidas para España ni un embargo ni suspender el acuerdo UE-Israel.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Washington continued to send arms and money to assist Netanyahu in his butcher’s work.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Condena el envío de armas a Israel como ayuda a su guerra; el embargo coincide en parte, aunque el texto no menciona el acuerdo UE-Israel.",
+     "valor": 1
+    },
+    "respuesta": "embargo-suspension"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas proponen desde la mediación diplomática hasta medidas de distinta intensidad en las relaciones con el Gobierno de Israel.",
+   "respuestas": [
+    {
+     "id": "diplomacia",
+     "texto": "Impulsar la vía diplomática y la solución de dos Estados, sin adoptar medidas contra Israel."
+    },
+    {
+     "id": "sanciones-selectivas",
+     "texto": "Impulsar los dos Estados con sanciones de la UE a quienes obstaculicen esa solución."
+    },
+    {
+     "id": "embargo-suspension",
+     "texto": "Aprobar un embargo de armas a Israel y suspender el acuerdo de asociación UE-Israel."
+    },
+    {
+     "id": "ruptura",
+     "texto": "Romper las relaciones diplomáticas, culturales y comerciales con Israel."
+    }
+   ],
+   "texto": "¿Qué medidas debería adoptar España ante el conflicto entre Israel y Palestina?"
+  }
+ },
  "programas/icr/ue_exterior-israel-palestina": {
   "casillas": [
    {
@@ -1303,6 +2197,76 @@
    "texto": "¿Qué criterio debería aplicarse a la exportación de armamento desde España?"
   }
  },
+ "programas/il/economia-sector-publico-empresas": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Rechaza monopolios estatales, pero no trata la propiedad pública de empresas y bancos en general.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Liberals support local, national, regional and global legal frameworks that prevent exploitation of individuals and groups by others as well as the emergence of monopolies, whether of the state or of the private sector.",
+     "nivel": "explicita",
+     "pagina": 8,
+     "razon": "Advierte contra monopolios del Estado; ampliar la presencia pública y crear banca estatal se aleja de ese principio.",
+     "valor": -1
+    },
+    "respuesta": "ampliar-publico"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Rechaza monopolios estatales, pero no trata vender participaciones públicas.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Liberals support local, national, regional and global legal frameworks that prevent exploitation of individuals and groups by others as well as the emergence of monopolies, whether of the state or of the private sector.",
+     "nivel": "explicita",
+     "pagina": 8,
+     "razon": "Rechaza los monopolios del Estado; reducir participaciones no estratégicas es compatible con ese principio.",
+     "valor": 1
+    },
+    "respuesta": "reducir-publico"
+   }
+  ],
+  "pregunta": {
+   "contexto": "El Estado puede tener participaciones en empresas y entidades financieras, o limitarse a regular los mercados. Los programas difieren en si esa presencia pública debe aumentar, mantenerse o reducirse.",
+   "respuestas": [
+    {
+     "id": "ampliar-publico",
+     "texto": "Ampliar la presencia pública: crear banca estatal y más empresas públicas, y comprar participaciones en empresas privadas."
+    },
+    {
+     "id": "mantener-estrategico",
+     "texto": "Mantener la presencia pública en los sectores estratégicos: conservar las participaciones que el Estado tiene en ellos."
+    },
+    {
+     "id": "reducir-publico",
+     "texto": "Reducir la presencia pública: vender las participaciones empresariales del Estado que no sean estratégicas."
+    }
+   ],
+   "texto": "¿Qué papel debe tener el Estado como propietario de empresas y bancos?"
+  }
+ },
  "programas/il/inmigracion-control-fronteras": {
   "casillas": [
    {
@@ -1351,6 +2315,56 @@
     }
    ],
    "texto": "¿Cómo debería gestionar España la llegada de personas que intentan entrar de forma irregular por la frontera?"
+  }
+ },
+ "programas/il/medio_ambiente-renovables-territorio": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "El principio de precaución es general; no trata la instalación de plantas renovables ni su evaluación.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Therefore, Liberals believe that wealth has to be created with respect for the limits of a finite planet and by observing the precautionary principle.",
+     "nivel": "explicita",
+     "pagina": 7,
+     "razon": "Exige respeto a los límites del planeta y principio de precaución, lo que encaja con evaluación ambiental previa.",
+     "valor": 2
+    },
+    "respuesta": "garantias-ambientales"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La instalación de grandes plantas solares y eólicas implica decidir entre ritmo de despliegue, intereses locales, protección ambiental y usos del suelo o del litoral. Los partidos priorizan criterios distintos.",
+   "respuestas": [
+    {
+     "id": "acelerar-zonas",
+     "texto": "La rapidez del despliegue: designar zonas preferentes donde se tramiten con agilidad"
+    },
+    {
+     "id": "participacion-local",
+     "texto": "La voz local: consulta a los vecinos y reserva de parte de la propiedad para ellos"
+    },
+    {
+     "id": "garantias-ambientales",
+     "texto": "El control ambiental: evaluación previa e informe favorable de los organismos de biodiversidad"
+    },
+    {
+     "id": "vetar-ubicaciones",
+     "texto": "La exclusión de ubicaciones: prohibir las grandes plantas en suelo agrícola, natural o litoral"
+    }
+   ],
+   "texto": "¿Qué criterio debería prevalecer a la hora de decidir dónde y cómo se instalan grandes plantas solares y eólicas?"
   }
  },
  "programas/il/sanidad-cartera-copagos": {
@@ -1453,6 +2467,52 @@
   "casillas": [
    {
     "a": {
+     "cita": "Lo que se requiere es no sólo un equilibrio militar al menor nivel posible de armamentos defensivos",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Aboga por el menor nivel posible de armamento; mantener gasto modernizando se aleja algo, aunque sin llegar al 5 %.",
+     "valor": -1
+    },
+    "arbitro": {
+     "cita": "Lo que se requiere es no sólo un equilibrio militar al menor nivel posible de armamentos defensivos",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Aboga por el menor nivel posible de armamento defensivo; mantener el gasto por debajo del 5 % encaja en parte, aunque no trata modernizar ni la UE.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "Lo que se requiere es no sólo un equilibrio militar al menor nivel posible de armamentos defensivos",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Mantener un nivel bajo de armamento es compatible con la modernización. La cita no menciona el 5 % ni la coordinación con la UE.",
+     "valor": 1
+    },
+    "respuesta": "modernizar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los aliados de la OTAN han planteado un objetivo de gasto militar de hasta el 5 % del PIB. Cambiar el gasto en defensa afecta tanto a la capacidad militar como a los recursos disponibles para otras políticas públicas.",
+   "respuestas": [
+    {
+     "id": "aumentar",
+     "texto": "Aumentarlo con más personal, mejores retribuciones y más material, aunque queden menos recursos para otras políticas."
+    },
+    {
+     "id": "modernizar",
+     "texto": "Mantenerlo por debajo del 5 % del PIB y centrarlo en modernizar las Fuerzas Armadas y coordinar el gasto con la UE."
+    },
+    {
+     "id": "reducir",
+     "texto": "Reducirlo, revirtiendo el aumento reciente y rechazando el 5 %, para destinar más recursos a otras políticas."
+    }
+   ],
+   "texto": "¿Qué debería hacer España con su gasto en defensa en los próximos años?"
+  }
+ },
+ "programas/is/rural-grandes-propietarios-tierra": {
+  "casillas": [
+   {
+    "a": {
      "cita": "",
      "nivel": "no_consta",
      "pagina": 1,
@@ -1463,40 +2523,40 @@
      "cita": "",
      "nivel": "no_consta",
      "pagina": 1,
-     "razon": "Habla de armamento y desarme, pero no del gasto en defensa; mantener el nivel actual no puede decidirse sin deducir.",
+     "razon": "La reforma agraria se menciona solo para países pobres del Sur; no trata bancos de tierras ni la tierra agraria en España.",
      "valor": 0
     },
     "b": {
-     "cita": "Lo que se requiere es no sólo un equilibrio militar al menor nivel posible de armamentos defensivos",
+     "cita": "necesitan una reforma agraria",
      "nivel": "explicita",
      "pagina": 1,
-     "razon": "Pide el menor nivel posible de armamento defensivo; mantener el nivel actual no queda ni apoyado ni rechazado.",
-     "valor": 0
+     "razon": "Menciona la reforma agraria, pero referida a países del Sur; un banco público de tierras es compatible, sin aplicarse a España.",
+     "valor": 1
     },
-    "respuesta": "mantener"
+    "respuesta": "banco-publico"
    }
   ],
   "pregunta": {
-   "contexto": "Más gasto supone reforzar equipos y personal, pero tiene un coste presupuestario que podría destinarse a otras políticas.",
+   "contexto": "Los programas proponen instrumentos distintos para la tierra agraria: limitar ciertas compras, condicionar las ayudas europeas, crear bancos públicos de tierras o incentivar fiscalmente la cesión a jóvenes agricultores. Se pide elegir el que se considere prioritario.",
    "respuestas": [
     {
-     "id": "reducir-mucho",
-     "texto": "Reducirlo de forma notable y destinar ese dinero a otras políticas."
+     "id": "limitar-compras",
+     "texto": "Limitar por ley la compra de tierras de cultivo por fondos de inversión y grandes empresas."
     },
     {
-     "id": "mantener",
-     "texto": "Mantenerlo en el nivel actual sin nuevos compromisos de aumento."
+     "id": "condicionar-ayudas",
+     "texto": "Dejar esas compras libres, pero excluir a esos compradores de las ayudas agrarias europeas."
     },
     {
-     "id": "cumplir-2",
-     "texto": "Aumentarlo hasta cumplir el compromiso internacional del 2 % del PIB."
+     "id": "banco-publico",
+     "texto": "Crear un banco público de tierras que facilite a jóvenes y nuevos agricultores el acceso a fincas."
     },
     {
-     "id": "aumentar-mas",
-     "texto": "Aumentarlo de forma amplia para reforzar al máximo las Fuerzas Armadas."
+     "id": "incentivo-fiscal",
+     "texto": "Dar ventajas fiscales a quien venda o arriende fincas rústicas a jóvenes agricultores o profesionales."
     }
    ],
-   "texto": "¿Qué debería hacer España con su gasto en defensa?"
+   "texto": "¿Qué instrumento debería priorizar la política pública en relación con la propiedad y el uso de la tierra agraria?"
   }
  },
  "programas/is/social-ayuda-hijos": {
@@ -1669,6 +2729,56 @@
    "texto": "¿Qué debería hacerse con el impuesto estatal a las grandes fortunas?"
   }
  },
+ "programas/iv/economia-intervencion-precios": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "regulate markets for goods and services",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Pide regular los mercados; límites temporales son regulación, aunque la declaración busca cambios estructurales, no solo de emergencia.",
+     "valor": 1
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Pide regular mercados de forma general, sin tratar límites de precios temporales en emergencias.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "limites-temporales"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los precios de bienes esenciales como la energía, los combustibles o los alimentos básicos son objeto de debate cuando suben. Las propuestas van desde fijar límites a precios o márgenes hasta vigilar la competencia o cambiar los impuestos.",
+   "respuestas": [
+    {
+     "id": "limites-permanentes",
+     "texto": "Fijar de forma permanente precios máximos o límites a los márgenes en sectores esenciales."
+    },
+    {
+     "id": "limites-temporales",
+     "texto": "Fijar límites a los precios solo de forma temporal, durante situaciones de emergencia."
+    },
+    {
+     "id": "reforzar-competencia",
+     "texto": "No fijar precios; reforzar la CNMC para investigar mercados y sancionar abusos de posición dominante."
+    },
+    {
+     "id": "bajar-impuestos",
+     "texto": "No fijar precios; rebajar impuestos como el IVA sobre los productos esenciales."
+    }
+   ],
+   "texto": "¿Qué instrumentos debe usar el Estado ante los precios de los bienes y servicios esenciales?"
+  }
+ },
  "programas/iv/economia-reglas-fiscales-deficit": {
   "casillas": [
    {
@@ -1789,6 +2899,52 @@
     }
    ],
    "texto": "¿Qué criterio debería seguir la política de déficit y deuda pública?"
+  }
+ },
+ "programas/iv/economia-sector-publico-empresas": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "Above all, genuine ecosocialist democratic planning is not possible without the public socialization of banks.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Pide socialización completa de banca y energía, más que conservar participaciones actuales.",
+     "valor": -1
+    },
+    "arbitro": {
+     "cita": "They must be socialized by expropriation, without compensation or buyback.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Exige socializar energía y banca por expropiación, es decir ampliar lo público, no solo conservar participaciones existentes.",
+     "valor": -1
+    },
+    "b": {
+     "cita": "nothing is more urgent than constituting public services of energy and credit, decentralized and interconnected, under the democratic control of the people.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Mantener presencia pública en energía y crédito coincide en parte con el texto, que pide ir más allá con servicios públicos.",
+     "valor": 1
+    },
+    "respuesta": "mantener-estrategico"
+   }
+  ],
+  "pregunta": {
+   "contexto": "El Estado puede tener participaciones en empresas y entidades financieras, o limitarse a regular los mercados. Los programas difieren en si esa presencia pública debe aumentar, mantenerse o reducirse.",
+   "respuestas": [
+    {
+     "id": "ampliar-publico",
+     "texto": "Ampliar la presencia pública: crear banca estatal y más empresas públicas, y comprar participaciones en empresas privadas."
+    },
+    {
+     "id": "mantener-estrategico",
+     "texto": "Mantener la presencia pública en los sectores estratégicos: conservar las participaciones que el Estado tiene en ellos."
+    },
+    {
+     "id": "reducir-publico",
+     "texto": "Reducir la presencia pública: vender las participaciones empresariales del Estado que no sean estratégicas."
+    }
+   ],
+   "texto": "¿Qué papel debe tener el Estado como propietario de empresas y bancos?"
   }
  },
  "programas/iv/educacion-concertada-papel": {
@@ -1915,6 +3071,56 @@
    "texto": "¿Qué debería hacer España con las personas que ya residen en el país sin autorización administrativa?"
   }
  },
+ "programas/iv/inmigracion-regularizacion": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "Nobody is illegal on Earth, everybody must have the right to move and to leave everywhere.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Aceptar vías existentes es parcialmente compatible, pero la declaración reclama derechos mucho más amplios sin restricciones.",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "Nobody is illegal on Earth, everybody must have the right to move and to leave everywhere.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Defiende libertad total de movimiento y residencia; limitarse a las vías ya previstas se queda corto, aunque no habla de regularización concreta.",
+     "valor": -1
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "vias-actuales"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La ley actual prevé vías individuales para obtener la residencia estando ya en España, como el arraigo (permiso que se concede por vínculos sociales o laborales con el país). Los partidos discrepan sobre si la regularización, es decir, conceder permiso de residencia a quien no lo tiene, debe hacerse con un procedimiento permanente, con las vías ya previstas o con límites más estrictos.",
+   "respuestas": [
+    {
+     "id": "permanente",
+     "texto": "Crear un procedimiento de regularización estable y permanente, abierto siempre que se cumplan los requisitos."
+    },
+    {
+     "id": "vias-actuales",
+     "texto": "Aplicar y desarrollar las vías de regularización que ya prevé la ley, sin crear un procedimiento nuevo."
+    },
+    {
+     "id": "solo-individual",
+     "texto": "Prohibir las regularizaciones masivas y permitir solo la regularización individual en casos excepcionales."
+    },
+    {
+     "id": "sin-regularizar",
+     "texto": "No permitir en ningún caso la regularización de quien haya entrado de forma irregular en España."
+    }
+   ],
+   "texto": "¿Qué criterio debería seguir España para conceder permiso de residencia a las personas extranjeras que viven en el país sin él?"
+  }
+ },
  "programas/iv/medio_ambiente-gestion-agua": {
   "casillas": [
    {
@@ -1983,6 +3189,56 @@
     }
    ],
    "texto": "¿Qué medida debería ser la principal en la política del agua en España?"
+  }
+ },
+ "programas/iv/medio_ambiente-renovables-territorio": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "various projects using solar and wind energy in the territories of traditional communities, indigenous peoples, farmers and small-scale fishermen",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Critica renovables impuestas en territorios comunitarios y agrícolas, pero no pide prohibir grandes plantas por tipo de suelo.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "Immediate action must be taken against the patenting of living things, the destruction of wetlands, and the exploitation of the seabed.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Excluir humedales y litoral coincide en parte con el texto, pero no prohíbe las renovables en general, que el texto promueve.",
+     "valor": 1
+    },
+    "respuesta": "vetar-ubicaciones"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La instalación de grandes plantas solares y eólicas implica decidir entre ritmo de despliegue, intereses locales, protección ambiental y usos del suelo o del litoral. Los partidos priorizan criterios distintos.",
+   "respuestas": [
+    {
+     "id": "acelerar-zonas",
+     "texto": "La rapidez del despliegue: designar zonas preferentes donde se tramiten con agilidad"
+    },
+    {
+     "id": "participacion-local",
+     "texto": "La voz local: consulta a los vecinos y reserva de parte de la propiedad para ellos"
+    },
+    {
+     "id": "garantias-ambientales",
+     "texto": "El control ambiental: evaluación previa e informe favorable de los organismos de biodiversidad"
+    },
+    {
+     "id": "vetar-ubicaciones",
+     "texto": "La exclusión de ubicaciones: prohibir las grandes plantas en suelo agrícola, natural o litoral"
+    }
+   ],
+   "texto": "¿Qué criterio debería prevalecer a la hora de decidir dónde y cómo se instalan grandes plantas solares y eólicas?"
   }
  },
  "programas/iv/sanidad-cartera-copagos": {
@@ -2057,6 +3313,52 @@
     }
    ],
    "texto": "¿Qué alcance debería tener la cartera de servicios de la sanidad pública?"
+  }
+ },
+ "programas/iv/social-dependencia-modelo-cuidados": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Defiende servicios de cuidados públicos en general, pero no distingue la ayuda a domicilio frente a residencias o cuidadores familiares.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "Activities related to social reproduction (health, education, care of the elderly or dependent persons, childcare, etc.) are developed and enhanced",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Se apoya la atención a dependientes como servicio social, pero el texto no menciona específicamente la ayuda en el domicilio.",
+     "valor": 1
+    },
+    "respuesta": "ayuda-domicilio"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La atención a la dependencia puede apoyarse en residencias y otros servicios fuera del hogar, en servicios en el domicilio o en ayudas a familiares que cuidan. Cada vía tiene costes y formas de gestión distintas.",
+   "respuestas": [
+    {
+     "id": "red-publica",
+     "texto": "Residencias y servicios de la red pública, con los fondos de dependencia dirigidos a esa red"
+    },
+    {
+     "id": "ayuda-domicilio",
+     "texto": "Servicios en el domicilio, como la ayuda a domicilio y los planes para mayores que viven en casa"
+    },
+    {
+     "id": "cuidador-familiar",
+     "texto": "Prestaciones y cotizaciones a la Seguridad Social para los familiares que cuidan a la persona dependiente"
+    }
+   ],
+   "texto": "En la atención a personas dependientes, ¿qué tipo de servicio o ayuda debería recibir más recursos públicos?"
   }
  },
  "programas/iv/tecnologia_cultura-competencias-cultura": {
@@ -2253,6 +3555,98 @@
    "texto": "¿Qué debería hacerse con la duración máxima de la jornada laboral?"
   }
  },
+ "programas/iv/ue_exterior-ucrania-apoyo": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "The sole road to peace is through the victorious struggles for the right to self-determination, the end of occupation of lands and ethnical cleansing.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Ve la paz en la lucha por la autodeterminación y el fin de la ocupación; un alto el fuego sin armas se aleja.",
+     "valor": -1
+    },
+    "arbitro": {
+     "cita": "The sole road to peace is through the victorious struggles for the right to self-determination, the end of occupation of lands and ethnical cleansing.",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Apoya la autodeterminación y la solidaridad con Ucrania; un alto el fuego dejando de enviar armas se aleja.",
+     "valor": -1
+    },
+    "b": {
+     "cita": "We fight against increases in military budgets",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Coincide con el rechazo al militarismo y la búsqueda de paz, pero choca con la solidaridad expresa con Ucrania.",
+     "valor": 1
+    },
+    "respuesta": "alto-fuego-sin-armas"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España participa en la respuesta internacional a la guerra en Ucrania. Los programas difieren en el tipo de ayuda que debe darse y en el papel que debe tener la negociación.",
+   "respuestas": [
+    {
+     "id": "apoyo-militar-sanciones",
+     "texto": "Mantener el apoyo militar, económico y político a Ucrania y las sanciones a Rusia."
+    },
+    {
+     "id": "ayuda-con-diplomacia",
+     "texto": "Mantener la ayuda a Ucrania, sobre todo la europea, y dar a la negociación un papel central."
+    },
+    {
+     "id": "alto-fuego-sin-armas",
+     "texto": "Impulsar un alto el fuego y una mediación internacional, y dejar de enviar armas."
+    }
+   ],
+   "texto": "¿Qué posición debería adoptar España ante la guerra de Ucrania?"
+  }
+ },
+ "programas/iv/vivienda-control-alquileres": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "Public control of the real estate market, lowering and freezing of interest rates and profits of the banks",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Control público del mercado de vivienda; limitarlo solo a ciertas zonas es compatible pero más tímido.",
+     "valor": 1
+    },
+    "arbitro": {
+     "cita": "Public control of the real estate market, lowering and freezing of interest rates and profits of the banks",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Reclama control público del mercado inmobiliario; no habla de zonas tensionadas ni de topes de alquiler concretos.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "limite-zonas-tensionadas"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Quienes defienden limitar los precios sostienen que protege a los inquilinos de subidas que no pueden asumir; quienes se oponen sostienen que reduce la oferta de pisos disponibles. Las propuestas difieren en si los límites se aplican en todas partes, solo en ciertas zonas o en ninguna.",
+   "respuestas": [
+    {
+     "id": "limite-general",
+     "texto": "Fijar por ley una rebaja o un tope de los precios del alquiler en general."
+    },
+    {
+     "id": "limite-zonas-tensionadas",
+     "texto": "Limitar por ley las subidas solo en las zonas declaradas tensionadas."
+    },
+    {
+     "id": "sin-limites",
+     "texto": "No limitar precios, eliminar las zonas tensionadas y dar deducciones fiscales al alquiler."
+    }
+   ],
+   "texto": "¿Qué debería hacer la ley con los precios del alquiler?"
+  }
+ },
  "programas/patriots/defensa-gasto-militar": {
   "casillas": [
    {
@@ -2301,6 +3695,178 @@
     }
    ],
    "texto": "¿Qué debería hacer España con su gasto en defensa?"
+  }
+ },
+ "programas/patriots/inmigracion-control-fronteras": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "Determined to protect its borders, to stop illegal migration and to preserve its cultural identity",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Prioriza ampliar entradas y una política europea común, frente a proteger fronteras y la soberanía nacional.",
+     "valor": -1
+    },
+    "arbitro": {
+     "cita": "Determined to protect its borders, to stop illegal migration and to preserve its cultural identity",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "La declaración prioriza proteger fronteras y frenar la migración ilegal, no ampliar vías de entrada; no menciona vías legales ni solidaridad europea.",
+     "valor": -1
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "vias-legales"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Hay quien prioriza frenar las entradas irregulares y quien prioriza garantizar derechos y vías de acceso. Las medidas tienen costes y consecuencias humanitarias y de seguridad distintas.",
+   "respuestas": [
+    {
+     "id": "militarizar",
+     "texto": "Proteger la frontera con participación de las Fuerzas Armadas y reforzar el rechazo en la frontera."
+    },
+    {
+     "id": "refuerzo-policial",
+     "texto": "Reforzar agentes y vallas, con identificación rápida y devolución de quienes entren irregularmente."
+    },
+    {
+     "id": "derogar-rechazo",
+     "texto": "Acabar con el rechazo en frontera y las devoluciones en caliente, y garantizar el derecho a solicitar asilo."
+    },
+    {
+     "id": "vias-legales",
+     "texto": "Centrar el esfuerzo en ampliar vías legales y seguras de entrada y una política europea solidaria."
+    }
+   ],
+   "texto": "¿Cómo debería gestionar España el control de sus fronteras?"
+  }
+ },
+ "programas/pie/seguridad_justicia-ley-mordaza": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "Critica leyes represivas en general; no menciona la Ley 4/2015 ni su derogación. Sería deducción.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "repressive and liberticidal laws against those who oppose neoliberal policies",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Califica de represivas y liberticidas las leyes contra quienes se oponen a las políticas neoliberales; derogarla coincide con esa crítica.",
+     "valor": 2
+    },
+    "respuesta": "derogar"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No trata esta ley ni su sustitución; la crítica genérica no basta.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "repressive and liberticidal laws against those who oppose neoliberal policies",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Rechaza esas leyes represivas, así que derogarla encaja; el texto no dice nada sobre una ley sustitutiva.",
+     "valor": 1
+    },
+    "respuesta": "sustituir"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No trata esta ley ni su reforma parcial; la crítica genérica no basta.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "repressive and liberticidal laws against those who oppose neoliberal policies",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Critica como represivas y liberticidas estas leyes; conservarla con cambios parciales se aleja de esa crítica.",
+     "valor": -1
+    },
+    "respuesta": "reformar"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No trata concretamente esta ley ni el endurecimiento de penas; solo una crítica genérica.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "repressive and liberticidal laws against those who oppose neoliberal policies",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Denuncia la represión legal contra la oposición; endurecer las penas va en sentido contrario a esa crítica.",
+     "valor": -2
+    },
+    "respuesta": "endurecer"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Esta ley regula las manifestaciones, las identificaciones policiales y las sanciones administrativas por conductas en la vía pública. Los partidos plantean posturas distintas sobre ella.",
+   "respuestas": [
+    {
+     "id": "derogar",
+     "texto": "Derogarla y no sustituirla por una norma equivalente."
+    },
+    {
+     "id": "sustituir",
+     "texto": "Derogarla y aprobar en su lugar una ley nueva."
+    },
+    {
+     "id": "reformar",
+     "texto": "Conservarla y modificar solo algunos de sus artículos."
+    },
+    {
+     "id": "endurecer",
+     "texto": "No modificarla y endurecer las penas por disturbios violentos."
+    }
+   ],
+   "texto": "¿Qué debería hacerse con la Ley Orgánica 4/2015 de protección de la seguridad ciudadana?"
   }
  },
  "programas/ppe/defensa-gasto-militar": {
@@ -2401,6 +3967,106 @@
    "texto": "¿Qué debería hacer España con su gasto en defensa?"
   }
  },
+ "programas/ppe/inmigracion-control-fronteras": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "and fighting irregular migration",
+     "nivel": "explicita",
+     "pagina": 7,
+     "razon": "Apoya ayudar a perseguidos, pero también combatir la migración irregular y reforzar fronteras; suprimir el rechazo se aleja.",
+     "valor": -1
+    },
+    "arbitro": {
+     "cita": "to reinforce external border control",
+     "nivel": "explicita",
+     "pagina": 7,
+     "razon": "Defiende reforzar el control fronterizo y combatir la migración irregular, aunque también ayudar a perseguidos; no trata el rechazo en frontera.",
+     "valor": -1
+    },
+    "b": {
+     "cita": "to fight effectively against crime, corruption and irregular migration",
+     "nivel": "explicita",
+     "pagina": 7,
+     "razon": "El texto da peso a combatir la migración irregular; no menciona el rechazo en frontera, aunque sí el asilo de perseguidos.",
+     "valor": 1
+    },
+    "respuesta": "derogar-rechazo"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Hay quien prioriza frenar las entradas irregulares y quien prioriza garantizar derechos y vías de acceso. Las medidas tienen costes y consecuencias humanitarias y de seguridad distintas.",
+   "respuestas": [
+    {
+     "id": "militarizar",
+     "texto": "Proteger la frontera con participación de las Fuerzas Armadas y reforzar el rechazo en la frontera."
+    },
+    {
+     "id": "refuerzo-policial",
+     "texto": "Reforzar agentes y vallas, con identificación rápida y devolución de quienes entren irregularmente."
+    },
+    {
+     "id": "derogar-rechazo",
+     "texto": "Acabar con el rechazo en frontera y las devoluciones en caliente, y garantizar el derecho a solicitar asilo."
+    },
+    {
+     "id": "vias-legales",
+     "texto": "Centrar el esfuerzo en ampliar vías legales y seguras de entrada y una política europea solidaria."
+    }
+   ],
+   "texto": "¿Cómo debería gestionar España el control de sus fronteras?"
+  }
+ },
+ "programas/ppe/pensiones-edad-jubilacion": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "It also means working h arder and longer.",
+     "nivel": "explicita",
+     "pagina": 6,
+     "razon": "No alarga ni acorta la vida laboral; neutra frente a la petición de trabajar más tiempo.",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No se menciona la edad de jubilación; 'trabajar más tiempo' no precisa si se refiere a ella.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "mantener-sin-cambios"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La edad ordinaria de jubilación es la que fija la ley para cobrar la pensión completa. Las propuestas van desde cambiar esa edad hasta mantenerla y fomentar con medidas fiscales que algunas personas sigan trabajando.",
+   "respuestas": [
+    {
+     "id": "bajar-63",
+     "texto": "Adelantar la edad ordinaria de jubilación hasta los 63 años."
+    },
+    {
+     "id": "volver-65",
+     "texto": "Volver a fijar la edad ordinaria de jubilación en los 65 años."
+    },
+    {
+     "id": "mantener-sin-cambios",
+     "texto": "Mantener la edad ordinaria actual, sin subirla ni bajarla ni añadir medidas fiscales."
+    },
+    {
+     "id": "mantener-incentivos",
+     "texto": "Mantener la edad ordinaria actual y ofrecer deducciones en el IRPF a quien siga trabajando."
+    }
+   ],
+   "texto": "¿Qué debería hacerse con la edad ordinaria de jubilación?"
+  }
+ },
  "programas/ppe/trabajo-jornada-laboral": {
   "casillas": [
    {
@@ -2415,88 +4081,204 @@
      "cita": "",
      "nivel": "no_consta",
      "pagina": 1,
-     "razon": "La frase genérica sobre trabajar más no aborda el máximo legal de horas semanales.",
+     "razon": "No se pronuncia sobre jornada máxima ni negociación colectiva sectorial.",
      "valor": 0
     },
     "b": {
      "cita": "It also means working h arder and longer.",
      "nivel": "explicita",
      "pagina": 6,
-     "razon": "El texto asocia la modernización económica a trabajar más y durante más tiempo; reducir por ley el máximo de horas se opone.",
-     "valor": -2
-    },
-    "respuesta": "reducir-por-ley"
-   },
-   {
-    "a": {
-     "cita": "",
-     "nivel": "no_consta",
-     "pagina": 1,
-     "razon": "",
-     "valor": 0
-    },
-    "arbitro": {
-     "cita": "",
-     "nivel": "no_consta",
-     "pagina": 1,
-     "razon": "Trabajar más y más tiempo no trata la jornada máxima ni pilotos de reducción.",
-     "valor": 0
-    },
-    "b": {
-     "cita": "It also means working h arder and longer.",
-     "nivel": "explicita",
-     "pagina": 6,
-     "razon": "Probar reducciones de jornada va en sentido contrario a trabajar más y durante más tiempo, aunque sea en empresas concretas.",
-     "valor": -1
-    },
-    "respuesta": "pilotos-voluntarios"
-   },
-   {
-    "a": {
-     "cita": "",
-     "nivel": "no_consta",
-     "pagina": 1,
-     "razon": "",
-     "valor": 0
-    },
-    "arbitro": {
-     "cita": "",
-     "nivel": "no_consta",
-     "pagina": 1,
-     "razon": "No trata la regulación de jornada y horarios; deducirlo sería forzar la frase.",
-     "valor": 0
-    },
-    "b": {
-     "cita": "It also means working h arder and longer.",
-     "nivel": "explicita",
-     "pagina": 6,
-     "razon": "Mantener el máximo legal y los horarios no reduce la jornada; es compatible con trabajar más y durante más tiempo.",
+     "razon": "El texto defiende trabajar más y más tiempo, lo que es compatible con no reducir la jornada; no se pronuncia sobre la negociación sectorial.",
      "valor": 1
     },
-    "respuesta": "sin-cambios"
+    "respuesta": "mantener"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No se menciona la jornada semanal legal; no cabe deducirlo de una frase genérica.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "It also means working h arder and longer.",
+     "nivel": "explicita",
+     "pagina": 6,
+     "razon": "El texto defiende trabajar más y más tiempo; reducir por ley la jornada a 37,5 horas va en sentido contrario.",
+     "valor": -2
+    },
+    "respuesta": "37-5"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "No se menciona la jornada semanal legal; no cabe deducirlo de una frase genérica.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "It also means working h arder and longer.",
+     "nivel": "explicita",
+     "pagina": 6,
+     "razon": "El texto defiende trabajar más y más tiempo; reducir la jornada a 35 horas va en sentido contrario.",
+     "valor": -2
+    },
+    "respuesta": "35"
+   },
+   {
+    "a": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "arbitro": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "La declaración no trata la jornada semanal máxima; 'trabajar más tiempo' es demasiado vago para deducir una posición.",
+     "valor": 0
+    },
+    "b": {
+     "cita": "It also means working h arder and longer.",
+     "nivel": "explicita",
+     "pagina": 6,
+     "razon": "El texto defiende trabajar más y más tiempo; una reducción profunda de la jornada va en sentido contrario.",
+     "valor": -2
+    },
+    "respuesta": "32-30"
    }
   ],
   "pregunta": {
-   "contexto": "La duración máxima de la jornada se fija por ley y se concreta en convenios colectivos. Los programas electorales plantean opciones distintas: modificar ese máximo por ley, probar fórmulas nuevas en algunas empresas, cambiar la organización de los horarios o no tocar la regulación actual.",
+   "contexto": "La jornada legal máxima actual es de 40 horas semanales. Reducirla puede mejorar el tiempo libre, pero supone costes y ajustes para las empresas.",
    "respuestas": [
     {
-     "id": "reducir-por-ley",
-     "texto": "Reducir por ley el máximo de horas semanales para todos los sectores, manteniendo el salario"
+     "id": "mantener",
+     "texto": "Mantenerla como está y que cada empresa o sector pacte lo que quiera, sin imponer una reducción legal."
     },
     {
-     "id": "pilotos-voluntarios",
-     "texto": "Mantener el máximo legal y probar reducciones de jornada o semanas de cuatro días en empresas concretas"
+     "id": "37-5",
+     "texto": "Reducirla por ley a 37,5 horas semanales sin bajar el salario."
     },
     {
-     "id": "flexibilizar-horarios",
-     "texto": "Mantener el máximo legal y permitir a las empresas repartir las horas con más flexibilidad en el año"
+     "id": "35",
+     "texto": "Reducirla a 35 horas semanales sin bajar el salario."
     },
     {
-     "id": "sin-cambios",
-     "texto": "Mantener la regulación actual del máximo legal y de los horarios, sin nuevas reducciones ni fórmulas"
+     "id": "32-30",
+     "texto": "Reducirla de forma más profunda, a 32 horas o incluso 30 semanales, o a cuatro días, sin bajar el salario."
     }
    ],
-   "texto": "¿Qué debería hacerse con la duración máxima de la jornada laboral?"
+   "texto": "¿Qué hay que hacer con la jornada laboral semanal máxima?"
+  }
+ },
+ "programas/pse/igualdad-paridad-listas": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "hombres y mujeres por igual comparten el trabajo, el poder, el tiempo y las funciones, tanto en el ámbito público como en el privado",
+     "nivel": "explicita",
+     "pagina": 3,
+     "razon": "Reparto igual del poder público; la cremallera como mínimo con más mujeres es compatible con ese objetivo.",
+     "valor": 1
+    },
+    "arbitro": {
+     "cita": "hombres y mujeres por igual comparten el trabajo, el poder, el tiempo y las funciones, tanto en el ámbito público como en el privado",
+     "nivel": "explicita",
+     "pagina": 3,
+     "razon": "Reparto igual del poder público apoya la cremallera como base, pero no menciona listas ni permitir más mujeres seguidas; encaje parcial.",
+     "valor": 1
+    },
+    "b": {
+     "cita": "hombres y mujeres por igual comparten el trabajo, el poder, el tiempo y las funciones",
+     "nivel": "explicita",
+     "pagina": 3,
+     "razon": "Una cremallera mínima con más mujeres seguidas se aleja de compartir el poder por igual, según la declaración.",
+     "valor": -1
+    },
+    "respuesta": "cremallera-minimo"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La ley de paridad actual exige representación equilibrada; se debate cuánto reforzarla o flexibilizarla.",
+   "respuestas": [
+    {
+     "id": "paridad-total",
+     "texto": "Garantizar por ley que las mujeres ocupen la mitad de los puestos en todos los niveles del Estado."
+    },
+    {
+     "id": "cremallera-minimo",
+     "texto": "Mantener la lista cremallera como mínimo, permitiendo más mujeres seguidas en puestos elegibles."
+    },
+    {
+     "id": "seguimiento",
+     "texto": "Mantener la ley actual y reforzar su seguimiento con informes públicos."
+    }
+   ],
+   "texto": "¿Cómo debería garantizarse la presencia de mujeres en listas electorales y cargos públicos?"
+  }
+ },
+ "programas/uef/economia-impuestos-grandes-fortunas": {
+  "casillas": [
+   {
+    "a": {
+     "cita": "either through new taxes for example on the richest or by transfer of existing taxes such as VAT",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Admite nuevos impuestos a los más ricos, lo que se aleja de no aumentar su tributación y bajar impuestos en general.",
+     "valor": -1
+    },
+    "arbitro": {
+     "cita": "either through new taxes for example on the richest or by transfer of existing taxes such as VAT",
+     "nivel": "explicita",
+     "pagina": 1,
+     "razon": "Contempla nuevos impuestos a los más ricos para financiar el presupuesto federal, lo que se aleja de no subir su tributación; es solo una opción.",
+     "valor": -1
+    },
+    "b": {
+     "cita": "",
+     "nivel": "no_consta",
+     "pagina": 1,
+     "razon": "",
+     "valor": 0
+    },
+    "respuesta": "no-subir-reducir"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La riqueza elevada puede gravarse mediante impuestos sobre el patrimonio, sobre las rentas del capital o sobre las herencias, o mediante rebajas generales de impuestos. Los partidos defienden enfoques distintos.",
+   "respuestas": [
+    {
+     "id": "impuesto-permanente-fortunas",
+     "texto": "Con un impuesto estatal permanente sobre los grandes patrimonios."
+    },
+    {
+     "id": "mas-rentas-capital",
+     "texto": "Con tipos más altos sobre las rentas del capital elevadas, sin impuesto al patrimonio."
+    },
+    {
+     "id": "no-subir-reducir",
+     "texto": "Sin aumentar su tributación, y con una bajada general de impuestos."
+    }
+   ],
+   "texto": "¿Cómo debería tributar la riqueza más alta en España?"
   }
  },
  "programas/uef/inmigracion-control-fronteras": {

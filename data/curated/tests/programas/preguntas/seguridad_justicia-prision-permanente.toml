@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: PP y Vox proponen ampliar la prisión permanente revisable; Junts, PNV y BNG proponen derogarla o rechazarla. Ninguna de las propuestas recoge mantenerla como está, aunque queda como postura intermedia.
+
+id = "seguridad_justicia-prision-permanente"
+tema = "seguridad_justicia"
+texto = "¿Qué debería pasar con la prisión permanente revisable?"
+contexto = "La prisión permanente revisable es una pena de cárcel de duración indefinida que un tribunal revisa pasado un tiempo. Los programas de los partidos difieren sobre si debe existir y a qué delitos se aplica."
+propuestas = ["pp-seguridad_justicia-2", "vox-seguridad_justicia-1", "junts-seguridad_justicia-9", "pnv-seguridad_justicia-7", "bng-seguridad_justicia-2"]
+
+[[respuestas]]
+id = "ampliar"
+texto = "Mantenerla y aplicarla a más delitos de los actuales."
+
+[[respuestas]]
+id = "mantener"
+texto = "Mantenerla para los mismos delitos que ahora."
+
+[[respuestas]]
+id = "derogar"
+texto = "Suprimirla del Código Penal."

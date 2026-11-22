@@ -36,6 +36,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -925,12 +931,13 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023.",
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026.",
       "parties": [
         "pp",
         "psoe",
         "vox",
-        "sumar",
+        "frente-amplio",
+        "podemos",
         "erc",
         "junts",
         "bildu",
@@ -939,231 +946,19 @@
       ],
       "questions": [
         {
-          "id": "economia-impuesto-grandes-fortunas",
+          "id": "economia-impuestos-grandes-fortunas",
           "level": 20,
-          "prompt": "¿Qué debería hacerse con el impuesto estatal a las grandes fortunas?",
-          "context": "Es un impuesto que grava los patrimonios de mayor valor. Los programas plantean opciones distintas sobre su continuidad: eliminarlo, revisar caso por caso su prórroga o convertirlo en un impuesto estable.",
+          "prompt": "¿Cómo debería tributar la riqueza más alta en España?",
+          "context": "La riqueza elevada puede gravarse mediante impuestos sobre el patrimonio, sobre las rentas del capital o sobre las herencias, o mediante rebajas generales de impuestos. Los partidos defienden enfoques distintos.",
           "answers": [
             {
-              "id": "suprimir",
-              "label": "Suprimirlo y no sustituirlo por otro impuesto equivalente",
+              "id": "impuesto-permanente-fortunas",
+              "label": "Con un impuesto estatal permanente sobre los grandes patrimonios.",
               "positions": {
                 "pp": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-economia-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-economia-3"
-                  ]
-                },
-                "vox": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-economia-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-economia-1"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-economia-1"
-                  ]
-                },
-                "junts": {
                   "effect": 0,
                   "confidence": "estimated",
                   "sources": []
-                },
-                "bildu": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-economia-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-economia-2"
-                  ]
-                },
-                "bng": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-economia-5"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "temporal",
-              "label": "Mantenerlo por un plazo limitado y decidir después si se prorroga",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-economia-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:psoe-economia-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-economia-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-economia-1"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-economia-1"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-economia-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-economia-2"
-                  ]
-                },
-                "bng": {
-                  "effect": -1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-economia-5"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "permanente",
-              "label": "Convertirlo en un impuesto estable, sin fecha de finalización",
-              "positions": {
-                "pp": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pp-economia-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-economia-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-economia-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-economia-1"
-                  ]
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-economia-1",
-                    "programa:erc-economia-3"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bildu-economia-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-economia-2"
-                  ]
-                },
-                "bng": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-economia-5"
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "id": "economia-irpf-modelo",
-          "level": 50,
-          "prompt": "¿Cuál de estos cambios en el IRPF, el impuesto que pagan las personas según sus ingresos, debería tener prioridad?",
-          "context": "El IRPF se calcula sobre los ingresos anuales de cada persona. El porcentaje que se paga aumenta por escalones de renta y puede ser distinto si los ingresos vienen del trabajo o de inversiones y ahorros. Los partidos plantean cambios distintos.",
-          "answers": [
-            {
-              "id": "porcentaje-unico",
-              "label": "Aplicar a casi todas las rentas un mismo porcentaje, en lugar de escalones de renta.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-economia-2"
-                  ]
                 },
                 "psoe": {
                   "effect": 0,
@@ -1171,284 +966,43 @@
                   "sources": []
                 },
                 "vox": {
-                  "effect": 1,
-                  "confidence": "documented",
+                  "effect": -1,
+                  "confidence": "estimated",
                   "sources": [
                     "programa:vox-economia-1"
                   ]
                 },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-economia-3"
-                  ]
-                },
-                "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-economia-3"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-economia-1"
-                  ]
-                },
-                "bng": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-economia-2"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "actualizar-inflacion",
-              "label": "Actualizar los escalones de renta con la inflación, para que la subida de precios no eleve el pago.",
-              "positions": {
-                "pp": {
+                "frente-amplio": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:pp-economia-1"
+                    "programa:frente-amplio-economia-2",
+                    "programa:frente-amplio-economia-3"
                   ]
                 },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "ayudas-familia",
-              "label": "Aumentar las deducciones para quienes tienen hijos o personas dependientes a su cargo.",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
+                "podemos": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:psoe-economia-6"
-                  ]
-                },
-                "vox": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "sumar": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "mas-rentas-altas",
-              "label": "Aumentar el porcentaje que pagan las rentas más altas y las procedentes de inversiones.",
-              "positions": {
-                "pp": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-economia-1",
-                    "programa:pp-economia-2"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-economia-2",
-                    "programa:psoe-economia-3"
-                  ]
-                },
-                "vox": {
-                  "effect": -2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-economia-1",
-                    "programa:vox-economia-3"
-                  ]
-                },
-                "sumar": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:sumar-economia-3"
+                    "programa:podemos-economia-7"
                   ]
                 },
                 "erc": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:erc-economia-3"
+                    "programa:erc-economia-1"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
+                  "effect": -1,
                   "confidence": "estimated",
-                  "sources": []
+                  "sources": [
+                    "programa:junts-economia-3"
+                  ]
                 },
                 "bildu": {
                   "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-economia-1"
-                  ]
-                },
-                "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-economia-1"
-                  ]
-                },
-                "bng": {
-                  "effect": 1,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:bng-economia-2"
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        {
-          "id": "economia-reglas-fiscales-deficit",
-          "level": 50,
-          "prompt": "¿Qué criterio debería seguir la política de déficit y deuda pública?",
-          "context": "Los partidos discrepan sobre cuánto deben limitarse el déficit y la deuda y sobre qué margen debe quedar para la inversión pública.",
-          "answers": [
-            {
-              "id": "eliminar-deficit",
-              "label": "Eliminar de forma progresiva el déficit y la deuda públicos, revisando todo el gasto",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pp-economia-6",
-                    "programa:pp-economia-8"
-                  ]
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-economia-2"
-                  ]
-                },
-                "vox": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:vox-economia-5",
-                    "programa:vox-economia-9"
-                  ]
-                },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:sumar-economia-6"
-                  ]
-                },
-                "erc": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-economia-5"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "bildu": {
-                  "effect": -2,
                   "confidence": "documented",
                   "sources": [
                     "programa:bildu-economia-3"
@@ -1457,29 +1011,26 @@
                 "pnv": {
                   "effect": 0,
                   "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-economia-4"
-                  ]
+                  "sources": []
                 },
                 "bng": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:bng-economia-8"
+                    "programa:bng-economia-5"
                   ]
                 }
               }
             },
             {
-              "id": "consolidar",
-              "label": "Reducir el déficit estructural sin subir impuestos en general, aumentando los ingresos con la lucha contra el fraude",
+              "id": "mas-rentas-capital",
+              "label": "Con tipos más altos sobre las rentas del capital elevadas, sin impuesto al patrimonio.",
               "positions": {
                 "pp": {
-                  "effect": 1,
+                  "effect": -1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pp-economia-1",
-                    "programa:pp-economia-2",
+                    "programa:pp-economia-5",
                     "programa:pp-economia-6"
                   ]
                 },
@@ -1487,41 +1038,130 @@
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
+                    "programa:psoe-economia-1"
+                  ]
+                },
+                "vox": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-economia-1"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-economia-2",
+                    "programa:frente-amplio-economia-3"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-economia-6",
+                    "programa:podemos-economia-7"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:erc-economia-1",
+                    "programa:erc-economia-4"
+                  ]
+                },
+                "junts": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-economia-2",
+                    "programa:junts-economia-3"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-economia-3"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-economia-2",
+                    "programa:bng-economia-5"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "no-subir-reducir",
+              "label": "Sin aumentar su tributación, y con una bajada general de impuestos.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-economia-5",
+                    "programa:pp-economia-6"
+                  ]
+                },
+                "psoe": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-economia-1",
                     "programa:psoe-economia-2"
                   ]
                 },
                 "vox": {
-                  "effect": 1,
-                  "confidence": "estimated",
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:vox-economia-1",
-                    "programa:vox-economia-5"
+                    "programa:vox-economia-2",
+                    "programa:vox-economia-3"
                   ]
                 },
-                "sumar": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
-                    "programa:sumar-economia-1",
-                    "programa:sumar-economia-3",
-                    "programa:sumar-economia-6"
+                    "programa:frente-amplio-economia-2",
+                    "programa:frente-amplio-economia-4",
+                    "programa:frente-amplio-economia-5"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-economia-6",
+                    "programa:podemos-economia-7"
                   ]
                 },
                 "erc": {
-                  "effect": -1,
-                  "confidence": "estimated",
+                  "effect": -2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:erc-economia-1",
-                    "programa:erc-economia-3",
-                    "programa:erc-economia-5"
+                    "programa:erc-economia-4"
                   ]
                 },
                 "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
+                  "effect": 1,
+                  "confidence": "documented",
                   "sources": [
                     "programa:junts-economia-2",
-                    "programa:junts-economia-9"
+                    "programa:junts-economia-3"
                   ]
                 },
                 "bildu": {
@@ -1533,126 +1173,378 @@
                   ]
                 },
                 "pnv": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:pnv-economia-6"
-                  ]
-                },
-                "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bng-economia-2",
-                    "programa:bng-economia-4"
-                  ]
-                }
-              }
-            },
-            {
-              "id": "flexibilizar",
-              "label": "Mantener los límites de déficit, pero con flexibilidad para la inversión pública, por ejemplo en transición ecológica",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-economia-2"
-                  ]
-                },
-                "vox": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:vox-economia-5",
-                    "programa:vox-economia-9"
-                  ]
-                },
-                "sumar": {
                   "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-economia-6"
-                  ]
-                },
-                "erc": {
-                  "effect": 1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:erc-economia-5"
-                  ]
-                },
-                "junts": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:junts-economia-5",
-                    "programa:junts-economia-8"
-                  ]
-                },
-                "bildu": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:bildu-economia-3",
-                    "programa:bildu-economia-4"
-                  ]
-                },
-                "pnv": {
-                  "effect": 2,
-                  "confidence": "documented",
-                  "sources": [
-                    "programa:pnv-economia-4",
-                    "programa:pnv-economia-5"
+                    "programa:pnv-economia-1",
+                    "programa:pnv-economia-2"
                   ]
                 },
                 "bng": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                }
-              }
-            },
-            {
-              "id": "rechazar-reglas",
-              "label": "Suprimir los límites de déficit y derogar la prioridad constitucional del pago de la deuda",
-              "positions": {
-                "pp": {
-                  "effect": 0,
-                  "confidence": "estimated",
-                  "sources": []
-                },
-                "psoe": {
-                  "effect": -1,
-                  "confidence": "estimated",
-                  "sources": [
-                    "programa:psoe-economia-2"
-                  ]
-                },
-                "vox": {
                   "effect": -2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:vox-economia-5"
+                    "programa:bng-economia-2",
+                    "programa:bng-economia-5"
                   ]
-                },
-                "sumar": {
-                  "effect": 1,
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "economia-intervencion-precios",
+          "level": 50,
+          "prompt": "¿Qué instrumentos debe usar el Estado ante los precios de los bienes y servicios esenciales?",
+          "context": "Los precios de bienes esenciales como la energía, los combustibles o los alimentos básicos son objeto de debate cuando suben. Las propuestas van desde fijar límites a precios o márgenes hasta vigilar la competencia o cambiar los impuestos.",
+          "answers": [
+            {
+              "id": "limites-permanentes",
+              "label": "Fijar de forma permanente precios máximos o límites a los márgenes en sectores esenciales.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:sumar-economia-6"
+                    "programa:pp-economia-10"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-economia-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-economia-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-economia-10"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-economia-4"
                   ]
                 },
                 "erc": {
                   "effect": 0,
                   "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-economia-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": -1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-economia-5",
+                    "programa:bildu-economia-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-economia-2"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-economia-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "limites-temporales",
+              "label": "Fijar límites a los precios solo de forma temporal, durante situaciones de emergencia.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-economia-10"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:vox-economia-2"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-economia-10"
+                  ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-economia-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:junts-economia-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bildu-economia-5",
+                    "programa:bildu-economia-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pnv-economia-2"
+                  ]
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-economia-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reforzar-competencia",
+              "label": "No fijar precios; reforzar la CNMC para investigar mercados y sancionar abusos de posición dominante.",
+              "positions": {
+                "pp": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "psoe": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:psoe-economia-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-economia-10"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-economia-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-economia-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-economia-7"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "bajar-impuestos",
+              "label": "No fijar precios; rebajar impuestos como el IVA sobre los productos esenciales.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-economia-11",
+                    "programa:pp-economia-7"
+                  ]
+                },
+                "psoe": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-economia-9"
+                  ]
+                },
+                "vox": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:vox-economia-2",
+                    "programa:vox-economia-9"
+                  ]
+                },
+                "frente-amplio": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:frente-amplio-economia-10"
+                  ]
+                },
+                "podemos": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-economia-4"
+                  ]
+                },
+                "erc": {
+                  "effect": 2,
+                  "confidence": "documented",
                   "sources": [
                     "programa:erc-economia-5"
+                  ]
+                },
+                "junts": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:junts-economia-4"
+                  ]
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bildu-economia-6"
+                  ]
+                },
+                "pnv": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pnv-economia-1",
+                    "programa:pnv-economia-2"
+                  ]
+                },
+                "bng": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-economia-3",
+                    "programa:bng-economia-4",
+                    "programa:bng-economia-7"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "economia-sector-publico-empresas",
+          "level": 50,
+          "prompt": "¿Qué papel debe tener el Estado como propietario de empresas y bancos?",
+          "context": "El Estado puede tener participaciones en empresas y entidades financieras, o limitarse a regular los mercados. Los programas difieren en si esa presencia pública debe aumentar, mantenerse o reducirse.",
+          "answers": [
+            {
+              "id": "ampliar-publico",
+              "label": "Ampliar la presencia pública: crear banca estatal y más empresas públicas, y comprar participaciones en empresas privadas.",
+              "positions": {
+                "pp": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-economia-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-economia-10"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-economia-12",
+                    "programa:frente-amplio-economia-8"
+                  ]
+                },
+                "podemos": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-economia-2",
+                    "programa:podemos-economia-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-economia-10"
                   ]
                 },
                 "junts": {
@@ -1661,25 +1553,157 @@
                   "sources": []
                 },
                 "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": 1,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:bng-economia-8"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "mantener-estrategico",
+              "label": "Mantener la presencia pública en los sectores estratégicos: conservar las participaciones que el Estado tiene en ellos.",
+              "positions": {
+                "pp": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:pp-economia-4"
+                  ]
+                },
+                "psoe": {
                   "effect": 2,
                   "confidence": "documented",
                   "sources": [
-                    "programa:bildu-economia-3",
-                    "programa:bildu-economia-4"
+                    "programa:psoe-economia-10"
                   ]
                 },
-                "pnv": {
-                  "effect": -1,
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "frente-amplio": {
+                  "effect": 1,
                   "confidence": "estimated",
                   "sources": [
-                    "programa:pnv-economia-4",
-                    "programa:pnv-economia-5"
+                    "programa:frente-amplio-economia-12"
                   ]
+                },
+                "podemos": {
+                  "effect": 1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:podemos-economia-2"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
                 },
                 "bng": {
                   "effect": 0,
                   "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-economia-8"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "reducir-publico",
+              "label": "Reducir la presencia pública: vender las participaciones empresariales del Estado que no sean estratégicas.",
+              "positions": {
+                "pp": {
+                  "effect": 2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:pp-economia-4"
+                  ]
+                },
+                "psoe": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:psoe-economia-10"
+                  ]
+                },
+                "vox": {
+                  "effect": 0,
+                  "confidence": "estimated",
                   "sources": []
+                },
+                "frente-amplio": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:frente-amplio-economia-12",
+                    "programa:frente-amplio-economia-8"
+                  ]
+                },
+                "podemos": {
+                  "effect": -2,
+                  "confidence": "documented",
+                  "sources": [
+                    "programa:podemos-economia-2",
+                    "programa:podemos-economia-3"
+                  ]
+                },
+                "erc": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:erc-economia-10"
+                  ]
+                },
+                "junts": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bildu": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "pnv": {
+                  "effect": 0,
+                  "confidence": "estimated",
+                  "sources": []
+                },
+                "bng": {
+                  "effect": -1,
+                  "confidence": "estimated",
+                  "sources": [
+                    "programa:bng-economia-8"
+                  ]
                 }
               }
             }
@@ -1901,241 +1925,325 @@
     },
     "programa:bildu-economia-1": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 8",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=8",
-      "quote": "Aumentar la carga impositiva y convertir en permanentes los impuestos a la banca, energéticas y grandes fortunas, respetando la competencia y capacidad de nuestras haciendas forales",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=8:~:text=Aumentar%20la%20carga%20impositiva,de%20nuestras%20haciendas%20forales"
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 14",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=14",
+      "quote": "Recuperar el impuesto a la energéticas que PNV, UPN, PP, VOX y JUNTS tumbaron, haciéndolo perma - nente.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=14:~:text=Recuperar%20el%20impuesto%20a,haci%C3%A9ndolo%20perma%20%2D%20nente."
     },
     "programa:bildu-economia-3": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 8",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=8",
-      "quote": "Rechazar la recuperación de las reglas fiscales para la contención de la inversión pública, impidiendo cualquier tipo de política de austeridad que conlleve recortes sociales o de servicios públicos.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=8:~:text=Rechazar%20la%20recuperaci%C3%B3n%20de,o%20de%20servicios%20p%C3%BAblicos."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 14",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=14",
+      "quote": "Aumentar el peso impositivo del impuesto a la banca y las grandes fortunas.",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=14:~:text=Aumentar%20el%20peso%20impositivo,y%20las%20grandes%20fortunas."
     },
-    "programa:bildu-economia-4": {
+    "programa:bildu-economia-5": {
       "type": "program",
-      "title": "Compromiso de EH Bildu. Elecciones generales 2023, p. 8",
-      "url": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=8",
-      "quote": "Derogar la modificación del artículo 135 de la Constitución española ejecutada por el PP y el PSOE, que prioriza el pago de la deuda sobre la inversión pública y social.",
-      "quoteUrl": "https://ehbildu.eus/dokumentuak/23J-COMPROMISO-DE-EUSKAL-HERRIA-BILDU.pdf#page=8:~:text=Derogar%20la%20modificaci%C3%B3n%20del,inversi%C3%B3n%20p%C3%BAblica%20y%20social."
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 8",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=8",
+      "quote": "Establecer un mecanismo de intervención extraordinaria sobre los márgenes de las grandes empresas de los sectores energético y alimentario",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=8:~:text=Establecer%20un%20mecanismo%20de,sectores%20energ%C3%A9tico%20y%20alimentario"
+    },
+    "programa:bildu-economia-6": {
+      "type": "program",
+      "title": "Posible egin. Garantía y derechos. Programa de EH Bildu. Elecciones generales 2026, p. 8",
+      "url": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=8",
+      "quote": "Establecer límites temporales a los precios de bienes y servicios esenciales, como la electricidad, el gas, los combustibles, el transporte y determinados productos básicos",
+      "quoteUrl": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf#page=8:~:text=Establecer%20l%C3%ADmites%20temporales%20a,y%20determinados%20productos%20b%C3%A1sicos"
     },
     "programa:bng-economia-2": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 39",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=39",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 43",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=43",
       "quote": "Estabelecer distintos tipos de gravame en función da natureza dos rendementos, minorando a tributación polos ingresos do traballo e aumentando a correspondente aos derivados do capital.",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=39:~:text=Estabelecer%20distintos%20tipos%20de,aos%20derivados%20do%20capital."
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=43:~:text=Estabelecer%20distintos%20tipos%20de,aos%20derivados%20do%20capital."
+    },
+    "programa:bng-economia-3": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 44",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=44",
+      "quote": "Rebaixar de novo o IVE aplicado á electricidade, gas, biomasa para quecemento e madeira para leña, e do resto de subministracións básicas ao 5% e estabelecer a súa permanencia.",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=44:~:text=Rebaixar%20de%20novo%20o,estabelecer%20a%20s%C3%BAa%20permanencia."
     },
     "programa:bng-economia-4": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 40",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=40",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 44",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=44",
       "quote": "Estabelecer a rebaixa permanente do IVE de produtos de alimentación básica, produtos do mar, elementos de hixiene persoal e feminina, transporte público de pasaxeiros",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=40:~:text=Estabelecer%20a%20rebaixa%20permanente,transporte%20p%C3%BAblico%20de%20pasaxeiros"
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=44:~:text=Estabelecer%20a%20rebaixa%20permanente,transporte%20p%C3%BAblico%20de%20pasaxeiros"
     },
     "programa:bng-economia-5": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 40",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=40",
-      "quote": "Estabelecer a permanencia dos impostos específicos",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=40:~:text=Estabelecer%20a%20permanencia%20dos%20impostos%20espec%C3%ADficos"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 44",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=44",
+      "quote": "Blindar a permanencia dos impostos específicos aos beneficios da banca, das grandes enerxéticas e ás grandes fortunas, reducir os límites de exención, aumentar a súa progresividade",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=44:~:text=Blindar%20a%20permanencia%20dos,aumentar%20a%20s%C3%BAa%20progresividade"
+    },
+    "programa:bng-economia-7": {
+      "type": "program",
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 21",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=21",
+      "quote": "Estabelecer con carácter urxente un prezo máximo legal para a gasolina e o diésel —tomando como referencia o prezo medio das gasolineiras o 24 de febreiro de 2022",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=21:~:text=Estabelecer%20con%20car%C3%A1cter%20urxente,de%20febreiro%20de%202022"
     },
     "programa:bng-economia-8": {
       "type": "program",
-      "title": "Programa electoral do BNG. Eleccións xerais 2023, p. 66",
-      "url": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66",
-      "quote": "Anular o compromiso do goberno español de aumentar o gasto militar até chegar a 2 % do PIB estatal, de maneira que se destinen ditos fondos ao incremento de diferentes",
-      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2023/07/05/23_bng_xerais_programa.pdf#page=66:~:text=Anular%20o%20compromiso%20do,ao%20incremento%20de%20diferentes"
+      "title": "Programa electoral do BNG. Eleccións xerais 2026, p. 46",
+      "url": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=46",
+      "quote": "Transferir á Xunta de Galiza a titularidade de todas as participacións do Estado en empresas radicadas ou con centros de traballo no noso País, de cara a súa incorporación nunha Corporación Industrial Pública Galega",
+      "quoteUrl": "https://www.bng.gal/media/bnggaliza/files/2026/11/03/26_bng_xerais_documentos_programa_electoral.pdf#page=46:~:text=Transferir%20%C3%A1%20Xunta%20de%20Galiza%20a%20titularidade%20de,a%20s%C3%BAa%20incorporaci%C3%B3n%20nunha%20Corporaci%C3%B3n%20Industrial%20P%C3%BAblica%20Galega"
     },
     "programa:erc-economia-1": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 70",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=70",
-      "quote": "Esquerra aposta per convertir els impostos extraordinaris a la banca i les empreses energètiques en figures permanents i que, conseqüentment, un 50% del recaptat es transfereix directament a les comunitats autònomes",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=70:~:text=Esquerra%20aposta%20per%20convertir,a%20les%20comunitats%20aut%C3%B2nomes"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 22",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=22",
+      "quote": "Fer permanent l’impost temporal de solidaritat de les grans fortunes, augmentant el tipus per a fortunes de més de 10 milions d’euros i creant un tram nou a partir de 100 milions d’euros.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=22"
     },
-    "programa:erc-economia-3": {
+    "programa:erc-economia-10": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 70",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=70",
-      "quote": "es proposa incrementar els tipus aplicats a les rendes del capital així com crear nous trams addicionals per a les rendes més altes.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=70:~:text=es%20proposa%20incrementar%20els,les%20rendes%20m%C3%A9s%20altes."
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 22",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=22",
+      "quote": "Establir l’obligatorietat del servei bancari universal.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=22"
+    },
+    "programa:erc-economia-4": {
+      "type": "program",
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 21",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=21",
+      "quote": "Augmentar el tipus màxim de l’IRPF sobre els guanys de capital del 30 % al 35 % per acabar amb el tracte de favor respecte a les rendes del treball.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=21:~:text=Augmentar%20el%20tipus%20m%C3%A0xim,les%20rendes%20del%20treball."
     },
     "programa:erc-economia-5": {
       "type": "program",
-      "title": "Programa electoral d'ERC. Eleccions generals 2023, p. 69",
-      "url": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=69",
-      "quote": "Impulsar una nova distribució del marge de dèficit que tingui en compte la participació en la despesa associada a l’Estat del Benestar.",
-      "quoteUrl": "https://defensacatalunya.esquerrarepublicana.cat/documents/e2023-programa.pdf#page=69"
+      "title": "Pel país. Per la gent. Pel futur. Programa electoral d'ERC. Eleccions al Congrés 2026, p. 21",
+      "url": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=21",
+      "quote": "Rebaixar l’IVA aplicable a aliments bàsics i productes d’higiene, acabant amb un gran nombre de les reduccions i deduccions respecte a la mitjana europea.",
+      "quoteUrl": "https://www.esquerrarepublicana.cat/documents/e2026-programa.pdf#page=21"
+    },
+    "programa:frente-amplio-economia-10": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 57",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=57",
+      "quote": "Concederemos facultades legales a la CNMC para fijar precios máximos de forma directa en cualquiera de dichos sectores estratégicos",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=57:~:text=Concederemos%20facultades%20legales%20a,de%20dichos%20sectores%20estrat%C3%A9gicos"
+    },
+    "programa:frente-amplio-economia-12": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 80",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=80",
+      "quote": "Transformaremos la SEPI en una verdadera Agencia Industrial Pública, dotada de capital, personal especializado y capacidad operativa para crear empresas públicas",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=80:~:text=Transformaremos%20la%20SEPI%20en,para%20crear%20empresas%20p%C3%BAblicas"
+    },
+    "programa:frente-amplio-economia-2": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 45",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=45",
+      "quote": "Implantaremos la Tasa Zucman, consistente en un impuesto estatal, permanente y finalista del 3 % anual sobre el patrimonio neto individual que supere los 50 millones de euros.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=45:~:text=Implantaremos%20la%20Tasa%20Zucman%2C,50%20millones%20de%20euros."
+    },
+    "programa:frente-amplio-economia-3": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 45",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=45",
+      "quote": "Garantizaremos que todos los patrimonios de más de un millón de euros tributen como mínimo un 2 %.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=45:~:text=Garantizaremos%20que%20todos%20los,m%C3%ADnimo%20un%202%20%25."
+    },
+    "programa:frente-amplio-economia-4": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 46",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=46",
+      "quote": "Limitaremos las herencias de los ultrarricos a un máximo de 10 millones de euros por heredero.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=46:~:text=Limitaremos%20las%20herencias%20de,de%20euros%20por%20heredero."
+    },
+    "programa:frente-amplio-economia-5": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 46",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=46",
+      "quote": "Bajaremos el IRPF a las rentas del trabajo de hasta 27.000 euros (1,5 veces el SMI).",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=46:~:text=Bajaremos%20el%20IRPF%20a,%281%2C5%20veces%20el%20SMI%29."
+    },
+    "programa:frente-amplio-economia-8": {
+      "type": "program",
+      "title": "Programa electoral de Frente Amplio. Elecciones generales 2026, p. 84",
+      "url": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=84",
+      "quote": "Crearemos un Banco Postal Estatal a partir de la Sociedad Estatal de Correos y Telégrafos.",
+      "quoteUrl": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf#page=84:~:text=Crearemos%20un%20Banco%20Postal%20Estatal%20a%20partir%20de%20la%20Sociedad%20Estatal%20de%20Correos%20y%20Tel%C3%A9grafos."
     },
     "programa:junts-economia-2": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 58",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=58",
-      "quote": "Pel que fa al tipus nominal de l’impost sobre societats per a les pimes ha de baixar del 25 % al 20 %",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=58:~:text=Pel%20que%20fa%20al,%25%20al%2020%20%25"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 68",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68",
+      "quote": "Deflactar l’IRPF, rebaixar els primers trams, augmentar els mínims personals i familiars i actualitzarlos anualment segons la inflació.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68"
     },
-    "programa:junts-economia-5": {
+    "programa:junts-economia-3": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 38",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=38",
-      "quote": "L’Estat ha d’invertir a Catalunya en funció del pes del PIB català respecte del PIB estatal (al voltant del 19%)",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=38"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 68",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68",
+      "quote": "2.2. Eliminar l’impost de successions i donacions.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=68"
     },
-    "programa:junts-economia-8": {
+    "programa:junts-economia-4": {
       "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 54",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=54",
-      "quote": "Incrementar la inversió pública en R+D en un 10% anual amb un primer objectiu: destinar-hi, com a mínim, el 3% del PIB al final de la legislatura",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=54:~:text=Incrementar%20la%20inversi%C3%B3%20p%C3%BAblica,final%20de%20la%20legislatura"
-    },
-    "programa:junts-economia-9": {
-      "type": "program",
-      "title": "Programa electoral de Junts. Elecciones generales 2023, p. 78",
-      "url": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=78",
-      "quote": "Reduir l'IVA del 10% al 4% en tots els productes alimentaris per rebaixar la tensió inflacionària",
-      "quoteUrl": "https://www.rtve.es/contenidos/documentos/elecciones_generales_2023/programa_electoral_junts.pdf#page=78"
+      "title": "Programa electoral de Junts. Eleccions generals 2026, p. 69",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=69",
+      "quote": "Reduir al 10% l’IVA de la llum i el gas natural, garantint que la rebaixa es traslladi a la factura de les famílies i les pimes.",
+      "quoteUrl": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL_JUNTS_29N.pdf#page=69"
     },
     "programa:pnv-economia-1": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 16",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=16",
-      "quote": "es imprescindible que los Territorios Históricos del País Vasco y Navarra sean capaces de modular la mayor parte de las/uni00A0fi guras que integran sus sistemas tributarios.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=16:~:text=es%20imprescindible%20que%20los,integran%20sus%20sistemas%20tributarios."
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 16",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=16",
+      "quote": "Reducir de forma permanente el Impuesto Especial sobre la Electricidad al 0,5 %, dentro de los límites permitidos por la normativa europea.",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=16:~:text=Reducir%20de%20forma%20permanente,por%20la%20normativa%20europea."
     },
     "programa:pnv-economia-2": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 16",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=16",
-      "quote": "deberían incluirse en una reforma tributaria y tramitarse como impuestos, y no como la fi gura de prestaciones patri-",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=16:~:text=deber%C3%ADan%20incluirse%20en%20una,gura%20de%20prestaciones%20patri%2D"
+      "title": "Euskadi Zaindu. Defendemos Euskadi. Programa electoral de EAJ-PNV. Elecciones generales 2026, p. 21",
+      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=21",
+      "quote": "Favorecer una reforma integral del IVA de los bienes y servicios esenciales, estudiando la aplicación de tipos cero o superreducidos a determinados alimentos básicos",
+      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n#page=21:~:text=Favorecer%20una%20reforma%20integral%20del%20IVA%20de%20los,tipos%20cero%20o%20superreducidos%20a%20determinados%20alimentos%20b%C3%A1sicos"
     },
-    "programa:pnv-economia-4": {
+    "programa:podemos-economia-2": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 17",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17",
-      "quote": "EAJ-PNV defenderá en Europa que el ajuste fi scal a aplicar a partir de 2024 sea compatible con las necesidades de inversión para la transición ecológica y digital",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17:~:text=EAJ%2DPNV%20defender%C3%A1%20en%20Europa,transici%C3%B3n%20ecol%C3%B3gica%20y%20digital"
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 18",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=18",
+      "quote": "El Estado adquirirá, a través de la Empresa Pública de Energía, la mayoría absoluta del accionariado de Repsol.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=18:~:text=El%20Estado%20adquirir%C3%A1%2C%20a,del%20accionariado%20de%20Repsol."
     },
-    "programa:pnv-economia-5": {
+    "programa:podemos-economia-3": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 17",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17",
-      "quote": "EAJ-PNV defenderá modifi car la Ley de Estabilidad Presupuestaria y Sostenibilidad Financiera para aplicarla, atendiendo a la situación de partida de las fi nanzas públicas de las CC.AA. y ayuntamientos",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17:~:text=EAJ%2DPNV%20defender%C3%A1%20modifi%20car,las%20CC.AA.%20y%20ayuntamientos"
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 17",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=17",
+      "quote": "Crearemos una Banca Pública a la que se integrarán todos los recursos y la estructura del ICO, CDTI y ENISA, que será con la que operen las administraciones públicas en exclusiva",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=17:~:text=Crearemos%20una%20Banca%20P%C3%BAblica,administraciones%20p%C3%BAblicas%20en%20exclusiva"
     },
-    "programa:pnv-economia-6": {
+    "programa:podemos-economia-4": {
       "type": "program",
-      "title": "Con voz propia. Programa electoral de EAJ-PNV. Elecciones generales 2023, p. 17",
-      "url": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17",
-      "quote": "Lucha contra el fraude y la evasión fi scal para lograr una mayor equidad y justicia social en el reparto de cargas, facilitando elementos de cooperación de las distintas Haciendas del Estado.",
-      "quoteUrl": "https://www.eaj-pnv.eus/es/adjuntos-documentos/20945/pdf/con-voz-propia-programa-electoral-23-j#page=17:~:text=Lucha%20contra%20el%20fraude,distintas%20Haciendas%20del%20Estado."
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 18",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=18",
+      "quote": "Estableceremos límites a los márgenes comerciales de las grandes cadenas de distribución en los productos de primera necesidad, para evitar que estas grandes distribuidoras hinchen los precios en contextos de inflación.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=18:~:text=Estableceremos%20l%C3%ADmites%20a%20los,en%20contextos%20de%20inflaci%C3%B3n."
     },
-    "programa:pp-economia-1": {
+    "programa:podemos-economia-6": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 23",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=23",
-      "quote": "Corregiremos los efectos de la inflación en la tarifa del IRPF que supone una subida real de impuestos sobre la clase media. Reduciremos el IVA a la carne, pescados y conservas con carácter temporal.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=23:~:text=Corregiremos%20los%20efectos%20de,conservas%20con%20car%C3%A1cter%20temporal."
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 21",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=21",
+      "quote": "Reformaremos el IRPF para equiparar progresivamente, en un plazo máximo de una legislatura, los tipos impositivos de los rendimientos del capital a los de los rendimientos del trabajo",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=21:~:text=Reformaremos%20el%20IRPF%20para,los%20rendimientos%20del%20trabajo"
     },
-    "programa:pp-economia-2": {
+    "programa:podemos-economia-7": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 23",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=23",
-      "quote": "Eliminaremos el impuesto a las grandes fortunas, y simplificaremos el IRPF y el Impuesto sobre Sociedades para las pymes",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=23:~:text=Eliminaremos%20el%20impuesto%20a,Sociedades%20para%20las%20pymes"
+      "title": "Así de básico: paz, casa y trabajo. Programa electoral de Podemos. Elecciones generales 2026, p. 17",
+      "url": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=17",
+      "quote": "reformaremos el Impuesto Temporal de Solidaridad de las Grandes Fortunas para configurarlo como un impuesto estatal permanente con idénticas características que el Impuesto del Patrimonio.",
+      "quoteUrl": "https://www.heraldo.es/uploads/files/2026/11/17/Programa-electoral-de-Podemos-para-el-29-N.pdf#page=17:~:text=reformaremos%20el%20Impuesto%20Temporal,el%20Impuesto%20del%20Patrimonio."
+    },
+    "programa:pp-economia-10": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 48",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=48",
+      "quote": "Implantaremos un test de productividad para evaluar, antes de aprobar cualquier nueva regulación económica, su impacto sobre el empleo, la productividad y la competitividad exterior.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=48:~:text=Implantaremos%20un%20test%20de,y%20la%20competitividad%20exterior."
+    },
+    "programa:pp-economia-11": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 54",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54",
+      "quote": "Eliminaremos de inmediato el impuesto del 7% a la producción eléctrica y reduciremos la carga fiscal del recibo.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=54:~:text=Eliminaremos%20de%20inmediato%20el,carga%20fiscal%20del%20recibo."
+    },
+    "programa:pp-economia-4": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 13",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=13",
+      "quote": "Habrá menos ministerios, altos cargos y asesores. Fusionaremos organismos con funciones duplicadas, eliminando estructuras y gastos administrativos innecesarios.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=13:~:text=Habr%C3%A1%20menos%20ministerios%2C%20altos,y%20gastos%20administrativos%20innecesarios."
+    },
+    "programa:pp-economia-5": {
+      "type": "program",
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 47",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47",
+      "quote": "Quien cobre el salario mínimo no pagará IRPF: por ley, el umbral subirá automáticamente cada vez que suba el SMI",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47:~:text=Quien%20cobre%20el%20salario,que%20suba%20el%20SMI"
     },
     "programa:pp-economia-6": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 23",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=23",
-      "quote": "HAREMOS AL INICIO DE LA LEGISLATURA UNA PROFUNDA REVISIÓN CON LA IGAE DE LA SITUACIÓN REAL DE LAS CUENTAS PÚBLICAS",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=23:~:text=HAREMOS%20AL%20INICIO%20DE,DE%20LAS%20CUENTAS%20P%C3%9ABLICAS"
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 47",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47",
+      "quote": "Deflactaremos la tarifa y actualizaremos los principales parámetros del impuesto para impedir que la inflación vuelva a utilizarse como una subida encubierta de impuestos.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47:~:text=Deflactaremos%20la%20tarifa%20y,subida%20encubierta%20de%20impuestos."
     },
-    "programa:pp-economia-8": {
+    "programa:pp-economia-7": {
       "type": "program",
-      "title": "Programa electoral del PP. Elecciones generales 2023, p. 24",
-      "url": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=24",
-      "quote": "INTENSIFICAREMOS EL PROCESO DE CONTRATACIÓN CENTRALIZADA EN LA ADMINISTRACIÓN COMO HERRAMIENTA DE AHORRO DE COSTES.",
-      "quoteUrl": "https://www.pp.es/wp-content/uploads/2023/07/programa_electoral_pp_23j_feijoo_2023.pdf#page=24:~:text=INTENSIFICAREMOS%20EL%20PROCESO%20DE,DE%20AHORRO%20DE%20COSTES."
+      "title": "La Reconstrucción Nacional. Programa electoral del PP. Elecciones generales 2026, p. 47",
+      "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47",
+      "quote": "aplicaremos un IVA del 0% a los alimentos básicos, incluidos la carne, el pescado y las conservas.",
+      "quoteUrl": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf#page=47:~:text=aplicaremos%20un%20IVA%20del,pescado%20y%20las%20conservas."
+    },
+    "programa:psoe-economia-1": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 48",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=48",
+      "quote": "Mantener intactos los dos primeros tramos (19% hasta 6.000€ y 21% hasta 50.000 €) y elevar los tipos a partir de ahí, llegando progresivamente a un tipo máximo del 35% para rentas del capital superiores a 300.000€.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=48:~:text=Mantener%20intactos%20los%20dos,capital%20superiores%20a%20300.000%E2%82%AC."
+    },
+    "programa:psoe-economia-10": {
+      "type": "program",
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 15",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=15",
+      "quote": "Mantendremos la participación del Estado en sectores estratégicos, preservando capacidades industriales y tecnológicas esenciales",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=15:~:text=Mantendremos%20la%20participaci%C3%B3n%20del,industriales%20y%20tecnol%C3%B3gicas%20esenciales"
     },
     "programa:psoe-economia-2": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 24",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=24",
-      "quote": "Seguiremos en la senda de consolidación fiscal y sostenibilidad de las cuentas públicas, reduciendo el déficit estructural y luchando contra el fraude y la economía sumergida para incrementar los ingresos sin aumentar, con carácter general, los impuestos",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=24:~:text=Seguiremos%20en%20la%20senda,car%C3%A1cter%20general%2C%20los%20impuestos"
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 49",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=49",
+      "quote": "Reforzar la tasa Tobin aumentando el tipo impositivo del 0,2% al 0,4%.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=49:~:text=Reforzar%20la%20tasa%20Tobin,del%200%2C2%25%20al%200%2C4%25."
     },
-    "programa:psoe-economia-3": {
+    "programa:psoe-economia-9": {
       "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 39",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=39",
-      "quote": "Evaluaremos la prórroga y ajustes de los gravámenes temporales sobre la banca y energéticas, para que ambos sectores sigan contribuyendo a la justicia fiscal y al sostenimiento del Estado de bienestar.",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=39:~:text=Evaluaremos%20la%20pr%C3%B3rroga%20y,del%20Estado%20de%20bienestar."
-    },
-    "programa:psoe-economia-6": {
-      "type": "program",
-      "title": "Programa electoral del PSOE. Elecciones generales 2023, p. 38",
-      "url": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=38",
-      "quote": "Desarrollar una reforma fiscal orientada a las familias coordinada con la política de gasto social. Para ello mejoraremos los incentivos por hijo y por dependencia y cuidados tanto en el IRPF",
-      "quoteUrl": "https://static1.ara.cat/ara/public/content/file/original/2023/0707/17/programa-electoral-generales-2023-pdf.pdf#page=38:~:text=Desarrollar%20una%20reforma%20fiscal,tanto%20en%20el%20IRPF"
-    },
-    "programa:sumar-economia-1": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 16",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=16",
-      "quote": "Implementaremos un impuesto a las grandes fortunas de forma permanente, reforzando además su progresividad, hasta llegar a tipos impositivos de al menos el 4% para los patrimonios más elevados.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=16:~:text=Implementaremos%20un%20impuesto%20a,los%20patrimonios%20m%C3%A1s%20elevados."
-    },
-    "programa:sumar-economia-3": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 17",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=17",
-      "quote": "del 45% marginal actual se subirá por tramos hasta llegar al 52% para rentas a partir de 300.000€.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=17:~:text=del%2045%25%20marginal%20actual,a%20partir%20de%20300.000%E2%82%AC."
-    },
-    "programa:sumar-economia-6": {
-      "type": "program",
-      "title": "Un programa para ti. Programa electoral de Sumar. Elecciones generales 2023, p. 19",
-      "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=19",
-      "quote": "Es necesario reformar la ley en vigor, diseñada para institucionalizar la austeridad en España.",
-      "quoteUrl": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf#page=19:~:text=Es%20necesario%20reformar%20la,la%20austeridad%20en%20Espa%C3%B1a."
+      "title": "La fuerza de seguir avanzando. Programa electoral del PSOE. Elecciones generales 2026, p. 38",
+      "url": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=38",
+      "quote": "Fortalecer la capacidad de la CNMC para investigar mercados concentrados y adoptar medidas correctoras, endureciendo las sanciones por abuso de posición dominante en bienes y servicios esenciales.",
+      "quoteUrl": "https://lafuerzadelagente.es/programa/PROGRAMA_PSOE_29N26.pdf#page=38:~:text=Fortalecer%20la%20capacidad%20de,bienes%20y%20servicios%20esenciales."
     },
     "programa:vox-economia-1": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 75",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=75",
-      "quote": "a un tipo único reducido del 15% a aplicar sobre bases imponibles inferiores a 70.000 euros",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=75:~:text=a%20un%20tipo%20%C3%BAnico,inferiores%20a%2070.000%20euros"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 9",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9",
+      "quote": "Simplificación y bajada del IRPF. Reducción del tipo aplicable del IRPF para cada contribuyente o familia en función del número de hijos.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9:~:text=Simplificaci%C3%B3n%20y%20bajada%20del,del%20n%C3%BAmero%20de%20hijos."
+    },
+    "programa:vox-economia-2": {
+      "type": "program",
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 9",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9",
+      "quote": "Rebaja del tipo reducido y del tipo general del IVA atendiendo prioritariamente a productos esenciales y de primera necesidad.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9:~:text=Rebaja%20del%20tipo%20reducido,y%20de%20primera%20necesidad."
     },
     "programa:vox-economia-3": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 77",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=77",
-      "quote": "Suprimiremos el Impuesto sobre el Patrimonio, el Im",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=77:~:text=Suprimiremos%20el%20Impuesto%20sobre%20el%20Patrimonio%2C%20el%20Im"
-    },
-    "programa:vox-economia-5": {
-      "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 74",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=74",
-      "quote": "elaboraremos presupuestos de base 0, marcando como objetivo la eliminación progresiva del déficit y de la deuda pública",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=74:~:text=elaboraremos%20presupuestos%20de%20base,de%20la%20deuda%20p%C3%BAblica"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 9",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9",
+      "quote": "Reducir el tipo del Impuesto de Sociedades con el fin de promover la dinamización de nuestra economía, el crecimiento de nuestras empresas y la creación efec - tiva de empleo.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=9:~:text=Reducir%20el%20tipo%20del,%2D%20tiva%20de%20empleo."
     },
     "programa:vox-economia-9": {
       "type": "program",
-      "title": "Programa electoral de Vox. Elecciones generales 2023, p. 82",
-      "url": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=82",
-      "quote": "Acometeremos una revisión sistemática y minuciosa de las Administraciones Públicas, dirigida a racionalizar su estruc",
-      "quoteUrl": "https://votaabascal.es/assets/pdf/Programa-VOX-2023.pdf#page=82:~:text=Acometeremos%20una%20revisi%C3%B3n%20sistem%C3%A1tica,a%20racionalizar%20su%20estruc"
+      "title": "Programa electoral de Vox. Elecciones generales 2026, p. 11",
+      "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=11",
+      "quote": "Bajada masiva de los impuestos de la energía eléc - trica a familias, empresas e industrias españolas. Fin de la doble imposición.",
+      "quoteUrl": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf#page=11:~:text=Bajada%20masiva%20de%20los,de%20la%20doble%20imposici%C3%B3n."
     }
   },
   "intro": {
-    "text": "Este tema trata de impuestos, precios y cuentas públicas: cómo responder a los precios de alimentos y energía, qué hacer con el impuesto a la generación eléctrica y con el de las grandes fortunas, cómo cambiar el IRPF y cuánto limitar el déficit. En el Congreso, Sumar, Podemos, ERC, Bildu y BNG votaron por limitar los precios energéticos y gravar los beneficios extraordinarios de las energéticas, y PP, Vox, Junts y PNV, por no hacer ninguna de las dos cosas. En sus programas de 2023, el PP propone suprimir el impuesto a las grandes fortunas, el PSOE mantenerlo por un plazo limitado y Sumar, Bildu y BNG convertirlo en permanente.",
-    "summary": "Impuestos, precios de alimentos y energía, IRPF, impuesto a las grandes fortunas y déficit: qué propone y qué ha votado cada partido."
+    "text": "Se decide qué impuestos subir o bajar y cómo debe actuar el Estado ante los precios de los alimentos y la energía. En el Congreso, Sumar, Podemos, ERC, Bildu y BNG votaron por limitar los precios de la energía y gravar los beneficios extraordinarios de las energéticas, y PP, Vox, Junts y PNV lo rechazaron. En el Congreso, sobre el impuesto del 7% a la generación eléctrica, PP, Vox, ERC y Junts votaron por suprimirlo y PSOE, Sumar, Podemos y Bildu por mantenerlo. En su programa, Frente Amplio, Podemos, ERC y BNG proponen un impuesto permanente a los grandes patrimonios, y Vox, una bajada general de impuestos.",
+    "summary": "Impuestos, precios de la energía y los alimentos y papel del Estado en la economía: qué han votado los partidos y qué proponen en sus programas."
   },
   "indexable": true,
-  "updated": "2026-11-02",
-  "hash": "a21d26b3062afece"
+  "updated": "2026-11-22",
+  "hash": "df6ed9d70ef6e9cf"
 }

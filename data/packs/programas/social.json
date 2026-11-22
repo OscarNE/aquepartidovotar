@@ -3,7 +3,8 @@
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -11,13 +12,14 @@
   "bng"
  ],
  "descripcion": "Dependencia, ingreso mínimo vital, infancia, discapacidad",
- "eleccion": "generales-2023",
+ "eleccion": "generales-2026",
  "nombre": "Servicios sociales",
  "partidos": [
   "pp",
   "psoe",
   "vox",
-  "sumar",
+  "frente-amplio",
+  "podemos",
   "erc",
   "junts",
   "bildu",
@@ -26,588 +28,692 @@
  ],
  "propuestas": [
   {
-   "cita": "condicionaremos la percepción a la participación en itinerarios de inserción laboral",
-   "eleccion": "generales-2023",
+   "cita": "Impulsaremos un Pacto de Estado por la Dependencia para asegurar una financiación estable y plurianual de acuerdo con las Comunidades Autónomas y haremos efectiva la aportación estatal del 50% del coste público del sistema.",
+   "eleccion": "generales-2026",
    "id": "pp-social-1",
-   "pagina": 19,
+   "pagina": 35,
    "partido": "pp",
-   "resumen": "Mejorar el Ingreso Mínimo Vital, condicionándolo a itinerarios de inserción y bonificando cotizaciones de quienes amplíen horas"
+   "resumen": "Pacto de Estado por la Dependencia con aportación estatal del 50 % y deducción del 40 % por atención profesional"
   },
   {
-   "cita": "una evaluación de la Ley de promoción de la autonomía personal y atención a las personas en situación de dependencia y una revisión de su sistema de financiación",
-   "eleccion": "generales-2023",
+   "cita": "el Estado cotizará por quien deje de trabajar o reduzca su jornada para cuidar a un familiar dependiente",
+   "eleccion": "generales-2026",
    "id": "pp-social-2",
-   "pagina": 49,
+   "pagina": 35,
    "partido": "pp",
-   "resumen": "Evaluar la Ley de Dependencia y revisar su financiación; declarar la dependencia con el diagnóstico de ELA"
+   "resumen": "El Estado cotizará por quien reduzca jornada para cuidar a un dependiente"
   },
   {
-   "cita": "LA EDUCACIÓN DE 0-3 SERÁ UNIVERSAL Y GRATUITA y estará cofinanciada por el Estado y las Comunidades Autónomas al 50%",
-   "eleccion": "generales-2023",
+   "cita": "Haremos compatibles las pensiones de discapacidad con el empleo y ampliaremos los apoyos para adaptar los puestos de trabajo y favorecer el empleo con apoyo.",
+   "eleccion": "generales-2026",
    "id": "pp-social-3",
-   "pagina": 53,
+   "pagina": 35,
    "partido": "pp",
-   "resumen": "Educación 0-3 años universal y gratuita, cofinanciada al 50 % por Estado y comunidades"
+   "resumen": "Apoyos a la discapacidad: asistencia personal, empleo inclusivo, compatibilizar pensión y empleo"
   },
   {
-   "cita": "Impulsaremos la implantación de procedimientos de verificación de edad verdaderamente eficaces para el acceso de menores a redes sociales",
-   "eleccion": "generales-2023",
+   "cita": "Acordaremos con las Comunidades Autónomas que el Estado financie la mitad del coste de cada plaza de cero a tres años",
+   "eleccion": "generales-2026",
    "id": "pp-social-4",
+   "pagina": 44,
+   "partido": "pp",
+   "resumen": "Escuela infantil de 0 a 3 años gratuita, con financiación a medias Estado-CCAA"
+  },
+  {
+   "cita": "Reduciremos drásticamente la pobreza infantil reforzando las ayudas a las familias vulnerables, el apoyo educativo y la protección de los menores en riesgo.",
+   "eleccion": "generales-2026",
+   "id": "pp-social-5",
+   "pagina": 45,
+   "partido": "pp",
+   "resumen": "Actuar contra la pobreza infantil reforzando ayudas a familias vulnerables"
+  },
+  {
+   "cita": "NINGÚN MENOR DE 14 AÑOS PODRÁ TENER UNA CUENTA EN REDES SOCIALES, Y HASTA LOS 16 NECESITARÁ AUTORIZACIÓN DE SUS PADRES.",
+   "eleccion": "generales-2026",
+   "id": "pp-social-6",
+   "pagina": 45,
+   "partido": "pp",
+   "resumen": "Prohibir cuentas en redes a menores de 14 años y exigir autorización paterna hasta los 16"
+  },
+  {
+   "cita": "Acordaremos con las Comunidades Autónomas un reconocimiento común válido en toda España.",
+   "eleccion": "generales-2026",
+   "id": "pp-social-7",
+   "pagina": 45,
+   "partido": "pp",
+   "resumen": "Reconocimiento común de familia monoparental y simplificar ayudas"
+  },
+  {
+   "cita": "aprobaremos una ley nacional de cuidados paliativos con el fin de que nadie se vea empujado a la aceleración de la muerte por falta de alternativas",
+   "eleccion": "generales-2026",
+   "id": "pp-social-8",
    "pagina": 54,
    "partido": "pp",
-   "resumen": "Verificación de edad eficaz para acceso de menores a redes sociales y pornografía, con consentimiento parental"
+   "resumen": "Ley nacional de cuidados paliativos"
   },
   {
-   "cita": "PROMOVEREMOS AYUDAS CONTRA LA POBREZA INFANTIL, donde España impulse y coordine un despliegue acelerado de la Garantía Infantil Europea",
-   "eleccion": "generales-2023",
-   "id": "pp-social-5",
-   "pagina": 55,
-   "partido": "pp",
-   "resumen": "Ayudas contra la pobreza infantil desplegando la Garantía Infantil Europea"
-  },
-  {
-   "cita": "UNIVERSALIZAREMOS LA ATENCIÓN TEMPRANA de la discapacidad para que todos los niños menores de 6 años que lo necesiten tengan acceso",
-   "eleccion": "generales-2023",
-   "id": "pp-social-6",
-   "pagina": 61,
-   "partido": "pp",
-   "resumen": "Universalizar la atención temprana de la discapacidad para menores de 6 años"
-  },
-  {
-   "cita": "permitiendo, en los porcentajes que se determinen, la compatibilidad de las pensiones de discapacidad con el empleo",
-   "eleccion": "generales-2023",
-   "id": "pp-social-7",
-   "pagina": 60,
-   "partido": "pp",
-   "resumen": "Fomentar la vida independiente y compatibilizar pensiones de discapacidad con empleo"
-  },
-  {
-   "cita": "DEFENDEREMOS LA EDUCACIÓN ESPECIAL, posibilitando la inclusión académica y social total de los niños con discapacidad.",
-   "eleccion": "generales-2023",
-   "id": "pp-social-8",
-   "pagina": 60,
-   "partido": "pp",
-   "resumen": "Defender la educación especial y la libre elección de centro para niños con discapacidad"
-  },
-  {
-   "cita": "REFORMAREMOS LA CONSTITUCIÓN PARA ELIMINAR EL T ÉRMINO “DISMINUIDOS”.",
-   "eleccion": "generales-2023",
+   "cita": "Estableceremos criterios de prioridad en el acceso a determinadas ayudas, prestaciones y recursos públicos para procurar la asignación prioritaria a quienes mantengan un arraigo real, duradero y verificable con España.",
+   "eleccion": "generales-2026",
    "id": "pp-social-9",
-   "pagina": 60,
+   "pagina": 32,
    "partido": "pp",
-   "resumen": "Reformar la Constitución para eliminar el término \"disminuidos\""
+   "resumen": "Priorizar el acceso a ayudas a quienes tengan arraigo real y verificable"
   },
   {
-   "cita": "PONDREMOS EN MARCHA UNA ESTRATEGIA NACIONAL DE ATENCIÓN A LA SOLEDAD NO DESEADA",
-   "eleccion": "generales-2023",
+   "cita": "Mejoraremos la detección, el acompañamiento y la participación social en colaboración con Comunidades Autónomas, ayuntamientos y sociedad civil.",
+   "eleccion": "generales-2026",
    "id": "pp-social-10",
-   "pagina": 58,
+   "pagina": 35,
    "partido": "pp",
-   "resumen": "Estrategia nacional contra la soledad no deseada y nuevo sistema sociosanitario"
+   "resumen": "Plan contra la soledad no deseada"
   },
   {
-   "cita": "ADOPTAREMOS UNA ESTRATEGIA NACIONAL PARA UNA PROTECCIÓN INTEGRAL E INCLUSIÓN SOCIAL DE NIÑOS Y NIÑAS MIGRANTES NO ACOMPAÑADOS",
-   "eleccion": "generales-2023",
-   "id": "pp-social-11",
-   "pagina": 55,
-   "partido": "pp",
-   "resumen": "Estrategia de protección e inclusión de menores migrantes no acompañados"
-  },
-  {
-   "cita": "estableceremos un tiempo máximo de 30 días para la recepción de prestaciones sociales más importantes, como es la prestación de ayudas a la dependencia.",
-   "eleccion": "generales-2023",
+   "cita": "Prestación estatal por crianza para todos los hogares con menores de edad, con un diseño fiscal redistributivo y una protección adicional para los hogares de renta baja",
+   "eleccion": "generales-2026",
    "id": "psoe-social-1",
-   "pagina": 176,
+   "pagina": 56,
    "partido": "psoe",
-   "resumen": "Plazo máximo de 30 días para prestaciones sociales como la dependencia"
+   "resumen": "Crear una prestación estatal por crianza para todos los hogares con menores, financiada con impuestos a grandes patrimonios"
   },
   {
-   "cita": "Culminaremos la integración de prestaciones no contributivas en torno al IMV.",
-   "eleccion": "generales-2023",
+   "cita": "Asignar al nacer a cada niño o niña una cuenta pública de 1.000 euros invertida en fondos públicos",
+   "eleccion": "generales-2026",
    "id": "psoe-social-2",
-   "pagina": 189,
+   "pagina": 56,
    "partido": "psoe",
-   "resumen": "Integrar prestaciones no contributivas en torno al IMV"
+   "resumen": "Crear una Cuenta de Futuro de 1.000 euros al nacer para cada niño"
   },
   {
-   "cita": "Contaremos con un Fondo de Inclusión Social de más 2.500 millones €, financiado con los fondos Next Generation",
-   "eleccion": "generales-2023",
+   "cita": "Crear pasarelas que automaticen y simplifiquen la concesión del IMV, utilizando datos de renta y patrimonio más recientes.",
+   "eleccion": "generales-2026",
    "id": "psoe-social-3",
-   "pagina": 189,
+   "pagina": 38,
    "partido": "psoe",
-   "resumen": "Fondo de Inclusión Social de más de 2.500 millones"
+   "resumen": "Potenciar el IMV automatizando su concesión"
   },
   {
-   "cita": "Garantizamos en colaboración con las CCAA el acceso a la atención temprana para menores de 6 años.",
-   "eleccion": "generales-2023",
+   "cita": "Aprobar la primera Ley de Servicios Sociales para blindar el cuarto pilar del Estado de bienestar, pactando con las CC.AA. una cartera común",
+   "eleccion": "generales-2026",
    "id": "psoe-social-4",
-   "pagina": 183,
+   "pagina": 57,
    "partido": "psoe",
-   "resumen": "Garantizar atención temprana para menores de 6 años"
+   "resumen": "Aprobar la primera Ley de Servicios Sociales con cartera común y financiación estable"
   },
   {
-   "cita": "Consolidar el Ingreso Mínimo Vital y el Complemento de Ayuda a la Infancia –hasta llegar a al menos un millón de niños, niñas y adolescentes",
-   "eleccion": "generales-2023",
+   "cita": "Asegurar la plena aplicación de la reforma de los sistemas de discapacidad y dependencia (Ley 4/2026), con una programación económica plurianual",
+   "eleccion": "generales-2026",
    "id": "psoe-social-5",
-   "pagina": 182,
+   "pagina": 57,
    "partido": "psoe",
-   "resumen": "Consolidar IMV y Complemento de Ayuda a la Infancia hasta un millón de menores"
+   "resumen": "Aplicar la reforma de dependencia y discapacidad para reducir listas de espera"
   },
   {
-   "cita": "Crearemos el Fondo Estatal para la Accesibilidad Universal",
-   "eleccion": "generales-2023",
+   "cita": "Consolidar el Servicio de Ayuda a Domicilio como servicio público esencial del sistema de dependencia",
+   "eleccion": "generales-2026",
    "id": "psoe-social-6",
-   "pagina": 193,
+   "pagina": 57,
    "partido": "psoe",
-   "resumen": "Crear el Fondo Estatal para la Accesibilidad Universal"
+   "resumen": "Consolidar el Servicio de Ayuda a Domicilio como servicio público esencial"
   },
   {
-   "cita": "Llevaremos a cabo un nuevo marco legal de inclusión laboral de personas con discapacidad basado en la activación, los apoyos",
-   "eleccion": "generales-2023",
+   "cita": "Garantizar el cumplimiento efectivo de la cuota de reserva del 2% de empleo para personas con discapacidad en las empresas y sector público",
+   "eleccion": "generales-2026",
    "id": "psoe-social-7",
-   "pagina": 193,
+   "pagina": 43,
    "partido": "psoe",
-   "resumen": "Nuevo marco legal de inclusión laboral de personas con discapacidad"
+   "resumen": "Cumplir la cuota de reserva del 2 % de empleo para personas con discapacidad"
   },
   {
-   "cita": "Trabajar por erradicar el sinhogarismo de calle en 2030",
-   "eleccion": "generales-2023",
+   "cita": "Desplegaremos un marco de apoyos a la vida independiente que facilite el acceso efectivo a asistencia personal, vivienda accesible y servicios comunitarios.",
+   "eleccion": "generales-2026",
    "id": "psoe-social-8",
-   "pagina": 190,
-   "partido": "psoe",
-   "resumen": "Erradicar el sinhogarismo de calle en 2030"
-  },
-  {
-   "cita": "Extender la prestación por nacimiento y cuidado (antes paternidad y maternidad) hasta las 20 semanas",
-   "eleccion": "generales-2023",
-   "id": "psoe-social-9",
-   "pagina": 173,
-   "partido": "psoe",
-   "resumen": "Ampliar el permiso por nacimiento y cuidado a 20 semanas"
-  },
-  {
-   "cita": "Garantizar una cartera común de servicios sociales que potencie la intervención comunitaria",
-   "eleccion": "generales-2023",
-   "id": "psoe-social-10",
-   "pagina": 175,
-   "partido": "psoe",
-   "resumen": "Garantizar una cartera común de servicios sociales"
-  },
-  {
-   "cita": "reforzando las parti - das a la dependencia, las ayudas para el cuidado en el hogar, el apoyo a familiares a cargo, aumentando las plazas en resi - dencias",
-   "eleccion": "generales-2023",
-   "id": "vox-social-1",
-   "pagina": 64,
-   "partido": "vox",
-   "resumen": "Reforzar la dependencia, ayudas al cuidado en el hogar, plazas en residencias y programas contra la soledad no deseada"
-  },
-  {
-   "cita": "impulsaremos una auditoría y reforma completa del siste - ma tutelar español",
-   "eleccion": "generales-2023",
-   "id": "vox-social-2",
-   "pagina": 65,
-   "partido": "vox",
-   "resumen": "Auditoría y reforma completa del sistema tutelar de menores"
-  },
-  {
-   "cita": "promovere - mos un modelo común de Atención Temprana en todo el territorio nacional",
-   "eleccion": "generales-2023",
-   "id": "vox-social-3",
-   "pagina": 66,
-   "partido": "vox",
-   "resumen": "Modelo común de Atención Temprana en toda España"
-  },
-  {
-   "cita": "un nuevo epígrafe de impacto en las personas con discapacidad",
-   "eleccion": "generales-2023",
-   "id": "vox-social-4",
-   "pagina": 66,
-   "partido": "vox",
-   "resumen": "Informe de impacto en personas con discapacidad en todas las leyes"
-  },
-  {
-   "cita": "Impulsaremos la creación de una red nacional de albergues y comedores sociales",
-   "eleccion": "generales-2023",
-   "id": "vox-social-5",
-   "pagina": 65,
-   "partido": "vox",
-   "resumen": "Red nacional de albergues y comedores sociales"
-  },
-  {
-   "cita": "Estableceremos la prioridad nacional en las ayudas sociales y los programas de acceso a la vivienda.",
-   "eleccion": "generales-2023",
-   "id": "vox-social-6",
-   "pagina": 64,
-   "partido": "vox",
-   "resumen": "Prioridad nacional en ayudas sociales y vivienda"
-  },
-  {
-   "cita": "Impulsaremos la terapia ocupacional con el objetivo de ga - rantizar la inclusión social y económica de las personas con discapacidad.",
-   "eleccion": "generales-2023",
-   "id": "vox-social-7",
-   "pagina": 171,
-   "partido": "vox",
-   "resumen": "Impulsar la terapia ocupacional para la inclusión de personas con discapacidad"
-  },
-  {
-   "cita": "El hogar familiar no podrá ser embargado como consecuencia del mero incumplimiento de obligaciones personales.",
-   "eleccion": "generales-2023",
-   "id": "vox-social-8",
-   "pagina": 65,
-   "partido": "vox",
-   "resumen": "Vivienda familiar inembargable por incumplimiento de obligaciones personales"
-  },
-  {
-   "cita": "incluir a las personas jóvenes de entre 18 y 23 años como potenciales beneficiarios de la prestación y garantizar que las menores de 30 años puedan acceder al IMV",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-1",
-   "pagina": 86,
-   "partido": "sumar",
-   "resumen": "Mejorar el Ingreso Mínimo Vital: incluir a jóvenes de 18 a 23, ampliar a migrantes irregulares y simplificar requisitos"
-  },
-  {
-   "cita": "una nueva prestación universal por cada hijo e hija menores de 18 años que será de 200€ al mes",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-2",
-   "pagina": 93,
-   "partido": "sumar",
-   "resumen": "Prestación universal de 200 € mensuales por hijo o hija menor de 18 años"
-  },
-  {
-   "cita": "aseguraremos la cofinanciación del sistema de dependencia al 50% entre el Estado y las comunidades autónomas, de acuerdo con la ley. Acabaremos progresivamente con la concertación con el sector privado mercantil",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-3",
-   "pagina": 97,
-   "partido": "sumar",
-   "resumen": "Elevar la financiación estatal de la dependencia al 50 % y acabar progresivamente con la concertación con el sector privado mercantil"
-  },
-  {
-   "cita": "Impulsaremos una Ley de Garantía de la Igualdad de Acceso a los Servicios Sociales, que declare estos servicios públicos como esenciales, que convierta en derecho subjetivo el acceso a los mismos",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-4",
-   "pagina": 87,
-   "partido": "sumar",
-   "resumen": "Ley de Garantía de Acceso a los Servicios Sociales con derecho subjetivo"
-  },
-  {
-   "cita": "Pondremos en marcha una ley que recoja el derecho universal al cuidado y que dignifique los trabajos de cuidado",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-5",
-   "pagina": 87,
-   "partido": "sumar",
-   "resumen": "Ley de Cuidados y Sostenibilidad de la Vida y Pacto de Estado por los Cuidados"
-  },
-  {
-   "cita": "Se generalizará la prestación de asistencia personal, estableciéndola como la opción preferente dentro del sistema.",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-6",
-   "pagina": 100,
-   "partido": "sumar",
-   "resumen": "Reformar el artículo 49 de la Constitución y generalizar la asistencia personal para la vida independiente de personas con discapacidad"
-  },
-  {
-   "cita": "la atención temprana como un derecho subjetivo, universal, público y gratuito, incorporándose a la cartera básica común de servicios del Sistema Nacional de Salud",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-7",
-   "pagina": 95,
-   "partido": "sumar",
-   "resumen": "Garantizar la atención temprana como derecho subjetivo, universal, público y gratuito"
-  },
-  {
-   "cita": "Nos comprometemos a remunerar y ampliar el permiso parental, recientemente creado, a diez semanas hasta los 12 años",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-8",
-   "pagina": 94,
-   "partido": "sumar",
-   "resumen": "Ampliar el permiso parental remunerado a diez semanas hasta los 12 años y equiparar familias monoparentales"
-  },
-  {
-   "cita": "Vamos a legislar para implementar progresivamente el derecho universal a comedores escolares gratuitos en todos los tramos de la enseñanza obligatoria.",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-9",
-   "pagina": 94,
-   "partido": "sumar",
-   "resumen": "Comedores escolares gratuitos y educación infantil gratuita de 0 a 3 años"
-  },
-  {
-   "cita": "se elevará del 0,7% al 1% la asignación tributaria de interés social",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-10",
-   "pagina": 101,
-   "partido": "sumar",
-   "resumen": "Elevar al 1 % la asignación tributaria de interés social para el tercer sector"
-  },
-  {
-   "cita": "Implementaremos la estrategia nacional para la erradicación del sinhogarismo, basado en el modelo «Housing First», garantizando el derecho subjetivo a la vivienda.",
-   "eleccion": "generales-2023",
-   "id": "sumar-social-11",
-   "pagina": 78,
-   "partido": "sumar",
-   "resumen": "Estrategia contra el sinhogarismo basada en Housing First"
-  },
-  {
-   "cita": "Exigir a l’Estat el compliment de la llei de dependència igualant, com a mínim, l’aportació que realitzen les comunitats autònomes en aquesta matèria",
-   "eleccion": "generales-2023",
-   "id": "erc-social-1",
-   "pagina": 57,
-   "partido": "erc",
-   "resumen": "Exigir el cumplimiento de la ley de dependencia con aportación estatal al menos igual a la autonómica"
-  },
-  {
-   "cita": "per pal·liar el greuge en aquesta matèria, creant sistema de finançament finalista.",
-   "eleccion": "generales-2023",
-   "id": "erc-social-2",
-   "pagina": 58,
-   "partido": "erc",
-   "resumen": "Reformar la financiación de la dependencia con un sistema finalista"
-  },
-  {
-   "cita": "així com la resta de prestacions no contributives de l’Estat realitzant, si s’escau, les modificacions legislatives oportunes",
-   "eleccion": "generales-2023",
-   "id": "erc-social-3",
-   "pagina": 57,
-   "partido": "erc",
-   "resumen": "Traspasar la gestión del Ingreso Mínimo Vital y otras prestaciones no contributivas a las comunidades"
-  },
-  {
-   "cita": "Defensar la implementació d’una Renda Bàsica d’àmbit europeu que garanteixi uns mínims vitals suficients per a garantir la no exclusió",
-   "eleccion": "generales-2023",
-   "id": "erc-social-4",
-   "pagina": 57,
-   "partido": "erc",
-   "resumen": "Defender una Renta Básica a escala europea"
-  },
-  {
-   "cita": "Establir una prestació universal per a la criança de fills, per fomentar la natalitat i que les persones puguin tenir els fills que vulguin tenir.",
-   "eleccion": "generales-2023",
-   "id": "erc-social-5",
-   "pagina": 57,
-   "partido": "erc",
-   "resumen": "Establecer una prestación universal por crianza de hijos"
-  },
-  {
-   "cita": "Incrementar de forma progressiva els recursos destinats a polítiques familiars fins a arribar a un 2,5% del PIB.",
-   "eleccion": "generales-2023",
-   "id": "erc-social-6",
    "pagina": 59,
-   "partido": "erc",
-   "resumen": "Aumentar progresivamente los recursos de políticas familiares hasta el 2,5% del PIB"
+   "partido": "psoe",
+   "resumen": "Marco de apoyos a la vida independiente de personas con discapacidad"
   },
   {
-   "cita": "Adaptar la normativa sobre els drets de les persones amb discapacitat a la Convenció Internacional del 2006.",
-   "eleccion": "generales-2023",
-   "id": "erc-social-7",
+   "cita": "Desplegar el Plan “A Tu Lado” para envejecer en casa, con autonomía y compañía.",
+   "eleccion": "generales-2026",
+   "id": "psoe-social-9",
    "pagina": 58,
-   "partido": "erc",
-   "resumen": "Adaptar la normativa de discapacidad a la Convención Internacional de 2006"
+   "partido": "psoe",
+   "resumen": "Plan «A Tu Lado» para envejecer en casa"
   },
   {
-   "cita": "l'autonomia i acompanyament social de les persones amb trastorns mentals: habitatge, suport social i sanitari",
-   "eleccion": "generales-2023",
-   "id": "erc-social-8",
-   "pagina": 58,
-   "partido": "erc",
-   "resumen": "Dotar de recursos la autonomía y acompañamiento de personas con trastornos mentales"
+   "cita": "Crear juzgados especializados en violencia contra la infancia en el despliegue integral de la LOPIVI",
+   "eleccion": "generales-2026",
+   "id": "psoe-social-10",
+   "pagina": 56,
+   "partido": "psoe",
+   "resumen": "Juzgados especializados en violencia contra la infancia"
   },
   {
-   "cita": "Ampliar el permís per maternitat fins als sis mesos, perquè les mares que ho vulguin puguin allargar la lactància dels nadons",
-   "eleccion": "generales-2023",
-   "id": "erc-social-9",
-   "pagina": 57,
-   "partido": "erc",
-   "resumen": "Ampliar el permiso de maternidad hasta seis meses"
+   "cita": "Reforzar el presupuesto en dependencia, las ayudas para el cuidado en el hogar, el apoyo a familiares a cargo.",
+   "eleccion": "generales-2026",
+   "id": "vox-social-1",
+   "pagina": 52,
+   "partido": "vox",
+   "resumen": "Reforzar el presupuesto de dependencia y las ayudas al cuidado en el hogar"
   },
   {
-   "cita": "amb l’objectiu que el finançament global de la dependència estre administracions sigui el 50/50 per cent, Generalitat- Estat, en comptes del 85/15 per cent actual.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-1",
-   "pagina": 103,
-   "partido": "junts",
-   "resumen": "Que el Estado financie la dependencia al 50/50 con la Generalitat y recupere la aportación de 2011"
+   "cita": "Eliminar todas aquellas trabas que impiden que las ayudas a la dependencia lleguen de manera rápida e íntegra a los beneficiarios.",
+   "eleccion": "generales-2026",
+   "id": "vox-social-2",
+   "pagina": 52,
+   "partido": "vox",
+   "resumen": "Eliminar trabas para que las ayudas a la dependencia lleguen rápido e íntegras"
   },
   {
-   "cita": "Vetllar per aconseguir la gestió de l’IMV per part de la Generalitat de Catalunya, reordenant i integrant així la Renda Garantida de Ciutadania i l'Ingrés Mínim Vital.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-2",
-   "pagina": 91,
-   "partido": "junts",
-   "resumen": "Gestión del Ingreso Mínimo Vital por la Generalitat, integrándolo con la Renta Garantizada de Ciudadanía"
+   "cita": "Refuerzo de las bonificaciones y deducciones para personas con discapacidad, poner fin a las barreras arquitectónicas que dificultan su movilidad",
+   "eleccion": "generales-2026",
+   "id": "vox-social-3",
+   "pagina": 52,
+   "partido": "vox",
+   "resumen": "Reforzar bonificaciones para personas con discapacidad y eliminar barreras arquitectónicas"
   },
   {
-   "cita": "És evident que ha de donar un salt significatiu per ser un veritable ajut per a la criança dels fills i, en un futur, tenir caràcter universal.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-3",
-   "pagina": 92,
-   "partido": "junts",
-   "resumen": "Subir la prestación por hijo a cargo, con vocación de universalidad, y ampliar la deducción del IRPF"
+   "cita": "El Ingreso Mínimo Vital atenderá únicamente las nece - sidades de los españoles con menos recursos .",
+   "eleccion": "generales-2026",
+   "id": "vox-social-4",
+   "pagina": 19,
+   "partido": "vox",
+   "resumen": "Limitar el Ingreso Mínimo Vital a los españoles"
   },
   {
-   "cita": "Elevar la quantia de les pensions no contributives per discapacitat a fi que s’equiparin, almenys, a l’Indicador públic de renda d’efectes múltiples (IPREM) vigent.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-4",
-   "pagina": 102,
-   "partido": "junts",
-   "resumen": "Elevar las pensiones no contributivas por discapacidad al nivel del IPREM y computar solo la renta individual"
+   "cita": "Preservar la inocencia de los menores y protegerlos frente a los ries - gos presentes en los entornos digitales, tales como la adicción al juego o la pornografía",
+   "eleccion": "generales-2026",
+   "id": "vox-social-5",
+   "pagina": 52,
+   "partido": "vox",
+   "resumen": "Proteger a los menores frente a riesgos digitales"
   },
   {
-   "cita": "Defensem l’increment del percentatge d’IRPF destinat a finalitats d’interès social i mediambiental perquè passi del 0,7 a l’1 %.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-5",
-   "pagina": 106,
-   "partido": "junts",
-   "resumen": "Aumentar el 0,7 % del IRPF social al 1 % y transferir su gestión a la Generalitat"
+   "cita": "Aprobaremos la Ley de Prestación Universal por Crianza que concederá 200 € al mes por cada menor de 18 años a cargo.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-1",
+   "pagina": 21,
+   "partido": "frente-amplio",
+   "resumen": "Prestación Universal por Crianza de 200 €/mes por menor de 18 años"
   },
   {
-   "cita": "L’accés a les subvencions i a la contractació pública ha de quedar condicionat al compliment de la normativa de reserva de llocs de treball per a les persones amb discapacitat.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-6",
-   "pagina": 73,
-   "partido": "junts",
-   "resumen": "Fomentar la contratación de personas con discapacidad y condicionar subvenciones y contratación pública a la reserva de puestos"
+   "cita": "Hay que avanzar hacia que la prestación del IMV alcance el 60 % de la renta mediana de la comunidad autónoma de residencia",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-2",
+   "pagina": 22,
+   "partido": "frente-amplio",
+   "resumen": "Reformar el IMV: hasta el 60 % de la renta mediana"
   },
   {
-   "cita": "Impulsar la figura de l’assistent personal com a eina necessària de vida independent.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-7",
-   "pagina": 105,
-   "partido": "junts",
-   "resumen": "Impulsar la figura del asistente personal para la vida independiente"
+   "cita": "Despliegue presupuestario del Sistema de Atención a la Dependencia para ele - var la inversión pública del 0,8 % al 1,7 % del PIB en 2030",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-3",
+   "pagina": 23,
+   "partido": "frente-amplio",
+   "resumen": "Elevar la inversión en dependencia del 0,8 % al 1,7 % del PIB en 2030"
   },
   {
-   "cita": "s’ha d’actualitzar perquè estigui en consonància amb els llindars de risc de pobresa i, a Catalunya, ajustar-lo al nostre cost de la vida.",
-   "eleccion": "generales-2023",
-   "id": "junts-social-8",
-   "pagina": 91,
-   "partido": "junts",
-   "resumen": "Actualizar el IPREM y ajustarlo al coste de la vida en Cataluña"
+   "cita": "Elevaremos la inversión estatal en políticas de protección a la infancia y familias del 1,5 % actual al 2,4 % del PIB",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-4",
+   "pagina": 40,
+   "partido": "frente-amplio",
+   "resumen": "Elevar la inversión estatal en infancia del 1,5 % al 2,4 % del PIB"
   },
   {
-   "cita": "Ampliar el alcance del IMV elevando los máximos de renta para hacerlo accesible a más personas y aumentando las cuantías en un mínimo del 12%",
-   "eleccion": "generales-2023",
-   "id": "bildu-social-1",
-   "pagina": 7,
-   "partido": "bildu",
-   "resumen": "Ampliar el alcance del IMV elevando los máximos de renta y subiendo las cuantías al menos un 12 %, simplificando trámites y asegurando la tramitación presencial"
+   "cita": "Prohibiremos el acogimiento residencial para menores de 6 años, lo eliminaremos para menores de 10 años en 2030",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-5",
+   "pagina": 41,
+   "partido": "frente-amplio",
+   "resumen": "Prohibir el acogimiento residencial de menores de 6 años"
   },
   {
-   "cita": "Convertir en permanente la prohibición de cortes de suministros básicos para personas y familias vulnerables y ampliar por ley el acceso y duración del Suministro Mínimo Vital.",
-   "eleccion": "generales-2023",
-   "id": "bildu-social-2",
-   "pagina": 7,
-   "partido": "bildu",
-   "resumen": "Hacer permanente la prohibición de cortes de suministros básicos a familias vulnerables y ampliar el Suministro Mínimo Vital"
+   "cita": "Desarrollaremos plenamente la Ley 4/2026 de extensión y refuerzo de los de - rechos de las personas con discapacidad",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-6",
+   "pagina": 26,
+   "partido": "frente-amplio",
+   "resumen": "Desarrollar la ley de derechos de personas con discapacidad"
   },
   {
-   "cita": "Reformular los condicionantes de la calificación de “persona vulnerable” ampliando los límites de renta en un 15%",
-   "eleccion": "generales-2023",
-   "id": "bildu-social-3",
-   "pagina": 7,
-   "partido": "bildu",
-   "resumen": "Ampliar un 15 % los límites de renta de la calificación de persona vulnerable"
+   "cita": "Elevaremos de inmediato el Indicador Público de Renta de Efectos Múltiples (IPREM) en 100 € iniciales hasta situarlo en un suelo de 700 € mensuales.",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-7",
+   "pagina": 21,
+   "partido": "frente-amplio",
+   "resumen": "Elevar el IPREM a un suelo de 700 €"
   },
   {
-   "cita": "Aumentar el IPREM, índice de referencia para la concesión de ayudas, subvenciones o desempleo, en función del IPC siempre que este sea superior al 2,5%",
-   "eleccion": "generales-2023",
-   "id": "bildu-social-4",
-   "pagina": 7,
-   "partido": "bildu",
-   "resumen": "Actualizar el IPREM con el IPC cuando supere el 2,5 %"
+   "cita": "Ampliaremos el permiso por nacimiento hasta las 20 semanas para cada progenitor con carácter intransferible",
+   "eleccion": "generales-2026",
+   "id": "frente-amplio-social-8",
+   "pagina": 24,
+   "partido": "frente-amplio",
+   "resumen": "Ampliar el permiso por nacimiento a 20 semanas intransferibles"
   },
   {
-   "cita": "El compromiso de EAJ-PNV es suscribir la estrategia europea de garantía infantil",
-   "eleccion": "generales-2023",
-   "id": "pnv-social-1",
+   "cita": "Creación de un Sistema Estatal de Cuidados y Conciliación (SECC) que se constituya como el cuarto pilar del Estado del Bienestar.",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-1",
+   "pagina": 62,
+   "partido": "podemos",
+   "resumen": "Crear un Sistema Estatal de Cuidados y Conciliación como cuarto pilar del Estado del Bienestar"
+  },
+  {
+   "cita": "Se llevará a cabo un proceso de desprivatización del sistema de residencias en España con el horizonte de que su gestión sea pública y directa al 100%.",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-2",
+   "pagina": 63,
+   "partido": "podemos",
+   "resumen": "Desprivatizar las residencias hasta gestión 100 % pública directa"
+  },
+  {
+   "cita": "estable - ciendo una prestación económica vinculada al grado de dependencia equivalente al 100 % del SMI para el grado III, al 70 % para el grado II y al 40 % para el grado I",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-3",
+   "pagina": 46,
+   "partido": "podemos",
+   "resumen": "Prestación a cuidadores familiares ligada al grado de dependencia (100 %, 70 %, 40 % del SMI)"
+  },
+  {
+   "cita": "Potenciaremos el Ingreso Mínimo Vital con el objetivo de convertirlo en una renta universal incondicio - nada para todos los ciudadanos y ciudadanas.",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-4",
    "pagina": 45,
-   "partido": "pnv",
-   "resumen": "Trabajar por erradicar la pobreza infantil y suscribir la estrategia europea de garantía infantil."
+   "partido": "podemos",
+   "resumen": "Convertir el IMV en renta universal incondicionada"
   },
   {
-   "cita": "la necesidad de elevar el cupo de reserva de empleo público para personas con discapacidad, promover su acceso en el sector privado",
-   "eleccion": "generales-2023",
+   "cita": "Establecer una prestación mensual por cada hija o hijo, desde el nacimiento hasta los 21 años, equivalente al 15 % del Salario Mínimo Interprofesional (SMI).",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-5",
+   "pagina": 60,
+   "partido": "podemos",
+   "resumen": "Prestación universal por crianza del 15 % del SMI por hijo hasta los 21 años"
+  },
+  {
+   "cita": "Ampliaremos los permisos por nacimiento, adopción y acogimiento a 26 semanas por progenitor, con carácter intransferible y remunerado",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-6",
+   "pagina": 60,
+   "partido": "podemos",
+   "resumen": "Ampliar permisos por nacimiento a 26 semanas por progenitor, intransferibles y remunerados"
+  },
+  {
+   "cita": "se aprobará a lo largo de la legislatura una ley orgánica integral con el objeto de adaptar el conjunto de la legislación española a la Conven -",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-7",
+   "pagina": 58,
+   "partido": "podemos",
+   "resumen": "Ley orgánica para adaptar la legislación a la Convención de la ONU sobre discapacidad"
+  },
+  {
+   "cita": "Convertir en un Fondo Estatal para la Accesibilidad Universal el programa estatal que creó la Ley 4/2026, con una dotación por ley del 1% de la inversión anual",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-8",
+   "pagina": 59,
+   "partido": "podemos",
+   "resumen": "Fondo Estatal para la Accesibilidad Universal dotado con el 1 % de la inversión en obras públicas"
+  },
+  {
+   "cita": "garantizar la atención temprana a los niños y niñas con discapacidad hasta los 6 años y los apoyos para un desarrollo infantil integral hasta los 12.",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-9",
+   "pagina": 59,
+   "partido": "podemos",
+   "resumen": "Atención temprana hasta los 6 años para menores con discapacidad"
+  },
+  {
+   "cita": "Estableceremos un sistema estatal obligatorio de distribución de menores migrantes no acompañados",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-10",
+   "pagina": 69,
+   "partido": "podemos",
+   "resumen": "Sistema estatal obligatorio de distribución de menores migrantes no acompañados"
+  },
+  {
+   "cita": "Aumentar y agilizar las prestaciones para material ortoproté - sico.",
+   "eleccion": "generales-2026",
+   "id": "podemos-social-11",
+   "pagina": 60,
+   "partido": "podemos",
+   "resumen": "Aumentar y agilizar las ayudas para material ortoprotésico"
+  },
+  {
+   "cita": "Garantir el finançament de la Llei d’Autonomia Personal i Atenció a la Dependència.",
+   "eleccion": "generales-2026",
+   "id": "erc-social-1",
+   "pagina": 41,
+   "partido": "erc",
+   "resumen": "Garantizar la financiación de la Ley de Dependencia y el 50 % a cargo de la Administración General del Estado."
+  },
+  {
+   "cita": "Exigir a l’Estat els recursos necessaris per adaptar l’ingrés mínim vital al cost de la vida a Catalunya.",
+   "eleccion": "generales-2026",
+   "id": "erc-social-2",
+   "pagina": 28,
+   "partido": "erc",
+   "resumen": "Aumentar la financiación estatal para adaptar el ingreso mínimo vital al coste de vida en Cataluña sin trasladar el sobrecoste a la Generalitat."
+  },
+  {
+   "cita": "La distribució d’una prestació universal per criança a partir de 200 euros per família que s’elevi en aquells territoris amb un cost de vida més alt",
+   "eleccion": "generales-2026",
+   "id": "erc-social-3",
+   "pagina": 21,
+   "partido": "erc",
+   "resumen": "Prestación universal por crianza desde 200 euros por familia, más alta donde el coste de vida es mayor."
+  },
+  {
+   "cita": "Equiparar a nivell A de les professionals del sector social.",
+   "eleccion": "generales-2026",
+   "id": "erc-social-4",
+   "pagina": 41,
+   "partido": "erc",
+   "resumen": "Equiparar a nivel A a las profesionales de educación y trabajo social."
+  },
+  {
+   "cita": "fer efectiu l’accés universal i gratuït de tots els infants a una plaça educativa pública de 0 a 3 anys",
+   "eleccion": "generales-2026",
+   "id": "erc-social-5",
+   "pagina": 11,
+   "partido": "erc",
+   "resumen": "Financiación estatal de la educación pública y gratuita de 0 a 3 años."
+  },
+  {
+   "cita": "Revisar la prestació per cura de menors afectats per càncer o una altra malaltia greu (CUME) per garantir-ne l’accés a totes les famílies que ho necessitin",
+   "eleccion": "generales-2026",
+   "id": "erc-social-6",
+   "pagina": 28,
+   "partido": "erc",
+   "resumen": "Revisar la prestación CUME para familias con menores con enfermedades graves, simplificando trámites."
+  },
+  {
+   "cita": "Garantir que cuidar un familiar no suposi perdre drets de Seguretat Social ni oportunitats laborals, assegurant les cotitzacions de les persones cuidadores no professionals",
+   "eleccion": "generales-2026",
+   "id": "erc-social-7",
+   "pagina": 24,
+   "partido": "erc",
+   "resumen": "Proteger los derechos de cuidadores familiares garantizando sus cotizaciones con financiación pública."
+  },
+  {
+   "cita": "Garantir la continuïtat de la prohibició de talls de subministrament i mantenir-los de forma permanent per a llars vulnerables.",
+   "eleccion": "generales-2026",
+   "id": "erc-social-8",
+   "pagina": 27,
+   "partido": "erc",
+   "resumen": "Prohibición permanente de cortes de suministro a hogares vulnerables y condonación de su deuda."
+  },
+  {
+   "cita": "inclòs el finançament del 50 % de la despesa pública en dependència que correspon a l’Estat, amb liquidació transparent i calendari de pagament.",
+   "eleccion": "generales-2026",
+   "id": "junts-social-1",
+   "pagina": 39,
+   "partido": "junts",
+   "resumen": "Exigir que el Estado financie el 50 % del gasto en dependencia con liquidación transparente"
+  },
+  {
+   "cita": "Consolidar la gestió de l’ingrés mínim vital a Catalunya, i ampliar-la si escau, amb accés a les dades i coordinació amb la renda garantida de ciutadania.",
+   "eleccion": "generales-2026",
+   "id": "junts-social-2",
+   "pagina": 44,
+   "partido": "junts",
+   "resumen": "Trasladar la gestión del ingreso mínimo vital a Cataluña y coordinarlo con la renta garantizada"
+  },
+  {
+   "cita": "Equiparar les famílies monoparentals a les nombroses en els beneficis que depenen de l’Estat espanyol (IRPF, Seguretat Social, permisos, bonificacions i taxes estatals)",
+   "eleccion": "generales-2026",
+   "id": "junts-social-3",
+   "pagina": 46,
+   "partido": "junts",
+   "resumen": "Equiparar las familias monoparentales a las numerosas en los beneficios estatales"
+  },
+  {
+   "cita": "Exigir un fons estatal estable i finalista, transferit i gestionat per la Generalitat, per als programes d’emancipació dels joves extutelats",
+   "eleccion": "generales-2026",
+   "id": "junts-social-4",
+   "pagina": 46,
+   "partido": "junts",
+   "resumen": "Fondo estatal finalista para la emancipación de jóvenes extutelados gestionado por la Generalitat"
+  },
+  {
+   "cita": "Desplegar dins del 2027 els reglaments pendents de la legislació estatal de discapacitat, incloent-hi els nous barems de valoració",
+   "eleccion": "generales-2026",
+   "id": "junts-social-5",
+   "pagina": 39,
+   "partido": "junts",
+   "resumen": "Desplegar en 2027 los reglamentos pendientes de la ley de discapacidad y financiar la asistencia personal"
+  },
+  {
+   "cita": "establir l’exempció per a les persones amb ingressos que no superin 2,5 vegades l’IPREM",
+   "eleccion": "generales-2026",
+   "id": "junts-social-6",
+   "pagina": 39,
+   "partido": "junts",
+   "resumen": "Copago progresivo con exención para ingresos inferiores a 2,5 veces el IPREM"
+  },
+  {
+   "cita": "Fer complir la quota de reserva de llocs de treball per a persones amb discapacitat a les empreses ordinàries, amb més inspecció i dades transparents.",
+   "eleccion": "generales-2026",
+   "id": "junts-social-7",
+   "pagina": 39,
+   "partido": "junts",
+   "resumen": "Hacer cumplir la cuota de reserva laboral para personas con discapacidad con más inspección"
+  },
+  {
+   "cita": "estudiar mecanismes reemborsables o prestacions equivalents perquè el suport arribi també a les rendes baixes",
+   "eleccion": "generales-2026",
+   "id": "junts-social-8",
+   "pagina": 45,
+   "partido": "junts",
+   "resumen": "Revisar mínimos y deducciones por hijos, con mecanismos reembolsables para rentas bajas"
+  },
+  {
+   "cita": "Traspàs de les competències en Seguretat Social.",
+   "eleccion": "generales-2026",
+   "id": "junts-social-9",
+   "pagina": 44,
+   "partido": "junts",
+   "resumen": "Traspaso de las competencias de Seguridad Social"
+  },
+  {
+   "cita": "Modificar cuestiones relativas al copago en la ley de dependencia, con el objetivo de excluir el copago relativo a los cuidados personales",
+   "eleccion": "generales-2026",
+   "id": "bildu-social-1",
+   "pagina": 12,
+   "partido": "bildu",
+   "resumen": "Excluir del copago de dependencia los cuidados personales"
+  },
+  {
+   "cita": "Dar pasos en el derecho subjetivo a los cuidados, empezando por la retroactividad de las prestaciones económicas por la dependencia desde la fecha de solicitud.",
+   "eleccion": "generales-2026",
+   "id": "bildu-social-2",
+   "pagina": 12,
+   "partido": "bildu",
+   "resumen": "Retroactividad de las prestaciones por dependencia desde la solicitud"
+  },
+  {
+   "cita": "Transferencia integral de la competencia del Ingreso Mínimo Vital. Transitoriamente, y hasta que la transferencia sea efectiva, ampliar las condiciones y requisitos para hacerlo accesible a más personas.",
+   "eleccion": "generales-2026",
+   "id": "bildu-social-3",
+   "pagina": 13,
+   "partido": "bildu",
+   "resumen": "Transferir el Ingreso Mínimo Vital y ampliar sus requisitos"
+  },
+  {
+   "cita": "Hacer estructural y permanente la garantía de suministros básicos para personas vulnerables, la cual impide el corte de los mismos a hogares vulnerables",
+   "eleccion": "generales-2026",
+   "id": "bildu-social-4",
+   "pagina": 13,
+   "partido": "bildu",
+   "resumen": "Hacer permanente la garantía de suministros básicos para hogares vulnerables"
+  },
+  {
+   "cita": "Crear un permiso de maternidad preparto y otro puerperal, ambos universales y retribuidos, para reconocer y proteger los derechos reproductivos y las necesidades de la primera infancia.",
+   "eleccion": "generales-2026",
+   "id": "bildu-social-5",
+   "pagina": 14,
+   "partido": "bildu",
+   "resumen": "Crear permisos de maternidad preparto y puerperal universales"
+  },
+  {
+   "cita": "cumplimiento real y efectivo de la cuota de reserva de empleo en las empresas",
+   "eleccion": "generales-2026",
+   "id": "bildu-social-6",
+   "pagina": 7,
+   "partido": "bildu",
+   "resumen": "Cumplimiento efectivo de la cuota de reserva de empleo para personas con discapacidad"
+  },
+  {
+   "cita": "Asegurar el cumplimiento íntegro y la financiación suficiente de la Ley ELA, garantizando que las personas con esclerosis lateral amiotrófica",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-1",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Cumplir íntegramente y financiar la Ley ELA"
+  },
+  {
+   "cita": "Favorecer una prestación económica digna para las personas cuidadoras no profesionales que hayan abandonado su actividad laboral o reducido su jornada para atender a familiares dependientes",
+   "eleccion": "generales-2026",
    "id": "pnv-social-2",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Prestación económica digna para personas cuidadoras no profesionales, con referencia al salario mínimo"
+  },
+  {
+   "cita": "Favorecer un Fondo Personal para Cuidados en la Comunidad, que permita combinar prestaciones, servicios y apoyos de acuerdo con las necesidades de cada persona",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-3",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Crear un Fondo Personal para Cuidados en la Comunidad"
+  },
+  {
+   "cita": "Promover la aprobación de un Real Decreto de Electrodependencia, que reconozca las necesidades de las personas que utilizan dispositivos médicos eléctricos esenciales para su supervivencia.",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-4",
+   "pagina": 33,
+   "partido": "pnv",
+   "resumen": "Aprobar un Real Decreto de Electrodependencia"
+  },
+  {
+   "cita": "Reforzar las políticas de prevención y lucha contra la pobreza infantil, garantizando una protección adecuada a la infancia y la adolescencia en situación de vulnerabilidad",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-5",
+   "pagina": 35,
+   "partido": "pnv",
+   "resumen": "Reforzar la lucha contra la pobreza infantil"
+  },
+  {
+   "cita": "Promover órganos judiciales especializados en infancia y adolescencia en Euskadi, con profesionales formados y procedimientos adaptados a sus necesidades para evitar la revictimización.",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-6",
+   "pagina": 35,
+   "partido": "pnv",
+   "resumen": "Crear órganos judiciales especializados en infancia y adolescencia en Euskadi"
+  },
+  {
+   "cita": "Modificar la Ley 35/2006 del IRPF para declarar exentas de tributación las indemnizaciones reconocidas por el Fondo de Compensación para las Víctimas del Amianto",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-7",
+   "pagina": 34,
+   "partido": "pnv",
+   "resumen": "Reformar el fondo de compensación para víctimas del amianto y eximir las indemnizaciones del IRPF"
+  },
+  {
+   "cita": "Evaluar anualmente la prestación por cuidado de menores afectados por cáncer u otras enfermedades graves (CUME), identificando y corrigiendo las dificultades que impiden a las familias acceder a ella.",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-8",
+   "pagina": 34,
+   "partido": "pnv",
+   "resumen": "Evaluar anualmente la prestación CUME y estudiar extenderla a funcionarios"
+  },
+  {
+   "cita": "Mejorar progresivamente las pensiones mínimas y no contributivas, prestando especial atención a las personas con menores ingresos y en situación de vulnerabilidad.",
+   "eleccion": "generales-2026",
+   "id": "pnv-social-9",
    "pagina": 31,
    "partido": "pnv",
-   "resumen": "Impulsar la integración laboral de personas con discapacidad elevando el cupo de reserva de empleo público y garantizando las cuotas."
+   "resumen": "Mejorar progresivamente pensiones mínimas y no contributivas"
   },
   {
-   "cita": "Abogamos por modifi caciones legales que garanticen la no discriminación y la igualdad de los niños y niñas",
-   "eleccion": "generales-2023",
-   "id": "pnv-social-3",
-   "pagina": 46,
-   "partido": "pnv",
-   "resumen": "Modificar leyes para garantizar igualdad de los niños y niñas independientemente del tipo de familia."
-  },
-  {
-   "cita": "garantizar la accesibilidad universal de los diferentes modos de transporte, cumpliendo con el derecho a la movilidad de las personas con discapacidad",
-   "eleccion": "generales-2023",
-   "id": "pnv-social-4",
-   "pagina": 51,
-   "partido": "pnv",
-   "resumen": "Mejorar la accesibilidad universal en el transporte para personas con discapacidad."
-  },
-  {
-   "cita": "Trabajaremos por la erradicación de toda violencia y explotación sexual infantil",
-   "eleccion": "generales-2023",
-   "id": "pnv-social-5",
-   "pagina": 47,
-   "partido": "pnv",
-   "resumen": "Erradicar la violencia y explotación sexual infantil."
-  },
-  {
-   "cita": "Exixir o cumprimento por parte do Goberno español das súas obrigas en materia de financiamento do SAAD, así como reclamar o pagamento da débeda contraída coa Galiza",
-   "eleccion": "generales-2023",
+   "cita": "reclamar o pagamento da débeda contraída con Galiza desde a aprobación da Lei 39/2006, de 14 de decembro, de promoción da autonomía persoal e atención ás persoas en situación de dependencia",
+   "eleccion": "generales-2026",
    "id": "bng-social-1",
-   "pagina": 19,
+   "pagina": 40,
    "partido": "bng",
-   "resumen": "Exigir al Gobierno el 50 % de financiación del SAAD y el pago de la deuda con Galicia por dependencia"
+   "resumen": "Exigir que el Estado financie el 50 % del SAAD y reclamar la deuda con Galiza"
   },
   {
-   "cita": "Reclamar a transferencia á Galiza do Ingreso Mínimo Vital (IMV) para garantir unha xestión máis áxil e acaída á realidade galega",
-   "eleccion": "generales-2023",
+   "cita": "Exixir que os fondos públicos destinados ao SAAD contribúen a blindar e fortalecer a rede pública de coidados",
+   "eleccion": "generales-2026",
    "id": "bng-social-2",
-   "pagina": 14,
+   "pagina": 40,
    "partido": "bng",
-   "resumen": "Transferir a Galicia el Ingreso Mínimo Vital para crear una renta gallega de inclusión"
+   "resumen": "Dirigir los fondos de dependencia a la red pública de cuidados, no a la privatización"
   },
   {
-   "cita": "Garantir o dereito da autonomía persoal das persoas con discapacidade a través de medidas como o desenvolvemento da figura da asistencia persoal.",
-   "eleccion": "generales-2023",
+   "cita": "Reclamar a transferencia a Galiza do Ingreso Mínimo Vital (IMV) para garantir unha xestión máis áxil e acaída á realidade galega",
+   "eleccion": "generales-2026",
    "id": "bng-social-3",
-   "pagina": 15,
+   "pagina": 21,
    "partido": "bng",
-   "resumen": "Garantizar la autonomía personal de personas con discapacidad con la figura de asistencia personal"
-  },
-  {
-   "cita": "Estabelecer o acceso directo ao 33 % xunto co diagnóstico para as persoas con enfermidades neurodexenerativas.",
-   "eleccion": "generales-2023",
-   "id": "bng-social-4",
-   "pagina": 15,
-   "partido": "bng",
-   "resumen": "Reconocimiento del 33 % de discapacidad junto al diagnóstico en enfermedades neurodegenerativas"
+   "resumen": "Transferir el IMV a Galiza y crear una Renda Galega de Inclusión no inferior al SMI"
   },
   {
    "cita": "Elevar, con carácter global, o investimento en materia de protección social até o situar, como mínimo, no gasto medio do conxunto da Unión Europea",
-   "eleccion": "generales-2023",
-   "id": "bng-social-5",
-   "pagina": 14,
+   "eleccion": "generales-2026",
+   "id": "bng-social-4",
+   "pagina": 21,
    "partido": "bng",
    "resumen": "Elevar la inversión en protección social a la media de la UE, con servicios sociales básicos públicos"
   },
   {
-   "cita": "Garantir a atención presencial sen cita previa en todas as oficinas da Administración, facilitando a accesibilidade aos servizos públicos cando sexa preciso.",
-   "eleccion": "generales-2023",
-   "id": "bng-social-6",
-   "pagina": 19,
+   "cita": "Garantir o dereito da autonomía persoal das persoas con discapacidade a través de medidas como o desenvolvemento e financiamento da figura da asistencia persoal.",
+   "eleccion": "generales-2026",
+   "id": "bng-social-5",
+   "pagina": 41,
    "partido": "bng",
-   "resumen": "Atención presencial sin cita previa en todas las oficinas de la Administración"
+   "resumen": "Desarrollar y financiar la asistencia personal para personas con discapacidad"
   },
   {
-   "cita": "achega económica da Administración Xeral do Estado no financiamento da gratuidade das escolas infantís galegas",
-   "eleccion": "generales-2023",
-   "id": "bng-social-7",
-   "pagina": 24,
+   "cita": "Impulsar un Plan de accesibilidade universal para suprimir as barreiras físicas, cognitivas e sensoriais nas institucións e servizos dependentes do Estado.",
+   "eleccion": "generales-2026",
+   "id": "bng-social-6",
+   "pagina": 41,
    "partido": "bng",
-   "resumen": "Aportación estatal a la gratuidad de las escuelas infantiles"
+   "resumen": "Plan de accesibilidad universal y atención presencial sin cita en la Administración del Estado"
+  },
+  {
+   "cita": "Garantir os dereitos das familias con menores afectados por doenzas graves a través da blindaxe da prestación económica que perciben (CUME)",
+   "eleccion": "generales-2026",
+   "id": "bng-social-7",
+   "pagina": 41,
+   "partido": "bng",
+   "resumen": "Blindar la prestación CUME para familias con menores con enfermedades graves"
+  },
+  {
+   "cita": "Reclamar mellores condicións laborais para as traballadoras dos coidados, a comezar polas traballadoras do SAF e das residencias de maiores.",
+   "eleccion": "generales-2026",
+   "id": "bng-social-8",
+   "pagina": 40,
+   "partido": "bng",
+   "resumen": "Mejorar condiciones laborales de las trabajadoras de cuidados (SAF y residencias)"
+  },
+  {
+   "cita": "Elevación das pensións non contributivas até o 75 % do limiar de pobreza dun fogar unipersoal, inmediatamente e sen agardar o prazo de 2027",
+   "eleccion": "generales-2026",
+   "id": "bng-social-9",
+   "pagina": 19,
+   "partido": "bng",
+   "resumen": "Elevar las pensiones no contributivas al 75 % del umbral de pobreza"
+  },
+  {
+   "cita": "incluíndo a compensación económica das reducións de xornada, a garantía de ingresos en períodos de excedencia e a achega económica da Administración Xeral do Estado no financiamento da gratuidade das escolas infantís galegas",
+   "eleccion": "generales-2026",
+   "id": "bng-social-10",
+   "pagina": 27,
+   "partido": "bng",
+   "resumen": "Aportación estatal a la gratuidad de las escuelas infantiles y compensación de reducciones de jornada"
   }
  ],
  "sin_postura": [],

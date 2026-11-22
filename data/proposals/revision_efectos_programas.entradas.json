@@ -1,0 +1,1403 @@
+{
+ "defensa-otan-permanencia": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-defensa-7"
+     ],
+     "razon": "Critica la industria armamentística europea; no apoya seguir en OTAN.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-defensa-7",
+      "frente-amplio-defensa-1"
+     ],
+     "razon": "Autonomía estratégica europea sí, pero sin defensa integrada ni permanencia en la OTAN; rechaza el 5% OTAN. Efectos opuestos se compensan.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "frente-amplio-defensa-7"
+     ],
+     "razon": "Autonomía estratégica europea al servicio de la ciudadanía; no menciona la OTAN.",
+     "valor": 1
+    },
+    "partido": "frente-amplio",
+    "respuesta": "complementar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España es miembro de la OTAN, lo que implica compromisos con los aliados y la presencia de tropas y bases de Estados Unidos en territorio español. Los partidos difieren en si debe seguir en la alianza y en qué papel ha de tener la defensa europea.",
+   "respuestas": [
+    {
+     "id": "reforzar",
+     "texto": "Seguir en la OTAN y reforzar los contingentes españoles cuando sea necesario."
+    },
+    {
+     "id": "complementar",
+     "texto": "Seguir en la OTAN y avanzar hacia una defensa europea más integrada que la complemente."
+    },
+    {
+     "id": "autonomia-ue",
+     "texto": "Dar prioridad a una defensa y una estrategia de seguridad propias de la UE, con autonomía respecto de la OTAN."
+    },
+    {
+     "id": "salir",
+     "texto": "Salir de la OTAN y poner fin a la presencia militar estadounidense en España."
+    }
+   ],
+   "texto": "¿Qué relación debería tener España con la OTAN?"
+  }
+ },
+ "economia-impuestos-grandes-fortunas": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-economia-6",
+      "podemos-economia-7"
+     ],
+     "razon": "Sube capital pero también impuesto al patrimonio, excluido.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-economia-6",
+      "podemos-economia-7"
+     ],
+     "razon": "Equipara capital a trabajo (coincide), pero crea impuesto permanente a grandes fortunas, que la respuesta excluye: se compensan.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-economia-6"
+     ],
+     "razon": "Equipara tipos del capital a los del trabajo; también quiere impuesto al patrimonio.",
+     "valor": 1
+    },
+    "partido": "podemos",
+    "respuesta": "mas-rentas-capital"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La riqueza elevada puede gravarse mediante impuestos sobre el patrimonio, sobre las rentas del capital o sobre las herencias, o mediante rebajas generales de impuestos. Los partidos defienden enfoques distintos.",
+   "respuestas": [
+    {
+     "id": "impuesto-permanente-fortunas",
+     "texto": "Con un impuesto estatal permanente sobre los grandes patrimonios."
+    },
+    {
+     "id": "mas-rentas-capital",
+     "texto": "Con tipos más altos sobre las rentas del capital elevadas, sin impuesto al patrimonio."
+    },
+    {
+     "id": "no-subir-reducir",
+     "texto": "Sin aumentar su tributación, y con una bajada general de impuestos."
+    }
+   ],
+   "texto": "¿Cómo debería tributar la riqueza más alta en España?"
+  }
+ },
+ "economia-intervencion-precios": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-economia-3",
+      "bng-economia-4",
+      "bng-economia-7"
+     ],
+     "razon": "Rebaja IVA, pero también fija precios; la respuesta excluye topes.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bng-economia-3",
+      "bng-economia-4",
+      "bng-economia-7"
+     ],
+     "razon": "Rebaja permanente del IVA, coincide, pero también fija precio máximo, contrario a 'no fijar precios'; se compensa.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bng-economia-3",
+      "bng-economia-4"
+     ],
+     "razon": "Rebaja permanente del IVA en esenciales, pero también quiere fijar precios.",
+     "valor": 1
+    },
+    "partido": "bng",
+    "respuesta": "bajar-impuestos"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-economia-10"
+     ],
+     "razon": "Compatible con intervención de precios, aunque va más allá.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-economia-10"
+     ],
+     "razon": "Faculta a la CNMC a fijar precios máximos en sectores estratégicos sin limitarlo a emergencias; se aleja de lo temporal.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-economia-10"
+     ],
+     "razon": "Propone fijar precios sin limitarlos a emergencias; se aleja de lo temporal.",
+     "valor": -1
+    },
+    "partido": "frente-amplio",
+    "respuesta": "limites-temporales"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los precios de bienes esenciales como la energía, los combustibles o los alimentos básicos son objeto de debate cuando suben. Las propuestas van desde fijar límites a precios o márgenes hasta vigilar la competencia o cambiar los impuestos.",
+   "respuestas": [
+    {
+     "id": "limites-permanentes",
+     "texto": "Fijar de forma permanente precios máximos o límites a los márgenes en sectores esenciales."
+    },
+    {
+     "id": "limites-temporales",
+     "texto": "Fijar límites a los precios solo de forma temporal, durante situaciones de emergencia."
+    },
+    {
+     "id": "reforzar-competencia",
+     "texto": "No fijar precios; reforzar la CNMC para investigar mercados y sancionar abusos de posición dominante."
+    },
+    {
+     "id": "bajar-impuestos",
+     "texto": "No fijar precios; rebajar impuestos como el IVA sobre los productos esenciales."
+    }
+   ],
+   "texto": "¿Qué instrumentos debe usar el Estado ante los precios de los bienes y servicios esenciales?"
+  }
+ },
+ "educacion-tasas-universitarias": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-educacion-5"
+     ],
+     "razon": "Solo propone gratuidad del primer curso, no total.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-educacion-5"
+     ],
+     "razon": "Solo impulsa gratuidad del primer curso de grado; no propone gratuidad total ni en máster y doctorado. Ni coincide ni se opone claramente.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "psoe-educacion-5"
+     ],
+     "razon": "Propone gratuidad de matrícula solo en primer curso; va en su sentido, sin llegar.",
+     "valor": 1
+    },
+    "partido": "psoe",
+    "respuesta": "gratuidad-total"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Reducir tasas aumenta el gasto público; las becas lo concentran en quien las necesita.",
+   "respuestas": [
+    {
+     "id": "gratuidad-total",
+     "texto": "Matrícula gratuita para todo el alumnado en grado, máster y doctorado."
+    },
+    {
+     "id": "gratuidad-primer-curso",
+     "texto": "Matrícula gratuita solo en el primer curso de grado."
+    },
+    {
+     "id": "becas-derecho",
+     "texto": "Mantener las matrículas y garantizar una beca como derecho a quien la necesite y apruebe."
+    },
+    {
+     "id": "mejorar-becas",
+     "texto": "Mejorar el sistema de becas actual sin cambios en la matrícula."
+    }
+   ],
+   "texto": "¿Cómo debería financiarse el acceso a la universidad pública para el alumnado?"
+  }
+ },
+ "igualdad-leyes-violencia-genero": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-igualdad-1",
+      "bildu-igualdad-3"
+     ],
+     "razon": "Combate discursos que niegan la violencia machista.",
+     "valor": -2
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-igualdad-1",
+      "bildu-igualdad-3"
+     ],
+     "razon": "Amplía el reconocimiento de violencias y combate discursos negacionistas; no propone derogar, lo que se aleja de la respuesta.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [],
+     "razon": "Su programa no plantea derogar la normativa vigente de violencia de género.",
+     "valor": 0
+    },
+    "partido": "bildu",
+    "respuesta": "derogar-sustituir"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-igualdad-1",
+      "frente-amplio-igualdad-2"
+     ],
+     "razon": "Refuerza medidas contra violencia machista; contrario a derogar.",
+     "valor": -2
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-igualdad-1",
+      "frente-amplio-igualdad-2"
+     ],
+     "razon": "Refuerza presupuesto y medidas contra la violencia machista; no plantea derogar la normativa.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [],
+     "razon": "Su programa no plantea derogar la normativa vigente de violencia de género.",
+     "valor": 0
+    },
+    "partido": "frente-amplio",
+    "respuesta": "derogar-sustituir"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "pnv-igualdad-2"
+     ],
+     "razon": "Exige cumplimiento íntegro del Pacto de Estado.",
+     "valor": -2
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "pnv-igualdad-2",
+      "pnv-igualdad-3"
+     ],
+     "razon": "Exige cumplir íntegramente el Pacto de Estado y regular la vicaria; sin derogar.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [],
+     "razon": "Propone cumplir el Pacto de Estado y regular la vicaria, sin derogar leyes.",
+     "valor": 0
+    },
+    "partido": "pnv",
+    "respuesta": "derogar-sustituir"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Existen leyes específicas sobre violencia de género. Los partidos plantean posturas distintas sobre si deben derogarse, ampliarse a más formas de violencia o mantenerse reforzando su aplicación.",
+   "respuestas": [
+    {
+     "id": "derogar-sustituir",
+     "texto": "Derogarlas y sustituirlas por otras normas de protección de las víctimas de violencia."
+    },
+    {
+     "id": "ampliar-formas",
+     "texto": "Reformarlas para ampliar su alcance a más formas de violencia, como la económica, la digital o la vicaria."
+    },
+    {
+     "id": "mantener-reforzar",
+     "texto": "Mantener su contenido actual y reforzar su aplicación con más medios y coordinación."
+    }
+   ],
+   "texto": "¿Qué cambios, si los hay, haría en las leyes actuales sobre violencia de género?"
+  }
+ },
+ "igualdad-paridad-listas": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-igualdad-7"
+     ],
+     "razon": "Compatible con su objetivo de paridad, aunque no lo concreta.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-igualdad-7"
+     ],
+     "razon": "Pide la mitad de los puestos en todos los niveles; no menciona la cremallera ni permitir más mujeres seguidas. Ni encaja ni se opone claramente.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-igualdad-7"
+     ],
+     "razon": "Pide la mitad de puestos, por encima de una cremallera mínima.",
+     "valor": -1
+    },
+    "partido": "podemos",
+    "respuesta": "cremallera-minimo"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La ley de paridad actual exige representación equilibrada; se debate cuánto reforzarla o flexibilizarla.",
+   "respuestas": [
+    {
+     "id": "paridad-total",
+     "texto": "Garantizar por ley que las mujeres ocupen la mitad de los puestos en todos los niveles del Estado."
+    },
+    {
+     "id": "cremallera-minimo",
+     "texto": "Mantener la lista cremallera como mínimo, permitiendo más mujeres seguidas en puestos elegibles."
+    },
+    {
+     "id": "seguimiento",
+     "texto": "Mantener la ley actual y reforzar su seguimiento con informes públicos."
+    }
+   ],
+   "texto": "¿Cómo debería garantizarse la presencia de mujeres en listas electorales y cargos públicos?"
+  }
+ },
+ "inmigracion-menores-no-acompanados": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-inmigracion-7"
+     ],
+     "razon": "Condiciona cualquier reparto al esfuerzo propio y compensación.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-inmigracion-7"
+     ],
+     "razon": "Acepta un reparto si cuenta el esfuerzo previo y hay compensación, pero no menciona carácter obligatorio ni fondo estatal; parcial y ambiguo.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-inmigracion-7"
+     ],
+     "razon": "Acepta repartos si se tiene en cuenta el esfuerzo de acogida.",
+     "valor": 1
+    },
+    "partido": "junts",
+    "respuesta": "reparto-obligatorio"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Hoy la atención recae sobre todo en las comunidades donde llegan. Las alternativas difieren en quién asume el coste y en si se prevé el retorno.",
+   "respuestas": [
+    {
+     "id": "retorno",
+     "texto": "Devolverlos a sus familias o instituciones de origen, con el Estado asumiendo la atención inicial."
+    },
+    {
+     "id": "reparto-obligatorio",
+     "texto": "Establecer un reparto obligatorio entre comunidades con un fondo estatal de acogida."
+    },
+    {
+     "id": "reparto-compensado",
+     "texto": "Repartirlos teniendo en cuenta el esfuerzo ya realizado por cada territorio, con compensación económica."
+    },
+    {
+     "id": "apoyo-estatal",
+     "texto": "Mantener el sistema actual y reforzarlo con equipos de apoyo y un itinerario común para extutelados."
+    }
+   ],
+   "texto": "¿Qué debería hacerse con los menores extranjeros que llegan solos?"
+  }
+ },
+ "inmigracion-regularizacion": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-inmigracion-3"
+     ],
+     "razon": "Propone facilitar trámites e integración, opuesto al veto total.",
+     "valor": -2
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-inmigracion-3"
+     ],
+     "razon": "Propone simplificar trámites y dar seguridad jurídica, pero no trata expresamente la regularización; se aleja del veto total, sin ser contrario.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [],
+     "razon": "El programa no trata la regularización de personas sin permiso.",
+     "valor": 0
+    },
+    "partido": "psoe",
+    "respuesta": "sin-regularizar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La ley actual prevé vías individuales para obtener la residencia estando ya en España, como el arraigo (permiso que se concede por vínculos sociales o laborales con el país). Los partidos discrepan sobre si la regularización, es decir, conceder permiso de residencia a quien no lo tiene, debe hacerse con un procedimiento permanente, con las vías ya previstas o con límites más estrictos.",
+   "respuestas": [
+    {
+     "id": "permanente",
+     "texto": "Crear un procedimiento de regularización estable y permanente, abierto siempre que se cumplan los requisitos."
+    },
+    {
+     "id": "vias-actuales",
+     "texto": "Aplicar y desarrollar las vías de regularización que ya prevé la ley, sin crear un procedimiento nuevo."
+    },
+    {
+     "id": "solo-individual",
+     "texto": "Prohibir las regularizaciones masivas y permitir solo la regularización individual en casos excepcionales."
+    },
+    {
+     "id": "sin-regularizar",
+     "texto": "No permitir en ningún caso la regularización de quien haya entrado de forma irregular en España."
+    }
+   ],
+   "texto": "¿Qué criterio debería seguir España para conceder permiso de residencia a las personas extranjeras que viven en el país sin él?"
+  }
+ },
+ "medio_ambiente-calendario-nuclear": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-medio_ambiente-1"
+     ],
+     "razon": "Solo revisión condicionada, no eliminación general.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-medio_ambiente-1"
+     ],
+     "razon": "Solo propone revisar el calendario de las nucleares catalanas si faltan renovables; no elimina el calendario ni amplía vida útil explícitamente.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-medio_ambiente-1"
+     ],
+     "razon": "Revisa el calendario si el suministro no se garantiza; coincide solo en parte.",
+     "valor": 1
+    },
+    "partido": "junts",
+    "respuesta": "eliminar-calendario"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Actualmente existe un calendario de cierre escalonado de las centrales nucleares españolas. Las propuestas de los partidos difieren sobre si mantenerlo, revisarlo o eliminarlo.",
+   "respuestas": [
+    {
+     "id": "mantener-calendario",
+     "texto": "Mantener el calendario de cierre vigente, sin cambios en las fechas previstas"
+    },
+    {
+     "id": "revisar-catalanas",
+     "texto": "Revisar el calendario solo si hay riesgo para el suministro eléctrico"
+    },
+    {
+     "id": "eliminar-calendario",
+     "texto": "Eliminar el calendario de cierre y ampliar la vida útil de las centrales"
+    }
+   ],
+   "texto": "¿Qué debería hacerse con el calendario de cierre de las centrales nucleares en España?"
+  }
+ },
+ "medio_ambiente-ritmo-climatico": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-medio_ambiente-1"
+     ],
+     "razon": "Compatible, pero propone más ambición.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-medio_ambiente-1"
+     ],
+     "razon": "Quiere revisar al alza el PNIEC: no se opone a mantener, pero va más allá; encaja mejor con adelantar.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bildu-medio_ambiente-1"
+     ],
+     "razon": "Quiere revisar al alza el PNIEC; mantener los objetivos actuales se queda corto.",
+     "valor": -1
+    },
+    "partido": "bildu",
+    "respuesta": "mantener"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-medio_ambiente-1"
+     ],
+     "razon": "Compatible, aunque sus metas son más exigentes.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-medio_ambiente-1"
+     ],
+     "razon": "Objetivos del 65 % y 95 % superan los vigentes; compatible pero apunta a más exigencia.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-medio_ambiente-1"
+     ],
+     "razon": "Pide 65 % para 2030 y 95 % para 2040; mantener objetivos menos ambiciosos no encaja.",
+     "valor": -1
+    },
+    "partido": "erc",
+    "respuesta": "mantener"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-medio_ambiente-3"
+     ],
+     "razon": "Mantiene objetivos climáticos; no propone alargar.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "junts-medio_ambiente-3",
+      "junts-medio_ambiente-1"
+     ],
+     "razon": "Mantiene metas climáticas 2030/2050; solo revisa el calendario nuclear, lo que no es alargar la descarbonización.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "junts-medio_ambiente-1"
+     ],
+     "razon": "Propone revisar el calendario nuclear por suministro, aunque mantiene metas de 2030 y 2050.",
+     "valor": 1
+    },
+    "partido": "junts",
+    "respuesta": "ralentizar"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-medio_ambiente-1"
+     ],
+     "razon": "Compatible, pero propone ir más allá.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-medio_ambiente-1"
+     ],
+     "razon": "Pide 55-65 % en 2030 y neutralidad en 2040: más exigente que lo vigente, no solo mantener.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-medio_ambiente-1"
+     ],
+     "razon": "Pide más ambición: 65 % en 2030 y neutralidad en 2040; mantener objetivos se queda corto.",
+     "valor": -1
+    },
+    "partido": "podemos",
+    "respuesta": "mantener"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Objetivos más exigentes reducen antes las emisiones, pero pueden suponer costes para industria, campo y familias; objetivos más flexibles alivian esos costes.",
+   "respuestas": [
+    {
+     "id": "adelantar",
+     "texto": "Fijar objetivos más exigentes y adelantar los plazos de reducción de emisiones"
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantener los objetivos climáticos europeos vigentes sin rebajarlos"
+    },
+    {
+     "id": "ralentizar",
+     "texto": "Revisar los plazos de descarbonización y alargarlos donde convenga"
+    },
+    {
+     "id": "suprimir",
+     "texto": "Suprimir las obligaciones climáticas de origen europeo y nacional"
+    }
+   ],
+   "texto": "¿Qué ritmo deberían seguir las políticas contra el cambio climático?"
+  }
+ },
+ "seguridad_justicia-ley-mordaza": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-seguridad_justicia-1"
+     ],
+     "razon": "Deroga y revisa el marco; no menciona ley nueva.",
+     "valor": 0
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-seguridad_justicia-1"
+     ],
+     "razon": "Deroga la ley y revisa el marco normativo, pero no promete explícitamente una ley nueva; encaje parcial.",
+     "valor": 1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-seguridad_justicia-1"
+     ],
+     "razon": "Derogar la ley mordaza y revisar todo el marco normativo, implicando nueva regulación.",
+     "valor": 2
+    },
+    "partido": "erc",
+    "respuesta": "sustituir"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-seguridad_justicia-1"
+     ],
+     "razon": "Deroga la ley, pero promueve nueva regulación.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-seguridad_justicia-1"
+     ],
+     "razon": "Deroga la ley pero promueve una nueva regulación garantista; coincide solo en derogar, contradice 'no sustituirla'.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-seguridad_justicia-1"
+     ],
+     "razon": "Deroga la ley pero exige nueva regulación garantista; derogación sin sustituir es contraria.",
+     "valor": -2
+    },
+    "partido": "podemos",
+    "respuesta": "derogar"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Esta ley regula las manifestaciones, las identificaciones policiales y las sanciones administrativas por conductas en la vía pública. Los partidos plantean posturas distintas sobre ella.",
+   "respuestas": [
+    {
+     "id": "derogar",
+     "texto": "Derogarla y no sustituirla por una norma equivalente."
+    },
+    {
+     "id": "sustituir",
+     "texto": "Derogarla y aprobar en su lugar una ley nueva."
+    },
+    {
+     "id": "reformar",
+     "texto": "Conservarla y modificar solo algunos de sus artículos."
+    },
+    {
+     "id": "endurecer",
+     "texto": "No modificarla y endurecer las penas por disturbios violentos."
+    }
+   ],
+   "texto": "¿Qué debería hacerse con la Ley Orgánica 4/2015 de protección de la seguridad ciudadana?"
+  }
+ },
+ "seguridad_justicia-prision-permanente": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "pp-seguridad_justicia-2"
+     ],
+     "razon": "Mantiene la pena, aunque propone ampliarla; compatible en parte.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "pp-seguridad_justicia-2"
+     ],
+     "razon": "Mantiene la pena pero propone ampliarla a más delitos; 'mismos delitos' no coincide ni se opone del todo.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "pp-seguridad_justicia-2"
+     ],
+     "razon": "Quiere ampliarla a más delitos; mantenerla igual se queda corto.",
+     "valor": -1
+    },
+    "partido": "pp",
+    "respuesta": "mantener"
+   },
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "vox-seguridad_justicia-1"
+     ],
+     "razon": "Mantiene la pena, aunque quiere ampliarla.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "vox-seguridad_justicia-1"
+     ],
+     "razon": "Pide máximas condenas y ampliarla; mantenerla sin cambios no encaja del todo, aunque no la suprime.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "vox-seguridad_justicia-1"
+     ],
+     "razon": "Quiere ampliarla; mantenerla igual se queda corto.",
+     "valor": -1
+    },
+    "partido": "vox",
+    "respuesta": "mantener"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La prisión permanente revisable es una pena de cárcel de duración indefinida que un tribunal revisa pasado un tiempo. Los programas de los partidos difieren sobre si debe existir y a qué delitos se aplica.",
+   "respuestas": [
+    {
+     "id": "ampliar",
+     "texto": "Mantenerla y aplicarla a más delitos de los actuales."
+    },
+    {
+     "id": "mantener",
+     "texto": "Mantenerla para los mismos delitos que ahora."
+    },
+    {
+     "id": "derogar",
+     "texto": "Suprimirla del Código Penal."
+    }
+   ],
+   "texto": "¿Qué debería pasar con la prisión permanente revisable?"
+  }
+ },
+ "social-ayuda-crianza": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "psoe-social-1"
+     ],
+     "razon": "Prestación por crianza para todos los hogares, aunque redistributiva.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "psoe-social-1"
+     ],
+     "razon": "Prestación para todos los hogares, pero con protección adicional a renta baja: coincide solo en parte con cuantía igual.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "psoe-social-1"
+     ],
+     "razon": "Prestación para todos los hogares, pero con diseño redistributivo y más protección a renta baja.",
+     "valor": -1
+    },
+    "partido": "psoe",
+    "respuesta": "universal-fija"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Las ayudas a las familias con hijos pueden darse a todos los hogares con menores o dirigirse a los de menor renta. También pueden darse como pago directo o a través del IRPF.",
+   "respuestas": [
+    {
+     "id": "universal-fija",
+     "texto": "Una prestación mensual de la misma cuantía para todas las familias con menores, sea cual sea su renta"
+    },
+    {
+     "id": "universal-complemento",
+     "texto": "Una prestación para todos los hogares con menores, con un complemento adicional para los de renta baja"
+    },
+    {
+     "id": "solo-vulnerables",
+     "texto": "Ayudas directas reservadas a las familias vulnerables y a los menores en riesgo, sin prestación general"
+    },
+    {
+     "id": "deducciones",
+     "texto": "Deducciones fiscales por hijos en el IRPF, con un pago reembolsable para quienes tienen rentas bajas"
+    }
+   ],
+   "texto": "¿Qué tipo de ayuda económica debería dar el Estado a las familias con hijos?"
+  }
+ },
+ "social-ingreso-minimo-acceso": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-social-4"
+     ],
+     "razon": "Potenciar el IMV es compatible, aunque va más allá.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-social-4"
+     ],
+     "razon": "Propone renta universal incondicionada, que elimina la condición de renta que esta respuesta mantiene.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-social-4"
+     ],
+     "razon": "Quiere renta sin condición de renta, no ampliar la condicionada.",
+     "valor": -1
+    },
+    "partido": "podemos",
+    "respuesta": "ampliar-cobertura"
+   }
+  ],
+  "pregunta": {
+   "contexto": "El Ingreso Mínimo Vital es una prestación estatal para hogares con ingresos bajos. Las propuestas de los partidos difieren en quién puede recibirlo y con qué requisitos.",
+   "respuestas": [
+    {
+     "id": "universal",
+     "texto": "Convertirlo en una renta para toda la población, sin condición de nivel de renta"
+    },
+    {
+     "id": "ampliar-cobertura",
+     "texto": "Mantener la condición de renta, con mayor cuantía y requisitos más flexibles para llegar a más hogares"
+    },
+    {
+     "id": "mantener-agilizar",
+     "texto": "Mantener requisitos y cuantías actuales, con una concesión más ágil y automática"
+    },
+    {
+     "id": "vinculo-espana",
+     "texto": "Mantener la condición de renta, y limitar el acceso según la nacionalidad o el arraigo en España"
+    }
+   ],
+   "texto": "¿Qué criterios de acceso debería tener el Ingreso Mínimo Vital, la ayuda estatal para hogares con pocos recursos?"
+  }
+ },
+ "territorial-lenguas-administracion": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-territorial-5"
+     ],
+     "razon": "No propone exigir lengua a jueces y fiscales.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "psoe-territorial-5"
+     ],
+     "razon": "Apoya cooficiales en Cortes y AGE territorial, pero no propone exigir lengua a jueces y fiscales; encaja solo parcialmente (uso), sin requisito.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "psoe-territorial-5"
+     ],
+     "razon": "Uso cooficial en Cortes y AGE territorial; nada sobre requisitos a jueces.",
+     "valor": 1
+    },
+    "partido": "psoe",
+    "respuesta": "uso-y-requisito"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Se refiere al uso de las lenguas cooficiales en el Congreso, en la Administración General del Estado y en los requisitos lingüísticos para determinados puestos públicos.",
+   "respuestas": [
+    {
+     "id": "castellano-comun",
+     "texto": "El castellano como lengua de los debates del Congreso, sin exigir lenguas cooficiales para acceder a plazas públicas."
+    },
+    {
+     "id": "uso-territorial",
+     "texto": "Uso de las cooficiales en las Cortes y en la atención de la Administración estatal en sus territorios."
+    },
+    {
+     "id": "uso-todo-estado",
+     "texto": "Uso de cualquier lengua oficial ante todas las administraciones e instituciones del Estado."
+    },
+    {
+     "id": "uso-y-requisito",
+     "texto": "Uso en todas las instituciones del Estado y, además, exigir la lengua propia a jueces y fiscales del territorio."
+    }
+   ],
+   "texto": "¿Qué papel deben tener las lenguas cooficiales en las instituciones del Estado y en el acceso a puestos públicos?"
+  }
+ },
+ "trabajo-cuota-autonomos": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-trabajo-5"
+     ],
+     "razon": "Adaptar cuotas a ingresos reales, pero con tramos.",
+     "valor": 1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-trabajo-5"
+     ],
+     "razon": "Cuotas según ingresos reales con tramos progresivos: encaja con escalones, no con porcentaje del beneficio sin escalones; parcialmente compatible con progresividad.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-trabajo-5"
+     ],
+     "razon": "Tramos progresivos de ingresos, no porcentaje del beneficio.",
+     "valor": -1
+    },
+    "partido": "erc",
+    "respuesta": "porcentaje-beneficio"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Las propuestas de los partidos difieren en si la cuota debe depender de cuánto tiempo lleva activo el autónomo, de cuánto ingresa por escalones o de un porcentaje de lo que gana. Cada opción cambia lo que paga cada autónomo y lo que recauda la Seguridad Social.",
+   "respuestas": [
+    {
+     "id": "exencion-inicio",
+     "texto": "Los autónomos nuevos, o los jóvenes, no pagan cuota durante los primeros años de actividad, sea cual sea lo que ganen."
+    },
+    {
+     "id": "cero-bajo-minimo-escalones",
+     "texto": "No pagan cuota quienes ganan menos que el salario mínimo anual. Por encima de esa cifra pagan una cuota fija que sube por escalones de ingresos."
+    },
+    {
+     "id": "porcentaje-beneficio",
+     "texto": "Pagan un porcentaje de su beneficio real, que sube a medida que ganan más, sin escalones fijos de ingresos."
+    }
+   ],
+   "texto": "¿Cómo debería calcularse la cuota a la Seguridad Social de los autónomos?"
+  }
+ },
+ "trabajo-jornada-laboral": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-trabajo-1"
+     ],
+     "razon": "Insuficiente frente a su objetivo de 32 horas.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-trabajo-1"
+     ],
+     "razon": "Propone 32 horas sin bajar salario; 37,5 va en su dirección pero queda corto. Neutral.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-trabajo-1"
+     ],
+     "razon": "No menciona 37,5; su reducción a 32 horas es más profunda.",
+     "valor": 1
+    },
+    "partido": "bildu",
+    "respuesta": "37-5"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-trabajo-1"
+     ],
+     "razon": "Más profunda que su propuesta de 37,5 horas.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-trabajo-1"
+     ],
+     "razon": "Propone 37,5 horas sin reducción salarial; una reducción más profunda no la plantea, pero comparte la dirección.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-trabajo-1"
+     ],
+     "razon": "No menciona 32 ni 30; su reducción a 37,5 apunta en esa dirección.",
+     "valor": 1
+    },
+    "partido": "erc",
+    "respuesta": "32-30"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-trabajo-2"
+     ],
+     "razon": "Queda muy por debajo de su objetivo de 30 horas.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-trabajo-2"
+     ],
+     "razon": "Plantea 35 y luego 30 horas; 37,5 es menos ambicioso pero en la misma dirección. Neutral.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-trabajo-2"
+     ],
+     "razon": "No menciona 37,5; su primer paso de 35 horas es más ambicioso.",
+     "valor": 1
+    },
+    "partido": "podemos",
+    "respuesta": "37-5"
+   }
+  ],
+  "pregunta": {
+   "contexto": "La jornada legal máxima actual es de 40 horas semanales. Reducirla puede mejorar el tiempo libre, pero supone costes y ajustes para las empresas.",
+   "respuestas": [
+    {
+     "id": "mantener",
+     "texto": "Mantenerla como está y que cada empresa o sector pacte lo que quiera, sin imponer una reducción legal."
+    },
+    {
+     "id": "37-5",
+     "texto": "Reducirla por ley a 37,5 horas semanales sin bajar el salario."
+    },
+    {
+     "id": "35",
+     "texto": "Reducirla a 35 horas semanales sin bajar el salario."
+    },
+    {
+     "id": "32-30",
+     "texto": "Reducirla de forma más profunda, a 32 horas o incluso 30 semanales, o a cuatro días, sin bajar el salario."
+    }
+   ],
+   "texto": "¿Qué hay que hacer con la jornada laboral semanal máxima?"
+  }
+ },
+ "ue_exterior-israel-medidas": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-ue_exterior-1"
+     ],
+     "razon": "Propone medidas mucho más duras.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bildu-ue_exterior-1"
+     ],
+     "razon": "Aislamiento total de Israel y ruptura del tratado, sin solución de dos Estados; va mucho más allá de sanciones selectivas.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bildu-ue_exterior-1"
+     ],
+     "razon": "Propone aislamiento económico y político de Israel; sanciones selectivas son afines.",
+     "valor": 1
+    },
+    "partido": "bildu",
+    "respuesta": "sanciones-selectivas"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-ue_exterior-4"
+     ],
+     "razon": "Condena dura, sin sanciones concretas.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-ue_exterior-4"
+     ],
+     "razon": "Solo condena a Israel y reconoce Palestina; no menciona sanciones ni dos Estados.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "estimada",
+     "pruebas": [
+      "bng-ue_exterior-4"
+     ],
+     "razon": "Condena a Israel; sanciones a quien obstaculice son compatibles, sin detallarlas.",
+     "valor": 1
+    },
+    "partido": "bng",
+    "respuesta": "sanciones-selectivas"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-ue_exterior-1"
+     ],
+     "razon": "Propone medidas más amplias que sanciones selectivas.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "erc-ue_exterior-1"
+     ],
+     "razon": "Presiona a la UE para suspender el acuerdo; medidas más duras, no dos Estados ni sanciones selectivas.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "erc-ue_exterior-1"
+     ],
+     "razon": "Pide suspender el acuerdo UE-Israel y embargo; compatible con sanciones de la UE.",
+     "valor": 1
+    },
+    "partido": "erc",
+    "respuesta": "sanciones-selectivas"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-ue_exterior-1",
+      "frente-amplio-ue_exterior-2"
+     ],
+     "razon": "Va más allá de sanciones selectivas.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "frente-amplio-ue_exterior-1",
+      "frente-amplio-ue_exterior-2"
+     ],
+     "razon": "Embargo y denuncia del acuerdo UE-Israel: dirección afín pero más dura; sin dos Estados explícitos.",
+     "valor": 0
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "frente-amplio-ue_exterior-1",
+      "frente-amplio-ue_exterior-2"
+     ],
+     "razon": "Propone medidas contra Israel, aunque no sanciones por obstaculizar dos Estados.",
+     "valor": 1
+    },
+    "partido": "frente-amplio",
+    "respuesta": "sanciones-selectivas"
+   },
+   {
+    "a": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-ue_exterior-4"
+     ],
+     "razon": "Propone medidas mucho más duras.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "estimada",
+     "pruebas": [
+      "podemos-ue_exterior-4",
+      "podemos-ue_exterior-5"
+     ],
+     "razon": "Ruptura total y embargo; propone descolonización, no dos Estados con sanciones selectivas.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "podemos-ue_exterior-4",
+      "podemos-ue_exterior-5"
+     ],
+     "razon": "Propone medidas contra Israel más intensas, sin mencionar sanciones selectivas.",
+     "valor": 1
+    },
+    "partido": "podemos",
+    "respuesta": "sanciones-selectivas"
+   }
+  ],
+  "pregunta": {
+   "contexto": "Los programas proponen desde la mediación diplomática hasta medidas de distinta intensidad en las relaciones con el Gobierno de Israel.",
+   "respuestas": [
+    {
+     "id": "diplomacia",
+     "texto": "Impulsar la vía diplomática y la solución de dos Estados, sin adoptar medidas contra Israel."
+    },
+    {
+     "id": "sanciones-selectivas",
+     "texto": "Impulsar los dos Estados con sanciones de la UE a quienes obstaculicen esa solución."
+    },
+    {
+     "id": "embargo-suspension",
+     "texto": "Aprobar un embargo de armas a Israel y suspender el acuerdo de asociación UE-Israel."
+    },
+    {
+     "id": "ruptura",
+     "texto": "Romper las relaciones diplomáticas, culturales y comerciales con Israel."
+    }
+   ],
+   "texto": "¿Qué medidas debería adoptar España ante el conflicto entre Israel y Palestina?"
+  }
+ },
+ "ue_exterior-ucrania-apoyo": {
+  "casillas": [
+   {
+    "a": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bng-ue_exterior-2"
+     ],
+     "razon": "Busca salida negociada, pero cesa el envío de armas.",
+     "valor": -1
+    },
+    "arbitro": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bng-ue_exterior-2"
+     ],
+     "razon": "Pide salida negociada, pero cesar el envío de armas contradice mantener la ayuda a Ucrania; encaja mejor con alto el fuego sin armas.",
+     "valor": -1
+    },
+    "b": {
+     "confianza": "documentada",
+     "pruebas": [
+      "bng-ue_exterior-2"
+     ],
+     "razon": "Busca salida negociada, pero rechaza el envío de armas; coincide en parte.",
+     "valor": 1
+    },
+    "partido": "bng",
+    "respuesta": "ayuda-con-diplomacia"
+   }
+  ],
+  "pregunta": {
+   "contexto": "España participa en la respuesta internacional a la guerra en Ucrania. Los programas difieren en el tipo de ayuda que debe darse y en el papel que debe tener la negociación.",
+   "respuestas": [
+    {
+     "id": "apoyo-militar-sanciones",
+     "texto": "Mantener el apoyo militar, económico y político a Ucrania y las sanciones a Rusia."
+    },
+    {
+     "id": "ayuda-con-diplomacia",
+     "texto": "Mantener la ayuda a Ucrania, sobre todo la europea, y dar a la negociación un papel central."
+    },
+    {
+     "id": "alto-fuego-sin-armas",
+     "texto": "Impulsar un alto el fuego y una mediación internacional, y dejar de enviar armas."
+    }
+   ],
+   "texto": "¿Qué posición debería adoptar España ante la guerra de Ucrania?"
+  }
+ }
+}

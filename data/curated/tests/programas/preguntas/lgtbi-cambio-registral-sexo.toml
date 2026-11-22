@@ -1,0 +1,24 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: PP propone eliminar la autodeterminación registral del sexo; Frente Amplio, ERC, BNG y Podemos piden desplegar la ley y reconocer a personas no binarias; Podemos y BNG incluyen a menores; Junts se opone a recortar la Ley 4/2023.
+
+id = "lgtbi-cambio-registral-sexo"
+tema = "lgtbi"
+texto = "¿Cómo debería regularse el cambio de sexo en el Registro Civil?"
+contexto = "Actualmente la ley permite cambiar la mención registral del sexo por voluntad de la persona. Algunas opciones buscan más seguridad jurídica y otras más autonomía personal."
+propuestas = ["pp-lgtbi-1", "frente-amplio-lgtbi-1", "podemos-lgtbi-3", "erc-lgtbi-1", "bng-lgtbi-2", "junts-lgtbi-4", "bng-lgtbi-1"]
+
+[[respuestas]]
+id = "eliminar-autodeterminacion"
+texto = "Eliminar la libre decisión de la persona y exigir otros criterios para cambiar el sexo registral."
+
+[[respuestas]]
+id = "mantener-ley"
+texto = "Mantener la ley actual y aplicarla de forma efectiva en todo el territorio."
+
+[[respuestas]]
+id = "ampliar-no-binario"
+texto = "Mantener la ley y ampliarla para reconocer también a las personas no binarias en los documentos."
+
+[[respuestas]]
+id = "ampliar-menores"
+texto = "Ampliar la ley y quitar obstáculos para que los menores de 14 años puedan decidir su género."

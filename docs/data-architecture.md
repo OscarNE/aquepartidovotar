@@ -111,10 +111,11 @@ La web ofrece **dos tests** con preguntas propias, cada uno en `tests/<test>/`
 
 - **`votaciones`**: las pruebas son lo que votó cada partido en el Congreso. Es estable:
   la legislatura ya está votada.
-- **`programas`**: las pruebas son los programas electorales. Mientras no se publiquen
-  los del 29-N se trabaja con los de las generales de 2023; al salir los nuevos se
-  capturan como versión nueva y **se regeneran las preguntas** del test (decisión del
-  2026-10-25), no solo los efectos. Ver [Actualizar](#actualizar-y-sacar-una-versión).
+- **`programas`**: las pruebas son los programas electorales del 29-N (la elección la
+  dice `eleccion` en su `test.toml`). Hasta el 2026-11-22 usó los de las generales de
+  2023; al salir los nuevos **se regeneraron las preguntas** del test (decisión del
+  2026-10-25), no solo los efectos, y lo de 2023 quedó archivado. Ver
+  [Actualizar](#actualizar-y-sacar-una-versión).
 
 En cada test el usuario elige el test corto, una pregunta por tema (hoy 20), o el de 50:
 son las N primeras de `seleccion.csv`, que ordena las preguntas repartiendo los temas
@@ -161,9 +162,10 @@ valor. Desde el 2026-10-25 la última revisión la hace Opus en la pipeline (`aq
 | `tests/votaciones/excluidas.csv` | El agente, al revisar las respuestas que puntúan casi igual (2026-10-18: 3); la revisión final de Opus (2026-10-25: 1, con su razón) | No |
 | `tests/votaciones/seleccion.csv` | `aqpv pipeline` (2026-10-25, tras la revisión final): 50 en 20 temas, 26 de ellas adoptadas ahora; fuera lo excluido y lo defectuoso sin revisar; las de solo dos respuestas, con menos prioridad (quedan 6) | El criterio (round robin, listones, variedad de asuntos); la lista, no |
 | `tests/votaciones/efectos.csv` | Doble codificación LLM, árbitro y revisión final de Opus de las casillas dudosas (`aqpv pipeline`, 2026-10-25), con columna `version` de la pregunta: 2.250 filas. Sin `DUDOSO` en preguntas del test; quedan 12 en preguntas adoptadas fuera de él | No |
-| `tests/*/test.toml` | Títulos, descripciones y `partidos_fuera` (Podemos en programas), propuestos por el agente | No |
-| `programas.csv` | El agente: URLs de los programas de 2023 buscadas por él (PSOE y Junts, copias en prensa) | No |
-| `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline: posiciones con cita verificada (2026-10-18); banco regenerado y selección de 50 con la revisión final de Opus (2026-10-25: 7 adoptadas reescritas, 1 mantenida; 3 de solo dos respuestas); 2.340 efectos, sin `DUDOSO` | No |
+| `tests/*/test.toml` | Títulos, descripciones y `partidos_fuera`, propuestos por el agente; el 2026-11-22, `eleccion = "generales-2026"` en programas, Sumar fuera de programas y Frente Amplio fuera de votaciones | Que Frente Amplio entre solo en programas y que votaciones siga con los votos de Sumar, sí (2026-11-22) |
+| `programas.csv` | El agente: URLs de los programas de 2023 buscadas por él (PSOE y Junts, copias en prensa); las del 29-N (2026-11-22), comprobadas en navegador una a una: 7 en la web del partido, PSOE, Junts y EH Bildu en su web de campaña, Podemos en copia de heraldo.es | Esperar a Junts antes de relanzar, sí; las URLs, no |
+| `partidos.csv` (fila `frente-amplio`) | El agente (2026-11-22), a petición de una persona: color de frenteamplio.info, descripción factual | No |
+| `tests/programas/preguntas/*.toml`, `seleccion.csv`, `efectos.csv` | Todo por el pipeline (`aqpv pipeline --test programas`, 2026-11-22) a partir de los programas del 29-N, desde cero. Lo de 2023 (75 preguntas, selección y efectos, con sus proposals) está en `data/archivo/generales-2023/programas/` | Archivar lo de 2023 en vez de borrarlo, sí |
 | `votacion_iniciativa.csv`, `pruebas.csv` | Vacíos | — |
 | `corrientes.csv` | El agente (2026-10-25), aplicando la regla de inclusión a una búsqueda web de organizaciones y sus declaraciones: 26, con la IV Internacional a petición de una persona | La regla, sí; la lista y las URLs, no |
 | `eleccion.toml`, `paginas.toml` | El agente (2026-10-25), a petición de una persona: `generales-2026` para el 29-N, `min_preguntas = 2` | El id de la elección y el umbral, sí |
@@ -186,10 +188,17 @@ tests de 10. Quien revise algo, que lo diga en la `nota` (efectos) o en un comen
 
 `partidos.csv` lista **partidos parlamentarios**: aquellos cuyos votos y documentos
 son las pruebas. El test compara con **candidaturas** (lo que aparece en la papeleta),
-y no tienen por qué coincidir: para el 29-N, Sumar, IU, Más Madrid y Comuns se
-presentan como Frente Amplio y Podemos podría ir por separado. Los votos de cada
-partido se mantienen separados siempre (Podemos y Sumar han votado distinto); cómo se
-agrupan en candidaturas se decidirá cuando la Junta Electoral las proclame.
+y no tienen por qué coincidir: para el 29-N, IU, Movimiento Sumar, Más Madrid, Comuns y
+otras se presentan como Frente Amplio, y Podemos va por separado (salvo en Canarias y la
+Comunitat Valenciana). Los votos de cada partido se mantienen separados siempre (Podemos
+y Sumar han votado distinto).
+
+Decisión del 2026-11-22: `frente-amplio` es una fila más de `partidos.csv`, sin
+formaciones ni grupo (no tiene votos propios). Entra en el test de programas con su
+programa, donde Sumar queda fuera (no tiene propio); en el de votaciones queda fuera y
+los votos siguen siendo los de Sumar. Cada test lo dice en su `partidos_fuera`, que
+respetan también los packs: añadir a alguien fuera de un test no cambia la entrada de
+sus etapas LLM.
 
 ### Efectos: qué significa cada valor
 
@@ -266,7 +275,9 @@ URL de su PDF).
 `curated/programas.csv` decide qué documento cuenta como programa de cada partido en
 cada elección (con su URL y una nota si es una copia o no es un programa completo).
 Una fila sin URL es un partido sin programa propio (Podemos en 2023, que fue dentro de
-Sumar); `tests/programas/test.toml` lo deja fuera de ese test (`partidos_fuera`).
+Sumar; Sumar en 2026, dentro de Frente Amplio); `tests/programas/test.toml` lo deja
+fuera de ese test (`partidos_fuera`). Qué elección usa el test lo dice `eleccion` en ese
+mismo `test.toml`.
 
 - `aqpv fetch programas`: un PDF por partido y elección, inmutable, con clave
   `<eleccion>/<partido>` en `raw/programas/`. Un programa nuevo (los del 29-N) es otra
@@ -275,11 +286,13 @@ Sumar); `tests/programas/test.toml` lo deja fuera de ese test (`partidos_fuera`)
   normalizado (NFKC, palabras partidas a final de línea unidas, espacios colapsados)
   para poder buscar citas literales.
 
-Hoy: los programas de las generales de 2023. ERC, Junts y BNG publicaron el suyo en su
-lengua; las citas van en la lengua original y los resúmenes, en castellano. El de EH
-Bildu es un documento de 16 páginas ("Compromiso"), no un programa extenso: tendrá
-menos posturas. PSOE y Junts son copias (ara.cat, RTVE) porque el original no se puede
-descargar o ya no está.
+Hoy: los programas del 29-N (`generales-2026`). ERC y Junts publicaron el suyo en
+catalán y el BNG en gallego; las citas van en la lengua original y los resúmenes, en
+castellano. El de Vox es corto (formato A5, unos 47.000 caracteres): tendrá menos
+posturas. PSOE, Junts y EH Bildu están en su web de campaña (la de psoe.es es el mismo
+PDF tras una protección antibots); el de Podemos es una copia de heraldo.es porque
+podemos.info aún no lo enlazaba. Los de 2023 siguen en `raw/` y en
+`posiciones_programas.jsonl` (sus claves empiezan por la elección).
 
 **Posiciones** (`aqpv llm posiciones-programas`): para cada partido y tema, las
 propuestas concretas de su programa (como mucho 12), cada una con un resumen neutral en
@@ -674,15 +687,20 @@ aqpv release
 Cada paso se puede lanzar suelto para depurar (`aqpv llm revision-preguntas` es la
 revisión final de preguntas sola).
 
-**Cuando salgan los programas del 29-N** se regeneran las preguntas del test de
-programas, no solo sus efectos. Nueva fila en `curated/programas.csv` y `ELECCION` en
-`stages/posiciones.py`; con eso cambian las posiciones, los packs y la entrada de cada
-tema, así que el banco se genera de nuevo. **Pendiente antes de relanzar:** las
-preguntas de programas ya adoptadas (las de 2023) siguen en
-`curated/tests/programas/` y cuentan para la cuota de cada tema y para la selección, y
-sus efectos citan propuestas de 2023. Hay que decidir cómo retirarlas (archivarlas
-aparte, por ejemplo) para que el test se rehaga entero con los programas nuevos. Las
-páginas de tema y sus entradillas no necesitan nada: release las rehace y la etapa
+**Cambiar de programas** (hecho el 2026-11-22, de 2023 al 29-N) regenera las preguntas
+del test de programas, no solo sus efectos:
+
+1. Filas nuevas en `curated/programas.csv` y `eleccion` en
+   `tests/programas/test.toml`; con eso cambian las posiciones, los packs y la entrada
+   de cada tema.
+2. Archivar lo del test anterior, porque las adoptadas cuentan para la cuota y la
+   selección, y los ids de propuesta (`<partido>-<tema>-<n>`) se repiten entre
+   elecciones: `git mv` de `curated/tests/programas/{preguntas/*.toml,seleccion.csv,
+   efectos*.csv}` y de los `proposals/*_programas*` (salvo `posiciones_programas.jsonl`)
+   a `data/archivo/<elección anterior>/programas/`.
+3. `aqpv fetch programas` y `aqpv pipeline --sin-descargas --test programas`.
+
+Las páginas de tema y sus entradillas no necesitan nada: release las rehace y la etapa
 solo repaga los temas que cambian.
 
 Y para la web:

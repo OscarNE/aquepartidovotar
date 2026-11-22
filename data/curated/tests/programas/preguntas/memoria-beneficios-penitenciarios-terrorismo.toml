@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035) y reformulada 1 vez/veces tras la revisión.
+# Por qué: Bildu propone aplicar la legislación penitenciaria ordinaria a todos los presos y acabar con las medidas de excepción; el PP condiciona el tercer grado y la libertad condicional a arrepentimiento veraz y colaboración verificable con la Justicia; Vox propone acabar con los privilegios penitenciarios de los condenados por terrorismo.
+
+id = "memoria-beneficios-penitenciarios-terrorismo"
+tema = "memoria"
+texto = "¿Qué régimen penitenciario debería aplicarse a las personas condenadas por terrorismo?"
+contexto = "Se debate si las personas condenadas por terrorismo deben tener el mismo régimen penitenciario que el resto de presos, si deben cumplir condiciones adicionales para acceder a beneficios como el tercer grado o la libertad condicional, o si no deben acceder a ellos."
+propuestas = ["bildu-memoria-4", "pp-memoria-2", "vox-memoria-3"]
+
+[[respuestas]]
+id = "ordinaria"
+texto = "Mismas reglas que al resto de presos, sin medidas de excepción para los condenados por terrorismo."
+
+[[respuestas]]
+id = "condicionar"
+texto = "Acceso a beneficios si, además de los requisitos generales, muestran arrepentimiento y colaboran con la Justicia."
+
+[[respuestas]]
+id = "sin-beneficios"
+texto = "Ningún beneficio penitenciario para los condenados por terrorismo, aunque se arrepientan o colaboren."

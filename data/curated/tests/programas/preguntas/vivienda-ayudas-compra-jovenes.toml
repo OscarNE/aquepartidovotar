@@ -1,0 +1,20 @@
+# Adoptada de data/proposals/preguntas_programas.jsonl (claude-haiku-5-5,claude-sonnet-5-5, prompt 97b16ad7deeef035).
+# Por qué: PP, Vox y Junts proponen rebajar el IVA o impuestos en la compra de vivienda. PP y PSOE ofrecen avales o préstamos públicos. PSOE, BNG y Podemos refuerzan el parque público de alquiler.
+
+id = "vivienda-ayudas-compra-jovenes"
+tema = "vivienda"
+texto = "¿Cómo debería ayudarse a los jóvenes a comprar su primera vivienda?"
+contexto = "Las ayudas a la compra facilitan el acceso, pero tienen coste para las arcas públicas y algunos temen que sostengan los precios."
+propuestas = ["pp-vivienda-4", "vox-vivienda-3", "junts-vivienda-6", "pp-vivienda-5", "psoe-vivienda-6", "psoe-vivienda-3", "bng-vivienda-3", "podemos-vivienda-9"]
+
+[[respuestas]]
+id = "rebaja-impuestos"
+texto = "Rebajar o eliminar impuestos de la compra de la primera vivienda."
+
+[[respuestas]]
+id = "prestamos-avales"
+texto = "Dar préstamos o avales públicos para cubrir la entrada."
+
+[[respuestas]]
+id = "parque-publico"
+texto = "Destinar el dinero público a construir vivienda pública de alquiler en vez de ayudar a comprar."

@@ -31,6 +31,12 @@
       "color": "#E51C55"
     },
     {
+      "id": "frente-amplio",
+      "name": "Frente Amplio",
+      "shortName": "Frente Amplio",
+      "color": "#F03C00"
+    },
+    {
       "id": "podemos",
       "name": "Podemos",
       "shortName": "Podemos",
@@ -74,7 +80,7 @@
     },
     "programas": {
       "title": "Según sus programas",
-      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales de 2023."
+      "description": "Compara tus respuestas con lo que propone cada partido en su programa electoral para las elecciones generales del 29 de noviembre de 2026."
     }
   },
   "topics": [
@@ -88,7 +94,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -97,11 +103,11 @@
       "description": "Salario mínimo, reforma laboral, jornada, sindicatos, autónomos",
       "questions": {
         "votaciones": 3,
-        "programas": 3
+        "programas": 2
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -110,11 +116,11 @@
       "description": "Sistema de pensiones, revalorización, cotizaciones",
       "questions": {
         "votaciones": 3,
-        "programas": 2
+        "programas": 3
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -127,7 +133,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -140,7 +146,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -153,7 +159,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -166,7 +172,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -179,7 +185,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -188,11 +194,11 @@
       "description": "Violencia de género, paridad, brecha salarial",
       "questions": {
         "votaciones": 2,
-        "programas": 2
+        "programas": 3
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -205,7 +211,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -218,7 +224,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -231,7 +237,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -240,11 +246,11 @@
       "description": "Código Penal, policía, poder judicial, CGPJ, terrorismo",
       "questions": {
         "votaciones": 3,
-        "programas": 3
+        "programas": 2
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -257,7 +263,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -270,7 +276,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -283,7 +289,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -292,11 +298,11 @@
       "description": "Gasto militar, OTAN, Fuerzas Armadas",
       "questions": {
         "votaciones": 2,
-        "programas": 3
+        "programas": 2
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -309,7 +315,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -318,11 +324,11 @@
       "description": "Dependencia, ingreso mínimo vital, infancia, discapacidad",
       "questions": {
         "votaciones": 2,
-        "programas": 2
+        "programas": 3
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     },
     {
@@ -335,7 +341,7 @@
       },
       "page": true,
       "indexable": true,
-      "updated": "2026-11-02",
+      "updated": "2026-11-22",
       "intro": true
     }
   ]
