@@ -375,7 +375,6 @@
      their keys, the «Próximamente» badges, the note on the other topics and its link. */
   .topic-tests .test-source p:not([class]) { font-size: max(16px, var(--hero-u) * .32); }
   .topic-tests .test-source-period { font-size: max(13px, var(--hero-u) * .24); }
-  .topic-end .topic-soon b { padding: .3em .75em; font-size: max(13px, var(--hero-u) * .23); }
   .method .topic-end .topic-note, .topic-end .topic-method-link { font-size: max(16px, var(--hero-u) * .3); }
   /* Fuentes: «Ver las N votaciones», a link of the body's large size, like «Ver los N partidos». */
   .method-band .method-more summary { gap: .45em; font-size: max(17px, var(--hero-u) * .33); }

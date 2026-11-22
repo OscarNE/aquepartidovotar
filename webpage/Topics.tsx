@@ -36,11 +36,7 @@ const TESTS = ['votaciones', 'programas'] as const
 // (the data's election is the one being prepared for, see eleccion.toml), but what the
 // tests cover today. TODO: from the data (metadata.test), like TESTS in Quiz.tsx; until
 // then, change it with them when the 29N manifestos come in.
-const BASIS = 'Programas de las generales de 2023 y votaciones del Congreso de la XV legislatura (2023–2026)'
-
-// The topics already reviewed and open (the same two as the menu, NAV_ITEMS in SiteChrome.tsx);
-// the rest show as coming.
-const READY = ['vivienda', 'inmigracion']
+const BASIS = 'Programas de las generales del 29 de noviembre de 2026 y votaciones del Congreso de la XV legislatura (2023–2026)'
 
 // A topic's name inside a sentence: its first letter in lower case, unless the first word
 // is an acronym («UE y política exterior», «LGTBI…» stay as they are).
@@ -54,11 +50,8 @@ export const topicHref = (id: string) => pageHref(`/dist/temas/${id}/`)
 
 export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexData }) {
   const { topic, intro } = data
-  // The other topics: the open ones first (they lead somewhere), then the coming ones,
-  // each group in the index's own order.
-  const others = index.topics
-    .filter((other) => other.page && other.id !== topic.id)
-    .sort((a, b) => Number(READY.includes(b.id)) - Number(READY.includes(a.id)))
+  // The other topics, in the index's own order.
+  const others = index.topics.filter((other) => other.page && other.id !== topic.id)
   return (
     <InfoPage path={`/dist/temas/${topic.id}/`}>
       {/* Before anything, where the reader stands: under the name, when it was last
@@ -116,18 +109,14 @@ export function TopicPage({ data, index }: { data: TopicData, index: TopicIndexD
           <h2>Otros temas</h2>
           {/* What the project is and where it is going, plainly: no promise of where or when. */}
           <p className="topic-note">
-            <strong>Vota Mejor</strong> es una iniciativa en marcha. Estamos preparando el resto de temas con el mismo método que
-            este: preguntas concretas y, detrás de cada postura, la votación del Congreso o la cita del programa en
+            <strong>Vota Mejor</strong> es una iniciativa en marcha. Todos los temas siguen el mismo método: preguntas concretas y, detrás de cada postura, la votación del Congreso o la cita del programa en
             la que se apoya.
           </p>
           <a className="topic-method-link" href={pageHref('/dist/metodologia/')}>Cómo lo hacemos<Arrow /></a>
-          {/* The reviewed ones lead on; the others say so, with no link. */}
           <ul className="topic-list">
             {others.map((other) => (
               <li key={other.id}>
-                {READY.includes(other.id)
-                  ? <a href={topicHref(other.id)}>{other.name}<Arrow /></a>
-                  : <span className="topic-soon">{other.name}<b>Próximamente</b></span>}
+                <a href={topicHref(other.id)}>{other.name}<Arrow /></a>
               </li>
             ))}
           </ul>

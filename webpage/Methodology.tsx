@@ -95,14 +95,13 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         <Parties stats={votaciones} />
         <h3>Programas electorales</h3>
         <p>
-          Compara tus respuestas con lo que cada partido propuso en su programa para las elecciones generales de
-          2023. Lo actualizaremos con los programas del 29N cuando se publiquen. Cada postura se apoya en una cita
-          literal del programa, con su página; ERC, Junts y BNG publicaron el suyo en su lengua y la cita se
-          mantiene en ella. Los programas de PSOE y Junts proceden de copias publicadas en prensa, porque el
-          original no se puede descargar.
+          Compara tus respuestas con lo que cada partido propone en su programa para las elecciones generales del
+          29 de noviembre de 2026. Cada postura se apoya en una cita literal del programa, con su página; ERC y
+          Junts publicaron el suyo en catalán y el BNG en gallego, y la cita se mantiene en su lengua. El de
+          Podemos procede de una copia publicada en prensa, porque su web aún no lo enlazaba.
         </p>
         <Parties stats={programas} />
-        <p className="method-aside">Podemos no aparece: en 2023 no tuvo programa propio.</p>
+        <p className="method-aside">Sumar no aparece: se presenta dentro de Frente Amplio, que tiene su propio programa.</p>
       </section>
 
       <section className="method-step">

@@ -160,7 +160,7 @@ export function Sources({ programs, votes }: SourceList) {
       <section>
         <h2>Programas electorales</h2>
         <p>
-          Programas para las elecciones generales de 2023. Cada postura cita una página concreta de uno de estos
+          Programas para las elecciones generales del 29 de noviembre de 2026. Cada postura cita una página concreta de uno de estos
           documentos.
         </p>
         <ul className="method-sources">

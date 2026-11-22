@@ -3,6 +3,7 @@ import { renderToString } from 'react-dom/server'
 import { App, type Page } from './App'
 import type { TestStats } from './Methodology'
 import type { SourceList } from './Pages'
+import { SITE } from './site'
 
 export function render(page: Page = 'landing') {
   return renderToString(<StrictMode><App page={page} /></StrictMode>)
@@ -107,7 +108,6 @@ export async function renderTopicPages() {
     return file as T
   }
   const elections = await read<{ current: string, elections: { id: string }[] }>('elecciones.json')
-  const site = 'https://aquepartidovotar.es'
   const pages = []
   for (const { id: election } of elections.elections) {
     const index = await read<import('./Topics').TopicIndexData>(`${election}/temas.json`)
@@ -119,10 +119,10 @@ export async function renderTopicPages() {
         script: true,
         title: `${data.topic.name}: qué han votado y qué proponen los partidos`,
         description: data.intro?.summary ?? data.topic.description,
-        // Not indexed in the v0.1 (the pages are not finished nor linked; docs/seo-contexto.md):
-        // back to `data.indexable && current` once they are.
-        indexable: false,
-        canonical: `${site}/temas/${topic.id}/`,
+        // Indexed where the data says so (enough questions, paginas.toml), only at the
+        // current election's address; the archive copy points to it.
+        indexable: data.indexable && current,
+        canonical: `${SITE}/temas/${topic.id}/`,
         markup: renderToString(<TopicPage data={data} index={index} />),
       }
       if (current) pages.push({ ...page, dir: `temas/${topic.id}` })
@@ -131,7 +131,7 @@ export async function renderTopicPages() {
     if (current) {
       pages.push({
         dir: 'temas', title: 'Temas', description: 'Qué ha votado y qué propone cada partido, tema a tema, con sus fuentes.',
-        indexable: false, canonical: `${site}/temas/`, markup: renderToString(<TopicIndex index={index} />),
+        indexable: true, canonical: `${SITE}/temas/`, markup: renderToString(<TopicIndex index={index} />),
       })
     }
   }
