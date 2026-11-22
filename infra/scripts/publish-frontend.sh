@@ -36,12 +36,15 @@ site_bucket="${frontend_outputs[0]}"
 distribution_id="${frontend_outputs[1]}"
 
 echo "Uploading frontend artifacts to s3://$site_bucket in $AWS_REGION"
-# Publish dependencies before the HTML entrypoint; retain old hashed assets.
+# Publish dependencies before any HTML page; retain old hashed assets.
 aws s3 sync "$project_directory/dist/assets/" "s3://$site_bucket/assets/" \
   --cache-control 'public,max-age=31536000,immutable' --only-show-errors
 aws s3 sync "$project_directory/dist/" "s3://$site_bucket/" \
-  --exclude 'assets/*' --exclude 'index.html' \
+  --exclude 'assets/*' --exclude '*.html' \
   --cache-control 'public,max-age=0,must-revalidate' --only-show-errors
+aws s3 sync "$project_directory/dist/" "s3://$site_bucket/" \
+  --exclude '*' --include '*.html' --exclude 'index.html' \
+  --content-type 'text/html' --cache-control 'public,max-age=0,must-revalidate' --only-show-errors
 aws s3 cp "$project_directory/dist/index.html" "s3://$site_bucket/index.html" \
   --content-type 'text/html' --cache-control 'public,max-age=0,must-revalidate' --only-show-errors
 

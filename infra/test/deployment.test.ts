@@ -19,6 +19,23 @@ function deployFixture(overrides: NodeJS.ProcessEnv = {}, targetAccount = '12345
     for (const test of ['votaciones', 'programas']) {
       writeFileSync(join(directory, `dist/data/quiz-${test}.json`), JSON.stringify({ questions: [{}] }))
     }
+    for (const page of ['test', 'metodologia', 'fuentes', 'contacto', 'aviso-legal', 'cookies', 'privacidad', 'temas',
+      'temas/vivienda', 'generales-2026/temas/vivienda']) {
+      mkdirSync(join(directory, 'dist', page), { recursive: true })
+      writeFileSync(join(directory, 'dist', page, 'index.html'), '<title>Page</title><script src="/assets/app.hash.js"></script>')
+    }
+    mkdirSync(join(directory, 'dist/data/generales-2026/temas'), { recursive: true })
+    writeFileSync(join(directory, 'dist/data/elecciones.json'), JSON.stringify({
+      current: 'generales-2026', elections: [{ id: 'generales-2026' }],
+    }))
+    writeFileSync(join(directory, 'dist/data/generales-2026/temas.json'), JSON.stringify({
+      topics: [{ id: 'vivienda', page: true }, { id: 'sanidad', page: false }],
+    }))
+    writeFileSync(join(directory, 'dist/data/generales-2026/temas/vivienda.json'), '{}')
+    if (overrides.MOCK_MISSING_TOPIC_DATA) rmSync(join(directory, 'dist/data/generales-2026/temas/vivienda.json'))
+    if (overrides.MOCK_MISSING_TOPIC_PAGE) rmSync(join(directory, 'dist/temas/vivienda/index.html'))
+    if (overrides.MOCK_MISSING_ELECTION_PAGE) rmSync(join(directory, 'dist/generales-2026/temas/vivienda/index.html'))
+    if (overrides.MOCK_BROKEN_PAGE_ASSET) writeFileSync(join(directory, 'dist/metodologia/index.html'), '<script src="../assets/missing.js"></script>')
     if (overrides.MOCK_MISSING_DATA) rmSync(join(directory, 'dist/data/quiz-programas.json'))
     if (overrides.MOCK_MISSING_DIST) rmSync(join(directory, 'dist'), { recursive: true })
     writeFileSync(join(infra, 'cdk.out/release-target.json'), JSON.stringify({
@@ -51,7 +68,9 @@ printf 'aws:%s\\n' "$*" >> "$COMMAND_LOG"
 case "$1 $2" in
   'sts get-caller-identity') echo "\${MOCK_ACCOUNT:-123456789012}" ;;
   'cloudfront create-invalidation') echo 'I123EXAMPLE' ;;
-  's3 sync') if [[ "\${MOCK_UPLOAD_FAIL:-}" == 1 ]]; then exit 1; fi ;;
+  's3 sync')
+    if [[ "\${MOCK_UPLOAD_FAIL:-}" == 1 ]]; then exit 1; fi
+    if [[ "\${MOCK_DATA_UPLOAD_FAIL:-}" == 1 && "$*" == *"--exclude *.html"* ]]; then exit 1; fi ;;
 esac
 `, { mode: 0o755 })
     const log = join(directory, 'commands.log')
@@ -86,10 +105,11 @@ test('deployment uses the built assembly, publishes HTML last and waits for inva
   assert.doesNotMatch(result.log, /--all|Aqpv-prod-Backend/)
   assert.match(commands[2] ?? '', /^aws:sts get-caller-identity/)
   assert.match(commands[3] ?? '', /s3 sync .*dist\/assets\/ s3:\/\/test-site-bucket\/assets\//)
-  assert.match(commands[4] ?? '', /--exclude assets\/\* --exclude index.html/)
-  assert.match(commands[5] ?? '', /s3 cp .*index.html s3:\/\/test-site-bucket\/index.html/)
-  assert.match(commands[6] ?? '', /cloudfront create-invalidation/)
-  assert.match(commands[7] ?? '', /cloudfront wait invalidation-completed/)
+  assert.match(commands[4] ?? '', /--exclude assets\/\* --exclude \*\.html/)
+  assert.match(commands[5] ?? '', /s3 sync .*--exclude \* --include \*\.html --exclude index.html .*--content-type text\/html/)
+  assert.match(commands[6] ?? '', /s3 cp .*index.html s3:\/\/test-site-bucket\/index.html/)
+  assert.match(commands[7] ?? '', /cloudfront create-invalidation/)
+  assert.match(commands[8] ?? '', /cloudfront wait invalidation-completed/)
   assert.doesNotMatch(result.log, /--delete/)
 })
 
@@ -148,3 +168,17 @@ test('publication refuses incomplete question artifacts before uploading', () =>
   assert.notEqual(result.status, 0)
   assert.doesNotMatch(result.log, /s3 |cloudfront /)
 })
+
+test('failed data upload never publishes any HTML page', () => {
+  const result = deployFixture({ MOCK_DATA_UPLOAD_FAIL: '1' })
+  assert.notEqual(result.status, 0)
+  assert.doesNotMatch(result.log, /--include \*\.html|s3 cp |cloudfront /)
+})
+
+for (const missing of ['MOCK_MISSING_TOPIC_DATA', 'MOCK_MISSING_TOPIC_PAGE', 'MOCK_MISSING_ELECTION_PAGE', 'MOCK_BROKEN_PAGE_ASSET']) {
+  test(`publication rejects incomplete static pages before uploading: ${missing}`, () => {
+    const result = deployFixture({ [missing]: '1' })
+    assert.notEqual(result.status, 0)
+    assert.doesNotMatch(result.log, /s3 |cloudfront /)
+  })
+}
