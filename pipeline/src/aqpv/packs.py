@@ -13,20 +13,37 @@ from __future__ import annotations
 import csv
 import json
 import os
+import tomllib
 
 import polars as pl
 
 from aqpv import significado
-from aqpv.paths import CLEAN, CURATED, DATA
+from aqpv.paths import CLEAN, CURATED, DATA, test_dir
 
 PACKS = DATA / "packs"
 MAX_VOTACIONES = 30
 MAX_TEXTO_VOTADO = 600
 
 
-def _partidos_test() -> list[str]:
+def meta_test(test: str) -> dict:
+    """El test.toml de un test."""
+    return tomllib.loads((test_dir(test) / "test.toml").read_text())
+
+
+def _partidos_test(test: str) -> list[str]:
+    """Los partidos del test: ``en_test`` en partidos.csv y no en su ``partidos_fuera``."""
+    fuera = set(meta_test(test).get("partidos_fuera", []))
     with open(CURATED / "partidos.csv", newline="") as f:
-        return [r["partido"] for r in csv.DictReader(f) if r["en_test"] == "si"]
+        return [
+            r["partido"]
+            for r in csv.DictReader(f)
+            if r["en_test"] == "si" and r["partido"] not in fuera
+        ]
+
+
+def eleccion_programas() -> str:
+    """Qué programas de curated/programas.csv usa el test de programas."""
+    return meta_test("programas")["eleccion"]
 
 
 def temas() -> list[dict]:
@@ -41,7 +58,7 @@ def division(posiciones: dict[str, str | None]) -> int:
 
 
 def build_preguntas() -> dict[str, dict]:
-    partidos = _partidos_test()
+    partidos = _partidos_test("votaciones")
     sig = significado.por_votacion()
     vot = {r["votacion"]: r for r in pl.read_parquet(CLEAN / "congreso" / "votaciones.parquet")
            .iter_rows(named=True)}  # fmt: skip
@@ -89,11 +106,12 @@ def build_preguntas() -> dict[str, dict]:
     return packs
 
 
-def build_programas(eleccion: str = "generales-2023") -> dict[str, dict]:
+def build_programas(eleccion: str | None = None) -> dict[str, dict]:
     from aqpv import llm
     from aqpv.sources import programas as src
 
-    partidos = _partidos_test()
+    eleccion = eleccion or eleccion_programas()
+    partidos = _partidos_test("programas")
     con_programa = [
         p["partido"]
         for p in src.programas()

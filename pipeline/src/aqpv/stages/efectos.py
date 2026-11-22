@@ -523,8 +523,10 @@ def adopt() -> int:
         print("No hay propuesta: ejecuta `aqpv llm efectos`.")
         return 1
     destino = banco.actual().dir / "efectos.csv"
-    with open(destino, newline="") as f:
-        actuales = list(csv.DictReader(f))
+    actuales = []  # un test que empieza de cero (p. ej. tras archivar el anterior)
+    if destino.exists():
+        with open(destino, newline="") as f:
+            actuales = list(csv.DictReader(f))
     with open(propuesta(), newline="") as f:
         propuestas = list(csv.DictReader(f))
     clave = ("pregunta", "respuesta", "partido")
