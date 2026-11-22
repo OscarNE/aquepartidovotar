@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { signedScore } from './score'
+import { SITE } from './site'
 
 type Ranked = { id: string, name: string, shortName: string, color: string, similarity: number | null, covered: number }
 
@@ -13,7 +14,6 @@ export const namesList = (names: string[]) => new Intl.ListFormat('es').format(n
 // (a card with the brand, so a screenshot is never needed) and the links. The link
 // shared is only the test's, never the result: an address carrying it would bring the
 // person's political leaning to our server with every visit (docs/proteccion-datos.md).
-const SITE = 'https://aquepartidovotar.es'
 const TEST_URL = `${SITE}/test/`
 
 // Below 0 there is no affinity to speak of: the closest is only the one you are least far from.
@@ -125,7 +125,7 @@ async function drawCard(results: Ranked[], testTitle: string): Promise<Blob | nu
   ctx.fillText(`${testTitle} · Resultado orientativo`, pad, H - 160)
   ctx.fillStyle = '#000'
   ctx.font = `700 40px ${sans}`
-  ctx.fillText('aquepartidovotar.es', pad, H - 100)
+  ctx.fillText(new URL(SITE).host, pad, H - 100)
   return new Promise((resolve) => canvas.toBlob(resolve, 'image/png'))
 }
 

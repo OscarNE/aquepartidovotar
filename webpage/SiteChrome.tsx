@@ -19,10 +19,9 @@ export function Brand() {
 const NAV_ITEMS = [
   ['Inicio', '/'],
   ['Test político', '/test/'],
-  // Two topic pages (Topics.tsx) by name. Their index is left out for the v0.1, not
-  // finished; to bring it back: ['Temas', '/dist/temas/'].
-  ['Vivienda', '/dist/temas/vivienda/'],
-  ['Inmigración', '/dist/temas/inmigracion/'],
+  // The topics' index (Topics.tsx), which links every topic page: all of them one click
+  // from any page, none above the others.
+  ['Temas', '/dist/temas/'],
   ['Metodología', '/dist/metodologia/'],
   ['Fuentes', '/dist/fuentes/'],
 ] as const

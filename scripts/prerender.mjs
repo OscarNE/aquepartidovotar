@@ -30,7 +30,7 @@ try {
     const quiz = JSON.parse(await readFile(`public/data/quiz-${test}.json`, 'utf8'))
     for (const length of quiz.metadata.test.levels) assert.match(text, new RegExp(`${length} preguntas`))
   }
-  assert.match(html, /rel="canonical" href="https:\/\/aquepartidovotar.es\/"/)
+  assert.match(html, /rel="canonical" href="https:\/\/votamejor.es\/"/)
   await writeFile('dist/index.html', html)
   // The test page: the same template and bundle, prerendered as the test page.
   const testMarkup = render('test')
@@ -40,7 +40,7 @@ try {
   await writeFile('dist/test/index.html', template
     .replace(placeholder, () => `<div id="root">${testMarkup}</div>`)
     .replace(/<title>[^<]*<\/title>/, '<title>Haz el test | ¿A qué partido votar?</title>')
-    .replaceAll('https://aquepartidovotar.es/"', 'https://aquepartidovotar.es/test/"'))
+    .replaceAll('https://votamejor.es/"', 'https://votamejor.es/test/"'))
   const sketch = await renderSketch()
   const css = await readFile('webpage/seo-sketch.css', 'utf8')
   await mkdir('dist/boceto-seo', { recursive: true })
@@ -61,7 +61,10 @@ try {
   // The app's module script, for the pages that need it (a topic page's tests).
   const SCRIPT = template.match(/<script type="module"[^>]*><\/script>/)?.[0]
   assert.ok(SCRIPT, 'Expected the app script in the template')
+  // The landing and the test page carry no robots meta: indexed.
+  const indexed = ['', 'test/']
   for (const page of [...await renderPages(), ...await renderTopicPages()]) {
+    if (page.indexable) indexed.push(`${page.dir}/`)
     assert.equal((page.markup.match(/<h1[\s>]/g) ?? []).length, 1, `Expected one h1 in ${page.dir}`)
     await mkdir(`dist/${page.dir}`, { recursive: true })
     const up = '../'.repeat(page.dir.split('/').length)
@@ -69,6 +72,16 @@ try {
       + (page.script ? `\n${SCRIPT.replace('src="/assets/', `src="${up}assets/`)}` : '')
     await writeFile(`dist/${page.dir}/index.html`, pageDocument(page, { headTheme, assets }))
   }
+  // What search engines may index, from the pages just written: the sitemap lists only
+  // indexed, canonical addresses, and robots.txt points to it (docs/seo-architecture.md).
+  const { SITE } = await server.ssrLoadModule('/webpage/site.ts')
+  assert.ok(indexed.some((dir) => dir.startsWith('temas/')), 'Expected indexed topic pages')
+  await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${indexed.map((dir) => `  <url><loc>${SITE}/${dir}</loc></url>`).join('\n')}
+</urlset>
+`)
+  await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
   // The legal data are placeholders until someone fills them in: say so on every build.
   const { LEGAL, PLACEHOLDER } = await server.ssrLoadModule('/webpage/legal.ts')
   const pending = Object.entries(LEGAL).filter(([, value]) => PLACEHOLDER.test(value)).map(([key]) => key)

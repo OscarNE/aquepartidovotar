@@ -1,6 +1,6 @@
 # Contexto y punto de reentrada: expansión SEO
 
-Actualizado: 21 de octubre de 2026. Leer junto con
+Actualizado: 23 de noviembre de 2026. Leer junto con
 [la arquitectura propuesta](seo-architecture.md).
 
 ## ⚠️ Antes de publicar la v0.1: falta, y no es diseño
@@ -25,8 +25,10 @@ corresponde a la persona titular del proyecto y a quien lleve lo legal:
 4. **Servidor de producción**: rutas limpias hechas (`infra/lib/clean-urls.ts`, una
    CloudFront Function: `/temas/vivienda/` sirve su `index.html`, y `…/index.html` o la
    carpeta sin barra redirigen, 301, a la dirección limpia). Falta la página 404.
-5. **Indexación**: todas las páginas salvo la portada llevan `noindex`; no hay
-   sitemap. Quitarlo página a página cuando se revisen (ver «Páginas de tema»).
+5. **Indexación**: desde el 2026-11-23 se indexan la portada, `/test/`, el índice
+   `/temas/` y las páginas de tema vigentes; `dist/sitemap.xml` y `dist/robots.txt` salen
+   del prerender con esas mismas páginas. Metodología, Fuentes y las legales siguen con
+   `noindex` hasta revisarlas.
 
 ## Intención de la persona propietaria
 
@@ -87,11 +89,12 @@ ese fichero si se publica todo dist. No se ha desplegado durante este trabajo.
   de revisión. No inventar autoría, revisión, fechas ni garantías de verificación.
 - El JSON público no expone toda la captura y hash de raw. Para ampliar trazabilidad,
   proponer una extensión del contrato de release, siguiendo las reglas del pipeline.
-- Confirmar dominio, DNS, certificado y redirecciones: el stack revisado solo declara
-  dominio CloudFront, mientras los metadatos usan aquepartidovotar.es.
+- Dominio: el de producción es votamejor.es (`webpage/site.ts`, `SITE`), que usan las
+  canónicas, el sitemap y el resultado compartido. Hasta el 2026-11-23 los metadatos
+  decían aquepartidovotar.es, que no sirve la web.
 - Rutas limpias: hechas con una CloudFront Function (`infra/lib/clean-urls.ts`); falta el
   tratamiento de 404. Se activan al desplegar el stack del frontend.
-- Aún no hay sitemap multipágina, páginas informativas finales, datos estructurados,
+- Aún no hay páginas informativas finales, datos estructurados,
   integración Search Console ni medición de Core Web Vitals como parte de esta fase.
 
 ## Siguiente paso al retomar
@@ -198,8 +201,8 @@ claro y gris oscuro con el oscuro; nunca blanco.
 - **Validación jurídica** de aviso legal y privacidad (borradores). Imprescindible
   antes de recoger respuestas para estadísticas: son opiniones políticas, categoría
   especial del RGPD, y la información debe darse antes de la recogida.
-- **Indexación.** Las seis páginas llevan `noindex, nofollow`. Quitarlo cuando estén
-  revisadas, y añadirlas a un sitemap.
+- **Indexación.** Las seis páginas informativas llevan `noindex, nofollow`. Quitarlo
+  cuando estén revisadas: `prerender.mjs` las añade solo al sitemap.
 - **Página del test.** `/test/index.html` (`TEST_PAGE` en App.tsx): el mismo bundle que la
   portada, prerenderizado como `TestPage` (`render('test')` en prerender.mjs); `main.tsx`
   elige la página por la ruta. Allí se elige test y longitud y el test se hace en la misma
@@ -209,7 +212,7 @@ claro y gris oscuro con el oscuro; nunca blanco.
   reescritura (`infra/lib/clean-urls.ts`) y redirige (301) las antiguas con `index.html`.
   Las mismas direcciones en desarrollo: el servidor de Vite genera cada página estática
   al pedirla, con el código y los datos actuales (`vite.config.js`), sin leer `dist/`.
-- **Páginas de tema: preparadas; en la v0.1, solo Vivienda e Inmigración en el menú.** Ver la sección «Páginas de tema»
+- **Páginas de tema: abiertas las 20 (2026-11-23).** Ver la sección «Páginas de tema»
   al final de este documento.
 - **Revisión de respuestas en el resultado (hecha).** «Tus respuestas, una a una»
   (`webpage/ResultReview.tsx`): qué sumó o restó cada respuesta a cada partido y su
@@ -237,9 +240,15 @@ claro y gris oscuro con el oscuro; nunca blanco.
 
 ## Páginas de tema (estado al 25 de octubre de 2026)
 
-En la v0.1 solo Vivienda e Inmigración están en el menú y en el pie; el índice
-`/temas/` y los otros 18 temas no se enlazan. Todas llevan `noindex, nofollow` hasta
-revisarlas. Se generan en cada build.
+**Desde el 2026-11-23, abiertas las 20** (decisión de la persona propietaria: todos los
+temas con la misma importancia, la estructura que mejor sirva al SEO). El menú lleva
+«Temas» (el índice, que enlaza los 20) en vez de Vivienda e Inmigración, que solo
+existieron antes como prueba; cada página enlaza a las otras 19 en «Otros temas». Así
+cada tema queda a un clic de cualquier página y ninguno pesa más que otro. Se indexan
+las vigentes (`/temas/<tema>/`) que cumplen `min_preguntas` (`paginas.toml`) y el índice;
+las copias de archivo (`/<elección>/temas/<tema>/`) no, con canónica a la vigente. La
+revisión editorial de abajo sigue pendiente: se publican sin ella. Se generan en cada
+build.
 
 **Qué hay.** Una plantilla, `webpage/Topics.tsx`, rellenada con lo que publica la
 pipeline (`aqpv release`): `public/data/elecciones.json`, `<elección>/temas.json` (índice)
@@ -270,12 +279,13 @@ para esas elecciones. Ahora dice en qué se basa (constante `BASIS` en `Topics.t
    (generadas por Opus), si «la respuesta con la que más encaja» representa bien a cada
    partido y cómo se muestran los empates y los «sin postura clara».
 2. **`BASIS` desde los datos** (`metadata.test`), como los periodos de `TESTS` en
-   `Quiz.tsx`, para que cambie sola cuando entren los programas del 29N.
+   `Quiz.tsx`. Ya dice los programas del 29N (cambiada a mano el 2026-11-23, con
+   `period` en `Quiz.tsx`, Fuentes y Metodología).
 3. **Diseño**: las páginas usan la columna de Metodología sin pasar por la misma
    iteración visual que el test (tamaños, modo oscuro y tablet sin revisar a fondo).
-4. **Indexación**: volver a `indexable: data.indexable && current` en `prerender.tsx`
-   (hoy `false` a la fuerza), añadir un sitemap y datos estructurados.
+4. **Indexación**: hecha (`data.indexable && current`, sitemap y robots); faltan datos
+   estructurados.
 5. **Rutas limpias**: hechas (`infra/lib/clean-urls.ts`); falta la página 404.
-6. **Enlazar el índice y el resto**: en `NAV_ITEMS` (`App.tsx`) está comentado cómo; y desde el
+6. **Enlazar el índice y el resto**: hecho en el menú y entre temas; falta desde el
    resultado del test, donde encajan («¿Quieres ver este tema entero?»).
 

@@ -40,7 +40,7 @@ export const TESTS: {
     shortTitle: 'Programas',
     heading: 'Programas electorales',
     pitch: 'Compara tus elecciones con las propuestas recogidas en los programas de cada partido.',
-    period: 'Programas de las generales de 2023',
+    period: 'Programas de las generales del 29N · 2026',
   },
   {
     id: 'votaciones',
