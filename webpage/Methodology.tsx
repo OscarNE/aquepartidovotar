@@ -96,7 +96,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         <h3>Programas electorales</h3>
         <p>
           Compara tus respuestas con lo que cada partido propone en su programa para las elecciones generales del
-          29 de noviembre de 2026. Cada postura se apoya en una cita literal del programa, con su página; ERC y
+          29 de noviembre de 2026. Cada postura documentada se apoya en una cita literal del programa, con su página; ERC y
           Junts publicaron el suyo en catalán y el BNG en gallego, y la cita se mantiene en su lengua. El de
           Podemos procede de una copia publicada en prensa, porque su web aún no lo enlazaba.
         </p>
@@ -160,7 +160,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         <p>
           Cada valor lo asignan dos modelos de lenguaje por separado, sin ver lo que ha decidido el otro. Si
           coinciden, se queda; si difieren poco, se toma el más prudente; si chocan, un tercero decide con las
-          pruebas delante, y lo que no ve claro queda marcado para revisión.
+          pruebas delante, y lo que no ve claro lo decide una revisión final, también con un modelo.
         </p>
         <p>
           Un valor es <strong>documentado</strong> cuando se apoya en una votación concreta o en una cita del
@@ -188,7 +188,7 @@ export function Methodology({ votaciones, programas }: { votaciones: TestStats; 
         <h2>Tus respuestas</h2>
         <p>
           No hace falta registrarse y tus respuestas no salen de tu dispositivo: no se envían ni se guardan en
-          ningún servidor. La web no usa cookies ni analítica; solo recuerda si prefieres el tema claro u oscuro.
+          ningún servidor. La web no usa cookies ni analítica; solo recuerda el tema y el idioma que eliges y qué indicaciones ya has visto.
         </p>
       </section>
 

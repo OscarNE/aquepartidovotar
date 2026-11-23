@@ -45,7 +45,7 @@ export function Cookies() {
       <p className="method-lede">Esta web no usa cookies.</p>
       <p>
         Tampoco usa herramientas de analítica ni publicidad. Lo único que guarda en tu navegador, en su
-        almacenamiento local, es si prefieres el tema claro u oscuro (porque tú lo eliges) y si ya has visto
+        almacenamiento local, es el tema claro u oscuro y el idioma que eliges y si ya has visto
         las indicaciones del test y del resultado, para no repetírtelas. No guarda nada de tus respuestas ni de tu
         resultado, no sale de tu dispositivo y puedes borrarlo desde los ajustes del navegador.
       </p>
@@ -107,7 +107,7 @@ export function Privacy() {
           usamos cookies ni herramientas de analítica.
         </p>
         <p>
-          Lo único que guardamos, y en tu propio navegador, es si prefieres el tema claro u oscuro y si ya has
+          Lo único que guardamos, y en tu propio navegador, es el tema claro u oscuro y el idioma que eliges y si ya has
           visto las indicaciones del test y del resultado. Nada de tus respuestas ni de tu resultado. Puedes borrarlo desde
           los ajustes del navegador.
         </p>
