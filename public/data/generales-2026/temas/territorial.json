@@ -2437,10 +2437,10 @@
     }
   },
   "intro": {
-    "text": "Se decide cómo se reparten competencias e inversiones entre el Estado y las comunidades autónomas, qué hacer con la ley de amnistía, cómo se financian las comunidades, si cabe un referéndum de separación y qué uso tienen las lenguas cooficiales en las instituciones. En el Congreso, PSOE, Sumar, Junts y PNV votaron a favor de la amnistía, y PP y Vox, en contra. En su programa, ERC, Junts, Bildu, PNV y BNG proponen que los territorios que lo pidan recauden sus impuestos y pacten lo que aportan, mientras el PP defiende un sistema común con las mismas reglas para todas.",
+    "text": "Se decide cómo se reparten competencias e inversiones entre el Estado y las comunidades autónomas, qué hacer con la ley de amnistía, cómo se financian las comunidades, si cabe un referéndum de separación y qué uso tienen las lenguas cooficiales en las instituciones. En el Congreso, todos salvo PP y Vox votaron a favor de la amnistía. En su programa, ERC, Junts, Bildu, PNV y BNG proponen que los territorios que lo pidan recauden sus impuestos y pacten lo que aportan, mientras el PP defiende un sistema común con las mismas reglas para todas.",
     "summary": "Preguntas sobre el modelo territorial: competencias, inversiones, amnistía, financiación autonómica, referéndum y lenguas cooficiales."
   },
   "indexable": true,
-  "updated": "2026-11-22",
-  "hash": "f4f5695b736c30b0"
+  "updated": "2026-11-23",
+  "hash": "65868d4cc57bede9"
 }
