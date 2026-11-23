@@ -1462,10 +1462,10 @@
     }
   },
   "intro": {
-    "text": "Se decide qué atención sanitaria pública reciben las personas extranjeras sin residencia legal, qué papel tiene la gestión privada en hospitales y servicios públicos, si la cartera pública debe incluir la atención dental y las gafas y si hace falta más dinero para salud mental. En el Congreso, PSOE, Sumar, Junts y PNV votaron mantener el real decreto que regula esa atención, y Vox, derogarlo. En su programa, Podemos, Bildu y BNG proponen que la sanidad financiada con dinero público se gestione solo con medios públicos. En su programa, Vox propone fomentar la colaboración con la privada cuando ayude a reducir demoras.",
+    "text": "Se decide qué atención sanitaria pública reciben las personas extranjeras sin residencia legal, qué papel tiene la gestión privada en hospitales y servicios públicos, si la cartera pública debe incluir la atención dental y las gafas y si hace falta más dinero para salud mental. En el Congreso, todos los partidos salvo Vox votaron mantener el real decreto que regula esa atención. En su programa, Podemos, Bildu y BNG proponen que la sanidad financiada con dinero público se gestione solo con medios públicos, y Vox, fomentar la colaboración con la privada cuando ayude a reducir demoras.",
     "summary": "Preguntas sobre sanidad pública: atención a extranjeros sin residencia legal, gestión privada, atención dental y gafas, y recursos para salud mental."
   },
   "indexable": true,
-  "updated": "2026-11-22",
-  "hash": "59b77000590e98b3"
+  "updated": "2026-11-23",
+  "hash": "c21298e100c70f8d"
 }
