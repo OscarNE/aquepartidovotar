@@ -182,6 +182,9 @@ def adopt() -> int:
         if r is None or r["input_sha"] != llm.sha(entrada):
             continue
         el, slug = i.split("/", 1)
+        previa = filas.get((el, slug), {})
+        if previa.get("entrada_sha") == r["input_sha"] and previa["decision"].startswith("a mano"):
+            continue  # corrección a mano para este mismo contenido: se queda
         fila = {"eleccion": el, "tema": slug, "entrada_sha": r["input_sha"],
                 "descripcion": r["output"]["descripcion"].strip(),
                 "entradilla": r["output"]["entradilla"].strip(),
