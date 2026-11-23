@@ -372,7 +372,7 @@
   .method .method-parties li { gap: calc(var(--hero-u) * .1); margin-right: calc(var(--hero-u) * .14); font-size: max(15px, var(--hero-u) * .28); }
   .method .method-parties i { width: max(12px, var(--hero-u) * .23); height: max(12px, var(--hero-u) * .23); }
   /* A topic page's small print, readable: the tests' descriptions and the period under
-     their keys, the «Próximamente» badges, the note on the other topics and its link. */
+     their keys, the note on the other topics and its link. */
   .topic-tests .test-source p:not([class]) { font-size: max(16px, var(--hero-u) * .32); }
   .topic-tests .test-source-period { font-size: max(13px, var(--hero-u) * .24); }
   .method .topic-end .topic-note, .topic-end .topic-method-link { font-size: max(16px, var(--hero-u) * .3); }
